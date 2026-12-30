@@ -33130,6 +33130,1429 @@
       "sea": true,
       "found_on": "Amberis, the Hive Queen",
       "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_hauberk": {
+      "name": "Thunderlizard Hauberk",
+      "inputs": {
+        "leather_thunderlizard": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "hunter_crit",
+        "flavor": "Don't pet it. It isn't alive, but it still doesn't like it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Thunderlizard Hauberk",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 47
+          },
+          "secondary_stats": {
+            "attack_power": 126,
+            "crit_chance_physical": 47
+          },
+          "armor_value": 1203,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "Don't pet it. It isn't alive, but it still doesn't like it.",
+          "identity": "hunter_crit",
+          "icon_id": "gear_craft_thunderlizard_hauberk"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_legguards": {
+      "name": "Thunderlizard Legguards",
+      "inputs": {
+        "leather_thunderlizard": 14,
+        "bar_stormveined": 2
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "marksman",
+        "flavor": "They've got a spring in them that you'd not have had by yourself.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Thunderlizard Legguards",
+          "slot": "legs",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 51
+          },
+          "secondary_stats": {
+            "attack_power": 136,
+            "haste": 43
+          },
+          "armor_value": 1010,
+          "required_level": 60,
+          "sell_price": 34222,
+          "flavor_text": "They've got a spring in them that you'd not have had by yourself.",
+          "identity": "marksman",
+          "icon_id": "gear_craft_thunderlizard_legguards"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_handguards": {
+      "name": "Thunderlizard Handguards",
+      "inputs": {
+        "leather_thunderlizard": 10,
+        "bar_stormveined": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "hunter_precise",
+        "flavor": "Your bowstring hums a little higher.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Thunderlizard Handguards",
+          "slot": "hands",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 28
+          },
+          "secondary_stats": {
+            "attack_power": 75,
+            "hit_rating": 28
+          },
+          "armor_value": 699,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "Your bowstring hums a little higher.",
+          "identity": "hunter_precise",
+          "icon_id": "gear_craft_thunderlizard_handguards"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_treads": {
+      "name": "Thunderlizard Treads",
+      "inputs": {
+        "leather_thunderlizard": 13,
+        "bar_stormveined": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "sharpshooter",
+        "flavor": "One footstep, and then the crack, a moment after.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Thunderlizard Treads",
+          "slot": "feet",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 29
+          },
+          "secondary_stats": {
+            "attack_power": 91,
+            "crit_chance_physical": 23,
+            "hit_rating": 18
+          },
+          "armor_value": 833,
+          "required_level": 60,
+          "sell_price": 24032,
+          "flavor_text": "One footstep, and then the crack, a moment after.",
+          "identity": "sharpshooter",
+          "icon_id": "gear_craft_thunderlizard_treads"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_coif": {
+      "name": "Frostwyrm Coif",
+      "inputs": {
+        "leather_frostwyrm": 12,
+        "bar_stormveined": 2
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "int_caster",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mail_caster",
+        "flavor": "You can see your breath in it. In June.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frostwyrm Coif",
+          "slot": "head",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 40
+          },
+          "secondary_stats": {
+            "spell_power": 110,
+            "crit_chance_spell": 20
+          },
+          "armor_value": 854,
+          "required_level": 60,
+          "sell_price": 27378,
+          "flavor_text": "You can see your breath in it. In June.",
+          "identity": "mail_caster",
+          "icon_id": "gear_craft_frostwyrm_coif"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_pauldrons": {
+      "name": "Frostwyrm Pauldrons",
+      "inputs": {
+        "leather_frostwyrm": 14,
+        "bar_stormveined": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mail_caster",
+        "flavor": "Each of them was one scale. She'd hardly have noticed.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frostwyrm Pauldrons",
+          "slot": "shoulder",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 48
+          },
+          "secondary_stats": {
+            "spell_power": 131,
+            "crit_chance_spell": 23
+          },
+          "armor_value": 1018,
+          "required_level": 60,
+          "sell_price": 29578,
+          "flavor_text": "Each of them was one scale. She'd hardly have noticed.",
+          "identity": "mail_caster",
+          "icon_id": "gear_craft_frostwyrm_pauldrons"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_legguards": {
+      "name": "Frostwyrm Legguards",
+      "inputs": {
+        "leather_frostwyrm": 14,
+        "bar_stormveined": 2
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "int_caster",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mail_caster",
+        "flavor": "They were blue before you got cold.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frostwyrm Legguards",
+          "slot": "legs",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 47
+          },
+          "secondary_stats": {
+            "spell_power": 130,
+            "crit_chance_spell": 23
+          },
+          "armor_value": 1010,
+          "required_level": 60,
+          "sell_price": 34222,
+          "flavor_text": "They were blue before you got cold.",
+          "identity": "mail_caster",
+          "icon_id": "gear_craft_frostwyrm_legguards"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_grips": {
+      "name": "Frostwyrm Grips",
+      "inputs": {
+        "leather_frostwyrm": 13,
+        "bar_stormveined": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mail_caster",
+        "flavor": "Hold a cup of tea, and you've got a cup of cold tea.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frostwyrm Grips",
+          "slot": "hands",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 39
+          },
+          "secondary_stats": {
+            "spell_power": 107,
+            "crit_chance_spell": 20
+          },
+          "armor_value": 833,
+          "required_level": 60,
+          "sell_price": 24032,
+          "flavor_text": "Hold a cup of tea, and you've got a cup of cold tea.",
+          "identity": "mail_caster",
+          "icon_id": "gear_craft_frostwyrm_grips"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_breastguard": {
+      "name": "Frostwyrm Breastguard",
+      "inputs": {
+        "leather_frostwyrm": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "It's packed with snow, and it's the good kind, for a sprain.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frostwyrm Breastguard",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 46
+          },
+          "secondary_stats": {
+            "healing_power": 171,
+            "mp5": 9
+          },
+          "armor_value": 1203,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "It's packed with snow, and it's the good kind, for a sprain.",
+          "identity": "tide_healer",
+          "icon_id": "gear_craft_frostwyrm_breastguard"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_circlet": {
+      "name": "Frostwyrm Circlet",
+      "inputs": {
+        "leather_frostwyrm": 12,
+        "bar_stormveined": 2
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "Cool head. It's what they always ask for.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frostwyrm Circlet",
+          "slot": "head",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 33
+          },
+          "secondary_stats": {
+            "healing_power": 120,
+            "mp5": 7
+          },
+          "armor_value": 854,
+          "required_level": 60,
+          "sell_price": 27378,
+          "flavor_text": "Cool head. It's what they always ask for.",
+          "identity": "tide_healer",
+          "icon_id": "gear_craft_frostwyrm_circlet"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_kilt": {
+      "name": "Frostwyrm Kilt",
+      "inputs": {
+        "leather_frostwyrm": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "It rings, very quietly, like glasses in a cupboard.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frostwyrm Kilt",
+          "slot": "legs",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 46
+          },
+          "secondary_stats": {
+            "healing_power": 171,
+            "mp5": 9
+          },
+          "armor_value": 1203,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "It rings, very quietly, like glasses in a cupboard.",
+          "identity": "tide_healer",
+          "icon_id": "gear_craft_frostwyrm_kilt"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_sabatons": {
+      "name": "Frostwyrm Sabatons",
+      "inputs": {
+        "leather_frostwyrm": 10,
+        "bar_stormveined": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "You could cross a pond with them, if you kept going.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frostwyrm Sabatons",
+          "slot": "feet",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "healing_power": 99,
+            "mp5": 5
+          },
+          "armor_value": 699,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "You could cross a pond with them, if you kept going.",
+          "identity": "tide_healer",
+          "icon_id": "gear_craft_frostwyrm_sabatons"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_mask": {
+      "name": "Thunderlizard Mask",
+      "inputs": {
+        "leather_thunderlizard": 15,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "assassin",
+        "flavor": "It's got the lizard's own expression on it, and he wasn't pleased.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Thunderlizard Mask",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 41
+          },
+          "secondary_stats": {
+            "attack_power": 108,
+            "hit_rating": 41
+          },
+          "armor_value": 636,
+          "required_level": 60,
+          "sell_price": 29578,
+          "flavor_text": "It's got the lizard's own expression on it, and he wasn't pleased.",
+          "identity": "assassin",
+          "icon_id": "gear_craft_thunderlizard_mask"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_shoulderpads": {
+      "name": "Thunderlizard Shoulderpads",
+      "inputs": {
+        "leather_thunderlizard": 10,
+        "bar_stormveined": 2
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "skirmisher",
+        "flavor": "The frills go up when you do.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Thunderlizard Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 38,
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "attack_power": 101,
+            "hit_rating": 19
+          },
+          "armor_value": 534,
+          "required_level": 60,
+          "sell_price": 27378,
+          "flavor_text": "The frills go up when you do.",
+          "identity": "skirmisher",
+          "icon_id": "gear_craft_thunderlizard_shoulderpads"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_breeches": {
+      "name": "Thunderlizard Breeches",
+      "inputs": {
+        "leather_thunderlizard": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "rogue_crit",
+        "flavor": "Sit down carefully. Better yet, don't.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Thunderlizard Breeches",
+          "slot": "legs",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 47
+          },
+          "secondary_stats": {
+            "attack_power": 126,
+            "crit_chance_physical": 47
+          },
+          "armor_value": 752,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "Sit down carefully. Better yet, don't.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_craft_thunderlizard_breeches"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_vest": {
+      "name": "Frostwyrm Vest",
+      "inputs": {
+        "leather_frostwyrm": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "caster_crit",
+        "flavor": "There's a draft in it that isn't coming from anywhere.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Frostwyrm Vest",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 37
+          },
+          "secondary_stats": {
+            "spell_power": 137,
+            "crit_chance_spell": 54
+          },
+          "armor_value": 752,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "There's a draft in it that isn't coming from anywhere.",
+          "identity": "caster_crit",
+          "icon_id": "gear_craft_frostwyrm_vest"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_cowl": {
+      "name": "Frostwyrm Cowl",
+      "inputs": {
+        "leather_frostwyrm": 12,
+        "bar_stormveined": 2
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "int_caster",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "arcane_crit",
+        "flavor": "Everything's a little clearer, and a little farther away.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Frostwyrm Cowl",
+          "slot": "head",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 25
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 118,
+            "crit_chance_spell": 39
+          },
+          "armor_value": 534,
+          "required_level": 60,
+          "sell_price": 27378,
+          "flavor_text": "Everything's a little clearer, and a little farther away.",
+          "identity": "arcane_crit",
+          "icon_id": "gear_craft_frostwyrm_cowl"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_mitts": {
+      "name": "Frostwyrm Mitts",
+      "inputs": {
+        "leather_frostwyrm": 10,
+        "bar_stormveined": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "int_caster",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "haste_caster",
+        "flavor": "You'll want to keep them moving.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Frostwyrm Mitts",
+          "slot": "hands",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 33
+          },
+          "secondary_stats": {
+            "spell_power": 100,
+            "haste": 27
+          },
+          "armor_value": 437,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "You'll want to keep them moving.",
+          "identity": "haste_caster",
+          "icon_id": "gear_craft_frostwyrm_mitts"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_trousers": {
+      "name": "Frostwyrm Trousers",
+      "inputs": {
+        "leather_frostwyrm": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "spirit_caster",
+        "flavor": "The knees crackle. It's only ice.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Frostwyrm Trousers",
+          "slot": "legs",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 80
+          },
+          "secondary_stats": {
+            "spell_power": 149
+          },
+          "armor_value": 752,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "The knees crackle. It's only ice.",
+          "identity": "spirit_caster",
+          "icon_id": "gear_craft_frostwyrm_trousers"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_behemoth_tunic": {
+      "name": "Behemoth-Hide Tunic",
+      "inputs": {
+        "leather_behemoth": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mender",
+        "flavor": "One hide does eleven people and a tent. This is the bit with the scar on it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Behemoth-Hide Tunic",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 40
+          },
+          "secondary_stats": {
+            "healing_power": 161,
+            "crit_chance_spell": 40
+          },
+          "armor_value": 752,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "One hide does eleven people and a tent. This is the bit with the scar on it.",
+          "identity": "mender",
+          "icon_id": "gear_craft_behemoth_hide_tunic"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_behemoth_mantle": {
+      "name": "Behemoth-Hide Mantle",
+      "inputs": {
+        "leather_behemoth": 10,
+        "bar_stormveined": 2
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mender",
+        "flavor": "Somebody small could sleep on it, and somebody small has.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Behemoth-Hide Mantle",
+          "slot": "shoulder",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 29
+          },
+          "secondary_stats": {
+            "healing_power": 114,
+            "crit_chance_spell": 29
+          },
+          "armor_value": 534,
+          "required_level": 60,
+          "sell_price": 27378,
+          "flavor_text": "Somebody small could sleep on it, and somebody small has.",
+          "identity": "mender",
+          "icon_id": "gear_craft_behemoth_hide_mantle"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_behemoth_gloves": {
+      "name": "Behemoth-Hide Gloves",
+      "inputs": {
+        "leather_behemoth": 10,
+        "bar_stormveined": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "healer",
+        "flavor": "They're as soft as anything, once you've hit them with a mallet for a week.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Behemoth-Hide Gloves",
+          "slot": "hands",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 24,
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "healing_power": 104
+          },
+          "armor_value": 437,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "They're as soft as anything, once you've hit them with a mallet for a week.",
+          "identity": "healer",
+          "icon_id": "gear_craft_behemoth_hide_gloves"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_behemoth_moccasins": {
+      "name": "Behemoth-Hide Moccasins",
+      "inputs": {
+        "leather_behemoth": 13,
+        "bar_stormveined": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mender",
+        "flavor": "It didn't make a sound either, and it was as big as a church.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Behemoth-Hide Moccasins",
+          "slot": "feet",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "healing_power": 111,
+            "crit_chance_spell": 28
+          },
+          "armor_value": 520,
+          "required_level": 60,
+          "sell_price": 24032,
+          "flavor_text": "It didn't make a sound either, and it was as big as a church.",
+          "identity": "mender",
+          "icon_id": "gear_craft_behemoth_hide_moccasins"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_behemoth_headguard": {
+      "name": "Behemoth-Hide Headguard",
+      "inputs": {
+        "leather_behemoth": 15,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "It's mostly forehead.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Behemoth-Hide Headguard",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 80,
+            "agility": 54
+          },
+          "secondary_stats": {
+            "dodge_rating": 40
+          },
+          "armor_value": 636,
+          "required_level": 60,
+          "sell_price": 29578,
+          "flavor_text": "It's mostly forehead.",
+          "identity": "bear",
+          "icon_id": "gear_craft_behemoth_hide_headguard"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_behemoth_legguards": {
+      "name": "Behemoth-Hide Legguards",
+      "inputs": {
+        "leather_behemoth": 14,
+        "bar_stormveined": 2
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "You can sit on anything in these. A thistle. A wolf.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Behemoth-Hide Legguards",
+          "slot": "legs",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 79,
+            "agility": 53
+          },
+          "secondary_stats": {
+            "dodge_rating": 41
+          },
+          "armor_value": 631,
+          "required_level": 60,
+          "sell_price": 34222,
+          "flavor_text": "You can sit on anything in these. A thistle. A wolf.",
+          "identity": "bear",
+          "icon_id": "gear_craft_behemoth_hide_legguards"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_behemoth_shoulders": {
+      "name": "Behemoth-Hide Shoulders",
+      "inputs": {
+        "leather_behemoth": 14,
+        "bar_stormveined": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "Go through the door sideways.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Behemoth-Hide Shoulders",
+          "slot": "shoulder",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 80,
+            "agility": 54
+          },
+          "secondary_stats": {
+            "dodge_rating": 40
+          },
+          "armor_value": 636,
+          "required_level": 60,
+          "sell_price": 29578,
+          "flavor_text": "Go through the door sideways.",
+          "identity": "bear",
+          "icon_id": "gear_craft_behemoth_hide_shoulders"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_tooth_of_the_wyrm": {
+      "name": "Milk Tooth of a Frostwyrm",
+      "inputs": {
+        "leather_frostwyrm": 14,
+        "bar_stormveined": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "strength_crit",
+        "flavor": "She'd have put it under a pillow. It'd have been a big pillow.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Milk Tooth of a Frostwyrm",
+          "slot": "trinket",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 29
+          },
+          "secondary_stats": {
+            "attack_power": 78,
+            "crit_chance_physical": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25881,
+          "flavor_text": "She'd have put it under a pillow. It'd have been a big pillow.",
+          "identity": "strength_crit",
+          "icon_id": "gear_craft_milk_tooth_of_a_frostwyrm",
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 20,
+            "icd": 5,
+            "describe": "Your critical strikes have a 20% chance to bring it on: 150 Attack Power for 4 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "thc_growing_pains",
+              "name": "Growing Pains",
+              "effect_type": "buff",
+              "duration": 4,
+              "potency": 0,
+              "stat_mods": {
+                "attack_power": 150
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
     }
   }
 }

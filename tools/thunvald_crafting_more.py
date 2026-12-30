@@ -193,3 +193,21 @@ DRINKS = {
     "thc_drink_long_table_mead": ("Long Table Mead", {"strength": 20, "agility": 20, "stamina": 14}, "Pass it along when you're done. It's a long table.", ("sea_drink_sunweed_tea", .12, 1.3, 1.05), 338, {"LILY": 1, "cook_water": 2}),
     "thc_drink_northlight_cordial": ("Northlight Cordial", {"spell_power": 36, "mp5": 7}, "It goes green, and then it goes violet, and then it's gone.", ("cvc_drink_violet_cordial", .42, 1.1, 1.2), 340, {"FROST": 1, "LILY": 1, "cook_water": 2}),
 }
+#: every one of these pieces has a picture of its own: one of the game's for that kind of thing, turned to its material's color. id's start: the color
+COLORS = {"thc_stormveined": .58, "thc_starforged": .66, "thc_sunforged": .12, "thc_thunderlizard": .15, "thc_frostwyrm": .57, "thc_behemoth": .06, "thc_titanweave": .09, "thc_ghostgauze": .55, "thc_stormweave": .63, "thc_sylvanheart": .3,
+          "thc_cloud_piercer": .57, "thc_stormglass": .55, "thc_sunstone": .13, "thc_moonstone": .6, "thc_ruby": .99, "thc_opal": .07, "thc_jade": .4, "thc_box_of": .56, "thc_giants_button": .1, "thc_hourglass": .14, "thc_tooth_of": .53}
+#: the ones where the kind of thing isn't enough to go by: a helm's file doesn't say what it's made of
+STARTS = {"thc_stormveined_chestguard": "gear_inv_chest_plate11", "thc_starforged_bulwark": "gear_inv_chest_plate01", "thc_sunforged_legplates": "gear_wow_legs_plate_14", "thc_thunderlizard_hauberk": "gear_inv_chest_chain_13", "thc_frostwyrm_breastguard": "gear_inv_chest_chain_15",
+          "thc_behemoth_gloves": "gear_inv_gauntlets_18", "thc_behemoth_mantle": "gear_inv_shoulder_06", "thc_behemoth_shoulders": "gear_inv_shoulder_08", "thc_stormveined_greataxe": "gear_inv_axe_17", "thc_stormveined_cleaver": "gear_inv_axe_23",
+          "thc_stormveined_barbute": "gear_inv_helmet_57", "thc_starforged_faceguard": "gear_inv_helmet_23", "thc_sunforged_crown": "gear_epic_fq_starwake_hood", "thc_frostwyrm_coif": "gear_inv_helmet_35", "thc_frostwyrm_circlet": "gear_inv_helmet_24",
+          "thc_thunderlizard_mask": "gear_inv_helmet_54", "thc_frostwyrm_cowl": "gear_inv_helmet_26", "thc_behemoth_headguard": "gear_inv_helmet_20", "thc_ghostgauze_veil": "gear_inv_helmet_38", "thc_starforged_claw": "gear_wow_fist_hooked",
+          "thc_giants_button": "gear_epic_shield_2", "thc_tooth_of_the_wyrm": "vt_tusk", "thc_hourglass_on_its_side": "hourglass_of_eternity", "thc_box_of_weather": "storm_clouds"}
+
+
+def color(rid):
+    return next(v for k, v in COLORS.items() if rid.startswith(k))
+
+
+#: what isn't taught: it turns up on somebody in Thunvald, the way that any trade's patterns do (Kyle: about half of a trade's book is taught)
+FOUND = {"rc_rune_lingering_4", "rc_rune_atonement_4", "rc_rune_blood_pact_4", "rc_rune_condensing_4", "rc_rune_overload_4", "rc_rune_last_stand_4", *("sea_" + k for k in BLADES),
+         *("sea_enchant_" + k for k in ("chest_four_hearts", "2h_lighthouse", "2h_lightning_rod", "2h_falling_timber", "ring_ballast", "ring_quarrel", "ring_small_kindness", "gloves_firm_grip", "off_hand_night_watch", "cloak_storm_shutters"))}

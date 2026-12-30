@@ -6458,6 +6458,232 @@
           "source": "trainer",
           "sea": true,
           "needs_zone": "Skarhavn"
+        },
+        "thc_make_elixir_oxs_shadow": {
+          "name": "Elixir of the Ox's Shadow",
+          "inputs": {
+            "herb_starpetal_bloom": 2,
+            "herb_golden_sansam": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 329,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_elixir_oxs_shadow"
+          },
+          "skill_range": [
+            329,
+            334,
+            339,
+            344
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_elixir_keen_gale": {
+          "name": "Elixir of the Keen Gale",
+          "inputs": {
+            "herb_frostveil_bloom": 2,
+            "herb_golden_sansam": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 333,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_elixir_keen_gale"
+          },
+          "skill_range": [
+            333,
+            338,
+            343,
+            348
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_elixir_nine_lamps": {
+          "name": "Elixir of Nine Lamps",
+          "inputs": {
+            "herb_sunfire_lily": 3,
+            "herb_dreamfoil": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 341,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_elixir_nine_lamps"
+          },
+          "skill_range": [
+            341,
+            346,
+            351,
+            356
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_elixir_still_pond": {
+          "name": "Elixir of the Still Pond",
+          "inputs": {
+            "herb_frostveil_bloom": 2,
+            "herb_starpetal_bloom": 1,
+            "herb_dreamfoil": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 334,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_elixir_still_pond"
+          },
+          "skill_range": [
+            334,
+            339,
+            344,
+            349
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_elixir_barn_door": {
+          "name": "Elixir of the Barn Door",
+          "inputs": {
+            "herb_starpetal_bloom": 2,
+            "herb_frostveil_bloom": 1,
+            "herb_golden_sansam": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 339,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_elixir_barn_door"
+          },
+          "skill_range": [
+            339,
+            344,
+            349,
+            354
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_elixir_wide_awake": {
+          "name": "Elixir of the Wide-Awake",
+          "inputs": {
+            "herb_sunfire_lily": 2,
+            "herb_starpetal_bloom": 1,
+            "herb_dreamfoil": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 336,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_elixir_wide_awake"
+          },
+          "skill_range": [
+            336,
+            341,
+            346,
+            351
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_flask_open_sky": {
+          "name": "Flask of the Open Sky",
+          "inputs": {
+            "herb_starpetal_bloom": 6,
+            "herb_frostveil_bloom": 4,
+            "herb_sunfire_lily": 4,
+            "gem_stormglass": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_flask_open_sky"
+          },
+          "skill_range": [
+            350,
+            355,
+            360,
+            365
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_potion_thunder_in_a_cup": {
+          "name": "Thunder in a Cup",
+          "inputs": {
+            "herb_starpetal_bloom": 3,
+            "herb_sunfire_lily": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 343,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_potion_thunder_in_a_cup"
+          },
+          "skill_range": [
+            343,
+            348,
+            353,
+            358
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_potion_mountains_opinion": {
+          "name": "The Mountain's Opinion",
+          "inputs": {
+            "herb_frostveil_bloom": 3,
+            "herb_starpetal_bloom": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 344,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_potion_mountains_opinion"
+          },
+          "skill_range": [
+            344,
+            349,
+            354,
+            359
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_cure_fresh_air": {
+          "name": "Bottled Fresh Air",
+          "inputs": {
+            "herb_starpetal_bloom": 1,
+            "herb_frostveil_bloom": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 327,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_cure_fresh_air",
+            "count": 2
+          },
+          "skill_range": [
+            327,
+            332,
+            337,
+            342
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
         }
       }
     },
@@ -25647,6 +25873,538 @@
             337,
             342,
             347
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_titanweave_trousers": {
+          "name": "Titanweave Trousers",
+          "inputs": {
+            "bolt_titanweave": 11,
+            "herb_sunfire_lily": 3
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "int_caster",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "caster",
+            "flavor": "Four inches of thread went into these. It was thick thread.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Titanweave Trousers",
+              "slot": "legs",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 71
+              },
+              "secondary_stats": {
+                "spell_power": 159
+              },
+              "armor_value": 376,
+              "required_level": 60,
+              "sell_price": 36973,
+              "flavor_text": "Four inches of thread went into these. It was thick thread.",
+              "identity": "caster",
+              "icon_id": "gear_craft_titanweave_trousers"
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_titanweave_gloves": {
+          "name": "Titanweave Gloves",
+          "inputs": {
+            "bolt_titanweave": 6
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "int_caster",
+            "item_level": 80,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "caster_crit",
+            "flavor": "They were the ends of the fingers of somebody else's gloves.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Titanweave Gloves",
+              "slot": "hands",
+              "item_level": 80,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 21
+              },
+              "secondary_stats": {
+                "spell_power": 80,
+                "crit_chance_spell": 32
+              },
+              "armor_value": 218,
+              "required_level": 60,
+              "sell_price": 22244,
+              "flavor_text": "They were the ends of the fingers of somebody else's gloves.",
+              "identity": "caster_crit",
+              "icon_id": "gear_craft_titanweave_gloves"
+            }
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_titanweave_boots": {
+          "name": "Titanweave Boots",
+          "inputs": {
+            "bolt_titanweave": 8,
+            "herb_sunfire_lily": 2
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "stat_template": "int_caster",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "haste_caster",
+            "flavor": "They're very keen to get where they're going.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Titanweave Boots",
+              "slot": "feet",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 39
+              },
+              "secondary_stats": {
+                "spell_power": 118,
+                "haste": 33
+              },
+              "armor_value": 260,
+              "required_level": 60,
+              "sell_price": 24032,
+              "flavor_text": "They're very keen to get where they're going.",
+              "identity": "haste_caster",
+              "icon_id": "gear_craft_titanweave_boots"
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_stormweave_cuffs": {
+          "name": "Stormweave Cuffs",
+          "inputs": {
+            "bolt_stormweave": 6
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "armor",
+            "slot": "wrist",
+            "stat_template": "int_caster",
+            "item_level": 80,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "precise_caster",
+            "flavor": "Mind the static. Mind other people's static.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Stormweave Cuffs",
+              "slot": "wrist",
+              "item_level": 80,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 21
+              },
+              "secondary_stats": {
+                "spell_power": 79,
+                "spell_hit_rating": 31
+              },
+              "armor_value": 218,
+              "required_level": 60,
+              "sell_price": 17111,
+              "flavor_text": "Mind the static. Mind other people's static.",
+              "identity": "precise_caster",
+              "icon_id": "gear_craft_stormweave_cuffs"
+            }
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_ghostgauze_robe": {
+          "name": "Ghostgauze Robe",
+          "inputs": {
+            "bolt_ghostgauze": 11,
+            "herb_frostveil_bloom": 3
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "spi_healer",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "high_healer",
+            "flavor": "You can see the candle through it, if you hold it up. You can see a good deal through it, so there's a lining.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Ghostgauze Robe",
+              "slot": "chest",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 41,
+                "spirit": 33
+              },
+              "secondary_stats": {
+                "healing_power": 179
+              },
+              "armor_value": 376,
+              "required_level": 60,
+              "sell_price": 36973,
+              "flavor_text": "You can see the candle through it, if you hold it up. You can see a good deal through it, so there's a lining.",
+              "identity": "high_healer",
+              "icon_id": "gear_craft_ghostgauze_robe"
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_ghostgauze_veil": {
+          "name": "Ghostgauze Veil",
+          "inputs": {
+            "bolt_ghostgauze": 9,
+            "herb_frostveil_bloom": 3
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "spi_healer",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "Everybody looks a bit better, and that's half of it done.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Ghostgauze Veil",
+              "slot": "head",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 35,
+                "intellect": 27
+              },
+              "secondary_stats": {
+                "healing_power": 151
+              },
+              "armor_value": 318,
+              "required_level": 60,
+              "sell_price": 29578,
+              "flavor_text": "Everybody looks a bit better, and that's half of it done.",
+              "identity": "healer",
+              "icon_id": "gear_craft_ghostgauze_veil"
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_ghostgauze_mantle": {
+          "name": "Ghostgauze Mantle",
+          "inputs": {
+            "bolt_ghostgauze": 6
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "spi_healer",
+            "item_level": 80,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "mender",
+            "flavor": "It feels like somebody's just put a hand there.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Ghostgauze Mantle",
+              "slot": "shoulder",
+              "item_level": 80,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 29
+              },
+              "secondary_stats": {
+                "healing_power": 114,
+                "crit_chance_spell": 29
+              },
+              "armor_value": 267,
+              "required_level": 60,
+              "sell_price": 27378,
+              "flavor_text": "It feels like somebody's just put a hand there.",
+              "identity": "mender",
+              "icon_id": "gear_craft_ghostgauze_mantle"
+            }
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_ghostgauze_cord": {
+          "name": "Ghostgauze Cord",
+          "inputs": {
+            "bolt_ghostgauze": 5
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "spi_healer",
+            "item_level": 80,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "spirit_healer",
+            "flavor": "Tie it twice. It's shy.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Ghostgauze Cord",
+              "slot": "waist",
+              "item_level": 80,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 32,
+                "intellect": 32
+              },
+              "secondary_stats": {
+                "healing_power": 85
+              },
+              "armor_value": 218,
+              "required_level": 60,
+              "sell_price": 18822,
+              "flavor_text": "Tie it twice. It's shy.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_craft_ghostgauze_cord"
+            }
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_stormweave_robe": {
+          "name": "Stormweave Robe",
+          "inputs": {
+            "bolt_stormweave": 11,
+            "herb_starpetal_bloom": 3
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "spirit_caster",
+            "flavor": "The hem's always wet, and it's always just about to clear up.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Stormweave Robe",
+              "slot": "chest",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "spirit": 80
+              },
+              "secondary_stats": {
+                "spell_power": 149
+              },
+              "armor_value": 376,
+              "required_level": 60,
+              "sell_price": 36973,
+              "flavor_text": "The hem's always wet, and it's always just about to clear up.",
+              "identity": "spirit_caster",
+              "icon_id": "gear_craft_stormweave_robe"
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_giants_button": {
+          "name": "A Giant's Button",
+          "inputs": {
+            "bolt_titanweave": 9,
+            "herb_sunfire_lily": 2
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_physical",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "tank_any",
+            "flavor": "It's off a coat. You've been using it as a shield, and that's fine, nobody's asked for it back.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": null,
+            "item": {
+              "name": "A Giant's Button",
+              "slot": "trinket",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "stamina": 62
+              },
+              "secondary_stats": {
+                "defense_rating": 42,
+                "dodge_rating": 28
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 25881,
+              "flavor_text": "It's off a coat. You've been using it as a shield, and that's fine, nobody's asked for it back.",
+              "identity": "tank_any",
+              "icon_id": "gear_craft_a_giants_button",
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 15,
+                "icd": 5,
+                "describe": "When you're struck you have a 15% chance to do the coat up: 8% less damage taken for 4 turns. Can't happen again for 5 turns.",
+                "apply_effect": {
+                  "effect_id": "thc_done_up",
+                  "name": "Done Up to the Neck",
+                  "effect_type": "buff",
+                  "duration": 4,
+                  "potency": 0,
+                  "stat_mods": {
+                    "damage_taken_pct": -0.08
+                  },
+                  "on_target": false,
+                  "max_stacks": 1
+                }
+              }
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
           ],
           "source": "trainer",
           "sea": true,
@@ -45842,6 +46600,309 @@
           "sea": true,
           "found_on": "Mahagan the War Elephant",
           "needs_zone": "Skarhavn"
+        },
+        "thc_sylvanheart_warspear": {
+          "name": "Sylvanheart War-Spear",
+          "inputs": {
+            "plank_sylvanheart": 12,
+            "bar_stormveined": 4
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "agi_physical",
+            "item_level": 80,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "trailblazer",
+            "flavor": "It was a sapling this spring. They grow up so fast.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "polearm",
+            "item": {
+              "name": "Sylvanheart War-Spear",
+              "slot": "main_hand",
+              "item_level": 80,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "polearm",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 85,
+                "stamina": 42
+              },
+              "secondary_stats": {
+                "attack_power": 202,
+                "crit_chance_physical": 56
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 42778,
+              "flavor_text": "It was a sapling this spring. They grow up so fast.",
+              "identity": "trailblazer",
+              "icon_id": "gear_craft_sylvanheart_war_spear",
+              "weapon_damage_min": 425,
+              "weapon_damage_max": 575,
+              "attack_speed": 3.3,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_sylvanheart_cudgel": {
+          "name": "Sylvanheart Greatcudgel",
+          "inputs": {
+            "plank_sylvanheart": 16,
+            "bar_stormveined": 6
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "agi_physical",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "bear_weapon",
+            "flavor": "There's a knot in it. It's in the right place.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Sylvanheart Greatcudgel",
+              "slot": "main_hand",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 199,
+                "stamina": 116
+              },
+              "secondary_stats": {
+                "dodge_rating": 69
+              },
+              "armor_value": 263,
+              "required_level": 60,
+              "sell_price": 46216,
+              "flavor_text": "There's a knot in it. It's in the right place.",
+              "identity": "bear_weapon",
+              "icon_id": "gear_craft_sylvanheart_greatcudgel",
+              "weapon_damage_min": 205,
+              "weapon_damage_max": 277,
+              "attack_speed": 3.6,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_sylvanheart_codex": {
+          "name": "Sylvanheart Codex",
+          "inputs": {
+            "plank_sylvanheart": 13,
+            "bar_stormveined": 5
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "weapon",
+            "slot": "off_hand",
+            "stat_template": "int_caster",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "precise_caster",
+            "flavor": "It turns over a new leaf by itself. It's an actual leaf.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "tome",
+            "item": {
+              "name": "Sylvanheart Codex",
+              "slot": "off_hand",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "tome",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 28
+              },
+              "secondary_stats": {
+                "spell_power": 104,
+                "spell_hit_rating": 41
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 22184,
+              "flavor_text": "It turns over a new leaf by itself. It's an actual leaf.",
+              "identity": "precise_caster",
+              "icon_id": "gear_craft_sylvanheart_codex",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_sylvanheart_hymnal": {
+          "name": "Sylvanheart Hymnal",
+          "inputs": {
+            "plank_sylvanheart": 10,
+            "bar_stormveined": 3
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "weapon",
+            "slot": "off_hand",
+            "stat_template": "spi_healer",
+            "item_level": 80,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "healer",
+            "flavor": "The birds know all of these.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "tome",
+            "item": {
+              "name": "Sylvanheart Hymnal",
+              "slot": "off_hand",
+              "item_level": 80,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "tome",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 27,
+                "intellect": 21
+              },
+              "secondary_stats": {
+                "healing_power": 115
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 20533,
+              "flavor_text": "The birds know all of these.",
+              "identity": "healer",
+              "icon_id": "gear_craft_sylvanheart_hymnal",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_sylvanheart_bough_wand": {
+          "name": "Sylvanheart Bough",
+          "inputs": {
+            "plank_sylvanheart": 13,
+            "bar_stormveined": 5
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "spi_healer",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "healer",
+            "flavor": "It's still flowering. Shake it gently.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "wand",
+            "item": {
+              "name": "Sylvanheart Bough",
+              "slot": "ranged",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "wand",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 25,
+                "intellect": 20
+              },
+              "secondary_stats": {
+                "healing_power": 110
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 29578,
+              "flavor_text": "It's still flowering. Shake it gently.",
+              "identity": "healer",
+              "icon_id": "gear_craft_sylvanheart_bough",
+              "weapon_damage_min": 317,
+              "weapon_damage_max": 429,
+              "attack_speed": 1.9,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_charm_sylvanheart": {
+          "name": "Sylvanheart Charm",
+          "inputs": {
+            "plank_sylvanheart": 3,
+            "herb_starpetal_bloom": 1
+          },
+          "skill_required": 334,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_charm_sylvanheart",
+            "count": 2
+          },
+          "skill_range": [
+            334,
+            339,
+            344,
+            349
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
         }
       }
     },
@@ -57331,6 +58392,260 @@
           "sea": true,
           "found_on": "Skagrath the Kraken",
           "needs_zone": "Skarhavn"
+        },
+        "thc_cloud_piercer": {
+          "name": "Cloud-Piercer",
+          "inputs": {
+            "bar_starforged_iron": 10,
+            "part_pressure_valve": 2,
+            "gem_starfall_diamond": 1
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "sylvanite",
+            "identity": "sharpshooter",
+            "flavor": "There's a hole in that cloud. There was a goose behind it.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "gun",
+            "item": {
+              "name": "Cloud-Piercer",
+              "slot": "ranged",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 26
+              },
+              "secondary_stats": {
+                "attack_power": 82,
+                "crit_chance_physical": 21,
+                "hit_rating": 15
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 29578,
+              "flavor_text": "There's a hole in that cloud. There was a goose behind it.",
+              "identity": "sharpshooter",
+              "icon_id": "gear_craft_cloud_piercer",
+              "weapon_damage_min": 317,
+              "weapon_damage_max": 429,
+              "attack_speed": 2.7,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_box_of_weather": {
+          "name": "Box of Weather",
+          "inputs": {
+            "bar_starforged_iron": 10,
+            "part_pressure_valve": 2,
+            "gem_starfall_diamond": 1
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "int_caster",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "sylvanite",
+            "identity": "haste_caster",
+            "flavor": "Shake it. If it rattles, that's hail.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": null,
+            "item": {
+              "name": "Box of Weather",
+              "slot": "trinket",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 35
+              },
+              "secondary_stats": {
+                "spell_power": 105,
+                "haste": 30
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 25881,
+              "flavor_text": "Shake it. If it rattles, that's hail.",
+              "identity": "haste_caster",
+              "icon_id": "gear_craft_box_of_weather",
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 10,
+                "icd": 4,
+                "splash_damage": {
+                  "pct": 0.6,
+                  "school": "frost",
+                  "max_targets": 2
+                },
+                "describe": "10% chance on each damaging spell for the lid to come off, and up to 2 other enemies take 60% as much frost damage. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_bomb_thunder_keg": {
+          "name": "Thunder-Keg",
+          "inputs": {
+            "bar_stormveined": 3,
+            "part_unstable_trigger": 2
+          },
+          "skill_required": 342,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_bomb_thunder_keg",
+            "count": 2
+          },
+          "skill_range": [
+            342,
+            347,
+            352,
+            357
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_bomb_starfall": {
+          "name": "Starfall Grenade",
+          "inputs": {
+            "bar_starforged_iron": 2,
+            "part_unstable_trigger": 1
+          },
+          "skill_required": 335,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_bomb_starfall",
+            "count": 2
+          },
+          "skill_range": [
+            335,
+            340,
+            345,
+            350
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_arrow_starforged": {
+          "name": "Starforged Arrow",
+          "inputs": {
+            "bar_starforged_iron": 1,
+            "plank_sylvanheart": 2
+          },
+          "skill_required": 330,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_arrow_starforged",
+            "count": 200
+          },
+          "skill_range": [
+            330,
+            335,
+            340,
+            345
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_shot_sunforged": {
+          "name": "Sunforged Shot",
+          "inputs": {
+            "bar_sunforged_gold": 2
+          },
+          "skill_required": 330,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_shot_sunforged",
+            "count": 200
+          },
+          "skill_range": [
+            330,
+            335,
+            340,
+            345
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_arrow_splitting": {
+          "name": "Hail-Head Arrow",
+          "inputs": {
+            "bar_stormveined": 1,
+            "gem_stormglass": 1,
+            "plank_sylvanheart": 2
+          },
+          "skill_required": 339,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_arrow_splitting",
+            "count": 200
+          },
+          "skill_range": [
+            339,
+            344,
+            349,
+            354
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_make_device_storm_cables": {
+          "name": "Storm-Fed Jumper Cables",
+          "inputs": {
+            "bar_stormveined": 4,
+            "gem_stormglass": 1,
+            "part_gear_assembly": 1
+          },
+          "skill_required": 344,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_device_storm_cables"
+          },
+          "skill_range": [
+            344,
+            349,
+            354,
+            359
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
         }
       }
     },
@@ -62314,6 +63629,233 @@
             354,
             359,
             364
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_thunder_chops": {
+          "name": "Thunder Chops",
+          "inputs": {
+            "meat_select": 3,
+            "herb_starpetal_bloom": 1,
+            "salt": 1
+          },
+          "skill_required": 332,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_meal_thunder_chops",
+            "count": 2
+          },
+          "skill_range": [
+            332,
+            337,
+            342,
+            347
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_sharp_supper": {
+          "name": "A Sharp Supper",
+          "inputs": {
+            "meat_aged": 3,
+            "cook_spice": 2
+          },
+          "skill_required": 335,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_meal_sharp_supper",
+            "count": 2
+          },
+          "skill_range": [
+            335,
+            340,
+            345,
+            350
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_scholars_omelet": {
+          "name": "Scholar's Omelet",
+          "inputs": {
+            "egg_giant": 2,
+            "herb_frostveil_bloom": 1,
+            "salt": 1
+          },
+          "skill_required": 337,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_meal_scholars_omelet",
+            "count": 2
+          },
+          "skill_range": [
+            337,
+            342,
+            347,
+            352
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_shepherds_pot": {
+          "name": "The Shepherd's Pot",
+          "inputs": {
+            "meat_marbled": 2,
+            "herb_sunfire_lily": 1,
+            "cook_water": 1
+          },
+          "skill_required": 341,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_meal_shepherds_pot",
+            "count": 2
+          },
+          "skill_range": [
+            341,
+            346,
+            351,
+            356
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_wall_of_bread": {
+          "name": "Wall of Bread",
+          "inputs": {
+            "egg_giant": 1,
+            "cook_spice": 1,
+            "salt": 2
+          },
+          "skill_required": 343,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_meal_wall_of_bread",
+            "count": 2
+          },
+          "skill_range": [
+            343,
+            348,
+            353,
+            358
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_giants_biscuit": {
+          "name": "Half a Giant's Biscuit",
+          "inputs": {
+            "egg_giant": 1,
+            "herb_starpetal_bloom": 1,
+            "salt": 1
+          },
+          "skill_required": 330,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_meal_giants_biscuit",
+            "count": 2
+          },
+          "skill_range": [
+            330,
+            335,
+            340,
+            345
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_cloud_tea": {
+          "name": "Cloud Tea",
+          "inputs": {
+            "herb_frostveil_bloom": 1,
+            "cook_water": 2
+          },
+          "skill_required": 329,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_drink_cloud_tea",
+            "count": 2
+          },
+          "skill_range": [
+            329,
+            334,
+            339,
+            344
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_bucket_of_coffee": {
+          "name": "Coffee, by the Bucket",
+          "inputs": {
+            "herb_starpetal_bloom": 1,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 334,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_drink_bucket_of_coffee",
+            "count": 2
+          },
+          "skill_range": [
+            334,
+            339,
+            344,
+            349
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_long_table_mead": {
+          "name": "Long Table Mead",
+          "inputs": {
+            "herb_sunfire_lily": 1,
+            "cook_water": 2
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_drink_long_table_mead",
+            "count": 2
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_northlight_cordial": {
+          "name": "Northlight Cordial",
+          "inputs": {
+            "herb_frostveil_bloom": 1,
+            "herb_sunfire_lily": 1,
+            "cook_water": 2
+          },
+          "skill_required": 340,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_drink_northlight_cordial",
+            "count": 2
+          },
+          "skill_range": [
+            340,
+            345,
+            350,
+            355
           ],
           "source": "trainer",
           "sea": true,

@@ -448,7 +448,7 @@ def _runes():
         md["materials"][rid] = {"name": name, "material_type": "rune", "profession": "runecrafting", "tier": "endgame", "description": f"{text} Imprint it on a soul (level 60) from the Soul screen.", "stack_limit": 5, "sell_price": 2600,
                                 "icon_id": rid, "needs_zone": "Skarhavn"}
         rc["recipes"]["rc_" + rid] = {"name": name, "inputs": dict(RUNE_INPUTS), "skill_required": skill, "output": {"kind": "material", "material_id": rid}, "count": 1, "skill_range": [skill, skill + 5, skill + 10, skill + 15],
-                                      "source": "trainer", "needs_zone": "Skarhavn"}
+                                      "source": "drop" if "rc_" + rid in MORE.FOUND else "trainer", "needs_zone": "Skarhavn"}
         out = ROOT / f"assets/gathering_nodes/runes/{rid}.png"
         if not out.exists():
             tint(Image.open(ROOT / f"assets/gathering_nodes/runes/rune_{fam}.png").convert("RGBA"), (120, 190, 255), 1.0).save(out)
@@ -479,6 +479,8 @@ def main():
     _save("data/gathering/node_pools.json", nd)
     gd = SR.load("data/gathering/gem_drops.json")
     gd["drops"].update({"ore_stormveined": [[GLASS, 0.10]], "ore_sunforged_gold": [[SUNSTONE, 0.10]], "ore_starforged_iron": [[STARFALL, 0.05]]})
+    for stone, ore, often, _sk, _st in MORE.STONES:                    # Kyle's other stones, which nobody had ever been able to mine
+        gd["drops"][ore].append([stone, often])
     _save("data/gathering/gem_drops.json", gd)
     pr = SR.load("data/professions/professions.json")
     pr["tiers"] = [t for t in pr["tiers"] if t["name"] != "Grandmaster"] + [{"name": "Grandmaster", "cap": 350, "required_level": 60, "cost": 3000000, "needs_zone": "Skarhavn"}]
@@ -539,6 +541,13 @@ def main():
                     if rid in EXTRA:                          # one of the raids': a picture that nothing else has got
                         it = r["output"]["item"]
                         picks["icons"][it["name"]] = own_icon(it, rid, HUES[EXTRA[rid]], 0.62, prefix="gear_epic_the_" if rid == "thc_storm_crown_staff" else "gear_epic_", start=FROM.get(rid))   # "gear_epic_staff..." would be anybody's
+                    if rid in MORE.FOUND:
+                        r["source"] = "drop"
+                    if rid == "thc_make_waking_stone":
+                        r["tool"] = "jewelers_kit"
+                    if rid in {g[0] for g in MORE.GEAR}:
+                        it = r["output"]["item"]
+                        picks["icons"][it["name"]] = own_icon(it, rid, MORE.color(rid), 0.8, prefix="gear_craft_", start=MORE.STARTS.get(rid))
                     if rid in PICTURE:
                         r["output"]["item"]["icon_id"] = picks["icons"][r["output"]["item"]["name"]] = PICTURE[rid]
                     if rid in TINTED:

@@ -8878,6 +8878,667 @@
       "source": "trainer",
       "sea": true,
       "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_bracer_lantern_cuffs": {
+      "name": "Enchant Bracer: Lantern Cuffs",
+      "inputs": {
+        "eclipse_essence": 8,
+        "herb_sunfire_lily": 5
+      },
+      "skill_required": 329,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_bracer_lantern_cuffs"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        329,
+        334,
+        339,
+        344
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_bracer_steady_hands": {
+      "name": "Enchant Bracer: Steady Hands",
+      "inputs": {
+        "eclipse_essence": 9,
+        "herb_frostveil_bloom": 5
+      },
+      "skill_required": 331,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_bracer_steady_hands"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        331,
+        336,
+        341,
+        346
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_bracer_braced_arms": {
+      "name": "Enchant Bracer: Braced Arms",
+      "inputs": {
+        "eclipse_essence": 9,
+        "herb_starpetal_bloom": 5
+      },
+      "skill_required": 334,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_bracer_braced_arms"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        334,
+        339,
+        344,
+        349
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_chest_held_thunder": {
+      "name": "Enchant Chest: Held Thunder",
+      "inputs": {
+        "eclipse_essence": 10,
+        "herb_starpetal_bloom": 5
+      },
+      "skill_required": 336,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_held_thunder"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        336,
+        341,
+        346,
+        351
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_chest_lungful_of_sky": {
+      "name": "Enchant Chest: Lungful of Sky",
+      "inputs": {
+        "eclipse_essence": 10,
+        "herb_frostveil_bloom": 5
+      },
+      "skill_required": 339,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_lungful_of_sky"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        339,
+        344,
+        349,
+        354
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_chest_four_hearts": {
+      "name": "Enchant Chest: Four Hearts",
+      "inputs": {
+        "eclipse_essence": 11,
+        "gem_stormglass": 2,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 344,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_four_hearts"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        344,
+        349,
+        354,
+        359
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_ring_quarrel": {
+      "name": "Enchant Ring: Quarrel",
+      "inputs": {
+        "eclipse_essence": 10,
+        "gem_starfall_diamond": 2,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 340,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_quarrel"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        340,
+        345,
+        350,
+        355
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_ring_small_kindness": {
+      "name": "Enchant Ring: Small Kindness",
+      "inputs": {
+        "eclipse_essence": 11,
+        "gem_sunstone": 2,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 341,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_small_kindness"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        341,
+        346,
+        351,
+        356
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_ring_ballast": {
+      "name": "Enchant Ring: Ballast",
+      "inputs": {
+        "eclipse_essence": 11,
+        "gem_stormglass": 2,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 342,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_ballast"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        342,
+        347,
+        352,
+        357
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_gloves_static": {
+      "name": "Enchant Gloves: Static",
+      "inputs": {
+        "eclipse_essence": 8,
+        "herb_starpetal_bloom": 5
+      },
+      "skill_required": 330,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_static"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        330,
+        335,
+        340,
+        345
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_gloves_warm_palms": {
+      "name": "Enchant Gloves: Warm Palms",
+      "inputs": {
+        "eclipse_essence": 9,
+        "herb_sunfire_lily": 5
+      },
+      "skill_required": 333,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_warm_palms"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        333,
+        338,
+        343,
+        348
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_gloves_firm_grip": {
+      "name": "Enchant Gloves: Firm Grip",
+      "inputs": {
+        "eclipse_essence": 10,
+        "herb_frostveil_bloom": 5
+      },
+      "skill_required": 337,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_firm_grip"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        337,
+        342,
+        347,
+        352
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_boots_long_stride": {
+      "name": "Enchant Boots: Long Stride",
+      "inputs": {
+        "eclipse_essence": 9,
+        "herb_starpetal_bloom": 5
+      },
+      "skill_required": 331,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_boots_long_stride"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        331,
+        336,
+        341,
+        346
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_boots_light_landing": {
+      "name": "Enchant Boots: Light Landing",
+      "inputs": {
+        "eclipse_essence": 9,
+        "herb_frostveil_bloom": 5
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_boots_light_landing"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_boots_quiet_floor": {
+      "name": "Enchant Boots: Quiet Floor",
+      "inputs": {
+        "eclipse_essence": 10,
+        "herb_sunfire_lily": 5
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_boots_quiet_floor"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_cloak_tailwind": {
+      "name": "Enchant Cloak: Tailwind",
+      "inputs": {
+        "eclipse_essence": 9,
+        "herb_starpetal_bloom": 5
+      },
+      "skill_required": 332,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_cloak_tailwind"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        332,
+        337,
+        342,
+        347
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_cloak_thunderhead": {
+      "name": "Enchant Cloak: Thunderhead",
+      "inputs": {
+        "eclipse_essence": 10,
+        "herb_frostveil_bloom": 5
+      },
+      "skill_required": 336,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_cloak_thunderhead"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        336,
+        341,
+        346,
+        351
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_cloak_storm_shutters": {
+      "name": "Enchant Cloak: Storm Shutters",
+      "inputs": {
+        "eclipse_essence": 10,
+        "herb_starpetal_bloom": 5
+      },
+      "skill_required": 340,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_cloak_storm_shutters"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        340,
+        345,
+        350,
+        355
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_shield_window_shutter": {
+      "name": "Enchant Shield: Window Shutter",
+      "inputs": {
+        "eclipse_essence": 9,
+        "herb_sunfire_lily": 5
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_window_shutter"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_shield_weather_glass": {
+      "name": "Enchant Shield: Weather Glass",
+      "inputs": {
+        "eclipse_essence": 10,
+        "herb_frostveil_bloom": 5
+      },
+      "skill_required": 339,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_weather_glass"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        339,
+        344,
+        349,
+        354
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_2h_lightning_rod": {
+      "name": "Enchant 2H Weapon: Lightning Rod",
+      "inputs": {
+        "eclipse_essence": 11,
+        "gem_stormglass": 2,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 341,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_2h_lightning_rod"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        341,
+        346,
+        351,
+        356
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_2h_lighthouse": {
+      "name": "Enchant 2H Weapon: Lighthouse",
+      "inputs": {
+        "eclipse_essence": 11,
+        "gem_sunstone": 2,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 343,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_2h_lighthouse"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        343,
+        348,
+        353,
+        358
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_2h_falling_timber": {
+      "name": "Enchant 2H Weapon: Falling Timber",
+      "inputs": {
+        "eclipse_essence": 11,
+        "herb_starpetal_bloom": 5
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_2h_falling_timber"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_off_hand_night_watch": {
+      "name": "Enchant Off-Hand: Night Watch",
+      "inputs": {
+        "eclipse_essence": 11,
+        "gem_sunstone": 2,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 343,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_night_watch"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        343,
+        348,
+        353,
+        358
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_weapon_hold_the_door": {
+      "name": "Enchant Weapon: Hold the Door",
+      "inputs": {
+        "eclipse_essence": 14,
+        "gem_stormglass": 2,
+        "gem_sunstone": 1,
+        "herb_starpetal_bloom": 6
+      },
+      "skill_required": 347,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_hold_the_door"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        347,
+        352,
+        357,
+        362
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_weapon_clear_sky": {
+      "name": "Enchant Weapon: Out of a Clear Sky",
+      "inputs": {
+        "eclipse_essence": 14,
+        "gem_stormglass": 2,
+        "gem_sunstone": 1,
+        "herb_starpetal_bloom": 6
+      },
+      "skill_required": 348,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_clear_sky"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        348,
+        353,
+        358,
+        363
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_weapon_deep_well": {
+      "name": "Enchant Weapon: A Bucket From the Deep Well",
+      "inputs": {
+        "eclipse_essence": 14,
+        "gem_stormglass": 2,
+        "gem_sunstone": 1,
+        "herb_starpetal_bloom": 6
+      },
+      "skill_required": 349,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_deep_well"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        349,
+        354,
+        359,
+        364
+      ],
+      "source": "drop",
+      "sea": true,
+      "needs_zone": "Skarhavn"
     }
   }
 }

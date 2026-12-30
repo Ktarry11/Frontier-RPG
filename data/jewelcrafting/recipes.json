@@ -13429,6 +13429,1312 @@
       ],
       "source": "trainer",
       "needs_zone": "Skarhavn"
+    },
+    "thc_stormglass_loop": {
+      "name": "Stormglass Loop",
+      "inputs": {
+        "bar_stormveined": 4,
+        "gem_stormglass": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "marksman",
+        "flavor": "It hums before rain, and before trouble.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Stormglass Loop",
+          "slot": "ring",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 37
+          },
+          "secondary_stats": {
+            "attack_power": 100,
+            "haste": 31
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 22184,
+          "flavor_text": "It hums before rain, and before trouble.",
+          "identity": "marksman",
+          "icon_id": "gear_craft_stormglass_loop"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_sunstone_signet": {
+      "name": "Sunstone Signet",
+      "inputs": {
+        "bar_sunforged_gold": 4,
+        "gem_sunstone": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "mender",
+        "flavor": "Press it into the wax, and the wax stays warm.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Sunstone Signet",
+          "slot": "ring",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 25
+          },
+          "secondary_stats": {
+            "healing_power": 99,
+            "crit_chance_spell": 25
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 22184,
+          "flavor_text": "Press it into the wax, and the wax stays warm.",
+          "identity": "mender",
+          "icon_id": "gear_craft_sunstone_signet"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_moonstone_ring": {
+      "name": "Moonstone Ring",
+      "inputs": {
+        "bar_sunforged_gold": 3,
+        "gem_sunstone": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "spirit_healer",
+        "flavor": "It's brighter some weeks than others. So are you.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Moonstone Ring",
+          "slot": "ring",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 28,
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "healing_power": 76
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 20533,
+          "flavor_text": "It's brighter some weeks than others. So are you.",
+          "identity": "spirit_healer",
+          "icon_id": "gear_craft_moonstone_ring"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_ruby_warband": {
+      "name": "Wyrmheart Band",
+      "inputs": {
+        "bar_starforged_iron": 4,
+        "gem_starfall_diamond": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "It's warm enough to keep your hand from going stiff. That's all most people ever ask of one.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Wyrmheart Band",
+          "slot": "ring",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 29
+          },
+          "secondary_stats": {
+            "attack_power": 78,
+            "crit_chance_physical": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 22184,
+          "flavor_text": "It's warm enough to keep your hand from going stiff. That's all most people ever ask of one.",
+          "identity": "strength_crit",
+          "icon_id": "gear_craft_wyrmheart_band"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_starforged_gorget": {
+      "name": "Starforged Gorget",
+      "inputs": {
+        "bar_starforged_iron": 3,
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "tank_any",
+        "flavor": "Chin up. You haven't got a choice.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Starforged Gorget",
+          "slot": "neck",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 52
+          },
+          "secondary_stats": {
+            "defense_rating": 35,
+            "dodge_rating": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 20533,
+          "flavor_text": "Chin up. You haven't got a choice.",
+          "identity": "tank_any",
+          "icon_id": "gear_craft_starforged_gorget"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_opal_pendant": {
+      "name": "Cataclysm Pendant",
+      "inputs": {
+        "bar_sunforged_gold": 4,
+        "gem_sunstone": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "caster_crit",
+        "flavor": "There's something going on in there, and it's best to leave them to it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Cataclysm Pendant",
+          "slot": "neck",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "spell_power": 84,
+            "crit_chance_spell": 33
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 22184,
+          "flavor_text": "There's something going on in there, and it's best to leave them to it.",
+          "identity": "caster_crit",
+          "icon_id": "gear_craft_cataclysm_pendant"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_jade_torc": {
+      "name": "Dreamer's Torc",
+      "inputs": {
+        "bar_sunforged_gold": 3,
+        "gem_sunstone": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "spirit_healer",
+        "flavor": "You'll sleep well. You'll sleep very well. Take it off if you're on watch.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Dreamer's Torc",
+          "slot": "neck",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 28,
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "healing_power": 76
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 20533,
+          "flavor_text": "You'll sleep well. You'll sleep very well. Take it off if you're on watch.",
+          "identity": "spirit_healer",
+          "icon_id": "gear_craft_dreamers_torc"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_ruby_choker": {
+      "name": "Wyrmheart Choker",
+      "inputs": {
+        "bar_starforged_iron": 4,
+        "gem_starfall_diamond": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_haste",
+        "flavor": "It's got a pulse, and it isn't yours.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Wyrmheart Choker",
+          "slot": "neck",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 37
+          },
+          "secondary_stats": {
+            "attack_power": 100,
+            "haste": 31
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 22184,
+          "flavor_text": "It's got a pulse, and it isn't yours.",
+          "identity": "strength_haste",
+          "icon_id": "gear_craft_wyrmheart_choker"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_hourglass_on_its_side": {
+      "name": "Hourglass on Its Side",
+      "inputs": {
+        "bar_sunforged_gold": 4,
+        "gem_sunstone": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "healer",
+        "flavor": "It isn't that you've got more time. It's only that nobody's counting.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Hourglass on Its Side",
+          "slot": "trinket",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 25,
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "healing_power": 110
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25881,
+          "flavor_text": "It isn't that you've got more time. It's only that nobody's counting.",
+          "identity": "healer",
+          "icon_id": "gear_craft_hourglass_on_its_side",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 15,
+            "icd": 3,
+            "smart_heal_pct": 30,
+            "describe": "15% chance on each heal for there to have been time for another: your most wounded ally is healed for 30% as much. Can't happen again for 3 turns."
+          }
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_make_waking_stone": {
+      "name": "Stormglass Waking Stone",
+      "inputs": {
+        "gem_stormglass": 1,
+        "bar_stormveined": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "thc_waking_stone"
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "jc_cut_solid_astral_moonstone": {
+      "name": "Solid Astral Moonstone",
+      "inputs": {
+        "gem_astral_moonstone": 1
+      },
+      "skill_required": 330,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_solid_astral_moonstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        330,
+        335,
+        340,
+        345
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_sparkling_astral_moonstone": {
+      "name": "Sparkling Astral Moonstone",
+      "inputs": {
+        "gem_astral_moonstone": 1
+      },
+      "skill_required": 333,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_sparkling_astral_moonstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        333,
+        338,
+        343,
+        348
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_lustrous_astral_moonstone": {
+      "name": "Lustrous Astral Moonstone",
+      "inputs": {
+        "gem_astral_moonstone": 1
+      },
+      "skill_required": 336,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_lustrous_astral_moonstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        336,
+        341,
+        346,
+        351
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_stormy_astral_moonstone": {
+      "name": "Stormy Astral Moonstone",
+      "inputs": {
+        "gem_astral_moonstone": 1
+      },
+      "skill_required": 339,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_stormy_astral_moonstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        339,
+        344,
+        349,
+        354
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_sovereign_ebon_spinel": {
+      "name": "Sovereign Ebon Spinel",
+      "inputs": {
+        "gem_ebon_spinel": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_sovereign_ebon_spinel"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_shifting_ebon_spinel": {
+      "name": "Shifting Ebon Spinel",
+      "inputs": {
+        "gem_ebon_spinel": 1
+      },
+      "skill_required": 330,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_shifting_ebon_spinel"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        330,
+        335,
+        340,
+        345
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_glowing_ebon_spinel": {
+      "name": "Glowing Ebon Spinel",
+      "inputs": {
+        "gem_ebon_spinel": 1
+      },
+      "skill_required": 332,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_glowing_ebon_spinel"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        332,
+        337,
+        342,
+        347
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_royal_ebon_spinel": {
+      "name": "Royal Ebon Spinel",
+      "inputs": {
+        "gem_ebon_spinel": 1
+      },
+      "skill_required": 334,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_royal_ebon_spinel"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        334,
+        339,
+        344,
+        349
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_balanced_ebon_spinel": {
+      "name": "Balanced Ebon Spinel",
+      "inputs": {
+        "gem_ebon_spinel": 1
+      },
+      "skill_required": 336,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_balanced_ebon_spinel"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        336,
+        341,
+        346,
+        351
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_regal_ebon_spinel": {
+      "name": "Regal Ebon Spinel",
+      "inputs": {
+        "gem_ebon_spinel": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_regal_ebon_spinel"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_purified_ebon_spinel": {
+      "name": "Purified Ebon Spinel",
+      "inputs": {
+        "gem_ebon_spinel": 1
+      },
+      "skill_required": 340,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_purified_ebon_spinel"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        340,
+        345,
+        350,
+        355
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_fluorescent_ebon_spinel": {
+      "name": "Fluorescent Ebon Spinel",
+      "inputs": {
+        "gem_ebon_spinel": 1
+      },
+      "skill_required": 342,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_fluorescent_ebon_spinel"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        342,
+        347,
+        352,
+        357
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_bold_wyrmheart_ruby": {
+      "name": "Bold Wyrmheart Ruby",
+      "inputs": {
+        "gem_wyrmheart_ruby": 1
+      },
+      "skill_required": 332,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_bold_wyrmheart_ruby"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        332,
+        337,
+        342,
+        347
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_delicate_wyrmheart_ruby": {
+      "name": "Delicate Wyrmheart Ruby",
+      "inputs": {
+        "gem_wyrmheart_ruby": 1
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_delicate_wyrmheart_ruby"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_runed_wyrmheart_ruby": {
+      "name": "Runed Wyrmheart Ruby",
+      "inputs": {
+        "gem_wyrmheart_ruby": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_runed_wyrmheart_ruby"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_teardrop_wyrmheart_ruby": {
+      "name": "Teardrop Wyrmheart Ruby",
+      "inputs": {
+        "gem_wyrmheart_ruby": 1
+      },
+      "skill_required": 341,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_teardrop_wyrmheart_ruby"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        341,
+        346,
+        351,
+        356
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_bright_wyrmheart_ruby": {
+      "name": "Bright Wyrmheart Ruby",
+      "inputs": {
+        "gem_wyrmheart_ruby": 1
+      },
+      "skill_required": 344,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_bright_wyrmheart_ruby"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        344,
+        349,
+        354,
+        359
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_jagged_dreamers_jade": {
+      "name": "Jagged Dreamer's Jade",
+      "inputs": {
+        "gem_dreamers_jade": 1
+      },
+      "skill_required": 331,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_jagged_dreamers_jade"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        331,
+        336,
+        341,
+        346
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_enduring_dreamers_jade": {
+      "name": "Enduring Dreamer's Jade",
+      "inputs": {
+        "gem_dreamers_jade": 1
+      },
+      "skill_required": 333,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_enduring_dreamers_jade"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        333,
+        338,
+        343,
+        348
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_dazzling_dreamers_jade": {
+      "name": "Dazzling Dreamer's Jade",
+      "inputs": {
+        "gem_dreamers_jade": 1
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_dazzling_dreamers_jade"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_sundered_dreamers_jade": {
+      "name": "Sundered Dreamer's Jade",
+      "inputs": {
+        "gem_dreamers_jade": 1
+      },
+      "skill_required": 337,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_sundered_dreamers_jade"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        337,
+        342,
+        347,
+        352
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_lambent_dreamers_jade": {
+      "name": "Lambent Dreamer's Jade",
+      "inputs": {
+        "gem_dreamers_jade": 1
+      },
+      "skill_required": 339,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_lambent_dreamers_jade"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        339,
+        344,
+        349,
+        354
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_vivid_dreamers_jade": {
+      "name": "Vivid Dreamer's Jade",
+      "inputs": {
+        "gem_dreamers_jade": 1
+      },
+      "skill_required": 341,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_vivid_dreamers_jade"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        341,
+        346,
+        351,
+        356
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_serene_dreamers_jade": {
+      "name": "Serene Dreamer's Jade",
+      "inputs": {
+        "gem_dreamers_jade": 1
+      },
+      "skill_required": 343,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_serene_dreamers_jade"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        343,
+        348,
+        353,
+        358
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_piercing_dreamers_jade": {
+      "name": "Piercing Dreamer's Jade",
+      "inputs": {
+        "gem_dreamers_jade": 1
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_piercing_dreamers_jade"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_brilliant_hourglass_topaz": {
+      "name": "Brilliant Hourglass Topaz",
+      "inputs": {
+        "gem_hourglass_topaz": 1
+      },
+      "skill_required": 333,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_brilliant_hourglass_topaz"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        333,
+        338,
+        343,
+        348
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_smooth_hourglass_topaz": {
+      "name": "Smooth Hourglass Topaz",
+      "inputs": {
+        "gem_hourglass_topaz": 1
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_smooth_hourglass_topaz"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_gleaming_hourglass_topaz": {
+      "name": "Gleaming Hourglass Topaz",
+      "inputs": {
+        "gem_hourglass_topaz": 1
+      },
+      "skill_required": 337,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_gleaming_hourglass_topaz"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        337,
+        342,
+        347,
+        352
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_rigid_hourglass_topaz": {
+      "name": "Rigid Hourglass Topaz",
+      "inputs": {
+        "gem_hourglass_topaz": 1
+      },
+      "skill_required": 339,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_rigid_hourglass_topaz"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        339,
+        344,
+        349,
+        354
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_thick_hourglass_topaz": {
+      "name": "Thick Hourglass Topaz",
+      "inputs": {
+        "gem_hourglass_topaz": 1
+      },
+      "skill_required": 341,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_thick_hourglass_topaz"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        341,
+        346,
+        351,
+        356
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_quick_hourglass_topaz": {
+      "name": "Quick Hourglass Topaz",
+      "inputs": {
+        "gem_hourglass_topaz": 1
+      },
+      "skill_required": 343,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_quick_hourglass_topaz"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        343,
+        348,
+        353,
+        358
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_great_hourglass_topaz": {
+      "name": "Great Hourglass Topaz",
+      "inputs": {
+        "gem_hourglass_topaz": 1
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_great_hourglass_topaz"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_inscribed_cataclysm_opal": {
+      "name": "Inscribed Cataclysm Opal",
+      "inputs": {
+        "gem_cataclysm_opal": 1
+      },
+      "skill_required": 332,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_inscribed_cataclysm_opal"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        332,
+        337,
+        342,
+        347
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_glinting_cataclysm_opal": {
+      "name": "Glinting Cataclysm Opal",
+      "inputs": {
+        "gem_cataclysm_opal": 1
+      },
+      "skill_required": 334,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_glinting_cataclysm_opal"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        334,
+        339,
+        344,
+        349
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_potent_cataclysm_opal": {
+      "name": "Potent Cataclysm Opal",
+      "inputs": {
+        "gem_cataclysm_opal": 1
+      },
+      "skill_required": 336,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_potent_cataclysm_opal"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        336,
+        341,
+        346,
+        351
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_luminous_cataclysm_opal": {
+      "name": "Luminous Cataclysm Opal",
+      "inputs": {
+        "gem_cataclysm_opal": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_luminous_cataclysm_opal"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_wicked_cataclysm_opal": {
+      "name": "Wicked Cataclysm Opal",
+      "inputs": {
+        "gem_cataclysm_opal": 1
+      },
+      "skill_required": 340,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_wicked_cataclysm_opal"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        340,
+        345,
+        350,
+        355
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_etched_cataclysm_opal": {
+      "name": "Etched Cataclysm Opal",
+      "inputs": {
+        "gem_cataclysm_opal": 1
+      },
+      "skill_required": 342,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_etched_cataclysm_opal"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        342,
+        347,
+        352,
+        357
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_veiled_cataclysm_opal": {
+      "name": "Veiled Cataclysm Opal",
+      "inputs": {
+        "gem_cataclysm_opal": 1
+      },
+      "skill_required": 344,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_veiled_cataclysm_opal"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        344,
+        349,
+        354,
+        359
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_prismatic_worldheart_crystal": {
+      "name": "Prismatic Worldheart Crystal",
+      "inputs": {
+        "gem_worldheart_crystal": 1
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_prismatic_worldheart_crystal"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
     }
   }
 }

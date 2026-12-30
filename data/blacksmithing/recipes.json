@@ -33511,6 +33511,1075 @@
       "sea": true,
       "found_on": "Kagemori, the Moonlit Blade",
       "needs_zone": "Skarhavn"
+    },
+    "thc_stormveined_chestguard": {
+      "name": "Stormveined Chestguard",
+      "inputs": {
+        "bar_stormveined": 16,
+        "gem_stormglass": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "Knock on it and it answers, a few seconds later, from a long way off.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Stormveined Chestguard",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 47
+          },
+          "secondary_stats": {
+            "attack_power": 126,
+            "crit_chance_physical": 47
+          },
+          "armor_value": 1805,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "Knock on it and it answers, a few seconds later, from a long way off.",
+          "identity": "strength_crit",
+          "icon_id": "gear_craft_stormveined_chestguard"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_stormveined_legplates": {
+      "name": "Stormveined Legplates",
+      "inputs": {
+        "bar_stormveined": 12
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_hit",
+        "flavor": "The left one's a bit ahead of the right one. You'll get used to running.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Stormveined Legplates",
+          "slot": "legs",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 40
+          },
+          "secondary_stats": {
+            "attack_power": 109,
+            "hit_rating": 40
+          },
+          "armor_value": 1515,
+          "required_level": 60,
+          "sell_price": 34222,
+          "flavor_text": "The left one's a bit ahead of the right one. You'll get used to running.",
+          "identity": "strength_hit",
+          "icon_id": "gear_craft_stormveined_legplates"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_stormveined_barbute": {
+      "name": "Stormveined Barbute",
+      "inputs": {
+        "bar_stormveined": 10
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_haste",
+        "flavor": "Your hair will never be the same.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Stormveined Barbute",
+          "slot": "head",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 43
+          },
+          "secondary_stats": {
+            "attack_power": 116,
+            "haste": 36
+          },
+          "armor_value": 1282,
+          "required_level": 60,
+          "sell_price": 27378,
+          "flavor_text": "Your hair will never be the same.",
+          "identity": "strength_haste",
+          "icon_id": "gear_craft_stormveined_barbute"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_bulwark": {
+      "name": "Starforged Bulwark",
+      "inputs": {
+        "bar_starforged_iron": 16,
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "It came down through four miles of sky and a barn, and it hasn't got a scratch on it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Starforged Bulwark",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 100,
+            "strength": 41
+          },
+          "secondary_stats": {
+            "defense_rating": 81
+          },
+          "armor_value": 1805,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "It came down through four miles of sky and a barn, and it hasn't got a scratch on it.",
+          "identity": "tank",
+          "icon_id": "gear_craft_starforged_bulwark"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_legguards": {
+      "name": "Starforged Legguards",
+      "inputs": {
+        "bar_starforged_iron": 12
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "warden",
+        "flavor": "You won't be going anywhere quickly. Neither will anything that's in front of you.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Starforged Legguards",
+          "slot": "legs",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 97,
+            "strength": 55
+          },
+          "secondary_stats": {
+            "parry_rating": 52
+          },
+          "armor_value": 1515,
+          "required_level": 60,
+          "sell_price": 34222,
+          "flavor_text": "You won't be going anywhere quickly. Neither will anything that's in front of you.",
+          "identity": "warden",
+          "icon_id": "gear_craft_starforged_legguards"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_faceguard": {
+      "name": "Starforged Faceguard",
+      "inputs": {
+        "bar_starforged_iron": 14,
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "bulwark",
+        "flavor": "There's a small star in the brow. It's warm when somebody's about to hit you.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Starforged Faceguard",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 45
+          },
+          "secondary_stats": {
+            "block_value": 60,
+            "defense_rating": 34
+          },
+          "armor_value": 1527,
+          "required_level": 60,
+          "sell_price": 29578,
+          "flavor_text": "There's a small star in the brow. It's warm when somebody's about to hit you.",
+          "identity": "bulwark",
+          "icon_id": "gear_craft_starforged_faceguard"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_handguards": {
+      "name": "Starforged Handguards",
+      "inputs": {
+        "bar_starforged_iron": 8
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "Try not to scratch your nose.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Starforged Handguards",
+          "slot": "hands",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 59,
+            "strength": 23
+          },
+          "secondary_stats": {
+            "defense_rating": 46
+          },
+          "armor_value": 1049,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "Try not to scratch your nose.",
+          "identity": "tank",
+          "icon_id": "gear_craft_starforged_handguards"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_sunforged_legplates": {
+      "name": "Sunforged Legplates",
+      "inputs": {
+        "bar_sunforged_gold": 16,
+        "gem_sunstone": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "plate_healer",
+        "flavor": "Kneel in them all you like. They're padded, and somebody thought of that.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Sunforged Legplates",
+          "slot": "legs",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 46
+          },
+          "secondary_stats": {
+            "healing_power": 171,
+            "mp5": 9
+          },
+          "armor_value": 1805,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "Kneel in them all you like. They're padded, and somebody thought of that.",
+          "identity": "plate_healer",
+          "icon_id": "gear_craft_sunforged_legplates"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_sunforged_spaulders": {
+      "name": "Sunforged Spaulders",
+      "inputs": {
+        "bar_sunforged_gold": 9
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "plate_healer",
+        "flavor": "Anybody walking behind you can see where they're putting their feet.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Sunforged Spaulders",
+          "slot": "shoulder",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 33
+          },
+          "secondary_stats": {
+            "healing_power": 120,
+            "mp5": 7
+          },
+          "armor_value": 1282,
+          "required_level": 60,
+          "sell_price": 27378,
+          "flavor_text": "Anybody walking behind you can see where they're putting their feet.",
+          "identity": "plate_healer",
+          "icon_id": "gear_craft_sunforged_spaulders"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_sunforged_crown": {
+      "name": "Sunforged Crown",
+      "inputs": {
+        "bar_sunforged_gold": 14,
+        "gem_sunstone": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "high_healer",
+        "flavor": "It isn't for a king. It's for whoever's up first.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Sunforged Crown",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 35,
+            "spirit": 27
+          },
+          "secondary_stats": {
+            "healing_power": 151
+          },
+          "armor_value": 1527,
+          "required_level": 60,
+          "sell_price": 29578,
+          "flavor_text": "It isn't for a king. It's for whoever's up first.",
+          "identity": "high_healer",
+          "icon_id": "gear_craft_sunforged_crown"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_sunforged_sabatons": {
+      "name": "Sunforged Sabatons",
+      "inputs": {
+        "bar_sunforged_gold": 8
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "plate_healer",
+        "flavor": "Snow gives up about a yard in front of you.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Sunforged Sabatons",
+          "slot": "feet",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "healing_power": 99,
+            "mp5": 5
+          },
+          "armor_value": 1049,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "Snow gives up about a yard in front of you.",
+          "identity": "plate_healer",
+          "icon_id": "gear_craft_sunforged_sabatons"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_sunforged_girdle": {
+      "name": "Sunforged Girdle",
+      "inputs": {
+        "bar_sunforged_gold": 7
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "plate_healer",
+        "flavor": "It's got a loop for a lantern, and it doesn't need one.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Sunforged Girdle",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "healing_power": 99,
+            "mp5": 5
+          },
+          "armor_value": 1049,
+          "required_level": 60,
+          "sell_price": 18822,
+          "flavor_text": "It's got a loop for a lantern, and it doesn't need one.",
+          "identity": "plate_healer",
+          "icon_id": "gear_craft_sunforged_girdle"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_stormveined_cleaver": {
+      "name": "Stormveined Cleaver",
+      "inputs": {
+        "bar_stormveined": 12
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "It's good for wood, and doors, and arguments.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "axe_1h",
+        "item": {
+          "name": "Stormveined Cleaver",
+          "slot": "main_hand",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 33
+          },
+          "secondary_stats": {
+            "attack_power": 89,
+            "crit_chance_physical": 33
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 32511,
+          "flavor_text": "It's good for wood, and doors, and arguments.",
+          "identity": "strength_crit",
+          "icon_id": "gear_craft_stormveined_cleaver",
+          "weapon_damage_min": 315,
+          "weapon_damage_max": 426,
+          "attack_speed": 2.7,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_stormveined_greataxe": {
+      "name": "Stormveined Greataxe",
+      "inputs": {
+        "bar_stormveined": 16,
+        "gem_stormglass": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_hit",
+        "flavor": "Lift with your knees.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "axe_2h",
+        "item": {
+          "name": "Stormveined Greataxe",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "axe_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 93
+          },
+          "secondary_stats": {
+            "attack_power": 243,
+            "hit_rating": 93
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 46216,
+          "flavor_text": "Lift with your knees.",
+          "identity": "strength_hit",
+          "icon_id": "gear_craft_stormveined_greataxe",
+          "weapon_damage_min": 504,
+          "weapon_damage_max": 682,
+          "attack_speed": 3.6,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_greatsword": {
+      "name": "Starforged Greatsword",
+      "inputs": {
+        "bar_starforged_iron": 16,
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "It leaves a line behind it in the air, for a moment, like a signature.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "sword_2h",
+        "item": {
+          "name": "Starforged Greatsword",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 90
+          },
+          "secondary_stats": {
+            "attack_power": 235,
+            "crit_chance_physical": 90
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 46216,
+          "flavor_text": "It leaves a line behind it in the air, for a moment, like a signature.",
+          "identity": "strength_crit",
+          "icon_id": "gear_craft_starforged_greatsword",
+          "weapon_damage_min": 504,
+          "weapon_damage_max": 682,
+          "attack_speed": 3.1,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_claw": {
+      "name": "Starforged Claw",
+      "inputs": {
+        "bar_starforged_iron": 12
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "assassin",
+        "flavor": "Three stars fell close together. You can see where this is going.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "fist_weapon",
+        "item": {
+          "name": "Starforged Claw",
+          "slot": "main_hand",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "fist_weapon",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 35
+          },
+          "secondary_stats": {
+            "attack_power": 91,
+            "hit_rating": 35
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 32511,
+          "flavor_text": "Three stars fell close together. You can see where this is going.",
+          "identity": "assassin",
+          "icon_id": "gear_craft_starforged_claw",
+          "weapon_damage_min": 315,
+          "weapon_damage_max": 426,
+          "attack_speed": 1.9,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_warhammer": {
+      "name": "Starforged Warhammer",
+      "inputs": {
+        "bar_starforged_iron": 16,
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "tank_weapon",
+        "flavor": "It's half handle, and it's all business.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "mace_1h",
+        "item": {
+          "name": "Starforged Warhammer",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 90
+          },
+          "secondary_stats": {
+            "hit_rating": 36,
+            "defense_rating": 43
+          },
+          "armor_value": 527,
+          "required_level": 60,
+          "sell_price": 35124,
+          "flavor_text": "It's half handle, and it's all business.",
+          "identity": "tank_weapon",
+          "icon_id": "gear_craft_starforged_warhammer",
+          "weapon_damage_min": 373,
+          "weapon_damage_max": 505,
+          "attack_speed": 2.7,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_sunforged_spellblade": {
+      "name": "Sunforged Spellblade",
+      "inputs": {
+        "bar_sunforged_gold": 16,
+        "gem_sunstone": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "caster",
+        "flavor": "You could read by it, and then you could burn the letter.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "sword_1h",
+        "item": {
+          "name": "Sunforged Spellblade",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 60
+          },
+          "secondary_stats": {
+            "spell_power": 135
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35124,
+          "flavor_text": "You could read by it, and then you could burn the letter.",
+          "identity": "caster",
+          "icon_id": "gear_craft_sunforged_spellblade",
+          "weapon_damage_min": 373,
+          "weapon_damage_max": 505,
+          "attack_speed": 2.2,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_sunforged_athame": {
+      "name": "Sunforged Athame",
+      "inputs": {
+        "bar_sunforged_gold": 12
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "int_caster",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "caster_crit",
+        "flavor": "It cuts bread and toasts it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "dagger",
+        "item": {
+          "name": "Sunforged Athame",
+          "slot": "main_hand",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 97,
+            "crit_chance_spell": 39
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 32511,
+          "flavor_text": "It cuts bread and toasts it.",
+          "identity": "caster_crit",
+          "icon_id": "gear_craft_sunforged_athame",
+          "weapon_damage_min": 315,
+          "weapon_damage_max": 426,
+          "attack_speed": 1.8,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_make_whetstone_starforged": {
+      "name": "Starforged Whetstone",
+      "inputs": {
+        "bar_starforged_iron": 1,
+        "gem_stormglass": 1
+      },
+      "skill_required": 332,
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "thc_whetstone_starforged",
+        "count": 2
+      },
+      "skill_range": [
+        332,
+        337,
+        342,
+        347
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_make_weightstone_sunforged": {
+      "name": "Sunforged Weightstone",
+      "inputs": {
+        "bar_sunforged_gold": 1,
+        "gem_sunstone": 1
+      },
+      "skill_required": 336,
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "thc_weightstone_sunforged",
+        "count": 2
+      },
+      "skill_range": [
+        336,
+        341,
+        346,
+        351
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_make_brace_stormveined": {
+      "name": "Stormveined Battle Brace",
+      "inputs": {
+        "bar_stormveined": 4
+      },
+      "skill_required": 340,
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "thc_brace_stormveined"
+      },
+      "skill_range": [
+        340,
+        345,
+        350,
+        355
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
     }
   }
 }

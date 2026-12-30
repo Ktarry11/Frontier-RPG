@@ -269,7 +269,10 @@ def main():
         foe = Monster("Mottled Boar", "beast_basic", level=60)
         hp = foe.current_health
         with contextlib.redirect_stdout(io.StringIO()):
-            ab_of(p, "priest_shadow_word_pain").use(p, foe, free=True)
+            for _ in range(20):                          # it can miss
+                ab_of(p, "priest_shadow_word_pain").use(p, foe, free=True)
+                if foe.active_effects or foe.current_health < hp:
+                    break
         dot = [e for e in foe.active_effects if e.effect_id == "priest_shadow_word_pain"]
         if want == "now":
             check(foe.current_health < hp and not dot, "Detonation didn't land the DoT at once")

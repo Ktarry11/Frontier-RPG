@@ -5200,6 +5200,142 @@
         "healing_power": 136,
         "mp5": 14
       }
+    },
+    {
+      "consumable_id": "thc_elixir_oxs_shadow",
+      "name": "Elixir of the Ox's Shadow",
+      "consumable_type": "elixir",
+      "description": "+34 Strength and +50 Attack Power for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "strength": 34,
+        "attack_power": 50
+      }
+    },
+    {
+      "consumable_id": "thc_elixir_keen_gale",
+      "name": "Elixir of the Keen Gale",
+      "consumable_type": "elixir",
+      "description": "+34 Agility and +25 Haste Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "agility": 34,
+        "haste_rating": 25
+      }
+    },
+    {
+      "consumable_id": "thc_elixir_nine_lamps",
+      "name": "Elixir of Nine Lamps",
+      "consumable_type": "elixir",
+      "description": "+66 Spell Power and +12 Spell Hit Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "spell_power": 66,
+        "spell_hit_rating": 12
+      }
+    },
+    {
+      "consumable_id": "thc_elixir_still_pond",
+      "name": "Elixir of the Still Pond",
+      "consumable_type": "elixir",
+      "description": "+13 Mana every 5 seconds and +22 Spirit for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "mp5": 13,
+        "spirit": 22
+      }
+    },
+    {
+      "consumable_id": "thc_elixir_barn_door",
+      "name": "Elixir of the Barn Door",
+      "consumable_type": "elixir",
+      "description": "+45 Stamina and +600 Armor for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 45,
+        "armor": 600
+      }
+    },
+    {
+      "consumable_id": "thc_elixir_wide_awake",
+      "name": "Elixir of the Wide-Awake",
+      "consumable_type": "elixir",
+      "description": "+32 Intellect and +32 Stamina for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "intellect": 32,
+        "stamina": 32
+      }
+    },
+    {
+      "consumable_id": "thc_flask_open_sky",
+      "name": "Flask of the Open Sky",
+      "consumable_type": "elixir",
+      "description": "+32 to all five stats for 1 hour. Flask: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 3600,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 2600,
+      "buff_category": "flask",
+      "stat_bonuses": {
+        "strength": 32,
+        "agility": 32,
+        "intellect": 32,
+        "spirit": 32,
+        "stamina": 32
+      }
     }
   ],
   "food": [
@@ -6357,6 +6493,46 @@
         "duration": 2,
         "is_stun": true
       }
+    },
+    {
+      "consumable_id": "thc_bomb_thunder_keg",
+      "name": "Thunder-Keg",
+      "consumable_type": "explosive",
+      "description": "Light it, roll it, and don't stop to see. Hits every enemy for 1,500 fire damage (more as you level). Uses your turn.",
+      "effect_value": 1500,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 1300,
+      "buff_category": null,
+      "damage_school": "fire"
+    },
+    {
+      "consumable_id": "thc_bomb_starfall",
+      "name": "Starfall Grenade",
+      "consumable_type": "explosive",
+      "description": "It comes down after it's gone up. Hits every enemy for 850 fire damage (more as you level) and leaves them burning for 3 turns. Uses your turn.",
+      "effect_value": 850,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 1300,
+      "buff_category": null,
+      "damage_school": "fire",
+      "apply_effect_targets": {
+        "effect_id": "thc_starfall_burn",
+        "name": "Starfall",
+        "effect_type": "dot",
+        "duration": 3,
+        "potency": 190,
+        "damage_school": "fire"
+      }
     }
   ],
   "gadgets": [
@@ -7082,6 +7258,21 @@
       "vendor_price": 6000,
       "sell_price": 1500,
       "_source": "11 Dec 2026, tools/build_level60_consumables.py"
+    },
+    {
+      "consumable_id": "thc_device_storm_cables",
+      "name": "Storm-Fed Jumper Cables",
+      "consumable_type": "revive",
+      "description": "Clip one end to a cloud. Use it on a fallen ally: they get back up with 70% of their health.",
+      "effect_value": 70,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 1500,
+      "buff_category": null
     }
   ],
   "ammos": [
@@ -7482,6 +7673,61 @@
       "buff_category": "ammo",
       "stat_bonuses": {
         "attack_power": 32
+      }
+    },
+    {
+      "consumable_id": "thc_arrow_starforged",
+      "name": "Starforged Arrow",
+      "consumable_type": "ammo",
+      "description": "They whistle on the way down. Grants +50 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 200,
+      "vendor_price": 0,
+      "sell_price": 1000,
+      "buff_category": "ammo",
+      "stat_bonuses": {
+        "attack_power": 50
+      }
+    },
+    {
+      "consumable_id": "thc_shot_sunforged",
+      "name": "Sunforged Shot",
+      "consumable_type": "ammo",
+      "description": "It's a bright day for somebody. Grants +50 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 200,
+      "vendor_price": 0,
+      "sell_price": 1000,
+      "buff_category": "ammo",
+      "stat_bonuses": {
+        "attack_power": 50
+      }
+    },
+    {
+      "consumable_id": "thc_arrow_splitting",
+      "name": "Hail-Head Arrow",
+      "consumable_type": "ammo",
+      "description": "Grants +30 Attack Power and +25 Critical Strike Rating for 30 minutes. Ammo buff (one pouch at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 200,
+      "vendor_price": 0,
+      "sell_price": 1000,
+      "buff_category": "ammo",
+      "stat_bonuses": {
+        "attack_power": 30,
+        "crit_rating": 25
       }
     }
   ],
@@ -11522,6 +11768,126 @@
         "stamina": 28
       },
       "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_meal_thunder_chops",
+      "name": "Thunder Chops",
+      "consumable_type": "meal",
+      "description": "They're still jumping. Restores health over 30 seconds while you rest, and leaves you well fed (+30 Haste Rating, +20 Stamina) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "haste_rating": 30,
+        "stamina": 20
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_meal_sharp_supper",
+      "name": "A Sharp Supper",
+      "consumable_type": "meal",
+      "description": "It's mostly mustard. Restores health over 30 seconds while you rest, and leaves you well fed (+34 Attack Power, +22 Crit Rating) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "attack_power": 34,
+        "crit_rating": 22
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_meal_scholars_omelet",
+      "name": "Scholar's Omelet",
+      "consumable_type": "meal",
+      "description": "You can fold it, and read it. Restores health over 30 seconds while you rest, and leaves you well fed (+34 Spell Power, +22 Crit Rating) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "spell_power": 34,
+        "crit_rating": 22
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_meal_shepherds_pot",
+      "name": "The Shepherd's Pot",
+      "consumable_type": "meal",
+      "description": "There's always enough, and nobody's ever caught her adding any. Restores health over 30 seconds while you rest, and leaves you well fed (+40 Healing Power, +7 Mana per turn) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "healing_power": 40,
+        "mp5": 7
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_meal_wall_of_bread",
+      "name": "Wall of Bread",
+      "consumable_type": "meal",
+      "description": "You can eat it, or you can get behind it. Restores health over 30 seconds while you rest, and leaves you well fed (+30 Stamina, +260 Armor) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "stamina": 30,
+        "armor": 260
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_meal_giants_biscuit",
+      "name": "Half a Giant's Biscuit",
+      "consumable_type": "meal",
+      "description": "It's got a bite out of it already. You could stand in the bite. Restores health over 30 seconds while you rest, and leaves you well fed (+31 Intellect, +31 Stamina) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "intellect": 31,
+        "stamina": 31
+      },
+      "buff_duration": 3600
     }
   ],
   "lures": [
@@ -11825,6 +12191,44 @@
       "buff_category": "oil",
       "stat_bonuses": {
         "healing_power": 40
+      }
+    },
+    {
+      "consumable_id": "thc_whetstone_starforged",
+      "name": "Starforged Whetstone",
+      "consumable_type": "elixir",
+      "description": "Run it down your weapon: +28 Attack Power and +22 Critical Strike Rating for 30 minutes. It takes the place of an oil.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 430,
+      "buff_category": "oil",
+      "stat_bonuses": {
+        "attack_power": 28,
+        "crit_rating": 22
+      }
+    },
+    {
+      "consumable_id": "thc_weightstone_sunforged",
+      "name": "Sunforged Weightstone",
+      "consumable_type": "elixir",
+      "description": "Set it in the pommel: +24 Stamina and +14 Defense Rating for 30 minutes. It takes the place of an oil.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 430,
+      "buff_category": "oil",
+      "stat_bonuses": {
+        "stamina": 24,
+        "defense_rating": 14
       }
     }
   ],
@@ -12366,6 +12770,131 @@
         "duration": 10,
         "stat_mods": {
           "arcane_resistance": 50
+        }
+      }
+    },
+    {
+      "consumable_id": "thc_potion_thunder_in_a_cup",
+      "name": "Thunder in a Cup",
+      "consumable_type": "status_potion",
+      "description": "Drink it quickly: 200 Haste Rating for 5 turns.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 420,
+      "buff_category": null,
+      "apply_effect": {
+        "effect_id": "thc_thunder_cup",
+        "name": "Thunder in a Cup",
+        "effect_type": "buff",
+        "duration": 5,
+        "stat_mods": {
+          "haste_rating": 200
+        }
+      }
+    },
+    {
+      "consumable_id": "thc_potion_mountains_opinion",
+      "name": "The Mountain's Opinion",
+      "consumable_type": "status_potion",
+      "description": "You won't be moved: 25% less damage taken for 3 turns.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 420,
+      "buff_category": null,
+      "apply_effect": {
+        "effect_id": "thc_mountains_opinion",
+        "name": "The Mountain's Opinion",
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "damage_taken_pct": -0.25
+        }
+      }
+    },
+    {
+      "consumable_id": "thc_brace_stormveined",
+      "name": "Stormveined Battle Brace",
+      "consumable_type": "status_potion",
+      "description": "Snap it shut and dig in: 45% less damage taken for 2 turns.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 380,
+      "buff_category": null,
+      "apply_effect": {
+        "effect_id": "thc_storm_brace",
+        "name": "Battle Brace",
+        "effect_type": "buff",
+        "duration": 2,
+        "stat_mods": {
+          "damage_taken_pct": -0.45
+        }
+      }
+    },
+    {
+      "consumable_id": "thc_charm_sylvanheart",
+      "name": "Sylvanheart Charm",
+      "consumable_type": "status_potion",
+      "description": "It takes the worst of it for you: +60 to every resistance for 10 turns.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 360,
+      "buff_category": null,
+      "apply_effect": {
+        "effect_id": "thc_sylvan_charm",
+        "name": "Sylvanheart Charm",
+        "effect_type": "buff",
+        "duration": 10,
+        "stat_mods": {
+          "fire_resistance": 60,
+          "frost_resistance": 60,
+          "nature_resistance": 60,
+          "shadow_resistance": 60,
+          "arcane_resistance": 60,
+          "holy_resistance": 60
+        }
+      }
+    },
+    {
+      "consumable_id": "thc_waking_stone",
+      "name": "Stormglass Waking Stone",
+      "consumable_type": "status_potion",
+      "description": "Hold it tight. Nothing can stun, root or scare you for 5 turns.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 460,
+      "buff_category": null,
+      "apply_effect": {
+        "effect_id": "thc_waking",
+        "name": "Wide Awake",
+        "effect_type": "buff",
+        "duration": 5,
+        "stat_mods": {
+          "cc_immune": 1
         }
       }
     }
@@ -13514,6 +14043,87 @@
         "mp5": 4
       },
       "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_drink_cloud_tea",
+      "name": "Cloud Tea",
+      "consumable_type": "drink",
+      "description": "You don't pour it so much as let it out. Restores mana over 36 seconds while you rest, and leaves you refreshed (+28 Spirit, +9 Mana per turn) for 1 hour. A drink's buff stacks with a meal's.",
+      "effect_value": 3000,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "spirit": 28,
+        "mp5": 9
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_drink_bucket_of_coffee",
+      "name": "Coffee, by the Bucket",
+      "consumable_type": "drink",
+      "description": "It's a small, for them. Restores mana over 36 seconds while you rest, and leaves you refreshed (+26 Haste Rating, +14 Stamina) for 1 hour. A drink's buff stacks with a meal's.",
+      "effect_value": 3000,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "haste_rating": 26,
+        "stamina": 14
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_drink_long_table_mead",
+      "name": "Long Table Mead",
+      "consumable_type": "drink",
+      "description": "Pass it along when you're done. It's a long table. Restores mana over 36 seconds while you rest, and leaves you refreshed (+20 Strength, +20 Agility, +14 Stamina) for 1 hour. A drink's buff stacks with a meal's.",
+      "effect_value": 3000,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "strength": 20,
+        "agility": 20,
+        "stamina": 14
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_drink_northlight_cordial",
+      "name": "Northlight Cordial",
+      "consumable_type": "drink",
+      "description": "It goes green, and then it goes violet, and then it's gone. Restores mana over 36 seconds while you rest, and leaves you refreshed (+36 Spell Power, +7 Mana per turn) for 1 hour. A drink's buff stacks with a meal's.",
+      "effect_value": 3000,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "spell_power": 36,
+        "mp5": 7
+      },
+      "buff_duration": 3600
     }
   ],
   "curios": [
@@ -13967,6 +14577,26 @@
       ],
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
       "vendor_price": 0
+    },
+    {
+      "consumable_id": "thc_cure_fresh_air",
+      "name": "Bottled Fresh Air",
+      "consumable_type": "cure",
+      "description": "It's from the very top. Clears every poison, disease and curse from whoever drinks it.",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 260,
+      "buff_category": null,
+      "cleanse": [
+        "poison",
+        "disease",
+        "curse"
+      ]
     }
   ],
   "waymark_goods": [

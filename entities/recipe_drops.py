@@ -39,6 +39,7 @@ SKILL_OVERSHOOT = 15
 CHANCE = {"normal": 0.004, "elite": 0.02, "boss": 0.06}
 
 _POOL = None
+_THERE = None
 
 
 def _pool():
@@ -56,7 +57,17 @@ def _pool():
 def eligible(level):
     """Recipe ids a mob of this level may drop."""
     ceiling = level * SKILL_PER_LEVEL + SKILL_OVERSHOOT
-    return [rid for skill, rid in _pool() if skill <= ceiling]
+    return [rid for skill, rid in _pool() if skill <= ceiling and rid not in _thunvald()]
+
+
+def _thunvald():
+    """Thunvald's own patterns: they're on people and beasts up there, and on nobody else (tools/thunvald_crafting_more.py)."""
+    global _THERE
+    if _THERE is None:
+        from world.recipe_manager import all_recipes_by_source
+        rec = all_recipes_by_source("drop")
+        _THERE = tuple(rid for _s, rid in _pool() if rec[rid][1].get("needs_zone"))
+    return _THERE
 
 
 def roll_recipe(enemy, rng=random):
@@ -69,7 +80,9 @@ def roll_recipe(enemy, rng=random):
         band = "normal"
     if rng.random() > CHANCE[band]:
         return None
-    from entities.material_tiers import tier_level
+    from entities.material_tiers import sea_tier, tier_level
+    if sea_tier() == "sky" and _thunvald():
+        return rng.choice(_thunvald())
     pool = eligible(tier_level(max(1, int(getattr(enemy, "level", 1)))))      # no post-60 recipes outside pure 60
     if not pool:
         return None

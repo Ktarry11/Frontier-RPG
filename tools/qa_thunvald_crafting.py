@@ -37,7 +37,7 @@ def main():
     raid_tiers.beaten = lambda *a, **k: False
     every = R._load_all_recipes()
     ours = {rid: v for rid, v in every.items() if v[1].get("needs_zone") == "Skarhavn"}
-    check(len(ours) == len(B.GEAR) + len(B.PROCESS) + 1 + len(B.ENCHANTS) + len(B.RECIPES) + len(B.RUNES) + 12, f"{len(ours)} recipes marked as Thunvald's")
+    check(len(ours) == len(B.GEAR) + len(B.PROCESS) + 1 + len(B.ENCHANTS) + len(B.RECIPES) + len(B.RUNES) + 12 + 40, f"{len(ours)} recipes marked as Thunvald's")
     trades = sorted({p for p, _r in ours.values()})
     with contextlib.redirect_stdout(io.StringIO()):
         who = Character(name="QA", char_class="Warrior", level=60)
@@ -66,7 +66,9 @@ def main():
         check(all(i in can for i in r["inputs"]), f"{rid}: {[i for i in r['inputs'] if i not in can]} can't be had")
         check(all(mats.get_material_def(i) for i in r["inputs"]), f"{rid}: an input that isn't a material")
         check(325 <= r["skill_required"] <= 350, f"{rid}: skill {r['skill_required']}")
-        if r["source"] != "trainer":
+        if r["source"] != "trainer" and not r.get("found_on"):          # it turns up on anybody up there, and on nobody down here
+            check(rid in recipe_drops._thunvald() and rid not in recipe_drops.eligible(60), f"{rid}: nobody has it, or somebody down here does")
+        elif r["source"] != "trainer":
             check(Z.sealed is not None and recipe_finds.data()["creatures"].get(r["found_on"]) == rid, f"{rid}: {r['found_on']} doesn't have it")
             check(rid not in pool, f"{rid}: any monster could drop it")
         it = r["output"].get("item")

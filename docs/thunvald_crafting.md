@@ -23,12 +23,12 @@ Every country has at least two ores and two herbs (`GROWS` in the builder). Each
 Grandmaster: 325 to 350, level 60, 300 gold, from the same trainers.
 
 ## What there is to make
-150 recipes in eleven trades. 108 of them are taught, and 42 are off a boss: every one of the 42 raid and open-world bosses has a pattern of its own.
+339 recipes in eleven trades (Kyle, 30 Dec: "Have more of each crafting. Don't skimp out."). 278 are taught, 42 are off a boss (every one of the 42 raid and open-world bosses has a pattern of its own), and 19 turn up on anybody in Thunvald, and on nobody anywhere else (`entities/recipe_drops.py`). The second helping's rows are in `tools/thunvald_crafting_more.py`.
 
-- **Gear**: 94 pieces. 56 rares, taught (25 at item level 80 and 31 at 83, with five trinkets and three relics among them that do something), and 38 epics at 86, one to a boss, 31 of which do something. Embers raise the epics the way they raise T1's, to 89, 92 and 95, but it takes a Grandmaster and twice as many (`world/raid_craft.py`).
-- **Enchantments**: twelve. Nine are taught (bracer, chest, ring, gloves, boots, cloak, shield, two-hander and off-hand), and three for weapons are off raid bosses. The plain ones keep to the trainers' own formula (`tools/qa_enchanting.py`).
-- **Brews**: a health and a mana potion, four elixirs, and four flasks (one of them off a boss), so there's a flask for each kind of player.
-- **Weapon oils**: three, for attack power, spell power and healing.
-- **Meals**: seven.
-- **Cuts**: twelve. Stormglass has four, Sunstone seven and the Starfall Diamond one.
-- **Runes**: a fourth rank for eight of them, with twice the good and twice the cost, the way the T1 raids' go.
+- **Gear**: 166 pieces. 128 rares (56 at item level 80 and 72 at 83), so every kind of armor has a piece for every job in it and every kind of weapon has one that's taught, and 38 epics at 86, one to a boss. 43 of them do something. Embers raise the epics the way they raise T1's, to 89, 92 and 95, but it takes a Grandmaster and twice as many (`world/raid_craft.py`).
+- **Enchanting**: 39, with a scroll for each job on each slot, and six for a weapon that do something. The plain ones are sized by the trainers' own formula (`_scroll` in the builder, `tools/qa_enchanting.py`).
+- **Jewelcrafting**: 52 cuts out of ten stones. Seven of those are Kyle's and nobody had ever been able to mine them: Astral Moonstone, Ebon Spinel, Wyrmheart Ruby, Dreamer's Jade, Hourglass Topaz, Cataclysm Opal and the Worldheart Crystal. The rest are rings, necklaces, trinkets and a Waking Stone.
+- **Runes**: a fourth rank for 27 of them, so every family has got one except Patience, which only ever had the one.
+- **Alchemy**: two potions, ten elixirs, five flasks, three oils, two brews for a bad moment and a cure.
+- **Blacksmiths** make a whetstone and a weightstone as well (in place of an oil) and a battle brace; **engineers** make two bombs, two arrows, a shot and a better set of jumper cables; **woodworkers** make a charm for every resistance.
+- **Cooking**: thirteen meals and four drinks.

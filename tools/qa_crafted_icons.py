@@ -68,7 +68,8 @@ def main():
         bad.append(f"{len(repeats)} collections repeat an icon: {list(repeats)[:6]}")
     print(f"2. {len(sets) - len(repeats)}/{len(sets)} collections never repeat an icon")
 
-    strong = [i for i in plain if target(i["name"], i.get("armor_type"))[1] >= 0.45]
+    # (one that its builder turned to its own color, gear_craft_, has been matched already)
+    strong = [i for i in plain if not str(i["icon_id"]).startswith("gear_craft_") and target(i["name"], i.get("armor_type"))[1] >= 0.45]
     close = [i for i in strong if distance(target(i["name"], i.get("armor_type")), measure(i["icon_id"])) <= CLOSE]
     share = len(close) / max(1, len(strong))
     print(f"3. {len(close)}/{len(strong)} strongly coloured pieces are a close match ({share:.0%})")

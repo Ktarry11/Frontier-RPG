@@ -3980,6 +3980,362 @@
         }
       ],
       "text": "Being hit has a chance to heal you for 900. But heals on you are 8% weaker."
+    },
+    "rune_thorns_4": {
+      "name": "Storm-Cut Rune of Thorns",
+      "family": "thorns",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "healing_received_pct": -0.1
+      },
+      "procs": [
+        {
+          "trigger": "on_damage_taken",
+          "chance": 100,
+          "icd": 0,
+          "describe": "Whoever hits you takes 62 damage.",
+          "damage_flat": 62,
+          "school": "physical"
+        }
+      ],
+      "text": "Whoever hits you takes 62 damage. But heals on you are 10% weaker."
+    },
+    "rune_ironhide_4": {
+      "name": "Storm-Cut Rune of Ironhide",
+      "family": "ironhide",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "armor": 720,
+        "dodge_rating": -5
+      },
+      "procs": [],
+      "text": "+720 armor. But you dodge 5% less often."
+    },
+    "rune_last_stand_4": {
+      "name": "Storm-Cut Rune of the Last Stand",
+      "family": "last_stand",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "low_health_damage_reduction_pct": 0.28,
+        "max_health_pct": -0.07
+      },
+      "procs": [],
+      "text": "Below 35% health you take 28% less damage. But your health is 7% lower."
+    },
+    "rune_rampart_4": {
+      "name": "Storm-Cut Rune of the Rampart",
+      "family": "rampart",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "magic_damage_taken_pct": 0.07
+      },
+      "procs": [
+        {
+          "trigger": "on_block",
+          "chance": 100,
+          "icd": 0,
+          "describe": "Blocking heals you for 190.",
+          "heal_flat": 190
+        }
+      ],
+      "text": "Blocking a hit heals you for 190. But you take 7% more magic damage."
+    },
+    "rune_wild_hide_4": {
+      "name": "Storm-Cut Rune of the Wild Hide",
+      "family": "wild_hide",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "healing_done": -0.1
+      },
+      "procs": [
+        {
+          "trigger": "on_damage_taken",
+          "chance": 25,
+          "icd": 2,
+          "describe": "While shapeshifted, being hit can harden your hide for 850 armor, 2 turns.",
+          "require_form": [
+            "bear",
+            "beetle",
+            "cat",
+            "dire_bear",
+            "moonkin",
+            "shadowform",
+            "spider",
+            "tree_of_life",
+            "vizier_form",
+            "void_monstrosity",
+            "weaver"
+          ],
+          "apply_effect": {
+            "effect_id": "rune_wild_hide",
+            "name": "Hardened Hide",
+            "effect_type": "buff",
+            "duration": 2,
+            "stat_mods": {
+              "armor": 850
+            },
+            "on_target": false
+          }
+        }
+      ],
+      "text": "While in any shapeshift form, being hit can harden your hide: +850 armor for 2 turns. But your heals are 10% weaker."
+    },
+    "rune_menace_4": {
+      "name": "Storm-Cut Rune of Menace",
+      "family": "menace",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "threat_generation_pct": 0.8,
+        "all_damage": -0.08
+      },
+      "procs": [],
+      "text": "You make 80% more threat. But you deal 8% less damage."
+    },
+    "rune_steadfast_4": {
+      "name": "Storm-Cut Rune of the Steadfast",
+      "family": "steadfast",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "stun_duration_reduction_pct": 0.7,
+        "all_damage": -0.07
+      },
+      "procs": [],
+      "text": "Stuns on you last 70% shorter. But you deal 7% less damage."
+    },
+    "rune_bloodlust_4": {
+      "name": "Storm-Cut Rune of Bloodlust",
+      "family": "bloodlust",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "max_health_pct": -0.07
+      },
+      "procs": [
+        {
+          "trigger": "on_kill",
+          "chance": 100,
+          "icd": 0,
+          "describe": "A kill grants 290 attack power and 145 spell power for 3 turns.",
+          "apply_effect": {
+            "effect_id": "rune_bloodlust",
+            "name": "Bloodlust",
+            "effect_type": "buff",
+            "duration": 3,
+            "stat_mods": {
+              "attack_power": 290,
+              "spell_power": 145
+            },
+            "on_target": false
+          }
+        }
+      ],
+      "text": "Kills grant 290 attack power and 145 spell power for 3 turns. But your health is 7% lower."
+    },
+    "rune_devastation_4": {
+      "name": "Storm-Cut Rune of Devastation",
+      "family": "devastation",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "crit_damage_pct": 0.38,
+        "crit_chance": -4
+      },
+      "procs": [],
+      "text": "Your crits do 38% more. But you crit 4% less often."
+    },
+    "rune_sweeping_4": {
+      "name": "Storm-Cut Rune of the Sweep",
+      "family": "sweeping",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "aoe_damage": 0.38,
+        "all_damage": -0.08
+      },
+      "procs": [],
+      "text": "Your area attacks do 38% more. But you deal 8% less damage overall."
+    },
+    "rune_overload_4": {
+      "name": "Storm-Cut Rune of Overload",
+      "family": "overload",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "all_damage": 0.19,
+        "all_ability_cost_pct": -0.32
+      },
+      "procs": [],
+      "text": "You deal 19% more damage. But abilities cost 32% more."
+    },
+    "rune_piercing_4": {
+      "name": "Storm-Cut Rune of Piercing",
+      "family": "piercing",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "spell_penetration": 48,
+        "all_ability_cost_pct": -0.08
+      },
+      "procs": [],
+      "text": "+48 spell penetration: your spells ignore that much resistance. But abilities cost 8% more."
+    },
+    "rune_wellspring_4": {
+      "name": "Storm-Cut Rune of the Wellspring",
+      "family": "wellspring",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "spell_damage": -0.07
+      },
+      "procs": [
+        {
+          "trigger": "on_cast",
+          "chance": 10,
+          "icd": 2,
+          "describe": "Your spells can give you 170 mana back.",
+          "grant_resource": {
+            "resource": "mana",
+            "amount": 170
+          }
+        }
+      ],
+      "text": "Casting has a chance to give you 170 mana back. But your spells do 7% less damage."
+    },
+    "rune_reaping_4": {
+      "name": "Storm-Cut Rune of Reaping",
+      "family": "reaping",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "max_mana_pct": -0.13
+      },
+      "procs": [
+        {
+          "trigger": "on_kill",
+          "chance": 100,
+          "icd": 0,
+          "describe": "Killing an enemy gives you 270 mana.",
+          "grant_resource": {
+            "resource": "mana",
+            "amount": 270
+          }
+        }
+      ],
+      "text": "Kills give 270 mana. But your mana pool is 13% smaller."
+    },
+    "rune_condensing_4": {
+      "name": "Storm-Cut Rune of Condensing",
+      "family": "condensing",
+      "rank": 4,
+      "capstone": false,
+      "role": "any",
+      "level": 60,
+      "effects": {
+        "rune_condense": 0.42,
+        "all_ability_cost_pct": -0.13
+      },
+      "procs": [],
+      "text": "Your DoTs and HoTs last half as long and do 42% more in total. But abilities cost 13% more."
+    },
+    "rune_lingering_4": {
+      "name": "Storm-Cut Rune of Lingering",
+      "family": "lingering",
+      "rank": 4,
+      "capstone": false,
+      "role": "any",
+      "level": 60,
+      "effects": {
+        "rune_linger": 1.5
+      },
+      "procs": [],
+      "text": "Your DoTs and HoTs last 150% longer, each tick a quarter softer."
+    },
+    "rune_atonement_4": {
+      "name": "Storm-Cut Rune of Atonement",
+      "family": "atonement",
+      "rank": 4,
+      "capstone": false,
+      "role": "healing",
+      "level": 60,
+      "effects": {
+        "healing_done": -0.16
+      },
+      "procs": [
+        {
+          "trigger": "on_damage_cast",
+          "chance": 100,
+          "icd": 0,
+          "describe": "Your damage heals up to two allies for 19% of it.",
+          "splash_heal": {
+            "pct": 0.19,
+            "max_targets": 2
+          }
+        }
+      ],
+      "text": "Your damage heals up to two allies for 19% of it. But your heals are 16% weaker."
+    },
+    "rune_blood_pact_4": {
+      "name": "Storm-Cut Rune of the Blood Pact",
+      "family": "blood_pact",
+      "rank": 4,
+      "capstone": false,
+      "role": "any",
+      "level": 60,
+      "effects": {
+        "all_ability_cost_pct": 0.18,
+        "max_health_pct": -0.13
+      },
+      "procs": [],
+      "text": "Abilities cost 18% less. But your health is 13% lower."
+    },
+    "rune_fortune_4": {
+      "name": "Storm-Cut Rune of Fortune",
+      "family": "fortune",
+      "rank": 4,
+      "capstone": false,
+      "role": "any",
+      "level": 60,
+      "effects": {
+        "gold_find_pct": 0.5,
+        "all_damage": -0.07
+      },
+      "procs": [],
+      "text": "You find 50% more gold. But you deal 7% less damage."
     }
   }
 }
