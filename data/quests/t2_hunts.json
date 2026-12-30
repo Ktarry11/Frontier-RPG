@@ -1,0 +1,293 @@
+{
+  "_about": "The nine of Thunvald's weekly fights (tools/build_t2_hunts.py).",
+  "quests": [
+    {
+      "quest_id": "thw_mind_the_heron",
+      "title": "Mind the Heron",
+      "giver_npc_id": "hgl_deep",
+      "turn_in_npc_id": "hgl_deep",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got my ear on the ground, dear, don't mind me. It's better for the back. I've listened to this country for ninety years, and I know what's under all of it, and there's one bit that's never in the same place. It'll be over by the pond on a Monday, and then I'll hear it by the ropes. I thought that it was my heart! It isn't, it's *feet.* He used to go round the edges. He's got lost, and he's coming straight through the middle, and they're all in bed down there, all of my friends, with only a bit of turf over them. I don't want him hurt. He's somebody's hill. I'd only like him to lie down for a few days.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "thf_steingrund",
+          "count": 1,
+          "label": "Face Steingrund, the Walking Mountain at the wide ground south of the chalk man"
+        }
+      ],
+      "accept_text": "Go for the legs. You'll never get to the top of him, not while he's up. And there's a heron. You're to mind the heron.",
+      "turn_in_text": "I felt him go down. All of my cups jumped off the hook, and then it was as quiet as anything.\n\nHe'll be up again in a week. He can't help it, he's looking for the place where he was. I do that. I got up in the night to go to my mother's, only last month, and I'd got as far as the gate. Somebody turned me round, and they were very nice about it.",
+      "requires_quests": [
+        "hgl_the_seventh_step"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "giver": "hgl_deep",
+        "kind": "thunvald",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "thw_home_for_dinner",
+      "title": "Not Calling Anybody",
+      "giver_npc_id": "trd_tauren",
+      "turn_in_npc_id": "trd_tauren",
+      "zone": "tordenvik",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Do you hear that? Be still a moment. No, that's the kettle. There, *that.* I told you once that the thunder was somebody calling people in for their dinner. I was wrong, and I'm glad of it. That one isn't calling anybody. She's got nobody to call. Every storm that comes up the coast has got her in the front of it, and she's looking, and she gets to the end and she turns round. She took the roof off the net shed last night, and there were six people under it. I've borrowed three skiffs. They're quite small. I tied them together, so that nobody'd have to go on their own.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "thf_valkra",
+          "count": 1,
+          "label": "Face Valkra, the Thunderbird at the three skiffs at the edge"
+        }
+      ],
+      "accept_text": "When she's up, let the bows and the spells do the work. And keep some hands free for the buckets, because she'll set the sails alight.",
+      "turn_in_text": "She sat *down?* On the skiff?\n\n(He laughs, very low, and you can feel it in the floor.)\n\nMy grandmother would've said that she only wanted to be held on to for a minute, and nobody's got arms that long. You've a good many between you. She'll be round again next week. I'll mend the rope.",
+      "requires_quests": [
+        "trd_a_quiet_wedding"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "giver": "trd_tauren",
+        "kind": "thunvald",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "thw_not_for_sale",
+      "title": "They're Not for Sale",
+      "giver_npc_id": "stm_dunes",
+      "turn_in_npc_id": "stm_dunes",
+      "zone": "stenmel",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Somebody's been in my drawers. I had a thumb in there, in cotton wool, I'd had it for two years, I was waiting for the rest of her. And there's a *ticket* in its place. It says, 'Lot four.' He's got a carpet, out past the shoes. I went and I stood at the back. He had the baker's ear up, on a cushion, and he was telling the chairs what a rare thing it was. There's nobody *in* the chairs. I said, 'That's not yours, that's Ivar.' And he looked at me through that mask, and he said, 'Madam, what am I bid for the tent?' I'm not a violent person. I've brought you a mallet.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "thf_azhar",
+          "count": 1,
+          "label": "Face Azhar of the Golden Mask at the carpet in the dunes"
+        }
+      ],
+      "accept_text": "If he starts on one of you, then you all go for him at once. He'll always stop for a higher offer.",
+      "turn_in_text": "There's all of them! There's Ivar, there's my thumb, there's a foot that I've never seen before. He'd *polished* them. I'll say that for him, he'd kept them lovely.\n\nHe'll be back. That sort always is, there's always another carpet. I've put a ticket on my own drawers. It says, 'Not for sale,' and I've underlined it twice.",
+      "requires_quests": [
+        "stm_the_same_thumbs"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "giver": "stm_dunes",
+        "kind": "thunvald",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "thw_the_last_of_them",
+      "title": "He Was Very Polite",
+      "giver_npc_id": "hlm_nobody",
+      "turn_in_npc_id": "hlm_nobody",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Sit down, sit down, I've had a visitor. I had *two* in one year. He asked if the seat was taken. I said that it wasn't, and he sat on the other end, and we had a very nice evening. I told him what I'd said at the dinner. And he laughed, and nobody's ever laughed at it before. He's come from a long way off, and he's had four hundred fights, and he's won all of them, and he's so tired of it that he can hardly pick up his cup. He thought that he'd find somebody here. I said that I'd ask. I'd do it myself, only I lost the one that I had. He's out on the grass. I think that he'd like you.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "thf_kagemori",
+          "count": 1,
+          "label": "Face Kagemori, the Moonlit Blade at the island that's nobody's"
+        }
+      ],
+      "accept_text": "Watch his feet, he'll show you what he's about to do. When he goes quite still, you're not to touch him. Don't even think about it.",
+      "turn_in_text": "He's left me his hat. He went off without it. He'll be back for that, I should think, he's the sort who'd come back for a hat.\n\nHe said a funny thing to me before he went out there. He said, 'What's it like, afterward? When you've lost?' And I thought about it. I said, 'It's quiet for a bit, and then somebody comes and sits down.'",
+      "requires_quests": [
+        "hlm_the_other_end_of_the_log"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "giver": "hlm_nobody",
+        "kind": "thunvald",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "thw_the_wrong_field",
+      "title": "It's Only Barley",
+      "giver_npc_id": "snv_fallow",
+      "turn_in_npc_id": "snv_fallow",
+      "zone": "sunnavang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Keep your voice down, and don't flap. I've got one shoot to the yard out there, and it's as thin as a hair, and I'm so proud of it that I could burst. And *she's* found it. She's as big as my barn. She had all of the red fields, the other side, for years, and she's never been over the hedge. Now she's come and sat down in mine, with her whole family. I think that it's since it's got nothing on it. They've never tasted plain. They've gone silly over it. She isn't doing it to be wicked, but she's lying on the barley. You couldn't shift her for me, could you? She'll only want to come back.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "thf_amberis",
+          "count": 1,
+          "label": "Face Amberis, the Hive Queen at the middle of the Fallow"
+        }
+      ],
+      "accept_text": "Whoever's got the yellow all over them wants to stay near somebody with a shield. They'll all go for that one.",
+      "turn_in_text": "It's only bent, it isn't broken. It'll stand up again when it's had a bit of rain.\n\nLook at this, she's left me a pot. It's plain, it hasn't got any red in it at all. I put some on a bit of bread, and I sat down on the step, and I had to have a minute. It tastes the way that things used to. She can come back. I'll put her in the corner.",
+      "requires_quests": [
+        "snv_plowed_round"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "giver": "snv_fallow",
+        "kind": "thunvald",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "thw_swept_it_on_monday",
+      "title": "I'd Only Just Swept It",
+      "giver_npc_id": "kon_bare",
+      "turn_in_npc_id": "kon_bare",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'd like you to look at that, and tell me what you see. It's a *footprint,* isn't it? It's got claws on, and it's a yard deep, and it's still hot. I'd swept that on Monday! He comes in off the dark, all on fire at the one end, and he sits on the only bare place in the whole of the sky. I know why he likes it. I like it myself. There's nothing on it that wants anything from you. But when he's sat there he sings, and then other things come down to see who it is, and they don't land the way that he does. They just land. The last one took off the corner. We haven't got so many corners.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "thf_cindrak",
+          "count": 1,
+          "label": "Face Cindrak, the Comet Drake at the end of the Bare Point"
+        }
+      ],
+      "accept_text": "There'll be something on its way down, there always is. You want to break it up while it's still small, dear.",
+      "turn_in_text": "(She's got the broom. She's standing in a hole up to her waist, and she's sweeping it.)\n\nIt'll be a pond, I think, when it's rained. I've never had a pond.\n\nHe looked back, did he? He always does that. I went out to him once, when he was asleep. He was so cold at the back end. I put my shawl on it. He'll be round again. He's got nowhere to be, he's only going round.",
+      "requires_quests": [
+        "kon_what_he_swore"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "giver": "kon_bare",
+        "kind": "thunvald",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "thw_no_smoke",
+      "title": "Neither of Them's Smoking",
+      "giver_npc_id": "glo_ridge",
+      "turn_in_npc_id": "glo_ridge",
+      "zone": "glodmark",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got to run down and tell them. That's my whole job! It's stopped, both of them have. I've got it in the book, it says, 'No smoke,' and it says, 'No smoke,' and then I dropped the pencil. I've been up here for twenty-two years, waiting for that. And I've gone and got halfway down the steps, and I thought, 'What'll I *say?*' They've got out. There's one from each. My gran used to tell us about them, they'd had a falling-out over who got the big one, and they've been sitting in there ever since, not speaking. That's what the smoke is, it's them not speaking.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "thf_the_brothers",
+          "count": 1,
+          "label": "Face Brannok and Surtrek at the ground between the two chimneys"
+        }
+      ],
+      "accept_text": "Don't you put one of them down and leave the other. They can't stand each other, but you hit his brother and you'll see. You've got to do both.",
+      "turn_in_text": "They're both of them lit! Oh, that's lovely, look, they've gone and leaned the same *way.*\n\nI didn't run down and tell anybody. I thought about it. I've written it in. It says, 'Stopped for a bit, and went again.' There's not a lot of room on the line.\n\nThey'll be out again. My gran said that it was about once in a thousand years, but I don't think that she'd ever checked.",
+      "requires_quests": [
+        "glo_lit_all_through"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "giver": "glo_ridge",
+        "kind": "thunvald",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "thw_only_the_grass",
+      "title": "It's Only Grass",
+      "giver_npc_id": "vdm_camp",
+      "turn_in_npc_id": "vdm_camp",
+      "zone": "vidmark",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's somebody on our bit. We've only just got shade, we've had it for a month, and there's a woman come out of the south with an elephant and she says that she's taking the *city.* I said, 'What city?' She'd a very big map. She'd got a drawing of it, with towers. I said, 'That's my grandfather, he's a statue, and that's a goat.' She thought that it was a trick. She's got a drum. She's walked up and down on the grass all night, to frighten us, and it's the elephant that I'm sorry for. He looked at me. I've got a goat at home who looks at me like that. I don't want a war. I'd like somebody to go and have it over there, please, and then we can all sit down.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "thf_mahagan",
+          "count": 1,
+          "label": "Face Mahagan and Kesara at the open grass, out in the sun"
+        }
+      ],
+      "accept_text": "He'll give up before she does. He's only waiting for somebody to give him a reason. Don't stand anywhere that he's looking.",
+      "turn_in_text": "He lay *down?* Oh, the good boy.\n\nI took him some water. I took her some as well, she was behind him, she'd got her back to me. She said, 'It was a very big city.' I said, 'I expect that it was.' She'll be back next week. She told me so, she'd got her chin up. I said that we'd do some soup.",
+      "requires_quests": [
+        "vdm_they_stood_up"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "giver": "vdm_camp",
+        "kind": "thunvald",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "thw_lid_off_the_soup",
+      "title": "Lid Off the Soup",
+      "giver_npc_id": "sot_quay",
+      "turn_in_npc_id": "sot_quay",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've had three ships come in this week with no galley. I don't mean that it was damaged, I mean there was a *hole*, and it was round, and it'd been taken out very neatly, with the cook standing next to it holding a spoon. There's something under the harbor. We've had a lamp over that water for eight hundred years, and I'll tell you what I think. I don't think that he's new. I think that he's always been there, and it was too bright to come up. He's got eight arms, and he's got no manners, and he picks people up to see what they do. You can take the white one. She's been out in worse, and there's twelve of them on the post who'd like to see her go.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "thf_skagrath",
+          "count": 1,
+          "label": "Face Skagrath the Kraken at the white skimmer on the quay"
+        }
+      ],
+      "accept_text": "Get the arms off her. It's every arm that's got hold that's costing you a board, and she hasn't got a lot of boards.",
+      "turn_in_text": "You brought her back! Never mind the hole, I've got a man for holes. I've chalked you up. You're on the post, look, right under the twelve.\n\nHe put the lid back on? I'll have to tell the cooks. I've had them leave a pot out for him, at the end of the quay, and it's gone in the morning, and he's washed it. It isn't enough, though. He'll be up again to see where it comes from.",
+      "requires_quests": [
+        "sot_the_ghost_skimmer"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "giver": "sot_quay",
+        "kind": "thunvald",
+        "weekly": true
+      }
+    }
+  ]
+}

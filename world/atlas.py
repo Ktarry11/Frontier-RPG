@@ -301,6 +301,8 @@ def build_catalogue():
 
 #: the leviathans' page: seven bosses in seven maps, with nothing to walk into
 LEVIATHANS = "The Seven Leviathans"
+#: where a page of bosses who stand out in the open is
+PAGE_IS_IN = {"The Nine of Thunvald": "All over Thunvald"}
 _RAIDS = None
 
 
@@ -324,7 +326,7 @@ def raid_runs():
                        "bosses": lev, "hidden": False, "kind": "raid"})
         # a page of bosses who stand out in the open somewhere else: "raid_page" on the creature (the Unwound Hours' seven)
         for page in sorted({d["raid_page"] for d in cre.values() if d.get("raid_page")}):
-            _RAIDS.append({"run": page, "parts": [page], "parent": "The Unwound Hours", "levels": [60, 60],
+            _RAIDS.append({"run": page, "parts": [page], "parent": PAGE_IS_IN.get(page, "The Unwound Hours"), "levels": [60, 60],
                            "bosses": [n for n, d in cre.items() if d.get("raid_page") == page], "hidden": False, "kind": "raid"})
     return _RAIDS
 

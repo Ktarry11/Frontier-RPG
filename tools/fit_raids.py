@@ -57,7 +57,9 @@ GOALS.update({"Hrafnir Ironhook": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("Harve
 GOALS.update({"Haldan, the Forge King": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("The Kings' Champions", "High King Eystein", "Nidgrim, the House-Eater", "Aurvald, the Lantern King")},
               **{n: _T2B for n in ("Morkvind, the Night Lord", "Vigmar, the Last Giant")}, "Himmelhval, the Broken Chain": (86, 0.4, 24, 5.0)})
 GOALS.update({"Gholm Shellbreaker": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("Moragh the Lurker", "Velissa Blacktide")}, "Uthgar, King of the Deep": (86, 0.4, 23, 5.0)})
-STARS = {"himmelhval": 66, "three_nights": 66, "longfall": 66}
+GOALS.update({n: _T2 for n in ("Steingrund, the Walking Mountain", "Valkra, the Thunderbird", "Azhar of the Golden Mask", "Kagemori, the Moonlit Blade", "Amberis, the Hive Queen", "Cindrak, the Comet Drake",
+                               "Brannok of the Lava", "Mahagan the War Elephant", "Skagrath the Kraken")})
+STARS = {"t2_hunts": 66, "himmelhval": 66, "three_nights": 66, "longfall": 66}
 UF, SC = "The Underforge of the First House", "The Sunless Call"
 RAIDS = {
     "longfall": ("Longfall", [["Gholm Shellbreaker"], ["Moragh the Lurker"], ["Velissa Blacktide"], ["Uthgar, King of the Deep"]]),
@@ -79,6 +81,8 @@ RAIDS = {
                         ["Forgemaster Ilvane Ostra"], ["Thrundvar, the Engine That Hungers"]]),
     "leviathans": (None, [["The Pale Shark"], ["The Lure"], ["Grandmother Coil"], ["The Bell Mother"], ["The Trench Ghost"],
                           ["The Walking Hill"], ["The Boiling Fist"]]),
+    "t2_hunts": (None, [["Steingrund, the Walking Mountain"], ["Valkra, the Thunderbird"], ["Azhar of the Golden Mask"], ["Kagemori, the Moonlit Blade"], ["Amberis, the Hive Queen"], ["Cindrak, the Comet Drake"],
+                        ["Brannok of the Lava"], ["Mahagan the War Elephant"], ["Skagrath the Kraken"]]),
     "caverns": (None, [["The First Animal"], ["The Last Wave"], ["Lord Aelthas of the Lanterns"], ["The Farseer Who Noticed"], ["The Governor of Kalimdor"],
                        ["The Last Warchief"], ["Morrigan's Champion"]]),
 }
@@ -270,7 +274,7 @@ def main():
             import fit_raid_tiers
             rig = fit_raid_tiers.Rig()
             rig.stars = STARS[raid]
-        if a.trash or not (a.only or a.report or a.bosses or raid in ("leviathans", "caverns")):
+        if a.trash or not (a.only or a.report or a.bosses or raid in ("leviathans", "caverns", "t2_hunts")):
             row = fit_trash(rig, raid, zone, max(2, a.fights // 3))
             if not a.dry_run:
                 save(raid, row, "trash")
@@ -290,7 +294,7 @@ def main():
                     cells.append(f"{policy} {cap}: {w:4.0%} {d:.1f} dead {t:3.0f}")
                 print(f"{names[0][:28]:29s}" + "  |  ".join(cells), flush=True)
                 continue
-            place = min(1.0, i / max(1, sum(b[0] not in MINI for b in bosses) - 1)) if raid != "leviathans" else 0.4
+            place = min(1.0, i / max(1, sum(b[0] not in MINI for b in bosses) - 1)) if raid not in ("leviathans", "t2_hunts") else 0.4
             want = WIN_FIRST + (WIN_LAST - WIN_FIRST) * place
             row = fit(rig, zone, names, want, a.fights)
             if not a.dry_run:

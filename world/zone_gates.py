@@ -89,6 +89,7 @@ ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
     "Himmelhval", "Himmelhval: The Cutting Floor", "Himmelhval: The Red Halls", "Himmelhval: The Heart",          # the first T2 raid (docs/himmelhval_raid.md)
     "The Three Nights", "The Three Nights: No Lamps Lit", "The Three Nights: The Last of the Ground",          # and the second
     "Longfall", "Longfall: The Ship on Her Side",          # and the third
+    "The Nine of Thunvald",          # not a map: the Atlas's page for the nine who stand out in the open (docs/t2_hunts.md)
     # the mythic wings (docs/mythic_design.md)
     "The Upturned Keel: The Crow's Nest", "The Hollow Reeve: The Right-Hand Pocket", "The Tithe Barn: The Tenth Part", "The Ninth Mill: The Old Pair",
     "The Night Hall: The Outside of the Door", "The Long Barrow: The First Grave", "The Long Feast: Under the Table", "The Rain-Wives' Hall: The Bowls",

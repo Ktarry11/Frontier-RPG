@@ -17270,6 +17270,20 @@
         "description": "It's gray and it's greasy, and one hank of it would do you for a blanket.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "skvq_wool",
+        "name": "Armful of Fell-Wool",
+        "category": "quest",
+        "description": "It crackles. All of the hair's standing up on the back of your neck.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "skvq_down",
+        "name": "Fleece Off the Underneath",
+        "category": "quest",
+        "description": "It's the soft bit. It hardly crackles at all.",
+        "chance": 0.75
       }
     ],
     "Sky Ray": [
@@ -17281,6 +17295,13 @@
         "description": "It's as thin as a leaf, and it's always trying to go up.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "skvq_barb",
+        "name": "Ray's Barb",
+        "category": "quest",
+        "description": "It's as light as a straw, and there's a color in it that you only get right at the top of the sky.",
+        "chance": 0.75
       }
     ],
     "Gutter of Skarde's": [
@@ -17292,6 +17313,14 @@
         "description": "It's a brass fitting off a ship, and somebody's worn it smooth with his thumb.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "skvq_shoe",
+        "name": "Very Small Shoe",
+        "category": "quest",
+        "description": "It's a left one, and it's got a brass buckle. It was in with the bait. Somebody's written 'Pell' on the inside.",
+        "chance": 0.12,
+        "starts_quest_id": "skv_other"
       }
     ],
     "Shadeless Vulture": [
@@ -17910,6 +17939,13 @@
         "name": "Sword From the Bottom",
         "category": "quest",
         "description": "It's gone green, and there's a mussel on it. Somebody let go of it when he'd lost.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "skvq_herring",
+        "name": "Herring, Slightly Used",
+        "category": "quest",
+        "description": "It's got teeth marks in it. It's still trying to leave.",
         "chance": 0.75
       }
     ],
@@ -19384,6 +19420,13 @@
         "description": "It's a brass fitting off a ship, and somebody's worn it smooth with his thumb.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "skvq_ore",
+        "name": "Lump of Drop-Iron",
+        "category": "quest",
+        "description": "It was a plowshare, or it was a gate. There's a maker's name on it, and it's nobody from up here.",
+        "chance": 0.75
       }
     ],
     "Antler Hare": [
@@ -21026,6 +21069,33 @@
         "name": "Finger of Lit Reef",
         "category": "quest",
         "description": "It goes blue if you talk to it.",
+        "chance": 0.75
+      }
+    ],
+    "Rower Who Got Up": [
+      {
+        "item_id": "skvq_rivet",
+        "name": "Rivet Off a Keel",
+        "category": "quest",
+        "description": "It's as long as your forearm, and it's stamped with a straight line. It's so cold that it's furry.",
+        "chance": 0.75
+      }
+    ],
+    "Skar Eagle": [
+      {
+        "item_id": "skvq_feather",
+        "name": "Tail Feather, Good Length",
+        "category": "quest",
+        "description": "You could use it as a paddle. You've got to carry it over your shoulder.",
+        "chance": 0.75
+      }
+    ],
+    "Bailer Who Got Up": [
+      {
+        "item_id": "skvq_bucket",
+        "name": "Bailer's Bucket",
+        "category": "quest",
+        "description": "You could sit in it, and have room for your knees. It's bone dry.",
         "chance": 0.75
       }
     ]

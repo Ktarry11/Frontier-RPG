@@ -151,6 +151,26 @@ LORE = {
                          "have sounded like.",
     "Uthgar, King of the Deep": "He was thrown over the edge of the sky for theft. It's four miles to the water and four more to the bottom, and when he got there he stood up, and he looked round at everything that had come down before him, and he said "
                                 "that it was his. Then he found the end of a chain. It goes up a very long way, and there's a harbor tied to it.",
+    # ------------------------------------------------------------------ the nine out in the open (tools/build_t2_hunts.py)
+    "The Nine of Thunvald": "Somebody in Thunvald's got something the size of a house at the bottom of the garden. There are nine of them, in nine countries, and not one of them's from the same place. People there don't make a fuss about it. They'd just "
+                            "like to have one quiet week.",
+    "Steingrund, the Walking Mountain": "He's a hill, and he's lost his place. He used to go round the edges of Haugland on his way there, wherever it is. There's a wood on him, and a pond, and a heron's lived on his shoulder for thirty years, and "
+                                        "he's no idea about any of you.",
+    "Valkra, the Thunderbird": "She's at the front of every storm that comes up the coast, looking for something, and she gets to the end of the land and she turns round. Kuruk used to think that thunder was somebody being called in for their dinner. "
+                               "There isn't anybody calling her.",
+    "Azhar of the Golden Mask": "He'll sell you anything, and it's never his. He's got a carpet, and a hammer, and forty empty chairs, and he's never once been seen without the mask. Somebody did see under it. They said that it was another mask, and that "
+                                "it looked surprised.",
+    "Kagemori, the Moonlit Blade": "He's fought four hundred of the best that there are, in more countries than he can remember the names of, and he's been hoping every time. He bows, and he asks after your family, and he shows you what he's going to do before "
+                                   "he does it. He'd so like somebody to stop him.",
+    "Amberis, the Hive Queen": "The bees in Sunnavang are as big as dogs, and they've all got the one mother. She had the red fields to herself for years. Then somebody grew a bit of plain barley, with nothing on it, and she's gone and sat down in the middle.",
+    "Cindrak, the Comet Drake": "He goes round. It takes him a long time, and he's on fire at one end and frozen at the other, and there's nowhere to sit down out there. He found the Bare Point a few hundred years ago. He sings when he's happy, "
+                                "and things come down to see who it is.",
+    "Brannok of the Lava": "Brannok and Surtrek had words, a thousand years ago, over which of them was to have the big chimney. They've sat in one each ever since, and that's what the smoke is. Nobody's allowed to be rude about either of "
+                           "them except the other one.",
+    "Mahagan the War Elephant": "Kesara the Warlord's taken nine cities, and she's got a map with a tenth on it. It's a very old map. Mahagan's carried her to every one of them. He'd stopped enjoying it by the third, and he's never known how to "
+                                "bring it up.",
+    "Skagrath the Kraken": "He's lived under Sotviken harbor since before there was a harbor. It's always been too bright for him up there. He isn't angry with ships. He's only got the one way of finding out what's in a thing, and it's to take "
+                           "the lid off.",
     # ------------------------------------------------------------------ the leviathans
     "The Seven Leviathans": "There are seven things in the sea that are too big for a boat's crew and too old to stay dead. Kill one and it's back within the week, and "
                             "nobody's worked out how. The people who live down there have stopped asking. They pay by the week.",

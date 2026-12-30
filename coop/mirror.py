@@ -123,6 +123,7 @@ def apply(eng, snap):
             o.row = st["row"]
         o._enc_place = e.get("place")
         o._looks_like = e.get("looks")
+        o._called, o._drawn_big = e.get("called"), bool(e.get("big"))
         effects = []
         for d in st.get("eff") or []:
             try:

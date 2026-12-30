@@ -202,6 +202,13 @@ try:
 except (OSError, ValueError):
     pass
 
+# THE NINE OF THUNVALD (tools/build_t2_hunts.py): tier 2's nine out in the open, three of nine at 86
+try:
+    _T2H = _json.loads((_Path(__file__).resolve().parent.parent / "data/loot/t2_hunts_loot.json").read_text(encoding="utf-8"))
+    MULTI_DROP.update({b: 3 for b in _T2H if not b.startswith("_")})
+except (OSError, ValueError):
+    pass
+
 #: Bosses whose loot IS another boss's loot. The Admiral and the
 #: Fleet-Captain are one encounter standing in one cabin, so they share one
 #: hoard: three items off her table, and nothing of his own. Without this he

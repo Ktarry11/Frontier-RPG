@@ -2093,7 +2093,7 @@ class CombatScreen(BaseScreen):
             # scaled down, so the 20px is worth more there than anywhere else.
             # A name that won't fit its card drops to the small font, and past that loses letters, so two plates
             # never run into each other.
-            plate, size = f"{foe.name} (Lvl {foe.level}){suffix}", "normal"
+            plate, size = f"{getattr(foe, '_called', None) or foe.name} (Lvl {foe.level}){suffix}", "normal"
             if self.renderer.font_normal.size(plate)[0] > card_w:
                 size = "small"
                 if self.renderer.font_small.size(plate)[0] > card_w:
@@ -2706,7 +2706,7 @@ class CombatScreen(BaseScreen):
     def _big_foes(self):
         """The bosses that get drawn big: everyone standing who's a boss, up to three (more than that is a crowd). On the
         result screen, the ones that were."""
-        foes = [e for e in self.combat_engine.enemies if getattr(e, "is_boss", False)]
+        foes = [e for e in self.combat_engine.enemies if getattr(e, "is_boss", False) or getattr(e, "_drawn_big", False)]          # (a boss's brother: combat/encounters/t2_hunts.py)
         foes = [e for e in foes if e.is_alive()] or foes
         return foes if len(foes) <= 3 else []
 

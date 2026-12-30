@@ -6411,7 +6411,8 @@ for _sid in ('abomination_1 abomination_2 banshee ghoul_1 ghoul_gaunt hg_boss_ar
 for _sid in SHEETS["thunvald_raid_bosses"] + [x for x in SHEETS["t2_bosses_second"] if x.startswith("t2_")]:
     SPARE.setdefault(_sid, "a T2 raid boss of Kyle's, waiting for its raid")
 for _sid in ("young_king champion_harpoon champion_flail champion_storm high_king house_eater dark_lantern night_lord last_giant himmelhval_raging "          # the Three Nights (tools/build_three_nights.py)
-             "shellbreaker lurker siren deep_king").split():          # and Longfall (tools/build_longfall.py)
+             "shellbreaker lurker siren deep_king "          # Longfall (tools/build_longfall.py)
+             "walking_mountain thunderbird masked_auctioneer moonlit_blade moonlit_blade_final hive_queen comet_drake lava_brother ash_brother warlord war_elephant kraken").split():          # and the nine out in the open (tools/build_t2_hunts.py)
     SPARE.pop("t2_boss_" + _sid, None)
 
 # Kyle's sheet 10 (17 Nov 2026): the hidden places' creatures and three of their people wear it. These have nobody

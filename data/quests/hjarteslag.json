@@ -146,11 +146,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 14,
-            "stamina": 8
+            "agility": 17,
+            "stamina": 10
           },
           "secondary_stats": {
-            "attack_power": 36
+            "attack_power": 25,
+            "crit_chance_physical": 7
           },
           "armor_value": 176,
           "required_level": 60,
@@ -167,10 +168,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 17
           },
           "secondary_stats": {
-            "spell_power": 28
+            "spell_power": 22,
+            "haste": 6
           },
           "armor_value": 0,
           "required_level": 60,
@@ -187,11 +189,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 12,
-            "intellect": 10
+            "agility": 15,
+            "intellect": 13
           },
           "secondary_stats": {
-            "attack_power": 37
+            "attack_power": 25,
+            "crit_chance_physical": 7
           },
           "armor_value": 282,
           "required_level": 60,
@@ -712,11 +715,12 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 39,
-            "intellect": 39
+            "strength": 41,
+            "intellect": 41
           },
           "secondary_stats": {
-            "attack_power": 103
+            "attack_power": 75,
+            "crit_chance_physical": 23
           },
           "armor_value": 1324,
           "required_level": 60,
@@ -758,11 +762,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 26
+            "intellect": 65
           },
           "secondary_stats": {
-            "spell_power": 100,
-            "crit_chance_spell": 40
+            "spell_power": 82,
+            "crit_chance_spell": 23
           },
           "armor_value": 275,
           "required_level": 60,

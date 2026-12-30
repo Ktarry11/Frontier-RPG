@@ -13,7 +13,7 @@ os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 CREATURES, KITS = ROOT / "data/creatures/creatures.json", ROOT / "data/creatures/ability_kits.json"
 SPRITES, ENCOUNTERS, RAIDS = ROOT / "data/raids/raid_sprites.json", ROOT / "data/creatures/encounters.json", ROOT / "data/raids/raids.json"
 #: the loot of the T2 raids, in the order they were written: no two pieces have the same stats in the same slot
-T2_LOOT = ["himmelhval", "three_nights", "longfall"]
+T2_LOOT = ["himmelhval", "three_nights", "longfall", "t2_hunts"]
 
 
 def _read(p):
@@ -65,7 +65,7 @@ def creatures(tag, prefix, parent, rows, sprites, raid, maps, adds=()):
     print(f"{raid['name']}: {len(rows)} creatures and kits written" + (f"; art to come {missing}" if missing else ""))
 
 
-def loot(tag, name, bosses, rows, trash, material, last=None, ilvl=86, top=89):
+def loot(tag, name, bosses, rows, trash=(), material=None, last=None, ilvl=86, top=89, out_name=None):
     """rows: boss -> [(name, slot, what it's made of, a line from tools/build_fallen_bluff_loot.LINES, flavor, proc)]"""
     import importlib
 
@@ -75,14 +75,16 @@ def loot(tag, name, bosses, rows, trash, material, last=None, ilvl=86, top=89):
     out = {"_notes": f"{name} (tools/build_{tag}_loot.py). Item level {ilvl}" + (f", and {last}'s are {top}." if last else ".")}
     for b in bosses:
         out[b] = [_make(r, ta, tw, top if b == last else ilvl) for r in rows[b]]
-    out["_trash_epics"] = [_make(r, ta, tw, ilvl) for r in trash]
-    out["_material"] = material
-    mine = [r for rs in rows.values() for r in rs] + trash
+    if trash:
+        out["_trash_epics"] = [_make(r, ta, tw, ilvl) for r in trash]
+    if material:
+        out["_material"] = material
+    mine = [r for rs in rows.values() for r in rs] + list(trash)
     names = [r[0] for r in mine]
     seen, same = {}, []
     for other in T2_LOOT[:T2_LOOT.index(tag)] if tag in T2_LOOT else T2_LOOT:
         m = importlib.import_module(f"tools.build_{other}_loot")
-        seen.update({(r[1], r[2], r[3]): f"{r[0]} ({other})" for rs in list(m.LOOT.values()) + [m.TRASH] for r in rs})
+        seen.update({(r[1], r[2], r[3]): f"{r[0]} ({other})" for rs in list(m.LOOT.values()) + [list(getattr(m, "TRASH", ()))] for r in rs})
     for r in mine:
         k = (r[1], r[2], r[3])
         if k in seen:
@@ -94,7 +96,7 @@ def loot(tag, name, bosses, rows, trash, material, last=None, ilvl=86, top=89):
         for r in mine:                                          # and what it could have in place of it
             free[(r[2], r[1])] = [x for x in free.get((r[2], r[1]), []) if x != r[3]]
         raise SystemExit(f"named twice: {twice}; the same line in the same slot:\n  " + "\n  ".join(f"{x}   (free: {' '.join(free.get(tuple(x.split(': ')[-1].split(' ')[:2]), []))})" for x in same))
-    _write(ROOT / f"data/loot/raid_{tag}_loot.json", out)
+    _write(ROOT / f"data/loot/{out_name or 'raid_' + tag}_loot.json", out)
     print(f"{name} loot: {len(names)} items written")
 
 
@@ -106,7 +108,7 @@ def free_lines(tag=None):
     used = {}
     for other in T2_LOOT[:T2_LOOT.index(tag)] if tag in T2_LOOT else T2_LOOT:
         m = importlib.import_module(f"tools.build_{other}_loot")
-        for rs in list(m.LOOT.values()) + [m.TRASH]:
+        for rs in list(m.LOOT.values()) + [list(getattr(m, "TRASH", ()))]:
             for r in rs:
                 used.setdefault((r[2], r[1]), set()).add(r[3])
     return {k: [x for x in LINES if x not in v] for k, v in used.items()}

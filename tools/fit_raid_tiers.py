@@ -117,7 +117,7 @@ def save(tier, kind, name, row):
 def goal_of(raid, bosses, i, names, tier):
     """(share of wins wanted, actions a member) as tools/fit_raids.py has it for Normal."""
     name = names[0]
-    place = min(1.0, i / max(1, sum(b[0] not in F.MINI for b in bosses) - 1)) if raid not in ("leviathans",) else 0.4
+    place = min(1.0, i / max(1, sum(b[0] not in F.MINI for b in bosses) - 1)) if raid not in ("leviathans", "t2_hunts") else 0.4
     want = F.WIN_FIRST + (F.WIN_LAST - F.WIN_FIRST) * place
     goal, want = F.MINI.get(name, (F.ACTIONS, want))
     if name in F.GOALS:

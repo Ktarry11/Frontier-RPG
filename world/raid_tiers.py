@@ -53,9 +53,9 @@ def _tm(tm=None):
 
 
 # ------------------------------------------------------------------------------- the ones who aren't in a raid
-#: THE HUNTS: the sea's seven leviathans by the Far Shores, and the Unwound Hours' seven. Each is a raid of one boss, fought out in the open for a quest a week (world/quest_fights.py), so
+#: THE HUNTS: the sea's seven leviathans by the Far Shores, the Unwound Hours' seven, and the nine of Thunvald. Each is a raid of one boss, fought out in the open for a quest a week (world/quest_fights.py), so
 #: the difficulty's picked where it's fought. Kyle, 26 Dec 2026: "Same with farshore raids", "Don't forget about farshore raids getting stronger".
-HUNT_FIGHTS = ("lev_", "cvf_")
+HUNT_FIGHTS = ("lev_", "cvf_", "thf_")
 
 
 def hunt_of(fight_id):

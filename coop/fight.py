@@ -267,6 +267,10 @@ class HostFight:
                     entry["place"] = c._enc_place
                 if getattr(c, "_looks_like", None):
                     entry["looks"] = c._looks_like
+                if getattr(c, "_called", None):
+                    entry["called"] = c._called
+                if getattr(c, "_drawn_big", False):
+                    entry["big"] = 1
                 if side == "pet":
                     owner = getattr(c, "owner", None)
                     entry["owner_n"] = self.num(owner) if owner is not None else None

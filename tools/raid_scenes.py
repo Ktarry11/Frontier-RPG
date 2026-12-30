@@ -96,6 +96,10 @@ def moon(px, at=(.70, .16), r=.055, color=(.93, .92, 1.0), shut=0.0):
     a = px.shape[1] / px.shape[0]
     d = np.hypot((x - at[0]) * a, y - at[1])
     disc = np.clip((r - d) * 260, 0, 1)
+    if r > .1:                                                  # a big one has got its seas on
+        for mx, my, mr in ((-.35, -.25, .34), (.28, -.40, .22), (.10, .22, .40), (-.42, .38, .18), (.52, .16, .16)):
+            dd = np.hypot((x - at[0]) * a - mx * r, y - at[1] - my * r)
+            disc = disc * (1 - .20 * np.clip((mr * r - dd) / (.30 * mr * r), 0, 1))
     c = np.array(color, np.float32)
     halo = np.exp(-np.maximum(d - r, 0) * (11 if shut < .9 else 17))[..., None]
     if shut:
@@ -152,6 +156,17 @@ SCENES = {
     "lf_dark_three": lambda: middle(middle(middle(edges(deep(load("th_behind"), (.36, .44, .90), .36, 0, 9, 40), .6, .5), LAMP, (.70, .28), (.10, .17), .85), LAMP, (.22, .42), (.08, .14), .7), LAMP, (.48, .16), (.07, .12), .6),
     "lf_hall": lambda: deep(load("th_drownedtemple"), (.50, .72, 1.18), .86, .16, 11), "lf_hall_sleep": lambda: edges(deep(load("th_drownedtemple"), (.72, .52, 1.26), .58, .10, 12, 90), .6, .5), "lf_hall_choir": lambda: middle(deep(load("th_drownedtemple"), (.46, .92, .96), .74, .42, 13, 120), (.42, .98, .86), (.5, .40), (.24, .44), .34),
     "lf_throne": lambda: deep(SHIP(), (.46, .92, 1.10), 1.25, .20, 15), "lf_throne_still": lambda: edges(deep(SHIP(), (.40, .60, 1.20), .82, .06, 16, 30), .6, .5), "lf_throne_hands": lambda: floor_glow(deep(SHIP(), (.44, .90, .78), .86, .05, 17, 140), (.25, .95, .70), .60, .55),
+    # ------------------------------------------------ the Nine of Thunvald
+    "hu_mountain": lambda: light(load("th_mounds"), (1.0, 1.0, 1.02), 1.0), "hu_mountain_dust": lambda: middle(light(load("th_mounds"), (1.02, .92, .80), .80, .30), (.78, .64, .46), (.5, .62), (.7, .30), .34), "hu_mountain_down": lambda: edges(light(load("th_mounds"), (1.10, .80, .66), .66, .15), .5),
+    "hu_storm": lambda: light(load("hb_thunderhead"), (1.0, 1.0, .98), .98), "hu_storm_black": lambda: bolts(light(load("hb_thunderhead"), (.62, .70, 1.04), .56, .35), ((.24, 31), (.72, 33)), foot=.62), "hu_storm_gold": lambda: bolts(light(load("hb_thunderhead"), (1.22, .98, .66), .84, .45), ((.12, 35), (.50, 36), (.88, 37)), (1.0, .86, .50), foot=.66),
+    "hu_sale": lambda: light(load("th_whitedunes"), (1.12, .86, .76), .82), "hu_sale_torches": lambda: middle(middle(light(load("th_whitedunes"), (.62, .60, 1.0), .50, .3), (1.0, .52, .16), (.14, .74), (.16, .30), .55), (1.0, .52, .16), (.86, .74), (.16, .30), .55),
+    "hu_sale_gold": lambda: middle(light(load("th_whitedunes"), (1.24, .96, .50), .72, .5), (1.0, .80, .34), (.5, .40), (.36, .36), .40),
+    "hu_duel": lambda: light(load("th_duelisle"), (1.02, .98, 1.0), .98), "hu_duel_wind": lambda: light(load("th_reedisles"), (.80, .88, 1.10), .70, .2), "hu_duel_moon": lambda: moon(edges(light(load("th_reedisles"), (.70, .60, 1.24), .46, .35), .5), at=(.50, .20), r=.13, color=(.80, .70, .96)),
+    "hu_barley": lambda: light(load("th_barley"), (1.04, 1.02, .92), 1.06), "hu_barley_swarm": lambda: edges(light(load("th_barley"), (1.12, .84, .56), .72), .6, .5), "hu_barley_royal": lambda: middle(light(load("th_barley"), (1.26, .94, .48), .86), (1.0, .74, .20), (.5, .42), (.34, .40), .45),
+    "hu_comet": lambda: light(load("th_barepoint"), (.86, .96, 1.22), .96), "hu_comet_falling": lambda: floor_glow(light(load("th_barepoint"), (1.0, .92, 1.06), .80), (1.0, .46, .16), .55, .9), "hu_comet_all": lambda: floor_glow(bolts(light(load("th_barepoint"), (1.08, .80, .74), .72), ((.18, 41), (.44, 42), (.70, 43), (.92, 44)), (1.0, .60, .28), foot=.40), (1.0, .38, .10), .52, 1.5),
+    "hu_ridge": lambda: light(load("sg_cauldron"), (.80, .84, .92), .74, .45), "hu_ridge_lava": lambda: light(load("sg_cauldron"), (1.06, .96, .90), .96), "hu_ridge_both": lambda: edges(middle(light(load("sg_cauldron"), (1.26, .82, .64), 1.0), (1.0, .52, .16), (.5, .34), (.30, .34), .45), .5),
+    "hu_steppe": lambda: light(load("th_steppe"), (1.0, 1.0, 1.0), .98), "hu_steppe_red": lambda: light(load("th_steppe"), (1.16, .82, .68), .78, .1), "hu_steppe_dusk": lambda: edges(light(load("th_steppe"), (1.04, .60, .72), .54, .15), .55),
+    "hu_deck": lambda: light(load("th_skyquay"), (1.0, .98, 1.0), .96), "hu_deck_ink": lambda: edges(light(load("th_skyquay"), (.52, .58, .98), .50, .3), .75, .4), "hu_deck_storm": lambda: bolts(light(load("th_skyquay"), (.72, .70, 1.02), .58, .3), ((.12, 51), (.38, 52)), foot=.55),
     # ------------------------------------------------ Himmelhval
     "hv_ship_wind": lambda: light(load("th_hvalship"), (.78, .88, 1.10), .74, .3), "hv_ship_storm": lambda: bolts(light(load("th_hvalship"), (.70, .78, 1.12), .58, .4), ((.30, 6), (.56, 14))),
     "hv_cut_smoke": lambda: middle(light(load("th_redcut"), (1.16, .84, .62), .90), (1.0, .44, .12), (.5, .55), (.42, .22), .42), "hv_cut_fire": lambda: floor_glow(middle(light(load("th_redcut"), (1.22, .70, .48), .86), (1.0, .36, .06), (.5, .52), (.5, .24), .6), (1.0, .34, .05), .64, 1.1),
