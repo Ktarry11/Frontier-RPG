@@ -138,7 +138,8 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | The T2 class sets, and four more ranks for the class weapons | Built (29 Dec): 32 sets, 85 versions, 510 pieces | `docs/t2_class_sets.md` |
 | The island's own factions | **Done, 30 Dec.** Eleven, each with its shelf, mount, tabard and title, and locked with the rest | `docs/thunvald_factions.md` |
 | Crafting from 325 to 350 | Built (30 Dec): thirteen new materials, a new rank and 339 recipes | `docs/thunvald_crafting.md` |
-| The painted map of Thunvald | Not started | |
+| The painted map of Thunvald | **Done, 30 Dec.** One island, painted by Kyle over the layout | `tools/world_map_base.py`, `data/world/world_map_painted.json` |
+| Battle backgrounds for step 4 (12 of Kyle's paintings) | **Done, 30 Dec.** The 17 raid scenes made from them are repainted too | `tools/thunvald_paintings.py` (TE1 to TE3), `tools/raid_scenes.py` |
 
 ## What a zone has before it's called done
 A brief, a map (240 wide or more), a town, about 35 quests with one chain that leaves the zone, three rares, at least one dungeon with four to six bosses and a heroic-only one, a cave, gathering, Storied pieces and backgrounds. For step 4, its mythic wings and callboards go in with it.

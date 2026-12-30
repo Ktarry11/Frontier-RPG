@@ -22,6 +22,8 @@ SHEETS = {
     "TB8": ("th_mounds", "th_speaking", "th_longbarrow", "th_hanging"),
     # step 2 (docs/thunvald_step2_background_prompts.md)
     "TC1": ("th_canopyfloor", "th_ropetown", "th_deepgorge", "th_drownedtemple"), "TC2": ("th_duelisle", "th_shieldcamp", "th_glasslake", "th_oathstone"), "TC3": ("th_whitedunes", "th_carversquarter", "th_sandfall", "th_insideface"),
+    # step 4 (30 Dec 2026)
+    "TE1": ("th_lamptown", "th_skyquay", "th_renderyard", "th_rosegarden"), "TE2": ("th_paledowns", "th_chainfort", "th_lanternreef", "th_drumhold"), "TE3": ("th_crownband", "th_waiting", "th_longaudience", "th_barepoint"),
     "TC4": ("th_stormcoast", "th_rodtown", "th_jarhouse", "th_undercloud"), "TC5": ("th_fen", "th_ironworks", "th_stilts", "th_wrongpool"),
 }
 #: name: (the painting it's made from, turned round, how gray 0..1, color, light)
@@ -53,16 +55,16 @@ BORROW = {
     "th_fenroad": ("wl_marsh", 1, .15, (.86, .96, 1.16), .84), "th_vakaby": ("wl_marsh", 0, .30, (.92, .92, 1.20), .64), "th_ironbeds": ("wl_marsh", 0, .30, (1.26, .92, .74), .84), "th_cuttings": ("wl_marsh", 1, .40, (1.10, .96, .84), .70),
     "th_sunkhall": ("th_hall", 1, .60, (1.08, .98, .80), .72), "th_skypool": ("hb_low_sky", 1, .0, (.96, 1.0, 1.08), 1.0), "th_rustcave": ("mossy_dungeon", 0, .60, (1.46, .86, .62), .90), "th_eelbank": ("mossy_dungeon", 1, .20, (.88, 1.0, 1.02), .80),
     # Sotviken borrows until its own are painted
-    "th_lamptown": ("ev_streets", 1, .10, (1.14, .86, .84), .96), "th_skyquay": ("th_edge", 1, .10, (1.16, .88, .86), 1.0), "th_longstore": ("cb_bonded_vaults", 1, .20, (1.16, .80, .72), .74), "th_renderyard": ("ey_works", 1, .0, (1.06, .94, .90), .96),
-    "th_rosegarden": ("dm_capital_gardens", 1, .30, (1.18, .82, .84), .94), "th_redrun": ("ey_works", 0, .10, (1.0, .84, .84), .70), "th_lampcellar": ("cc_vats", 1, .0, (1.20, .90, .58), .96), "th_sailfield": ("ey_white", 1, .40, (1.06, .94, 1.0), .96),
+    "th_longstore": ("cb_bonded_vaults", 1, .20, (1.16, .80, .72), .74), 
+    "th_redrun": ("ey_works", 0, .10, (1.0, .84, .84), .70), "th_lampcellar": ("cc_vats", 1, .0, (1.20, .90, .58), .96), "th_sailfield": ("ey_white", 1, .40, (1.06, .94, 1.0), .96),
     # and so does Hjarteslag
-    "th_paledowns": ("hb_salt_mirror", 1, .10, (.94, 1.0, 1.06), .94), "th_chainfort": ("th_edge", 0, .30, (.82, .94, 1.20), .94), "th_drumfield": ("st_ashvent", 1, .30, (.72, .90, 1.34), .90), "th_lanternreef": ("bn_canal", 1, .0, (.86, 1.0, 1.24), .90), "th_goldmeres": ("hb_salt_mirror", 0, .10, (1.24, 1.02, .66), .92),
+    "th_drumfield": ("st_ashvent", 1, .30, (.72, .90, 1.34), .90), "th_goldmeres": ("hb_salt_mirror", 0, .10, (1.24, 1.02, .66), .92),
     "th_hvalship": ("th_chainfort", 1, .10, (1.02, .92, 1.14), .92), "th_hvalhalls": ("st_heartwood", 1, .25, (1.34, .60, .58), .84), "th_hvalheart": ("cb_rootmothers_hollow", 1, .55, (1.36, .58, .56), .96),      # the raid (docs/himmelhval_raid.md)
-    "th_redcut": ("ey_works", 1, .10, (1.12, .86, .84), .84), "th_drumhold": ("th_hall", 0, .30, (.72, .92, 1.32), .84), "th_drumskin": ("cv_red_court", 1, .80, (.86, .98, 1.26), 1.10), "th_gills": ("bn_canal", 0, .30, (1.06, .98, 1.10), .96), "th_firsthook": ("ey_works", 0, .10, (1.10, .72, .62), .70),
+    "th_redcut": ("ey_works", 1, .10, (1.12, .86, .84), .84), "th_drumskin": ("cv_red_court", 1, .80, (.86, .98, 1.26), 1.10), "th_gills": ("bn_canal", 0, .30, (1.06, .98, 1.10), .96), "th_firsthook": ("ey_works", 0, .10, (1.10, .72, .62), .70),
     # and Kongsfall, where it's always night
-    "th_crownband": ("hb_falling_star", 1, .0, (1.16, .98, .86), 1.02), "th_waiting": ("hb_dark_quarter", 1, .15, (1.30, 1.04, .66), 1.02), "th_highsteps": ("hb_falling_star", 0, .35, (.82, .90, 1.24), .78), "th_barepoint": ("hb_dark_quarter", 0, .85, (.90, .94, 1.10), .82),
+    "th_highsteps": ("hb_falling_star", 0, .35, (.82, .90, 1.24), .78), 
     "th_kingsbarley": ("th_barley", 1, .0, (1.0, .96, .92), .92), "th_kingssea": ("th_shingle", 1, .10, (.62, .74, 1.12), .72), "th_kingssnow": ("th_snowline", 1, .10, (.66, .76, 1.14), .74), "th_kingswood": ("th_birches", 1, .0, (1.06, .92, .74), .84), "th_kingsfire": ("th_longfire", 1, .0, (1.06, .92, .86), .92),
-    "th_longaudience": ("dm_evening_before", 1, .15, (1.02, .94, .90), .86), "th_cloakroom": ("cb_athenaeum_sealed_wing", 1, .30, (1.14, .98, .82), .96), "th_underthegold": ("cb_brightvein", 1, 1.0, (1.42, 1.06, .46), 1.0),
+    "th_cloakroom": ("cb_athenaeum_sealed_wing", 1, .30, (1.14, .98, .82), .96), "th_underthegold": ("cb_brightvein", 1, 1.0, (1.42, 1.06, .46), 1.0),
 }
 PAINTED = {n for ns in SHEETS.values() for n in ns}
 

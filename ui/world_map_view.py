@@ -230,7 +230,7 @@ class WorldMapView:
         if cid not in self._round:
             w, h = art.get_size()
             edge = max(2, w // 50)
-            sides = [pygame.transform.smoothscale(art.subsurface((x, 0, edge, h)), (1, 9)) for x in (0, w - edge)]
+            sides = [pygame.transform.smoothscale(art.subsurface((x, 0, edge, h)), (1, 3 if cid == "thunvald" else 9)) for x in (0, w - edge)]          # (every cloud on Thunvald's edge would be a streak)
             self._round[cid] = [pygame.transform.smoothscale(q, (2, 90)) for q in sides] + [pygame.transform.average_color(sides[0])[:3]]
         left, right, plain = self._round[cid]
         pygame.draw.rect(screen, plain, area)
