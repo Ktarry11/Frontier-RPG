@@ -230,7 +230,7 @@ def resolve_icon(slot=None, armor_type=None, weapon_type=None,
     Seeded throughout, so a fixed item keeps one icon across drops.
     """
     is_epic = rarity in ("epic", "legendary")
-    if icon_exists(explicit) and not (is_epic and not explicit.startswith(EPIC_PREFIX)):
+    if icon_exists(explicit) and not (is_epic and not explicit.startswith((EPIC_PREFIX, "gear_t2"))):          # and the T2 raids' own (tools/slice_t2_icons.py)
         return explicit
     if weapon_type:
         return pick_weapon_icon(weapon_type, seed=seed, rarity=rarity)

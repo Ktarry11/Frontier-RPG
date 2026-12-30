@@ -16,6 +16,6 @@ Thirty-two sets, one a class, and every spec has a version of its own: 85 versio
 
 Hand it to the same people that take T1's. A token off a harder difficulty makes a piece of that difficulty.
 
-The pictures are Kyle's own T1 set art, turned to each T2 set's color (`tools/t2_set_icons.py`). The sets are built by `tools/build_t2_sets.py` and checked by `tools/qa_t2_sets.py`.
+The pictures are Kyle's own, drawn for them (30 Dec 2026, `tools/slice_t2_icons.py`), and so are the raids' weapons, armor and cloaks (`tools/t2_loot_icons.py`). The sets are built by `tools/build_t2_sets.py` and checked by `tools/qa_t2_sets.py`.
 
 **Class weapons** go up with them: four more ranks, 90, 93, 96 and 99, one for each difficulty, and they take the raids' own materials (`world/class_weapons.py`, `docs/class_weapons.md`). None of the T2 rows show until Thunvald's open.

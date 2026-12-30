@@ -98,6 +98,9 @@ def loot(tag, name, bosses, rows, trash=(), material=None, last=None, ilvl=86, t
         raise SystemExit(f"named twice: {twice}; the same line in the same slot:\n  " + "\n  ".join(f"{x}   (free: {' '.join(free.get(tuple(x.split(': ')[-1].split(' ')[:2]), []))})" for x in same))
     _write(ROOT / f"data/loot/{out_name or 'raid_' + tag}_loot.json", out)
     print(f"{name} loot: {len(names)} items written")
+    if (ROOT / "data/items/t2_weapon_icons.json").exists():
+        from tools import t2_loot_icons
+        t2_loot_icons.main()
 
 
 def free_lines(tag=None):

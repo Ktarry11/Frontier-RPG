@@ -22,6 +22,7 @@ os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 
 import build_sea_patterns as SP  # noqa: E402
 import build_sea_recipes as SR  # noqa: E402
+import thunvald_crafting_more as MORE  # noqa: E402
 
 A, W, HOUR = "armor", "weapon", 3600
 S1, S2, S3 = (328, 80, "rare"), (338, 83, "rare"), (350, 86, "epic")
@@ -208,6 +209,15 @@ def made_of(rid, inputs):
 
 
 EXTRA = {g[0]: g[10] for g in GEAR if g[10]}
+# ---- the second helping (tools/thunvald_crafting_more.py)
+GEAR += MORE.GEAR
+STUFF = {"HERB": HERB, "FROST": FROST, "LILY": LILY, "GLASS": GLASS, "SUNSTONE": SUNSTONE, "STARFALL": STARFALL, "BAR": BAR, "STAR": STAR, "SUN": SUN, "PLANK": PLANK}
+_SWAPS = {"sun": {BAR: SUN, GLASS: SUNSTONE}, "star": {BAR: STAR, GLASS: STARFALL}, "titan": {BOLT: TITAN, HERB: LILY}, "wyrm": {HIDE: WYRM}}
+MADE_OF.update({k: _SWAPS[v] for k, v in MORE.MADE.items()})
+
+
+def _real(inputs):
+    return {STUFF.get(k, k): n for k, n in inputs.items()}
 
 
 def _proc(trig, ch, icd, eid, name, turns, mods, text, stacks=1):
@@ -258,6 +268,7 @@ PROCS = {
     "thc_totem_of_the_weathercock": _proc("on_damage_cast", 15, 5, "thc_about_a_minute", "About a Minute", 4, {"spell_power": 60}, "Your damaging spells have a 15% chance to start the cock crowing: 60 Spell Power for 4 turns. Can't happen again for 5 turns."),
     "thc_link_number_two": _proc("on_weapon_swing", 12, 5, "thc_and_another", "And Another", 5, {"attack_power": 170}, "Your attacks have a 12% chance to add a link: 170 Attack Power for 5 turns. Can't happen again for 5 turns."),
 }
+PROCS.update(MORE.PROCS)
 #: (id, trade, name, inputs, output, how many, skill)
 PROCESS = [("thc_bolt_stormweave", "tailoring", "Bolt of Stormweave", {"cloth_stormweave": 3}, BOLT, 1, 325, None), ("thc_bolt_titanweave", "tailoring", "Bolt of Titanweave", {"cloth_titanweave": 3}, TITAN, 1, 330, None),
            ("thc_bolt_ghostgauze", "tailoring", "Bolt of Ghostgauze", {"cloth_ghostgauze": 3}, GAUZE, 1, 332, None)]
@@ -289,6 +300,26 @@ ENCHANTS = {
     "enchant_2h_falling_star": (_e("Enchant 2H Weapon: Falling Star", "2h", 342, {"attack_power": 34, "crit_rating": 7}, "thc_falling_star", {DUST: 12, LILY: 6, STARFALL: 1}), None),
     "enchant_off_hand_night_light": (_e("Enchant Off-Hand: Night-Light", "off_hand", 346, {"spell_power": 7, "haste_rating": 2}, "thc_night_light", {DUST: 12, FROST: 8, SUNSTONE: 1}, icon="enchant_scroll_weapon_sp_greater"), None),
 }
+
+
+def _scroll(group, title, skill, weights, extra):
+    """A trainer's scroll, sized by the same formula that tools/qa_enchanting.py holds the rest of the book to."""
+    from world import jewelcrafting as J
+    share, costs = SR.load("data/enchanting/enchants.json")["groups"][group]["share"], J.stat_costs()
+    want = 60 * 0.36 * 1.3 * share
+    each = want / sum(w * costs.get(k, 1.0) for k, w in weights.items())
+    stats = {k: max(1, round(each * w)) for k, w in weights.items()}
+    label = {"2h": "2H Weapon", "off_hand": "Off-Hand"}.get(group, group.title())
+    slug = title.lower().replace(" ", "_")
+    cost = {DUST: 8 + (skill - 326) // 5, STUFF[extra]: 2 if extra in ("GLASS", "SUNSTONE", "STARFALL") else 5}
+    if extra in ("GLASS", "SUNSTONE", "STARFALL"):
+        cost[HERB] = 4
+    icon = {"ring": "enchant_scroll_gloves_agi_greater", "off_hand": "enchant_scroll_weapon_sp_greater"}.get(group)
+    return f"enchant_{group}_{slug}", (_e(f"Enchant {label}: {title}", group, skill, stats, "thc_" + slug, cost, icon=icon), None)
+
+
+ENCHANTS.update(_scroll(*row) for row in MORE.SCROLLS)
+ENCHANTS.update({k: (_e(f"Enchant Weapon: {t}", "weapon", sk, {}, "thc_" + k.split("weapon_")[1], {DUST: 14, GLASS: 2, SUNSTONE: 1, HERB: 6}, pr), None) for k, (t, sk, pr) in MORE.BLADES.items()})
 _c = SR._c
 CONSUMABLES = [
     ("health_potions", _c("thc_potion_big_swig", "Giant's Swig", "health_potion", "It's one swallow, for a giant. You'll want both hands.", effect_value=2500, effect_duration=0, level_multiplier=2.6, sell_price=1100)),
@@ -331,6 +362,14 @@ RECIPES = [
     ("thc_cook_rib", "cooking", "thc_meal_behemoth_rib", 2, 328, {"meat_select": 3, "cook_spice": 1}), ("thc_cook_ladder_stew", "cooking", "thc_meal_ladder_stew", 2, 333, {"meat_aged": 3, "herb_golden_sansam": 1, "cook_water": 1}),
     ("thc_cook_starpetal_roll", "cooking", "thc_meal_starpetal_roll", 2, 339, {"egg_giant": 2, HERB: 1, "salt": 1}), ("thc_cook_porridge", "cooking", "thc_meal_grandmothers_porridge", 2, 344, {"meat_marbled": 2, HERB: 1, "cook_water": 1, "salt": 1}),
 ]
+RECIPES += [("thc_make_" + cid[4:], trade, cid, n, skill, _real(inp)) for _k, cid, _n, _t, _d, _kw, _b, trade, n, skill, inp in MORE.GOODS]
+CONSUMABLES += [(kind, _c(cid, nm, typ, words, **kw)) for kind, cid, nm, typ, words, kw, _b, _tr, _n, _sk, _inp in MORE.GOODS]
+for _what, _kind, _typ, _rest, _of in ((MORE.MEALS, "cooked_meals", "meal", "Restores health over 30 seconds while you rest, and leaves you well fed ({}) for 1 hour.", "food"),
+                                       (MORE.DRINKS, "cooked_drinks", "drink", "Restores mana over 36 seconds while you rest, and leaves you refreshed ({}) for 1 hour. A drink's buff stacks with a meal's.", "drink")):
+    for _i, (_n, _s, _d, _b, _sk, _inp) in _what.items():
+        CONSUMABLES.append((_kind, _c(_i, _n, _typ, f"{_d} " + _rest.format(SR._food(_s)), effect_value=3000, effect_duration=30 if _typ == "meal" else 36, cooldown_seconds=2, sell_price=170, buff_category=_of,
+                                      stat_bonuses=dict(_s), buff_duration=HOUR)))
+        RECIPES.append(("thc_cook_" + _i.split("_", 2)[2], "cooking", _i, 2, _sk, _real(_inp)))
 #: four rune families that never had a fourth rank. It's the way the T1 raids' go (tools/build_raid_crafting.py): twice the good of it, and twice the cost. (family, skill, effects, procs, what it says)
 RUNES = [
     ("focus", 328, {"all_damage": 0.14, "aoe_damage": -0.4}, [], "You deal 14% more damage. But your area attacks do 40% less."),
@@ -341,6 +380,7 @@ RUNES = [
     ("precision", 330, {"crit_chance": 7, "crit_damage_pct": -0.35}, [], "+7% critical strike chance. But your crits do 35% less."), ("martyr", 336, {"healing_done": 0.18, "damage_taken_pct": 0.08}, [], "Your heals are 18% stronger. But you take 8% more damage."), ("warding", 341, {"magic_damage_taken_pct": -0.15, "physical_damage_taken_pct": 0.08}, [], "You take 15% less magic damage. But you take 8% more physical damage."), ("second_wind", 347, {"healing_received_pct": -0.08}, [{"trigger": "on_damage_taken", "chance": 12, "icd": 4, "describe": "Being hit can give you a second wind, healing 900.", "heal_flat": 900}],
      "Being hit has a chance to heal you for 900. But heals on you are 8% weaker."),
 ]
+RUNES += MORE.RUNES
 RUNE_INPUTS = {"rune_ink_illusion": 2, "greater_eternal_essence": 5, "nexus_crystal": 1, GLASS: 1, HERB: 4}
 #: consumable -> (the bottle it's made from, hue, color, brightness)
 BOTTLES = {"thc_potion_big_swig": ("sea_potion_sunweed", .99, 1.2, 1.0), "thc_potion_clear_night": ("sea_potion_kelpheart", .68, 1.2, .8), "thc_elixir_long_arm": ("sea_elixir_tides", .05, 1.2, 1.0), "thc_elixir_starpetal": ("sea_elixir_deep_sight", .14, 1.0, 1.2),
@@ -349,6 +389,8 @@ BOTTLES = {"thc_potion_big_swig": ("sea_potion_sunweed", .99, 1.2, 1.0), "thc_po
            "thc_oil_starfall": ("horn_oil_umbral", .6, .5, .8), "thc_oil_sunfire": ("horn_oil_umbral", .06, 1.3, 1.05), "thc_oil_lamplight": ("horn_oil_umbral", .14, 1.0, 1.2),
            "thc_meal_skewers": ("horn_meal_bloodthistle_ribs", .05, 1.0, 1.0), "thc_meal_night_watch_pie": ("raid_meal_saffron_bisque", .08, .8, .9), "thc_meal_long_table": ("raid_feast_forge_hall", .09, 1.0, 1.05),
            "thc_meal_behemoth_rib": ("raid_meal_tidewardens_steak", .02, 1.1, .95), "thc_meal_ladder_stew": ("sea_meal_lanternfish_chowder", .07, 1.1, .9), "thc_meal_starpetal_roll": ("meal_cooked_x16_pie_59", .14, 1.0, 1.1), "thc_meal_grandmothers_porridge": ("raid_meal_survey_camp_stew", .1, .5, 1.15)}
+BOTTLES.update({g[1]: g[6] for g in MORE.GOODS})
+BOTTLES.update({k: v[3] for d in (MORE.MEALS, MORE.DRINKS) for k, v in d.items()})
 FLASK_FROM = "The Heart of Himmelhval"
 
 
@@ -369,7 +411,7 @@ def _cuts():
     """Stormglass has four cuts, the Sunstone seven and the Starfall Diamond one, and nobody had ever been able to mine any of the three."""
     g, r = SR.load("data/jewelcrafting/gems.json"), SR.load("data/jewelcrafting/recipes.json")
     n = 0
-    for raw, first, step in ((GLASS, 326, 5), (SUNSTONE, 327, 3), (STARFALL, 350, 0)):
+    for raw, first, step in ((GLASS, 326, 5), (SUNSTONE, 327, 3), (STARFALL, 350, 0), *((g, sk, st) for g, _o, _c2, sk, st in MORE.STONES)):
         for i, cid in enumerate(k for k, c in g["cut_gems"].items() if c["raw"] == raw):
             s = first + step * i
             r["recipes"]["jc_" + cid] = {"name": g["cut_gems"][cid]["name"], "inputs": {raw: 1}, "skill_required": s, "output": {"kind": "material", "material_id": cid}, "tool": "jewelers_kit",
@@ -387,6 +429,14 @@ def _planks():
     _save("data/crafting/recipes.json", w)
 
 
+def _wild(three):
+    """The Wild Hide's fourth rank does what its third does, for more."""
+    p = json.loads(json.dumps(three["procs"][0]))
+    p["describe"] = "While shapeshifted, being hit can harden your hide for 850 armor, 2 turns."
+    p["apply_effect"]["stat_mods"]["armor"] = 850
+    return [p]
+
+
 def _runes():
     from PIL import Image
     from slice_rune_sheets import tint
@@ -394,7 +444,7 @@ def _runes():
     for fam, skill, eff, prs, text in RUNES:
         three, rid = rd["runes"][f"rune_{fam}_3"], f"rune_{fam}_4"
         name = "Storm-Cut " + three["name"].replace("Greater ", "")
-        rd["runes"][rid] = {"name": name, "family": fam, "rank": 4, "capstone": False, "role": three["role"], "level": 60, "effects": dict(eff), "procs": [dict(p) for p in prs], "text": text}
+        rd["runes"][rid] = {"name": name, "family": fam, "rank": 4, "capstone": False, "role": three["role"], "level": 60, "effects": dict(eff), "procs": _wild(three) if prs == "WILD" else [dict(p) for p in prs], "text": text}
         md["materials"][rid] = {"name": name, "material_type": "rune", "profession": "runecrafting", "tier": "endgame", "description": f"{text} Imprint it on a soul (level 60) from the Soul screen.", "stack_limit": 5, "sell_price": 2600,
                                 "icon_id": rid, "needs_zone": "Skarhavn"}
         rc["recipes"]["rc_" + rid] = {"name": name, "inputs": dict(RUNE_INPUTS), "skill_required": skill, "output": {"kind": "material", "material_id": rid}, "count": 1, "skill_range": [skill, skill + 5, skill + 10, skill + 15],
