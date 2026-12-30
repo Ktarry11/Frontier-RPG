@@ -25,9 +25,11 @@ LONG = 2048
 ALONE = {"Echo Isles", "Duskfall Woods", "Amberleaf Glade", "Zeppelin Tower", "Malachar", "Wendway", "The Old Herd", "Madderfell", "Ossara", "The Ashen Reach", "Tempest Shallows", "Rootwater Isle", "The Lower Boughs", "The Middle Boughs", "The Upper Boughs", "The Cloudbreak", "The Crossing", "The Bloodsail Anchorage",
          "Under the Wave", "The Standing Sea", "Grom'gol Zeppelin Tower", "Undercity Zeppelin Tower", "Vespermere", "The Quiet Kingdom", "The Winter Ground", "Fenris Isle"}
 #: the ones that are all of one piece, water and all
-WHOLE = {"Barskog", "Nordglim", "Hjarteslag", "Holmgang", "Tordenvik", "Dypnatt", "Isbrodd", "Malachar", "The Standing Sea", "Vespermere", "The Winter Ground", "The Wandering Wood"}
+WHOLE = {"Kvernfoss", "Barskog", "Nordglim", "Hjarteslag", "Holmgang", "Tordenvik", "Dypnatt", "Isbrodd", "Malachar", "The Standing Sea", "Vespermere", "The Winter Ground", "The Wandering Wood"}
 #: country that nobody's built yet, so that a continent's one piece: (x, y) on the map's own canvas
-UNBUILT = {"eastern_kingdoms": [[(1010, 1350), (1140, 1470), (1350, 1500), (1350, 2270), (1190, 2340), (1050, 2270), (950, 2040), (815, 1870), (720, 1680), (750, 1560), (900, 1470)]]}
+#: Thunvald's is its whole outline: one island, with no holes in it (Kyle, 30 Dec 2026: "So why is the entire T2 island not one complete map and it has gaps bro?")
+UNBUILT = {"thunvald": [[(1050, 55), (1230, 45), (1398, 62), (1410, 360), (1360, 490), (1285, 590), (1275, 700), (1322, 820), (1480, 920), (1578, 995), (1582, 1265), (1490, 1340), (1350, 1410), (1300, 1540), (1296, 1775), (1160, 1805), (1025, 1830), (1012, 1942), (712, 1942), (698, 1775), (560, 1754), (400, 1748), (405, 1630), (390, 1510), (415, 1400), (310, 1340), (132, 1296), (130, 1020), (148, 760), (132, 480), (300, 435), (440, 380), (620, 360), (728, 252), (890, 242), (1020, 240)]],
+"eastern_kingdoms": [[(1010, 1350), (1140, 1470), (1350, 1500), (1350, 2270), (1190, 2340), (1050, 2270), (950, 2040), (815, 1870), (720, 1680), (750, 1560), (900, 1470)]]}
 JOIN = {"kalimdor": 62, "eastern_kingdoms": 64, "thunvald": 70}
 #: the sea floor: Pearlwatch is the only dry land there is, and it goes down from there. (x, y, how dark) on the map's own canvas
 DEPTHS = ((90, 70, 1.12), (240, 200, 1.04), (430, 210, .92), (540, 340, .80), (560, 480, .70), (590, 620, .62), (750, 610, .60), (580, 760, .50), (850, 800, .34), (874, 960, .22), (1080, 1050, .16), (0, 1050, .34), (1080, 0, .62), (0, 400, .74))
