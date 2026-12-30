@@ -804,6 +804,12 @@ class Vardulf(King):
         super().tick(actor)
         for m in [m for m in self.held if not m.is_alive()]:
             self._strip(self.held.pop(m), "et_grip")
+        if self.hanging:
+            self._hang()
+
+    def _hang(self):
+        """He's hanging on, and nothing gets him down any further: he'd lose his turn if he fell, and he'd be there all night."""
+        self.boss.current_health, self.boss.is_defeated = max(2, self.boss.max_health // 50), False
 
     def not_over(self):
         if self.hanging is None:
@@ -811,7 +817,7 @@ class Vardulf(King):
             self.effect_on(self.boss, "et_hang", "Hanging On", 99, kind="buff", stat_mods={"damage_taken_pct": -1.0})
             self.say("He's finished. He's got nothing left at all, and he hasn't let go. He's hanging off the end of it by the one arm. Somebody Will Have to Tell Him. Hold on until he hears you.")
         if self.hanging > 0:
-            self.boss.current_health, self.boss.is_defeated = 1, False
+            self._hang()
             return True
         return False
 
