@@ -47,7 +47,7 @@ LOOT = {
     SVERKER: [
         ("Handkerchief of State", "back", "cloth", "w_mp5", "It's four yards across, and it's never been dry.", N),
         ("Weeping King's Mantle", "shoulder", "cloth", "m_mp5", "It fits you better if you've had a bad week.", N),
-        ("Puddle-Walkers", "feet", "leather", "h_mana", "They squeak. It's quite cheering.", N),
+        ("Slippers for a Wet Floor", "feet", "leather", "h_mana", "They squeak. It's quite cheering.", N),
         ("Rain-Rung Gauntlets", "hands", "plate", "m_crit", "It sounds lovely on them, at night.", N),
         ("Downpipe Bracers", "wrist", "mail", "m_haste", "It goes in at the elbow, and it comes out over your fingers.", N),
         ("Sverker's Curved Sword", "main_hand", "sword_1h", "s_haste", "There's a groove down the middle, for the water.", N),

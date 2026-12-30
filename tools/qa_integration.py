@@ -135,7 +135,7 @@ def raids(bad):
     ach = {a["id"] for a in A.all_achievements()}
     for r in raid_runs():
         got = [e for b in r["bosses"] for e in dropped.get(b, ())]
-        if not got:
+        if not got and r["run"] != "The Nine of Thunvald":          # (that's a page for nine who stand out in the open, and it isn't a raid)
             bad.append(f"5. nothing in {r['run']} carries a mount")
         for e in got:
             if not e.get("found_only"):

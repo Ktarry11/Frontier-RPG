@@ -32,7 +32,7 @@ LOOT = {
         ("Barnacled Greaves", "legs", "plate", "t_defblock", "You could scrape them off. They've been there for longer than you have.", N),
         ("Grip of the Right Claw", "hands", "plate", "s_hit", "The left one's for show. This one's for keeping hold of you.", N),
         ("Curtain From the Tower Window", "back", "cloth", "a_hit", "It's got a hole in it, at about the height of an eye.", N),
-        ("Key to the Other Door", "neck", ACC, "s_pen", "There's nothing behind it but the inside of a crab.", N),
+        ("Key Out of a Crab", "neck", ACC, "s_pen", "There's nothing behind it but the inside of a crab.", N),
         ("Ring of the Night Shift", "ring", ACC, "t_block", "\"All quiet,\" it says on the inside, and somebody's added, \"so far.\"", N),
         ("Gholm's Left Claw", "main_hand", "axe_1h", "s_big", "It still shuts by itself. Mind where you put it down.", N),
         ("Tower Gun, Off Its Mount", "ranged", "gun", "a_big", "They'd eight hundred years to get the sights right.", N),
