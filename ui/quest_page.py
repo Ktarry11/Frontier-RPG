@@ -188,6 +188,8 @@ class QuestPage(Leaves):
         """One piece of gear on a dark card, its picture first, and who it would suit."""
         from ui.gear_fit import BETTER, says, strip
         item, hot = choice.item, big and r.collidepoint(pygame.mouse.get_pos())
+        if r.collidepoint(pygame.mouse.get_pos()):
+            self._pointed = (item, pygame.Rect(r) if big else None)
         ink = item.get_rarity_color()
         if hot:                                                     # it comes up to meet you
             r = r.move(0, -5)
@@ -259,8 +261,8 @@ class QuestPage(Leaves):
                     face = get_recruit_face(getattr(m, "recruit_id", None), 20) or get_class_icon(getattr(m, "char_class", None), 20)
                     if face is not None:
                         fx -= 22
-                        screen.blit(face, (fx, r.bottom - 26))
-                pygame.draw.polygon(screen, BETTER, [(fx - 13, r.bottom - 11), (fx - 8, r.bottom - 19), (fx - 3, r.bottom - 11)])
+                        screen.blit(face, (fx, pocket.bottom + 3))
+                pygame.draw.polygon(screen, BETTER, [(fx - 13, pocket.bottom + 18), (fx - 8, pocket.bottom + 10), (fx - 3, pocket.bottom + 18)])
         for text in rows:
             if y + 16 > foot:
                 break
@@ -279,6 +281,16 @@ class QuestPage(Leaves):
             for line in self.renderer.wrap_text(f'"{item.flavor_text}"', r.w - 20, font_size=12)[: (foot - y - 6) // 15]:
                 put(line, y + 4, 12, (214, 184, 110))
                 y += 15
+
+    def _faces_at(self, screen, y):
+        """Whose gear the rewards are compared with (Kyle, 30 Dec 2026, about the auction house's: "might as well look into doing that with quest rewards")."""
+        from ui.compare_cards import picker
+        self.faces = picker(self.renderer, screen, self.state_manager, X + WIDE, y)
+
+    def _compare_reward(self, screen):
+        if getattr(self, "_pointed", None):
+            from ui.compare_cards import reward
+            reward(self.renderer, screen, self.state_manager, *self._pointed)
 
     def _reward_row(self, screen, choices, y, tall):
         n = len(choices)
@@ -325,6 +337,7 @@ class QuestPage(Leaves):
             self._pen(screen, "What you'll get" + (", and one of these" if choices else ""), (X, y), size=17, bold=True, colour=GILT)
             y = self._earnings(screen, quest, y + 27)
             if choices:
+                self._faces_at(screen, y - 48)
                 y = self._reward_row(screen, choices, y + 4, 122)
             return y
         was = screen.get_clip()
@@ -342,6 +355,7 @@ class QuestPage(Leaves):
             self._pen(screen, self.result_message, (X, FOOT - 18), size=14, colour=WARN, wide=WIDE)
         self._big_button(screen, self.accept_button, "Accept" if ok else f"Opens at level {quest.level_min}", None if ok else (50, 50, 50))
         self._big_button(screen, self.decline_button, "Not Now")
+        self._compare_reward(screen)
 
     def _page_turn_in(self, screen):
         quest = self.active_quest
@@ -354,19 +368,23 @@ class QuestPage(Leaves):
         self._pen(screen, "Your reward" + (", and you can pick one of these" if choices else ""), (X, start), size=17, bold=True, colour=GILT)
         y = self._earnings(screen, quest, start + 27)
         if choices:
+            self._faces_at(screen, y - 48)
             self._reward_row(screen, choices, y + 4, 122)
         if self.result_message:
             self._pen(screen, str(self.result_message).split("\n")[0], (X, FOOT - 18), size=14, colour=INK_GREEN, wide=WIDE)
         self._big_button(screen, self.turn_in_button, "Pick Your Reward" if choices else "Hand It In")
+        self._compare_reward(screen)
 
     def _page_gear(self, screen):
         quest = self.active_quest
         self._title_line(screen, "Take your pick", quest.title if len(quest.title) < 44 else "")
-        self._pen(screen, "You can only have one of them. The faces are the ones in your party who could use it.", (X, PAGE.y + 78), size=15, colour=INK_SOFT)
+        self._pen(screen, "You can only have one of them. The faces on a card are who could use it.", (X, PAGE.y + 78), size=15, colour=INK_SOFT)
         for i, r in enumerate(self.gear_choice_rects[:len(quest.gear_choices)]):
             self._reward_card(screen, quest.gear_choices[i], r, big=True)
+        self._faces_at(screen, PAGE.y + 70)
         if self.result_message:
             self._pen(screen, self.result_message, (X, FOOT + 8), size=15, colour=INK_GREEN, wide=WIDE - 160)
+        self._compare_reward(screen)
 
     def _lay_gear(self, count):
         """Where each reward's card goes: a row of up to four, or two rows of three."""

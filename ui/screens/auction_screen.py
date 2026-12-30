@@ -15,8 +15,11 @@ import pygame
 from config import SCREEN_HEIGHT, SCREEN_WIDTH
 from core.game_states import GameState
 from ui import kit, theme
+from ui.compare_cards import cards, changes, comparing, pick, picker
+from ui.gear_fit import arrow, under_card
 from ui.market_widgets import (RARITY_COLOUR, Button, CheckBox, Dropdown, MoneyBox, TextBox, draw_coins,
                                draw_icon, draw_tooltip, good_lines, ui_icon)
+from ui.recipe_tooltip import KNOWN, party_knows
 from ui.screens.base_screen import BaseScreen
 from world.market import catalog as C
 from world.market import goods as G
@@ -95,6 +98,17 @@ class AuctionScreen(BaseScreen):
         self.cancel_btn = Button((WIN.right - 196, WIN.bottom - 46, 180, 32), "Cancel Auction")
         self.mine_selected = None
         self._hover = None
+        self._faces, self._objects = [], {}
+
+    # ------------------------------------------------------------ what's listed
+    def _object(self, a):
+        """The item behind a listing, unpacked once."""
+        if a.id not in self._objects:
+            if len(self._objects) > 400:
+                self._objects.clear()
+            good = self.market.good_of(a)
+            self._objects[a.id] = G.unpack(good) if good is not None and good.get("kind") == G.GEAR else None
+        return self._objects[a.id]
 
     # ------------------------------------------------------------ open
     def open(self, market_id, auctioneer, encoding="utf-8"):
@@ -131,7 +145,7 @@ class AuctionScreen(BaseScreen):
         hi = self.hi_box.value if self.hi_box.text else None
         self.results = self.market.search(
             self.market_id, text=self.name_box.text, exact=self.exact.checked, lo=lo, hi=hi,
-            rarity=self.rarity.value, usable_by=self.player if self.usable.checked else None, cat=self.cat,
+            rarity=self.rarity.value, usable_by=comparing(self.state_manager) if self.usable.checked else None, cat=self.cat,
             sub=self.sub, favourites=self.favs.checked)
         self._sort()
         if not keep_page:
@@ -303,6 +317,10 @@ class AuctionScreen(BaseScreen):
                 return
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE and not self._any_focus():
             self.state_manager.transition_to(GameState.OVERWORLD)
+            return
+        if pick(self.state_manager, self._faces, event):
+            if self.usable.checked:
+                self._search()
             return
         for key, _label, r in self._tab_rects():
             if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1 and r.collidepoint(event.pos):
@@ -538,6 +556,7 @@ class AuctionScreen(BaseScreen):
         screen.blit(ui_icon("gavel", 34), (WIN.x + 14, WIN.y + 8))
         news = [n for n in m.news if n["market"] == self.market_id]
         who = getattr(self.auctioneer, "name", None)
+        self._faces = picker(self.renderer, screen, self.state_manager, WIN.right - 16, WIN.y + 9) if self.tab != "auctions" else []
         line = news[-1]["text"] if news and m.clock - news[-1]["at"] < 72 else GREETING[self.market_id]
         if who:
             line = f"{who}: \"{line}\""
@@ -680,7 +699,13 @@ class AuctionScreen(BaseScreen):
                         st.set_alpha(55)
                     screen.blit(st, (x + 4, rr.y + 7))
                     draw_icon(screen, self.icons, a.icon, pygame.Rect(x + 24, rr.y + 1, 28, 28), a.rarity)
-                    name = r.truncate(a.name, w - 72, size="small")
+                    obj = self._object(a) if self.tab != "auctions" else None
+                    knows = party_knows(obj.recipe_id, self.party) if getattr(obj, "recipe_id", None) else []
+                    if knows:
+                        r.draw_text(screen, "Known", (x + w - 46, cy), size="small", color=KNOWN)
+                    elif obj is not None:
+                        arrow(screen, pygame.Rect(x + 34, rr.y - 5, 28, 28), obj, self.party)          # over the corner of its icon
+                    name = r.truncate(a.name, w - (122 if knows else 72), size="small")
                     r.draw_text(screen, name, (x + 58, cy), size="small", color=RARITY_COLOUR.get(a.rarity, theme.TEXT))
                     if a.qty > 1:
                         _qty(r, screen, a.qty, pygame.Rect(x + 24, rr.y + 1, 28, 28))
@@ -849,7 +874,7 @@ class AuctionScreen(BaseScreen):
             good = G.pack(x)
             going, _v, _i = m.going_for(x, self.market_id)
             extra = [(f"__price__Going price each|{int(going)}", theme.ACCENT)]
-            draw_tooltip(self.renderer, screen, good_lines(good, self.player), pos, extra=extra)
+            draw_tooltip(self.renderer, screen, good_lines(good, self.player, party=self.party), pos, extra=extra)
             return
         good = m.good_of(x)
         if good is None:
@@ -864,4 +889,8 @@ class AuctionScreen(BaseScreen):
             extra.append(("You're the high bidder.", theme.OK))
         if (x.seller_id or "").startswith("recruit:"):
             extra.append((f"{x.seller} is selling this. They're in your party.", theme.OK))
-        draw_tooltip(self.renderer, screen, good_lines(good, self.player), pos, extra=extra)
+        who, obj = comparing(self.state_manager), self._object(x)
+        gear = obj is not None and not getattr(obj, "recipe_id", None)
+        box = draw_tooltip(self.renderer, screen, good_lines(good, who, party=self.party) + (changes(who, obj) if gear else []), pos, extra=extra)
+        if gear:
+            under_card(self.state_manager, screen, obj, box, avoid=cards(self.renderer, screen, who, obj, box))

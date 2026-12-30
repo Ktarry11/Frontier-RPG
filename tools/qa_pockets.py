@@ -48,6 +48,22 @@ def main():
         if "--show" in sys.argv and tally["n"] <= 12:
             P.meanwhile(c, 4)
             print(" ", P.said(c))
+    # and you can get at it: it's in the hero's bags as soon as they've joined, and an old save's comes over when it's loaded
+    from entities.character import Character
+    from entities.party import Party
+    with contextlib.redirect_stdout(io.StringIO()):
+        hero = Character("Hero", "Warrior", 40)
+        party, c = Party(hero), next(c for c in (rm.build_or_restore(r, 40) for r in rm.recruits.values()) if c is not None and c.consumables)
+    n = sum(x.quantity for x in c.consumables)
+    party.add_member(c)
+    if c.consumables or sum(x.quantity for x in hero.consumables) != n or not n:
+        bad.append("what they bring isn't in the hero's bags")
+    c.consumables, hero.consumables = hero.consumables, []
+    with contextlib.redirect_stdout(io.StringIO()):
+        saved = party.to_dict()
+        again = Party.from_dict(saved, hero)
+    if again.members[1].consumables or sum(x.quantity for x in hero.consumables) != n:
+        bad.append("an old save's food is still in a recruit's own bags")
     print(tally)
     if tally["enchant"] < tally["n"] * .2 or tally["rune"] < tally["n"] * .1:
         bad.append("hardly anybody's got an enchantment or a rune")

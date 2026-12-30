@@ -1641,7 +1641,7 @@ class InventoryScreen(BaseScreen):
         # the trade and skill, what it makes and what that does, the materials (ui/recipe_tooltip.py, shared with
         # the vendor's shelf so the two cards can't drift apart)
         from ui.recipe_tooltip import recipe_lines
-        for text, colour in recipe_lines(item, subject):
+        for text, colour in recipe_lines(item, subject, party=self.state_manager.get_party()):
             wrapped = self.renderer.wrap_text(text, body_w) if text else [""]
             lines.extend((t, colour) for t in wrapped)
         if subject is not None and not subject.knows_recipe(recipe_id) and profession \
@@ -1672,15 +1672,8 @@ class InventoryScreen(BaseScreen):
     def _equipped_to_compare(self, item):
         """What the subject is wearing where this bag item would go: the one item in its slot, or both rings or both
         trinkets for a paired slot. Empty for anything that isn't gear or has nothing worn there."""
-        subject = self._get_subject()
-        eq = getattr(subject, "equipment", None)
-        if eq is None or not getattr(item, "is_gear", True) or not eq.has_slot_for(item) \
-                or getattr(item, "slot", None) == "bag":        # a bag isn't swapped for a bag, it's added
-            return []
-        from entities.equipment import PAIRED_SLOTS
-        slot = eq._resolve_slot(item)
-        slots = PAIRED_SLOTS.get(getattr(item, "slot", None)) or [slot]
-        return [w for w in (eq.get_equipped(sl) for sl in slots) if w is not None and w is not item]
+        from ui.compare_cards import worn_where
+        return worn_where(self._get_subject(), item)
 
     def _draw_item_tooltip(self, screen, item, mouse_pos, show_sell_price=False, heading=None, beside=None,
                            below=None, compare_to=None):

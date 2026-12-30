@@ -7,7 +7,10 @@ them or food, or even a rune or something on their souls....we leave them alone 
     meanwhile(char, days)  after `days` of the market's days at home (an hour of play each): their bags filled up again, and up to one new thing a day on what hasn't got one
     said(name, got)        the same in a sentence, for the screen that they join on
 
-They only ever fill what's empty: an enchantment or a rune that you gave them is never touched. Nothing they've got can be sold on: it's in their own bags, and on their own gear.
+    share(char, hero)      the food and the potions go in the hero's bags, where the whole party eats and drinks out of
+
+They only ever fill what's empty: an enchantment or a rune that you gave them is never touched. Until 30 Dec 2026 the food and the potions stayed in their own bags, and there's no
+screen for those ("They have been but I can't access it", a friend of Kyle's).
 """
 import random
 
@@ -112,6 +115,23 @@ def _asher(char):
     return getattr(char, "recruit_id", None) == "asher"             # his things are his own, and they don't change
 
 
+def share(char, hero):
+    """Move what a companion's carrying to eat and drink into the hero's bags. -> how many stacks. (Party.add_member, and Party.from_dict for the ones
+    who had been sitting on theirs since before.)"""
+    if hero is None or char is hero or not getattr(char, "recruit_id", None) or getattr(char, "_coop_owner", None) or getattr(char, "_trial_guest", False):
+        return 0
+    mine, moved = list(getattr(char, "consumables", None) or []), 0
+    for c in mine:
+        hero.add_consumable(c)
+        moved += 1
+    char.consumables = []
+    for bar in (getattr(char, "hotbar", None), getattr(char, "extra_slots", None)):         # one on their bar is the hero's stack from now on
+        for i, s in enumerate(bar or []):
+            if any(s is c for c in mine):
+                bar[i] = next((c for c in hero.consumables if c.consumable_id == s.consumable_id), None)
+    return moved
+
+
 def first(char, rng=random):
     got = []
     _bags(char, rng, got)
@@ -159,4 +179,5 @@ def said(char):
     got = p["got"][:5]
     words = got[0] if len(got) == 1 else ", ".join(got[:-1]) + " and " + got[-1]
     name = char.name.split()[0]
-    return f"{name} has been busy while you were apart, and has {words}." if p["away"] else f"{name} has come with {words}."
+    fed = " The food and drink and the potions are in your bags." if any(w[:1].isdigit() for w in got) else ""
+    return (f"{name} has been busy while you were apart, and has {words}." if p["away"] else f"{name} has come with {words}.") + fed

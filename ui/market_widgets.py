@@ -314,7 +314,7 @@ def draw_icon(screen, icon_helper, icon, rect, rarity="common"):
     pygame.draw.rect(screen, RARITY_COLOUR.get(rarity, theme.FRAME_INNER), rect, 1)
 
 
-def good_lines(good, subject=None):
+def good_lines(good, subject=None, party=None):
     """Tooltip lines for a good: [(text, colour)]. subject: who's looking (the player), so a recipe can say whether
     they can learn it and whether they already know it."""
     from world.market import catalog as C
@@ -330,7 +330,7 @@ def good_lines(good, subject=None):
             # recipes in the AH we should be able to see what it does". It showed only the scroll's flavour line:
             # now the trade and skill it needs, what it makes and what that does, and the materials.
             from ui.recipe_tooltip import recipe_lines
-            out.extend((t, c) for t, c in recipe_lines(obj, subject) if t is not None)
+            out.extend((t, c) for t, c in recipe_lines(obj, subject, party=party) if t is not None)
             sell = G.sell_price(good)
             if sell:
                 out.append((f"__coins__{sell * G.quantity(good)}", theme.TEXT_DIM))
@@ -349,8 +349,9 @@ def good_lines(good, subject=None):
         if getattr(obj, "armor_value", 0):
             out.append((f"{obj.armor_value} Armor", theme.TEXT))
         if getattr(obj, "weapon_damage_max", 0):
-            out.append((f"{obj.weapon_damage_min} - {obj.weapon_damage_max} Damage    Speed {obj.attack_speed:.2f}",
-                        theme.TEXT))
+            from combat.weapon_damage import card_damage, speed_lines          # what a swing really lands for, and its damage per second, as in the bags
+            out.append(("{} - {} Damage".format(*card_damage(obj)), theme.TEXT))
+            out.extend((line, theme.TEXT) for line in speed_lines(obj))
         for stat, val in (getattr(obj, "primary_stats", {}) or {}).items():
             out.append((f"+{val} {stat.replace('_', ' ').title()}", theme.TEXT))
         from entities.power_scale import item_stat_line
@@ -395,7 +396,7 @@ def good_lines(good, subject=None):
     return out
 
 
-def draw_tooltip(renderer, screen, lines, pos, width=300, extra=None):
+def draw_tooltip(renderer, screen, lines, pos, width=300, extra=None, exactly=False):
     """Lines of (text, colour); a line '__coins__N' draws 'Sells for' with coins. extra: more lines below.
     Returns the box drawn (so a second card can sit beside it)."""
     lines = list(lines) + list(extra or [])
@@ -407,8 +408,8 @@ def draw_tooltip(renderer, screen, lines, pos, width=300, extra=None):
         for w in renderer.wrap_text(str(text), width - 16, size="small"):
             wrapped.append((w, col))
     h = 10 + 18 * len(wrapped)
-    x = min(pos[0] + 16, SCREEN_WIDTH - width - 6)
-    y = min(pos[1] + 12, SCREEN_HEIGHT - h - 6)
+    x, y = (pos if exactly else (pos[0] + 16, pos[1] + 12))         # exactly: that's its corner, not where the mouse is
+    x, y = min(x, SCREEN_WIDTH - width - 6), max(4, min(y, SCREEN_HEIGHT - h - 6))
     box = pygame.Rect(x, y, width, h)
     kit.tip(renderer, screen, box)
     for i, (text, col) in enumerate(wrapped):

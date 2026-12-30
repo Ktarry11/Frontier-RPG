@@ -570,6 +570,9 @@ class QuestDialogScreen(QuestPage, BaseScreen):
         if event.type != pygame.MOUSEBUTTONDOWN:
             return
         mouse_pos = event.pos
+        from ui.compare_cards import pick
+        if pick(self.state_manager, getattr(self, "faces", None), event):
+            return
 
         if self.close_button.collidepoint(mouse_pos):
             self.state_manager.transition_to(GameState.OVERWORLD)
@@ -914,6 +917,7 @@ class QuestDialogScreen(QuestPage, BaseScreen):
         return face.get_width() + 70 if face is not None else 0
 
     def render(self, screen):
+        self.faces, self._pointed = [], None                        # the compare faces and the reward under the mouse, if this page has any
         _bd.fill(screen, self._backdrop_key(), (10, 10, 15))
         if self.is_board and self.mode == "menu":                   # a callboard has notices pinned on it, and it keeps its own look
             kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=110)

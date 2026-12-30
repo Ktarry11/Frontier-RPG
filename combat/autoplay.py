@@ -42,6 +42,8 @@ SKILL = {"normal": (0.2, 0.35, 0.6, 0.0), "heroic": (0.12, 0.45, 0.55, 0.05), "r
 LOOK_AGAIN, SELF_AT = 3, 0.4
 #: a member's own turns between two potions, and between two ordinary defensives
 POTION_EVERY, DEFEND_EVERY = 6, 4
+#: a companion only drinks out of the hero's bags while there are more than this many of that potion in the stack
+LEAVES = 3
 #: the form each druid fights in when no spell of theirs says so
 SPEC_FORM = {"druid_balance": "moonkin", "druid_feral": "cat", "druid_guardian": "bear", "druid_restoration": "tree_of_life"}
 
@@ -287,7 +289,11 @@ class Turn:
         if kind is None:
             return False
         from entities.consumable import Consumable
-        bags = [c for c in list(a.consumables) + [s for s in list(a.hotbar) + list(getattr(a, "extra_slots", []) or []) if isinstance(s, Consumable)]
+        shared = []
+        hero = getattr(getattr(self.engine, "party", None), "player", None)
+        if getattr(a, "recruit_id", None) and hero is not None and hero is not a:          # the party's potions are in the hero's bags, and they leave the last few for the hero
+            shared = [c for c in hero.consumables if c.quantity > LEAVES]
+        bags = [c for c in shared + list(a.consumables) + [s for s in list(a.hotbar) + list(getattr(a, "extra_slots", []) or []) if isinstance(s, Consumable)]
                 if c.consumable_type == kind and c.quantity > 0 and c.can_use(a)]
         if not bags:
             return False

@@ -11,6 +11,7 @@ Recipe, Requires level 1". The bag's card already said more; both now draw from 
 """
 GREY, RED, GREEN, BLUE, GOLD, STAT = ((170, 170, 170), (220, 70, 70), (120, 220, 140), (130, 180, 220),
                                       (200, 200, 140), (120, 200, 120))
+KNOWN = (150, 205, 245)
 
 
 def _material(mid):
@@ -97,8 +98,27 @@ def _effect_lines(out):
     return lines
 
 
-def recipe_lines(item, subject=None, show_state=True):
-    """[(text, colour)] for a recipe scroll, everything but its name and price."""
+def who_knows(recipe_id, profession, skill, party):
+    """[(text, color)]: everybody in the party with the trade, and whether they know this one already. Kyle, 30 Dec 2026: "with recipes it should state if we
+    know them already"."""
+    out, trade = [], profession.replace("_", " ").title()
+    for m in getattr(party, "members", None) or ():
+        name = str(m.name).split()[0]
+        if m.knows_recipe(recipe_id):
+            out.append((f"{name} already knows this.", KNOWN))
+        elif m.knows_profession(profession):
+            has = m.profession_skills.get(profession, 0)
+            out.append((f"{name} can learn this.", STAT) if has >= skill else (f"{name} needs {skill} {trade}, and has {has}.", RED))
+    return out or [(f"Nobody in your party has learned {trade}.", RED)]
+
+
+def party_knows(recipe_id, party):
+    """The people in the party who know a recipe."""
+    return [m for m in getattr(party, "members", None) or () if m.knows_recipe(recipe_id)]
+
+
+def recipe_lines(item, subject=None, show_state=True, party=None):
+    """[(text, colour)] for a recipe scroll, everything but its name and price. With a party it says who knows it already, right under the trade."""
     recipe_id = getattr(item, "recipe_id", None)
     profession = getattr(item, "recipe_profession", None) or ""
     try:
@@ -121,7 +141,9 @@ def recipe_lines(item, subject=None, show_state=True):
             _s = _spec.spec(data["specialisation"]) or {}
             _ok = subject is None or _spec.of(subject, profession) == data["specialisation"]
             lines.append((f"Requires {_s.get('name', data['specialisation'])}", GREY if _ok else RED))
-        if subject is not None and show_state and not subject.knows_recipe(recipe_id):
+        if party is not None:
+            lines.extend(who_knows(recipe_id, profession, skill, party))
+        elif subject is not None and show_state and not subject.knows_recipe(recipe_id):
             if not subject.knows_profession(profession):
                 lines.append((f"You have not learned {profession.replace('_', ' ').title()}.", RED))
             elif not met:
@@ -138,7 +160,7 @@ def recipe_lines(item, subject=None, show_state=True):
         lines.append(("Materials:", GREY))
         for mid, n in inputs.items():
             lines.append((f"  {n} x {_material_name(mid)}", GREY))
-    if subject is not None and show_state:
+    if subject is not None and show_state and party is None:
         if subject.knows_recipe(recipe_id):
             lines.append(("Already known.", GREY))
     return lines

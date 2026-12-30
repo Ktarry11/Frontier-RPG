@@ -216,12 +216,15 @@ class Party:
         if not getattr(character, "row", None):
             character.row = default_row_for(character.char_class)
 
+        from world.pockets import share
         if self.is_full():
             if self.bench_full():
                 return None
             self.bench.append(character)
+            share(character, self.player)
             return "bench"
         self.members.append(character)
+        share(character, self.player)                       # what they've brought to eat and drink is everybody's
         return "active"
 
     def move_member(self, character, step):
@@ -505,12 +508,16 @@ class Party:
         party.challenges = dict(data.get("challenges") or {})
         for entry in data.get("members", []):
             party.members.append(Character.from_dict(entry))
+        from world.pockets import share
+        for m in party.members[1:]:
+            share(m, player)
         # a potion on a recruit's bar may be one of the hero's (Character.relink_bars)
         for m in [player] + list(party.members):
             if hasattr(m, "relink_bars"):
                 m.relink_bars([getattr(m, "consumables", None), getattr(player, "consumables", None)], final=True)
         for entry in data.get("bench", []):
             party.bench.append(Character.from_dict(entry))
+            share(party.bench[-1], player)
 
         # A save written before the bank existed simply has no "bank" key and gets a fresh empty one
         # with its single free tab - there is no migration to write.

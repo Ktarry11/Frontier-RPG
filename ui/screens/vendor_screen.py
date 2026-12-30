@@ -900,6 +900,9 @@ class VendorScreen(BaseScreen):
     # ------------------------------------------------------------------ update
 
     def handle_event(self, event):
+        from ui.compare_cards import pick
+        if pick(self.state_manager, getattr(self, "_faces", None), event):
+            return
         # the scrollbars first: a click on one must never select the row beside it
         vbar, pbar = self._bars()
         for bar, attr in ((vbar, "scroll_vendor"), (pbar, "scroll_player")):
@@ -1096,13 +1099,13 @@ class VendorScreen(BaseScreen):
             from world.faction_manager import discount_note
             note = discount_note()
             if note:
-                self.renderer.draw_text(screen, note, (SCREEN_WIDTH - 260, 30), size="small", color=(140, 220, 140))
+                self.renderer.draw_text(screen, note, (SCREEN_WIDTH - 480, 30), size="small", color=(140, 220, 140))
         from world.vendor_rotation import rotates, hours_left, clock_for
         if rotates(self.vendor):
             # Kyle, 17 Nov 2026: rotating stock "rewards returning to them", so say when to come back
             left = max(1, int(round(hours_left(clock_for(self.state_manager)))))
             self.renderer.draw_text(screen, f"New stock in {left} hour{'s' if left != 1 else ''}",
-                                    (SCREEN_WIDTH - 260, 12), size="small", color=(170, 150, 220))
+                                    (SCREEN_WIDTH - 480, 12), size="small", color=(170, 150, 220))
         if hasattr(self.vendor, "greeting") and self.vendor.greeting:
             # Wrapped, and the paragraph breaks joined. It was one draw_text call, so a greeting
             # with two paragraphs ran off the right of the screen with the newlines drawn as
@@ -1207,6 +1210,10 @@ class VendorScreen(BaseScreen):
         if not kit.seal(screen, close_rect):
             self.renderer.draw_button(screen, close_rect, "X")
 
+        self._faces = []
+        if getattr(self, "gear_controls", False) and self.buy_filter != "buyback":
+            from ui.compare_cards import picker
+            self._faces = picker(self.renderer, screen, self.state_manager, SCREEN_WIDTH - 66, 14)
         if self.message:
             self.renderer.draw_text(screen, self.renderer.truncate(self.message, self.PANEL_WIDTH),
                                     (self.PLAYER_PANEL_X, 595), color=self.message_color)
@@ -1484,7 +1491,7 @@ class VendorScreen(BaseScreen):
             # Kyle, 16 Nov 2026: "when buying recipes it should say what it does. Also what it requires! Like not a
             # level but a 'Jewelcrafting - 200'". The same card as in your bags (ui/recipe_tooltip.py).
             from ui.recipe_tooltip import recipe_lines
-            lines.extend(recipe_lines(item, self.state_manager.player))
+            lines.extend(recipe_lines(item, self.state_manager.player, party=self.state_manager.get_party()))
 
         elif is_gear:
             # Refined/Superior shown as a badge, never folded into the name.
@@ -1576,6 +1583,11 @@ class VendorScreen(BaseScreen):
                     lines.append((f"Sidegrade for {m.name} ({why})", SIDE))
                 if not ups and not sides:
                     lines.append((f"{', '.join(m.name for m in users[:3])} can wear it.", (170, 170, 180)))
+        weigh = None
+        if mode in ("buy", "buyback") and is_gear and not getattr(item, "recipe_id", None):
+            from ui.compare_cards import cards, changes, comparing
+            weigh = comparing(self.state_manager)
+            lines.extend(changes(weigh, item))
         if mode == "buy":
             price = self._unit_price(item)
             lines.append(f"Price: {self._fmt(price)}")
@@ -1620,7 +1632,10 @@ class VendorScreen(BaseScreen):
         tooltip_x = min(mouse_pos[0] + 12, SCREEN_WIDTH - box_width - 10)
         tooltip_y = min(mouse_pos[1] + 12, SCREEN_HEIGHT - box_height - 10)
 
-        kit.tip(self.renderer, screen, pygame.Rect(tooltip_x, tooltip_y, box_width, box_height))
+        box = pygame.Rect(tooltip_x, tooltip_y, box_width, box_height)
+        kit.tip(self.renderer, screen, box)
+        if weigh is not None:
+            cards(self.renderer, screen, weigh, item, box)          # what they're wearing now, beside it
 
         for i, (line, colour) in enumerate(lines):
             self.renderer.draw_text(screen, line, (tooltip_x + 8, tooltip_y + 6 + i * line_height),
