@@ -8732,6 +8732,152 @@
       "sea": true,
       "found_on": "Aurvald, the Lantern King",
       "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_gloves_long_reach": {
+      "name": "Enchant Gloves: Long Reach",
+      "inputs": {
+        "eclipse_essence": 8,
+        "herb_sunfire_lily": 4
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_long_reach"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_boots_cloudwalking": {
+      "name": "Enchant Boots: Cloudwalking",
+      "inputs": {
+        "eclipse_essence": 8,
+        "herb_frostveil_bloom": 5
+      },
+      "skill_required": 332,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_boots_cloudwalking"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        332,
+        337,
+        342,
+        347
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_cloak_warm_lining": {
+      "name": "Enchant Cloak: Warm Lining",
+      "inputs": {
+        "eclipse_essence": 9,
+        "herb_sunfire_lily": 5
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_cloak_warm_lining"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_shield_giants_door": {
+      "name": "Enchant Shield: Barred Door",
+      "inputs": {
+        "eclipse_essence": 10,
+        "herb_frostveil_bloom": 6
+      },
+      "skill_required": 340,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_giants_door"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        340,
+        345,
+        350,
+        355
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_2h_falling_star": {
+      "name": "Enchant 2H Weapon: Falling Star",
+      "inputs": {
+        "eclipse_essence": 12,
+        "herb_sunfire_lily": 6,
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 342,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_2h_falling_star"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        342,
+        347,
+        352,
+        357
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_off_hand_night_light": {
+      "name": "Enchant Off-Hand: Night-Light",
+      "inputs": {
+        "eclipse_essence": 12,
+        "herb_frostveil_bloom": 8,
+        "gem_sunstone": 1
+      },
+      "skill_required": 346,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_night_light"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        346,
+        351,
+        356,
+        361
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
     }
   }
 }

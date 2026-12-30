@@ -23,6 +23,8 @@ sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
 FILE = ROOT / "data/balance/monster_difficulty.json"
 PARTY = {1: (73, 0), 2: (76, 25), 3: (78, 35), 4: (80, 44), 5: (82, 52), 6: (84, 60), 7: (86, 68), 8: (88, 76), 9: (90, 84), 10: (92, 92)}
 WIN = 0.7
+#: how much a boss's warned blows and mechanics grow, key by key: a bit more than the party's health does (15,100 for a tank on a +1, 25,600 on a +4, 57,300 on a +10)
+HITS = {1: 1.0, 2: 1.3, 3: 1.5, 4: 1.75, 5: 2.05, 6: 2.35, 7: 2.7, 8: 3.1, 9: 3.6, 10: 4.1}
 
 
 class Rig:
@@ -59,9 +61,11 @@ class Rig:
             return c
         SE.V.make = starred
 
+    policy = "smart"
+
     def fight(self, zone, boss, rep):
         SE = self.SE
-        SE.V.POLICY = "smart"
+        SE.V.POLICY = self.policy
         SE.PARTY = [("tank", self.tanks[rep % len(self.tanks)])] + self.party[1:]
         self.SM.AFFIXES[0] = self.MY.affixes_of(rep)
         won, deaths, turns = SE.one(self.cm, self.gen, boss, 60, True, f"k{self.key}", rep=rep, zone=zone)
@@ -93,14 +97,17 @@ def main():
     for k in map(int, a.keys.split(",")):
         if a.report:
             w, d, t = go(k)
-            print(f"+{k}: wins {w:.0%}, {d:.1f} dead, {t:.0f} actions", flush=True)
+            rig.policy = "careless"
+            w2, d2, t2 = go(k)
+            rig.policy = "smart"
+            print(f"+{k}: wins {w:.0%}, {d:.1f} dead, {t:.0f} actions    ignoring what they're told: {w2:.0%}, {d2:.1f} dead", flush=True)
             continue
         under = live[str(k - 1)]
         row = live[str(k)] = json.loads(json.dumps(under))
-        health, lo, hi, seen = under["boss"]["health"] * 1.4, 1.0, 1.7, []
+        health, lo, hi, seen = under["boss"]["health"] * 1.2, 0.8, 1.6, []
         for _ in range(6):
             x = (lo * hi) ** .5
-            row["boss"] = {"health": round(health, 2), "damage": round(under["boss"]["damage"] * x, 2)}
+            row["boss"] = {"health": round(health, 2), "damage": round(under["boss"]["damage"] * x, 2), "hits": HITS[k]}
             w, d, t = go(k)
             print(f"   +{k}: {row['boss']}: wins {w:.0%}, {d:.1f} dead, {t:.0f} actions", flush=True)
             seen.append((abs(w - WIN) + abs(t / base - 1) * .4, dict(row["boss"]), w, t))
@@ -108,6 +115,7 @@ def main():
             lo, hi = (x, max(hi, x * 1.25)) if w > WIN else (min(lo, x / 1.25), x)
         _, best, w, t = min(seen, key=lambda s: s[0])
         row["boss"] = best
+        row["trash"]["hits"] = round(1 + (HITS[k] - 1) * .7, 2)
         for what in ("health", "damage"):                       # its trash climbs by as much as its bosses do
             row["trash"][what] = round(under["trash"][what] * best[what] / under["boss"][what], 2)
         raw = FILE.read_text(encoding="utf-8")

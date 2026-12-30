@@ -4946,6 +4946,102 @@
       ],
       "source": "trainer",
       "needs_zone": "Skarhavn"
+    },
+    "rc_rune_precision_4": {
+      "name": "Storm-Cut Rune of Precision",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 330,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_precision_4"
+      },
+      "count": 1,
+      "skill_range": [
+        330,
+        335,
+        340,
+        345
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "rc_rune_martyr_4": {
+      "name": "Storm-Cut Rune of the Martyr",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 336,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_martyr_4"
+      },
+      "count": 1,
+      "skill_range": [
+        336,
+        341,
+        346,
+        351
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "rc_rune_warding_4": {
+      "name": "Storm-Cut Rune of Warding",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 341,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_warding_4"
+      },
+      "count": 1,
+      "skill_range": [
+        341,
+        346,
+        351,
+        356
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "rc_rune_second_wind_4": {
+      "name": "Storm-Cut Rune of Second Wind",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 347,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_second_wind_4"
+      },
+      "count": 1,
+      "skill_range": [
+        347,
+        352,
+        357,
+        362
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
     }
   }
 }

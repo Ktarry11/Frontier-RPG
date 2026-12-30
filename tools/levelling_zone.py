@@ -159,7 +159,7 @@ def content(D):
     p = ROOT / "data/gathering/node_pools.json"
     nd = json.loads(p.read_text(encoding="utf-8"))
     from tools.build_thunvald_crafting import COUNTRIES, nodes   # Thunvald's own ore and herb go in every country there
-    nd["zones"].update({z: {**r, "table": nodes(r["table"])} if z in COUNTRIES else r for z, r in D.NODES.items()})
+    nd["zones"].update({z: {**r, "table": nodes(z, r["table"]), "slots": max(40, r["slots"])} if z in COUNTRIES else r for z, r in D.NODES.items()})
     p.write_text(json.dumps(nd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     from tools.atlas_lore import write_lore
     write_lore(D.LORE)

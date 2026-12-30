@@ -10777,8 +10777,8 @@
       "level": 60,
       "skill": 330,
       "stats": {
-        "attack_power": 13,
-        "crit_rating": 4
+        "attack_power": 10,
+        "crit_rating": 3
       },
       "hybrid": true
     },
@@ -10792,7 +10792,7 @@
       "level": 60,
       "skill": 338,
       "stats": {
-        "stamina": 14
+        "stamina": 11
       },
       "hybrid": true
     },
@@ -10806,8 +10806,8 @@
       "level": 60,
       "skill": 344,
       "stats": {
-        "spell_power": 7,
-        "haste_rating": 2
+        "spell_power": 6,
+        "haste_rating": 1
       },
       "hybrid": true
     },
@@ -10881,6 +10881,96 @@
         },
         "describe": "12% chance on each damaging spell to light a window: 6% more damage for 3 turns. Can't happen again for 5 turns."
       }
+    },
+    "enchant_gloves_long_reach": {
+      "name": "Enchant Gloves: Long Reach",
+      "title": "Long Reach",
+      "group": "gloves",
+      "family": "thc_long_reach",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 328,
+      "stats": {
+        "attack_power": 11,
+        "crit_rating": 3
+      },
+      "hybrid": true
+    },
+    "enchant_boots_cloudwalking": {
+      "name": "Enchant Boots: Cloudwalking",
+      "title": "Cloudwalking",
+      "group": "boots",
+      "family": "thc_cloudwalking",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 332,
+      "stats": {
+        "stamina": 4,
+        "dodge_rating": 3
+      },
+      "hybrid": true
+    },
+    "enchant_cloak_warm_lining": {
+      "name": "Enchant Cloak: Warm Lining",
+      "title": "Warm Lining",
+      "group": "cloak",
+      "family": "thc_warm_lining",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 335,
+      "stats": {
+        "healing_power": 7,
+        "stamina": 3
+      },
+      "hybrid": true
+    },
+    "enchant_shield_giants_door": {
+      "name": "Enchant Shield: Barred Door",
+      "title": "Barred Door",
+      "group": "shield",
+      "family": "thc_barred_door",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 340,
+      "stats": {
+        "block_value": 10,
+        "stamina": 3
+      },
+      "hybrid": true
+    },
+    "enchant_2h_falling_star": {
+      "name": "Enchant 2H Weapon: Falling Star",
+      "title": "Falling Star",
+      "group": "2h",
+      "family": "thc_falling_star",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 342,
+      "stats": {
+        "attack_power": 34,
+        "crit_rating": 7
+      },
+      "hybrid": true
+    },
+    "enchant_off_hand_night_light": {
+      "name": "Enchant Off-Hand: Night-Light",
+      "title": "Night-Light",
+      "group": "off_hand",
+      "family": "thc_night_light",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 346,
+      "stats": {
+        "spell_power": 7,
+        "haste_rating": 2
+      },
+      "hybrid": true
     }
   },
   "disenchant": [

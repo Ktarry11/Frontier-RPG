@@ -65,6 +65,8 @@ LINES = {
     # healers
     "m_mp5": (INT, {I: 3, P: 1}, {HP: 2, MP: 1}), "m_crit": (INT, {I: 3, T: 1}, {HP: 2, CS: 1}), "m_haste": (INT, {I: 3, P: 1}, {HP: 2, HA: 1}), "m_holy": (INT, {I: 3, T: 1}, {SP: 1, HP: 1, HO: 1}),
     "w_mp5": (SPI, {I: 2, P: 3}, {HP: 2, MP: 1}), "w_crit": (SPI, {I: 2, P: 2}, {HP: 2, CS: 1}), "w_haste": (SPI, {I: 2, P: 2}, {HP: 2, HA: 1}), "w_pure": (SPI, {I: 1, P: 3}, {HP: 3}), "w_big": (SPI, {I: 3, P: 3}, {HP: 3, HA: 1}),
+    # spirit first, for the Tideweavers: it's their spell power, and either kind of power counts as the other for them
+    "w_tide": (SPI, {I: 1, P: 4}, {HP: 2, HA: 1}),
 }
 WEAPONS = {"axe_1h", "axe_2h", "sword_1h", "sword_2h", "mace_1h", "mace_2h", "dagger", "fist_weapon", "polearm", "staff", "shield", "tome",
            "bow", "crossbow", "gun", "wand", "thrown", "idol", "libram", "totem"}

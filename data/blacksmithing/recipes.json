@@ -32247,7 +32247,7 @@
           "sell_price": 29578,
           "flavor_text": "It's a good helm, in any weather, and it's usually brought some.",
           "identity": "crusader",
-          "icon_id": "gear_inv_helmet_61"
+          "icon_id": "gear_inv_helmet_22"
         }
       },
       "skill_range": [
@@ -32577,6 +32577,939 @@
       "source": "drop",
       "sea": true,
       "found_on": "Aurvald, Light of Lysby",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_shoulders": {
+      "name": "Starforged Shoulderguards",
+      "inputs": {
+        "bar_starforged_iron": 9
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "bulwark",
+        "flavor": "Leave them outside for a night before you wear them. They like it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Starforged Shoulderguards",
+          "slot": "shoulder",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 38
+          },
+          "secondary_stats": {
+            "block_value": 50,
+            "defense_rating": 28
+          },
+          "armor_value": 1282,
+          "required_level": 60,
+          "sell_price": 27378,
+          "flavor_text": "Leave them outside for a night before you wear them. They like it.",
+          "identity": "bulwark",
+          "icon_id": "gear_inv_shoulder_31"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_gauntlets": {
+      "name": "Starforged Gauntlets",
+      "inputs": {
+        "bar_starforged_iron": 8
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "You could catch a falling star in them. Somebody did, and this is it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Starforged Gauntlets",
+          "slot": "hands",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 27
+          },
+          "secondary_stats": {
+            "attack_power": 73,
+            "crit_chance_physical": 27
+          },
+          "armor_value": 1049,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "You could catch a falling star in them. Somebody did, and this is it.",
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_bracers": {
+      "name": "Starforged Bracers",
+      "inputs": {
+        "bar_starforged_iron": 13,
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "warblade",
+        "flavor": "They were red hot for three days, and then all at once they weren't.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Starforged Bracers",
+          "slot": "wrist",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 29
+          },
+          "secondary_stats": {
+            "attack_power": 91,
+            "crit_chance_physical": 23,
+            "hit_rating": 18
+          },
+          "armor_value": 1249,
+          "required_level": 60,
+          "sell_price": 18486,
+          "flavor_text": "They were red hot for three days, and then all at once they weren't.",
+          "identity": "warblade",
+          "icon_id": "gear_inv_bracer_01"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_maul": {
+      "name": "Starforged Maul",
+      "inputs": {
+        "bar_starforged_iron": 16,
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_haste",
+        "flavor": "It's already fallen out of the sky once. It knows how.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "mace_2h",
+        "item": {
+          "name": "Starforged Maul",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 116
+          },
+          "secondary_stats": {
+            "attack_power": 307,
+            "haste": 97
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 46216,
+          "flavor_text": "It's already fallen out of the sky once. It knows how.",
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_hammer_17",
+          "weapon_damage_min": 504,
+          "weapon_damage_max": 682,
+          "attack_speed": 3.8,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_starforged_dirk": {
+      "name": "Starforged Dirk",
+      "inputs": {
+        "bar_starforged_iron": 12
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "rogue_crit",
+        "flavor": "Nobody'll see it until the sparks.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "dagger",
+        "item": {
+          "name": "Starforged Dirk",
+          "slot": "main_hand",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 34
+          },
+          "secondary_stats": {
+            "attack_power": 88,
+            "crit_chance_physical": 34
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 32511,
+          "flavor_text": "Nobody'll see it until the sparks.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_weapon_shortblade_05",
+          "weapon_damage_min": 315,
+          "weapon_damage_max": 426,
+          "attack_speed": 1.7,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_sunforged_breastplate": {
+      "name": "Sunforged Breastplate",
+      "inputs": {
+        "bar_sunforged_gold": 16,
+        "gem_sunstone": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "plate_healer",
+        "flavor": "It's like wearing a good breakfast.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Sunforged Breastplate",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 46
+          },
+          "secondary_stats": {
+            "healing_power": 171,
+            "mp5": 9
+          },
+          "armor_value": 1805,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "It's like wearing a good breakfast.",
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate03"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_sunforged_gauntlets": {
+      "name": "Sunforged Gauntlets",
+      "inputs": {
+        "bar_sunforged_gold": 8
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "plate_healer",
+        "flavor": "Warm hands. Ask anybody who's ever been bandaged.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Sunforged Gauntlets",
+          "slot": "hands",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "healing_power": 99,
+            "mp5": 5
+          },
+          "armor_value": 1049,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "Warm hands. Ask anybody who's ever been bandaged.",
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_gauntlets_10"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_sunforged_mace": {
+      "name": "Sunforged Mace",
+      "inputs": {
+        "bar_sunforged_gold": 16,
+        "gem_sunstone": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "high_healer",
+        "flavor": "It's a door handle, really. It's opened a lot of doors.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "mace_1h",
+        "item": {
+          "name": "Sunforged Mace",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 35,
+            "spirit": 27
+          },
+          "secondary_stats": {
+            "healing_power": 151
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35124,
+          "flavor_text": "It's a door handle, really. It's opened a lot of doors.",
+          "identity": "high_healer",
+          "icon_id": "gear_inv_mace_12",
+          "weapon_damage_min": 373,
+          "weapon_damage_max": 505,
+          "attack_speed": 2.5,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_giants_thimble": {
+      "name": "A Giant's Thimble",
+      "inputs": {
+        "bar_starforged_iron": 13,
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "tank_any",
+        "flavor": "You could wear it as a hat, and people have.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "A Giant's Thimble",
+          "slot": "trinket",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 62
+          },
+          "secondary_stats": {
+            "defense_rating": 42,
+            "dodge_rating": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25881,
+          "flavor_text": "You could wear it as a hat, and people have.",
+          "identity": "tank_any",
+          "icon_id": "gear_craft_a_giants_thimble",
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 15,
+            "icd": 6,
+            "describe": "When you're struck you have a 15% chance to get in under the thimble: 18% more armor for 4 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "thc_under_the_thimble",
+              "name": "Under the Thimble",
+              "effect_type": "buff",
+              "duration": 4,
+              "potency": 0,
+              "stat_mods": {
+                "armor_pct": 18
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_harvest_axe": {
+      "name": "The Harvestmaster's Spare",
+      "inputs": {
+        "bar_stormveined": 8,
+        "bar_starforged_iron": 12,
+        "gem_stormglass": 2,
+        "cooled_iron_band": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "He had a rack of these, all the same length. He'd have noticed that one's gone.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "axe_1h",
+        "item": {
+          "name": "The Harvestmaster's Spare",
+          "slot": "main_hand",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 59
+          },
+          "secondary_stats": {
+            "attack_power": 157,
+            "crit_chance_physical": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 65595,
+          "flavor_text": "He had a rack of these, all the same length. He'd have noticed that one's gone.",
+          "identity": "strength_crit",
+          "icon_id": "gear_epic_the_harvestmasters_spare",
+          "weapon_damage_min": 573,
+          "weapon_damage_max": 775,
+          "attack_speed": 2.6,
+          "block_value": 0,
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 12,
+            "icd": 4,
+            "describe": "Your attacks have a 12% chance to get you into the swing of it: 130 Haste Rating for 4 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "thc_brought_in",
+              "name": "Bringing It In",
+              "effect_type": "buff",
+              "duration": 4,
+              "potency": 0,
+              "stat_mods": {
+                "haste_rating": 130
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Harvestmaster Ulfgrim",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_chain_pauldrons": {
+      "name": "Pauldrons of One Long Chain",
+      "inputs": {
+        "bar_stormveined": 6,
+        "bar_starforged_iron": 9,
+        "gem_stormglass": 2,
+        "cooled_iron_band": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "warden",
+        "flavor": "Count the links if you like. It's one, and it keeps going round.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Pauldrons of One Long Chain",
+          "slot": "shoulder",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 145,
+            "strength": 81
+          },
+          "secondary_stats": {
+            "parry_rating": 78
+          },
+          "armor_value": 2354,
+          "required_level": 60,
+          "sell_price": 55238,
+          "flavor_text": "Count the links if you like. It's one, and it keeps going round.",
+          "identity": "warden",
+          "icon_id": "gear_epic_pauldrons_of_one_long_chain",
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 25,
+            "icd": 0,
+            "describe": "When you're struck you have a 25% chance to take another turn of the chain: 3% more armor for 8 turns, stacking up to 5 times.",
+            "apply_effect": {
+              "effect_id": "thc_one_more_link",
+              "name": "One More Link",
+              "effect_type": "buff",
+              "duration": 8,
+              "potency": 0,
+              "stat_mods": {
+                "armor_pct": 3
+              },
+              "on_target": false,
+              "max_stacks": 5
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Jarnkett, the Chain Colossus",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_statues_elbow": {
+      "name": "The Statue's Elbow",
+      "inputs": {
+        "bar_stormveined": 8,
+        "bar_starforged_iron": 12,
+        "gem_starfall_diamond": 2,
+        "crown_gold": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "He's got another. He'd like it if you didn't.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "mace_2h",
+        "item": {
+          "name": "The Statue's Elbow",
+          "slot": "main_hand",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 131
+          },
+          "secondary_stats": {
+            "attack_power": 352,
+            "crit_chance_physical": 131
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 86309,
+          "flavor_text": "He's got another. He'd like it if you didn't.",
+          "identity": "strength_crit",
+          "icon_id": "gear_epic_the_statues_elbow",
+          "weapon_damage_min": 774,
+          "weapon_damage_max": 1047,
+          "attack_speed": 3.4,
+          "block_value": 0,
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 15,
+            "icd": 3,
+            "splash_damage": {
+              "pct": 0.6,
+              "school": "physical",
+              "max_targets": 3
+            },
+            "describe": "15% chance on each attack for the rest of the statue to come down with it, hitting up to 3 other enemies for 60% as much. Can't happen again for 3 turns."
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Vemund, the Marble King",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_emberhand_tongs": {
+      "name": "Emberhand's Hammer",
+      "inputs": {
+        "bar_stormveined": 8,
+        "bar_sunforged_gold": 12,
+        "gem_sunstone": 2,
+        "crown_gold": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "There's a hand burned into the handle. It fits yours.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "mace_1h",
+        "item": {
+          "name": "Emberhand's Hammer",
+          "slot": "main_hand",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 133
+          },
+          "secondary_stats": {
+            "hit_rating": 53,
+            "defense_rating": 63
+          },
+          "armor_value": 812,
+          "required_level": 60,
+          "sell_price": 65595,
+          "flavor_text": "There's a hand burned into the handle. It fits yours.",
+          "identity": "tank_weapon",
+          "icon_id": "gear_epic_emberhands_hammer",
+          "weapon_damage_min": 573,
+          "weapon_damage_max": 775,
+          "attack_speed": 2.6,
+          "block_value": 0,
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 15,
+            "icd": 4,
+            "describe": "When you're hit, there's a 15% chance the hammer heats up, and nobody wants to come near it: 7% less damage taken for 4 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "thc_still_hot",
+              "name": "Still Hot",
+              "effect_type": "buff",
+              "duration": 4,
+              "potency": 0,
+              "stat_mods": {
+                "damage_taken_pct": -0.07
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Haldan Emberhand",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_mountain_treads": {
+      "name": "Treads of the Walking Mountain",
+      "inputs": {
+        "bar_stormveined": 6,
+        "bar_starforged_iron": 8,
+        "gem_stormglass": 1,
+        "cooled_iron_band": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "vanguard",
+        "flavor": "There's a small tree on the left one. Water it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Treads of the Walking Mountain",
+          "slot": "feet",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 56,
+            "stamina": 38
+          },
+          "secondary_stats": {
+            "attack_power": 134,
+            "hit_rating": 28
+          },
+          "armor_value": 1926,
+          "required_level": 60,
+          "sell_price": 44881,
+          "flavor_text": "There's a small tree on the left one. Water it.",
+          "identity": "vanguard",
+          "icon_id": "gear_epic_treads_of_the_walking_mountain",
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 20,
+            "icd": 0,
+            "describe": "Your attacks have a 20% chance to get the mountain moving: 26 Attack Power for 8 turns, stacking up to 7 times.",
+            "apply_effect": {
+              "effect_id": "thc_getting_going",
+              "name": "Getting Going",
+              "effect_type": "buff",
+              "duration": 8,
+              "potency": 0,
+              "stat_mods": {
+                "attack_power": 26
+              },
+              "on_target": false,
+              "max_stacks": 7
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Steingrund, the Walking Mountain",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_younger_sister": {
+      "name": "Moonlight's Younger Sister",
+      "inputs": {
+        "bar_stormveined": 8,
+        "bar_starforged_iron": 12,
+        "gem_starfall_diamond": 2,
+        "unforged_link": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "agi_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "sharpshooter",
+        "flavor": "He made two. He never talked about the other one, except to say she was quicker.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "sword_1h",
+        "item": {
+          "name": "Moonlight's Younger Sister",
+          "slot": "main_hand",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 53
+          },
+          "secondary_stats": {
+            "attack_power": 167,
+            "crit_chance_physical": 42,
+            "hit_rating": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 65595,
+          "flavor_text": "He made two. He never talked about the other one, except to say she was quicker.",
+          "identity": "sharpshooter",
+          "icon_id": "gear_epic_moonlights_younger_sister",
+          "weapon_damage_min": 573,
+          "weapon_damage_max": 775,
+          "attack_speed": 2.6,
+          "block_value": 0,
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 10,
+            "icd": 2,
+            "extra_attack": true,
+            "describe": "10% chance on each attack to have already drawn her again, and you attack once more. Can't happen again for 2 turns."
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Kagemori, the Moonlit Blade",
       "needs_zone": "Skarhavn"
     }
   }

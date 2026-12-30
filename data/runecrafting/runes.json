@@ -3917,6 +3917,69 @@
         }
       ],
       "text": "Your attacks have a chance to tear for 220 more damage. But abilities cost 12% more."
+    },
+    "rune_precision_4": {
+      "name": "Storm-Cut Rune of Precision",
+      "family": "precision",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "crit_chance": 7,
+        "crit_damage_pct": -0.35
+      },
+      "procs": [],
+      "text": "+7% critical strike chance. But your crits do 35% less."
+    },
+    "rune_martyr_4": {
+      "name": "Storm-Cut Rune of the Martyr",
+      "family": "martyr",
+      "rank": 4,
+      "capstone": false,
+      "role": "healing",
+      "level": 60,
+      "effects": {
+        "healing_done": 0.18,
+        "damage_taken_pct": 0.08
+      },
+      "procs": [],
+      "text": "Your heals are 18% stronger. But you take 8% more damage."
+    },
+    "rune_warding_4": {
+      "name": "Storm-Cut Rune of Warding",
+      "family": "warding",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "magic_damage_taken_pct": -0.15,
+        "physical_damage_taken_pct": 0.08
+      },
+      "procs": [],
+      "text": "You take 15% less magic damage. But you take 8% more physical damage."
+    },
+    "rune_second_wind_4": {
+      "name": "Storm-Cut Rune of Second Wind",
+      "family": "second_wind",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "healing_received_pct": -0.08
+      },
+      "procs": [
+        {
+          "trigger": "on_damage_taken",
+          "chance": 12,
+          "icd": 4,
+          "describe": "Being hit can give you a second wind, healing 900.",
+          "heal_flat": 900
+        }
+      ],
+      "text": "Being hit has a chance to heal you for 900. But heals on you are 8% weaker."
     }
   }
 }

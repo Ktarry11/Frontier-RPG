@@ -230,8 +230,8 @@ def stat_tooltip(member, stat_id):
                 ("How much damage a blocked attack loses.", "body"), *_from_lines(member, "block_value")]
     if stat_id in ("mana_per_turn", "mana_per_turn_casting"):
         lines = [("MP5 (mana per 5)", "title"),
-                 ("Mana that comes back every turn. Mana per 5 from gear always counts in full. Spirit's share is smaller "
-                  "while you're casting.",
+                 ("Mana that comes back every turn. Mana per 5 from gear works while you're casting too, and Spirit's "
+                  "share is smaller then. The more you've got, the less each point adds.",
                   "body")]
         with contextlib.suppress(Exception):
             lines.append((f"  {int(round(member.mana_per_turn()))} a turn when you're not casting", "body"))

@@ -109,7 +109,7 @@ def main():
     # the sea's four weapon procs (tools/build_sea_recipes.py, 11 Dec 2026) took it past the old cap of 24
     # weapon procs only: a faction's purple shoulder or leg scroll may carry its own (tools/faction_enchants.py)
     weapon_procs = [e for e in procs if not e.get("faction") and not e.get("raid")]
-    check(5 <= len(weapon_procs) <= 30, f"{len(weapon_procs)} weapon proc enchantments")
+    check(5 <= len(weapon_procs) <= 34, f"{len(weapon_procs)} weapon proc enchantments")   # and three of Thunvald's
     # the raids' own procs are their own small set: every one scales (a share of the blow, the heal or healing power)
     raid_procs = [e for e in procs if e.get("raid")]
     check(len(raid_procs) <= 12, f"{len(raid_procs)} raid proc enchantments")
@@ -136,7 +136,7 @@ def main():
             check(rods and all(t in mats and mats[t]["material_type"] == "rod" for t in rods), f"{rid}: no rod")
             tier = E.enchant(out["material_id"])["tier"]
             need = ["runed_copper_rod", "runed_copper_rod", "runed_silver_rod", "runed_golden_rod",
-                    "runed_truesilver_rod", "runed_arcanite_rod", "runed_arcanite_rod"][tier]
+                    "runed_truesilver_rod", "runed_arcanite_rod", "runed_arcanite_rod", "runed_arcanite_rod"][tier]   # the last is Thunvald's
             check(rods and rods[0] == need and rods[-1] == "runed_arcanite_rod", f"{rid}: takes {rods}, should start at {need}")
     # the share is of the trainers' own book: the rep, sea, raid and Act 6 reward formulas are bought or found by
     # design, and each one added used to push the trainers under half (14 Dec 2026)

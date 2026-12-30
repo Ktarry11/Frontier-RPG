@@ -32362,6 +32362,774 @@
       "sea": true,
       "found_on": "Velissa Blacktide",
       "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_hauberk": {
+      "name": "Frostwyrm Hauberk",
+      "inputs": {
+        "leather_frostwyrm": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mail_caster",
+        "flavor": "There's frost on the inside. You get used to it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frostwyrm Hauberk",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 56
+          },
+          "secondary_stats": {
+            "spell_power": 155,
+            "crit_chance_spell": 28
+          },
+          "armor_value": 1203,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "There's frost on the inside. You get used to it.",
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_chest_chain_10"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_gloves": {
+      "name": "Frostwyrm Gloves",
+      "inputs": {
+        "leather_frostwyrm": 10,
+        "bar_stormveined": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "They're very good on a fever.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frostwyrm Gloves",
+          "slot": "hands",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "healing_power": 99,
+            "mp5": 5
+          },
+          "armor_value": 699,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "They're very good on a fever.",
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_gauntlets_02"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_leggings": {
+      "name": "Frostwyrm Leggings",
+      "inputs": {
+        "leather_frostwyrm": 14,
+        "bar_stormveined": 2
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mender",
+        "flavor": "They creak when you sit down, like a pond.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Frostwyrm Leggings",
+          "slot": "legs",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 34
+          },
+          "secondary_stats": {
+            "healing_power": 134,
+            "crit_chance_spell": 34
+          },
+          "armor_value": 631,
+          "required_level": 60,
+          "sell_price": 34222,
+          "flavor_text": "They creak when you sit down, like a pond.",
+          "identity": "mender",
+          "icon_id": "gear_inv_pants_12"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_frostwyrm_belt": {
+      "name": "Frostwyrm Belt",
+      "inputs": {
+        "leather_frostwyrm": 11,
+        "bar_stormveined": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "caster_crit",
+        "flavor": "Mind the buckle first thing in the morning.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Frostwyrm Belt",
+          "slot": "waist",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 25
+          },
+          "secondary_stats": {
+            "spell_power": 95,
+            "crit_chance_spell": 38
+          },
+          "armor_value": 520,
+          "required_level": 60,
+          "sell_price": 20335,
+          "flavor_text": "Mind the buckle first thing in the morning.",
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_belt_20"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_tunic": {
+      "name": "Thunderlizard Tunic",
+      "inputs": {
+        "leather_thunderlizard": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "skirmisher",
+        "flavor": "It's got yellow stripes, so nobody can say they weren't told.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Thunderlizard Tunic",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 53,
+            "stamina": 26
+          },
+          "secondary_stats": {
+            "attack_power": 143,
+            "hit_rating": 26
+          },
+          "armor_value": 752,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "It's got yellow stripes, so nobody can say they weren't told.",
+          "identity": "skirmisher",
+          "icon_id": "gear_inv_chest_leather_08"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_grips": {
+      "name": "Thunderlizard Grips",
+      "inputs": {
+        "leather_thunderlizard": 10,
+        "bar_stormveined": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "rogue_crit",
+        "flavor": "Don't shake hands with anybody you like.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Thunderlizard Grips",
+          "slot": "hands",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 27
+          },
+          "secondary_stats": {
+            "attack_power": 73,
+            "crit_chance_physical": 27
+          },
+          "armor_value": 437,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "Don't shake hands with anybody you like.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_spaulders": {
+      "name": "Thunderlizard Spaulders",
+      "inputs": {
+        "leather_thunderlizard": 14,
+        "bar_stormveined": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "marksman",
+        "flavor": "Every hair on your neck's got an opinion.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Thunderlizard Spaulders",
+          "slot": "shoulder",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 52
+          },
+          "secondary_stats": {
+            "attack_power": 137,
+            "haste": 43
+          },
+          "armor_value": 1018,
+          "required_level": 60,
+          "sell_price": 29578,
+          "flavor_text": "Every hair on your neck's got an opinion.",
+          "identity": "marksman",
+          "icon_id": "gear_inv_shoulder_15"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderlizard_girdle": {
+      "name": "Thunderlizard Girdle",
+      "inputs": {
+        "leather_thunderlizard": 8,
+        "bar_stormveined": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "wildheart",
+        "flavor": "It used to go round the lizard's ankle.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Thunderlizard Girdle",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 37,
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "attack_power": 75
+          },
+          "armor_value": 699,
+          "required_level": 60,
+          "sell_price": 18822,
+          "flavor_text": "It used to go round the lizard's ankle.",
+          "identity": "wildheart",
+          "icon_id": "gear_inv_belt_22"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_quiet_song_leggings": {
+      "name": "Leggings of the Quiet Verse",
+      "inputs": {
+        "leather_behemoth": 9,
+        "leather_frostwyrm": 13,
+        "bar_stormveined": 4,
+        "gem_sunstone": 1,
+        "unforged_link": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "spi_healer",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "She'd sung it so softly that you thought it was you.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Leggings of the Quiet Verse",
+          "slot": "legs",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 68
+          },
+          "secondary_stats": {
+            "healing_power": 251,
+            "mp5": 14
+          },
+          "armor_value": 1854,
+          "required_level": 60,
+          "sell_price": 69047,
+          "flavor_text": "She'd sung it so softly that you thought it was you.",
+          "identity": "tide_healer",
+          "icon_id": "gear_epic_leggings_of_the_quiet_verse",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 15,
+            "icd": 4,
+            "smart_heal_pct": 45,
+            "describe": "15% chance on each heal for the verse to go round again: your most wounded ally is healed for 45% as much. Can't happen again for 4 turns."
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Himmelhval, the Broken Chain",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_drowned_waders": {
+      "name": "Waders of the Low Hall",
+      "inputs": {
+        "leather_behemoth": 6,
+        "leather_thunderlizard": 9,
+        "bar_stormveined": 3,
+        "gem_stormglass": 1,
+        "crown_gold": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "agi_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "assassin",
+        "flavor": "They only leak on the inside.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Waders of the Low Hall",
+          "slot": "feet",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 49
+          },
+          "secondary_stats": {
+            "attack_power": 133,
+            "hit_rating": 49
+          },
+          "armor_value": 802,
+          "required_level": 60,
+          "sell_price": 44881,
+          "flavor_text": "They only leak on the inside.",
+          "identity": "assassin",
+          "icon_id": "gear_epic_waders_of_the_low_hall",
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 20,
+            "icd": 5,
+            "describe": "When you're struck you have a 20% chance to slip away under it: 120 Dodge Rating for 4 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "thc_up_to_the_knees",
+              "name": "Up to the Knees",
+              "effect_type": "buff",
+              "duration": 4,
+              "potency": 0,
+              "stat_mods": {
+                "dodge_rating": 120
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Sigvat, the Drowned King",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_kind_light_grips": {
+      "name": "Grips of the Kind Light",
+      "inputs": {
+        "leather_behemoth": 6,
+        "leather_frostwyrm": 9,
+        "bar_stormveined": 3,
+        "gem_sunstone": 1,
+        "crown_gold": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "spi_healer",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "mender",
+        "flavor": "Two of the lights wanted you to drown. That one only wanted you home.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Grips of the Kind Light",
+          "slot": "hands",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 41
+          },
+          "secondary_stats": {
+            "healing_power": 165,
+            "crit_chance_spell": 41
+          },
+          "armor_value": 802,
+          "required_level": 60,
+          "sell_price": 44881,
+          "flavor_text": "Two of the lights wanted you to drown. That one only wanted you home.",
+          "identity": "mender",
+          "icon_id": "gear_epic_grips_of_the_kind_light",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 15,
+            "icd": 5,
+            "describe": "Your heals have a 15% chance to follow the kind light: 140 Haste Rating for 4 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "thc_kind_light",
+              "name": "The Kind Light",
+              "effect_type": "buff",
+              "duration": 4,
+              "potency": 0,
+              "stat_mods": {
+                "haste_rating": 140
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Arnbjorn, the Mire King",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_thunderbird_mantle": {
+      "name": "Thunderbird Mantle",
+      "inputs": {
+        "leather_behemoth": 6,
+        "leather_thunderlizard": 10,
+        "bar_stormveined": 3,
+        "gem_stormglass": 1,
+        "unforged_link": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "int_caster",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "mail_caster",
+        "flavor": "The feathers all stand up a second before anybody else hears it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Thunderbird Mantle",
+          "slot": "shoulder",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 70
+          },
+          "secondary_stats": {
+            "spell_power": 193,
+            "crit_chance_spell": 36
+          },
+          "armor_value": 1569,
+          "required_level": 60,
+          "sell_price": 55238,
+          "flavor_text": "The feathers all stand up a second before anybody else hears it.",
+          "identity": "mail_caster",
+          "icon_id": "gear_epic_thunderbird_mantle",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 4,
+            "splash_damage": {
+              "pct": 0.45,
+              "school": "nature",
+              "max_targets": 3
+            },
+            "describe": "12% chance on each damaging spell for the bird to go over, and up to 3 other enemies take 45% as much nature damage. Can't happen again for 4 turns."
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Valkra, the Thunderbird",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_hive_shoulders": {
+      "name": "Shoulders of the Quiet Hive",
+      "inputs": {
+        "leather_behemoth": 6,
+        "leather_frostwyrm": 10,
+        "bar_stormveined": 3,
+        "gem_sunstone": 1,
+        "unforged_link": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "int_caster",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "spirit_caster",
+        "flavor": "They're asleep. Walk normally.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Shoulders of the Quiet Hive",
+          "slot": "shoulder",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 101
+          },
+          "secondary_stats": {
+            "spell_power": 185
+          },
+          "armor_value": 980,
+          "required_level": 60,
+          "sell_price": 55238,
+          "flavor_text": "They're asleep. Walk normally.",
+          "identity": "spirit_caster",
+          "icon_id": "gear_epic_shoulders_of_the_quiet_hive",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 15,
+            "icd": 4,
+            "describe": "Your damaging spells have a 15% chance to wake them up: 11% critical strike for 4 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "thc_woken_up",
+              "name": "Now They're Awake",
+              "effect_type": "buff",
+              "duration": 4,
+              "potency": 0,
+              "stat_mods": {
+                "crit_rating": 110
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Amberis, the Hive Queen",
+      "needs_zone": "Skarhavn"
     }
   }
 }

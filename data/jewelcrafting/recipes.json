@@ -12768,6 +12768,667 @@
       ],
       "source": "trainer",
       "needs_zone": "Skarhavn"
+    },
+    "thc_sunstone_ring": {
+      "name": "Sunstone Ring",
+      "inputs": {
+        "bar_sunforged_gold": 3,
+        "gem_sunstone": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "healer",
+        "flavor": "It's got about an hour of daylight in it, if you're careful.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Sunstone Ring",
+          "slot": "ring",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 21,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "healing_power": 93
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 20533,
+          "flavor_text": "It's got about an hour of daylight in it, if you're careful.",
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_33"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_starfall_choker": {
+      "name": "Starfall Choker",
+      "inputs": {
+        "bar_starforged_iron": 3,
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "skirmisher",
+        "flavor": "Make a wish. No, before you put it on.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Starfall Choker",
+          "slot": "neck",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 27,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "attack_power": 74,
+            "hit_rating": 14
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 20533,
+          "flavor_text": "Make a wish. No, before you put it on.",
+          "identity": "skirmisher",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_starforged_band": {
+      "name": "Starforged Band",
+      "inputs": {
+        "bar_starforged_iron": 4,
+        "gem_starfall_diamond": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "tank_any",
+        "flavor": "It's heavier than your hand, so you've always got one hand down.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Starforged Band",
+          "slot": "ring",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 62
+          },
+          "secondary_stats": {
+            "defense_rating": 42,
+            "dodge_rating": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 22184,
+          "flavor_text": "It's heavier than your hand, so you've always got one hand down.",
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_ring_16"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_shooting_star_ring": {
+      "name": "Shooting Star Ring",
+      "inputs": {
+        "bar_starforged_iron": 4,
+        "gem_starfall_diamond": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "haste_caster",
+        "flavor": "Blink, and it's on the other hand.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Shooting Star Ring",
+          "slot": "ring",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 35
+          },
+          "secondary_stats": {
+            "spell_power": 105,
+            "haste": 30
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 22184,
+          "flavor_text": "Blink, and it's on the other hand.",
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_jewelry_ring_22"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_lump_of_daylight": {
+      "name": "Lump of Daylight",
+      "inputs": {
+        "bar_sunforged_gold": 4,
+        "gem_sunstone": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "high_healer",
+        "flavor": "It fell off the edge of a morning.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Lump of Daylight",
+          "slot": "trinket",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 25,
+            "spirit": 21
+          },
+          "secondary_stats": {
+            "healing_power": 110
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25881,
+          "flavor_text": "It fell off the edge of a morning.",
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_talisman_05",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 12,
+            "icd": 6,
+            "describe": "Your heals have a 12% chance to let some of the light out: 140 Healing Power for 5 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "thc_broad_daylight",
+              "name": "Broad Daylight",
+              "effect_type": "buff",
+              "duration": 5,
+              "potency": 0,
+              "stat_mods": {
+                "healing_power": 140
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_giants_marble": {
+      "name": "A Giant's Marble",
+      "inputs": {
+        "bar_stormveined": 4,
+        "gem_stormglass": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "caster_crit",
+        "flavor": "Some giant's boy is missing his best one. It's got a whole storm in it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "A Giant's Marble",
+          "slot": "trinket",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "spell_power": 84,
+            "crit_chance_spell": 33
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25881,
+          "flavor_text": "Some giant's boy is missing his best one. It's got a whole storm in it.",
+          "identity": "caster_crit",
+          "icon_id": "gear_craft_a_giants_marble",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 6,
+            "describe": "Your damaging spells have a 12% chance to shake up the storm: 10% critical strike for 5 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "thc_storm_in_glass",
+              "name": "Storm in the Glass",
+              "effect_type": "buff",
+              "duration": 5,
+              "potency": 0,
+              "stat_mods": {
+                "crit_rating": 100
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_oath_on_a_string": {
+      "name": "The Oath, on a String",
+      "inputs": {
+        "bar_sunforged_gold": 5,
+        "gem_sunstone": 2,
+        "crown_gold": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "tank_any",
+        "flavor": "It's eighteen beads. If you hold it by one, you've got hold of them all.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "The Oath, on a String",
+          "slot": "neck",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 92
+          },
+          "secondary_stats": {
+            "defense_rating": 62,
+            "dodge_rating": 42
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 41428,
+          "flavor_text": "It's eighteen beads. If you hold it by one, you've got hold of them all.",
+          "identity": "tank_any",
+          "icon_id": "gear_epic_the_oath_on_a_string",
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 12,
+            "icd": 6,
+            "describe": "When you're struck you have a 12% chance for the other seventeen to take their share: 12% less damage taken for 3 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "thc_all_eighteen",
+              "name": "All Eighteen",
+              "effect_type": "buff",
+              "duration": 3,
+              "potency": 0,
+              "stat_mods": {
+                "damage_taken_pct": -0.12
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Oath of Eighteen",
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_comets_tail": {
+      "name": "The Comet's Tail",
+      "inputs": {
+        "bar_starforged_iron": 5,
+        "gem_starfall_diamond": 2,
+        "unforged_link": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "int_caster",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "precise_caster",
+        "flavor": "It's hot at the front, and there's ice on the back.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "The Comet's Tail",
+          "slot": "ring",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "spell_power": 123,
+            "spell_hit_rating": 49
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 41428,
+          "flavor_text": "It's hot at the front, and there's ice on the back.",
+          "identity": "precise_caster",
+          "icon_id": "gear_epic_the_comets_tail",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 6,
+            "describe": "Your damaging spells have a 10% chance to catch the comet going over: 95 Spell Power for 4 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "thc_passing_over",
+              "name": "Passing Over",
+              "effect_type": "buff",
+              "duration": 4,
+              "potency": 0,
+              "stat_mods": {
+                "spell_power": 95
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Cindrak, the Comet Drake",
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "jc_cut_brilliant_sunstone": {
+      "name": "Brilliant Sunstone",
+      "inputs": {
+        "gem_sunstone": 1
+      },
+      "skill_required": 327,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_brilliant_sunstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        327,
+        332,
+        337,
+        342
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_smooth_sunstone": {
+      "name": "Smooth Sunstone",
+      "inputs": {
+        "gem_sunstone": 1
+      },
+      "skill_required": 330,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_smooth_sunstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        330,
+        335,
+        340,
+        345
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_gleaming_sunstone": {
+      "name": "Gleaming Sunstone",
+      "inputs": {
+        "gem_sunstone": 1
+      },
+      "skill_required": 333,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_gleaming_sunstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        333,
+        338,
+        343,
+        348
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_rigid_sunstone": {
+      "name": "Rigid Sunstone",
+      "inputs": {
+        "gem_sunstone": 1
+      },
+      "skill_required": 336,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_rigid_sunstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        336,
+        341,
+        346,
+        351
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_thick_sunstone": {
+      "name": "Thick Sunstone",
+      "inputs": {
+        "gem_sunstone": 1
+      },
+      "skill_required": 339,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_thick_sunstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        339,
+        344,
+        349,
+        354
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_quick_sunstone": {
+      "name": "Quick Sunstone",
+      "inputs": {
+        "gem_sunstone": 1
+      },
+      "skill_required": 342,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_quick_sunstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        342,
+        347,
+        352,
+        357
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_great_sunstone": {
+      "name": "Great Sunstone",
+      "inputs": {
+        "gem_sunstone": 1
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_great_sunstone"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_prismatic_starfall_diamond": {
+      "name": "Prismatic Starfall Diamond",
+      "inputs": {
+        "gem_starfall_diamond": 1
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_prismatic_starfall_diamond"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
     }
   }
 }

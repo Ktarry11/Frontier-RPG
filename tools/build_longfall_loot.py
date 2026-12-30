@@ -46,6 +46,7 @@ LOOT = {
         ("Trench-Runner's Leggings", "legs", "leather", "h_both", "They've got the lamp-grease on the knees. You could find your way home by it.", N),
     ],
     MORAGH: [
+        ("The Whale-Road", "two_hand", "staff", "w_tide", "It leans toward the nearest deep water. It's been leaning toward you.", N),
         ("Night Swimmer's Shawl", "shoulder", "cloth", "c_haste", "Don't look at it. Keep looking at my hand.", N),
         ("Gloves of the One Who Held the Rope", "hands", "cloth", "m_haste", "She'd got hold of it, and she'd got hold of you, and neither of them was going anywhere.", N),
         ("Trousers of Pitch Black", "legs", "cloth", "c_fishadow", "You can't find the pockets.", N),

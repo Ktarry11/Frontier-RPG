@@ -1390,16 +1390,17 @@
       "material_type": "cloth",
       "tier": "endgame",
       "skill_range": [
-        368,
-        393,
-        413,
-        443
+        330,
+        345,
+        360,
+        375
       ],
-      "sell_price": 675,
+      "sell_price": 430,
       "stack_limit": 20,
       "profession": "tailoring",
       "icon_id": "cloth_titanweave",
-      "description": "Heavy bronze-grey cloth bearing a golden titan rune."
+      "description": "It's a giant's shirt, or a corner of one. Every thread's as thick as string.",
+      "needs_zone": "Skarhavn"
     },
     "cloth_spiritwoven": {
       "name": "Spiritwoven Cloth",
@@ -1438,16 +1439,17 @@
       "material_type": "cloth",
       "tier": "endgame",
       "skill_range": [
-        374,
-        399,
-        419,
-        449
+        332,
+        347,
+        362,
+        377
       ],
-      "sell_price": 697,
+      "sell_price": 440,
       "stack_limit": 20,
       "profession": "tailoring",
       "icon_id": "cloth_ghostgauze",
-      "description": "Pale see-through grey-white gauze like concentrated mist."
+      "description": "Somebody's washed a cloud and hung it out. You can see your hand through it, and your hand looks better.",
+      "needs_zone": "Skarhavn"
     },
     "cloth_starsilk": {
       "name": "Starsilk",
@@ -1870,16 +1872,17 @@
       "material_type": "leather",
       "tier": "endgame",
       "skill_range": [
-        350,
-        370,
-        385,
-        400
+        330,
+        345,
+        360,
+        375
       ],
-      "sell_price": 611,
+      "sell_price": 480,
       "stack_limit": 20,
       "profession": "leatherworking",
       "icon_id": "leather_frostwyrm",
-      "description": "Icy blue-white thick scales from a wyrm of the frozen north."
+      "description": "It's still cold. You can keep milk in it.",
+      "needs_zone": "Skarhavn"
     },
     "leather_behemoth": {
       "name": "Behemoth Leather",
@@ -1967,16 +1970,17 @@
       "material_type": "leather",
       "tier": "endgame",
       "skill_range": [
-        350,
-        375,
-        395,
-        425
+        330,
+        345,
+        360,
+        375
       ],
-      "sell_price": 611,
+      "sell_price": 480,
       "stack_limit": 20,
       "profession": "leatherworking",
       "icon_id": "leather_thunderlizard",
-      "description": "Slate-blue scaled leather with yellow lightning stripes."
+      "description": "The stripes are where the lightning went in. It didn't mind.",
+      "needs_zone": "Skarhavn"
     },
     "leather_nightsaber": {
       "name": "Nightsaber Leather",
@@ -2624,16 +2628,17 @@
       "material_type": "bolt",
       "tier": "endgame",
       "skill_range": [
-        378,
-        403,
-        423,
-        453
+        335,
+        350,
+        365,
+        380
       ],
-      "sell_price": 1582,
+      "sell_price": 1330,
       "stack_limit": 20,
       "profession": "tailoring",
       "icon_id": "bolt_titanweave",
-      "description": "Titanweave Cloth woven into a tight bolt ready for tailoring."
+      "description": "You've got to unpick it, and comb it, and start again. It'll outlast the loom.",
+      "needs_zone": "Skarhavn"
     },
     "bolt_spiritwoven": {
       "name": "Bolt of Spiritwoven Cloth",
@@ -2672,16 +2677,17 @@
       "material_type": "bolt",
       "tier": "endgame",
       "skill_range": [
-        384,
-        409,
-        429,
-        459
+        337,
+        352,
+        367,
+        382
       ],
-      "sell_price": 1632,
+      "sell_price": 1360,
       "stack_limit": 20,
       "profession": "tailoring",
       "icon_id": "bolt_ghostgauze",
-      "description": "Ghostgauze woven into a tight bolt ready for tailoring."
+      "description": "Put something heavy on it, or it goes up to the ceiling.",
+      "needs_zone": "Skarhavn"
     },
     "bolt_starsilk": {
       "name": "Bolt of Starsilk",
@@ -4279,32 +4285,34 @@
       "material_type": "ore",
       "tier": "endgame",
       "skill_range": [
-        320,
+        325,
         340,
         355,
         370
       ],
-      "sell_price": 568,
+      "sell_price": 470,
       "stack_limit": 20,
       "profession": "mining",
       "icon_id": "sunforged_gold",
-      "description": "Too bright to work by lamplight. Smiths do it at dawn."
+      "description": "It's warm. If you leave it on a windowsill it's warmer.",
+      "needs_zone": "Skarhavn"
     },
     "bar_sunforged_gold": {
       "name": "Sunforged Gold Bar",
       "material_type": "bar",
       "tier": "endgame",
       "skill_range": [
-        320,
+        325,
         340,
         355,
         370
       ],
-      "sell_price": 1136,
+      "sell_price": 940,
       "stack_limit": 20,
       "profession": "mining",
       "icon_id": "sunforged_gold",
-      "description": "Refined sunforged gold."
+      "description": "The giants use it for door handles, so nobody has cold hands in the morning.",
+      "needs_zone": "Skarhavn"
     },
     "ore_nightshard": {
       "name": "Nightshard Ore",
@@ -4569,32 +4577,34 @@
       "material_type": "ore",
       "tier": "endgame",
       "skill_range": [
+        330,
+        345,
         360,
-        385,
-        405,
-        435
+        375
       ],
-      "sell_price": 718,
+      "sell_price": 480,
       "stack_limit": 20,
       "profession": "mining",
       "icon_id": "starforged_iron",
-      "description": "Fell, rather than formed. The seam is a crater."
+      "description": "They tip the slag off the edge in Glodmark, and some of it lands on the way down. It's come through the sky once already, and it's not afraid of you.",
+      "needs_zone": "Skarhavn"
     },
     "bar_starforged_iron": {
       "name": "Starforged Iron Bar",
       "material_type": "bar",
       "tier": "endgame",
       "skill_range": [
-        370,
-        395,
-        415,
-        445
+        330,
+        345,
+        360,
+        375
       ],
-      "sell_price": 1516,
+      "sell_price": 960,
       "stack_limit": 20,
       "profession": "mining",
       "icon_id": "starforged_iron",
-      "description": "Refined starforged iron."
+      "description": "It's nearly black, and there are sparks in it that never go out.",
+      "needs_zone": "Skarhavn"
     },
     "ore_astral_platinum": {
       "name": "Astral Platinum Ore",
@@ -5529,32 +5539,34 @@
       "material_type": "wood",
       "tier": "endgame",
       "skill_range": [
-        350,
-        375,
-        395,
-        425
+        325,
+        340,
+        355,
+        370
       ],
-      "sell_price": 543,
+      "sell_price": 460,
       "stack_limit": 20,
       "profession": "woodcutting",
       "icon_id": "sylvanheart_tree",
-      "description": "Still putting out leaves, cut and stacked."
+      "description": "The heartwood's green, and it stays green. Barskog people say good morning to the tree first.",
+      "needs_zone": "Skarhavn"
     },
     "plank_sylvanheart": {
       "name": "Sylvanheart Plank",
       "material_type": "plank",
       "tier": "endgame",
       "skill_range": [
-        360,
-        385,
-        405,
-        435
+        328,
+        343,
+        358,
+        373
       ],
-      "sell_price": 1148,
+      "sell_price": 980,
       "stack_limit": 20,
       "profession": "woodcutting",
       "icon_id": "plank_sylvanheart",
-      "description": "Cut and squared sylvanheart."
+      "description": "It bends the way you ask it to, if you've asked nicely.",
+      "needs_zone": "Skarhavn"
     },
     "wood_radiant_ashenwood_tree": {
       "name": "Radiant Ashenwood Log",
@@ -25259,6 +25271,144 @@
       "stack_limit": 5,
       "sell_price": 2600,
       "icon_id": "rune_rupture_4",
+      "needs_zone": "Skarhavn"
+    },
+    "herb_frostveil_bloom": {
+      "name": "Frostveil Bloom",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        330,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 580,
+      "stack_limit": 20,
+      "icon_id": "frostveil_bloom",
+      "description": "It grows under the snow and pushes it up like a hat. Pick it with your gloves on.",
+      "needs_zone": "Skarhavn"
+    },
+    "herb_sunfire_lily": {
+      "name": "Sunfire Lily",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        340,
+        355,
+        370
+      ],
+      "sell_price": 580,
+      "stack_limit": 20,
+      "icon_id": "sunfire_lily",
+      "description": "It turns to face the sun, and at night it turns to face whoever's got the lamp.",
+      "needs_zone": "Skarhavn"
+    },
+    "enchant_gloves_long_reach": {
+      "name": "Enchant Gloves: Long Reach",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_gloves_agi_greater",
+      "description": "A scroll holding an enchantment for gloves. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_boots_cloudwalking": {
+      "name": "Enchant Boots: Cloudwalking",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_boots_agi_greater",
+      "description": "A scroll holding an enchantment for boots. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_cloak_warm_lining": {
+      "name": "Enchant Cloak: Warm Lining",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_cloak_agi_greater",
+      "description": "A scroll holding an enchantment for cloaks. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_shield_giants_door": {
+      "name": "Enchant Shield: Barred Door",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_shield_block_greater",
+      "description": "A scroll holding an enchantment for shields. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_2h_falling_star": {
+      "name": "Enchant 2H Weapon: Falling Star",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_2h_agi_greater",
+      "description": "A scroll holding an enchantment for 2h weapons. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_off_hand_night_light": {
+      "name": "Enchant Off-Hand: Night-Light",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_weapon_sp_greater",
+      "description": "A scroll holding an enchantment for off-hands. Read it onto gear with the Enchant button in your bags."
+    },
+    "rune_precision_4": {
+      "name": "Storm-Cut Rune of Precision",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "endgame",
+      "description": "+7% critical strike chance. But your crits do 35% less. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2600,
+      "icon_id": "rune_precision_4",
+      "needs_zone": "Skarhavn"
+    },
+    "rune_martyr_4": {
+      "name": "Storm-Cut Rune of the Martyr",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "endgame",
+      "description": "Your heals are 18% stronger. But you take 8% more damage. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2600,
+      "icon_id": "rune_martyr_4",
+      "needs_zone": "Skarhavn"
+    },
+    "rune_warding_4": {
+      "name": "Storm-Cut Rune of Warding",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "endgame",
+      "description": "You take 15% less magic damage. But you take 8% more physical damage. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2600,
+      "icon_id": "rune_warding_4",
+      "needs_zone": "Skarhavn"
+    },
+    "rune_second_wind_4": {
+      "name": "Storm-Cut Rune of Second Wind",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "endgame",
+      "description": "Being hit has a chance to heal you for 900. But heals on you are 8% weaker. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2600,
+      "icon_id": "rune_second_wind_4",
       "needs_zone": "Skarhavn"
     }
   }

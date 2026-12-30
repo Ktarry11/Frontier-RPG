@@ -37,7 +37,7 @@ def main():
     raid_tiers.beaten = lambda *a, **k: False
     every = R._load_all_recipes()
     ours = {rid: v for rid, v in every.items() if v[1].get("needs_zone") == "Skarhavn"}
-    check(len(ours) == len(B.GEAR) + len(B.PROCESS) + len(B.ENCHANTS) + len(B.RECIPES) + len(B.RUNES) + 4, f"{len(ours)} recipes marked as Thunvald's")
+    check(len(ours) == len(B.GEAR) + len(B.PROCESS) + 1 + len(B.ENCHANTS) + len(B.RECIPES) + len(B.RUNES) + 12, f"{len(ours)} recipes marked as Thunvald's")
     trades = sorted({p for p, _r in ours.values()})
     with contextlib.redirect_stdout(io.StringIO()):
         who = Character(name="QA", char_class="Warrior", level=60)
@@ -51,7 +51,7 @@ def main():
     for t in trades:
         check(not taught(t) & set(ours), f"{t}: taught before Thunvald's open")
         check(not [r for r in PM.offers(who, t) if r["kind"] == "advance"], f"{t}: Grandmaster's offered before Thunvald's open")
-    check("Skarhavn" not in " ".join(sum((lines(m) for m in ("ore_thorium", "ore_stormveined", "herb_starpetal_bloom", "herb_dreamfoil")), [])), "a tooltip names a country that's shut")
+    check("Skarhavn" not in " ".join(sum((lines(m) for m in ("ore_thorium", "ore_stormveined", "herb_starpetal_bloom", "herb_dreamfoil", "wood_sylvanheart_tree", "ore_sunforged_gold")), [])), "a tooltip names a country that's shut")
     raid_tiers.beaten = lambda *a, **k: True
     for t in trades:
         up = [r for r in PM.offers(who, t) if r["kind"] == "advance"]
@@ -85,19 +85,20 @@ def main():
     rng = random.Random(3)
     for z in ("Skarhavn", "Kongsfall", "The Night Hall", "Himmelhval"):
         T.set_active_zone(z)
-        check("cloth_stormweave" in {cloth_drops._pick_material(60, rng, False) for _ in range(60)}, f"{z}: no Stormweave off anybody")
-        check("leather_behemoth" in {skinning_drops._pick_material(60, rng, False) for _ in range(60)}, f"{z}: no Behemoth hide off anything")
+        check({"cloth_stormweave", "cloth_titanweave", "cloth_ghostgauze"} <= {cloth_drops._pick_material(60, rng, False) for _ in range(120)}, f"{z}: a cloth that nobody drops")
+        check({"leather_behemoth", "leather_frostwyrm", "leather_thunderlizard"} <= {skinning_drops._pick_material(60, rng, False) for _ in range(120)}, f"{z}: a hide that's off nothing")
     for z in ("Durotar", "Mulgore", None):
         T.set_active_zone(z)
-        check(not {"cloth_stormweave", "leather_behemoth"} & {f(60, rng, h) for f in (cloth_drops._pick_material, skinning_drops._pick_material) for h in (0, 1) for _ in range(150)}, f"{z}: Thunvald's cloth or hide turned up")
+        check(not {"cloth_stormweave", "cloth_titanweave", "cloth_ghostgauze", "leather_behemoth", "leather_frostwyrm", "leather_thunderlizard"} & {f(60, rng, h) for f in (cloth_drops._pick_material, skinning_drops._pick_material) for h in (0, 1) for _ in range(150)}, f"{z}: Thunvald's cloth or hide turned up")
     T.set_active_zone(None)
     for z in B.COUNTRIES:
         t = (mats.node_pools.get(mats._zone_key(z)) or {}).get("table", {})
-        check({"ore_stormveined", "herb_starpetal_bloom"} <= set(t), f"{z}: neither the ore nor the herb")
+        ores, herbs = set(t) & {m for m, _w, _n in B.GROWS if m.startswith("ore_")}, set(t) & {m for m, _w, _n in B.GROWS if m.startswith("herb_")}
+        check(len(ores) >= 2 and len(herbs) >= 2, f"{z}: {ores} and {herbs}")
     for z, p in mats.node_pools.items():
         for m in p.get("table", {}):
             check(mats.get_material_def(m), f"{z}: {m} isn't a material")
-            check(m not in ("ore_stormveined", "herb_starpetal_bloom") or z in {mats._zone_key(c) for c in B.COUNTRIES}, f"{z}: has {m}")
+            check(m not in {g[0] for g in B.GROWS} or z in {mats._zone_key(c) for c in B.COUNTRIES}, f"{z}: has {m}")
     print(f"{len(ours)} recipes in {len(trades)} trades, {len(names)} pieces")
     for b in bad:
         print("  -", b)

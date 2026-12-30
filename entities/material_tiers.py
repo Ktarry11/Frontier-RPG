@@ -164,7 +164,7 @@ SEA_POOLS = {
     "first_ages": {"cloth": {"cloth_evening_silk": 1}, "leather": {"leather_dapple_hide": 4, "leather_moss_hide": 1}},
     "under_ages": {"cloth": {"cloth_evening_silk": 1}, "leather": {"leather_dapple_hide": 1, "leather_moss_hide": 3}},
     # Thunvald, all of it (tools/build_thunvald_crafting.py)
-    "sky": {"cloth": {"cloth_stormweave": 3, "cloth_chronoweave": 1}, "leather": {"leather_behemoth": 3, "leather_chimera": 1}},
+    "sky": {"cloth": {"cloth_stormweave": 3, "cloth_titanweave": 2, "cloth_ghostgauze": 2}, "leather": {"leather_behemoth": 3, "leather_frostwyrm": 2, "leather_thunderlizard": 2}},
 }
 
 

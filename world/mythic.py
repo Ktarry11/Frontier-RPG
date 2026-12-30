@@ -710,6 +710,14 @@ def factor(monster, what):
     return f
 
 
+def hits(monster):
+    """What a key multiplies a creature's warned blows and mechanics by. They're a set size (combat/windup.set_damage), and a tank on a +10 has nearly four times
+    the health that one has on a +1, so without this nothing on a high key was worth getting out of the way of (Kyle, 30 Dec 2026: "return high mythics")."""
+    from world.difficulty import table
+    plus = (table().get("mythic_plus") or {}).get(str(key_level(getattr(monster, "spawn_zone", None)))) or {}
+    return float((plus.get("boss" if getattr(monster, "is_boss", False) else "trash") or {}).get("hits", 1.0))
+
+
 # ------------------------------------------------------------------------------------------- the doors
 def install_doors(zones):
     """{name: tilemap}: every wing's door on its old map, with the picture of what shuts it (ui/tilemap_renderer swaps it for the open one on a

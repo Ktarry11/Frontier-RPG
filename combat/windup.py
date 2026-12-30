@@ -60,7 +60,8 @@ def _worn(monster):
     """Everybody in Thunvald's level 60, and T(L) only knows the level. A tank has 2.5 times the health in item level 83 that it has in 66, so a hit that's
     meant to be answered has to grow with what the dungeon pays ("hits" in data/balance/monster_difficulty.json's "expansion"; tools/fit_expansion.py)."""
     if getattr(monster, "_mythic", None) is not None:
-        return 1.0
+        from world.mythic import hits                   # (a key has numbers of its own, wherever the dungeon is)
+        return hits(monster)
     from world.difficulty import expansion
     return expansion(getattr(monster, "spawn_zone", None), getattr(monster, "_heroic", False), getattr(monster, "is_boss", False), "hits", getattr(monster, "name", None))
 

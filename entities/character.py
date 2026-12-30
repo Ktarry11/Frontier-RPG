@@ -3,6 +3,7 @@ Character class with full stat system, abilities, resources, leveling, and prest
 """
 from combat import fight_meter as _fight_meter
 from combat.abilities import get_class_abilities
+from entities import mana_curve as _MC
 from entities.equipment import Equipment, BASE_INVENTORY_CAPACITY
 
 
@@ -2034,7 +2035,7 @@ class Character(StatusEffectMixin):
         from combat.abilities import _lookup_class_resource, ResourceType
         base_resource, _ = _lookup_class_resource(self.char_class)
         if base_resource == ResourceType.MANA:
-            self.mana = int((100 + eff_intellect * 15 + eff_spirit * 5)
+            self.mana = int(_MC.pool(100 + eff_intellect * 15 + eff_spirit * 5)          # it tapers off past dungeon gear (entities/mana_curve.py)
                             * (1.0 + bonuses.get("max_mana_pct", 0)) * _ws)
         else:
             self.mana = 0
@@ -3314,6 +3315,8 @@ class Character(StatusEffectMixin):
                 "+2 Armor per point",
                 f"Armor {self.armor} = {self.get_physical_reduction_percent():.1f}% phys reduction",
             ]
+        # what one more point is worth to the bar from here (entities/mana_curve.py)
+        more = _MC.slope(100 + self.effective_intellect * 15 + self.effective_spirit * 5, _MC.POOL_KNEE, _MC.POOL_POWER)
         if stat_name == "intellect":
             lines = [
                 "+0.2 Spell Power per point",
@@ -3322,7 +3325,7 @@ class Character(StatusEffectMixin):
                 f"+{_pct_per_point(self.STAT_PER_HASTE):.2f}% Haste per point",
             ]
             if is_mana:
-                lines.insert(0, f"+{n(15)} Max Mana per point")
+                lines.insert(0, f"+{n(15 * more)} Max Mana per point")
             return lines
         if stat_name == "spirit":
             lines = [
@@ -3331,8 +3334,8 @@ class Character(StatusEffectMixin):
                 f"MR {self.magic_resistance} = {self.get_magic_reduction_percent():.1f}% magic reduction",
             ]
             if is_mana:
-                lines.insert(0, f"+{n(self.MANA_PER_SPIRIT_PER_TURN)} Mana regen per turn (out of the five-second rule)")
-                lines.insert(1, f"+{n(5)} Max Mana per point")
+                lines.insert(0, f"+{n(self.MANA_PER_SPIRIT_PER_TURN * _MC.slope(self.effective_spirit, _MC.SPIRIT_KNEE, _MC.SPIRIT_POWER))} Mana regen per turn (out of the five-second rule)")
+                lines.insert(1, f"+{n(5 * more)} Max Mana per point")
             return lines
         if stat_name == "agility":
             return [
@@ -4716,7 +4719,7 @@ class Character(StatusEffectMixin):
         so it cannot disagree with combat."""
         if getattr(self, "mana", 0) <= 0:
             return 0
-        spirit = self.effective_spirit * self.MANA_PER_SPIRIT_PER_TURN * self.spirit_regen_fraction(casting)
+        spirit = _MC.regen_spirit(self.effective_spirit) * self.MANA_PER_SPIRIT_PER_TURN * self.spirit_regen_fraction(casting)
         # spirit_regen_pct from a buff multiplies the Spirit part (Innervate: +400%, Kyle 3 Dec 2026: "druid innervate
         # should regen mana based on spirit, 350 mana is a joke")
         if hasattr(self, "get_status_stat_mod"):
@@ -4725,7 +4728,7 @@ class Character(StatusEffectMixin):
                 spirit *= 1.0 + (boost / 100.0 if boost > 1 else boost)
         # the bar is world-curve sized (combat/world_curve.py), so what refills it is too
         from combat.world_curve import world_scale as _world_scale
-        return (spirit + self.mp5_total()) * _world_scale(self.level)
+        return (spirit + _MC.regen_mp5(self.mp5_total())) * _world_scale(self.level)
 
     def restore_resources_out_of_combat_step(self):
         """
