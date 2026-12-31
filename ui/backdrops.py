@@ -53,7 +53,7 @@ TRADE_STATION = {
     "mining": "craft_forge", "smelting": "craft_forge",
     "tailoring": "craft_loom", "leatherworking": "craft_loom", "woodworking": "craft_loom",
     "woodcutting": "craft_loom", "sawmill": "craft_loom",
-    "alchemy": "craft_still", "cooking": "craft_still", "herbalism": "craft_still",
+    "alchemy": "craft_still", "cooking": "craft_still", "first_aid": "craft_still", "herbalism": "craft_still",
     "enchanting": "craft_arcane", "runecrafting": "craft_arcane",
 }
 #: which shop a vendor's town uses, by the town's zone key

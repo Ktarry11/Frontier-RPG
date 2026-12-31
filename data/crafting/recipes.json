@@ -64922,6 +64922,463 @@
           "needs_zone": "Skarhavn"
         }
       }
+    },
+    "first_aid": {
+      "recipes": {
+        "fa_linen_bandage": {
+          "name": "Linen Bandage",
+          "inputs": {
+            "cloth_linen": 1
+          },
+          "skill_required": 1,
+          "skill_range": [
+            19,
+            29,
+            39,
+            49
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_linen_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_heavy_linen_bandage": {
+          "name": "Heavy Linen Bandage",
+          "inputs": {
+            "cloth_linen": 2
+          },
+          "skill_required": 35,
+          "skill_range": [
+            53,
+            63,
+            73,
+            83
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_linen_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_hempen_dressing": {
+          "name": "Hempen Pressure Dressing",
+          "inputs": {
+            "cloth_hempen": 2,
+            "herb_earthroot": 1
+          },
+          "skill_required": 55,
+          "skill_range": [
+            73,
+            83,
+            93,
+            103
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_hempen_dressing"
+          },
+          "source": "drop"
+        },
+        "fa_wool_bandage": {
+          "name": "Wool Bandage",
+          "inputs": {
+            "cloth_wool": 1
+          },
+          "skill_required": 75,
+          "skill_range": [
+            93,
+            103,
+            113,
+            123
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_wool_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_heavy_wool_bandage": {
+          "name": "Heavy Wool Bandage",
+          "inputs": {
+            "cloth_wool": 2
+          },
+          "skill_required": 105,
+          "skill_range": [
+            123,
+            133,
+            143,
+            153
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_wool_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_nettle_dressing": {
+          "name": "Nettle Dressing",
+          "inputs": {
+            "cloth_wool": 2,
+            "herb_briarthorn": 1
+          },
+          "skill_required": 120,
+          "skill_range": [
+            138,
+            148,
+            158,
+            168
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_nettle_dressing"
+          },
+          "source": "drop"
+        },
+        "fa_silk_bandage": {
+          "name": "Silk Bandage",
+          "inputs": {
+            "cloth_silk": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            163,
+            173,
+            183,
+            193
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_silk_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_heavy_silk_bandage": {
+          "name": "Heavy Silk Bandage",
+          "inputs": {
+            "cloth_silk": 2
+          },
+          "skill_required": 170,
+          "skill_range": [
+            188,
+            198,
+            208,
+            218
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_silk_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_gossamer_dressing": {
+          "name": "Gossamer Pressure Dressing",
+          "inputs": {
+            "cloth_gossamer": 2,
+            "herb_kingsblood": 1
+          },
+          "skill_required": 190,
+          "skill_range": [
+            208,
+            218,
+            228,
+            238
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_gossamer_dressing"
+          },
+          "source": "drop"
+        },
+        "fa_mageweave_bandage": {
+          "name": "Mageweave Bandage",
+          "inputs": {
+            "cloth_mageweave": 1
+          },
+          "skill_required": 205,
+          "skill_range": [
+            223,
+            233,
+            243,
+            253
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_mageweave_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_heavy_mageweave_bandage": {
+          "name": "Heavy Mageweave Bandage",
+          "inputs": {
+            "cloth_mageweave": 2
+          },
+          "skill_required": 230,
+          "skill_range": [
+            248,
+            258,
+            268,
+            278
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_mageweave_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_goldthorn_dressing": {
+          "name": "Goldthorn Dressing",
+          "inputs": {
+            "cloth_mageweave": 2,
+            "herb_goldthorn": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            263,
+            273,
+            283,
+            293
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_goldthorn_dressing"
+          },
+          "source": "drop"
+        },
+        "fa_runecloth_bandage": {
+          "name": "Runecloth Bandage",
+          "inputs": {
+            "cloth_runecloth": 1
+          },
+          "skill_required": 262,
+          "skill_range": [
+            280,
+            290,
+            300,
+            310
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_runecloth_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_heavy_runecloth_bandage": {
+          "name": "Heavy Runecloth Bandage",
+          "inputs": {
+            "cloth_runecloth": 2
+          },
+          "skill_required": 286,
+          "skill_range": [
+            304,
+            314,
+            324,
+            334
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_runecloth_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_mourners_bandage": {
+          "name": "Mournweave Bandage",
+          "inputs": {
+            "cloth_mournweave": 2
+          },
+          "skill_required": 315,
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_mourners_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_stormweave_bandage": {
+          "name": "Stormweave Bandage",
+          "inputs": {
+            "cloth_stormweave": 2
+          },
+          "skill_required": 328,
+          "skill_range": [
+            333,
+            338,
+            343,
+            348
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_stormweave_bandage"
+          },
+          "source": "trainer",
+          "needs_zone": "Skarhavn"
+        },
+        "fa_giants_handkerchief": {
+          "name": "Giant's Handkerchief",
+          "inputs": {
+            "cloth_titanweave": 3,
+            "herb_starpetal_bloom": 1
+          },
+          "skill_required": 344,
+          "skill_range": [
+            349,
+            354,
+            359,
+            364
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_giants_handkerchief"
+          },
+          "source": "drop",
+          "needs_zone": "Skarhavn"
+        },
+        "fa_rough_splint": {
+          "name": "Rough Splint",
+          "inputs": {
+            "plank_ashwood": 1,
+            "cloth_linen": 1
+          },
+          "skill_required": 70,
+          "skill_range": [
+            88,
+            98,
+            108,
+            118
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_rough_splint"
+          },
+          "source": "trainer"
+        },
+        "fa_bound_splint": {
+          "name": "Bound Splint",
+          "inputs": {
+            "plank_silverbark": 1,
+            "cloth_silk": 1
+          },
+          "skill_required": 180,
+          "skill_range": [
+            198,
+            208,
+            218,
+            228
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_bound_splint"
+          },
+          "source": "drop"
+        },
+        "fa_runecloth_splint": {
+          "name": "Runecloth Splint",
+          "inputs": {
+            "plank_duskwood": 1,
+            "cloth_runecloth": 1
+          },
+          "skill_required": 275,
+          "skill_range": [
+            293,
+            303,
+            313,
+            323
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_runecloth_splint"
+          },
+          "source": "trainer"
+        },
+        "fa_smelling_salts": {
+          "name": "Smelling Salts",
+          "inputs": {
+            "salt": 2,
+            "herb_mageroyal": 1,
+            "vial_empty": 1
+          },
+          "skill_required": 95,
+          "skill_range": [
+            113,
+            123,
+            133,
+            143
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_smelling_salts"
+          },
+          "source": "trainer"
+        },
+        "fa_strong_salts": {
+          "name": "Strong Smelling Salts",
+          "inputs": {
+            "salt": 3,
+            "herb_khadgar": 1,
+            "vial_leaded": 1
+          },
+          "skill_required": 218,
+          "skill_range": [
+            236,
+            246,
+            256,
+            266
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_strong_salts"
+          },
+          "source": "drop"
+        },
+        "fa_wake_the_dead": {
+          "name": "Wake-the-Dead Salts",
+          "inputs": {
+            "salt": 4,
+            "herb_dreamfoil": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 298,
+          "skill_range": [
+            316,
+            326,
+            336,
+            346
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_wake_the_dead"
+          },
+          "source": "drop"
+        }
+      }
     }
   }
 }

@@ -96,7 +96,7 @@ ENVOY_REP = 100
 ENVOY_CAP = "revered"
 #: standing an envoy's request pays on the town board (world/callboard.py), up to ENVOY_CAP
 ENVOY_QUEST_REP = 150
-SUPPLY_TYPES = ("meal", "food", "drink", "health_potion", "mana_potion", "elixir", "cure", "status_potion")
+SUPPLY_TYPES = ("meal", "food", "drink", "health_potion", "mana_potion", "elixir", "cure", "status_potion", "bandage")
 
 _CACHE = {}
 

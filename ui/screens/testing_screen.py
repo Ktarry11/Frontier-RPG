@@ -253,7 +253,7 @@ class TestingScreen(BaseScreen):
         cols = 4
         for i, prof in enumerate(known):
             r, c = divmod(i, cols)
-            self.renderer.draw_text(screen, f"{prof.title()}: {p.profession_skills.get(prof, 0)} / {p.profession_cap(prof)}",
+            self.renderer.draw_text(screen, f"{prof.replace('_', ' ').title()}: {p.profession_skills.get(prof, 0)} / {p.profession_cap(prof)}",
                                     (20 + c * 300, y + r * 24), color=COLOR_WHITE)
 
     def _tab_materials(self, screen):

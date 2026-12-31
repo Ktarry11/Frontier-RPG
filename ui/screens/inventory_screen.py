@@ -125,7 +125,7 @@ def consumable_subtab(cons):
     ctype = getattr(cons, "consumable_type", "") or ""
     if getattr(cons, "buff_category", None) == "oil":
         return "oils"
-    if ctype in ("health_potion", "mana_potion", "status_potion", "revive"):
+    if ctype in ("health_potion", "mana_potion", "status_potion", "revive", "bandage"):
         return "potions"
     if ctype == "elixir":
         return "elixirs"
@@ -567,7 +567,7 @@ class InventoryScreen(BaseScreen):
         members = list(getattr(party, "members", []) or [subject]) + list(getattr(party, "bench", []) or [])
         target = subject if not subject.is_alive() else next((m for m in members if not m.is_alive()), None)
         if target is None:
-            self.equip_error = "Nobody's down, so keep the feather for when someone is."
+            self.equip_error = "Nobody's down."
             self.equip_error_timer = 3.0
             return
         share = max(1, int(consumable.effect_value or 50)) / 100.0
@@ -1465,7 +1465,7 @@ class InventoryScreen(BaseScreen):
         # Profession skill line, so gaining skill from gathering shows here as well as in the professions panel.
         # Small type and cut to the screen: with every trade learned it ran under the Close button.
         skills = subject.profession_skills or {}
-        skill_parts = [f"{prof.title()}: {level}" for prof, level in skills.items()]
+        skill_parts = [f"{prof.replace('_', ' ').title()}: {level}" for prof, level in skills.items()]
         skill_line = "  ".join(skill_parts) if skill_parts else "No gathering professions learned yet."
         skill_line = self.renderer.truncate(skill_line, WIDE_PANEL.width - 110, size="small")
         self.renderer.draw_text(screen, skill_line, (MATERIALS_START_X, 112), size="small", color=CREAM_DIM)

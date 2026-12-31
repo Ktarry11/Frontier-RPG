@@ -10,6 +10,7 @@ Secrets stay counts and names only here too.
 
 ## 30 Dec 2026 (Thunvald's factions, a lot more crafting, mana, and high keys)
 
+- **First Aid**, a third trade that costs nobody a slot: 17 bandages and dressings, three splints and three kinds of smelling salts, from 1 to 350. A bandage heals over three turns and isn't on the potion's wait. Whoever teaches Alchemy teaches it (`tools/build_first_aid.py`, `tools/qa_first_aid.py`).
 - **Recruits have trades** (Kyle: "Also recruits can't do professions yet."). Pick a face at a profession trainer or on the Professions screen, and it's their skill, their recipes and their three trades, out of your bags. Out in the world, whoever's with you who can mine, pick, skin, fish or disenchant something does it when you can't (`world/party_trades.py`, `tools/qa_party_trades.py`).
 - **Who's Around** (Kyle: "like the wow version of a /who inside the zone youre in and up to one zone linked to your zone"): a tab on the Party screen (`world/whos_around.py`, `tools/qa_whos_around.py`).
 - **The download's 2.47 GB, down from 3.48** (Kyle: "Try to push everything down under 2.5 if you can while maintaining quality"), and that's with all of Thunvald in it. 69,000 pictures were stored again, and samples of the maps, creatures, people and screens were looked at next to what they were at twice life size (`tools/convert_chunks_webp.py --again`, `tools/compress_art.py`).

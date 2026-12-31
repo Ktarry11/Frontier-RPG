@@ -70,6 +70,10 @@ def well_fed_seconds(consumable_id):
     return (get_consumable_manager().consumables_db.get(consumable_id) or {}).get("buff_duration") or WELL_FED_SECONDS
 
 
+#: the mark that says you've been bandaged lately
+BANDAGED = "first_aid_bandaged"
+
+
 class Consumable:
     """A consumable item (potion, elixir, food buff) with quantity tracking."""
     
@@ -148,6 +152,9 @@ class Consumable:
         # bars and you are meant to be able to do both at once - the first build shared the cooldown,
         # so drinking while eating silently did nothing: no log line, no mana, no error. Their cost is
         # the twenty seconds of standing still, not a cooldown.
+        # A BANDAGE has a wait of its own (First Aid, 30 Dec 2026), so it goes with a potion and not in place of one
+        if self.consumable_type == "bandage":
+            return not any(getattr(e, "effect_id", None) == BANDAGED for e in (getattr(character, "active_effects", None) or []))
         if character.consumable_cooldown > 0 and self.consumable_type not in ("meal", "drink"):
             return False
         # A FLASK fills both elixir slots (Kyle, 14 Dec 2026: "proper raid flasks (battle + guardian)"), so it needs
@@ -393,6 +400,23 @@ class Consumable:
             names = ", ".join(sorted({e.name for e in gone})) or "nothing to cure"
             log_msg = f"{self._verb()} {self.name}: {names}"
 
+        elif self.consumable_type == "bandage":
+            # First Aid (tools/build_first_aid.py): a third of it a turn for three turns, or the whole of it at once when there's no fight on
+            from combat.status_effects import EffectType, StatusEffect
+            from entities.consumable_manager import get_consumable_manager
+            schools = set((get_consumable_manager().consumables_db.get(self.consumable_id) or {}).get("cleanse") or [])
+            for e in list(getattr(character, "active_effects", None) or []):
+                bleeds = getattr(e, "effect_type", None) == EffectType.DOT and str(getattr(e, "damage_school", None) or "physical") == "physical"
+                if (getattr(e, "dispel_type", None) in schools) or ("bleed" in schools and bleeds):
+                    character._discard_effect(e) if hasattr(character, "_discard_effect") else character.active_effects.remove(e)
+            if combat_log is None:
+                healed = character.heal(int(self.effect_value))
+                log_msg = f"Used {self.name}: +{int(healed or 0)} HP"
+            else:
+                character.apply_status_effect(StatusEffect("first_aid_bandage", self.name, EffectType.HOT, 3, potency=int(self.effect_value) // 3, source_name=self.name, real_time_seconds=None))
+                character.apply_status_effect(StatusEffect(BANDAGED, "Bandaged", EffectType.DEBUFF, 6, source_name=self.name, real_time_seconds=None))
+                log_msg = f"{character.name} puts on a {self.name}: {int(self.effect_value)} health over 3 turns"
+
         elif self.consumable_type == "status_potion":
             # A potion that puts a status effect on the drinker for a few turns: Free Action (can't be
             # stunned), Invulnerability (90% less physical damage). The effect lives in the data file
@@ -415,7 +439,7 @@ class Consumable:
         
         # Consume the item
         self.quantity -= 1
-        if self.consumable_type not in ("meal", "drink"):
+        if self.consumable_type not in ("meal", "drink", "bandage"):
             # TURNS, despite the field's name (3 Dec 2026): a fight counts the drinker's own turns, the overworld
             # counts a turn's worth of seconds (Ability.OVERWORLD_SECONDS_PER_TURN)
             character.consumable_cooldown = self.cooldown_seconds

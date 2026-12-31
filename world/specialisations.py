@@ -73,9 +73,9 @@ def can_choose(character, trade, spec_id):
         return False, "No such specialisation."
     d = data()
     if not character.knows_profession(trade):
-        return False, f"You haven't learned {trade.title()}."
+        return False, f"You haven't learned {trade.replace('_', ' ').title()}."
     if character.profession_skills.get(trade, 0) < d["unlock_skill"]:
-        return False, f"Requires {trade.title()} skill {d['unlock_skill']}."
+        return False, f"Requires {trade.replace('_', ' ').title()} skill {d['unlock_skill']}."
     if getattr(character, "level", 1) < d["unlock_level"]:
         return False, f"Requires level {d['unlock_level']}."
     if of(character, trade) == spec_id:

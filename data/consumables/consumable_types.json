@@ -13249,6 +13249,78 @@
           "retaliation": 40
         }
       }
+    },
+    {
+      "consumable_id": "fa_rough_splint",
+      "name": "Rough Splint",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 14,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 50,
+      "buff_category": null,
+      "consumable_type": "status_potion",
+      "description": "You strap it on where it hurts: 6% more armor for 5 turns.",
+      "apply_effect": {
+        "effect_id": "first_aid_splint",
+        "name": "Rough Splint",
+        "effect_type": "buff",
+        "duration": 5,
+        "stat_mods": {
+          "armor_pct": 6
+        }
+      }
+    },
+    {
+      "consumable_id": "fa_bound_splint",
+      "name": "Bound Splint",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 34,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 110,
+      "buff_category": null,
+      "consumable_type": "status_potion",
+      "description": "You strap it on where it hurts: 9% more armor for 5 turns.",
+      "apply_effect": {
+        "effect_id": "first_aid_splint",
+        "name": "Bound Splint",
+        "effect_type": "buff",
+        "duration": 5,
+        "stat_mods": {
+          "armor_pct": 9
+        }
+      }
+    },
+    {
+      "consumable_id": "fa_runecloth_splint",
+      "name": "Runecloth Splint",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 54,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": null,
+      "consumable_type": "status_potion",
+      "description": "You strap it on where it hurts: 12% more armor for 5 turns.",
+      "apply_effect": {
+        "effect_id": "first_aid_splint",
+        "name": "Runecloth Splint",
+        "effect_type": "buff",
+        "duration": 5,
+        "stat_mods": {
+          "armor_pct": 12
+        }
+      }
     }
   ],
   "revive_items": [
@@ -13266,6 +13338,51 @@
       "vendor_price": 1000,
       "sell_price": 250,
       "buff_category": null
+    },
+    {
+      "consumable_id": "fa_smelling_salts",
+      "name": "Smelling Salts",
+      "effect_value": 25,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 18,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 62,
+      "buff_category": null,
+      "consumable_type": "revive",
+      "description": "One sniff, and somebody who's down gets up again with 25% of their health and mana. It won't work in the middle of a fight."
+    },
+    {
+      "consumable_id": "fa_strong_salts",
+      "name": "Strong Smelling Salts",
+      "effect_value": 35,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 40,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 128,
+      "buff_category": null,
+      "consumable_type": "revive",
+      "description": "One sniff, and somebody who's down gets up again with 35% of their health and mana. It won't work in the middle of a fight."
+    },
+    {
+      "consumable_id": "fa_wake_the_dead",
+      "name": "Wake-the-Dead Salts",
+      "effect_value": 45,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 58,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 182,
+      "buff_category": null,
+      "consumable_type": "revive",
+      "description": "One sniff, and somebody who's down gets up again with 45% of their health and mana. It won't work in the middle of a fight."
     }
   ],
   "cooked_drinks": [
@@ -15007,6 +15124,281 @@
       "stack_limit": 1,
       "vendor_price": 0,
       "sell_price": 0
+    }
+  ],
+  "bandages": [
+    {
+      "consumable_id": "fa_linen_bandage",
+      "name": "Linen Bandage",
+      "effect_value": 105,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 1,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 11,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 105 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_linen_bandage",
+      "name": "Heavy Linen Bandage",
+      "effect_value": 177,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 8,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 32,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 177 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_hempen_dressing",
+      "name": "Hempen Pressure Dressing",
+      "effect_value": 162,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 12,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 44,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "cleanse": [
+        "bleed"
+      ],
+      "description": "Heals 162 over 3 turns, or all at once outside a fight. It stops any bleeding. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_wool_bandage",
+      "name": "Wool Bandage",
+      "effect_value": 216,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 15,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 53,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 216 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_wool_bandage",
+      "name": "Heavy Wool Bandage",
+      "effect_value": 342,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 20,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 68,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 342 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_nettle_dressing",
+      "name": "Nettle Dressing",
+      "effect_value": 285,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 23,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 77,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "cleanse": [
+        "poison"
+      ],
+      "description": "Heals 285 over 3 turns, or all at once outside a fight. It draws out any poison. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_silk_bandage",
+      "name": "Silk Bandage",
+      "effect_value": 363,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 27,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 89,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 363 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_silk_bandage",
+      "name": "Heavy Silk Bandage",
+      "effect_value": 519,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 32,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 104,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 519 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_gossamer_dressing",
+      "name": "Gossamer Pressure Dressing",
+      "effect_value": 423,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 36,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 116,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "cleanse": [
+        "bleed"
+      ],
+      "description": "Heals 423 over 3 turns, or all at once outside a fight. It stops any bleeding. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_mageweave_bandage",
+      "name": "Mageweave Bandage",
+      "effect_value": 495,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 38,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 122,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 495 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_mageweave_bandage",
+      "name": "Heavy Mageweave Bandage",
+      "effect_value": 708,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 43,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 137,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 708 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_goldthorn_dressing",
+      "name": "Goldthorn Dressing",
+      "effect_value": 558,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 46,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 146,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "cleanse": [
+        "poison"
+      ],
+      "description": "Heals 558 over 3 turns, or all at once outside a fight. It draws out any poison. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_runecloth_bandage",
+      "name": "Runecloth Bandage",
+      "effect_value": 693,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 50,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 158,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 693 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_runecloth_bandage",
+      "name": "Heavy Runecloth Bandage",
+      "effect_value": 990,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 55,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 173,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 990 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_mourners_bandage",
+      "name": "Mournweave Bandage",
+      "effect_value": 1401,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 188,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 1401 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns."
+    },
+    {
+      "consumable_id": "fa_stormweave_bandage",
+      "name": "Stormweave Bandage",
+      "effect_value": 1590,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 188,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 1590 over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns.",
+      "needs_zone": "Skarhavn"
+    },
+    {
+      "consumable_id": "fa_giants_handkerchief",
+      "name": "Giant's Handkerchief",
+      "effect_value": 1869,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 188,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "cleanse": [
+        "bleed",
+        "poison"
+      ],
+      "description": "It's clean. It'll go round you about four times. Heals 1869 over 3 turns, or all at once outside a fight. It stops any bleeding, and it draws out any poison. Nobody can be bandaged again for 6 turns.",
+      "needs_zone": "Skarhavn"
     }
   ]
 }

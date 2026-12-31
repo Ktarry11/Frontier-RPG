@@ -114,7 +114,7 @@ def _index():
                 continue
             out = r.get("output") or {}
             if out.get("kind") == "material":
-                add(out.get("material_id"), "crafted", "Sawmill" if prof == "woodcutting" else prof.title())
+                add(out.get("material_id"), "crafted", "Sawmill" if prof == "woodcutting" else prof.replace("_", " ").title())
                 ins = r.get("inputs") or {}
                 if ins:
                     # the main thing it's made from (a bolt's cloth, a plank's wood)

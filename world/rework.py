@@ -123,9 +123,9 @@ def research(character, item):
         return False, "That can't be reworked."
     trade = trade_for(item)
     if trade not in (getattr(character, "known_professions", None) or []):
-        return False, f"Researching this takes {trade.title()}."
+        return False, f"Researching this takes {trade.replace('_', ' ').title()}."
     if (getattr(character, "profession_skills", {}) or {}).get(trade, 0) < skill_for(item):
-        return False, f"Researching this takes {trade.title()} {skill_for(item)}."
+        return False, f"Researching this takes {trade.replace('_', ' ').title()} {skill_for(item)}."
     if known(character, item):
         return False, "You already know how to rework this."
     dupes = duplicates(character, item)
@@ -348,7 +348,7 @@ def can_rework(character, item):
         return False, f"Research it first: take apart {RESEARCH_COPIES} copies."
     trade = trade_for(item)
     if (getattr(character, "profession_skills", {}) or {}).get(trade, 0) < skill_for(item):
-        return False, f"Reworking this takes {trade.title()} {skill_for(item)}."
+        return False, f"Reworking this takes {trade.replace('_', ' ').title()} {skill_for(item)}."
     if getattr(item, "rework_count", 0) >= MAX_REWORKS:
         return False, "It's been reworked as far as it goes."
     ok, why = at_hall(trade)

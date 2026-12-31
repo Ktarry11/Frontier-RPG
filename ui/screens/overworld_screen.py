@@ -2152,14 +2152,14 @@ class OverworldScreen(BaseScreen):
             from world.party_trades import doing
             player = doing(self.state_manager.player, self.state_manager.get_party(), prof, gathering_manager.skill_needed(node.material_id))
             if prof and not player.knows_profession(prof):
-                label = prof.title()
+                label = prof.replace("_", " ").title()
                 self._notify(f"You need to learn {label} first. A trainer can teach you.", (220, 160, 80))
                 return
             # GATHERING TIERS (Kyle, 11 Dec 2026): a node asks for its material's skill, like WoW's red nodes
             need = gathering_manager.skill_needed(node.material_id)
             have = player.profession_skills.get(prof, 0)
             if prof and have < need:
-                self._notify(f"Requires {prof.title()} ({need}). Your skill is {have}.", (220, 120, 100))
+                self._notify(f"Requires {prof.replace('_', ' ').title()} ({need}). Your skill is {have}.", (220, 120, 100))
                 return
 
         material_id = self.zone_manager.gather_node(node)
@@ -2183,7 +2183,7 @@ class OverworldScreen(BaseScreen):
         from world.gathering_manager import TIER_SKILL_CAPS
         current_skill = player.profession_skills.get(material.profession, 0)
         skilled_up = gathering_manager.roll_skill_up(material_id, current_skill)
-        label = material.profession.title()
+        label = material.profession.replace("_", " ").title()
         if skilled_up and current_skill >= player.profession_cap(material.profession):
             self._notify(f"{got} {material.name}. {theirs}{label} is at its cap, so see {'a' if by else 'your'} trainer to go further.", (220, 190, 120))
         elif skilled_up:
@@ -2191,7 +2191,7 @@ class OverworldScreen(BaseScreen):
             if ((getattr(material, "skill_range", None) or [0])[0] or 0) > 300:
                 cap = None          # a level-60 node: the trade's own cap (Master, 325) is the limit
             player.gain_profession_skill(material.profession, 1, cap=cap)
-            self._notify(f"{got} {material.name}. ({theirs}{material.profession.title()} skill up!)", (140, 220, 160))
+            self._notify(f"{got} {material.name}. ({theirs}{material.profession.replace('_', ' ').title()} skill up!)", (140, 220, 160))
         else:
             self._notify(f"{got} {material.name}.", (140, 220, 160))
 

@@ -37,6 +37,8 @@ PROFESSIONS = {
                     "Every board has a grain, and you work with it or it fights you. I'll show you how to tell."),
     "cooking": (5, "Maud Pennywhistle", "female",
                 "Anyone can boil a pot. I'll teach you to make something people come back for."),
+    "first_aid": (5, "Nurse Orla Tansy", "female",
+                  "Keep it clean, keep it tight, and don't look at it if you're going to be sick. Sit down and I'll show you."),
     "engineering": (6, "Wendel Cogsworth", "male",
                     "If it ticks, whirs or explodes, I can teach you to build it. Mind your eyebrows."),
     "jewelcrafting": (6, "Isolde Brightwater", "female",

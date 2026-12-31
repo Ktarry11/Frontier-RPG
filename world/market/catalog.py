@@ -58,7 +58,7 @@ WEAPON_SUBS = [
 ]
 ARMOR_SUBS = ["Cloth", "Leather", "Mail", "Plate", "Shields", "Held in Off-hand", "Cloaks", "Neck and Rings",
               "Trinkets"]
-CONSUMABLE_SUBS = ["Potions", "Elixirs", "Cures", "Field Gear", "Food and Drink", "Explosives", "Gadgets", "Ammunition",
+CONSUMABLE_SUBS = ["Potions", "Elixirs", "Cures", "Bandages", "Field Gear", "Food and Drink", "Explosives", "Gadgets", "Ammunition",
                    "Other"]
 TRADE_SUBS = ["Cloth", "Leather", "Metal and Stone", "Herbs", "Wood", "Cooking", "Elemental", "Creature Parts",
               "Parts", "Other"]
@@ -99,7 +99,7 @@ MATERIAL_SUB = {
 CONSUMABLE_SUB = {
     "health_potion": "Potions", "mana_potion": "Potions", "status_potion": "Potions", "revive": "Potions",
     "elixir": "Elixirs", "food": "Food and Drink", "drink": "Food and Drink", "meal": "Food and Drink",
-    "explosive": "Explosives", "gadget": "Gadgets", "ammo": "Ammunition", "lure": "Other", "cure": "Cures",
+    "explosive": "Explosives", "gadget": "Gadgets", "ammo": "Ammunition", "lure": "Other", "cure": "Cures", "bandage": "Bandages",
 }
 #: the 29 Nov 2026 crafting expansion's non-alchemy status items (barrier generators, battle braces, waking stones,
 #: warding charms) are kit, not potions

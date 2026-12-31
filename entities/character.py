@@ -5660,9 +5660,9 @@ class Character(StatusEffectMixin):
             return False, "You already know that recipe."
         current = self.profession_skills.get(profession, 0)
         if current < skill_required:
-            return False, f"Requires {profession.title()} skill {skill_required} (you have {current})."
+            return False, f"Requires {profession.replace('_', ' ').title()} skill {skill_required} (you have {current})."
         if not self.knows_profession(profession):
-            return False, f"You haven't learned {profession.title()}."
+            return False, f"You haven't learned {profession.replace('_', ' ').title()}."
         # a specialisation's exclusive recipe (world/specialisations.py)
         from world.recipe_manager import get_recipe_info
         from world.specialisations import allowed

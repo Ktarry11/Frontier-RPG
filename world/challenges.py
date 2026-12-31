@@ -231,7 +231,7 @@ def no_wear(character, item):
 
 
 def no_potion(kind):
-    if kind in ("meal", "drink", "food", "revive") or not on("dry"):
+    if kind in ("meal", "drink", "food", "revive", "bandage") or not on("dry"):
         return None
     return "You're doing Dry Throat: nobody in your party can use that."
 

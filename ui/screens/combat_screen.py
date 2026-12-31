@@ -1326,7 +1326,8 @@ class CombatScreen(BaseScreen):
             if success:
                 if consumable.quantity <= 0:
                     actor.hotbar[hotbar_slot] = None
-                actor.consumable_cooldown = consumable.cooldown_seconds
+                if consumable.consumable_type != "bandage":
+                    actor.consumable_cooldown = consumable.cooldown_seconds
             return
         
         # Abilities require targeting
@@ -1388,7 +1389,8 @@ class CombatScreen(BaseScreen):
             if success:
                 if consumable.quantity <= 0:
                     actor.extra_slots[extra_slot] = None
-                actor.consumable_cooldown = consumable.cooldown_seconds
+                if consumable.consumable_type != "bandage":
+                    actor.consumable_cooldown = consumable.cooldown_seconds
             return
 
         ability_id = slot_content

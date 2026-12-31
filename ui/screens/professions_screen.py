@@ -69,6 +69,7 @@ CRAFT_TABS = {
     "leatherworking": ("leatherworking", "Leatherworking", None),
     "engineering": ("engineering", "Engineering", None),
     "cooking": ("cooking", "Cooking", None),
+    "first_aid": ("first_aid", "First Aid", None),
     "jewelcrafting": ("jewelcrafting", "Jewelcrafting", None),
     "enchanting": ("enchanting", "Enchanting", None),
     "runecrafting": ("runecrafting", "Runecrafting", None),
@@ -403,7 +404,7 @@ class ProfessionsScreen(BaseScreen):
         profession, _, station = CRAFT_TABS[self.active_tab]
         if profession in self.own_managers:
             if not player.knows_profession(profession):
-                ok, msg = False, f"You haven't learned {profession.title()}."
+                ok, msg = False, f"You haven't learned {profession.replace('_', ' ').title()}."
             elif not player.knows_recipe(recipe_id):
                 ok, msg = False, _not_learned_text(self.own_managers[profession].recipes.get(recipe_id) or {}, profession)
             else:
@@ -512,7 +513,7 @@ class ProfessionsScreen(BaseScreen):
             tabs.append(("smelting", "Smelting"))
         if player.knows_profession("woodcutting") or self.active_tab == "sawmill":
             tabs.append(("sawmill", "Sawmill"))
-        for key in ("blacksmithing", "leatherworking", "alchemy", "tailoring", "woodworking", "engineering", "cooking",
+        for key in ("blacksmithing", "leatherworking", "alchemy", "tailoring", "woodworking", "engineering", "cooking", "first_aid",
                     "jewelcrafting", "enchanting", "runecrafting"):
             if player.knows_profession(key):
                 tabs.append((key, CRAFT_TABS[key][1]))
@@ -592,7 +593,7 @@ class ProfessionsScreen(BaseScreen):
 
         labels = dict(PROFESSION_DISPLAY_ORDER)
         ordered = [(k, labels[k]) for k, _ in PROFESSION_DISPLAY_ORDER if k in known]
-        ordered += [(k, k.title()) for k in known if k not in labels]
+        ordered += [(k, k.replace("_", " ").title()) for k in known if k not in labels]
         # A GRID OF SLIM CARDS (Kyle, 16 Nov 2026: "this orange is wildly ugly and offensive lol. Let's make it sleek
         # and sexy. We have the dark gold look going on... or just to shrink these down and make them elegant!").
         # Two columns, so every trade fits on the screen without scrolling.
@@ -778,7 +779,7 @@ class ProfessionsScreen(BaseScreen):
                     text = ("Well fed: " if cons.consumable_type == "meal" else "") + bonus_text(cons.stat_bonuses)
                 elif cons.effect_value:
                     text = {"health_potion": f"Restores {cons.restore_amount()} health",
-                            "mana_potion": f"Restores {cons.restore_amount()} mana"}.get(cons.consumable_type, "")
+                            "mana_potion": f"Restores {cons.restore_amount()} mana", "bandage": f"Heals {int(cons.effect_value)} over 3 turns"}.get(cons.consumable_type, "")
             stem = icon_for(consumable_id)
             path = f"assets/icons/consumables/{stem}.png" if stem else None
             if path and os.path.isfile(path):
@@ -865,7 +866,7 @@ class ProfessionsScreen(BaseScreen):
         # still to be found stays a surprise.
         recipes = [(rid, r) for rid, r in self._craft_recipes(profession) if player.knows_recipe(rid)]
         if not recipes:
-            _who = profession.title()
+            _who = profession.replace("_", " ").title()
             self.renderer.draw_text(screen, f"No {label} recipes were linked." if view else
                                     f"You don't know any {label} recipes yet. A {_who} trainer will "
                                     f"teach you your first ones.", (PANEL_X, y + 6), color=(200, 180, 140))
@@ -1426,7 +1427,7 @@ class ProfessionsScreen(BaseScreen):
         trade, need = RW.trade_for(item), RW.skill_for(item)
         have = (player.profession_skills or {}).get(trade, 0)
         y = PANEL_Y + 32
-        self.renderer.draw_text(screen, f"{trade.title()} {need} needed (you have {have})", (px, y),
+        self.renderer.draw_text(screen, f"{trade.replace('_', ' ').title()} {need} needed (you have {have})", (px, y),
                                 color=COLOR_LIGHT_GRAY if have >= need else (240, 140, 140))
         y += 28
         if not RW.known(player, item):

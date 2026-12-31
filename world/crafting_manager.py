@@ -124,9 +124,9 @@ class CraftingManager:
         if r is None:
             return False, "Unknown recipe.", None
         if not character.knows_profession(profession):
-            return False, f"You haven't learned {profession.title()}.", None
+            return False, f"You haven't learned {profession.replace('_', ' ').title()}.", None
         if self.skill(character, profession) < r.get("skill_required", 0):
-            return False, f"Requires {profession.title()} skill {r['skill_required']}.", None
+            return False, f"Requires {profession.replace('_', ' ').title()} skill {r['skill_required']}.", None
         if not character.knows_recipe(recipe_id):
             # can_craft and the list both said no; the click used to go ahead anyway
             from world.recipe_manager import not_learned_text

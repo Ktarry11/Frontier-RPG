@@ -172,7 +172,7 @@ def make_recipe_scroll(recipe_id: str) -> "Item | None":
 
     flavor = (
         f"Teaches you how to craft {recipe_name}. "
-        f"Requires {profession.title()} ({skill_req})."
+        f"Requires {profession.replace('_', ' ').title()} ({skill_req})."
     )
 
     # ONE ICON PER PROFESSION, REUSED. Kyle, 2026-10-28: "we can do wow style and reuse heavily."
