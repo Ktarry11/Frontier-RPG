@@ -15,7 +15,15 @@ ART_DIR = Path(__file__).parent.parent / "assets" / "gathering_nodes" / "fishing
 FOLDER = "fishing_pools"
 DEFAULT = ("pool_fresh", "pool_bubbling")
 
+#: Thunvald's countries with a shore (tools/build_fishing_more.py)
+THUNVALD = {
+    "skarhavn": ("pool_coast", "pool_deep_sea"), "vidmark": ("pool_fresh", "pool_river"), "sunnavang": ("pool_reeds", "pool_fresh"), "kvernfoss": ("pool_river", "pool_whirlpool"), "regndal": ("pool_storm", "pool_river"),
+    "holmgang": ("pool_fresh", "pool_bubbling"), "stenmel": ("pool_river", "pool_fresh"), "tordenvik": ("pool_storm", "pool_coast"), "myrvann": ("pool_swamp", "pool_reeds"), "glodmark": ("pool_bubbling", "pool_river"),
+    "isbrodd": ("pool_ice_hole", "pool_coast"), "dypnatt": ("pool_moonlit", "pool_glowing"),
+}
+
 ZONE_POOLS = {
+    **THUNVALD,
     "backwater": ("pool_swamp", "pool_reeds"), "batad_terraces": ("pool_fresh", "pool_reeds"), "crater_floor": ("pool_jungle", "pool_bubbling"),
     "drowned_road": ("pool_coast", "pool_brine"), "headwaters": ("pool_river", "pool_fresh"), "low_sky": ("pool_moonlit", "pool_storm"), "old_bed": ("pool_oasis", "pool_brine"),
     "open_cage": ("pool_fresh", "pool_river"), "quiet_kingdom": ("pool_cave", "pool_glowing"), "shady_rest": ("pool_oasis", "pool_fresh"), "sixteen_lakes": ("pool_fresh", "pool_glowing"),

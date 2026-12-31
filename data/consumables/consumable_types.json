@@ -12192,6 +12192,405 @@
         "stamina": 31
       },
       "buff_duration": 3600
+    },
+    {
+      "consumable_id": "fishm_dace_on_toast",
+      "name": "Dace on Toast",
+      "consumable_type": "meal",
+      "description": "They're so small that you eat the bones as well. Restores health over 30 seconds while you rest, and leaves you well fed (+4 Stamina, +2 Spirit) for 30 minutes.",
+      "effect_value": 326,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 2,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 16,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "stamina": 4,
+        "spirit": 2
+      }
+    },
+    {
+      "consumable_id": "fishm_copper_rudd_pan_fry",
+      "name": "Copper Rudd Pan-Fry",
+      "consumable_type": "meal",
+      "description": "It goes from copper to gold, and then you take it off. Restores health over 30 seconds while you rest, and leaves you well fed (+5 Strength, +3 Stamina) for 30 minutes.",
+      "effect_value": 554,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 8,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 34,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 5,
+        "stamina": 3
+      }
+    },
+    {
+      "consumable_id": "fishm_barb_in_a_clay_jacket",
+      "name": "Barb in a Clay Jacket",
+      "consumable_type": "meal",
+      "description": "You crack it open with the back of a knife. Restores health over 30 seconds while you rest, and leaves you well fed (+8 Agility, +5 Stamina) for 30 minutes.",
+      "effect_value": 896,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 17,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 61,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "agility": 8,
+        "stamina": 5
+      }
+    },
+    {
+      "consumable_id": "fishm_white_bream_broth",
+      "name": "White Bream Broth",
+      "consumable_type": "meal",
+      "description": "It's so clear that you can read through it. Restores health over 30 seconds while you rest, and leaves you well fed (+32 Healing Power, +5 Spirit) for 30 minutes.",
+      "effect_value": 1162,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 24,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 82,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "healing_power": 32,
+        "spirit": 5
+      }
+    },
+    {
+      "consumable_id": "fishm_potted_char",
+      "name": "Potted Char",
+      "consumable_type": "meal",
+      "description": "It keeps for a month under the butter. It won't last a month. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Attack Power, +6 Stamina) for 30 minutes.",
+      "effect_value": 1390,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 30,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 100,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "attack_power": 22,
+        "stamina": 6
+      }
+    },
+    {
+      "consumable_id": "fishm_grouper_in_banana_leaf",
+      "name": "Grouper in Banana Leaf",
+      "consumable_type": "meal",
+      "description": "You can smell it from the other end of the beach. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Spell Power, +7 Stamina) for 30 minutes.",
+      "effect_value": 1580,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 35,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 115,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "spell_power": 22,
+        "stamina": 7
+      }
+    },
+    {
+      "consumable_id": "fishm_cavefish_on_hot_stones",
+      "name": "Cavefish on Hot Stones",
+      "consumable_type": "meal",
+      "description": "It cooks by itself, if you've got the right cave. Restores health over 30 seconds while you rest, and leaves you well fed (+13 Intellect, +7 Spirit) for 30 minutes.",
+      "effect_value": 1770,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 40,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "intellect": 13,
+        "spirit": 7
+      }
+    },
+    {
+      "consumable_id": "fishm_gar_straight_off_the_coals",
+      "name": "Gar Straight Off the Coals",
+      "consumable_type": "meal",
+      "description": "It was half done when you landed it. Restores health over 30 seconds while you rest, and leaves you well fed (+15 Strength, +8 Stamina) for 30 minutes.",
+      "effect_value": 1922,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 44,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 142,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 15,
+        "stamina": 8
+      }
+    },
+    {
+      "consumable_id": "fishm_grayling_and_snow_potatoes",
+      "name": "Grayling and Snow Potatoes",
+      "consumable_type": "meal",
+      "description": "It's the only hot thing for ten miles. Restores health over 30 seconds while you rest, and leaves you well fed (+16 Agility, +9 Stamina) for 30 minutes.",
+      "effect_value": 2074,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 48,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 154,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "agility": 16,
+        "stamina": 9
+      }
+    },
+    {
+      "consumable_id": "fishm_perch_by_its_own_light",
+      "name": "Perch by Its Own Light",
+      "consumable_type": "meal",
+      "description": "You don't need a candle. Restores health over 30 seconds while you rest, and leaves you well fed (+30 Spell Power, +9 Intellect) for 30 minutes.",
+      "effect_value": 2188,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 51,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 163,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "spell_power": 30,
+        "intellect": 9
+      }
+    },
+    {
+      "consumable_id": "fishm_pike_with_the_hook_still_in",
+      "name": "Pike With the Hook Still In",
+      "consumable_type": "meal",
+      "description": "Mind your teeth. Restores health over 30 seconds while you rest, and leaves you well fed (+40 Attack Power, +11 Stamina) for 30 minutes.",
+      "effect_value": 2340,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 55,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 175,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "attack_power": 40,
+        "stamina": 11
+      }
+    },
+    {
+      "consumable_id": "fishm_potted_pike",
+      "name": "Potted Pike",
+      "consumable_type": "meal",
+      "description": "It's the only way that anybody's found to get at the bones. Restores health over 30 seconds while you rest, and leaves you well fed (+130 Armor, +12 Stamina) for 30 minutes.",
+      "effect_value": 2340,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 55,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 175,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "armor": 130,
+        "stamina": 12
+      }
+    },
+    {
+      "consumable_id": "fishm_a_kings_supper",
+      "name": "A King's Supper",
+      "consumable_type": "meal",
+      "description": "It feeds five, and nobody talks until it's gone. Restores health over 30 seconds while you rest, and leaves you well fed (+14 Strength, +14 Agility, +14 Intellect, +16 Stamina) for 30 minutes.",
+      "effect_value": 2416,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 57,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 181,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 14,
+        "agility": 14,
+        "intellect": 14,
+        "stamina": 16
+      }
+    },
+    {
+      "consumable_id": "fishm_herring_in_a_bucket",
+      "name": "Herring in a Bucket",
+      "consumable_type": "meal",
+      "description": "You get the bucket as well. Restores health over 30 seconds while you rest, and leaves you well fed (+52 Attack Power, +20 Stamina) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 190,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "attack_power": 52,
+        "stamina": 20
+      },
+      "buff_duration": 3600,
+      "needs_zone": "Skarhavn"
+    },
+    {
+      "consumable_id": "fishm_salmon_on_a_plank",
+      "name": "Salmon on a Plank",
+      "consumable_type": "meal",
+      "description": "They use a door. Restores health over 30 seconds while you rest, and leaves you well fed (+33 Agility, +28 Stamina) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 190,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "agility": 33,
+        "stamina": 28
+      },
+      "buff_duration": 3600,
+      "needs_zone": "Skarhavn"
+    },
+    {
+      "consumable_id": "fishm_salmon_cured_in_the_wind",
+      "name": "Salmon, Cured in the Wind",
+      "consumable_type": "meal",
+      "description": "It hangs up on the ridge for a week, and then you need a saw. Restores health over 30 seconds while you rest, and leaves you well fed (+33 Strength, +28 Stamina) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 190,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 33,
+        "stamina": 28
+      },
+      "buff_duration": 3600,
+      "needs_zone": "Skarhavn"
+    },
+    {
+      "consumable_id": "fishm_ling_and_barley",
+      "name": "Ling and Barley",
+      "consumable_type": "meal",
+      "description": "It's what you get if you say that you're not hungry. Restores health over 30 seconds while you rest, and leaves you well fed (+50 Spell Power, +22 Stamina) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 190,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "spell_power": 50,
+        "stamina": 22
+      },
+      "buff_duration": 3600,
+      "needs_zone": "Skarhavn"
+    },
+    {
+      "consumable_id": "fishm_halibut_for_a_quiet_evening",
+      "name": "Halibut for a Quiet Evening",
+      "consumable_type": "meal",
+      "description": "Nobody's in any hurry, and neither's the fish. Restores health over 30 seconds while you rest, and leaves you well fed (+62 Healing Power, +18 Spirit) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 190,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "healing_power": 62,
+        "spirit": 18
+      },
+      "buff_duration": 3600,
+      "needs_zone": "Skarhavn"
+    },
+    {
+      "consumable_id": "fishm_wolffish_that_bit_the_boat",
+      "name": "Wolffish That Bit the Boat",
+      "consumable_type": "meal",
+      "description": "It's only fair. Restores health over 30 seconds while you rest, and leaves you well fed (+46 Stamina, +9 Defense Rating) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 190,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "stamina": 46,
+        "defense_rating": 9
+      },
+      "buff_duration": 3600,
+      "needs_zone": "Skarhavn"
+    },
+    {
+      "consumable_id": "fishm_what_grandmother_wouldve_wanted",
+      "name": "What Grandmother Would've Wanted",
+      "consumable_type": "meal",
+      "description": "There's enough for the whole hall, and there's some to take home. Restores health over 30 seconds while you rest, and leaves you well fed (+26 Strength, +26 Agility, +26 Intellect, +26 Spirit, +30 Stamina) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 190,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 26,
+        "agility": 26,
+        "intellect": 26,
+        "spirit": 26,
+        "stamina": 30
+      },
+      "buff_duration": 3600,
+      "needs_zone": "Skarhavn"
     }
   ],
   "lures": [
@@ -13297,6 +13696,31 @@
           "armor_pct": 9
         }
       }
+    },
+    {
+      "consumable_id": "fa_sylvanheart_splint",
+      "name": "Sylvanheart Splint",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 188,
+      "buff_category": null,
+      "consumable_type": "status_potion",
+      "description": "You strap it on where it hurts: 15% more armor for 5 turns.",
+      "apply_effect": {
+        "effect_id": "first_aid_splint",
+        "name": "Sylvanheart Splint",
+        "effect_type": "buff",
+        "duration": 5,
+        "stat_mods": {
+          "armor_pct": 15
+        }
+      },
+      "needs_zone": "Skarhavn"
     },
     {
       "consumable_id": "fa_runecloth_splint",

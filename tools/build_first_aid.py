@@ -45,6 +45,7 @@ BANDAGES = [
 ]
 #: (id, name, level, skill, takes, armor in percent, source, look)
 SPLINTS = [("rough_splint", "Rough Splint", 14, 70, {"plank_ashwood": 1, "cloth_linen": 1}, 6, "t", (.08, .9, .8)), ("bound_splint", "Bound Splint", 34, 180, {"plank_silverbark": 1, "cloth_silk": 1}, 9, "d", (.09, 1.0, .9)),
+           ("sylvanheart_splint", "Sylvanheart Splint", 60, 340, {"plank_sylvanheart": 1, "cloth_stormweave": 1}, 15, "t", (.35, .9, .9)),
            ("runecloth_splint", "Runecloth Splint", 54, 275, {"plank_duskwood": 1, "cloth_runecloth": 1}, 12, "t", (.76, .9, .8))]
 #: (id, name, level, skill, takes, how much health they get up with, source, look)
 SALTS = [("smelling_salts", "Smelling Salts", 18, 95, {"salt": 2, "herb_mageroyal": 1, "vial_empty": 1}, 25, "t", (.5, .4, 1.2)), ("strong_salts", "Strong Smelling Salts", 40, 218, {"salt": 3, "herb_khadgar": 1, "vial_leaded": 1}, 35, "d", (.3, .8, 1.15)),

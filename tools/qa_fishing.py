@@ -60,7 +60,8 @@ def main():
     # the sea's three (tools/build_sea_materials.py) are level 60 fish, at the sea's 300-325 (Kyle, 9 Dec 2026: "sea is
     # fine 300-325"), so they're counted apart from the 22 caught before 60
     sea_fish = {k for k, v in fish.items() if v.get("sea")}
-    check(len(fish) - len(sea_fish) == 22, f"expected 22 fish before 60, found {len(fish) - len(sea_fish)}")
+    north = {k for k, v in fish.items() if v.get("needs_zone")}          # Thunvald's six (tools/build_fishing_more.py)
+    check(len(fish) - len(sea_fish) - len(north) == 34, f"expected 34 fish before 60, found {len(fish) - len(sea_fish) - len(north)}")
     sea_zones = {zone_key(k) for k, p in pools.items() if p.get("sea") or p.get("caverns")}
     # keys the way the game reads them (world/gathering_manager.py normalises node_pools' keys with zone_key)
     with_pool = {zone_key(k): p["fishing"] for k, p in pools.items() if p.get("fishing")}
@@ -71,7 +72,7 @@ def main():
             check(fid in fish, f"{key}: {fid} is not a fish")
             if fid in fish:
                 s = fish[fid]["skill_range"][0]
-                top = 325 if key in sea_zones else hi * 5
+                top = 325 if key in sea_zones else 350 if fid in north and lo >= 60 else hi * 5
                 check(max(0, (lo - 15) * 5) <= s <= top, f"{key} {lo}-{hi}: {fid} (skill {s}) does not fit")
                 check(key in sea_zones or fid not in sea_fish, f"{key}: the sea's {fid} outside the sea")
     for fid, f in fish.items():

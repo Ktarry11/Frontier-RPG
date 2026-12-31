@@ -10,6 +10,7 @@ Secrets stay counts and names only here too.
 
 ## 30 Dec 2026 (Thunvald's factions, a lot more crafting, mana, and high keys)
 
+- **More fish, and more to do with them**: 18 fish and 20 dishes. Twelve are from 10 to 288, each in its own kind of water, and six are Thunvald's, which hadn't got any fishing at all (`tools/build_fishing_more.py`, `tools/qa_fishing.py`).
 - **First Aid**, a third trade that costs nobody a slot: 17 bandages and dressings, three splints and three kinds of smelling salts, from 1 to 350. A bandage heals over three turns and isn't on the potion's wait. Whoever teaches Alchemy teaches it (`tools/build_first_aid.py`, `tools/qa_first_aid.py`).
 - **Recruits have trades** (Kyle: "Also recruits can't do professions yet."). Pick a face at a profession trainer or on the Professions screen, and it's their skill, their recipes and their three trades, out of your bags. Out in the world, whoever's with you who can mine, pick, skin, fish or disenchant something does it when you can't (`world/party_trades.py`, `tools/qa_party_trades.py`).
 - **Who's Around** (Kyle: "like the wow version of a /who inside the zone youre in and up to one zone linked to your zone"): a tab on the Party screen (`world/whos_around.py`, `tools/qa_whos_around.py`).

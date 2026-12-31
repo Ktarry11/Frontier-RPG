@@ -42,6 +42,8 @@ def main():
         check(rid not in recipe_drops._thunvald() and rid not in recipe_drops.eligible(60), f"{rid}: a quartermaster's pattern drops off something")
         ours.pop(rid)
     import build_retaliation as BR
+    for rid in [r for r in ours if r.startswith(("fa_", "fishm_"))]:          # First Aid's and the fish: tools/qa_first_aid.py, tools/qa_fishing.py
+        ours.pop(rid)
     for rid in ["rc_rune_retaliation_4", "rc_rune_flinch_4", "ench_weapon_and_one_back", "jc_cut_spiteful_wyrmheart_ruby", "jc_cut_grudging_ebon_spinel", "alch_ret_elixir_slammed_door", *(f"ench_{g}_stormborn_retaliation" for g in BR.SCROLL_SLOTS)]:
         check(ours.pop(rid, None) is not None, f"{rid} isn't Thunvald's (tools/build_retaliation.py)")
     check(len(ours) == len(B.GEAR) + len(B.PROCESS) + 1 + len(B.ENCHANTS) + len(B.RECIPES) + len(B.RUNES) + 12 + 40, f"{len(ours)} recipes marked as Thunvald's")

@@ -64920,6 +64920,445 @@
           "source": "trainer",
           "sea": true,
           "needs_zone": "Skarhavn"
+        },
+        "fishm_dace_on_toast": {
+          "name": "Dace on Toast",
+          "inputs": {
+            "fish_puddle_dace": 1,
+            "cook_bread": 1
+          },
+          "skill_required": 14,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_dace_on_toast",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            24,
+            34,
+            44,
+            54
+          ],
+          "source": "trainer"
+        },
+        "fishm_copper_rudd_pan_fry": {
+          "name": "Copper Rudd Pan-Fry",
+          "inputs": {
+            "fish_copper_rudd": 1,
+            "cook_flour": 1
+          },
+          "skill_required": 44,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_copper_rudd_pan_fry",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            54,
+            64,
+            74,
+            84
+          ],
+          "source": "drop"
+        },
+        "fishm_barb_in_a_clay_jacket": {
+          "name": "Barb in a Clay Jacket",
+          "inputs": {
+            "fish_oasis_barb": 1,
+            "cook_spice": 1,
+            "cook_water": 1
+          },
+          "skill_required": 89,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_barb_in_a_clay_jacket",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            99,
+            109,
+            119,
+            129
+          ],
+          "source": "trainer"
+        },
+        "fishm_white_bream_broth": {
+          "name": "White Bream Broth",
+          "inputs": {
+            "fish_moon_bream": 1,
+            "cook_water": 1,
+            "cook_roots": 1
+          },
+          "skill_required": 126,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_white_bream_broth",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            136,
+            146,
+            156,
+            166
+          ],
+          "source": "drop"
+        },
+        "fishm_potted_char": {
+          "name": "Potted Char",
+          "inputs": {
+            "fish_hollow_char": 1,
+            "cook_cheese": 1,
+            "salt": 1
+          },
+          "skill_required": 154,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_potted_char",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            164,
+            174,
+            184,
+            194
+          ],
+          "source": "trainer"
+        },
+        "fishm_grouper_in_banana_leaf": {
+          "name": "Grouper in Banana Leaf",
+          "inputs": {
+            "fish_parrot_grouper": 1,
+            "cook_fruit": 1
+          },
+          "skill_required": 182,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_grouper_in_banana_leaf",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            192,
+            202,
+            212,
+            222
+          ],
+          "source": "drop"
+        },
+        "fishm_cavefish_on_hot_stones": {
+          "name": "Cavefish on Hot Stones",
+          "inputs": {
+            "fish_blind_cavefish": 1,
+            "cook_mushroom": 1
+          },
+          "skill_required": 204,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_cavefish_on_hot_stones",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            214,
+            224,
+            234,
+            244
+          ],
+          "source": "trainer"
+        },
+        "fishm_gar_straight_off_the_coals": {
+          "name": "Gar Straight Off the Coals",
+          "inputs": {
+            "fish_ember_gar": 1,
+            "cook_spice": 2
+          },
+          "skill_required": 226,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_gar_straight_off_the_coals",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            236,
+            246,
+            256,
+            266
+          ],
+          "source": "drop"
+        },
+        "fishm_grayling_and_snow_potatoes": {
+          "name": "Grayling and Snow Potatoes",
+          "inputs": {
+            "fish_frost_grayling": 1,
+            "cook_roots": 2
+          },
+          "skill_required": 244,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_grayling_and_snow_potatoes",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            254,
+            264,
+            274,
+            284
+          ],
+          "source": "trainer"
+        },
+        "fishm_perch_by_its_own_light": {
+          "name": "Perch by Its Own Light",
+          "inputs": {
+            "fish_lantern_perch": 1,
+            "cook_honey": 1
+          },
+          "skill_required": 262,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_perch_by_its_own_light",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            272,
+            282,
+            292,
+            302
+          ],
+          "source": "drop"
+        },
+        "fishm_pike_with_the_hook_still_in": {
+          "name": "Pike With the Hook Still In",
+          "inputs": {
+            "fish_iron_pike": 1,
+            "cook_ale": 1
+          },
+          "skill_required": 279,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_pike_with_the_hook_still_in",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            289,
+            299,
+            309,
+            319
+          ],
+          "source": "trainer"
+        },
+        "fishm_potted_pike": {
+          "name": "Potted Pike",
+          "inputs": {
+            "fish_iron_pike": 1,
+            "cook_cheese": 1,
+            "salt": 1
+          },
+          "skill_required": 279,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_potted_pike",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            289,
+            299,
+            309,
+            319
+          ],
+          "source": "drop"
+        },
+        "fishm_a_kings_supper": {
+          "name": "A King's Supper",
+          "inputs": {
+            "fish_old_king_sturgeon": 2,
+            "cook_spice": 1,
+            "cook_fruit": 1,
+            "cook_ale": 1
+          },
+          "skill_required": 292,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_a_kings_supper",
+            "count": 1
+          },
+          "count": 5,
+          "skill_range": [
+            302,
+            312,
+            322,
+            332
+          ],
+          "source": "drop"
+        },
+        "fishm_herring_in_a_bucket": {
+          "name": "Herring in a Bucket",
+          "inputs": {
+            "fish_skerry_herring": 1,
+            "salt": 2,
+            "cook_bread": 1
+          },
+          "skill_required": 330,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_herring_in_a_bucket",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            335,
+            340,
+            345,
+            350
+          ],
+          "source": "trainer",
+          "needs_zone": "Skarhavn"
+        },
+        "fishm_salmon_on_a_plank": {
+          "name": "Salmon on a Plank",
+          "inputs": {
+            "fish_fjord_salmon": 1,
+            "cook_honey": 1,
+            "cook_spice": 1
+          },
+          "skill_required": 334,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_salmon_on_a_plank",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            339,
+            344,
+            349,
+            354
+          ],
+          "source": "trainer",
+          "needs_zone": "Skarhavn"
+        },
+        "fishm_salmon_cured_in_the_wind": {
+          "name": "Salmon, Cured in the Wind",
+          "inputs": {
+            "fish_fjord_salmon": 1,
+            "salt": 3
+          },
+          "skill_required": 334,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_salmon_cured_in_the_wind",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            339,
+            344,
+            349,
+            354
+          ],
+          "source": "drop",
+          "needs_zone": "Skarhavn"
+        },
+        "fishm_ling_and_barley": {
+          "name": "Ling and Barley",
+          "inputs": {
+            "fish_storm_ling": 1,
+            "cook_flour": 2
+          },
+          "skill_required": 339,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_ling_and_barley",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            344,
+            349,
+            354,
+            359
+          ],
+          "source": "drop",
+          "needs_zone": "Skarhavn"
+        },
+        "fishm_halibut_for_a_quiet_evening": {
+          "name": "Halibut for a Quiet Evening",
+          "inputs": {
+            "fish_lamplit_halibut": 1,
+            "cook_cheese": 1,
+            "cook_roots": 1
+          },
+          "skill_required": 344,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_halibut_for_a_quiet_evening",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            349,
+            354,
+            359,
+            364
+          ],
+          "source": "trainer",
+          "needs_zone": "Skarhavn"
+        },
+        "fishm_wolffish_that_bit_the_boat": {
+          "name": "Wolffish That Bit the Boat",
+          "inputs": {
+            "fish_kharad_wolffish": 1,
+            "cook_spice": 2,
+            "cook_ale": 1
+          },
+          "skill_required": 348,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_wolffish_that_bit_the_boat",
+            "count": 1
+          },
+          "count": 1,
+          "skill_range": [
+            353,
+            358,
+            363,
+            368
+          ],
+          "source": "drop",
+          "needs_zone": "Skarhavn"
+        },
+        "fishm_what_grandmother_wouldve_wanted": {
+          "name": "What Grandmother Would've Wanted",
+          "inputs": {
+            "fish_grandmother_cod": 2,
+            "herb_starpetal_bloom": 1,
+            "cook_spice": 2,
+            "cook_ale": 2
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fishm_what_grandmother_wouldve_wanted",
+            "count": 1
+          },
+          "count": 5,
+          "skill_range": [
+            355,
+            360,
+            365,
+            370
+          ],
+          "source": "drop",
+          "needs_zone": "Skarhavn"
         }
       }
     },
@@ -65294,6 +65733,27 @@
             "consumable_id": "fa_bound_splint"
           },
           "source": "drop"
+        },
+        "fa_sylvanheart_splint": {
+          "name": "Sylvanheart Splint",
+          "inputs": {
+            "plank_sylvanheart": 1,
+            "cloth_stormweave": 1
+          },
+          "skill_required": 340,
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_sylvanheart_splint"
+          },
+          "source": "trainer",
+          "needs_zone": "Skarhavn"
         },
         "fa_runecloth_splint": {
           "name": "Runecloth Splint",
