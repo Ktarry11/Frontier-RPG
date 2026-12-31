@@ -158,7 +158,7 @@ def _bar(renderer, screen, rect, label, cur, mx, top_c, bot_c, icon=None):
 class PartyScreen(BaseScreen):
     """Roster management: rows, bench, gearing, talents."""
 
-    TABS = (("details", "Details"), ("stats", "Stats"), ("buffs", "Party Buffs"), ("relations", "Relationships"))
+    TABS = (("details", "Details"), ("stats", "Stats"), ("buffs", "Party Buffs"), ("relations", "Relationships"), ("around", "Who's Around"))
     #: how a pair's state reads on the Relationships tab (Kyle, 27 Nov 2026: "Friends, rivals, best friends etc")
     REL_LABELS = {"strangers": ("Strangers", (140, 140, 150)), "nodding": ("Acquainted", (200, 200, 205)),
                   "friendly": ("Friends", (170, 225, 140)), "close": ("Best friends", (110, 235, 130)),
@@ -199,6 +199,8 @@ class PartyScreen(BaseScreen):
         # asked is "who is MISSING one", and that one can only be answered by
         # putting the whole party on screen at once.
         self.tab = "details"
+        # Who's Around (world/whos_around.py): which job you're after, and how far down the list you are
+        self.around_role, self.around_at, self.around_rects = None, 0, []
 
         # Rebuilt every render so hit-testing always matches what's drawn.
         self.member_rects = []   # [(character, rect), ...]
@@ -379,6 +381,9 @@ class PartyScreen(BaseScreen):
         if event.type == pygame.MOUSEWHEEL and getattr(self, "story_rect", None) and self.story_rect.collidepoint(pygame.mouse.get_pos()):
             self.story_at = max(0, min(self.story_most, self.story_at - event.y))
             return
+        if event.type == pygame.MOUSEWHEEL and self.tab == "around":
+            self.around_at = max(0, min(getattr(self, "_around_most", 0), self.around_at - event.y))
+            return
         if event.type == pygame.KEYDOWN:
             if event.key in (pygame.K_ESCAPE, pygame.K_p):
                 self.state_manager.transition_to(GameState.OVERWORLD)
@@ -406,6 +411,11 @@ class PartyScreen(BaseScreen):
             if rect.collidepoint(mouse_pos):
                 self.tab = name
                 self.confirm_dismiss = False
+                return
+
+        for role, rect in self.around_rects if self.tab == "around" else ():
+            if rect.collidepoint(mouse_pos):
+                self.around_role, self.around_at = role, 0
                 return
 
         for character, rect in self.member_rects:
@@ -743,6 +753,11 @@ class PartyScreen(BaseScreen):
         # Stats is the worst possible tab to lose the Gear button on: it is the
         # screen you are reading when you decide what someone needs to equip.
         #
+        # Who's Around is the one tab that isn't about anybody in the party, so it has the whole panel
+        if self.tab == "around":
+            self._render_around(screen, party, panel, top)
+            return
+
         # Drawn before the tab branches so every tab gets them. They anchor to
         # panel.bottom - 110 regardless of the `y` passed in, so tab content
         # above cannot push them around.
@@ -898,6 +913,70 @@ class PartyScreen(BaseScreen):
         except Exception:
             return self._num(armor)
         return f"{self._num(armor)}  ({pct:.1f}%)"
+
+    def _around_people(self, party):
+        """The list, worked out again when the party or the place changes, and every couple of seconds."""
+        import time
+        from world import whos_around as W
+        sm = self.state_manager
+        zm = sm._live_zone_manager() if hasattr(sm, "_live_zone_manager") else getattr(sm, "zone_manager", None)
+        zone = getattr(getattr(zm, "current_zone", None), "name", None) or "Orgrimmar"
+        key = (zone, party.player.level, len(party.members), len(party.bench), int(time.time() / 2))
+        if getattr(self, "_around_key", None) != key:
+            self._around_key, self._around = key, W.everybody(party.player, party, zone)
+        return self._around
+
+    def _render_around(self, screen, party, panel, top):
+        """Everybody in this zone and the ones next to it (Kyle, 30 Dec 2026: "like the wow version of a /who")."""
+        from types import SimpleNamespace
+        from combat.party_role import draw_role_icon
+        from world import whos_around as W
+        people = self._around_people(party)
+        x, y, width = panel.x + 16, top + 2, panel.width - 32
+        # one job at a time, or all of them
+        self.around_rects, cx = [], x
+        f = self.renderer._get_font(font_size=14)
+        for role, label in ((None, "Everybody"), ("tank", "Tanks"), ("healer", "Healers"), ("dps", "Damage")):
+            n = sum(1 for p in people if role in (None, p["role"]))
+            text = f"{label} ({n})"
+            rect = pygame.Rect(cx, y, f.size(text)[0] + 24, 28)
+            on = role == self.around_role
+            kit.row(screen, rect, on, rect.collidepoint(pygame.mouse.get_pos()))
+            self.renderer.draw_text(screen, text, (rect.x + 12, rect.y + 6), font_size=14, color=COLOR_GOLD if on else COLOR_WHITE)
+            self.around_rects.append((role, rect))
+            cx = rect.right + 8
+        y += 38
+        shown = [p for p in people if self.around_role in (None, p["role"])]
+        if not shown:
+            self.renderer.draw_text(screen, "Nobody.", (x, y), font_size=15, color=COLOR_MUTED)
+            self._around_most = 0
+            return
+        row_h, foot = 52, 26
+        fit = max(1, (panel.bottom - 12 - foot - y) // row_h)
+        self._around_most = max(0, len(shown) - fit)
+        self.around_at = min(self.around_at, self._around_most)
+        right = x + width - 262
+        for p in shown[self.around_at:self.around_at + fit]:
+            rect = pygame.Rect(x, y, width, row_h - 6)
+            kit.row(screen, rect, False, rect.collidepoint(pygame.mouse.get_pos()))
+            frame = pygame.Rect(rect.x + 4, rect.y + 4, 38, 38)
+            face = get_recruit_face(p["id"], 38)
+            if face is None:
+                from ui.class_portrait import get_class_icon
+                face = get_class_icon(p["class"], 38)
+            if face is not None:
+                screen.blit(face, frame)
+            self.renderer.draw_rect(screen, frame, (95, 95, 108), fill=False)
+            draw_role_icon(screen, SimpleNamespace(party_role=p["role"]), pygame.Rect(frame.x - 4, frame.y - 4, 18, 18), dim=bool(p["needs"]))
+            tx = frame.right + 12
+            off = COLOR_MUTED if p["needs"] else COLOR_WHITE
+            self.renderer.draw_text_shadow(screen, p["name"], (tx, rect.y + 3), self.renderer.bold(15), color=off)
+            sub = " ".join(w for w in (f"Level {p['level']}", p["spec"], p["class"]) if w)
+            self.renderer.draw_text(screen, self.renderer.truncate(sub, right - tx - 12, font_size=14), (tx, rect.y + 24), font_size=14, color=COLOR_MUTED)
+            self.renderer.draw_text(screen, self.renderer.truncate(p["zone"], 252, font_size=15), (right, rect.y + 13), font_size=15, color=off)
+            y += row_h
+        if self._around_most:
+            self.renderer.draw_text(screen, f"{self.around_at + 1} to {min(len(shown), self.around_at + fit)} of {len(shown)}", (x + 14, y + 4), font_size=13, color=COLOR_MUTED)
 
     def _render_relations(self, screen, member, party, panel, top):
         """How this recruit gets on with you and with the other recruits (Kyle, 27 Nov 2026: "a new tab in party menu

@@ -121,10 +121,10 @@ PAIRS = {
 #: the pair: (what it becomes, slot, kind, identity, the dye, what it does, flavor)
 JOINS = {
     "rs_palemoon": ("Palemoon, Staff of the Wolfcaller", "two_hand", "staff", "shadow", (140, 150, 214), weaken("Full Moon", "spell", 16, 4, 3, 10), "It's whole again, and something out in the pines has just sat up."),
-    "rs_tusks": ("Agamaggan's Bite", "two_hand", "polearm", "agility", (176, 150, 96), burn("The Boar God's Bite", "hurt", 18, 4, 3, "nature", 1.0, "attack"), "Every quillboar in the kraul can tell that you're holding it."),
+    "rs_tusks": ("Agamaggan's Bite", "two_hand", "polearm", "agility", (176, 150, 96), burn("The Boar God's Bite", "crit", 40, 4, 3, "nature", 1.0, "attack"), "Every quillboar in the kraul can tell that you're holding it."),
     "rs_crowdhands": ("Applause", "two_hand", "axe_2h", "strength", (184, 60, 50), again("crit", 20, 4), "The hinge shuts with a clap."),
     "rs_firstkeeper": ("Staff of the First Keeper", "two_hand", "staff", "high_healer", (110, 170, 176), spill(20, 4, 40), "It's warm in the middle, right where the two halves meet."),
-    "rs_brothers": ("The Brothers' Quarrel", "two_hand", "sword_2h", "warblade", (92, 150, 84), leech("hurt", 18, 3, 45), "They've stopped arguing about it."),
+    "rs_brothers": ("The Brothers' Quarrel", "two_hand", "sword_2h", "warblade", (92, 150, 84), leech("crit", 40, 3, 45), "They've stopped arguing about it."),
     "rs_morrun": ("The Unmade Thane's Hammer", "two_hand", "mace_2h", "strength_crit", (196, 96, 44), splash("crit", 22, 4, 60, "fire", 3), "He never did put them down. He just got heavier."),
 }
 

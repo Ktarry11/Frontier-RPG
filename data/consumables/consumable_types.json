@@ -5548,6 +5548,98 @@
         "spirit": 22,
         "stamina": 22
       }
+    },
+    {
+      "consumable_id": "ret_elixir_nettles",
+      "name": "Elixir of Nettles",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 22,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 1500,
+      "sell_price": 118,
+      "consumable_type": "elixir",
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "retaliation": 4
+      },
+      "description": "+4% Retaliation Damage for 30 minutes. Battle elixir: one at a time."
+    },
+    {
+      "consumable_id": "ret_elixir_hornets",
+      "name": "Elixir of Hornets",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 42,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 5500,
+      "sell_price": 198,
+      "consumable_type": "elixir",
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "retaliation": 7
+      },
+      "description": "+7% Retaliation Damage for 30 minutes. Battle elixir: one at a time."
+    },
+    {
+      "consumable_id": "ret_elixir_kicked_hive",
+      "name": "Elixir of the Kicked Hive",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 58,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 10400,
+      "sell_price": 262,
+      "consumable_type": "elixir",
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "retaliation": 10
+      },
+      "description": "+10% Retaliation Damage for 30 minutes. Battle elixir: one at a time."
+    },
+    {
+      "consumable_id": "ret_elixir_slammed_door",
+      "name": "Elixir of the Slammed Door",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 11100,
+      "sell_price": 270,
+      "needs_zone": "Skarhavn",
+      "consumable_type": "elixir",
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "retaliation": 13
+      },
+      "description": "+13% Retaliation Damage for 30 minutes. Battle elixir: one at a time."
+    },
+    {
+      "consumable_id": "ret_flask_last_word",
+      "name": "Flask of the Last Word",
+      "effect_value": 0,
+      "effect_duration": 3600,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 31800,
+      "sell_price": 2100,
+      "consumable_type": "elixir",
+      "buff_category": "flask",
+      "stat_bonuses": {
+        "retaliation": 14,
+        "stamina": 30
+      },
+      "description": "+14% Retaliation Damage, +30 Stamina for 1 hour. Flask: one at a time."
     }
   ],
   "food": [
@@ -13107,6 +13199,54 @@
         "duration": 5,
         "stat_mods": {
           "cc_immune": 1
+        }
+      }
+    },
+    {
+      "consumable_id": "ret_potion_backhand",
+      "name": "Bottled Backhand",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 35,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "consumable_type": "status_potion",
+      "buff_category": null,
+      "description": "It tastes like being slapped. For 4 turns your Retaliation and any other strike back do 25% more damage.",
+      "apply_effect": {
+        "effect_id": "ret_potion_backhand",
+        "name": "Bottled Backhand",
+        "effect_type": "buff",
+        "duration": 4,
+        "stat_mods": {
+          "retaliation": 25
+        }
+      }
+    },
+    {
+      "consumable_id": "ret_potion_try_me",
+      "name": "Bottle of Try Me",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 58,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 262,
+      "consumable_type": "status_potion",
+      "buff_category": null,
+      "description": "You'll want to be holding something when it kicks in. For 4 turns your Retaliation and any other strike back do 40% more damage.",
+      "apply_effect": {
+        "effect_id": "ret_potion_try_me",
+        "name": "Bottle of Try Me",
+        "effect_type": "buff",
+        "duration": 4,
+        "stat_mods": {
+          "retaliation": 40
         }
       }
     }

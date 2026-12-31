@@ -26951,7 +26951,7 @@
       "material_type": "rune",
       "profession": "runecrafting",
       "tier": "early",
-      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 10% more damage. But you take 2% more magic damage. Imprint it on a soul (level 20) from the Soul screen.",
+      "description": "Your Retaliation and any other strike back do 10% more damage. But you take 2% more magic damage. Imprint it on a soul (level 20) from the Soul screen.",
       "stack_limit": 5,
       "sell_price": 400,
       "icon_id": "rune_retaliation_1"
@@ -26961,7 +26961,7 @@
       "material_type": "rune",
       "profession": "runecrafting",
       "tier": "early",
-      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 17% more damage. But you take 3% more magic damage. Imprint it on a soul (level 40) from the Soul screen.",
+      "description": "Your Retaliation and any other strike back do 17% more damage. But you take 3% more magic damage. Imprint it on a soul (level 40) from the Soul screen.",
       "stack_limit": 5,
       "sell_price": 1000,
       "icon_id": "rune_retaliation_2"
@@ -26971,7 +26971,7 @@
       "material_type": "rune",
       "profession": "runecrafting",
       "tier": "early",
-      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 25% more damage. But you take 4% more magic damage. Imprint it on a soul (level 55) from the Soul screen.",
+      "description": "Your Retaliation and any other strike back do 25% more damage. But you take 4% more magic damage. Imprint it on a soul (level 55) from the Soul screen.",
       "stack_limit": 5,
       "sell_price": 1800,
       "icon_id": "rune_retaliation_3"
@@ -26981,7 +26981,7 @@
       "material_type": "rune",
       "profession": "runecrafting",
       "tier": "endgame",
-      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 40% more damage. But you take 8% more magic damage. Imprint it on a soul (level 60) from the Soul screen.",
+      "description": "Your Retaliation and any other strike back do 40% more damage. But you take 8% more magic damage. Imprint it on a soul (level 60) from the Soul screen.",
       "stack_limit": 5,
       "sell_price": 2600,
       "icon_id": "rune_retaliation_4",
@@ -27033,7 +27033,7 @@
       "material_type": "rune",
       "profession": "runecrafting",
       "tier": "early",
-      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 20% more damage, but everything else you do deals 8% less. A Capstone: one per soul. Imprint it on a soul (level 25) from the Soul screen.",
+      "description": "Your Retaliation and any other strike back do 20% more damage. But everything else you do deals 8% less. A Capstone: one per soul. Imprint it on a soul (level 25) from the Soul screen.",
       "stack_limit": 5,
       "sell_price": 1500,
       "icon_id": "capstone_grudge_1"
@@ -27043,7 +27043,7 @@
       "material_type": "rune",
       "profession": "runecrafting",
       "tier": "early",
-      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 35% more damage, but everything else you do deals 13% less. A Capstone: one per soul. Imprint it on a soul (level 45) from the Soul screen.",
+      "description": "Your Retaliation and any other strike back do 35% more damage. But everything else you do deals 13% less. A Capstone: one per soul. Imprint it on a soul (level 45) from the Soul screen.",
       "stack_limit": 5,
       "sell_price": 2700,
       "icon_id": "capstone_grudge_2"
@@ -27053,7 +27053,7 @@
       "material_type": "rune",
       "profession": "runecrafting",
       "tier": "early",
-      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 50% more damage, but everything else you do deals 20% less. A Capstone: one per soul. Imprint it on a soul (level 60) from the Soul screen.",
+      "description": "Your Retaliation and any other strike back do 50% more damage. But everything else you do deals 20% less. A Capstone: one per soul. Imprint it on a soul (level 60) from the Soul screen.",
       "stack_limit": 5,
       "sell_price": 3600,
       "icon_id": "capstone_grudge_3"
@@ -27211,6 +27211,102 @@
       "icon_id": "enchant_scroll_weapon_str_greater",
       "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant button in your bags.",
       "needs_zone": "Skarhavn"
+    },
+    "cut_spiteful_star_ruby": {
+      "name": "Spiteful Star Ruby",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "late",
+      "description": "A cut red gem: +2% Retaliation Damage. Fits a red socket.",
+      "stack_limit": 20,
+      "sell_price": 1557,
+      "icon_id": "cut_spiteful_star_ruby",
+      "skill_range": [
+        175,
+        195,
+        210,
+        225
+      ]
+    },
+    "cut_spiteful_eclipse_garnet": {
+      "name": "Spiteful Eclipse Garnet",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut red gem: +3% Retaliation Damage. Fits a red socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "cut_spiteful_eclipse_garnet",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_spiteful_wyrmheart_ruby": {
+      "name": "Spiteful Wyrmheart Ruby",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut red gem: +3% Retaliation Damage. Fits a red socket.",
+      "stack_limit": 20,
+      "sell_price": 6894,
+      "icon_id": "cut_spiteful_wyrmheart_ruby",
+      "skill_range": [
+        372,
+        397,
+        417,
+        447
+      ]
+    },
+    "cut_grudging_amethyst": {
+      "name": "Grudging Amethyst",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut purple gem: +1% Retaliation Damage, +4 Stamina. Fits a blue or red socket.",
+      "stack_limit": 20,
+      "sell_price": 2664,
+      "icon_id": "cut_grudging_amethyst",
+      "skill_range": [
+        230,
+        250,
+        265,
+        280
+      ]
+    },
+    "cut_grudging_ebon_spinel": {
+      "name": "Grudging Ebon Spinel",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut purple gem: +2% Retaliation Damage, +6 Stamina. Fits a blue or red socket.",
+      "stack_limit": 20,
+      "sell_price": 6111,
+      "icon_id": "cut_grudging_ebon_spinel",
+      "skill_range": [
+        350,
+        375,
+        395,
+        425
+      ]
+    },
+    "cut_spiteful_garnet": {
+      "name": "Spiteful Garnet",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "mid",
+      "description": "A cut red gem: +1% Retaliation Damage. Fits a red socket.",
+      "stack_limit": 20,
+      "sell_price": 495,
+      "icon_id": "cut_spiteful_garnet",
+      "skill_range": [
+        95,
+        115,
+        130,
+        145
+      ]
     }
   }
 }

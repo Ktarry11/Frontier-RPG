@@ -102,7 +102,7 @@ STAT_NAMES = {"crit_chance_physical": "Crit", "crit_chance_spell": "Spell Crit",
               "mp5": "Mana per 5", "spell_power": "Spell Power", "healing_power": "Healing Power",
               "attack_power": "Attack Power", "defense_rating": "Defense", "dodge_rating": "Dodge",
               "spell_penetration": "Spell Penetration", "haste": "Haste",
-              "pet_damage_pct": "% Pet Damage", "pet_health_pct": "% Pet Health"}
+              "retaliation": "% Retaliation Damage", "pet_damage_pct": "% Pet Damage", "pet_health_pct": "% Pet Health"}
 
 
 def stat_name(stat):
@@ -112,7 +112,7 @@ def stat_name(stat):
 
 def stat_text(stats):
     """'+13 Hit Rating, +6 Stamina': ratings say Rating, so a gem never reads as a percent."""
-    return ", ".join(f"+{v} {stat_name(k)}" for k, v in stats.items())
+    return ", ".join(f"+{v}{'' if stat_name(k).startswith('%') else ' '}{stat_name(k)}" for k, v in stats.items())
 
 
 def cut(cut_id):

@@ -1673,6 +1673,7 @@ class Character(StatusEffectMixin):
         # actual character stats - this wires it in for real.
         for _key, _value in _PS.ratings_to_percent(self.get_active_buff_stats()).items():
             bonuses[_key] = bonuses.get(_key, 0) + _value
+        self.gear_retaliation = bonuses.get("retaliation", 0)            # gems and elixirs: combat/retaliation.py
 
         # Effective core stats = base + gear (base stats themselves are never mutated).
         # Stored as persistent attributes (not just locals) so UI screens like the

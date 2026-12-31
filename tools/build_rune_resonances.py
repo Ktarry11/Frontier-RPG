@@ -84,7 +84,7 @@ NAMED = [
      [{"trigger": "on_block", "chance": 100, "icd": 0, "damage_flat": 90, "school": "physical"}],
      "4% less magic damage taken, and every block strikes back for 90."),
     ("paid_in_full", "Paid in Full", ["retaliation", "thorns", "flinch"], {"retaliation_pct": 0.10}, [],
-     "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 10% more damage."),
+     "Your Retaliation and any other strike back do 10% more damage."),
     ("fortress", "The Fortress", ["bulwark", "ironhide", "bastion"], {"physical_damage_taken_pct": -0.04, "armor": 300},
      [], "4% less physical damage taken and +300 armour."),
     ("spellwall", "The Spellwall", ["warding", "steadfast", "last_stand"],

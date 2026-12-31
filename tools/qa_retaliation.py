@@ -102,6 +102,25 @@ def main():
     if not any(getattr(e, "effect_id", "") == "rune_flinch" for e in foe.effects) or any(getattr(e, "effect_id", "") == "rune_flinch" for e in other._effects()):
         bad.append("the Flinch isn't on whoever did the hitting")
     soul(other)
+    # gems, an elixir and a potion: whole percents, off whoever's wearing or drinking them
+    from combat.retaliation import more
+    from combat.status_effects import EffectType, StatusEffect
+    from entities.consumable_manager import get_consumable_manager
+    from world import jewelcrafting as J
+    start = more(him)
+    chest.sockets = [{"color": "red", "gem": "cut_spiteful_star_ruby"}]
+    him._recalculate_derived_stats()
+    if abs(more(him) - start - .02) > 1e-6:
+        bad.append(f"a Spiteful Star Ruby gives {more(him) - start:+.0%}")
+    db = get_consumable_manager().consumables_db
+    him.battle_buff = (NS(stat_bonuses=db["ret_elixir_kicked_hive"]["stat_bonuses"], buff_category="battle"), 600)
+    him._recalculate_derived_stats()
+    if abs(more(him) - start - .12) > 1e-6:
+        bad.append(f"the gem and the elixir together give {more(him) - start:+.0%}")
+    fx = db["ret_potion_try_me"]["apply_effect"]
+    him.apply_status_effect(StatusEffect(fx["effect_id"], fx["name"], EffectType.BUFF, fx["duration"], stat_mods=fx["stat_mods"]))
+    if abs(more(him) - start - .52) > 1e-6 or not J.cut("cut_grudging_amethyst"):
+        bad.append(f"with the potion on top it's {more(him) - start:+.0%}")
 
     runes, rec, mats, ench, erec = load(RUNES)["runes"], load(RUNE_REC)["recipes"], load(MATS)["materials"], load(ENCH)["enchants"], load(ENCH_REC)["recipes"]
     mine = [k for k, v in runes.items() if v["family"] in ("retaliation", "flinch", "grudge")] + [k for k, v in ench.items() if v["family"] in ("retaliation", "payback")]
@@ -114,7 +133,7 @@ def main():
             bad.append(f"{k} has no picture")
     for b in bad:
         print("  -", b)
-    print(f"Retaliation: {len(mine)} runes and scrolls, {'OK' if not bad else 'FAIL'}")
+    print(f"Retaliation: {len(mine)} runes and scrolls, the gems and the bottles: {'OK' if not bad else 'FAIL'}")
     return 1 if bad else 0
 
 

@@ -39,9 +39,14 @@ def other_half(item):
     return next((h for h in everything()[whole]["halves"] if h != item.name), None) if whole else None
 
 
-def make(whole):
+def make(whole, level=None):
+    """The whole weapon. Halves off a heroic run make a heroic one (`level` is the lower of the two)."""
     from entities.boss_loot import _item_from_def
-    return _item_from_def(copy.deepcopy(everything()[whole]["item"]))
+    d = copy.deepcopy(everything()[whole]["item"])
+    if level and level > d["item_level"]:
+        from world.heroic import heroic_def
+        d = heroic_def(d, level)
+    return _item_from_def(d)
 
 
 def _find(character, bag, name):
@@ -72,7 +77,7 @@ def join(character, item, bag=None):
     other, there = _find(character, bag, name)
     if other is None:
         return False, f"This is one half of something. The other half's called {name}."
-    new = make(whole)
+    new = make(whole, min(item.item_level, other.item_level))
     halves = [item.to_dict(), other.to_dict()]
     kept = next((h.pop("whole", None) for h in halves if h.get("whole")), None) or {}
     for k, v in kept.items():

@@ -461,7 +461,7 @@ def _lately(out):
     for rid, name in open_raids:
         for tier, rar in zip(tiers, ("epic", "legendary", "legendary")):
             _a(out, f"raid_tier_{rid}_{tier}", "Raids", f"{raid_tiers.name(tier)}: {name}", f"Beat {raid_tiers.last_boss(rid)} on {raid_tiers.name(tier)}.", rar, 1, ("raid_tier", rid, tier))
-    for tier, title in zip(tiers, ("the Uncharted", "the Untamed", "the Unbound")):
+    for tier, title in zip(tiers, ("of the Uncharted", "of the Untamed", "of the Unbound")):
         _a(out, f"raid_tier_all_{tier}", "Raids", f"Every Raid, {raid_tiers.name(tier)}", f"Beat the last boss of all {len(open_raids)} raids on {raid_tiers.name(tier)}.", "legendary", len(open_raids), ("raid_tiers", tier), title)
     top = mythic.MAX_KEY if not sealed("Kongsfall") else mythic.EARLY_KEY
     for n, title in ((2, None), (4, "the Keyholder"), (8, None), (12, "the Keymaster"), (mythic.MAX_KEY, "Who Ran Out of Keys")):

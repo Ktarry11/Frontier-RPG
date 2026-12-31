@@ -6684,6 +6684,155 @@
           "source": "trainer",
           "sea": true,
           "needs_zone": "Skarhavn"
+        },
+        "alch_ret_elixir_nettles": {
+          "name": "Elixir of Nettles",
+          "inputs": {
+            "herb_briarthorn": 2,
+            "herb_bruiseweed": 1,
+            "vial_leaded": 1
+          },
+          "skill_required": 122,
+          "skill_range": [
+            122,
+            132,
+            142,
+            152
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ret_elixir_nettles"
+          },
+          "source": "trainer"
+        },
+        "alch_ret_elixir_hornets": {
+          "name": "Elixir of Hornets",
+          "inputs": {
+            "herb_goldthorn": 2,
+            "herb_firebloom": 1,
+            "vial_leaded": 1
+          },
+          "skill_required": 212,
+          "skill_range": [
+            212,
+            222,
+            232,
+            242
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ret_elixir_hornets"
+          },
+          "source": "drop"
+        },
+        "alch_ret_elixir_kicked_hive": {
+          "name": "Elixir of the Kicked Hive",
+          "inputs": {
+            "herb_golden_sansam": 2,
+            "herb_goldthorn": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 288,
+          "skill_range": [
+            288,
+            298,
+            308,
+            318
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ret_elixir_kicked_hive"
+          },
+          "source": "trainer"
+        },
+        "alch_ret_elixir_slammed_door": {
+          "name": "Elixir of the Slammed Door",
+          "inputs": {
+            "herb_starpetal_bloom": 3,
+            "herb_goldthorn": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 336,
+          "skill_range": [
+            336,
+            341,
+            346,
+            351
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ret_elixir_slammed_door"
+          },
+          "source": "trainer",
+          "needs_zone": "Skarhavn"
+        },
+        "alch_ret_flask_last_word": {
+          "name": "Flask of the Last Word",
+          "inputs": {
+            "herb_black_lotus": 1,
+            "herb_golden_sansam": 6,
+            "herb_goldthorn": 6,
+            "vial_crystal": 1
+          },
+          "skill_required": 300,
+          "skill_range": [
+            300,
+            310,
+            320,
+            330
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ret_flask_last_word"
+          },
+          "source": "drop"
+        },
+        "alch_ret_potion_backhand": {
+          "name": "Bottled Backhand",
+          "inputs": {
+            "herb_kingsblood": 2,
+            "herb_briarthorn": 2,
+            "vial_leaded": 1
+          },
+          "skill_required": 176,
+          "skill_range": [
+            176,
+            186,
+            196,
+            206
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ret_potion_backhand"
+          },
+          "source": "trainer"
+        },
+        "alch_ret_potion_try_me": {
+          "name": "Bottle of Try Me",
+          "inputs": {
+            "herb_golden_sansam": 2,
+            "herb_dreamfoil": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 284,
+          "skill_range": [
+            284,
+            294,
+            304,
+            314
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ret_potion_try_me"
+          },
+          "source": "drop"
         }
       }
     },

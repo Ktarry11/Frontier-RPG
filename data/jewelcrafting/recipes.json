@@ -15106,6 +15106,122 @@
       "faction": "the_waiting",
       "needs_zone": "Skarhavn",
       "tool": "jewelers_kit"
+    },
+    "jc_cut_spiteful_star_ruby": {
+      "name": "Spiteful Star Ruby",
+      "inputs": {
+        "gem_star_ruby": 1
+      },
+      "skill_required": 181,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_spiteful_star_ruby"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        181,
+        191,
+        201,
+        211
+      ],
+      "source": "trainer"
+    },
+    "jc_cut_spiteful_eclipse_garnet": {
+      "name": "Spiteful Eclipse Garnet",
+      "inputs": {
+        "gem_eclipse_garnet": 1
+      },
+      "skill_required": 324,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_spiteful_eclipse_garnet"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        324,
+        328,
+        332,
+        336
+      ],
+      "source": "trainer"
+    },
+    "jc_cut_spiteful_wyrmheart_ruby": {
+      "name": "Spiteful Wyrmheart Ruby",
+      "inputs": {
+        "gem_wyrmheart_ruby": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_spiteful_wyrmheart_ruby"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_grudging_amethyst": {
+      "name": "Grudging Amethyst",
+      "inputs": {
+        "gem_amethyst": 1
+      },
+      "skill_required": 236,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_grudging_amethyst"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        236,
+        246,
+        256,
+        266
+      ],
+      "source": "drop"
+    },
+    "jc_cut_grudging_ebon_spinel": {
+      "name": "Grudging Ebon Spinel",
+      "inputs": {
+        "gem_ebon_spinel": 1
+      },
+      "skill_required": 334,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_grudging_ebon_spinel"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        334,
+        339,
+        344,
+        349
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_spiteful_garnet": {
+      "name": "Spiteful Garnet",
+      "inputs": {
+        "gem_garnet": 1
+      },
+      "skill_required": 101,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_spiteful_garnet"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        101,
+        111,
+        121,
+        131
+      ],
+      "source": "drop"
     }
   }
 }

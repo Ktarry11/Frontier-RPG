@@ -72,10 +72,10 @@
     "attack_speed": 3.2,
     "flavor_text": "Every quillboar in the kraul can tell that you're holding it.",
     "proc": {
-     "trigger": "on_damage_cast",
-     "chance": 18,
+     "trigger": "on_crit",
+     "chance": 40,
      "icd": 4,
-     "describe": "Your damaging abilities have an 18% chance to deal Nature damage equal to 100% of your attack power over 3 turns. Can't happen again for 4 turns.",
+     "describe": "Your critical strikes have a 40% chance to deal Nature damage equal to 100% of your attack power over 3 turns. Can't happen again for 4 turns.",
      "apply_effect": {
       "effect_id": "set_the_boar_god_s_bite",
       "name": "The Boar God's Bite",
@@ -194,10 +194,10 @@
     "attack_speed": 3.2,
     "flavor_text": "They've stopped arguing about it.",
     "proc": {
-     "trigger": "on_damage_cast",
-     "chance": 18,
+     "trigger": "on_crit",
+     "chance": 40,
      "icd": 3,
-     "describe": "Your damaging abilities have an 18% chance to heal you for 45% of the damage. Can't happen again for 3 turns.",
+     "describe": "Your critical strikes have a 40% chance to heal you for 45% of the damage. Can't happen again for 3 turns.",
      "leech_pct": 0.45
     },
     "icon_id": "gear_epic_road_the_brothers_quarrel"
