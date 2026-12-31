@@ -2,7 +2,7 @@
 Hand-built: Holmgang's dungeon and its two caves (docs/holmgang_brief.md, 27 Dec 2026).
 
 THE LOSERS' HALL (208x216), level 60 ...... it's on the floor of the lake, and the floor's glass. If you lose, you leave the islands. Nobody ever said that you'd got to go far
-    The Cloakroom  1 Brynja   The Drift  2 every sword that was ever dropped   The Long Table  3 Ivar and Ingvar   The Practice Ring  4 the First Duelist
+    The Cloakroom  1 Brynja   The Drift  2 every sword that was ever dropped   Long Table Feast  3 Ivar and Ingvar   The Practice Ring  4 the First Duelist
     The Window  5 Hrolf, who's never lost   Where It's Coming In (heroic only)
 WHAT WAS SWORN (124x112), level 60 ........ under the Oath Stone, and it's all still in there
 THE SHIELD CELLAR (132x104), level 60 ..... they bring the broken ones here, and one of them's got up
@@ -66,7 +66,7 @@ def _sky(rows):
 PLANS = {}
 PLANS[HALL] = dict(
     seed=8851,
-    rooms={"The Foot of the Ladder": room(rect(88, 194, 120, 210, 3), "glass", edge=_KIT), "The Cloakroom": room(poly((78, 156), (130, 156), (136, 168), (128, 182), (80, 182), (72, 168)), "glass", edge=_KIT), "The Kitchen": room(poly((18, 138), (54, 134), (62, 148), (56, 166), (20, 168), (12, 152)), "plank", edge=[("dh_barrels", 5), ("sc_crates_small", 4), ("sc_barrel_rack", 4)]), "The Drift": room(lobes((170, 148, 25, 20)), "glass", edge=_WEED), "The Long Table": room(poly((70, 94), (138, 94), (146, 110), (138, 128), (70, 128), (62, 110)), "glass", edge=_KIT),
+    rooms={"The Foot of the Ladder": room(rect(88, 194, 120, 210, 3), "glass", edge=_KIT), "The Cloakroom": room(poly((78, 156), (130, 156), (136, 168), (128, 182), (80, 182), (72, 168)), "glass", edge=_KIT), "The Kitchen": room(poly((18, 138), (54, 134), (62, 148), (56, 166), (20, 168), (12, 152)), "plank", edge=[("dh_barrels", 5), ("sc_crates_small", 4), ("sc_barrel_rack", 4)]), "The Drift": room(lobes((170, 148, 25, 20)), "glass", edge=_WEED), "Long Table Feast": room(poly((70, 94), (138, 94), (146, 110), (138, 128), (70, 128), (62, 110)), "glass", edge=_KIT),
            "The Practice Ring": room(lobes((36, 80, 25, 21)), "sand", edge=_KIT), "Where It's Coming In": room(poly((158, 64), (190, 60), (198, 76), (190, 98), (162, 100), (152, 82)), "wet", edge=_WEED), "The Window": room(lobes((104, 38, 37, 26)), "glass", edge=_ROCK)},
     links=[([(104, 206), (104, 215)], 12, "glass"), ([(104, 196), (104, 180)], 13, "glass"), ([(80, 164), (56, 154)], 11, "plank"), ([(130, 164), (150, 156)], 11, "glass"), ([(38, 138), (38, 98)], 11, "sand"), ([(164, 132), (136, 114)], 11, "glass"), ([(56, 88), (72, 104)], 11, "sand"), ([(104, 98), (104, 62)], 14, "glass"), ([(136, 104), (160, 88)], 10, "wet"), ([(50, 66), (76, 48)], 10, "sand")],
     pools=[(188, 78, 7, 9, 0)], water=(FE + "sea_shallow", 1.1, FE + "sea_mid", 1.1),

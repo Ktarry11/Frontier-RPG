@@ -135,7 +135,7 @@ SHELF_PATTERNS = {FID: [
      "There's a pocket in it that hasn't been invented yet.", "gear_lh_sash_of_the_late_camp", "revered"),
 ]}
 CONSUMABLES = {FID: ("elixirs", {
-    "consumable_id": "lh_ladle_of_the_stew", "name": "A Ladle of the Stew", "consumable_type": "elixir",
+    "consumable_id": "lh_ladle_of_the_stew", "name": "Ladle of Old Stew", "consumable_type": "elixir",
     "description": ("There's a bit of every year in it, and one turnip. +30 Stamina for 30 minutes. Guardian elixir: one at a time."),
     "effect_value": 0, "effect_duration": 1800, "level_multiplier": 0.0, "required_level": 60,
     "cooldown_seconds": 5, "stack_limit": 20, "vendor_price": 11800, "sell_price": 90, "buff_category": "guardian",

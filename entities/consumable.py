@@ -54,14 +54,74 @@ def potion_amount(kind, level, effect_value):
     return int(round(POTION_SHARE[kind] * _at(table, level) * better))
 
 
-def potion_description(c):
-    """'Restores 1,577 mana.', keeping any flavour sentence the potion's own text carries ahead of it."""
+#: sentences the game writes itself, so an item's own text only keeps what else it says
+_SAID = None
+
+
+def _own_words(text):
+    """What's left of an item's text once the part about what it does is taken out: "Salted hard enough to keep for a season."."""
     import re
-    bar = "health" if c.consumable_type == "health_potion" else "mana"
-    amount = potion_amount(c.consumable_type, c.required_level or 1, c.effect_value)
-    flavour = [x for x in re.split(r"(?<=[.!?])\s+", (c.description or "").strip())
-               if x and not re.match(r"(?i)restores\b", x)]
-    return " ".join(flavour + [f"Restores {amount:,} {bar}."])
+    global _SAID
+    if _SAID is None:
+        _SAID = re.compile(r"(?i)^(restores|grants|hits every enemy|staggers|uses your turn|taking damage|shared with|a drink's buff|(battle|guardian) (buff|elixir)|ammo buff|gadget \(|flask\b.*(slot|guardian)|a flask (is|takes)|one weapon oil|it takes the place)"
+                           r"|[+]\d|for \d+ minutes")
+    return [x for x in re.split(r"(?<=[.!?])\s+", (text or "").strip()) if x and not _SAID.search(x)]
+
+
+def _and(parts):
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1] if parts else ""
+
+
+def _long(seconds):
+    m = int(round((seconds or 0) / 60))
+    return f"{m // 60} hour{'s' if m >= 120 else ''}" if m and m % 60 == 0 else f"{m} minutes"
+
+
+def _thrower_level(c):
+    """The player's level when there's a game on, for what a bomb does: it grows with whoever throws it."""
+    try:
+        from world.market.market import _LIVE
+        return max(c.required_level or 1, _LIVE["party"].player.level)
+    except (ImportError, KeyError, AttributeError, TypeError):
+        return c.required_level or 1
+
+
+#: what has to be off before another goes on
+_ONLY_ONE = {"battle": "Battle elixir. You can only have one at a time.", "guardian": "Guardian elixir. You can only have one at a time.",
+             "flask": "Takes the place of your battle and guardian elixirs.", "ammo": "You can only use one kind of ammo at a time.",
+             "oil": "You can only have one on your weapon at a time.", "gadget": "You can only have one gadget on at a time."}
+
+
+def what_it_does(c):
+    """The effect in plain words with its numbers, or None for the kinds whose own text already has them (bandages, tents, cures).
+    Kyle, 31 Dec 2026: "we should ensure descriptions have values", "I know vendor bought food is notoriously bad for that"."""
+    kind, data = c.consumable_type, c._data()
+    if kind in ("health_potion", "mana_potion"):
+        return f"Restores {c.restore_amount():,} {'health' if kind == 'health_potion' else 'mana'}."
+    stats = _and(bonus_text(c.stat_bonuses).split(", ")) if c.stat_bonuses else ""
+    if kind in ("meal", "drink"):
+        out = [f"Restores {c.restore_amount():,} {'health' if kind == 'meal' else 'mana'} over {int(c.effect_duration)} seconds. Stops if you take damage, and can't be used in combat."]
+        if stats:
+            out.append(f"Gives {stats} for {_long(data.get('buff_duration') or WELL_FED_SECONDS)}.")
+        if data.get("party"):
+            out.append("Feeds the whole party.")
+        if stats and kind == "drink":
+            out.append("Stacks with food.")
+        return " ".join(out)
+    if kind == "explosive":
+        out = f"Hits every enemy for {c.bomb_damage(_thrower_level(c)):,} {data.get('damage_school', 'fire')} damage"
+        fx = data.get("apply_effect_targets") or {}
+        if fx:
+            n = int(fx.get("duration", 1))
+            turns = f"{n} turn{'s' if n != 1 else ''}"
+            if fx.get("effect_type") == "dot":
+                out += f", then {int(fx.get('potency', 0)):,} more each turn for {turns}"
+            else:
+                out += f" and stuns them for {turns}"
+        return out + ". Deals more damage as you level up."
+    if stats and kind in ("elixir", "food", "ammo", "gadget"):
+        return f"{stats} for {_long(c.effect_duration)}. {_ONLY_ONE.get(c.buff_category, '')}".strip()
+    return None
 
 
 def well_fed_seconds(consumable_id):
@@ -143,15 +203,22 @@ class Consumable:
         self.sell_price = sell_price
         self.buff_category = buff_category  # "guardian", "battle", "food", or None
         self.stat_bonuses = stat_bonuses or {}
-        # A POTION SAYS HOW MUCH (Kyle, 1 Dec 2026: "we need mana and hp pots to say what they do"). "Restores a large
-        # amount of mana" told nobody anything at the auction house, the vendors or the bank, which show the item's
-        # description rather than the bag's worked-out card. The amount is the one combat uses (potion_amount, set by
-        # the potion's own level), so every place that shows the description now shows the number.
-        if consumable_type in ("health_potion", "mana_potion"):
-            self.description = potion_description(self)
 
         self.quantity = 1  # number in this stack
     
+    @property
+    def description(self):
+        """What it does, with its numbers, then anything else its own text says. Every screen that shows an item shows this one."""
+        does = None if getattr(self, "storied", None) or not hasattr(self, "stat_bonuses") else what_it_does(self)
+        if not does:
+            return self._text
+        own = self._data().get("description") or self._text
+        return " ".join([does] + _own_words(own))
+
+    @description.setter
+    def description(self, text):
+        self._text = text
+
     def _data(self):
         from entities.consumable_manager import get_consumable_manager
         return get_consumable_manager().consumables_db.get(self.consumable_id) or {}
@@ -522,7 +589,7 @@ class Consumable:
             "consumable_id": self.consumable_id,
             "name": self.name,
             "consumable_type": self.consumable_type,
-            "description": self.description,
+            "description": self._text,
             "effect_value": self.effect_value,
             "effect_duration": self.effect_duration,
             "level_multiplier": self.level_multiplier,
@@ -559,6 +626,7 @@ class Consumable:
             data.get("stat_bonuses"),
         )
         c.quantity = data.get("quantity", 1)
+        c.name = c._data().get("name") or c.name            # some of them have plainer names than an old save remembers
         return c
     
     def __repr__(self):

@@ -1353,51 +1353,17 @@ class InventoryScreen(BaseScreen):
         self.last_tooltip_rect = rect
 
     def _draw_consumable_tooltip(self, screen, cons, mouse_pos, subject):
-        """What it does, what it costs you, and why you can't use it right now.
-
-        SAID ONCE (Kyle, 16 Nov 2026: "all potions seem to repeat themselves"). The card works out the effect line
-        itself ("+5 Stamina for 30 minutes"), and most items' own descriptions say the same thing again, so a
-        sentence of the description that repeats the effect is left off and only what it adds is kept ("Guardian
-        buff, only one at a time"). The level is said once too, in red when you're under it."""
+        """What it does, what it costs you, and why you can't use it right now."""
         if getattr(cons, "storied", None):
             self._draw_storied_use(screen, cons, mouse_pos)
             return
-        import re
         BODY_W = 300
         lines = [cons.name]
         red = set()
         ctype = str(cons.consumable_type).replace("_", " ").title()
         lines.append(ctype)
-        effect = []
-        if cons.consumable_type in ("health_potion", "mana_potion"):
-            bar = "health" if cons.consumable_type == "health_potion" else "mana"
-            scaled = cons.restore_amount(subject.level)
-            effect.append(f"Restores {scaled} {bar} instantly.")
-        elif cons.consumable_type in ("meal", "drink"):
-            bar = "health" if cons.consumable_type == "meal" else "mana"
-            effect.append(f"Restores {cons.restore_amount()} {bar} over "
-                          f"{_duration(cons.effect_duration)} while you sit still.")
-        if cons.stat_bonuses:
-            from entities.consumable import bonus_text, WELL_FED_SECONDS
-            if cons.consumable_type in ("meal", "drink"):  # effect_duration is how long it takes to eat or drink
-                word = "Well fed" if cons.consumable_type == "meal" else "Refreshed"
-                effect.append(f"{word}: {bonus_text(cons.stat_bonuses)} for {_duration(WELL_FED_SECONDS)}")
-            else:
-                effect.append(bonus_text(cons.stat_bonuses)
-                              + (f" for {_duration(cons.effect_duration)}" if cons.effect_duration else ""))
-        lines.extend(effect)
-        if cons.description:
-            said = " ".join(effect).lower()
-            keep = []
-            for sentence in re.split(r"(?<=[.!?])\s+", cons.description.strip()):
-                low = sentence.lower()
-                numbers = re.findall(r"[+]?\d+", low)
-                repeats = (effect and (low.startswith(("grants", "restores", "+"))
-                                       or (numbers and all(n.lstrip("+") in said for n in numbers))))
-                if sentence and not repeats:
-                    keep.append(sentence)
-            if keep:
-                lines.extend(self.renderer.wrap_text(" ".join(keep), BODY_W, size="small"))
+        if cons.description:                    # what it does with its numbers first, then its own words (entities/consumable.py)
+            lines.extend(self.renderer.wrap_text(cons.description, BODY_W, size="small"))
         if (cons.required_level or 0) > 1:
             if cons.required_level > subject.level:
                 red.add(len(lines))

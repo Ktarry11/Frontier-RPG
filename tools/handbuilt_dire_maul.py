@@ -32,7 +32,7 @@ DIRE MAUL: THE CAPITAL GARDENS (220x160), one long avenue bent round a prison, e
     The Warden's Court .......... south-east                     1 Tendris Warpwood
     The Ravens' Colonnade ....... south                          2 Illyanna Ravenoak
     The Shaded Cloister ......... west                           3 Magister Kalendris
-    The Long Table .............. north (evening)                4 Chamberlain Ilveran
+    Long Table Feast .............. north (evening)                4 Chamberlain Ilveran
     The Prison of Immol'thar .... the middle                     5 Immol'thar
     The Prince's Court .......... north-east                     6 Prince Tortheldrin
     The Shen'dralar Library ..... east, no monsters
@@ -216,7 +216,7 @@ PLAN[WEST] = dict(
         "The Warden's Court": room(rect(160, 114, 196, 146, 5), "marble_r"),
         "The Ravens' Colonnade": room(rect(94, 138, 134, 156, 2), "marble_r"),
         "The Shaded Cloister": room(rect(8, 74, 38, 108, 3), "prison_dead"),
-        "The Long Table": room(rect(84, 6, 128, 26, 2), "herringbone", E, "plaster"),
+        "Long Table Feast": room(rect(84, 6, 128, 26, 2), "herringbone", E, "plaster"),
         "_the table carpet": room(rect(94, 10, 120, 22, 1), "carpet_w", E, "plaster"),
         "The Prison of Immol'thar": room(rect(82, 58, 132, 106, 12), "prison_live"),
         "_the prison floor": room(rect(96, 70, 118, 92, 6), "bloodstone"),

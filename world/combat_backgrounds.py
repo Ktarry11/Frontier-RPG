@@ -413,7 +413,7 @@ ZONE_BACKGROUND = {
     "The Whole Glasshouse": "dm_moon_garden",
     "The Moonlit Walk": "dm_moon_garden",
     "Dire Maul: The Capital Gardens": "dm_capital_gardens",
-    "The Long Table": "dm_evening_before",
+    "Long Table Feast": "dm_evening_before",
     "Dire Maul: The Gordok Commons": "dm_gordok_commons",
     "The Hall of Guests": "dm_evening_before",
     "Dire Maul: The Evening Before": "dm_evening_before",

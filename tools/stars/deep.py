@@ -46,7 +46,7 @@ COMETS = [
  ("Paladin", "Bloodmage", "The Red Sacrament", "g:healing_taken_pct:6; g:max_health_pct:3"),
  ("Rogue", "Chronomancer", "Gone Before It Happened", "g:haste:3; g:dodge:2"),
  ("Mage", "Warlock", "The Banned Shelf", "g:spell_damage:3; g:max_mana_pct:4"),
- ("Necromancer", "Witch Doctor", "The Long Table of the Dead", "g:pet_damage:6; g:dot_damage:5"),
+ ("Necromancer", "Witch Doctor", "Long Table Feast of the Dead", "g:pet_damage:6; g:dot_damage:5"),
  ("Tinker", "Pyromancer", "The Accident", "g:fire_damage_pct:6; g:aoe_damage:5"),
 ]
 

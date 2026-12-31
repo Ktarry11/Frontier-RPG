@@ -127,7 +127,7 @@ def main():
         pass
     c.current_health, c.current_mana = 10, 10
     for cid in ("meal_tough_jerky", "drink_waterskin"):
-        copy.deepcopy(cm.get_consumable(cid)).use(c, [])
+        copy.deepcopy(cm.get_consumable(cid)).use(c)
     both = len(c.consumable_regen_active())
     print(f"  active at once: {both}")
     if both != 2:
@@ -148,7 +148,7 @@ def main():
     print("\n== it does not burn the potion cooldown")
     c2 = Character("QA2", "Mage")
     c2.level = 5
-    copy.deepcopy(cm.get_consumable("meal_tough_jerky")).use(c2, [])
+    copy.deepcopy(cm.get_consumable("meal_tough_jerky")).use(c2)
     print(f"  consumable_cooldown after eating: {c2.consumable_cooldown}")
     if c2.consumable_cooldown:
         fails.append("eating set the shared potion cooldown - you could not then drink, or pot")
@@ -160,7 +160,7 @@ def main():
     c3.level = 30
     c3._recalculate_derived_stats()
     base = c3.effective_agility
-    copy.deepcopy(cm.get_consumable("meal_cooked_skewers")).use(c3, [])
+    copy.deepcopy(cm.get_consumable("meal_cooked_skewers")).use(c3)
     fed = c3.effective_agility
     c3.update_buff_timers(1801)
     gone = c3.effective_agility

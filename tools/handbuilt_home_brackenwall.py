@@ -31,7 +31,7 @@ LIFT, TINT = (1.06, 1.2), (1.0, 1.0, 0.95)
 NPC_POSITIONS = {
     "dwm_innkeeper": (44, 56), "dwm_shop": (98, 52), "dwm_smith": (102, 78), "dwm_chief": (70, 90), "dwm_manners": (78, 60), "dwm_cook": (56, 82), "dwm_herbs": (38, 74), "dwm_hides": (90, 92), "dwm_gate": (64, 26), "dwm_poet": (84, 44), "dwm_twins": (60, 58), "dwm_nurse": (46, 90), "dwm_fisher2": (28, 82), "dwm_tauren": (110, 62),
 }
-SUBZONES = [("The Gate", 50, 4, 40, 32, None), ("The Long Table", 52, 46, 36, 44, None)]
+SUBZONES = [("The Gate", 50, 4, 40, 32, None), ("Long Table Feast", 52, 46, 36, 44, None)]
 NO_TREES = [(70, 16, 15, 12), (70, 66, 46, 36)]
 CHEST_SPOTS = [(24, 98), (118, 94), (108, 100)]
 

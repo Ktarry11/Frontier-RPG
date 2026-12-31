@@ -87,7 +87,7 @@ THIRD = [
  ("The Museum of Shields", [("Glass", "law:opening_shield:40"), ("Light", "law:overheal_shield:80"), ("Paper", "law:if_shielded_dmg:26; law:if_shielded_heal:26"), ("Wood", "g:block:8; g:block_value_pct:30")]),
  ("The Snake Oil Cart", [("Drink It", "r:hp5:80"), ("Sell It", "r:mp5:45"), ("Spill It", "g:aoe_damage:30"), ("Rub It In", "law:if_ailing_dmg:26; law:if_ailing_heal:26")]),
  ("Weather for Sale", [("Fire and Ice", "g:fire_damage_pct:16; g:frost_damage_pct:16"), ("Thunder and Dark", "g:nature_damage_pct:16; g:shadow_damage_pct:16"), ("Sun and Stars", "g:holy_damage_pct:16; g:arcane_damage_pct:16"), ("A Bit of Each", "law:if_prism_dmg:28")]),
- ("The Long Table", [("The Head", "law:if_boss_dmg:22"), ("The Middle", "law:per_foes_dmg:7; law:per_foes_heal:7"), ("The Foot", "law:if_duel_dmg:26; law:if_duel_taken:8"), ("The Children's End", "law:if_small_dmg:40; law:overkill:120")]),
+ ("Long Table Feast", [("The Head", "law:if_boss_dmg:22"), ("The Middle", "law:per_foes_dmg:7; law:per_foes_heal:7"), ("The Foot", "law:if_duel_dmg:26; law:if_duel_taken:8"), ("The Children's End", "law:if_small_dmg:40; law:overkill:120")]),
  ("The Smuggler's Tunnel", [("One Way", "law:if_borrowed_dmg:40"), ("The Other Way", "law:if_borrowed_heal:40"), ("Both Ways", "law:per_borrowed_dmg:6; law:per_borrowed_heal:6"), ("No Way", "law:per_borrowed_taken:5")]),
  ("The Clock With No Hands", [("Early", "law:if_early_dmg:34; law:if_early_heal:34"), ("Late", "law:if_late_dmg:26; law:if_late_heal:26"), ("Whenever", "g:haste:16"), ("Again", "@hit 25 1 > turn all 1")]),
  ("The Giant's Porridge", [("Too Hot", "g:max_health_pct:18"), ("Too Cold", "g:damage_taken_pct:-11"), ("Just Right", "g:all_stats_pct:8"), ("All of It", "r:stamina:60; r:hp5:40")]),

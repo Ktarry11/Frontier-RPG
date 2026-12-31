@@ -114,13 +114,13 @@ ELIXIRS = [
        "It's gentle like the other thing.", buff_category="guardian", sell_price=450, stat_bonuses={"stamina": 24}),
 ]
 MEALS = [
-    _c("si_meal_taguella", "Bread From the Ashes", "meal", 55, "Flat bread baked under hot sand, broken up in broth. Restores health over "
+    _c("si_meal_taguella", "Ash-Baked Bread", "meal", 55, "Flat bread baked under hot sand, broken up in broth. Restores health over "
        "30 seconds while you rest, and leaves you well fed (+18 Stamina, +12 Strength) for 30 minutes.", effect_value=2000,
        effect_duration=30, cooldown_seconds=2, sell_price=120, buff_category="food", stat_bonuses={"stamina": 18, "strength": 12}),
     _c("si_meal_stuffed_dates", "Stuffed Dates", "meal", 57, "One's never enough, and nine's a mistake. Restores health over 30 seconds "
        "while you rest, and leaves you well fed (+20 Spell Power, +10 Intellect) for 30 minutes.", effect_value=2050,
        effect_duration=30, cooldown_seconds=2, sell_price=122, buff_category="food", stat_bonuses={"spell_power": 20, "intellect": 10}),
-    _c("si_meal_salt_crust_viper", "Viper in a Salt Crust", "meal", 59, "You crack it open with a hammer at the table. Restores health over "
+    _c("si_meal_salt_crust_viper", "Salt-Crusted Viper", "meal", 59, "You crack it open with a hammer at the table. Restores health over "
        "30 seconds while you rest, and leaves you well fed (+16 Agility, +12 Stamina) for 30 minutes.", effect_value=2100,
        effect_duration=30, cooldown_seconds=2, sell_price=125, buff_category="food", stat_bonuses={"agility": 16, "stamina": 12}),
 ]

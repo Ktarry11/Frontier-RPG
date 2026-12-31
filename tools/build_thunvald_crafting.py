@@ -323,27 +323,27 @@ ENCHANTS.update({k: (_e(f"Enchant Weapon: {t}", "weapon", sk, {}, "thc_" + k.spl
 _c = SR._c
 CONSUMABLES = [
     ("health_potions", _c("thc_potion_big_swig", "Giant's Swig", "health_potion", "It's one swallow, for a giant. You'll want both hands.", effect_value=2500, effect_duration=0, level_multiplier=2.6, sell_price=1100)),
-    ("mana_potions", _c("thc_potion_clear_night", "Bottle of a Clear Night", "mana_potion", "There's nothing in it but dark, and it's very refreshing.", effect_value=2500, effect_duration=0, level_multiplier=2.4, sell_price=1100)),
+    ("mana_potions", _c("thc_potion_clear_night", "Bottled Night Sky", "mana_potion", "There's nothing in it but dark, and it's very refreshing.", effect_value=2500, effect_duration=0, level_multiplier=2.4, sell_price=1100)),
     ("elixirs", _c("thc_elixir_long_arm", "Elixir of the Long Arm", "elixir", "+60 Attack Power and +25 Critical Strike Rating for 30 minutes. Battle elixir: one at a time.", buff_category="battle", sell_price=320, stat_bonuses={"attack_power": 60, "crit_rating": 25})),
     ("elixirs", _c("thc_elixir_starpetal", "Starpetal Elixir", "elixir", "+45 Spell Power and +20 Haste Rating for 30 minutes. Battle elixir: one at a time.", buff_category="battle", sell_price=320, stat_bonuses={"spell_power": 45, "haste_rating": 20})),
     ("elixirs", _c("thc_flask_standing_ground", "Flask of the Standing Ground", "elixir", "+100 Stamina and +350 Armor for 1 hour. Flask: one at a time.", buff_category="flask", sell_price=2600, effect_duration=HOUR, stat_bonuses={"stamina": 100, "armor": 350})),
 ]
 CONSUMABLES += [
-    ("elixirs", _c("thc_elixir_warm_window", "Elixir of the Warm Window", "elixir", "+75 Healing and +16 Spirit for 30 minutes. Battle elixir: one at a time.", buff_category="battle", sell_price=320, stat_bonuses={"healing_power": 75, "spirit": 16})),
+    ("elixirs", _c("thc_elixir_warm_window", "Hearthlight Elixir", "elixir", "+75 Healing and +16 Spirit for 30 minutes. Battle elixir: one at a time.", buff_category="battle", sell_price=320, stat_bonuses={"healing_power": 75, "spirit": 16})),
     ("elixirs", _c("thc_elixir_thick_ice", "Elixir of Thick Ice", "elixir", "+56 Stamina and +16 Defense Rating for 30 minutes. Guardian elixir: one at a time.", buff_category="guardian", sell_price=320, stat_bonuses={"stamina": 56, "defense_rating": 16})),
     ("elixirs", _c("thc_flask_giants_shoulders", "Flask of Giants' Shoulders", "elixir", "+34 Strength, +34 Agility and +60 Attack Power for 1 hour. Flask: one at a time.", buff_category="flask", sell_price=2600, effect_duration=HOUR, stat_bonuses={"strength": 34, "agility": 34, "attack_power": 60})),
     ("elixirs", _c("thc_flask_northern_lights", "Flask of Northern Lights", "elixir", "+136 Spell Power and +20 Intellect for 1 hour. Flask: one at a time.", buff_category="flask", sell_price=2600, effect_duration=HOUR, stat_bonuses={"spell_power": 136, "intellect": 20})),
-    ("elixirs", _c("thc_flask_kept_lamp", "Flask of the Kept Lamp", "elixir", "+136 Healing and +14 Mana every 5 seconds for 1 hour. Flask: one at a time.", buff_category="flask", sell_price=2600, effect_duration=HOUR, stat_bonuses={"healing_power": 136, "mp5": 14})),
+    ("elixirs", _c("thc_flask_kept_lamp", "Flask of Lamplight", "elixir", "+136 Healing and +14 Mana every 5 seconds for 1 hour. Flask: one at a time.", buff_category="flask", sell_price=2600, effect_duration=HOUR, stat_bonuses={"healing_power": 136, "mp5": 14})),
     ("weapon_oils", _c("thc_oil_starfall", "Starfall Oil", "elixir", "Rub it on your weapon: +50 Attack Power for 30 minutes. One weapon oil at a time.", buff_category="oil", sell_price=430, stat_bonuses={"attack_power": 50})),
     ("weapon_oils", _c("thc_oil_sunfire", "Sunfire Oil", "elixir", "Rub it on your weapon: +32 Spell Power for 30 minutes. One weapon oil at a time.", buff_category="oil", sell_price=430, stat_bonuses={"spell_power": 32})),
     ("weapon_oils", _c("thc_oil_lamplight", "Lamplight Oil", "elixir", "Rub it on your weapon: +40 Healing for 30 minutes. One weapon oil at a time.", buff_category="oil", sell_price=430, stat_bonuses={"healing_power": 40})),
 ]
 #: off the beasts up there. There's a lot of meat on them
 MEALS = {
-    "thc_meal_behemoth_rib": ("A Rib, Between Six", {"strength": 31, "stamina": 31}, "You'd need a cart for a whole one."), "thc_meal_ladder_stew": ("Ladder Stew", {"agility": 31, "stamina": 31}, "You can't reach the pot without one."),
-    "thc_meal_starpetal_roll": ("Starpetal Roll", {"spell_power": 47, "intellect": 17}, "It's as big as a cartwheel, and it glows. Start from the outside."), "thc_meal_grandmothers_porridge": ("Porridge With the Spoon Standing Up", {"healing_power": 57, "spirit": 17}, "If the spoon falls over, you've got to start again."),
-    "thc_meal_skewers": ("Skewers, Four Feet Long", {"attack_power": 50, "hit_rating": 7}, "They're toothpicks, if you ask a giant."), "thc_meal_night_watch_pie": ("Night-Watch Pie", {"stamina": 38, "defense_rating": 8}, "It's got to last until morning, and so do you."),
-    "thc_meal_long_table": ("The Long Table", {"strength": 25, "agility": 25, "intellect": 25, "spirit": 25, "stamina": 28}, "There's room for everybody. There's room for everybody's horse."),
+    "thc_meal_behemoth_rib": ("Giant's Beef Rib", {"strength": 31, "stamina": 31}, "You'd need a cart for a whole one."), "thc_meal_ladder_stew": ("Ladder Stew", {"agility": 31, "stamina": 31}, "You can't reach the pot without one."),
+    "thc_meal_starpetal_roll": ("Starpetal Roll", {"spell_power": 47, "intellect": 17}, "It's as big as a cartwheel, and it glows. Start from the outside."), "thc_meal_grandmothers_porridge": ("Thick Oat Porridge", {"healing_power": 57, "spirit": 17}, "If the spoon falls over, you've got to start again."),
+    "thc_meal_skewers": ("Four-Foot Skewers", {"attack_power": 50, "hit_rating": 7}, "They're toothpicks, if you ask a giant."), "thc_meal_night_watch_pie": ("Night Watch Pie", {"stamina": 38, "defense_rating": 8}, "It's got to last until morning, and so do you."),
+    "thc_meal_long_table": ("Long Table Feast", {"strength": 25, "agility": 25, "intellect": 25, "spirit": 25, "stamina": 28}, "There's room for everybody. There's room for everybody's horse."),
 }
 for _i, (_n, _s, _d) in MEALS.items():
     CONSUMABLES.append(("cooked_meals", _c(_i, _n, "meal", f"{_d} Restores health over 30 seconds while you rest, and leaves you well fed ({SR._food(_s)}) for 1 hour.", effect_value=3000, effect_duration=30, cooldown_seconds=2,

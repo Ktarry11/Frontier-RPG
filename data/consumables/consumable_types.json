@@ -296,7 +296,7 @@
       "consumable_id": "horn_potion_wraithbloom",
       "name": "Wraithbloom Healing Potion",
       "consumable_type": "health_potion",
-      "description": "A grey flower steeped until the water stops being grey. It brings you back faster than anything Lotus-Heart ever did.",
+      "description": "Brewed from wraithbloom petals. It's stronger than a Lotus-Heart potion.",
       "effect_value": 2000,
       "effect_duration": 0,
       "level_multiplier": 2.4,
@@ -311,7 +311,7 @@
       "consumable_id": "sea_potion_sunweed",
       "name": "Sunweed Healing Potion",
       "consumable_type": "health_potion",
-      "description": "Golden as the shallows it came from, and it brings you back almost as fast as the Horn's.",
+      "description": "Brewed from sunweed picked in the shallows.",
       "effect_value": 1800,
       "effect_duration": 0,
       "level_multiplier": 2.2,
@@ -326,7 +326,7 @@
       "consumable_id": "raid_potion_stormtide_healing",
       "name": "Stormtide Healing Potion",
       "consumable_type": "health_potion",
-      "description": "A pearl's worth of storm in a bottle. It hits like a wave and brings you back up.",
+      "description": "Made with storm-touched pearl. It tastes of salt and lightning.",
       "effect_value": 2300,
       "effect_duration": 0,
       "level_multiplier": 2.4,
@@ -339,9 +339,9 @@
     },
     {
       "consumable_id": "cvc_potion_minute_ago",
-      "name": "Potion of a Minute Ago",
+      "name": "Rewinding Potion",
       "consumable_type": "health_potion",
-      "description": "It puts you back how you were. You'll still remember being hit.",
+      "description": "It puts you back how you were a minute ago. You'll still remember being hit.",
       "effect_value": 1850,
       "effect_duration": 0,
       "level_multiplier": 2.2,
@@ -618,7 +618,7 @@
       "consumable_id": "mana_potion_lotus_heart",
       "name": "Lotus-Heart Mana Potion",
       "consumable_type": "mana_potion",
-      "description": "Dreamfoil steeped cold until the water turns the colour of deep sea.",
+      "description": "Dreamfoil steeped cold until the water turns dark blue.",
       "effect_value": 1600,
       "effect_duration": 0,
       "level_multiplier": 2.2,
@@ -695,7 +695,7 @@
       "consumable_id": "raid_potion_zero_glass_mana",
       "name": "Zero-Glass Mana Potion",
       "consumable_type": "mana_potion",
-      "description": "A sliver of zero-glass dissolved slow in the dark. It gives back more than it should.",
+      "description": "Made by dissolving a sliver of zero-glass.",
       "effect_value": 2300,
       "effect_duration": 0,
       "level_multiplier": 2.2,
@@ -708,7 +708,7 @@
     },
     {
       "consumable_id": "cvc_potion_rested",
-      "name": "Potion of Having Slept",
+      "name": "Potion of a Good Night's Sleep",
       "consumable_type": "mana_potion",
       "description": "Eight hours, in a small bottle. You'll want your breakfast.",
       "effect_value": 1850,
@@ -723,9 +723,9 @@
     },
     {
       "consumable_id": "thc_potion_clear_night",
-      "name": "Bottle of a Clear Night",
+      "name": "Bottled Night Sky",
       "consumable_type": "mana_potion",
-      "description": "There's nothing in it but dark, and it's very refreshing.",
+      "description": "It looks empty, and it's very refreshing.",
       "effect_value": 2500,
       "effect_duration": 0,
       "level_multiplier": 2.4,
@@ -922,7 +922,7 @@
       "consumable_id": "greater_arcane_elixir",
       "name": "Greater Arcane Elixir",
       "consumable_type": "elixir",
-      "description": "Grants +14 Intellect for 30 minutes. Battle buff. The purest Intellect option - a dedicated caster elixir beats any split-stat food in raw Intellect, same way a Strength elixir beats a Strength+Stamina food.",
+      "description": "Grants +14 Intellect for 30 minutes. Battle buff.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -1910,7 +1910,7 @@
       "consumable_id": "elixir_of_the_current",
       "name": "Elixir of the Current",
       "consumable_type": "elixir",
-      "description": "Slick as the fish it came from. You move like water. +40 Haste Rating (4%) for 30 min. Battle buff.",
+      "description": "It's oily, and it tastes of the fish it came from. +40 Haste Rating (4%) for 30 min. Battle buff.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -1946,7 +1946,7 @@
       "consumable_id": "elixir_of_stonescale",
       "name": "Elixir of Stonescale",
       "consumable_type": "elixir",
-      "description": "Your skin takes on a grey sheen and turns a blade. +100 Armor for 30 min. Guardian buff.",
+      "description": "It turns your skin grey and hard for a while. +100 Armor for 30 min. Guardian buff.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -3796,7 +3796,7 @@
       "consumable_id": "aet_lenslight_draught",
       "name": "Lenslight Draught",
       "consumable_type": "elixir",
-      "description": "Water off a wellstone with a mote of anchorlight dissolved in it, the way the Academy's students brew it for long nights. +20 Intellect for 30 minutes. Battle elixir: one at a time.",
+      "description": "The Academy's students drink it when they have to study all night. +20 Intellect for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -4006,7 +4006,7 @@
       "consumable_type": "elixir",
       "description": "Quick as a snake-killer: +24 Agility and +12 Crit Rating for 1 hour. Battle elixir.",
       "effect_value": 0,
-      "effect_duration": 1800,
+      "effect_duration": 3600,
       "level_multiplier": 0.0,
       "required_level": 48,
       "cooldown_seconds": 5,
@@ -4026,7 +4026,7 @@
       "consumable_type": "elixir",
       "description": "You feel a head taller: +24 Strength and +10 Stamina for 1 hour. Battle elixir.",
       "effect_value": 0,
-      "effect_duration": 1800,
+      "effect_duration": 3600,
       "level_multiplier": 0.0,
       "required_level": 48,
       "cooldown_seconds": 5,
@@ -4046,7 +4046,7 @@
       "consumable_type": "elixir",
       "description": "The world goes sharp at the edges: +46 Spell Power and +8 Intellect for 1 hour. Battle elixir.",
       "effect_value": 0,
-      "effect_duration": 1800,
+      "effect_duration": 3600,
       "level_multiplier": 0.0,
       "required_level": 52,
       "cooldown_seconds": 5,
@@ -4066,7 +4066,7 @@
       "consumable_type": "elixir",
       "description": "Clear and calm: +22 Intellect and +22 Spirit for 1 hour. Guardian elixir.",
       "effect_value": 0,
-      "effect_duration": 1800,
+      "effect_duration": 3600,
       "level_multiplier": 0.0,
       "required_level": 52,
       "cooldown_seconds": 5,
@@ -4086,7 +4086,7 @@
       "consumable_type": "elixir",
       "description": "Your skin goes grey and hard: +32 Stamina and +12 Defense Rating for 1 hour. Guardian elixir.",
       "effect_value": 0,
-      "effect_duration": 1800,
+      "effect_duration": 3600,
       "level_multiplier": 0.0,
       "required_level": 55,
       "cooldown_seconds": 5,
@@ -4106,7 +4106,7 @@
       "consumable_type": "elixir",
       "description": "+50 Strength and +20 Stamina for 2 hours, and it lasts through death. Flask (guardian).",
       "effect_value": 0,
-      "effect_duration": 1800,
+      "effect_duration": 7200,
       "level_multiplier": 0.0,
       "required_level": 60,
       "cooldown_seconds": 5,
@@ -4126,7 +4126,7 @@
       "consumable_type": "elixir",
       "description": "+80 Spell Power and +10 Intellect for 2 hours, and it lasts through death. Flask (guardian).",
       "effect_value": 0,
-      "effect_duration": 1800,
+      "effect_duration": 7200,
       "level_multiplier": 0.0,
       "required_level": 60,
       "cooldown_seconds": 5,
@@ -4146,7 +4146,7 @@
       "consumable_type": "elixir",
       "description": "+170 Healing Power and +15 Spirit for 2 hours, and it lasts through death. Flask (guardian).",
       "effect_value": 0,
-      "effect_duration": 1800,
+      "effect_duration": 7200,
       "level_multiplier": 0.0,
       "required_level": 60,
       "cooldown_seconds": 5,
@@ -4166,7 +4166,7 @@
       "consumable_type": "elixir",
       "description": "+30 to every resistance for 1 hour. Guardian elixir.",
       "effect_value": 0,
-      "effect_duration": 1800,
+      "effect_duration": 3600,
       "level_multiplier": 0.0,
       "required_level": 56,
       "cooldown_seconds": 5,
@@ -4473,7 +4473,7 @@
       "consumable_id": "raid_flask_storm_forge",
       "name": "Flask of the Storm-Forge",
       "consumable_type": "elixir",
-      "description": "Thick as poured metal, and it tingles going down. +90 Stamina and +30 Defense Rating for an hour. Flask: it holds both your battle and guardian elixir slots.",
+      "description": "It's thick and heavy, and it tingles going down. +90 Stamina and +30 Defense Rating for an hour. Flask: it holds both your battle and guardian elixir slots.",
       "effect_value": 0,
       "effect_duration": 3600,
       "level_multiplier": 0.0,
@@ -4512,7 +4512,7 @@
       "consumable_id": "raid_flask_zero_light",
       "name": "Flask of Zero Light",
       "consumable_type": "elixir",
-      "description": "Violet, and darker at the bottom than a flask that size should be. +120 Spell Power and +18 Intellect for an hour. Flask: it holds both your battle and guardian elixir slots.",
+      "description": "It's violet at the top and black at the bottom. +120 Spell Power and +18 Intellect for an hour. Flask: it holds both your battle and guardian elixir slots.",
       "effect_value": 0,
       "effect_duration": 3600,
       "level_multiplier": 0.0,
@@ -4531,7 +4531,7 @@
       "consumable_id": "raid_flask_undertow",
       "name": "Flask of the Undertow",
       "consumable_type": "elixir",
-      "description": "Grey-green and never still. It pulls at the glass like a tide going out. +120 Healing Power and +12 Mana per turn for an hour. Flask: it holds both your battle and guardian elixir slots.",
+      "description": "It's grey-green, and it keeps swirling after you've stopped shaking it. +120 Healing Power and +12 Mana per turn for an hour. Flask: it holds both your battle and guardian elixir slots.",
       "effect_value": 0,
       "effect_duration": 3600,
       "level_multiplier": 0.0,
@@ -4569,7 +4569,7 @@
       "consumable_id": "raid_elixir_drowned_eye",
       "name": "Elixir of the Drowned Eye",
       "consumable_type": "elixir",
-      "description": "Salt-sharp. Everything goes very clear and a little far away. +26 Agility and +10 Hit Rating for 30 minutes. Battle elixir: one at a time.",
+      "description": "It's sharp and salty, and it clears your head. +26 Agility and +10 Hit Rating for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -4588,7 +4588,7 @@
       "consumable_id": "raid_elixir_lattice_sight",
       "name": "Elixir of Lattice Sight",
       "consumable_type": "elixir",
-      "description": "Every line in the room goes straight and bright, and you can see where they meet. +55 Spell Power and +8 Spell Hit Rating for 30 minutes. Battle elixir: one at a time.",
+      "description": "It makes everything look very sharp for a while. +55 Spell Power and +8 Spell Hit Rating for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -4607,7 +4607,7 @@
       "consumable_id": "raid_elixir_mirror_tonic",
       "name": "Mirror Tonic",
       "consumable_type": "elixir",
-      "description": "Clear as glass, and your reflection in it drinks first. +65 Healing Power and +14 Spirit for 30 minutes. Battle elixir: one at a time.",
+      "description": "It's as clear as glass, and you can see your face in it. +65 Healing Power and +14 Spirit for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -4626,7 +4626,7 @@
       "consumable_id": "raid_elixir_gate_thane",
       "name": "Elixir of the Gate-Thane",
       "consumable_type": "elixir",
-      "description": "Granite dust in honey. Your skin feels like it would turn a chisel. +50 Stamina and +450 Armor for 30 minutes. Guardian elixir: one at a time.",
+      "description": "Granite dust stirred into honey. It makes your skin feel like stone. +50 Stamina and +450 Armor for 30 minutes. Guardian elixir: one at a time.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -4645,7 +4645,7 @@
       "consumable_id": "raid_elixir_glass_skin",
       "name": "Glass-Skin Elixir",
       "consumable_type": "elixir",
-      "description": "Gold and very cold. For a while the light seems to go round you instead of in. +26 Intellect and +26 Stamina for 30 minutes. Guardian elixir: one at a time.",
+      "description": "It's gold, and very cold. +26 Intellect and +26 Stamina for 30 minutes. Guardian elixir: one at a time.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -4664,7 +4664,7 @@
       "consumable_id": "raid_elixir_pearl_calm",
       "name": "Elixir of Pearl Calm",
       "consumable_type": "elixir",
-      "description": "Deep blue and very still. Your breathing slows to match it. +10 Mana per turn and +18 Spirit for 30 minutes. Guardian elixir: one at a time.",
+      "description": "It's deep blue, and it slows your breathing. +10 Mana per turn and +18 Spirit for 30 minutes. Guardian elixir: one at a time.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -4699,7 +4699,7 @@
     },
     {
       "consumable_id": "dm_elixir_long_evening",
-      "name": "Elixir of the Long Evening",
+      "name": "Dusk Elixir",
       "consumable_type": "elixir",
       "description": "+24 Haste Rating for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
@@ -4771,7 +4771,7 @@
     },
     {
       "consumable_id": "unj_somebody_elses_tea",
-      "name": "Tea, Nearly",
+      "name": "Weak Giant's Tea",
       "consumable_type": "elixir",
       "description": "They've watched Hamadou make it many times. There's a leaf in it, and it's hot. +26 Intellect for 30 minutes. Guardian elixir: one at a time.",
       "effect_value": 0,
@@ -4882,7 +4882,7 @@
     },
     {
       "consumable_id": "lh_ladle_of_the_stew",
-      "name": "A Ladle of the Stew",
+      "name": "Ladle of Old Stew",
       "consumable_type": "elixir",
       "description": "There's a bit of every year in it, and one turnip. +30 Stamina for 30 minutes. Guardian elixir: one at a time.",
       "effect_value": 0,
@@ -4900,7 +4900,7 @@
     },
     {
       "consumable_id": "cvc_elixir_haste",
-      "name": "Elixir of the Early Start",
+      "name": "Early Riser's Elixir",
       "consumable_type": "elixir",
       "description": "+60 Haste Rating for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
@@ -4937,7 +4937,7 @@
     },
     {
       "consumable_id": "cvc_flask_upward_sand",
-      "name": "Flask of Upward Sand",
+      "name": "Flask of Rising Sand",
       "consumable_type": "elixir",
       "description": "+80 Haste Rating and +20 Stamina for 1 hour. Flask (guardian).",
       "effect_value": 0,
@@ -5031,7 +5031,7 @@
     },
     {
       "consumable_id": "fld_the_blue",
-      "name": "Wedge of the Blue",
+      "name": "Wedge of Blue Cheese",
       "consumable_type": "elixir",
       "description": "Nobody in Coldbyre knows why it's called that. +20 Agility and +10 Stamina for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
@@ -5107,7 +5107,7 @@
     },
     {
       "consumable_id": "thc_elixir_warm_window",
-      "name": "Elixir of the Warm Window",
+      "name": "Hearthlight Elixir",
       "consumable_type": "elixir",
       "description": "+75 Healing and +16 Spirit for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
@@ -5184,7 +5184,7 @@
     },
     {
       "consumable_id": "thc_flask_kept_lamp",
-      "name": "Flask of the Kept Lamp",
+      "name": "Flask of Lamplight",
       "consumable_type": "elixir",
       "description": "+136 Healing and +14 Mana every 5 seconds for 1 hour. Flask: one at a time.",
       "effect_value": 0,
@@ -5203,7 +5203,7 @@
     },
     {
       "consumable_id": "thc_elixir_oxs_shadow",
-      "name": "Elixir of the Ox's Shadow",
+      "name": "Elixir of the Ox",
       "consumable_type": "elixir",
       "description": "+34 Strength and +50 Attack Power for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
@@ -5358,7 +5358,7 @@
     },
     {
       "consumable_id": "bar_heel_of_the_loaf",
-      "name": "Heel of the Loaf",
+      "name": "Buttered Bread Crust",
       "consumable_type": "elixir",
       "description": "It's the best bit, and she's saved it. +40 Healing and +20 Stamina for 30 minutes. Guardian elixir: one at a time.",
       "effect_value": 0,
@@ -5377,7 +5377,7 @@
     },
     {
       "consumable_id": "eld_plate_for_somebody",
-      "name": "Plate for Whoever Comes",
+      "name": "Spare Plate of Supper",
       "consumable_type": "elixir",
       "description": "It's still warm. She'd thought that you might. +30 Agility and +20 Stamina for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
@@ -5396,7 +5396,7 @@
     },
     {
       "consumable_id": "sml_drip_off_the_table",
-      "name": "Drip Off the High Table",
+      "name": "High Table Mead",
       "consumable_type": "elixir",
       "description": "It's the good mead, and it's come down forty feet, and somebody held out a hat. +28 Intellect and +28 Spell Power for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
@@ -5434,7 +5434,7 @@
     },
     {
       "consumable_id": "stk_slice_of_the_cake",
-      "name": "Slice of the Cake",
+      "name": "Slice of Birthday Cake",
       "consumable_type": "elixir",
       "description": "You'll have it when you've stopped smoking. +45 Haste Rating and +14 Stamina for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
@@ -5472,7 +5472,7 @@
     },
     {
       "consumable_id": "rop_flask_off_the_dog",
-      "name": "Hot Drop From the Halfway Stone",
+      "name": "Halfway Stone Whisky",
       "consumable_type": "elixir",
       "description": "Sturla says that he didn't make it. +40 Spell Power and +20 Haste Rating for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
@@ -5491,7 +5491,7 @@
     },
     {
       "consumable_id": "lmp_end_of_shift_cup",
-      "name": "The Cup at the End of the Shift",
+      "name": "End-of-Shift Toddy",
       "consumable_type": "elixir",
       "description": "It's hot, and somebody's put a drop in it. +50 Healing and +30 Spell Power for 30 minutes. Battle elixir: one at a time.",
       "effect_value": 0,
@@ -5510,7 +5510,7 @@
     },
     {
       "consumable_id": "qui_nothing_much",
-      "name": "Cup of Nothing Much",
+      "name": "Cup of Hot Water",
       "consumable_type": "elixir",
       "description": "It's hot water. They ran out of tea in the winter, and they found that they'd got to like it. +18 Mana every 5 seconds and +20 Spirit for 30 minutes. Guardian elixir: one at a time.",
       "effect_value": 0,
@@ -5605,7 +5605,7 @@
     },
     {
       "consumable_id": "ret_elixir_slammed_door",
-      "name": "Elixir of the Slammed Door",
+      "name": "Slammed Door Elixir",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -5761,7 +5761,7 @@
       "consumable_id": "hunters_brace_platter",
       "name": "Hunter's Brace Platter",
       "consumable_type": "meal",
-      "description": "Heavy enough to walk off. Grants +15 Strength and +11 Stamina for 30 minutes.",
+      "description": "You'll need a walk after this one. Grants +15 Strength and +11 Stamina for 30 minutes.",
       "effect_value": 740,
       "effect_duration": 31,
       "level_multiplier": 0.0,
@@ -5780,7 +5780,7 @@
       "consumable_id": "high_table_feast",
       "name": "High Table Feast",
       "consumable_type": "meal",
-      "description": "The kind of meal somebody else paid for. Grants +21 Strength and +16 Stamina for 30 minutes.",
+      "description": "It's much better when somebody else is paying. Grants +21 Strength and +16 Stamina for 30 minutes.",
       "effect_value": 1060,
       "effect_duration": 38,
       "level_multiplier": 0.0,
@@ -5909,7 +5909,7 @@
       "consumable_id": "broadhead_arrows",
       "name": "Duskwood Broadhead Arrows",
       "consumable_type": "ammo",
-      "description": "Wide duskwood broadheads that open a wound and keep it open. For a bow. Grants +18 Attack Power for 30 minutes. Ammo buff (one quiver at a time).",
+      "description": "Wide arrowheads on duskwood shafts. For a bow. Grants +18 Attack Power for 30 minutes. Ammo buff (one quiver at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -5951,7 +5951,7 @@
       "consumable_id": "barbed_arrows",
       "name": "Felbark Barbed Arrows",
       "consumable_type": "ammo",
-      "description": "Felbark shafts with a backward barb. They do not come out clean. For a bow. Grants +22 Attack Power for 30 minutes. Ammo buff (one quiver at a time).",
+      "description": "Barbed arrowheads on felbark shafts. For a bow. Grants +22 Attack Power for 30 minutes. Ammo buff (one quiver at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -5993,7 +5993,7 @@
       "consumable_id": "starleaf_arrows",
       "name": "Starleaf Arrows",
       "consumable_type": "ammo",
-      "description": "Starleaf fletching that keeps a dead-straight line in any wind. For a bow. Grants +26 Attack Power for 30 minutes. Ammo buff (one quiver at a time).",
+      "description": "Starleaf fletching keeps them straight in any wind. For a bow. Grants +26 Attack Power for 30 minutes. Ammo buff (one quiver at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -6014,7 +6014,7 @@
       "consumable_id": "starleaf_bolts",
       "name": "Starleaf Bolts",
       "consumable_type": "ammo",
-      "description": "Arcanite-headed bolts on starleaf shafts. They hum in the groove. For a crossbow. Grants +26 Attack Power for 30 minutes. Ammo buff (one quiver at a time).",
+      "description": "Arcanite-tipped bolts on starleaf shafts. For a crossbow. Grants +26 Attack Power for 30 minutes. Ammo buff (one quiver at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -6052,7 +6052,7 @@
       "consumable_id": "bomb_iron",
       "name": "Iron Grenade",
       "consumable_type": "explosive",
-      "description": "Cast iron, scored to fragment. Noticeably heavier than it looks. Hits every enemy for 110 fire damage (more as you level) and staggers them for 1 turn. Uses your turn.",
+      "description": "A heavy iron ball that breaks into pieces when it goes off. Hits every enemy for 110 fire damage (more as you level) and staggers them for 1 turn. Uses your turn.",
       "effect_value": 110,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6074,7 +6074,7 @@
       "consumable_id": "bomb_emberglass",
       "name": "Emberglass Charge",
       "consumable_type": "explosive",
-      "description": "Emberglass shards packed around an ember heart. Burns what it breaks. Hits every enemy for 240 fire damage (more as you level). Uses your turn.",
+      "description": "Emberglass shards packed around a hot ember. Hits every enemy for 240 fire damage (more as you level). Uses your turn.",
       "effect_value": 240,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6089,7 +6089,7 @@
       "consumable_id": "bomb_shrapnel",
       "name": "Shrapnel Charge",
       "consumable_type": "explosive",
-      "description": "Packed with bent nails. Indiscriminate. Hits every enemy for 70 physical damage (more as you level). Uses your turn.",
+      "description": "It's packed with bent nails, so stand well back. Hits every enemy for 70 physical damage (more as you level). Uses your turn.",
       "effect_value": 70,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6104,7 +6104,7 @@
       "consumable_id": "bomb_concussion",
       "name": "Concussion Charge",
       "consumable_type": "explosive",
-      "description": "More noise and shove than fire. Useful for breaking a line. Hits every enemy for 150 physical damage (more as you level) and staggers them for 2 turns. Uses your turn.",
+      "description": "It's mostly noise, and it knocks people off their feet. Hits every enemy for 150 physical damage (more as you level) and staggers them for 2 turns. Uses your turn.",
       "effect_value": 150,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6126,7 +6126,7 @@
       "consumable_id": "bomb_static",
       "name": "Static Charge",
       "consumable_type": "explosive",
-      "description": "A static mote in a copper cage. Discharges on impact. Hits every enemy for 120 nature damage (more as you level). Uses your turn.",
+      "description": "A static mote in a copper cage. Hits every enemy for 120 nature damage (more as you level). Uses your turn.",
       "effect_value": 120,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6141,7 +6141,7 @@
       "consumable_id": "bomb_brine",
       "name": "Brine Flask",
       "consumable_type": "explosive",
-      "description": "Seawater under pressure. Bursts cold and heavy. Hits every enemy for 170 frost damage (more as you level). Uses your turn.",
+      "description": "Ice-cold seawater under pressure. Hits every enemy for 170 frost damage (more as you level). Uses your turn.",
       "effect_value": 170,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6156,7 +6156,7 @@
       "consumable_id": "bomb_voidsplit",
       "name": "Voidsplit Charge",
       "consumable_type": "explosive",
-      "description": "Voidglass and umbral essence. Engineers do not test these indoors. Hits every enemy for 300 shadow damage (more as you level). Uses your turn.",
+      "description": "Packed with voidglass. Engineers don't test these indoors. Hits every enemy for 300 shadow damage (more as you level). Uses your turn.",
       "effect_value": 300,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6171,7 +6171,7 @@
       "consumable_id": "bomb_dynamite",
       "name": "Stick of Dynamite",
       "consumable_type": "explosive",
-      "description": "A waxed stick and a short fuse. Shorter than you would like. Hits every enemy for 55 fire damage (more as you level). Uses your turn.",
+      "description": "A waxed stick with a very short fuse. Hits every enemy for 55 fire damage (more as you level). Uses your turn.",
       "effect_value": 55,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6186,7 +6186,7 @@
       "consumable_id": "bomb_sapper",
       "name": "Sapper Charge",
       "consumable_type": "explosive",
-      "description": "Strapped on, not thrown. Engineers argue about this one. Hits every enemy for 260 fire damage (more as you level). Uses your turn.",
+      "description": "A big wooden box of powder with a short fuse. Hits every enemy for 260 fire damage (more as you level). Uses your turn.",
       "effect_value": 260,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6201,7 +6201,7 @@
       "consumable_id": "bomb_ember_cluster",
       "name": "Ember Cluster",
       "consumable_type": "explosive",
-      "description": "Three charges on one fuse. Scatters burning glass. Hits every enemy for 280 fire damage (more as you level). Uses your turn.",
+      "description": "Three small bombs on one fuse. Hits every enemy for 280 fire damage (more as you level). Uses your turn.",
       "effect_value": 280,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6216,7 +6216,7 @@
       "consumable_id": "bomb_mithril",
       "name": "Mithril Frag Bomb",
       "consumable_type": "explosive",
-      "description": "Mithril casing scored to burst into a hundred bright pieces. Hits every enemy for 360 fire damage (more as you level) and staggers them for 1 turn. Uses your turn.",
+      "description": "A mithril ball that breaks into a hundred sharp pieces. Hits every enemy for 360 fire damage (more as you level) and staggers them for 1 turn. Uses your turn.",
       "effect_value": 360,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6241,7 +6241,7 @@
       "consumable_id": "bomb_truesilver",
       "name": "Truesilver Shock Charge",
       "consumable_type": "explosive",
-      "description": "A truesilver coil wound tight around a charge. It arcs before it lands. Hits every enemy for 410 nature damage (more as you level). Uses your turn.",
+      "description": "A truesilver coil wound around a charge. It sparks in the air. Hits every enemy for 410 nature damage (more as you level). Uses your turn.",
       "effect_value": 410,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6259,7 +6259,7 @@
       "consumable_id": "bomb_dark_iron",
       "name": "Dark Iron Bomb",
       "consumable_type": "explosive",
-      "description": "Dark Iron poured hot around a slow fuse. Heavy enough to knock a giant flat. Hits every enemy for 450 fire damage (more as you level) and staggers them for 1 turn. Uses your turn.",
+      "description": "It's heavy enough to knock an ogre over. Hits every enemy for 450 fire damage (more as you level) and staggers them for 1 turn. Uses your turn.",
       "effect_value": 450,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6284,7 +6284,7 @@
       "consumable_id": "bomb_arcanite",
       "name": "Arcanite Blast Charge",
       "consumable_type": "explosive",
-      "description": "Arcanite does not burn. It comes apart, and takes the room with it. Hits every enemy for 500 arcane damage (more as you level). Uses your turn.",
+      "description": "Arcanite doesn't burn. It explodes. Hits every enemy for 500 arcane damage (more as you level). Uses your turn.",
       "effect_value": 500,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6701,7 +6701,7 @@
       "consumable_id": "horn_bomb_umbrite",
       "name": "Umbrite Bomb",
       "consumable_type": "explosive",
-      "description": "Umbrite cracks when it's hot, and so does whatever it's thrown at. Hits every enemy for 800 shadow damage. Uses your turn.",
+      "description": "Umbrite cracks when it gets hot. Hits every enemy for 800 shadow damage. Uses your turn.",
       "effect_value": 800,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6716,7 +6716,7 @@
       "consumable_id": "bomb_thorium_grenade",
       "name": "Thorium Grenade",
       "consumable_type": "explosive",
-      "description": "Heavy, cold and very final. Hits every enemy for 520 physical damage (more as you level) and staggers them for 1 turn. Uses your turn.",
+      "description": "It's heavy, so don't drop it. Hits every enemy for 520 physical damage (more as you level) and staggers them for 1 turn. Uses your turn.",
       "effect_value": 520,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6844,7 +6844,7 @@
       "consumable_id": "kit_field_repair",
       "name": "Field Repair Kit",
       "consumable_type": "gadget",
-      "description": "Wire, solder and a small hammer. Enough to get a day more out of failing gear. Patches your gear: +40 Armor for 30 minutes. Gadget (one at a time).",
+      "description": "Wire, solder and a small hammer. Patches your gear: +40 Armor for 30 minutes. Gadget (one at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -6881,7 +6881,7 @@
       "consumable_id": "device_recall",
       "name": "Recall Beacon",
       "consumable_type": "gadget",
-      "description": "A brass device that hums when pointed toward somewhere you have been. Makes your hearthstone ready to use again.",
+      "description": "Finishes the cooldown on your hearthstone, so you can use it again right away.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6896,7 +6896,7 @@
       "consumable_id": "kit_reinforce",
       "name": "Reinforcement Kit",
       "consumable_type": "gadget",
-      "description": "Brackets and rivets. Stiffens a failing joint for a while. Braces your gear: +80 Armor for 30 minutes. Gadget (one at a time).",
+      "description": "A box of brackets and rivets. Braces your gear: +80 Armor for 30 minutes. Gadget (one at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -6914,7 +6914,7 @@
       "consumable_id": "device_lantern",
       "name": "Clockwork Lantern",
       "consumable_type": "gadget",
-      "description": "Winds for an hour of steady light. No flame, no smoke. Steady light to aim by: +10 Hit Rating and +10 Spell Hit Rating (1%) for 60 minutes. Gadget (one at a time).",
+      "description": "Wind it up and it gives light for an hour. Steady light to aim by: +10 Hit Rating and +10 Spell Hit Rating (1%) for 60 minutes. Gadget (one at a time).",
       "effect_value": 0,
       "effect_duration": 3600,
       "level_multiplier": 0.0,
@@ -6933,7 +6933,7 @@
       "consumable_id": "device_compass",
       "name": "Resonant Compass",
       "consumable_type": "gadget",
-      "description": "Points toward the nearest crystal seam rather than north. Finds the seam in anything: +10 Spell Penetration and +10 Armor Penetration Rating for 30 minutes. Gadget (one at a time).",
+      "description": "It points to the nearest crystal instead of north. Finds the seam in anything: +10 Spell Penetration and +10 Armor Penetration Rating for 30 minutes. Gadget (one at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -6952,7 +6952,7 @@
       "consumable_id": "device_decoy",
       "name": "Clockwork Decoy",
       "consumable_type": "gadget",
-      "description": "Clatters and lurches convincingly for about thirty seconds. Draws the blows: you take 50% less damage for 3 turns.",
+      "description": "Enemies hit the decoy as well as you, so you take 50% less damage for 3 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -6975,7 +6975,7 @@
       "consumable_id": "device_grapple",
       "name": "Grapple Launcher",
       "consumable_type": "gadget",
-      "description": "Brass and cable. Rated for one person, optimistically. Swing clear of anything holding you: you can't be stunned or held for 3 turns.",
+      "description": "You can't be stunned or rooted for 3 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -7036,7 +7036,7 @@
       "consumable_id": "device_target_dummy",
       "name": "Clockwork Target Dummy",
       "consumable_type": "gadget",
-      "description": "Clatters, waves, and is convincingly annoying for half a minute. Enemies split their attention: you take 50% less damage for 2 turns.",
+      "description": "Enemies hit the dummy as well as you, so you take 50% less damage for 2 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -7059,7 +7059,7 @@
       "consumable_id": "device_jumper_cables",
       "name": "Jumper Cables",
       "consumable_type": "revive",
-      "description": "Two leads and a crank. Results vary, loudly. Use it on a fallen ally: they get back up with 30% of their health.",
+      "description": "Brings a dead party member back to life with 30% of their health.",
       "effect_value": 30,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -7073,7 +7073,7 @@
       "consumable_id": "device_repair_bot",
       "name": "Repair Bot",
       "consumable_type": "gadget",
-      "description": "Trundles out, fixes what it can reach, falls over. Patches you up for 25% of your health.",
+      "description": "Heals you for 25% of your maximum health.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -7380,7 +7380,7 @@
       "consumable_id": "spc_gadget_cloaking_field",
       "name": "Gnomish Cloaking Field",
       "consumable_type": "gadget",
-      "description": "You flicker in and out: +60 Dodge Rating for 2 turns.",
+      "description": "+60 Dodge Rating for 2 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -7405,7 +7405,7 @@
       "consumable_id": "spc_gadget_shield_projector",
       "name": "Gnomish Shield Projector",
       "consumable_type": "gadget",
-      "description": "A shimmering wall springs up in front of you: you take 35% less damage for 2 turns.",
+      "description": "You take 35% less damage for 2 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -7430,7 +7430,7 @@
       "consumable_id": "spc_gadget_overclock",
       "name": "Gnomish Overclocker",
       "consumable_type": "gadget",
-      "description": "Everything runs a bit too fast, including you: +80 Haste for 3 turns.",
+      "description": "+80 Haste Rating for 3 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -7494,7 +7494,7 @@
       "consumable_id": "device_overdrive_ticker",
       "name": "Gnomish Overdrive Ticker",
       "consumable_type": "gadget",
-      "description": "The needle's pinned. That's the point. Strap it on: +48 Haste Rating for 30 minutes. Gadget (one at a time).",
+      "description": "The needle never leaves the red. Strap it on: +48 Haste Rating for 30 minutes. Gadget (one at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -7552,7 +7552,7 @@
       "consumable_id": "device_jumper_cables_xl",
       "name": "Goblin Jumper Cables XL",
       "consumable_type": "revive",
-      "description": "Bigger leads, a bigger crank and a bigger bang. Use it on a fallen ally: they get back up with 50% of their health.",
+      "description": "Brings a dead party member back to life with 50% of their health.",
       "effect_value": 50,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -7567,7 +7567,7 @@
       "consumable_id": "thc_device_storm_cables",
       "name": "Storm-Fed Jumper Cables",
       "consumable_type": "revive",
-      "description": "Clip one end to a cloud. Use it on a fallen ally: they get back up with 70% of their health.",
+      "description": "Brings a dead party member back to life with 70% of their health.",
       "effect_value": 70,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -7620,7 +7620,7 @@
       "consumable_id": "shot_charged",
       "name": "Charged Shot",
       "consumable_type": "ammo",
-      "description": "Iron shot with a static mote set in the core. Cracks on impact. Grants +13 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
+      "description": "Iron shot with a static mote in the middle. Grants +13 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -7638,7 +7638,7 @@
       "consumable_id": "shot_emberglass",
       "name": "Emberglass Shot",
       "consumable_type": "ammo",
-      "description": "Shot cored with emberglass. Fractures hot on impact. Grants +11 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
+      "description": "Iron shot with emberglass in the middle. Grants +11 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -7656,7 +7656,7 @@
       "consumable_id": "shot_void",
       "name": "Voidglass Shot",
       "consumable_type": "ammo",
-      "description": "Dense black shot that seems to fall faster than it should. Grants +15 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
+      "description": "Heavy black shot made from voidglass. Grants +15 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -7692,7 +7692,7 @@
       "consumable_id": "shot_mithril",
       "name": "Mithril Slug",
       "consumable_type": "ammo",
-      "description": "Heavy mithril slugs that keep their line a long way out. Grants +18 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
+      "description": "Heavy mithril slugs that fly straight over a long distance. Grants +18 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -8001,7 +8001,7 @@
       "consumable_id": "thc_shot_sunforged",
       "name": "Sunforged Shot",
       "consumable_type": "ammo",
-      "description": "It's a bright day for somebody. Grants +50 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
+      "description": "They glow like hot coals. Grants +50 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -8040,7 +8040,7 @@
       "consumable_id": "meal_tough_jerky",
       "name": "Tough Jerky",
       "consumable_type": "meal",
-      "description": "Salted hard enough to keep for a season and chewy enough to prove it. Restores health over 20 seconds while you rest. Taking damage stops it.",
+      "description": "Dried, salted and very chewy. It keeps for months. Restores health over 20 seconds while you rest. Taking damage stops it.",
       "effect_value": 190,
       "effect_duration": 20,
       "level_multiplier": 0.0,
@@ -8070,7 +8070,7 @@
       "consumable_id": "meal_river_fish",
       "name": "Smoked River Fish",
       "consumable_type": "meal",
-      "description": "Split, boned and hung over alder smoke. Good cold, better than it sounds. Restores health over 24 seconds while you rest. Taking damage stops it.",
+      "description": "Split, boned and hung over alder smoke. It's good cold, too. Restores health over 24 seconds while you rest. Taking damage stops it.",
       "effect_value": 400,
       "effect_duration": 24,
       "level_multiplier": 0.0,
@@ -8162,7 +8162,7 @@
       "consumable_id": "drink_waterskin",
       "name": "Skin of Clean Water",
       "consumable_type": "drink",
-      "description": "Clean, which out here is worth saying out loud. Restores mana over 20 seconds while you rest. Taking damage stops it.",
+      "description": "Boiled and strained. It doesn't taste of anything, which is how you want it. Restores mana over 20 seconds while you rest. Taking damage stops it.",
       "effect_value": 420,
       "effect_duration": 20,
       "level_multiplier": 0.0,
@@ -8207,7 +8207,7 @@
       "consumable_id": "drink_honeyed_mead",
       "name": "Honeyed Mead",
       "consumable_type": "drink",
-      "description": "Sweet enough to hide the fact that it is mostly medicine. Restores mana over 26 seconds while you rest. Taking damage stops it.",
+      "description": "Sweet, with a bit of a kick. Restores mana over 26 seconds while you rest. Taking damage stops it.",
       "effect_value": 1090,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -8222,7 +8222,7 @@
       "consumable_id": "drink_birch_wine",
       "name": "Aspen Birch Wine",
       "consumable_type": "drink",
-      "description": "Tapped off a tree that was not on this world four springs ago. Tastes of cold. Restores mana over 30 seconds while you rest. Taking damage stops it.",
+      "description": "A pale wine made from birch sap. Best served cold. Restores mana over 30 seconds while you rest. Taking damage stops it.",
       "effect_value": 1380,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -8237,7 +8237,7 @@
       "consumable_id": "drink_deepwell_cordial",
       "name": "Deepwell Cordial",
       "consumable_type": "drink",
-      "description": "Cold enough to ache. Restores mana over 34 seconds while you rest. Taking damage stops it.",
+      "description": "Cold enough to make your teeth ache. Restores mana over 34 seconds while you rest. Taking damage stops it.",
       "effect_value": 1670,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -8383,7 +8383,7 @@
       "consumable_id": "meal_cooked_broth",
       "name": "Thin Broth",
       "consumable_type": "meal",
-      "description": "More water than meat, but it is hot and it is yours. Restores health over 20 seconds while you rest, and leaves you well fed (+3 Intellect) for 30 minutes.",
+      "description": "There's more water than meat in it, but it's hot. Restores health over 20 seconds while you rest, and leaves you well fed (+3 Intellect) for 30 minutes.",
       "effect_value": 250,
       "effect_duration": 20,
       "level_multiplier": 0.0,
@@ -8420,7 +8420,7 @@
       "consumable_id": "meal_cooked_pottage",
       "name": "Barley Pottage",
       "consumable_type": "meal",
-      "description": "Thick enough to stand a spoon in. Sits well before a long think. Restores health over 22 seconds while you rest, and leaves you well fed (+5 Intellect, +3 Spirit) for 30 minutes.",
+      "description": "Thick enough to stand a spoon in. It's a good meal before a day with your books. Restores health over 22 seconds while you rest, and leaves you well fed (+5 Intellect, +3 Spirit) for 30 minutes.",
       "effect_value": 380,
       "effect_duration": 22,
       "level_multiplier": 0.0,
@@ -8439,7 +8439,7 @@
       "consumable_id": "meal_cooked_cutlets",
       "name": "Quickfire Cutlets",
       "consumable_type": "meal",
-      "description": "Barely off the pan. The trick is the heat, not the time. Restores health over 24 seconds while you rest, and leaves you well fed (+7 Agility, +5 Stamina) for 30 minutes.",
+      "description": "Thin cutlets fried fast in a very hot pan. Restores health over 24 seconds while you rest, and leaves you well fed (+7 Agility, +5 Stamina) for 30 minutes.",
       "effect_value": 520,
       "effect_duration": 24,
       "level_multiplier": 0.0,
@@ -8458,7 +8458,7 @@
       "consumable_id": "meal_cooked_consomme",
       "name": "Clear Consomme",
       "consumable_type": "meal",
-      "description": "Took all afternoon to make it look like nothing at all. Restores health over 24 seconds while you rest, and leaves you well fed (+7 Intellect, +5 Spirit) for 30 minutes.",
+      "description": "It takes all afternoon to get the soup this clear. Restores health over 24 seconds while you rest, and leaves you well fed (+7 Intellect, +5 Spirit) for 30 minutes.",
       "effect_value": 520,
       "effect_duration": 24,
       "level_multiplier": 0.0,
@@ -9000,7 +9000,7 @@
       "consumable_id": "meal_cooked_spiced_jerky",
       "name": "Spiced Jerky",
       "consumable_type": "meal",
-      "description": "Hot enough to make you want to hit something. Restores health over 20 seconds while you rest, and leaves you well fed (+6 Attack Power) for 30 minutes.",
+      "description": "It's hot enough to make your nose run. Restores health over 20 seconds while you rest, and leaves you well fed (+6 Attack Power) for 30 minutes.",
       "effect_value": 250,
       "effect_duration": 20,
       "level_multiplier": 0.0,
@@ -9018,7 +9018,7 @@
       "consumable_id": "meal_cooked_pepper_crust_chop",
       "name": "Pepper-Crust Chop",
       "consumable_type": "meal",
-      "description": "Hot enough to make you want to hit something. Restores health over 22 seconds while you rest, and leaves you well fed (+10 Attack Power) for 30 minutes.",
+      "description": "It's hot enough to make your nose run. Restores health over 22 seconds while you rest, and leaves you well fed (+10 Attack Power) for 30 minutes.",
       "effect_value": 380,
       "effect_duration": 22,
       "level_multiplier": 0.0,
@@ -9036,7 +9036,7 @@
       "consumable_id": "meal_cooked_firebrand_ribs",
       "name": "Firebrand Ribs",
       "consumable_type": "meal",
-      "description": "Hot enough to make you want to hit something. Restores health over 24 seconds while you rest, and leaves you well fed (+14 Attack Power) for 30 minutes.",
+      "description": "It's hot enough to make your nose run. Restores health over 24 seconds while you rest, and leaves you well fed (+14 Attack Power) for 30 minutes.",
       "effect_value": 520,
       "effect_duration": 24,
       "level_multiplier": 0.0,
@@ -9054,7 +9054,7 @@
       "consumable_id": "meal_cooked_redpepper_haunch",
       "name": "Redpepper Haunch",
       "consumable_type": "meal",
-      "description": "Hot enough to make you want to hit something. Restores health over 26 seconds while you rest, and leaves you well fed (+20 Attack Power) for 30 minutes.",
+      "description": "It's hot enough to make your nose run. Restores health over 26 seconds while you rest, and leaves you well fed (+20 Attack Power) for 30 minutes.",
       "effect_value": 690,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -9072,7 +9072,7 @@
       "consumable_id": "meal_cooked_warband_grill",
       "name": "Warband Grill",
       "consumable_type": "meal",
-      "description": "Hot enough to make you want to hit something. Restores health over 28 seconds while you rest, and leaves you well fed (+26 Attack Power) for 30 minutes.",
+      "description": "It's hot enough to make your nose run. Restores health over 28 seconds while you rest, and leaves you well fed (+26 Attack Power) for 30 minutes.",
       "effect_value": 900,
       "effect_duration": 28,
       "level_multiplier": 0.0,
@@ -9090,7 +9090,7 @@
       "consumable_id": "meal_cooked_bloodspice_steak",
       "name": "Bloodspice Steak",
       "consumable_type": "meal",
-      "description": "Hot enough to make you want to hit something. Restores health over 30 seconds while you rest, and leaves you well fed (+30 Attack Power) for 30 minutes.",
+      "description": "It's hot enough to make your nose run. Restores health over 30 seconds while you rest, and leaves you well fed (+30 Attack Power) for 30 minutes.",
       "effect_value": 1100,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -9108,7 +9108,7 @@
       "consumable_id": "meal_cooked_reaver_s_rack",
       "name": "Reaver's Rack",
       "consumable_type": "meal",
-      "description": "Hot enough to make you want to hit something. Restores health over 32 seconds while you rest, and leaves you well fed (+36 Attack Power) for 30 minutes.",
+      "description": "It's hot enough to make your nose run. Restores health over 32 seconds while you rest, and leaves you well fed (+36 Attack Power) for 30 minutes.",
       "effect_value": 1400,
       "effect_duration": 32,
       "level_multiplier": 0.0,
@@ -9126,7 +9126,7 @@
       "consumable_id": "meal_cooked_champion_s_carvery",
       "name": "Champion's Carvery",
       "consumable_type": "meal",
-      "description": "Hot enough to make you want to hit something. Restores health over 34 seconds while you rest, and leaves you well fed (+44 Attack Power) for 30 minutes.",
+      "description": "It's hot enough to make your nose run. Restores health over 34 seconds while you rest, and leaves you well fed (+44 Attack Power) for 30 minutes.",
       "effect_value": 1800,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -9144,7 +9144,7 @@
       "consumable_id": "meal_cooked_fried_mushrooms",
       "name": "Fried Mushrooms",
       "consumable_type": "meal",
-      "description": "Earthy, and faintly luminous if you leave it too long. Restores health over 20 seconds while you rest, and leaves you well fed (+8 Spell Power) for 30 minutes.",
+      "description": "Earthy and rich, with plenty of mushrooms. Restores health over 20 seconds while you rest, and leaves you well fed (+8 Spell Power) for 30 minutes.",
       "effect_value": 250,
       "effect_duration": 20,
       "level_multiplier": 0.0,
@@ -9162,7 +9162,7 @@
       "consumable_id": "meal_cooked_cellar_cap_fry",
       "name": "Cellar-Cap Fry",
       "consumable_type": "meal",
-      "description": "Earthy, and faintly luminous if you leave it too long. Restores health over 22 seconds while you rest, and leaves you well fed (+13 Spell Power) for 30 minutes.",
+      "description": "Earthy and rich, with plenty of mushrooms. Restores health over 22 seconds while you rest, and leaves you well fed (+13 Spell Power) for 30 minutes.",
       "effect_value": 380,
       "effect_duration": 22,
       "level_multiplier": 0.0,
@@ -9180,7 +9180,7 @@
       "consumable_id": "meal_cooked_glowcap_ragout",
       "name": "Glowcap Ragout",
       "consumable_type": "meal",
-      "description": "Earthy, and faintly luminous if you leave it too long. Restores health over 24 seconds while you rest, and leaves you well fed (+19 Spell Power) for 30 minutes.",
+      "description": "Earthy and rich, with plenty of mushrooms. Restores health over 24 seconds while you rest, and leaves you well fed (+19 Spell Power) for 30 minutes.",
       "effect_value": 520,
       "effect_duration": 24,
       "level_multiplier": 0.0,
@@ -9198,7 +9198,7 @@
       "consumable_id": "meal_cooked_scholar_s_fricassee",
       "name": "Scholar's Fricassee",
       "consumable_type": "meal",
-      "description": "Earthy, and faintly luminous if you leave it too long. Restores health over 26 seconds while you rest, and leaves you well fed (+26 Spell Power) for 30 minutes.",
+      "description": "Earthy and rich, with plenty of mushrooms. Restores health over 26 seconds while you rest, and leaves you well fed (+26 Spell Power) for 30 minutes.",
       "effect_value": 690,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -9216,7 +9216,7 @@
       "consumable_id": "meal_cooked_nightcap_roast",
       "name": "Nightcap Roast",
       "consumable_type": "meal",
-      "description": "Earthy, and faintly luminous if you leave it too long. Restores health over 28 seconds while you rest, and leaves you well fed (+34 Spell Power) for 30 minutes.",
+      "description": "Earthy and rich, with plenty of mushrooms. Restores health over 28 seconds while you rest, and leaves you well fed (+34 Spell Power) for 30 minutes.",
       "effect_value": 900,
       "effect_duration": 28,
       "level_multiplier": 0.0,
@@ -9234,7 +9234,7 @@
       "consumable_id": "meal_cooked_arcanist_s_plate",
       "name": "Arcanist's Plate",
       "consumable_type": "meal",
-      "description": "Earthy, and faintly luminous if you leave it too long. Restores health over 30 seconds while you rest, and leaves you well fed (+39 Spell Power) for 30 minutes.",
+      "description": "Earthy and rich, with plenty of mushrooms. Restores health over 30 seconds while you rest, and leaves you well fed (+39 Spell Power) for 30 minutes.",
       "effect_value": 1100,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -9252,7 +9252,7 @@
       "consumable_id": "meal_cooked_duskcap_roulade",
       "name": "Duskcap Roulade",
       "consumable_type": "meal",
-      "description": "Earthy, and faintly luminous if you leave it too long. Restores health over 32 seconds while you rest, and leaves you well fed (+47 Spell Power) for 30 minutes.",
+      "description": "Earthy and rich, with plenty of mushrooms. Restores health over 32 seconds while you rest, and leaves you well fed (+47 Spell Power) for 30 minutes.",
       "effect_value": 1400,
       "effect_duration": 32,
       "level_multiplier": 0.0,
@@ -9270,7 +9270,7 @@
       "consumable_id": "meal_cooked_magister_s_supper",
       "name": "Magister's Supper",
       "consumable_type": "meal",
-      "description": "Earthy, and faintly luminous if you leave it too long. Restores health over 34 seconds while you rest, and leaves you well fed (+56 Spell Power) for 30 minutes.",
+      "description": "Earthy and rich, with plenty of mushrooms. Restores health over 34 seconds while you rest, and leaves you well fed (+56 Spell Power) for 30 minutes.",
       "effect_value": 1800,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -9432,7 +9432,7 @@
       "consumable_id": "meal_cooked_ale_boiled_strips",
       "name": "Ale-Boiled Strips",
       "consumable_type": "meal",
-      "description": "Boiled in ale until it stops arguing. Restores health over 20 seconds while you rest, and leaves you well fed (+20 Armor) for 30 minutes.",
+      "description": "Tough meat, boiled in ale until it goes soft. Restores health over 20 seconds while you rest, and leaves you well fed (+20 Armor) for 30 minutes.",
       "effect_value": 250,
       "effect_duration": 20,
       "level_multiplier": 0.0,
@@ -9450,7 +9450,7 @@
       "consumable_id": "meal_cooked_tavern_chop",
       "name": "Tavern Chop",
       "consumable_type": "meal",
-      "description": "Boiled in ale until it stops arguing. Restores health over 22 seconds while you rest, and leaves you well fed (+40 Armor) for 30 minutes.",
+      "description": "Tough meat, boiled in ale until it goes soft. Restores health over 22 seconds while you rest, and leaves you well fed (+40 Armor) for 30 minutes.",
       "effect_value": 380,
       "effect_duration": 22,
       "level_multiplier": 0.0,
@@ -9468,7 +9468,7 @@
       "consumable_id": "meal_cooked_brewer_s_brisket",
       "name": "Brewer's Brisket",
       "consumable_type": "meal",
-      "description": "Boiled in ale until it stops arguing. Restores health over 24 seconds while you rest, and leaves you well fed (+70 Armor) for 30 minutes.",
+      "description": "Tough meat, boiled in ale until it goes soft. Restores health over 24 seconds while you rest, and leaves you well fed (+70 Armor) for 30 minutes.",
       "effect_value": 520,
       "effect_duration": 24,
       "level_multiplier": 0.0,
@@ -9486,7 +9486,7 @@
       "consumable_id": "meal_cooked_stout_stew",
       "name": "Stout Stew",
       "consumable_type": "meal",
-      "description": "Boiled in ale until it stops arguing. Restores health over 26 seconds while you rest, and leaves you well fed (+100 Armor, +10 Dodge Rating (1%)) for 30 minutes.",
+      "description": "Tough meat, boiled in ale until it goes soft. Restores health over 26 seconds while you rest, and leaves you well fed (+100 Armor, +10 Dodge Rating (1%)) for 30 minutes.",
       "effect_value": 690,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -9505,7 +9505,7 @@
       "consumable_id": "meal_cooked_black_ale_roast",
       "name": "Black-Ale Roast",
       "consumable_type": "meal",
-      "description": "Boiled in ale until it stops arguing. Restores health over 28 seconds while you rest, and leaves you well fed (+140 Armor, +10 Dodge Rating (1%)) for 30 minutes.",
+      "description": "Tough meat, boiled in ale until it goes soft. Restores health over 28 seconds while you rest, and leaves you well fed (+140 Armor, +10 Dodge Rating (1%)) for 30 minutes.",
       "effect_value": 900,
       "effect_duration": 28,
       "level_multiplier": 0.0,
@@ -9524,7 +9524,7 @@
       "consumable_id": "meal_cooked_shieldwall_steak",
       "name": "Shieldwall Steak",
       "consumable_type": "meal",
-      "description": "Boiled in ale until it stops arguing. Restores health over 30 seconds while you rest, and leaves you well fed (+170 Armor, +10 Dodge Rating (1%)) for 30 minutes.",
+      "description": "Tough meat, boiled in ale until it goes soft. Restores health over 30 seconds while you rest, and leaves you well fed (+170 Armor, +10 Dodge Rating (1%)) for 30 minutes.",
       "effect_value": 1100,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -9543,7 +9543,7 @@
       "consumable_id": "meal_cooked_keg_braised_shank",
       "name": "Keg-Braised Shank",
       "consumable_type": "meal",
-      "description": "Boiled in ale until it stops arguing. Restores health over 32 seconds while you rest, and leaves you well fed (+210 Armor, +20 Dodge Rating (2%)) for 30 minutes.",
+      "description": "Tough meat, boiled in ale until it goes soft. Restores health over 32 seconds while you rest, and leaves you well fed (+210 Armor, +20 Dodge Rating (2%)) for 30 minutes.",
       "effect_value": 1400,
       "effect_duration": 32,
       "level_multiplier": 0.0,
@@ -9562,7 +9562,7 @@
       "consumable_id": "meal_cooked_old_guard_s_feast",
       "name": "Old Guard's Feast",
       "consumable_type": "meal",
-      "description": "Boiled in ale until it stops arguing. Restores health over 34 seconds while you rest, and leaves you well fed (+260 Armor, +20 Dodge Rating (2%)) for 30 minutes. Shared with the whole party.",
+      "description": "Tough meat, boiled in ale until it goes soft. Restores health over 34 seconds while you rest, and leaves you well fed (+260 Armor, +20 Dodge Rating (2%)) for 30 minutes. Shared with the whole party.",
       "effect_value": 1800,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -9582,7 +9582,7 @@
       "consumable_id": "meal_cooked_emberproof_stew",
       "name": "Emberproof Stew",
       "consumable_type": "meal",
-      "description": "So hot the fire seems reasonable after. Restores health over 26 seconds while you rest, and leaves you well fed (+15 Fire Resistance, +5 Stamina) for 30 minutes.",
+      "description": "It's so spicy that a real fire won't bother you. Restores health over 26 seconds while you rest, and leaves you well fed (+15 Fire Resistance, +5 Stamina) for 30 minutes.",
       "effect_value": 690,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -9620,7 +9620,7 @@
       "consumable_id": "meal_cooked_greenroot_broth",
       "name": "Greenroot Broth",
       "consumable_type": "meal",
-      "description": "Bitter. Whatever bites you afterwards regrets it. Restores health over 26 seconds while you rest, and leaves you well fed (+15 Nature Resistance, +5 Stamina) for 30 minutes.",
+      "description": "It's bitter, and it helps your body fight off venom. Restores health over 26 seconds while you rest, and leaves you well fed (+15 Nature Resistance, +5 Stamina) for 30 minutes.",
       "effect_value": 690,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -9639,7 +9639,7 @@
       "consumable_id": "meal_cooked_gravewatch_pottage",
       "name": "Gravewatch Pottage",
       "consumable_type": "meal",
-      "description": "What the night watch eats. They are still here. Restores health over 26 seconds while you rest, and leaves you well fed (+15 Shadow Resistance, +5 Stamina) for 30 minutes.",
+      "description": "It's what the night watch eats in the graveyard. Restores health over 26 seconds while you rest, and leaves you well fed (+15 Shadow Resistance, +5 Stamina) for 30 minutes.",
       "effect_value": 690,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -9784,7 +9784,7 @@
       "consumable_id": "meal_cooked_savory_deviate_delight",
       "name": "Savory Deviate Delight",
       "consumable_type": "meal",
-      "description": "Spiced until whatever was in it gives up. Restores health over 26 seconds while you rest, and leaves you well fed (+10 Intellect) for 30 minutes.",
+      "description": "It takes a lot of spice to hide the taste. Restores health over 26 seconds while you rest, and leaves you well fed (+10 Intellect) for 30 minutes.",
       "effect_value": 690,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -9802,7 +9802,7 @@
       "consumable_id": "meal_cooked_firefin_chowder",
       "name": "Firefin Chowder",
       "consumable_type": "meal",
-      "description": "Still warm from the fish before it meets the fire. Restores health over 26 seconds while you rest, and leaves you well fed (+11 Strength) for 30 minutes.",
+      "description": "Firefin meat is spicy even before you cook it. Restores health over 26 seconds while you rest, and leaves you well fed (+11 Strength) for 30 minutes.",
       "effect_value": 690,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -10037,7 +10037,7 @@
       "consumable_id": "secret_zenji_1",
       "name": "Reef-Smoked Mackerel",
       "consumable_type": "meal",
-      "description": "Smoked over driftwood and kelp until it tastes of the whole sea at once. Restores 494 health over 22 seconds while you rest, and leaves you well fed (+8 Agility) for 30 minutes.",
+      "description": "Smoked over driftwood and kelp. Restores 494 health over 22 seconds while you rest, and leaves you well fed (+8 Agility) for 30 minutes.",
       "effect_value": 494,
       "effect_duration": 22,
       "level_multiplier": 0.0,
@@ -11215,7 +11215,7 @@
       "consumable_id": "meal_cooked_x29_nature_35",
       "name": "Bitterleaf Stew",
       "consumable_type": "meal",
-      "description": "Greens so bitter your blood forgets how to take a venom. Restores health over 28 seconds while you rest, and leaves you well fed (+15 Nature Resistance, +7 Stamina) for 30 minutes.",
+      "description": "The greens are very bitter, and they're good against venom. Restores health over 28 seconds while you rest, and leaves you well fed (+15 Nature Resistance, +7 Stamina) for 30 minutes.",
       "effect_value": 1000,
       "effect_duration": 28,
       "level_multiplier": 0.0,
@@ -11235,7 +11235,7 @@
       "consumable_id": "meal_cooked_x29_nature_55",
       "name": "Hearty Bitterleaf Stew",
       "consumable_type": "meal",
-      "description": "Greens so bitter your blood forgets how to take a venom. Restores health over 34 seconds while you rest, and leaves you well fed (+25 Nature Resistance, +11 Stamina) for 30 minutes.",
+      "description": "The greens are very bitter, and they're good against venom. Restores health over 34 seconds while you rest, and leaves you well fed (+25 Nature Resistance, +11 Stamina) for 30 minutes.",
       "effect_value": 1900,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -11295,7 +11295,7 @@
       "consumable_id": "meal_cooked_x29_arcane_35",
       "name": "Spellward Pie",
       "consumable_type": "meal",
-      "description": "A pie with a crust that, somehow, hums. Restores health over 28 seconds while you rest, and leaves you well fed (+15 Arcane Resistance, +7 Stamina) for 30 minutes.",
+      "description": "There's a pinch of arcane dust in the crust. Restores health over 28 seconds while you rest, and leaves you well fed (+15 Arcane Resistance, +7 Stamina) for 30 minutes.",
       "effect_value": 1000,
       "effect_duration": 28,
       "level_multiplier": 0.0,
@@ -11315,7 +11315,7 @@
       "consumable_id": "meal_cooked_x29_arcane_55",
       "name": "Hearty Spellward Pie",
       "consumable_type": "meal",
-      "description": "A pie with a crust that, somehow, hums. Restores health over 34 seconds while you rest, and leaves you well fed (+25 Arcane Resistance, +11 Stamina) for 30 minutes.",
+      "description": "There's a pinch of arcane dust in the crust. Restores health over 34 seconds while you rest, and leaves you well fed (+25 Arcane Resistance, +11 Stamina) for 30 minutes.",
       "effect_value": 1900,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -11335,7 +11335,7 @@
       "consumable_id": "horn_feast_warped_kodo",
       "name": "Warped Kodo Feast",
       "consumable_type": "meal",
-      "description": "Enough for the whole line. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Strength, +22 Agility, +22 Intellect, +22 Spirit, +22 Stamina) for 30 minutes. Shared with the whole party.",
+      "description": "There's enough for everybody. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Strength, +22 Agility, +22 Intellect, +22 Spirit, +22 Stamina) for 30 minutes. Shared with the whole party.",
       "effect_value": 2800,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -11558,7 +11558,7 @@
       "consumable_id": "sea_meal_lanternfish_chowder",
       "name": "Lanternfish Chowder",
       "consumable_type": "meal",
-      "description": "The little fish keep glowing in the bowl, which puts some people off. Not divers. Restores health over 30 seconds while you rest, and leaves you well fed (+30 Spell Power, +12 Intellect) for 30 minutes.",
+      "description": "The little fish keep glowing in the bowl, which puts some people off. Restores health over 30 seconds while you rest, and leaves you well fed (+30 Spell Power, +12 Intellect) for 30 minutes.",
       "effect_value": 2200,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -11642,7 +11642,7 @@
       "consumable_id": "raid_meal_saffron_bisque",
       "name": "Saffron Pearl Bisque",
       "consumable_type": "meal",
-      "description": "Golden and rich, with a little zero-glass salt that makes it taste of somewhere far older. Restores health over 30 seconds while you rest, and leaves you well fed (+48 Healing Power and +14 Spirit) for 30 minutes.",
+      "description": "Golden and rich, with a little salt. Restores health over 30 seconds while you rest, and leaves you well fed (+48 Healing Power and +14 Spirit) for 30 minutes.",
       "effect_value": 2600,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -11792,7 +11792,7 @@
     },
     {
       "consumable_id": "si_meal_taguella",
-      "name": "Bread From the Ashes",
+      "name": "Ash-Baked Bread",
       "consumable_type": "meal",
       "description": "Flat bread baked under hot sand, broken up in broth. Restores health over 30 seconds while you rest, and leaves you well fed (+18 Stamina, +12 Strength) for 30 minutes.",
       "effect_value": 2000,
@@ -11830,7 +11830,7 @@
     },
     {
       "consumable_id": "si_meal_salt_crust_viper",
-      "name": "Viper in a Salt Crust",
+      "name": "Salt-Crusted Viper",
       "consumable_type": "meal",
       "description": "You crack it open with a hammer at the table. Restores health over 30 seconds while you rest, and leaves you well fed (+16 Agility, +12 Stamina) for 30 minutes.",
       "effect_value": 2100,
@@ -11892,9 +11892,9 @@
     },
     {
       "consumable_id": "cvc_meal_yesterdays_loaf",
-      "name": "Yesterday's Loaf",
+      "name": "Day-Old Loaf",
       "consumable_type": "meal",
-      "description": "It comes out of the oven a day old, and it's still warm. The steam goes down. Restores health over 30 seconds while you rest, and leaves you well fed (+21 Strength, +21 Agility) for 1 hour.",
+      "description": "It's a day old when it comes out of the oven, and it's still warm. Restores health over 30 seconds while you rest, and leaves you well fed (+21 Strength, +21 Agility) for 1 hour.",
       "effect_value": 2200,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -11914,7 +11914,7 @@
       "consumable_id": "cvc_meal_sunset_smelt",
       "name": "Smelt at Sunset",
       "consumable_type": "meal",
-      "description": "Fry them quick, or it gets dark. Restores health over 30 seconds while you rest, and leaves you well fed (+32 Spell Power, +10 Intellect) for 1 hour.",
+      "description": "They only bite at sunset, so fry them quickly. Restores health over 30 seconds while you rest, and leaves you well fed (+32 Spell Power, +10 Intellect) for 1 hour.",
       "effect_value": 2200,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -11932,7 +11932,7 @@
     },
     {
       "consumable_id": "thc_meal_behemoth_rib",
-      "name": "A Rib, Between Six",
+      "name": "Giant's Beef Rib",
       "consumable_type": "meal",
       "description": "You'd need a cart for a whole one. Restores health over 30 seconds while you rest, and leaves you well fed (+31 Strength, +31 Stamina) for 1 hour.",
       "effect_value": 3000,
@@ -11992,7 +11992,7 @@
     },
     {
       "consumable_id": "thc_meal_grandmothers_porridge",
-      "name": "Porridge With the Spoon Standing Up",
+      "name": "Thick Oat Porridge",
       "consumable_type": "meal",
       "description": "If the spoon falls over, you've got to start again. Restores health over 30 seconds while you rest, and leaves you well fed (+57 Healing Power, +17 Spirit) for 1 hour.",
       "effect_value": 3000,
@@ -12012,7 +12012,7 @@
     },
     {
       "consumable_id": "thc_meal_skewers",
-      "name": "Skewers, Four Feet Long",
+      "name": "Four-Foot Skewers",
       "consumable_type": "meal",
       "description": "They're toothpicks, if you ask a giant. Restores health over 30 seconds while you rest, and leaves you well fed (+50 Attack Power, +7 Hit Rating) for 1 hour.",
       "effect_value": 3000,
@@ -12032,7 +12032,7 @@
     },
     {
       "consumable_id": "thc_meal_night_watch_pie",
-      "name": "Night-Watch Pie",
+      "name": "Night Watch Pie",
       "consumable_type": "meal",
       "description": "It's got to last until morning, and so do you. Restores health over 30 seconds while you rest, and leaves you well fed (+38 Stamina, +8 Defense Rating) for 1 hour.",
       "effect_value": 3000,
@@ -12052,7 +12052,7 @@
     },
     {
       "consumable_id": "thc_meal_long_table",
-      "name": "The Long Table",
+      "name": "Long Table Feast",
       "consumable_type": "meal",
       "description": "There's room for everybody. There's room for everybody's horse. Restores health over 30 seconds while you rest, and leaves you well fed (+25 Strength, +25 Agility, +25 Intellect, +25 Spirit, +28 Stamina) for 1 hour.",
       "effect_value": 3000,
@@ -12095,7 +12095,7 @@
     },
     {
       "consumable_id": "thc_meal_sharp_supper",
-      "name": "A Sharp Supper",
+      "name": "Mustard Pork Supper",
       "consumable_type": "meal",
       "description": "It's mostly mustard. Restores health over 30 seconds while you rest, and leaves you well fed (+34 Attack Power, +22 Crit Rating) for 1 hour.",
       "effect_value": 3000,
@@ -12233,7 +12233,7 @@
     },
     {
       "consumable_id": "fishm_barb_in_a_clay_jacket",
-      "name": "Barb in a Clay Jacket",
+      "name": "Clay-Baked Barb",
       "consumable_type": "meal",
       "description": "You crack it open with the back of a knife. Restores health over 30 seconds while you rest, and leaves you well fed (+8 Agility, +5 Stamina) for 30 minutes.",
       "effect_value": 896,
@@ -12328,7 +12328,7 @@
     },
     {
       "consumable_id": "fishm_gar_straight_off_the_coals",
-      "name": "Gar Straight Off the Coals",
+      "name": "Coal-Grilled Gar",
       "consumable_type": "meal",
       "description": "It was half done when you landed it. Restores health over 30 seconds while you rest, and leaves you well fed (+15 Strength, +8 Stamina) for 30 minutes.",
       "effect_value": 1922,
@@ -12366,7 +12366,7 @@
     },
     {
       "consumable_id": "fishm_perch_by_its_own_light",
-      "name": "Perch by Its Own Light",
+      "name": "Glowing Perch",
       "consumable_type": "meal",
       "description": "You don't need a candle. Restores health over 30 seconds while you rest, and leaves you well fed (+30 Spell Power, +9 Intellect) for 30 minutes.",
       "effect_value": 2188,
@@ -12385,7 +12385,7 @@
     },
     {
       "consumable_id": "fishm_pike_with_the_hook_still_in",
-      "name": "Pike With the Hook Still In",
+      "name": "Whole Fried Pike",
       "consumable_type": "meal",
       "description": "Mind your teeth. Restores health over 30 seconds while you rest, and leaves you well fed (+40 Attack Power, +11 Stamina) for 30 minutes.",
       "effect_value": 2340,
@@ -12444,7 +12444,7 @@
     },
     {
       "consumable_id": "fishm_herring_in_a_bucket",
-      "name": "Herring in a Bucket",
+      "name": "Bucket of Herring",
       "consumable_type": "meal",
       "description": "You get the bucket as well. Restores health over 30 seconds while you rest, and leaves you well fed (+52 Attack Power, +20 Stamina) for 1 hour.",
       "effect_value": 3000,
@@ -12465,7 +12465,7 @@
     },
     {
       "consumable_id": "fishm_salmon_on_a_plank",
-      "name": "Salmon on a Plank",
+      "name": "Plank-Smoked Salmon",
       "consumable_type": "meal",
       "description": "They use a door. Restores health over 30 seconds while you rest, and leaves you well fed (+33 Agility, +28 Stamina) for 1 hour.",
       "effect_value": 3000,
@@ -12486,7 +12486,7 @@
     },
     {
       "consumable_id": "fishm_salmon_cured_in_the_wind",
-      "name": "Salmon, Cured in the Wind",
+      "name": "Wind-Dried Salmon",
       "consumable_type": "meal",
       "description": "It hangs up on the ridge for a week, and then you need a saw. Restores health over 30 seconds while you rest, and leaves you well fed (+33 Strength, +28 Stamina) for 1 hour.",
       "effect_value": 3000,
@@ -12528,7 +12528,7 @@
     },
     {
       "consumable_id": "fishm_halibut_for_a_quiet_evening",
-      "name": "Halibut for a Quiet Evening",
+      "name": "Baked Halibut",
       "consumable_type": "meal",
       "description": "Nobody's in any hurry, and neither's the fish. Restores health over 30 seconds while you rest, and leaves you well fed (+62 Healing Power, +18 Spirit) for 1 hour.",
       "effect_value": 3000,
@@ -12549,7 +12549,7 @@
     },
     {
       "consumable_id": "fishm_wolffish_that_bit_the_boat",
-      "name": "Wolffish That Bit the Boat",
+      "name": "Fried Wolffish",
       "consumable_type": "meal",
       "description": "It's only fair. Restores health over 30 seconds while you rest, and leaves you well fed (+46 Stamina, +9 Defense Rating) for 1 hour.",
       "effect_value": 3000,
@@ -12570,7 +12570,7 @@
     },
     {
       "consumable_id": "fishm_what_grandmother_wouldve_wanted",
-      "name": "What Grandmother Would've Wanted",
+      "name": "Grandmother's Feast",
       "consumable_type": "meal",
       "description": "There's enough for the whole hall, and there's some to take home. Restores health over 30 seconds while you rest, and leaves you well fed (+26 Strength, +26 Agility, +26 Intellect, +26 Spirit, +30 Stamina) for 1 hour.",
       "effect_value": 3000,
@@ -12940,7 +12940,7 @@
       "consumable_id": "potion_free_action",
       "name": "Free Action Potion",
       "consumable_type": "status_potion",
-      "description": "Drink it and nothing can hold you. For 3 turns you can't be stunned or held.",
+      "description": "You can't be stunned or rooted for 3 turns.",
       "effect_duration": 0,
       "required_level": 26,
       "sell_price": 75,
@@ -12964,7 +12964,7 @@
       "consumable_id": "potion_invulnerability",
       "name": "Potion of Invulnerability",
       "consumable_type": "status_potion",
-      "description": "It burns going down. For 2 turns you take 90% less physical damage.",
+      "description": "You take 90% less physical damage for 2 turns. It burns going down.",
       "effect_duration": 0,
       "required_level": 39,
       "sell_price": 120,
@@ -12988,7 +12988,7 @@
       "consumable_id": "engi_x29_barrier_20",
       "name": "Pocket Barrier Generator",
       "consumable_type": "status_potion",
-      "description": "A brass puck that hums, then pops: a shield that soaks 260 damage for 3 turns. Smothers a blow the way a priest's shield would.",
+      "description": "Puts a shield on you that absorbs 260 damage and lasts 3 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13011,7 +13011,7 @@
       "consumable_id": "engi_x29_barrier_35",
       "name": "Field Barrier Generator",
       "consumable_type": "status_potion",
-      "description": "A brass puck that hums, then pops: a shield that soaks 650 damage for 3 turns. Smothers a blow the way a priest's shield would.",
+      "description": "Puts a shield on you that absorbs 650 damage and lasts 3 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13034,7 +13034,7 @@
       "consumable_id": "engi_x29_barrier_50",
       "name": "Reinforced Barrier Generator",
       "consumable_type": "status_potion",
-      "description": "A brass puck that hums, then pops: a shield that soaks 1150 damage for 3 turns. Smothers a blow the way a priest's shield would.",
+      "description": "Puts a shield on you that absorbs 1150 damage and lasts 3 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13057,7 +13057,7 @@
       "consumable_id": "engi_x29_barrier_60",
       "name": "Overcharged Barrier Generator",
       "consumable_type": "status_potion",
-      "description": "A brass puck that hums, then pops: a shield that soaks 1750 damage for 3 turns. Smothers a blow the way a priest's shield would.",
+      "description": "Puts a shield on you that absorbs 1750 damage and lasts 3 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13080,7 +13080,7 @@
       "consumable_id": "blac_x29_brace_25",
       "name": "Iron Battle Brace",
       "consumable_type": "status_potion",
-      "description": "Plate straps you buckle over your guard: 25% less damage taken for 2 turns. Buckle it on before the big one lands.",
+      "description": "You take 25% less damage for 2 turns. Use it before a big hit lands.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13105,7 +13105,7 @@
       "consumable_id": "blac_x29_brace_40",
       "name": "Mithril Battle Brace",
       "consumable_type": "status_potion",
-      "description": "Plate straps you buckle over your guard: 30% less damage taken for 2 turns. Buckle it on before the big one lands.",
+      "description": "You take 30% less damage for 2 turns. Use it before a big hit lands.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13130,7 +13130,7 @@
       "consumable_id": "blac_x29_brace_55",
       "name": "Thorium Battle Brace",
       "consumable_type": "status_potion",
-      "description": "Plate straps you buckle over your guard: 40% less damage taken for 2 turns. Buckle it on before the big one lands.",
+      "description": "You take 40% less damage for 2 turns. Use it before a big hit lands.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13155,7 +13155,7 @@
       "consumable_id": "jewe_x29_waking_20",
       "name": "Dull Waking Stone",
       "consumable_type": "status_potion",
-      "description": "Hold it and your mind stays your own: for 2 turns nothing can put you to sleep, root you or stun you. Use it when the warning names you; a sleeper can't reach their bags.",
+      "description": "You can't be stunned, rooted or put to sleep for 2 turns. Use it before it lands, because you can't reach your bags once you're asleep.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13180,7 +13180,7 @@
       "consumable_id": "jewe_x29_waking_40",
       "name": "Clear Waking Stone",
       "consumable_type": "status_potion",
-      "description": "Hold it and your mind stays your own: for 3 turns nothing can put you to sleep, root you or stun you. Use it when the warning names you; a sleeper can't reach their bags.",
+      "description": "You can't be stunned, rooted or put to sleep for 3 turns. Use it before it lands, because you can't reach your bags once you're asleep.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13205,7 +13205,7 @@
       "consumable_id": "jewe_x29_waking_58",
       "name": "Flawless Waking Stone",
       "consumable_type": "status_potion",
-      "description": "Hold it and your mind stays your own: for 4 turns nothing can put you to sleep, root you or stun you. Use it when the warning names you; a sleeper can't reach their bags.",
+      "description": "You can't be stunned, rooted or put to sleep for 4 turns. Use it before it lands, because you can't reach your bags once you're asleep.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13230,7 +13230,7 @@
       "consumable_id": "wood_x29_fire_charm_30",
       "name": "Emberward Charm",
       "consumable_type": "status_potion",
-      "description": "A carved charm that drinks fire: +30 Fire Resistance for 10 turns.",
+      "description": "+30 Fire Resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13255,7 +13255,7 @@
       "consumable_id": "wood_x29_fire_charm_50",
       "name": "Greater Emberward Charm",
       "consumable_type": "status_potion",
-      "description": "A carved charm that drinks fire: +50 Fire Resistance for 10 turns.",
+      "description": "+50 Fire Resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13280,7 +13280,7 @@
       "consumable_id": "wood_x29_frost_charm_30",
       "name": "Frostward Charm",
       "consumable_type": "status_potion",
-      "description": "A carved charm that drinks frost: +30 Frost Resistance for 10 turns.",
+      "description": "+30 Frost Resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13305,7 +13305,7 @@
       "consumable_id": "wood_x29_frost_charm_50",
       "name": "Greater Frostward Charm",
       "consumable_type": "status_potion",
-      "description": "A carved charm that drinks frost: +50 Frost Resistance for 10 turns.",
+      "description": "+50 Frost Resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13330,7 +13330,7 @@
       "consumable_id": "wood_x29_nature_charm_30",
       "name": "Thornward Charm",
       "consumable_type": "status_potion",
-      "description": "A carved charm that drinks nature: +30 Nature Resistance for 10 turns.",
+      "description": "+30 Nature Resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13355,7 +13355,7 @@
       "consumable_id": "wood_x29_nature_charm_50",
       "name": "Greater Thornward Charm",
       "consumable_type": "status_potion",
-      "description": "A carved charm that drinks nature: +50 Nature Resistance for 10 turns.",
+      "description": "+50 Nature Resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13380,7 +13380,7 @@
       "consumable_id": "wood_x29_shadow_charm_30",
       "name": "Duskward Charm",
       "consumable_type": "status_potion",
-      "description": "A carved charm that drinks shadow: +30 Shadow Resistance for 10 turns.",
+      "description": "+30 Shadow Resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13405,7 +13405,7 @@
       "consumable_id": "wood_x29_shadow_charm_50",
       "name": "Greater Duskward Charm",
       "consumable_type": "status_potion",
-      "description": "A carved charm that drinks shadow: +50 Shadow Resistance for 10 turns.",
+      "description": "+50 Shadow Resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13430,7 +13430,7 @@
       "consumable_id": "wood_x29_arcane_charm_30",
       "name": "Spellward Charm",
       "consumable_type": "status_potion",
-      "description": "A carved charm that drinks arcane: +30 Arcane Resistance for 10 turns.",
+      "description": "+30 Arcane Resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13455,7 +13455,7 @@
       "consumable_id": "wood_x29_arcane_charm_50",
       "name": "Greater Spellward Charm",
       "consumable_type": "status_potion",
-      "description": "A carved charm that drinks arcane: +50 Arcane Resistance for 10 turns.",
+      "description": "+50 Arcane Resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13480,7 +13480,7 @@
       "consumable_id": "thc_potion_thunder_in_a_cup",
       "name": "Thunder in a Cup",
       "consumable_type": "status_potion",
-      "description": "Drink it quickly: 200 Haste Rating for 5 turns.",
+      "description": "+200 Haste Rating for 5 turns. Drink it quickly.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -13502,9 +13502,9 @@
     },
     {
       "consumable_id": "thc_potion_mountains_opinion",
-      "name": "The Mountain's Opinion",
+      "name": "Mountain Brew",
       "consumable_type": "status_potion",
-      "description": "You won't be moved: 25% less damage taken for 3 turns.",
+      "description": "You take 25% less damage for 3 turns.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -13516,7 +13516,7 @@
       "buff_category": null,
       "apply_effect": {
         "effect_id": "thc_mountains_opinion",
-        "name": "The Mountain's Opinion",
+        "name": "Mountain Brew",
         "effect_type": "buff",
         "duration": 3,
         "stat_mods": {
@@ -13528,7 +13528,7 @@
       "consumable_id": "thc_brace_stormveined",
       "name": "Stormveined Battle Brace",
       "consumable_type": "status_potion",
-      "description": "Snap it shut and dig in: 45% less damage taken for 2 turns.",
+      "description": "You take 45% less damage for 2 turns. Use it before a big hit lands.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -13552,7 +13552,7 @@
       "consumable_id": "thc_charm_sylvanheart",
       "name": "Sylvanheart Charm",
       "consumable_type": "status_potion",
-      "description": "It takes the worst of it for you: +60 to every resistance for 10 turns.",
+      "description": "+60 to every resistance for 10 turns.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -13581,7 +13581,7 @@
       "consumable_id": "thc_waking_stone",
       "name": "Stormglass Waking Stone",
       "consumable_type": "status_potion",
-      "description": "Hold it tight. Nothing can stun, root or scare you for 5 turns.",
+      "description": "You can't be stunned, rooted or feared for 5 turns.",
       "effect_value": 0,
       "effect_duration": 1800,
       "level_multiplier": 0.0,
@@ -13614,7 +13614,7 @@
       "sell_price": 170,
       "consumable_type": "status_potion",
       "buff_category": null,
-      "description": "It tastes like being slapped. For 4 turns your Retaliation and any other strike back do 25% more damage.",
+      "description": "Your Retaliation and anything else that hits attackers back deal 25% more damage for 4 turns.",
       "apply_effect": {
         "effect_id": "ret_potion_backhand",
         "name": "Bottled Backhand",
@@ -13638,7 +13638,7 @@
       "sell_price": 262,
       "consumable_type": "status_potion",
       "buff_category": null,
-      "description": "You'll want to be holding something when it kicks in. For 4 turns your Retaliation and any other strike back do 40% more damage.",
+      "description": "Your Retaliation and anything else that hits attackers back deal 40% more damage for 4 turns.",
       "apply_effect": {
         "effect_id": "ret_potion_try_me",
         "name": "Bottle of Try Me",
@@ -13662,7 +13662,7 @@
       "sell_price": 74,
       "buff_category": null,
       "consumable_type": "status_potion",
-      "description": "Rub it in and you'll feel less of it: you take 10% less damage for 4 turns.",
+      "description": "You take 10% less damage for 4 turns.",
       "apply_effect": {
         "effect_id": "first_aid_numb",
         "name": "Numbing Paste",
@@ -13686,7 +13686,7 @@
       "sell_price": 134,
       "buff_category": null,
       "consumable_type": "status_potion",
-      "description": "Rub it in and you'll feel less of it: you take 14% less damage for 4 turns.",
+      "description": "You take 14% less damage for 4 turns.",
       "apply_effect": {
         "effect_id": "first_aid_numb",
         "name": "Strong Numbing Paste",
@@ -13710,7 +13710,7 @@
       "sell_price": 188,
       "buff_category": null,
       "consumable_type": "status_potion",
-      "description": "Rub it in and you'll feel less of it: you take 18% less damage for 4 turns.",
+      "description": "You take 18% less damage for 4 turns.",
       "apply_effect": {
         "effect_id": "first_aid_numb",
         "name": "Giant's Numbing Paste",
@@ -13735,7 +13735,7 @@
       "sell_price": 80,
       "buff_category": null,
       "consumable_type": "status_potion",
-      "description": "You strap it on where it hurts: 7% more armor for 5 turns.",
+      "description": "+7% armor for 5 turns.",
       "apply_effect": {
         "effect_id": "first_aid_splint",
         "name": "Oakheart Splint",
@@ -13759,7 +13759,7 @@
       "sell_price": 50,
       "buff_category": null,
       "consumable_type": "status_potion",
-      "description": "You strap it on where it hurts: 6% more armor for 5 turns.",
+      "description": "+6% armor for 5 turns.",
       "apply_effect": {
         "effect_id": "first_aid_splint",
         "name": "Rough Splint",
@@ -13783,7 +13783,7 @@
       "sell_price": 110,
       "buff_category": null,
       "consumable_type": "status_potion",
-      "description": "You strap it on where it hurts: 9% more armor for 5 turns.",
+      "description": "+9% armor for 5 turns.",
       "apply_effect": {
         "effect_id": "first_aid_splint",
         "name": "Bound Splint",
@@ -13807,7 +13807,7 @@
       "sell_price": 188,
       "buff_category": null,
       "consumable_type": "status_potion",
-      "description": "You strap it on where it hurts: 15% more armor for 5 turns.",
+      "description": "+15% armor for 5 turns.",
       "apply_effect": {
         "effect_id": "first_aid_splint",
         "name": "Sylvanheart Splint",
@@ -13832,7 +13832,7 @@
       "sell_price": 170,
       "buff_category": null,
       "consumable_type": "status_potion",
-      "description": "You strap it on where it hurts: 12% more armor for 5 turns.",
+      "description": "+12% armor for 5 turns.",
       "apply_effect": {
         "effect_id": "first_aid_splint",
         "name": "Runecloth Splint",
@@ -13849,7 +13849,7 @@
       "consumable_id": "alar_down",
       "name": "Al'ar Down",
       "consumable_type": "revive",
-      "description": "A phoenix feather, still warm. Lay it on a fallen friend and they get back up with half their health and mana. It works anywhere you can stop to kneel, so not in the middle of a fight.",
+      "description": "Brings a dead party member back to life with 50% of their health and mana. Can't be used in combat. A phoenix feather, still warm.",
       "effect_value": 50,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -13873,7 +13873,7 @@
       "sell_price": 62,
       "buff_category": null,
       "consumable_type": "revive",
-      "description": "One sniff, and somebody who's down gets up again with 25% of their health and mana. It won't work in the middle of a fight."
+      "description": "Brings a dead party member back to life with 25% of their health and mana. Can't be used in combat."
     },
     {
       "consumable_id": "fa_strong_salts",
@@ -13888,7 +13888,7 @@
       "sell_price": 128,
       "buff_category": null,
       "consumable_type": "revive",
-      "description": "One sniff, and somebody who's down gets up again with 35% of their health and mana. It won't work in the middle of a fight."
+      "description": "Brings a dead party member back to life with 35% of their health and mana. Can't be used in combat."
     },
     {
       "consumable_id": "fa_wake_the_dead",
@@ -13903,7 +13903,7 @@
       "sell_price": 182,
       "buff_category": null,
       "consumable_type": "revive",
-      "description": "One sniff, and somebody who's down gets up again with 45% of their health and mana. It won't work in the middle of a fight."
+      "description": "Brings a dead party member back to life with 45% of their health and mana. Can't be used in combat."
     }
   ],
   "cooked_drinks": [
@@ -14091,7 +14091,7 @@
       "consumable_id": "drink_cooked_x16_cider_5",
       "name": "Campfire Cider",
       "consumable_type": "drink",
-      "description": "Pressed fruit, left in the cask until it bites back. Restores mana over 21 seconds while you rest, and leaves you refreshed (+2 Stamina, +1 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Pressed fruit, left in the cask until it's strong. Restores mana over 21 seconds while you rest, and leaves you refreshed (+2 Stamina, +1 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 520,
       "effect_duration": 21,
       "level_multiplier": 0.0,
@@ -14111,7 +14111,7 @@
       "consumable_id": "drink_cooked_x16_cider_12",
       "name": "Roadside Cider",
       "consumable_type": "drink",
-      "description": "Pressed fruit, left in the cask until it bites back. Restores mana over 22 seconds while you rest, and leaves you refreshed (+4 Stamina, +1 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Pressed fruit, left in the cask until it's strong. Restores mana over 22 seconds while you rest, and leaves you refreshed (+4 Stamina, +1 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 690,
       "effect_duration": 22,
       "level_multiplier": 0.0,
@@ -14131,7 +14131,7 @@
       "consumable_id": "drink_cooked_x16_cider_19",
       "name": "Hearthside Cider",
       "consumable_type": "drink",
-      "description": "Pressed fruit, left in the cask until it bites back. Restores mana over 24 seconds while you rest, and leaves you refreshed (+5 Stamina, +2 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Pressed fruit, left in the cask until it's strong. Restores mana over 24 seconds while you rest, and leaves you refreshed (+5 Stamina, +2 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 850,
       "effect_duration": 24,
       "level_multiplier": 0.0,
@@ -14151,7 +14151,7 @@
       "consumable_id": "drink_cooked_x16_cider_26",
       "name": "Riverbank Cider",
       "consumable_type": "drink",
-      "description": "Pressed fruit, left in the cask until it bites back. Restores mana over 26 seconds while you rest, and leaves you refreshed (+7 Stamina, +2 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Pressed fruit, left in the cask until it's strong. Restores mana over 26 seconds while you rest, and leaves you refreshed (+7 Stamina, +2 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 1000,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -14171,7 +14171,7 @@
       "consumable_id": "drink_cooked_x16_cider_33",
       "name": "Frontier Cider",
       "consumable_type": "drink",
-      "description": "Pressed fruit, left in the cask until it bites back. Restores mana over 28 seconds while you rest, and leaves you refreshed (+8 Stamina, +3 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Pressed fruit, left in the cask until it's strong. Restores mana over 28 seconds while you rest, and leaves you refreshed (+8 Stamina, +3 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 1200,
       "effect_duration": 28,
       "level_multiplier": 0.0,
@@ -14191,7 +14191,7 @@
       "consumable_id": "drink_cooked_x16_cider_40",
       "name": "Highland Cider",
       "consumable_type": "drink",
-      "description": "Pressed fruit, left in the cask until it bites back. Restores mana over 30 seconds while you rest, and leaves you refreshed (+9 Stamina, +3 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Pressed fruit, left in the cask until it's strong. Restores mana over 30 seconds while you rest, and leaves you refreshed (+9 Stamina, +3 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 1450,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -14211,7 +14211,7 @@
       "consumable_id": "drink_cooked_x16_cider_47",
       "name": "Old Country Cider",
       "consumable_type": "drink",
-      "description": "Pressed fruit, left in the cask until it bites back. Restores mana over 32 seconds while you rest, and leaves you refreshed (+11 Stamina, +4 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Pressed fruit, left in the cask until it's strong. Restores mana over 32 seconds while you rest, and leaves you refreshed (+11 Stamina, +4 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 1710,
       "effect_duration": 32,
       "level_multiplier": 0.0,
@@ -14231,7 +14231,7 @@
       "consumable_id": "drink_cooked_x16_cider_53",
       "name": "Wildland Cider",
       "consumable_type": "drink",
-      "description": "Pressed fruit, left in the cask until it bites back. Restores mana over 34 seconds while you rest, and leaves you refreshed (+12 Stamina, +4 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Pressed fruit, left in the cask until it's strong. Restores mana over 34 seconds while you rest, and leaves you refreshed (+12 Stamina, +4 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 1930,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -14251,7 +14251,7 @@
       "consumable_id": "drink_cooked_x16_cider_59",
       "name": "Grand Cider",
       "consumable_type": "drink",
-      "description": "Pressed fruit, left in the cask until it bites back. Restores mana over 36 seconds while you rest, and leaves you refreshed (+13 Stamina, +4 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Pressed fruit, left in the cask until it's strong. Restores mana over 36 seconds while you rest, and leaves you refreshed (+13 Stamina, +4 Health per turn) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 2160,
       "effect_duration": 36,
       "level_multiplier": 0.0,
@@ -14613,7 +14613,7 @@
       "consumable_id": "drink_cooked_x16_infusion_5",
       "name": "Earthroot Infusion",
       "consumable_type": "drink",
-      "description": "A herb left in water until the water tastes of nothing else. Restores mana over 21 seconds while you rest, and leaves you refreshed (+8 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Herbs steeped in hot water, strong and a bit bitter. Restores mana over 21 seconds while you rest, and leaves you refreshed (+8 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 520,
       "effect_duration": 21,
       "level_multiplier": 0.0,
@@ -14632,7 +14632,7 @@
       "consumable_id": "drink_cooked_x16_infusion_12",
       "name": "Mageroyal Infusion",
       "consumable_type": "drink",
-      "description": "A herb left in water until the water tastes of nothing else. Restores mana over 22 seconds while you rest, and leaves you refreshed (+12 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Herbs steeped in hot water, strong and a bit bitter. Restores mana over 22 seconds while you rest, and leaves you refreshed (+12 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 690,
       "effect_duration": 22,
       "level_multiplier": 0.0,
@@ -14651,7 +14651,7 @@
       "consumable_id": "drink_cooked_x16_infusion_19",
       "name": "Stranglekelp Infusion",
       "consumable_type": "drink",
-      "description": "A herb left in water until the water tastes of nothing else. Restores mana over 24 seconds while you rest, and leaves you refreshed (+16 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Herbs steeped in hot water, strong and a bit bitter. Restores mana over 24 seconds while you rest, and leaves you refreshed (+16 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 850,
       "effect_duration": 24,
       "level_multiplier": 0.0,
@@ -14670,7 +14670,7 @@
       "consumable_id": "drink_cooked_x16_infusion_26",
       "name": "Kingsblood Infusion",
       "consumable_type": "drink",
-      "description": "A herb left in water until the water tastes of nothing else. Restores mana over 26 seconds while you rest, and leaves you refreshed (+22 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Herbs steeped in hot water, strong and a bit bitter. Restores mana over 26 seconds while you rest, and leaves you refreshed (+22 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 1000,
       "effect_duration": 26,
       "level_multiplier": 0.0,
@@ -14689,7 +14689,7 @@
       "consumable_id": "drink_cooked_x16_infusion_33",
       "name": "Fadeleaf Infusion",
       "consumable_type": "drink",
-      "description": "A herb left in water until the water tastes of nothing else. Restores mana over 28 seconds while you rest, and leaves you refreshed (+26 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Herbs steeped in hot water, strong and a bit bitter. Restores mana over 28 seconds while you rest, and leaves you refreshed (+26 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 1200,
       "effect_duration": 28,
       "level_multiplier": 0.0,
@@ -14708,7 +14708,7 @@
       "consumable_id": "drink_cooked_x16_infusion_40",
       "name": "Khadgar's Whisker Infusion",
       "consumable_type": "drink",
-      "description": "A herb left in water until the water tastes of nothing else. Restores mana over 30 seconds while you rest, and leaves you refreshed (+30 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Herbs steeped in hot water, strong and a bit bitter. Restores mana over 30 seconds while you rest, and leaves you refreshed (+30 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 1450,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -14727,7 +14727,7 @@
       "consumable_id": "drink_cooked_x16_infusion_47",
       "name": "Sungrass Infusion",
       "consumable_type": "drink",
-      "description": "A herb left in water until the water tastes of nothing else. Restores mana over 32 seconds while you rest, and leaves you refreshed (+36 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Herbs steeped in hot water, strong and a bit bitter. Restores mana over 32 seconds while you rest, and leaves you refreshed (+36 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 1710,
       "effect_duration": 32,
       "level_multiplier": 0.0,
@@ -14746,7 +14746,7 @@
       "consumable_id": "drink_cooked_x16_infusion_53",
       "name": "Golden Sansam Infusion",
       "consumable_type": "drink",
-      "description": "A herb left in water until the water tastes of nothing else. Restores mana over 34 seconds while you rest, and leaves you refreshed (+40 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Herbs steeped in hot water, strong and a bit bitter. Restores mana over 34 seconds while you rest, and leaves you refreshed (+40 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 1930,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -14765,7 +14765,7 @@
       "consumable_id": "drink_cooked_x16_infusion_59",
       "name": "Icecap Infusion",
       "consumable_type": "drink",
-      "description": "A herb left in water until the water tastes of nothing else. Restores mana over 36 seconds while you rest, and leaves you refreshed (+44 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Herbs steeped in hot water, strong and a bit bitter. Restores mana over 36 seconds while you rest, and leaves you refreshed (+44 Healing Power) for 30 minutes. A drink's buff stacks with a meal's.",
       "effect_value": 2160,
       "effect_duration": 36,
       "level_multiplier": 0.0,
@@ -15038,7 +15038,7 @@
       "consumable_id": "thc_drink_cloud_tea",
       "name": "Cloud Tea",
       "consumable_type": "drink",
-      "description": "You don't pour it so much as let it out. Restores mana over 36 seconds while you rest, and leaves you refreshed (+28 Spirit, +9 Mana per turn) for 1 hour. A drink's buff stacks with a meal's.",
+      "description": "It's very light, and it floats in the cup. Restores mana over 36 seconds while you rest, and leaves you refreshed (+28 Spirit, +9 Mana per turn) for 1 hour. A drink's buff stacks with a meal's.",
       "effect_value": 3000,
       "effect_duration": 36,
       "level_multiplier": 0.0,
@@ -15056,7 +15056,7 @@
     },
     {
       "consumable_id": "thc_drink_bucket_of_coffee",
-      "name": "Coffee, by the Bucket",
+      "name": "Bucket of Coffee",
       "consumable_type": "drink",
       "description": "It's a small, for them. Restores mana over 36 seconds while you rest, and leaves you refreshed (+26 Haste Rating, +14 Stamina) for 1 hour. A drink's buff stacks with a meal's.",
       "effect_value": 3000,
@@ -15121,7 +15121,7 @@
       "consumable_id": "pathfinders_lantern",
       "name": "Pathfinder's Lantern",
       "consumable_type": "curio",
-      "description": "A goblin-made scout's lantern with a lens ground from Ashenvale moonstone. Carry it, anywhere in the party's bags or the bank, and the ground you can walk on glows for two paces around you, even where it looks like rock or trees. It never needs lighting.",
+      "description": "A goblin-made scout's lantern with a lens ground from Ashenvale moonstone. Carry it, anywhere in the party's bags or the bank, and the ground you can walk on glows for two paces around you, even where it looks like rock or trees.",
       "effect_value": 2,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15151,7 +15151,7 @@
       "consumable_id": "alch_x29_antivenom_15",
       "name": "Weak Anti-Venom",
       "consumable_type": "cure",
-      "description": "Bitter and green. Drink it and every poison in you is flushed out.",
+      "description": "Removes every poison on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15170,7 +15170,7 @@
       "consumable_id": "alch_x29_antivenom_30",
       "name": "Anti-Venom",
       "consumable_type": "cure",
-      "description": "Bitter and green. Drink it and every poison in you is flushed out.",
+      "description": "Removes every poison on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15189,7 +15189,7 @@
       "consumable_id": "alch_x29_antivenom_45",
       "name": "Strong Anti-Venom",
       "consumable_type": "cure",
-      "description": "Bitter and green. Drink it and every poison in you is flushed out.",
+      "description": "Removes every poison on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15208,7 +15208,7 @@
       "consumable_id": "alch_x29_antivenom_58",
       "name": "Potent Anti-Venom",
       "consumable_type": "cure",
-      "description": "Bitter and green. Drink it and every poison in you is flushed out.",
+      "description": "Removes every poison on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15227,7 +15227,7 @@
       "consumable_id": "tail_x29_poultice_15",
       "name": "Cotton Poultice",
       "consumable_type": "cure",
-      "description": "Clean cloth soaked in herbs and bound tight. Every disease in you is drawn out.",
+      "description": "Removes every disease on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15246,7 +15246,7 @@
       "consumable_id": "tail_x29_poultice_30",
       "name": "Silk Poultice",
       "consumable_type": "cure",
-      "description": "Clean cloth soaked in herbs and bound tight. Every disease in you is drawn out.",
+      "description": "Removes every disease on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15265,7 +15265,7 @@
       "consumable_id": "tail_x29_poultice_45",
       "name": "Dusk Velvet Poultice",
       "consumable_type": "cure",
-      "description": "Clean cloth soaked in herbs and bound tight. Every disease in you is drawn out.",
+      "description": "Removes every disease on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15284,7 +15284,7 @@
       "consumable_id": "tail_x29_poultice_58",
       "name": "Frostweave Poultice",
       "consumable_type": "cure",
-      "description": "Clean cloth soaked in herbs and bound tight. Every disease in you is drawn out.",
+      "description": "Removes every disease on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15303,7 +15303,7 @@
       "consumable_id": "rune_x29_hexbreaker_15",
       "name": "Crude Hexbreaker Rune",
       "consumable_type": "cure",
-      "description": "Crush it in your fist and the rune's light runs up your arm. Every curse on you breaks.",
+      "description": "Removes every curse on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15322,7 +15322,7 @@
       "consumable_id": "rune_x29_hexbreaker_30",
       "name": "Sturdy Hexbreaker Rune",
       "consumable_type": "cure",
-      "description": "Crush it in your fist and the rune's light runs up your arm. Every curse on you breaks.",
+      "description": "Removes every curse on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15341,7 +15341,7 @@
       "consumable_id": "rune_x29_hexbreaker_45",
       "name": "Fine Hexbreaker Rune",
       "consumable_type": "cure",
-      "description": "Crush it in your fist and the rune's light runs up your arm. Every curse on you breaks.",
+      "description": "Removes every curse on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15360,7 +15360,7 @@
       "consumable_id": "rune_x29_hexbreaker_58",
       "name": "Masterwork Hexbreaker Rune",
       "consumable_type": "cure",
-      "description": "Crush it in your fist and the rune's light runs up your arm. Every curse on you breaks.",
+      "description": "Removes every curse on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15379,7 +15379,7 @@
       "consumable_id": "ench_x29_unbinding_15",
       "name": "Faint Unbinding Dust",
       "consumable_type": "cure",
-      "description": "A pinch of charged dust over your head. Every hostile spell on you comes apart.",
+      "description": "Removes every harmful magic effect on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15398,7 +15398,7 @@
       "consumable_id": "ench_x29_unbinding_30",
       "name": "Glowing Unbinding Dust",
       "consumable_type": "cure",
-      "description": "A pinch of charged dust over your head. Every hostile spell on you comes apart.",
+      "description": "Removes every harmful magic effect on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15417,7 +15417,7 @@
       "consumable_id": "ench_x29_unbinding_45",
       "name": "Radiant Unbinding Dust",
       "consumable_type": "cure",
-      "description": "A pinch of charged dust over your head. Every hostile spell on you comes apart.",
+      "description": "Removes every harmful magic effect on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15436,7 +15436,7 @@
       "consumable_id": "ench_x29_unbinding_58",
       "name": "Brilliant Unbinding Dust",
       "consumable_type": "cure",
-      "description": "A pinch of charged dust over your head. Every hostile spell on you comes apart.",
+      "description": "Removes every harmful magic effect on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15455,7 +15455,7 @@
       "consumable_id": "leat_x29_tourniquet_15",
       "name": "Crude Tourniquet",
       "consumable_type": "cure",
-      "description": "A strap of cured leather and a windlass. Every bleed on you is stopped.",
+      "description": "Stops every bleed on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15474,7 +15474,7 @@
       "consumable_id": "leat_x29_tourniquet_30",
       "name": "Sturdy Tourniquet",
       "consumable_type": "cure",
-      "description": "A strap of cured leather and a windlass. Every bleed on you is stopped.",
+      "description": "Stops every bleed on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15493,7 +15493,7 @@
       "consumable_id": "leat_x29_tourniquet_45",
       "name": "Fine Tourniquet",
       "consumable_type": "cure",
-      "description": "A strap of cured leather and a windlass. Every bleed on you is stopped.",
+      "description": "Stops every bleed on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15512,7 +15512,7 @@
       "consumable_id": "leat_x29_tourniquet_58",
       "name": "Masterwork Tourniquet",
       "consumable_type": "cure",
-      "description": "A strap of cured leather and a windlass. Every bleed on you is stopped.",
+      "description": "Stops every bleed on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15531,7 +15531,7 @@
       "consumable_id": "spc_cure_panacea",
       "name": "Panacea",
       "consumable_type": "cure",
-      "description": "Clears every poison and every disease from whoever drinks it. Tastes of nothing at all.",
+      "description": "Removes every poison and disease on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15551,7 +15551,7 @@
       "consumable_id": "spc_cure_greater_panacea",
       "name": "Greater Panacea",
       "consumable_type": "cure",
-      "description": "Clears every poison, disease and curse from whoever drinks it.",
+      "description": "Removes every poison, disease and curse on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15572,7 +15572,7 @@
       "consumable_id": "thc_cure_fresh_air",
       "name": "Bottled Fresh Air",
       "consumable_type": "cure",
-      "description": "It's from the very top. Clears every poison, disease and curse from whoever drinks it.",
+      "description": "It's from the very top. Removes every poison, disease and curse on you.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15594,7 +15594,7 @@
       "consumable_id": "shared_feast",
       "name": "Shared Feast",
       "consumable_type": "recruit_feast",
-      "description": "A whole roast, flatbreads and a pot of something spiced, enough for everyone. Use it and the whole party eats together: every recruit with you warms to you, about as much as a dungeon run and a half together.",
+      "description": "Raises your friendship with every recruit in your party, about as much as one and a half dungeon runs together.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15622,7 +15622,7 @@
       "consumable_id": "story_by_the_fire",
       "name": "Story by the Fire",
       "consumable_type": "recruit_story",
-      "description": "A worn chapbook of tall tales from the frontier towns. Read one aloud and the party's next rest is a long one: they always end up talking together.",
+      "description": "The next time the party rests, they'll stay up talking. A worn book of tall tales from the frontier towns.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15636,7 +15636,7 @@
       "consumable_id": "craftsman_codex_waymark",
       "name": "Craftsman Codex",
       "consumable_type": "curio",
-      "description": "Read on the spot: one more primary profession you can learn. The same codex Merchant Tusk sells for gold, and the same count: whichever you buy from, the next one costs the next step.",
+      "description": "Lets you learn one more primary profession. It's the same codex that Merchant Tusk sells for gold, and each one you buy makes the next one cost more, from either of them.",
       "effect_value": 0,
       "effect_duration": 0,
       "level_multiplier": 0.0,
@@ -15661,7 +15661,7 @@
       "sell_price": 11,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 105 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 105 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_linen_bandage",
@@ -15676,7 +15676,7 @@
       "sell_price": 32,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 177 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 177 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_hempen_dressing",
@@ -15694,7 +15694,7 @@
       "cleanse": [
         "bleed"
       ],
-      "description": "Heals 162 over 3 turns, or all at once outside a fight. It stops any bleeding. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 162 health over 3 turns, or all at once outside combat. It stops any bleeding. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_wool_bandage",
@@ -15709,7 +15709,7 @@
       "sell_price": 53,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 216 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 216 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_wool_bandage",
@@ -15724,7 +15724,7 @@
       "sell_price": 68,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 342 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 342 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_nettle_dressing",
@@ -15742,7 +15742,7 @@
       "cleanse": [
         "poison"
       ],
-      "description": "Heals 285 over 3 turns, or all at once outside a fight. It draws out any poison. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 285 health over 3 turns, or all at once outside combat. It draws out any poison. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_silk_bandage",
@@ -15757,7 +15757,7 @@
       "sell_price": 89,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 363 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 363 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_silk_bandage",
@@ -15772,7 +15772,7 @@
       "sell_price": 104,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 519 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 519 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_gossamer_dressing",
@@ -15790,7 +15790,7 @@
       "cleanse": [
         "bleed"
       ],
-      "description": "Heals 423 over 3 turns, or all at once outside a fight. It stops any bleeding. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 423 health over 3 turns, or all at once outside combat. It stops any bleeding. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_mageweave_bandage",
@@ -15805,7 +15805,7 @@
       "sell_price": 122,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 495 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 495 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_mageweave_bandage",
@@ -15820,7 +15820,7 @@
       "sell_price": 137,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 708 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 708 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_goldthorn_dressing",
@@ -15838,7 +15838,7 @@
       "cleanse": [
         "poison"
       ],
-      "description": "Heals 558 over 3 turns, or all at once outside a fight. It draws out any poison. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 558 health over 3 turns, or all at once outside combat. It draws out any poison. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_runecloth_bandage",
@@ -15853,7 +15853,7 @@
       "sell_price": 158,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 693 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 693 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_runecloth_bandage",
@@ -15868,7 +15868,7 @@
       "sell_price": 173,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 990 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 990 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_mourners_bandage",
@@ -15883,7 +15883,7 @@
       "sell_price": 188,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 1401 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 1401 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_stormweave_bandage",
@@ -15901,7 +15901,7 @@
       "grants": {
         "haste_rating": 60
       },
-      "description": "Heals 1590 over 3 turns, or all at once outside a fight. It gives 60 Haste Rating while it's working. Whoever you put it on can't be bandaged again for 15 turns.",
+      "description": "Heals 1590 health over 3 turns, or all at once outside combat. Gives 60 Haste Rating for those 3 turns. The same person can't be bandaged again for 15 turns.",
       "needs_zone": "Skarhavn"
     },
     {
@@ -15924,7 +15924,7 @@
         "bleed",
         "poison"
       ],
-      "description": "It's clean. It'll go round you about four times. Heals 1869 over 3 turns, or all at once outside a fight. It stops any bleeding, and it draws out any poison. It gives 12% more armor while it's working. Whoever you put it on can't be bandaged again for 15 turns.",
+      "description": "It's clean. It'll go round you about four times. Heals 1869 over 3 turns, or all at once outside a fight. It stops any bleeding, and it draws out any poison. Gives 12% more armor for those 3 turns. The same person can't be bandaged again for 15 turns.",
       "needs_zone": "Skarhavn"
     },
     {
@@ -15943,7 +15943,7 @@
       "cleanse": [
         "burn"
       ],
-      "description": "Heals 225 over 3 turns, or all at once outside a fight. It puts out any burning. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 225 health over 3 turns, or all at once outside combat. It puts out any burning. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_fever_dressing",
@@ -15961,7 +15961,7 @@
       "cleanse": [
         "disease"
       ],
-      "description": "Heals 336 over 3 turns, or all at once outside a fight. It clears any disease. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 336 health over 3 turns, or all at once outside combat. It clears any disease. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_kelp_dressing",
@@ -15979,7 +15979,7 @@
       "cleanse": [
         "burn"
       ],
-      "description": "Heals 411 over 3 turns, or all at once outside a fight. It puts out any burning. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 411 health over 3 turns, or all at once outside combat. It puts out any burning. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_icecap_dressing",
@@ -15997,7 +15997,7 @@
       "cleanse": [
         "burn"
       ],
-      "description": "Heals 663 over 3 turns, or all at once outside a fight. It puts out any burning. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 663 health over 3 turns, or all at once outside combat. It puts out any burning. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_plague_dressing",
@@ -16015,7 +16015,7 @@
       "cleanse": [
         "disease"
       ],
-      "description": "Heals 744 over 3 turns, or all at once outside a fight. It clears any disease. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 744 health over 3 turns, or all at once outside combat. It clears any disease. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_cotton_bandage",
@@ -16030,7 +16030,7 @@
       "sell_price": 26,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 126 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 126 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_cotton_bandage",
@@ -16045,7 +16045,7 @@
       "sell_price": 38,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 198 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 198 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_hempen_bandage",
@@ -16063,7 +16063,7 @@
       "grants": {
         "armor_pct": 5
       },
-      "description": "Heals 192 over 3 turns, or all at once outside a fight. It gives 5% more armor while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 192 health over 3 turns, or all at once outside combat. Gives 5% more armor for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_hempen_bandage",
@@ -16081,7 +16081,7 @@
       "grants": {
         "armor_pct": 5
       },
-      "description": "Heals 297 over 3 turns, or all at once outside a fight. It gives 5% more armor while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 297 health over 3 turns, or all at once outside combat. Gives 5% more armor for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_spidersilk_bandage",
@@ -16099,7 +16099,7 @@
       "cleanse": [
         "bleed"
       ],
-      "description": "Heals 342 over 3 turns, or all at once outside a fight. It stops any bleeding. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 342 health over 3 turns, or all at once outside combat. It stops any bleeding. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_spidersilk_bandage",
@@ -16117,7 +16117,7 @@
       "cleanse": [
         "bleed"
       ],
-      "description": "Heals 477 over 3 turns, or all at once outside a fight. It stops any bleeding. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 477 health over 3 turns, or all at once outside combat. It stops any bleeding. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_gossamer_bandage",
@@ -16135,7 +16135,7 @@
       "grants": {
         "dodge_rating": 25
       },
-      "description": "Heals 444 over 3 turns, or all at once outside a fight. It gives 25 Dodge Rating while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 444 health over 3 turns, or all at once outside combat. Gives 25 Dodge Rating for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_gossamer_bandage",
@@ -16153,7 +16153,7 @@
       "grants": {
         "dodge_rating": 25
       },
-      "description": "Heals 615 over 3 turns, or all at once outside a fight. It gives 25 Dodge Rating while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 615 health over 3 turns, or all at once outside combat. Gives 25 Dodge Rating for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_thistledown_bandage",
@@ -16171,7 +16171,7 @@
       "grants": {
         "damage_taken_pct": -0.05
       },
-      "description": "Heals 537 over 3 turns, or all at once outside a fight. It gives 5% less damage taken while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 537 health over 3 turns, or all at once outside combat. They take 5% less damage for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_thistledown_bandage",
@@ -16189,7 +16189,7 @@
       "grants": {
         "damage_taken_pct": -0.05
       },
-      "description": "Heals 747 over 3 turns, or all at once outside a fight. It gives 5% less damage taken while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 747 health over 3 turns, or all at once outside combat. They take 5% less damage for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_dusk_velvet_bandage",
@@ -16207,7 +16207,7 @@
       "grants": {
         "shadow_resistance": 25
       },
-      "description": "Heals 570 over 3 turns, or all at once outside a fight. It gives 25 Shadow Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 570 health over 3 turns, or all at once outside combat. Gives 25 Shadow Resistance for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_dusk_velvet_bandage",
@@ -16225,7 +16225,7 @@
       "grants": {
         "shadow_resistance": 25
       },
-      "description": "Heals 789 over 3 turns, or all at once outside a fight. It gives 25 Shadow Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 789 health over 3 turns, or all at once outside combat. Gives 25 Shadow Resistance for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_frostweave_bandage",
@@ -16243,7 +16243,7 @@
       "cleanse": [
         "burn"
       ],
-      "description": "Heals 636 over 3 turns, or all at once outside a fight. It puts out any burning. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 636 health over 3 turns, or all at once outside combat. It puts out any burning. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_frostweave_bandage",
@@ -16261,7 +16261,7 @@
       "cleanse": [
         "burn"
       ],
-      "description": "Heals 885 over 3 turns, or all at once outside a fight. It puts out any burning. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 885 health over 3 turns, or all at once outside combat. It puts out any burning. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_emberweave_bandage",
@@ -16279,7 +16279,7 @@
       "grants": {
         "frost_resistance": 25
       },
-      "description": "Heals 651 over 3 turns, or all at once outside a fight. It gives 25 Frost Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 651 health over 3 turns, or all at once outside combat. Gives 25 Frost Resistance for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_emberweave_bandage",
@@ -16297,7 +16297,7 @@
       "grants": {
         "frost_resistance": 25
       },
-      "description": "Heals 912 over 3 turns, or all at once outside a fight. It gives 25 Frost Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 912 health over 3 turns, or all at once outside combat. Gives 25 Frost Resistance for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_moonsilk_bandage",
@@ -16313,7 +16313,7 @@
       "buff_category": null,
       "consumable_type": "bandage",
       "mana_pct": 8,
-      "description": "Heals 777 over 3 turns, or all at once outside a fight. It gives back 8% of their mana too. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 777 health over 3 turns, or all at once outside combat. Also restores 8% of their mana. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_moonsilk_bandage",
@@ -16329,7 +16329,7 @@
       "buff_category": null,
       "consumable_type": "bandage",
       "mana_pct": 8,
-      "description": "Heals 1092 over 3 turns, or all at once outside a fight. It gives back 8% of their mana too. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 1092 health over 3 turns, or all at once outside combat. Also restores 8% of their mana. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_felcloth_bandage",
@@ -16347,7 +16347,7 @@
       "grants": {
         "fire_resistance": 25
       },
-      "description": "Heals 852 over 3 turns, or all at once outside a fight. It gives 25 Fire Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 852 health over 3 turns, or all at once outside combat. Gives 25 Fire Resistance for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_felcloth_bandage",
@@ -16365,7 +16365,7 @@
       "grants": {
         "fire_resistance": 25
       },
-      "description": "Heals 1158 over 3 turns, or all at once outside a fight. It gives 25 Fire Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 1158 health over 3 turns, or all at once outside combat. Gives 25 Fire Resistance for those 3 turns. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_mournweave_bandage",
@@ -16380,7 +16380,7 @@
       "sell_price": 188,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 1590 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+      "description": "Heals 1590 health over 3 turns, or all at once outside combat. The same person can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_heavy_stormweave_bandage",
@@ -16398,7 +16398,7 @@
       "grants": {
         "haste_rating": 60
       },
-      "description": "Heals 1776 over 3 turns, or all at once outside a fight. It gives 60 Haste Rating while it's working. Whoever you put it on can't be bandaged again for 15 turns.",
+      "description": "Heals 1776 health over 3 turns, or all at once outside combat. Gives 60 Haste Rating for those 3 turns. The same person can't be bandaged again for 15 turns.",
       "needs_zone": "Skarhavn"
     },
     {
@@ -16417,7 +16417,7 @@
       "grants": {
         "armor_pct": 12
       },
-      "description": "Heals 1683 over 3 turns, or all at once outside a fight. It gives 12% more armor while it's working. Whoever you put it on can't be bandaged again for 15 turns.",
+      "description": "Heals 1683 health over 3 turns, or all at once outside combat. Gives 12% more armor for those 3 turns. The same person can't be bandaged again for 15 turns.",
       "needs_zone": "Skarhavn"
     },
     {
@@ -16434,7 +16434,7 @@
       "buff_category": null,
       "consumable_type": "bandage",
       "whole_party": true,
-      "description": "There's enough in it for the whole party: 144 health each over 3 turns, or all at once outside a fight. Nobody who's had some can be bandaged again for 15 turns."
+      "description": "Heals the whole party for 144 health each over 3 turns, or all at once outside combat. The same people can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_soldiers_kit",
@@ -16450,7 +16450,7 @@
       "buff_category": null,
       "consumable_type": "bandage",
       "whole_party": true,
-      "description": "There's enough in it for the whole party: 255 health each over 3 turns, or all at once outside a fight. Nobody who's had some can be bandaged again for 15 turns."
+      "description": "Heals the whole party for 255 health each over 3 turns, or all at once outside combat. The same people can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_surgeons_kit",
@@ -16466,7 +16466,7 @@
       "buff_category": null,
       "consumable_type": "bandage",
       "whole_party": true,
-      "description": "There's enough in it for the whole party: 375 health each over 3 turns, or all at once outside a fight. Nobody who's had some can be bandaged again for 15 turns."
+      "description": "Heals the whole party for 375 health each over 3 turns, or all at once outside combat. The same people can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_runecloth_kit",
@@ -16482,7 +16482,7 @@
       "buff_category": null,
       "consumable_type": "bandage",
       "whole_party": true,
-      "description": "There's enough in it for the whole party: 528 health each over 3 turns, or all at once outside a fight. Nobody who's had some can be bandaged again for 15 turns."
+      "description": "Heals the whole party for 528 health each over 3 turns, or all at once outside combat. The same people can't be bandaged again for 15 turns."
     },
     {
       "consumable_id": "fa_stormweave_kit",
@@ -16498,7 +16498,7 @@
       "buff_category": null,
       "consumable_type": "bandage",
       "whole_party": true,
-      "description": "There's enough in it for the whole party: 936 health each over 3 turns, or all at once outside a fight. Nobody who's had some can be bandaged again for 15 turns.",
+      "description": "Heals the whole party for 936 health each over 3 turns, or all at once outside combat. The same people can't be bandaged again for 15 turns.",
       "needs_zone": "Skarhavn"
     }
   ],

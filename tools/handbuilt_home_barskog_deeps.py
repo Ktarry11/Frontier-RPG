@@ -59,7 +59,7 @@ _RING = [(28 + 13 * np.cos(t), 138 + 8.5 * np.sin(t)) for t in np.linspace(0, 6.
 PLANS = {}
 PLANS[HALL] = dict(
     seed=6401,
-    rooms={"The Tracks in the Snow": room(lobes((28, 160, 18, 10), (28, 138, 20, 14)), "snow", edge=_WOOD), "The Porch": room(rect(16, 88, 46, 110, 4), "plank", edge=_BENCH), "The Long Table": room(poly((20, 56), (44, 46), (84, 42), (124, 46), (148, 56), (148, 66), (124, 78), (84, 82), (44, 78), (20, 68)), "plank", edge=_BENCH), "The Dancing Floor": room(lobes((88, 118, 26, 18)), "plank", edge=_BENCH),
+    rooms={"The Tracks in the Snow": room(lobes((28, 160, 18, 10), (28, 138, 20, 14)), "snow", edge=_WOOD), "The Porch": room(rect(16, 88, 46, 110, 4), "plank", edge=_BENCH), "Long Table Feast": room(poly((20, 56), (44, 46), (84, 42), (124, 46), (148, 56), (148, 66), (124, 78), (84, 82), (44, 78), (20, 68)), "plank", edge=_BENCH), "The Dancing Floor": room(lobes((88, 118, 26, 18)), "plank", edge=_BENCH),
            "The High Seat": room(poly((144, 100), (168, 94), (186, 106), (188, 130), (172, 144), (148, 140), (136, 122)), "slab", edge=_BENCH), "The Cloakroom": room(rect(74, 12, 102, 28, 3), "plank", edge=_BENCH), "Past the Last Lamp": room(lobes((172, 30, 17, 13)), "dark", **_bare)},
     links=[([(28, 166), (28, 176)], 11, "snow"), ([(28, 130), (30, 104)], 12, "snow"), ([(30, 92), (32, 66)], 12, "plank"), ([(88, 74), (88, 106)], 13, "plank"), ([(108, 118), (142, 120)], 13, "plank"), ([(88, 50), (88, 24)], 9, "plank"), ([(146, 60), (160, 48), (170, 36)], 9, "dark")],
     pools=[], water=(TH + "foam_sand", 1.0, TH + "pebble_beach", .7),

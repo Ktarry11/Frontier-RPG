@@ -71,7 +71,7 @@ ROWS = {
     "the_long_table": dict(
         qm="dwm_shop", colours=((116, 34, 44), (238, 232, 214)),
         record=dict(
-            name="The Long Table", description="The ogres of Brackenwall Village, who found a book of table manners on a barrel and have been doing their best with it.",
+            name="Long Table Feast", description="The ogres of Brackenwall Village, who found a book of table manners on a barrel and have been doing their best with it.",
             home_zone="brackenwall_village", home_name="Brackenwall Village, in Dustwallow Marsh",
             leader=dict(title="Chief", name="Morok Twice-Washed", npc_id="dwm_chief", location="The long hut, Brackenwall Village", line="There's a chair for you. It's got a cushion on it. Morok sat on the cushion first, to see if it was all right."),
             _lore_note="Kyle, 25 Dec 2026: 'Don't forget you can build new factions too.' docs/dustwallow_brief.md.",
@@ -182,7 +182,7 @@ ROWS = {
                          ("rep_fld_bell_metal_legguards", "blacksmithing", "Bell-Metal Legguards", "legs", "armor", "plate", "strength_crit", "It's four parts to one, and you listen to it while it cools. If it goes flat, then you start again.", "gear_epic_fld_bell_metal_legs")],
         patterns=[("rep_fld_knotwork_cuffs", "tailoring", "Knotwork Cuffs", "wrist", "armor", "cloth", "arcane_crit", "There's a joke knitted into the left one. You'll need cold fingers to get it.", "gear_epic_wrist_cloth_1", "honored"),
                   ("rep_fld_moleskin_belt", "leatherworking", "Moleskin Belt", "waist", "armor", "leather", "assassin", "It's got no nap to it, so you can't tell which way it's been put on, and nor can anybody else.", "gear_epic_waist_leather_1", "revered")],
-        supply=supply("fld_the_blue", "Wedge of the Blue", "Nobody in Coldbyre knows why it's called that. +20 Agility and +10 Stamina for 30 minutes. Battle elixir: one at a time.", 42, "battle", {"agility": 20, "stamina": 10}),
+        supply=supply("fld_the_blue", "Wedge of Blue Cheese", "Nobody in Coldbyre knows why it's called that. +20 Agility and +10 Stamina for 30 minutes. Battle elixir: one at a time.", 42, "battle", {"agility": 20, "stamina": 10}),
         supplies=["flask_mending"], icons={}),
 }
 

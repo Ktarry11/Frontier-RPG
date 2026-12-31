@@ -96,7 +96,7 @@ TABLES = {
     WYRM: {"open_zone": {"Peat-Fire": 4, "Ashfen Raptor": 3, "Cinderfen Whelp": 3}, "subzones": {
         "The Singe": {"Cinderfen Whelp": 4, "Peat-Fire": 4}, "The Rake": {"Peat-Fire": 5, "Rake-Born Drakonid": 3}, "Stonemaul Hold": {"Stonemaul Straggler": 6, "Burnt Bog Lord": 2}, "The Emberfoot": {"Cinderfen Whelp": 6, "Rake-Born Drakonid": 2},
         "The Ashfen": {"Ashfen Raptor": 6, "Burnt Bog Lord": 2, "The Thing Under the Peat": 0}, "The Shut Den": {"Rake-Born Drakonid": 5, "Burnt Bog Lord": 3, "Smoulder, Who Never Grew": 0}}},
-    TOWN_: {"open_zone": {}, "subzones": {"The Gate": None, "The Long Table": None}},
+    TOWN_: {"open_zone": {}, "subzones": {"The Gate": None, "Long Table Feast": None}},
 }
 _N = {"herb_goldthorn": 3, "herb_kingsblood": 3, "herb_liferoot": 4, "herb_fadeleaf": 3, "herb_khadgar": 2, "ore_iron": 3, "ore_gold": 2, "ore_mithril": 2, "ore_verdant_iron": 2, "wood_marshwillow": 3, "wood_duskwood_stump": 2}
 _FISH = {"slots": 8, "active_percent": 0.6, "table": {"fish_rockscale_cod": 3, "fish_firefin_snapper": 4, "fish_mithril_head_trout": 2}}

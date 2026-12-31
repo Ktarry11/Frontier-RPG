@@ -62,7 +62,7 @@ PLANS[BUCKET] = dict(
 )
 PLANS[CAKE] = dict(
     seed=3803,
-    rooms={"The Hall Door": room(rect(54, 92, 78, 108, 1), "wood", edge=[]), "The Long Table": room(rect(14, 46, 118, 86, 3), "wood", edge=[("ip_barrel_stack", 3), ("ip_trunk", 3)]), "_cloth": room(rect(30, 58, 102, 74, 1), "cloth", **_bare), "The Top End": room(poly((34, 14), (98, 14), (106, 26), (98, 40), (34, 40), (26, 26)), "stone", edge=[])},
+    rooms={"The Hall Door": room(rect(54, 92, 78, 108, 1), "wood", edge=[]), "Long Table Feast": room(rect(14, 46, 118, 86, 3), "wood", edge=[("ip_barrel_stack", 3), ("ip_trunk", 3)]), "_cloth": room(rect(30, 58, 102, 74, 1), "cloth", **_bare), "The Top End": room(poly((34, 14), (98, 14), (106, 26), (98, 40), (34, 40), (26, 26)), "stone", edge=[])},
     links=[([(66, 98), (66, 112)], 13, "wood"), ([(66, 94), (66, 80)], 13, "wood"), ([(66, 50), (66, 34)], 15, "stone")], pools=[],
     floors={"wood": (WT + "wt_heartwood_floor", .74), "cloth": ("plaguelands/ground/pl_cathedral_runner", .85), "stone": (CS + "cs_star_tiles", .75)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .4)}, glows=[("stone", (255, 200, 100), 6.0, .3), ("cloth", (255, 214, 150), 2.4, .12)],
     bosses=[(66, 28, "The Candle That Won't Go Out")], final="The Candle That Won't Go Out", fixed_spawns=False, dressing=[*each(6, *[("dm_banquet_w", x, 64) for x in (36, 52, 80, 96)]), *each(5, ("sn_streamers", 30, 50), ("sn_streamers", 66, 50), ("sn_streamers", 102, 50)), *each(8, ("sm_candelabra", 38, 24), ("sm_candelabra", 50, 20), ("sm_candelabra", 82, 20), ("sm_candelabra", 94, 24)), *each(11, ("sm_candelabra", 66, 22))], bits=[], chests=[(20, 80), (112, 80)],

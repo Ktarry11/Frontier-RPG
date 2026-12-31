@@ -223,7 +223,7 @@ LAYOUTS["The Tithe Barn"] = [
 _L = [(104, 158), (72, 150), (50, 126), (46, 94), (58, 62), (92, 42)]
 LAYOUTS["The Night Hall"] = [
     Level((196, 178), (28, 177), (28, 169), {
-        **{n: SAME for n in ("The Tracks in the Snow", "The Porch", "The Long Table", "The Dancing Floor", "The Cloakroom", "Past the Last Lamp")},
+        **{n: SAME for n in ("The Tracks in the Snow", "The Porch", "Long Table Feast", "The Dancing Floor", "The Cloakroom", "Past the Last Lamp")},
         "The Back Door": (rect(140, 108, 176, 134, 3), None, "plank")},
         [0, 1, 2, 3, 5, 6, ([(108, 118), (146, 120)], 13, "plank"), ([(158, 112), (158, 92)], 9, "snow")], packs=[(164, 122)]),
     Level((224, 206), (112, 205), (112, 197), {
@@ -476,7 +476,7 @@ LAYOUTS["The Losers' Hall"] = [
         "The Cloakroom": (rect(160, 126, 226, 156, 3), (193, 141)),
         "The Kitchen": (poly((172, 18), (210, 14), (220, 30), (214, 48), (176, 50), (168, 36)), (194, 32)),
         "The Drift": (lobes((38, 36, 28, 23)), (38, 36)),
-        "The Long Table": (rect(10, 160, 100, 200, 4), (55, 180)),
+        "Long Table Feast": (rect(10, 160, 100, 200, 4), (55, 180)),
         "The Practice Ring": (lobes((108, 104, 30, 25)), (108, 104)), "The Trophy Wall": (rect(20, 78, 40, 142, 2), None, "glass"), "The Other Trophy Wall": (rect(84, 24, 146, 42, 2), None, "glass")},
         [([(206, 198), (206, 150)], 13, "glass"), ([(196, 130), (196, 44)], 13, "glass"), ([(176, 33), (56, 33)], 11, "glass"), ([(30, 52), (30, 166)], 12, "glass"), ([(94, 180), (126, 180), (126, 156), (114, 124)], 12, "sand"), ([(108, 84), (108, 68)], 10, "sand")],
         packs=[(196, 110), (196, 76), (150, 33), (114, 33), (80, 33), (30, 68), (30, 100), (30, 132), (116, 178), (120, 146), (206, 176)]),

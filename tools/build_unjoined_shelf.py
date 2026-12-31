@@ -139,7 +139,7 @@ SHELF_PATTERNS = {FID: [
      "gear_unj_chalk_dusted_cord", "revered"),
 ]}
 CONSUMABLES = {FID: ("elixirs", {
-    "consumable_id": "unj_somebody_elses_tea", "name": "Tea, Nearly", "consumable_type": "elixir",
+    "consumable_id": "unj_somebody_elses_tea", "name": "Weak Giant's Tea", "consumable_type": "elixir",
     "description": ("They've watched Hamadou make it many times. There's a leaf in it, and it's hot. +26 Intellect for 30 "
                     "minutes. Guardian elixir: one at a time."),
     "effect_value": 0, "effect_duration": 1800, "level_multiplier": 0.0, "required_level": 56,

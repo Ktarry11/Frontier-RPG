@@ -191,12 +191,12 @@ R.SEA_ENCHANT_FOUND = {"enchant_weapon_same_again": "The Keeper of the Stuck Hou
 _c, HOUR = R._c, 3600
 MEALS = {"cvc_meal_fern_stew": {"stamina": 22, "spirit": 18}, "cvc_meal_yesterdays_loaf": {"strength": 21, "agility": 21}, "cvc_meal_sunset_smelt": {"spell_power": 32, "intellect": 10}}
 R.CONSUMABLES = [
-    ("health_potions", _c("cvc_potion_minute_ago", "Potion of a Minute Ago", "health_potion", "It puts you back how you were. You'll still remember being hit.", effect_value=1850, effect_duration=0, level_multiplier=2.2, sell_price=800)),
-    ("mana_potions", _c("cvc_potion_rested", "Potion of Having Slept", "mana_potion", "Eight hours, in a small bottle. You'll want your breakfast.", effect_value=1850, effect_duration=0, level_multiplier=2.0, sell_price=800)),
-    ("elixirs", _c("cvc_elixir_haste", "Elixir of the Early Start", "elixir", "+60 Haste Rating for 30 minutes. Battle elixir: one at a time.", buff_category="battle", sell_price=240, stat_bonuses={"haste_rating": 60})),
+    ("health_potions", _c("cvc_potion_minute_ago", "Rewinding Potion", "health_potion", "It puts you back how you were. You'll still remember being hit.", effect_value=1850, effect_duration=0, level_multiplier=2.2, sell_price=800)),
+    ("mana_potions", _c("cvc_potion_rested", "Potion of a Good Night's Sleep", "mana_potion", "Eight hours, in a small bottle. You'll want your breakfast.", effect_value=1850, effect_duration=0, level_multiplier=2.0, sell_price=800)),
+    ("elixirs", _c("cvc_elixir_haste", "Early Riser's Elixir", "elixir", "+60 Haste Rating for 30 minutes. Battle elixir: one at a time.", buff_category="battle", sell_price=240, stat_bonuses={"haste_rating": 60})),
     ("elixirs", _c("cvc_elixir_oxblood", "Oxblood Elixir", "elixir", "+45 Attack Power and +20 Critical Strike Rating for 30 minutes. Battle elixir: one at a time.", buff_category="battle", sell_price=240,
                    stat_bonuses={"attack_power": 45, "crit_rating": 20})),
-    ("elixirs", _c("cvc_flask_upward_sand", "Flask of Upward Sand", "elixir", "+80 Haste Rating and +20 Stamina for 1 hour. Flask (guardian).", buff_category="guardian", sell_price=2200, effect_duration=HOUR,
+    ("elixirs", _c("cvc_flask_upward_sand", "Flask of Rising Sand", "elixir", "+80 Haste Rating and +20 Stamina for 1 hour. Flask (guardian).", buff_category="guardian", sell_price=2200, effect_duration=HOUR,
                    stat_bonuses={"haste_rating": 80, "stamina": 20})),
     ("elixirs", _c("cvc_flask_borrowed_year", "Flask of the Borrowed Year", "elixir", "+45 Stamina and +240 Armor for 1 hour. Flask (guardian).", buff_category="guardian", sell_price=2200, effect_duration=HOUR,
                    stat_bonuses={"stamina": 45, "armor": 240})),
@@ -204,7 +204,7 @@ R.CONSUMABLES = [
                          "buff stacks with a meal's.", effect_value=2400, effect_duration=36, cooldown_seconds=2, sell_price=120, buff_category="drink", stat_bonuses={"intellect": 15, "mp5": 4}, buff_duration=HOUR)),
 ]
 for _i, _n, _d in (("cvc_meal_fern_stew", "First Fern Stew", "It's the first stew that there ever was, and Hearth-Mother Aiyana's never changed it."),
-                   ("cvc_meal_yesterdays_loaf", "Yesterday's Loaf", "It comes out of the oven a day old, and it's still warm. The steam goes down."),
+                   ("cvc_meal_yesterdays_loaf", "Day-Old Loaf", "It comes out of the oven a day old, and it's still warm. The steam goes down."),
                    ("cvc_meal_sunset_smelt", "Smelt at Sunset", "Fry them quick, or it gets dark.")):
     R.CONSUMABLES.append(("cooked_meals", _c(_i, _n, "meal", f"{_d} Restores health over 30 seconds while you rest, and leaves you well fed ({R._food(MEALS[_i])}) for 1 hour.", effect_value=2200, effect_duration=30, cooldown_seconds=2,
                                              sell_price=130, buff_category="food", stat_bonuses=dict(MEALS[_i]), buff_duration=HOUR)))

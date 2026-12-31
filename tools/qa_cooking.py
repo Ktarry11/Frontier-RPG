@@ -26,7 +26,7 @@ def main():
     cons = json.load(open("data/consumables/consumable_types.json", encoding="utf-8"))
     # Kyle, 16 Nov 2026: "Keep in mind cooking we can have a food buff and a drink buff!" A cooked drink is held to
     # everything a meal is, and its buff sits in its own slot (tools/qa_food_drink_buffs below).
-    meals = {m["consumable_id"]: m for m in cons["cooked_meals"] + cons.get("cooked_drinks", [])}
+    meals = {m["consumable_id"]: m for m in cons["cooked_meals"] + cons.get("cooked_drinks", []) + cons.get("feasts", []) + cons.get("kegs", [])}
     mats = json.load(open("data/gathering/materials.json", encoding="utf-8"))
     mats = mats.get("materials", mats)
     vendors = json.load(open("data/npcs/vendors.json", encoding="utf-8"))

@@ -79,7 +79,7 @@ RUNE = {"name": "Shen'dralar Rune of Patience", "family": "patience", "rank": 3,
         "level": 60, "dungeon": "Dire Maul", "effects": {"crit_chance": -3},
         "procs": [{"trigger": "on_cast", "chance": 12, "icd": 4, "reset_cooldown": {"all": True, "turns": 1}}],
         "text": "Every ability you use has a 12% chance to take a turn off all your cooldowns. But you crit 3% less often."}
-ELIXIR = SR._c("dm_elixir_long_evening", "Elixir of the Long Evening", "elixir",
+ELIXIR = SR._c("dm_elixir_long_evening", "Dusk Elixir", "elixir",
                "+24 Haste Rating for 30 minutes. Battle elixir: one at a time.", buff_category="battle", sell_price=900,
                stat_bonuses={"haste": 24})
 SNACKS = SR._c("dm_meal_kreegs_bar_snacks", "Kreeg's Bar Snacks", "meal",
