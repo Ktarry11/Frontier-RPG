@@ -68,7 +68,7 @@ Everything's built and shut (`docs/thunvald_plan.md`). The checks, the compressi
   `claude/unmapped_build_plan.md`.
 
 ## 5. Tools
-- **GitHub's copy of the history is 9.2 GB**, and GitHub suggests staying under 10. Clearing the old pictures out of it means rewriting the
+- **GitHub's copy of the history was 9.2 GB**, and GitHub suggests staying under 10. The compression on 30 Dec put about 2 more on it (the new pictures go in, and the old ones stay), so this wants doing soon. Clearing the old pictures out of it means rewriting the
   history, so there's a full backup first. Kyle said yes on 24 Dec 2026: "Only clear whats no longer needed."
 - **The baker darkens a whole map when any tile is sealed.** `tools/bake_ashenvale.py` still lifts the woods field
   to at least 0.4 everywhere once a map has a sealed tile (checked 21 Dec). The fix is one line, but it re-lights

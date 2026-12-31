@@ -2,7 +2,7 @@
 "+5% proc chance in your own halls, rising with the hall's level"; Kyle, 12 Dec 2026, picked the crafting bonus).
 
 While you're in your town and a finished hall for a profession stands there (catalog.HALLS; blacksmithing's hall is
-the smithy), crafting that profession has a HALL_CHANCE % chance to make one more of a material or a consumable, the
+the smithy, First Aid's is the healer's house), crafting that profession has a HALL_CHANCE % chance to make one more of a material or a consumable, the
 same "and one more besides" a specialist's perk gives. It never stacks into two extras: if the perk already made one,
 the hall adds nothing. Hall levels come with building upgrades.
 """
@@ -16,6 +16,8 @@ def hall_kinds(profession):
     kinds = [k for k, (_n, prof) in HALLS.items() if prof == profession]
     if profession == "blacksmithing":
         kinds.append("smithy")
+    if profession == "first_aid":
+        kinds.append("healer_house")
     return kinds
 
 
@@ -60,8 +62,8 @@ def has_hall(profession, state=None, in_town=None):
     from world.town.state import get_town
     from world.town.catalog import HALLS
     t = state or get_town()
-    names = [HALLS[k][0] for k in hall_kinds(profession) if k in HALLS] or ["Smithy"]
-    hall = names[0]
+    names = [HALLS[k][0] for k in hall_kinds(profession) if k in HALLS]
+    hall = names[0] if names else "Healer's House" if profession == "first_aid" else "Smithy"
     if not t.founded:
         return False, "Reworking is done at a crafting hall in your own town."
     if not (in_town if in_town is not None else _in_town()):
