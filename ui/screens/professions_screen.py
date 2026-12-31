@@ -763,6 +763,24 @@ class ProfessionsScreen(BaseScreen):
             return [J.stat_text(g["stats"]), "It goes in a socket of any color." if len(fits) == 3 else f"It's {kind} gem, and it matches a {' or a '.join(fits)} socket." if fits else f"It's {kind} gem."]
         return [d.get("description") or "It's used in other recipes."]
 
+    @staticmethod
+    def _in_short(cons):
+        """What a bomb, a gadget, a cure or a splint does, short enough for its row. The card has the whole of it."""
+        import re
+        said = getattr(cons, "description", "") or ""
+        if cons.consumable_type == "revive":
+            share = re.search(r"with (\d+)% of their health", said)
+            return f"Revives an ally with {share.group(1)}% health" if share else "Revives an ally"
+        if cons.consumable_type == "cure":
+            ills = [k for k in ("poison", "disease", "curse") if k in said.lower()]
+            return "Clears " + (", ".join(ills[:-1]) + " and " + ills[-1] if len(ills) > 1 else ills[0]) if ills else ""
+        hit = re.search(r"Hits every enemy for [\d,]+ \w+ damage", said)
+        if hit:
+            return hit.group(0)
+        with_number = [x for x in re.split(r"(?<=[.])\s+", said) if re.search(r"\d", x)]
+        short = with_number[0].rsplit(": ", 1)[-1].rstrip(".") if with_number else ""
+        return short[:1].upper() + short[1:]
+
     def _consumable_preview(self, consumable_id):
         """(icon or None, one line saying what it does) for a recipe that makes a consumable."""
         cache = self.__dict__.setdefault("_consumable_previews", {})
@@ -780,6 +798,9 @@ class ProfessionsScreen(BaseScreen):
                 elif cons.effect_value:
                     text = {"health_potion": f"Restores {cons.restore_amount()} health",
                             "mana_potion": f"Restores {cons.restore_amount()} mana", "bandage": f"Heals {int(cons.effect_value)} over 3 turns"}.get(cons.consumable_type, "")
+                if cons.consumable_type == "bandage":
+                    text += "".join(f" and {does}" for word, does in (("bleeding", "stops bleeding"), ("poison", "clears poison")) if word in (cons.description or "")).replace(" and stops bleeding and clears", ", stops bleeding and clears")
+                text = text or self._in_short(cons)
             stem = icon_for(consumable_id)
             path = f"assets/icons/consumables/{stem}.png" if stem else None
             if path and os.path.isfile(path):
@@ -845,7 +866,7 @@ class ProfessionsScreen(BaseScreen):
                 self.renderer.draw_text(screen, "You are not at a Sawmill. Find one to saw planks.", (PANEL_X, y), color=(220, 160, 120))
             y += 30
         elif skill >= cap and cap < _top_cap():
-            self.renderer.draw_text(screen, f"You're at your skill cap. A {label} trainer can take you further.", (PANEL_X, y), color=(220, 190, 120))
+            self.renderer.draw_text(screen, f"You're at your skill cap. {'An' if label[0] in 'AEIOU' else 'A'} {label} trainer can take you further.", (PANEL_X, y), color=(220, 190, 120))
             y += 30
         if not view and profession == "jewelcrafting" and player.get_material_quantity("jewelers_kit") < 1:
             self.renderer.draw_text(screen, "You need a Jeweler's Kit in your bags. Smiths in towns with a forge sell them.",
@@ -868,7 +889,7 @@ class ProfessionsScreen(BaseScreen):
         if not recipes:
             _who = profession.replace("_", " ").title()
             self.renderer.draw_text(screen, f"No {label} recipes were linked." if view else
-                                    f"You don't know any {label} recipes yet. A {_who} trainer will "
+                                    f"You don't know any {label} recipes yet. {'An' if _who[0].upper() in 'AEIOU' else 'A'} {_who} trainer will "
                                     f"teach you your first ones.", (PANEL_X, y + 6), color=(200, 180, 140))
             self._draw_craft_message(screen)
             return
@@ -984,6 +1005,7 @@ class ProfessionsScreen(BaseScreen):
                         sprite = icon
             if out.get("kind") == "consumable":
                 made, effect = self._consumable_preview(out.get("consumable_id"))
+                effect = self.renderer.truncate(effect, rect.right - 140 - (rect.x + 330), size="small") if effect else effect
                 sprite = made or sprite
             if out.get("kind") in ("material", "consumable", "prospect") and not any(r_ is rect for r_, _t, _l in hover_rows):
                 hover_rows.append((rect, recipe["name"], self._what_it_makes(out)))      # every row says what it makes (Kyle, 27 Dec 2026: "these dont even show what they do")

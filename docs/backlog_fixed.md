@@ -10,6 +10,7 @@ Secrets stay counts and names only here too.
 
 ## 30 Dec 2026 (Thunvald's factions, a lot more crafting, mana, and high keys)
 
+- **Every recipe that makes something you use says what it does on its own line**: bombs, gadgets, cures, splints and smelling salts were blank, and that was 91 of them (`_in_short` in `ui/screens/professions_screen.py`). The Healer's House is First Aid's hall in your own town (`world/town/halls.py`).
 - **All of Thunvald's been walked** (`tools/tour_thunvald.py`): 130 maps, 607 people, 940 quests taken and handed in, and every spot that a quest sends you to, all over the game with `--all`. It found one quest that nobody could've finished ("Put It Back" wanted a spot that was off the edge of Booty Bay's map), and it's fixed.
 - **More fish, and more to do with them**: 18 fish and 20 dishes. Twelve are from 10 to 288, each in its own kind of water, and six are Thunvald's, which hadn't got any fishing at all (`tools/build_fishing_more.py`, `tools/qa_fishing.py`).
 - **First Aid**, a third trade that costs nobody a slot: 17 bandages and dressings, three splints and three kinds of smelling salts, from 1 to 350. A bandage heals over three turns and isn't on the potion's wait. Whoever teaches Alchemy teaches it (`tools/build_first_aid.py`, `tools/qa_first_aid.py`).
