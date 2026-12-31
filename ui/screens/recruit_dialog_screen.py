@@ -274,6 +274,11 @@ class RecruitDialogScreen(BaseScreen):
         self.renderer.draw_text(
             screen, f"Level {self.shown_level} {self.recruit.char_class}", (40, 68),
             color=(180, 180, 190))
+        from world.recruit_trades import blurb
+        what = blurb(self.recruit.recruit_id, self.shown_level) if not self.in_party and not self.is_returning else ""
+        if what:                                        # what they'd bring with them, before you take them
+            at = 40 + self.renderer._get_font().size(f"Level {self.shown_level} {self.recruit.char_class}")[0] + 26
+            self.renderer.draw_text(screen, what, (at, 68), color=(214, 190, 130))
 
         if self.joined:
             self._render_joined(screen)

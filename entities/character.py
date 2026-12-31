@@ -4921,6 +4921,7 @@ class Character(StatusEffectMixin):
             "materials": [m.to_dict() for m in self.materials],
             "profession_skills": dict(self.profession_skills),
             "known_professions": list(self.known_professions),
+            "trades_given": bool(getattr(self, "trades_given", False)),
             "known_recipes": list(self.known_recipes),
             "profession_specs": dict(self.profession_specs or {}),
             "rework_research": dict(getattr(self, "rework_research", None) or {}),
@@ -5216,6 +5217,13 @@ class Character(StatusEffectMixin):
             grant(char)
         except Exception:
             pass   # a broken kit file must not stop a save loading
+
+        char.trades_given = bool(data.get("trades_given", False))
+        try:
+            from world.recruit_trades import settle
+            settle(char)                          # somebody who joined before recruits came with trades of their own
+        except Exception as exc:                  # noqa: BLE001 - a trade never stops a save loading
+            print(f"WARNING: {char.name}'s trades: {exc}")
 
         char._recalculate_derived_stats()
         char.current_health = data.get("current_health", char.health)

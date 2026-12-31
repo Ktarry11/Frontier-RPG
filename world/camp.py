@@ -117,8 +117,8 @@ def pitch(tent, hero, party, zm):
 
 
 def _teach(hero, party):
-    from world.party_trades import doing
-    who = doing(hero, party, "first_aid")
+    from world.party_trades import gathering
+    who = gathering(hero, party, "first_aid", learns=lambda m: m.profession_skills.get("first_aid", 0) < m.profession_cap("first_aid"))
     if not who.knows_profession("first_aid"):
         return []
     was = who.profession_skills.get("first_aid", 0)

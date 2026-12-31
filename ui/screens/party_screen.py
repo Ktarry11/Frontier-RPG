@@ -874,6 +874,15 @@ class PartyScreen(BaseScreen):
                 cx = _chip(self.renderer, screen, text, cx, y, (130, 100, 30)) + 8
         cx = _chip(self.renderer, screen, f"{equipped} item{'s' if equipped != 1 else ''} equipped", cx, y,
                    (55, 60, 80)) + 8
+        # the trades they've got, best first (31 Dec 2026)
+        from world.party_trades import label as _trade
+        trades = sorted(getattr(member, "known_professions", None) or [], key=lambda t: -member.profession_skills.get(t, 0))
+        small = self.renderer._get_font(font_size=14)
+        for t in trades:
+            text = f"{_trade(t)} {member.profession_skills.get(t, 0)}"
+            if cx + small.size(text)[0] + 24 > x + width:
+                break
+            cx = _chip(self.renderer, screen, text, cx, y, (58, 74, 52)) + 8
         y += 34
 
         # --- background, in its own card, as much as fits above the buttons

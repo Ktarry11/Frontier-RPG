@@ -3,7 +3,8 @@
 They learn from the same trainers, for your gold: pick their face at the top of the trainer's page. On the Professions screen you pick a face to see their trades and to have them make things. Everything comes out of your bags and goes
 back into them, and it's their skill, their recipes and their three trades.
 
-Out in the world nobody has to be picked. If you can do it yourself, you do. If you can't, and somebody who's with you can, they do it, and it's their skill that goes up (`doing`).
+Out in the world nobody has to be picked. Whoever's the least skilled at it, and can still do it, does it (`gathering`). Kyle, 31 Dec 2026: "the game defaults to the lowest skilled recruit", because somebody at 200 was picking
+the silverleaf that somebody at 20 needed. What needs somebody good (reading tracks) goes to whoever's best (`doing`). For crafting you pick a face.
 """
 
 
@@ -54,6 +55,15 @@ def doing(player, party, trade, need=0):
             if best is None or m.profession_skills.get(trade, 0) > best.profession_skills.get(trade, 0):
                 best = m
     return of(best, player)
+
+
+def gathering(player, party, trade, need=0, learns=None):
+    """Who picks it, mines it, fells it, skins it or fishes it: the least skilled of you who can. learns(who) says whether it'd still teach them anything, and anybody it would teach goes before anybody it wouldn't."""
+    able = [m for m in people(player, party, bench=False) if m.knows_profession(trade) and m.profession_skills.get(trade, 0) >= need]
+    if not able:
+        return doing(player, party, trade, need)
+    least = min(able, key=lambda m: (learns is not None and not learns(m), m.profession_skills.get(trade, 0), m is not player))
+    return of(least, player)
 
 
 def known(player, party):

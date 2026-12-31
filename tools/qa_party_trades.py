@@ -3,7 +3,8 @@
 
   1. one learns from a trainer for your gold, buys a recipe, and makes the thing: your materials go, it lands in your bags, and it's their skill that moves and nobody else's;
   2. every trade's first trainer recipe can be made that way;
-  3. out in the world it's you when you can, whoever's best when you can't, and you're told why not when nobody can;
+  3. out in the world it's the least skilled of you who can still do it, and you're told why not when nobody can;
+  3b. every recruit comes with a trade out of who they were, at a skill that goes by their level, and never gives it up; a codex does nothing for them;
   4. they keep it through a save, and through being sent home and asked back;
   5. a stranger from the dungeon finder and Asher aren't on the list;
   6. the Professions screen and a trainer's page draw with a face picked.
@@ -47,6 +48,7 @@ def main():
             continue
         for p in list(ama.known_professions):
             ama.unlearn_profession(p)
+        ama.known_recipes.clear()
         ok, said = pm.learn(ama, party, trade)
         check(ok and not me.knows_profession(trade), f"{trade}: {said}")
         ama.profession_skills[trade] = 60
@@ -83,7 +85,14 @@ def main():
     check(T.doing(me, party, "mining", 100) is me, "Ama mines something that's too hard for her")
     me.learn_profession("mining")
     me.profession_skills["mining"] = 55
-    check(T.doing(me, party, "mining", 50) is me, "you can mine it yourself, and somebody else does")
+    check(T.gathering(me, party, "mining", 50) is me, "Ama's at 70 and you're at 55, and she does the mining")
+    me.profession_skills["mining"] = 200
+    who = T.gathering(me, party, "mining", 50)
+    check(getattr(who, "worker", None) is ama, "somebody at 200 mines what somebody at 70 could've learned from")
+    check(T.gathering(me, party, "mining", 100) is me, "Ama mines something that's too hard for her")
+    ama.profession_skills["mining"] = 75
+    check(T.gathering(me, party, "mining", 1, lambda m: m.profession_skills["mining"] < m.profession_cap("mining") or m is me) is me, "somebody who can't learn any more goes before somebody who can")
+    ama.profession_skills["mining"] = 70
     me.unlearn_profession("mining")
     who = T.doing(me, party, "mining", 1)
     who.gain_profession_skill("mining", 1)
@@ -93,6 +102,32 @@ def main():
     with contextlib.redirect_stdout(io.StringIO()):
         again = Character.from_dict(ama.to_dict())
     check(again.known_professions == ama.known_professions and again.profession_skills["mining"] == 71 and again.known_recipes == ama.known_recipes, "a save forgets what they've learned")
+    # what they come with
+    from world import craftsman_codex, recruit_trades as RT
+    with contextlib.redirect_stdout(io.StringIO()):
+        every = [r for r in rm.recruits if r != "asher"]
+        check(set(every) == set(RT.trades()), f"no trade for {sorted(set(every) - set(RT.trades()))[:5]}")
+        for rid, (main, second) in RT.trades().items():
+            check(not pm.is_secondary(main) and main in pm.professions() and (second is None or pm.is_secondary(second)), f"{rid}: {main}, {second}")
+        new = rm.recruits["ama_priest"].build_character(7)
+        check(new.known_professions == ["tailoring", "first_aid"] and new.profession_skills["tailoring"] == 28 and new.profession_skills["first_aid"] == 21, f"Ama comes with {new.known_professions}, {new.profession_skills}")
+        check(new.known_recipes and all(r["skill"] <= 28 for r in pm.recipe_offers(new, "tailoring")) and not pm.recipe_offers(new, "tailoring"), "Ama has to buy what she'd already know")
+        old = rm.recruits["dan_warrior"].build_character(60)
+        check(old.profession_skills["blacksmithing"] == old.level * RT.MAIN and old.profession_cap("blacksmithing") < 325, f"Dan at {old.level} has {old.profession_skills['blacksmithing']} of {old.profession_cap('blacksmithing')}")
+        rows = pm.offers(new, "tailoring")
+        check(not any(r["kind"] == "unlearn" for r in rows) and pm.unlearn(new, "tailoring")[0] is False and new.knows_profession("tailoring"), "Ama can be made to give up tailoring")
+        new.codices = 3
+        check(pm.max_primary(new) == 3, "a codex works on a recruit")
+        for t in ("mining", "alchemy"):
+            check(new.learn_profession(t), f"Ama can't be taught {t}")
+        check(not new.learn_profession("herbalism"), "Ama has more than three trades")
+        check(pm.unlearn(new, "mining")[0], "Ama can't give up something you taught her")
+        d = new.to_dict()
+        check(Character.from_dict(d).profession_skills["tailoring"] == 28 and "mining" not in Character.from_dict(d).known_professions, "a save changes her trades")
+        d.pop("trades_given")
+        d["known_professions"], d["profession_skills"], d["profession_tiers"], d["known_recipes"] = ["alchemy", "mining", "herbalism"], {"alchemy": 90, "mining": 5, "herbalism": 9}, {"alchemy": 1}, []
+        was = Character.from_dict(d)
+        check(set(was.known_professions) == {"alchemy", "mining", "herbalism", "tailoring", "first_aid"} and was.profession_skills["alchemy"] == 90, f"somebody from an old save has {was.known_professions}")
     guest = NS(recruit_id="x", finder_guest=True, name="Guest")
     asher = NS(recruit_id="asher", name="Asher")
     check(T.people(me, NS(members=[me, guest, asher], bench=[])) == [me], "somebody's on the list who shouldn't be")
@@ -118,6 +153,7 @@ def main():
         t.render(screen)
         t.handle_event(pygame.event.Event(pygame.MOUSEBUTTONDOWN, button=1, pos=t.face_rects[1][0].center))
         check(t._learner() is ama, "the trainer won't teach her")
+        ama.unlearn_profession("fishing")
         t._act("prof_learn", "fishing" if not ama.knows_profession("fishing") else "cooking")
         t.render(screen)
         check(not me.knows_profession("fishing"), "the trainer taught you instead")

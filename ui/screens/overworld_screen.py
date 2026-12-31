@@ -2060,8 +2060,9 @@ class OverworldScreen(BaseScreen):
         """Throw a line at a pool. The fish arrives when the animation ends (_update_cast)."""
         if getattr(self, "_cast", None):
             return
-        from world.party_trades import doing
-        player = doing(self.state_manager.player, self.state_manager.get_party(), "fishing", self.zone_manager.gathering_manager.skill_needed(node.material_id))
+        gm = self.zone_manager.gathering_manager
+        from world.party_trades import gathering
+        player = gathering(self.state_manager.player, self.state_manager.get_party(), "fishing", gm.skill_needed(node.material_id), lambda m: gm.teaches(node.material_id, m))
         if not player.knows_profession("fishing"):
             self._gather_node(node)          # says "you need to learn Fishing first"
             return
@@ -2199,8 +2200,8 @@ class OverworldScreen(BaseScreen):
         mat_def = gathering_manager.get_material_def(node.material_id)
         if mat_def is not None:
             prof = mat_def.get("profession", "")
-            from world.party_trades import doing
-            player = doing(self.state_manager.player, self.state_manager.get_party(), prof, gathering_manager.skill_needed(node.material_id))
+            from world.party_trades import gathering
+            player = gathering(self.state_manager.player, self.state_manager.get_party(), prof, gathering_manager.skill_needed(node.material_id), lambda m: gathering_manager.teaches(node.material_id, m))
             if prof and not player.knows_profession(prof):
                 label = _trade_label(prof)
                 self._notify(f"You need to learn {label} first. A trainer can teach you.", (220, 160, 80))
@@ -2221,8 +2222,8 @@ class OverworldScreen(BaseScreen):
             return
 
         # you, or whoever's with you who can (world/party_trades.py)
-        from world.party_trades import doing, name as _who
-        player = doing(self.state_manager.player, self.state_manager.get_party(), material.profession, gathering_manager.skill_needed(material_id))
+        from world.party_trades import gathering, name as _who
+        player = gathering(self.state_manager.player, self.state_manager.get_party(), material.profession, gathering_manager.skill_needed(material_id), lambda m: gathering_manager.teaches(material_id, m))
         by = _who(player, self.state_manager.player)
         got, theirs = (f"{by} gathered", f"{by}'s ") if by else ("Gathered", "")
         added = player.add_material(material)

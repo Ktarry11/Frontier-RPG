@@ -43,6 +43,8 @@ def max_primary(character=None):
     """Primary profession slots: the base (3), plus one for every Craftsman Codex the character has read
     (world/craftsman_codex.py). Without a character, the base."""
     base = int(data().get("max_primary", 3))
+    if getattr(character, "recruit_id", None):
+        return base                 # a codex doesn't work on a recruit (Kyle, 31 Dec 2026)
     return base + int(getattr(character, "codices", 0) or 0) if character is not None else base
 
 
@@ -141,6 +143,9 @@ def offers(character, profession):
     else:
         rows.append(dict(kind="info", name=f"{info['name']} mastered", sub=f"{t[idx]['name']}  -  skill {skill} / {cap}",
                          cost=None, enabled=False, reason=None))
+    from world.recruit_trades import main_of
+    if main_of(character) == profession:
+        return rows                 # it's who they are, and they'll never give it up
     rows.append(dict(kind="unlearn", name=f"Unlearn {info['name']}",
                      sub=f"You forget {info['name']} and lose your {skill} skill. This cannot be undone.",
                      cost=None, enabled=True, reason=None))
@@ -187,6 +192,9 @@ def advance(character, party, profession):
 
 
 def unlearn(character, profession):
+    from world.recruit_trades import main_of
+    if main_of(character) == profession:
+        return False, f"{str(character.name).split()[0]} won't give up {professions()[profession]['name']}."
     if not character.unlearn_profession(profession):
         return False, "You don't know that profession."
     return True, f"You have unlearned {professions()[profession]['name']}."

@@ -2385,10 +2385,10 @@ class CombatEngine:
             from world.gathering_manager import get_gathering_node_manager, TIER_SKILL_CAPS
             gm = get_gathering_node_manager()
             from entities.skinning_drops import skill_to_skin, SKINNABLE, classify as _skin_class
-            from world.party_trades import doing, name as _who
+            from world.party_trades import gathering, name as _who
             for enemy in real:
                 _need = skill_to_skin(getattr(enemy, "level", 1))
-                _skinner = doing(self.player, self.party, "skinning", _need)
+                _skinner = gathering(self.player, self.party, "skinning", _need, lambda m: m.profession_skills.get("skinning", 0) < m.profession_cap("skinning"))
                 _by = _who(_skinner, self.player)
                 if (_skinner.knows_profession("skinning") and _skin_class(getattr(enemy, "name", ""))[0] in SKINNABLE
                         and _skinner.profession_skills.get("skinning", 0) < _need):

@@ -314,6 +314,8 @@ class RecruitNPC:
         # book - and world/personal_kits.py also excludes him by id.
         from world.personal_kits import grant
         grant(char)
+        from world.recruit_trades import settle
+        settle(char)                              # the trades they had already (31 Dec 2026)
         return char
 
     @property

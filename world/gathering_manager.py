@@ -619,6 +619,16 @@ class GatheringNodeManager:
         rng = data.get("skill_range")
         return int(rng[0]) if rng else 0
 
+    def teaches(self, material_id, who):
+        """Whether gathering this could still put somebody's skill up."""
+        data = self.get_material_def(material_id) or {}
+        trade, rng = data.get("profession"), data.get("skill_range")
+        skill = who.profession_skills.get(trade, 0)
+        cap = who.profession_cap(trade)
+        if not (rng and rng[0] > 300):
+            cap = min(cap, TIER_SKILL_CAPS.get(data.get("tier"), cap))
+        return skill < cap and not (rng and skill >= rng[3])
+
     def roll_skill_up(self, material_id, current_skill):
         """Roll whether gathering this material grants a skill-up, using
         the material's skill_range (see materials.json's _comment for the
