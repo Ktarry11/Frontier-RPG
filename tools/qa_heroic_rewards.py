@@ -164,7 +164,7 @@ def main():
     names = {d["name"] for d in fr}
     ids = {iid for iid, d in items.items() if d.get("frontier_line")}
     for path in list((ROOT / "data").rglob("*.json")):
-        if path.name in ("heroic_rewards.json",):
+        if path.name in ("heroic_rewards.json", "renamed.json"):          # (renamed.json only says what things used to be called)
             continue
         txt = path.read_text(encoding="utf-8", errors="ignore")
         if path.name == "vendors.json":

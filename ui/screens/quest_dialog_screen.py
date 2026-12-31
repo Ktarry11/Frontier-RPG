@@ -117,6 +117,11 @@ class QuestDialogScreen(QuestPage, BaseScreen):
         # Travel services this NPC offers (innkeeper bind, flight master, riding trainer, mount vendor) -
         # see world/travel_manager.py. Shown as extra buttons in greeting mode.
         self.services = services_for_npc(npc)
+        # every innkeeper sells food and water, whether or not they're down as a shopkeeper (world/inn_pantry.py)
+        self.shop_npc = npc
+        if "inn" in self.services and not self.is_vendor:
+            from world import inn_pantry
+            self.shop_npc, self.is_vendor = inn_pantry.shop_of(npc), True
         # A CALLBOARD (world/callboard.py; Kyle, 3 Dec 2026: "we need to have it separated into tabs"): always the
         # pick list, under Zones / Crafting / Dungeons tabs, the zone dailies grouped under each zone's name
         from world import callboard as _cb
@@ -840,7 +845,7 @@ class QuestDialogScreen(QuestPage, BaseScreen):
             sm.transition_to(GameState.BANK, current_banker=self.npc)
         elif action == "shop":
             # Vendor with nothing quest-related right now: talk, then choose to shop or walk away.
-            sm.transition_to(GameState.VENDOR, current_vendor=self.npc)
+            sm.transition_to(GameState.VENDOR, current_vendor=self.shop_npc)
         elif action == "revive":
             raised = sm.get_party().revive_at_inn()
             names = [m.name for m in raised]

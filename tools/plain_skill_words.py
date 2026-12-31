@@ -67,7 +67,7 @@ WORDS = {
         "Aura Mastery": "The party takes 20% less magic damage for 2 turns.",
         "Divine Sacrifice": "The party takes 15% less damage for 2 turns."},
     "primalist": {
-        "Heart of the Mountain": "Greatly increases the threat you cause for 2 turns.",
+        "Heart of the Mountain": "Increases the threat you cause by 150% for 2 turns.",
         "Earthen Avatar": "Increases your damage and haste and lowers the damage you take for 3 turns.",
         "Stoneheart": "Tank stance." + TANK, "Mountain's Challenge": TAUNT},
     "ranger": {"Crippling Shot": "Lowers an enemy's haste for 2 turns.", "Farstrider's Mark": "Increases your party's Agility."},

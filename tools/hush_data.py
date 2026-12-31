@@ -89,7 +89,7 @@ POOLS = {
     "The Named Dark": [("Echoing Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Corner Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Hush-Soled Slippers", "feet", "of the Monkey", _a("leather"), A), ("Blank Name Tag", "neck", "of the Prophet", None, H)],
     "Lampwright Orrin": [("Lampwright's Scorched Robe", "chest", "of the Invoker", _a("cloth"), I), ("Lamp-Smashing Hammer", "main_hand", "of the Eagle", _w("mace_1h"), X), ("Last Watch Beard-Clasp", "ring", "of the Sorcerer", None, I), ("Candle-Singed Cuffs", "wrist", "of the Prophet", _a("cloth"), H)],
     "The Mouth": [("Glowing Stalk Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Jawbone Pauldrons", "shoulder", "of the Champion", _a("plate"), S), ("Throat-Hide Jerkin", "chest", "of the Hunt", _a("leather"), A), ("Hidden Fang Spear", "two_hand", "of the Tiger", _w("polearm"), A)],
-    "The Last Lamp": [("Ancient Halo", "head", "of the Prophet", _a("cloth"), H), ("Steady Flame Wand", "ranged", "of the Restorer", _w("wand"), H), ("Pathlighter Breastplate", "chest", "of the Defender", _a("plate"), S), ("First Dawn Blade", "main_hand", "of the Hunt", _w("sword_1h"), A)],
+    "The Last Lamp": [("Tarnished Halo", "head", "of the Prophet", _a("cloth"), H), ("Steady Flame Wand", "ranged", "of the Restorer", _w("wand"), H), ("Pathlighter Breastplate", "chest", "of the Defender", _a("plate"), S), ("First Dawn Blade", "main_hand", "of the Hunt", _w("sword_1h"), A)],
     "The Sour Milk": [("Curd-Set Cuirass", "chest", "of the Champion", _a("plate"), S), ("Skimmer's Wand", "ranged", "of the Invoker", _w("wand"), I), ("Drip-Drip Sash", "waist", "of the Restorer", _a("cloth"), H), ("Cheese Shelf Boots", "feet", "of the Hunt", _a("mail"), A)],
 }
 LORE = {

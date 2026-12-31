@@ -33,6 +33,15 @@ def main():
                 bad.append(f"{spec} at {cap} gets {r[4]:.0f} casts of {r[2]}")
         if rows[1][4] < rows[0][4]:
             bad.append(f"{spec} gets fewer casts in better gear")
+    # and early on a heal's worth its mana (Kyle, 31 Dec 2026: "Her mana/heal ratio is almost one to one and low")
+    import random
+    import calibrate_early_heals as E
+    for spec in E.SPECS:
+        for lv in (12, 20, 30):
+            random.seed(lv)
+            got, _bar, _back = E.best(spec, lv, gen)
+            if got and got[0] / got[1] < 1.8:
+                bad.append(f"{spec} at {lv} heals {got[0]:.0f} for {got[1]} mana")
     for b in bad:
         print("  -", b)
     print("FAIL" if bad else "mana curve OK")

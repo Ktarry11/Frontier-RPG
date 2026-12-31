@@ -118,9 +118,12 @@ class VendorNPC:
         """
         from world.faction_manager import get_faction_manager
         extra = get_faction_manager().vendor_unlocks(self.vendor_id)
-        if not extra:
-            return list(self.sells)
         seen = list(self.sells)
+        from world import inn_pantry
+        if inn_pantry.is_innkeeper(self):                      # every innkeeper has food and water for the levels round here
+            seen = inn_pantry.stocked(self, seen)
+        if not extra:
+            return seen
         for item in extra:
             if item not in seen:
                 seen.append(item)

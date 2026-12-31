@@ -71,7 +71,7 @@ def _w(k):
 
 
 POOLS = {
-    "The Bog Cow": [("Bell Heard Under the Water", "neck", "of the Restorer", None, H), ("Bog-Tanned Vest", "chest", "of the Monkey", _a("leather"), A), ("Ancient Hoof Mace", "main_hand", "of the Champion", _w("mace_1h"), S), ("Milking-Stool Shield", "off_hand", "of the Defender", _w("shield"), S)],
+    "The Bog Cow": [("Bell Heard Under the Water", "neck", "of the Restorer", None, H), ("Bog-Tanned Vest", "chest", "of the Monkey", _a("leather"), A), ("Bog-Black Hoof Mace", "main_hand", "of the Champion", _w("mace_1h"), S), ("Milking-Stool Shield", "off_hand", "of the Defender", _w("shield"), S)],
     "The Secretive Owl": [("Mask of the Shut Beak", "head", "of the Tiger", _a("leather"), A), ("Owl-Down Cloak", "back", "of the Hunt", _a("cloth"), Y), ("Amber Secret Ring", "ring", "of the Sorcerer", None, I), ("Night-Eye Wand", "ranged", "of the Invoker", _w("wand"), I)],
     "The Great Bog Eel": [("Moving Road Greaves", "legs", "of the Champion", _a("plate"), S), ("Crooked Road Bow", "ranged", "of the Hunt", _w("bow"), A), ("Slick-Scale Cinch", "waist", "of the Hunt", _a("mail"), Y), ("Toothed Plank", "two_hand", "of the Champion", _w("axe_2h"), S)],
     "The Sunken Signpost": [("Lying Signpost's Arm", "two_hand", "of the Prophet", _w("staff"), H), ("Pathfinder's Pointing Gloves", "hands", "of the Invoker", _a("cloth"), I), ("Detour Boots", "feet", "of the Hunt", _a("mail"), Y), ("Left-Hand Ring", "ring", "of the Monkey", None, A)],

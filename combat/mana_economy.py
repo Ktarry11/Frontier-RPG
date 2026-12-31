@@ -128,7 +128,46 @@ def _spec_table():
     return _SPEC
 
 
+_EARLY = None
+
+
+def early_thrift(caster, spec):
+    """What a heal costs before the late 30s, against its table price. The tables make a heal last so many casts whatever it does, and a low level's bar is big
+    for its heals, so under 30 a healer paid a mana for every health (Kyle, 31 Dec 2026: "Her mana/heal ratio is almost one to one and low"). This gets them
+    about two for one. data/balance/early_heals.json, by spec, and by class for somebody who hasn't got one yet (tools/calibrate_early_heals.py)."""
+    global _EARLY
+    if _EARLY is None:
+        try:
+            import json
+            from pathlib import Path
+            _EARLY = json.loads((Path(__file__).resolve().parent.parent / "data/balance/early_heals.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _EARLY = {}
+    row = _EARLY.get(spec) or _EARLY.get(str(getattr(caster, "char_class", "")).lower().replace(" ", "_"))
+    lv = getattr(caster, "level", 1) or 1
+    if not row or lv >= row[-1][0]:
+        return 1.0
+    if lv <= row[0][0]:
+        return row[0][1]
+    for (a, fa), (b, fb) in zip(row, row[1:]):
+        if a <= lv <= b:
+            return fa + (fb - fa) * (lv - a) / max(1, b - a)
+    return 1.0
+
+
 def spec_factor(caster, effect_type):
+    """The spec's share of the price, and the early discount on a heal."""
+    f = _spec_factor(caster, effect_type)
+    if effect_type in ("heal", "hot", "damage_and_heal") and hasattr(caster, "talent_trees"):
+        try:
+            from entities.proficiency import active_spec
+            f *= early_thrift(caster, active_spec(caster))
+        except Exception:                                       # noqa: BLE001
+            pass
+    return f
+
+
+def _spec_factor(caster, effect_type):
     if not hasattr(caster, "talent_trees"):
         return 1.0
     table = _spec_table()

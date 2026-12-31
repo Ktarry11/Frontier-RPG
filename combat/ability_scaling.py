@@ -188,8 +188,24 @@ def _no_spec(table, caster):
     return max(0.75, min(1.35, v))                                  # measured with a spec's spells, so only most of the way
 
 
+#: a recruit who heals a bit better than anybody else of their spec. Freja's 5%: Kyle, 31 Dec 2026, for the friend who's married to her
+HEAL_BY_RECRUIT = {"freja_priest": 1.05}
+
+
+def early_heal(level):
+    """Heals under 32 are bigger: 30% up to level 12, and less of it every level after. A friend's Freja healed for 100 at a cost of 93 (31 Dec 2026), and
+    measured, a heal under 30 was 15-25% of a tank's health where one at 40 is 40-50%. What it costs is mana_economy.early_thrift."""
+    return 1.0 + 0.3 * max(0.0, min(1.0, (32 - (level or 1)) / 20))
+
+
 def spec_aura(caster, kind="damage"):
-    """The hidden spec multiplier for a character's outgoing damage or healing (1.0 for anyone without a spec)."""
+    """The hidden spec multiplier for a character's outgoing damage or healing (1.0 for anyone without a spec), and what every heal gets early on."""
+    early = early_heal(getattr(caster, "level", 1)) if kind == "healing" and hasattr(caster, "talent_trees") else 1.0
+    own = HEAL_BY_RECRUIT.get(getattr(caster, "recruit_id", None), 1.0) if kind == "healing" else 1.0
+    return _spec_aura(caster, kind) * early * own
+
+
+def _spec_aura(caster, kind):
     if not USE_SPEC_AURAS or not hasattr(caster, "talent_trees"):
         return 1.0
     table = _aura_table().get(kind) or {}

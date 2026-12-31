@@ -39,6 +39,13 @@ def flood(tm, start, shut=()):
     return seen
 
 
+def first_name(boss):
+    """What a boss was called before 31 Dec 2026 (data/creatures/renamed.json)."""
+    import json
+    names = json.loads(Path("data/creatures/renamed.json").read_text(encoding="utf-8"))["creatures"]
+    return next((old for old, new in names.items() if new == boss), boss)
+
+
 def main():
     from world import atlas
     atlas.use_path(tempfile.mkdtemp() + "/atlas.json")
@@ -144,7 +151,7 @@ def main():
         check(foe.max_health > plain.max_health * 1.2, f"{boss} has {foe.max_health} health on mythic and {plain.max_health} on heroic")
         eng = CombatEngine(hero, foe, party=Party(hero), enemies=[foe], zone=zone)
         check(eng.mythic, "the fight doesn't know that it's a mythic one")
-        check(len([s for s in eng._encounters if type(s).__name__ == "Twist"]) == (0 if boss.startswith("What") else 1), f"{boss}'s new ability isn't in the fight")
+        check(len([s for s in eng._encounters if type(s).__name__ == "Twist"]) == (0 if first_name(boss).startswith("What") else 1), f"{boss}'s new ability isn't in the fight")
         check(set(eng._encounters[0].on) == set(M.running()), "the day's affixes aren't in the fight")
         foe.current_health = 0
         eng._resolve_victory()

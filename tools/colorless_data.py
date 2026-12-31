@@ -93,7 +93,7 @@ POOLS = {
     "The Cloth of Every Color": [("Back Row Robe", "chest", "of the Prophet", _a("cloth"), H), ("Many-Colored Cloak", "back", "of the Monkey", _a("cloth"), A), ("Loom Beam", "two_hand", "of the Champion", _w("mace_2h"), S), ("Selvage-Bound Wand", "ranged", "of the Sorcerer", _w("wand"), I)],
     "The Cloth Moth": [("Wing-Scale Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Moth-Fur Boots", "feet", "of the Tiger", _a("leather"), A), ("Antenna Necklace", "neck", "of the Prophet", None, H), ("Corroded Pauldrons", "shoulder", "of the Defender", _a("plate"), S)],
     "Old Jack": [("Jack's Torn Ear", "neck", "of the Tiger", None, A), ("Hare-Fur Hood", "head", "of the Prophet", _a("cloth"), H), ("Back-Foot Greaves", "feet", "of the Champion", _a("plate"), S), ("Warren-Dug Gloves", "hands", "of the Eagle", _a("mail"), Y)],
-    "The Buried Clay": [("Punch-Through Pickaxe", "main_hand", "of the Champion", _w("axe_1h"), S), ("Clay-Baked Shield", "off_hand", "of the Defender", _w("shield"), S), ("Ochre-Handed Wraps", "wrist", "of the Monkey", _a("leather"), A), ("Ancient Ruby Ring", "ring", "of the Invoker", None, I)],
+    "The Buried Clay": [("Punch-Through Pickaxe", "main_hand", "of the Champion", _w("axe_1h"), S), ("Clay-Baked Shield", "off_hand", "of the Defender", _w("shield"), S), ("Ochre-Handed Wraps", "wrist", "of the Monkey", _a("leather"), A), ("Buried Ruby Ring", "ring", "of the Invoker", None, I)],
 }
 LORE = {
     VATS: "There were forty vats going in the good years, and you could tell what day it was by the color of the river. There's one loom left working. Everything that ever leaked out of the hills has gone in at the back door, and none of it's come out of the front.",

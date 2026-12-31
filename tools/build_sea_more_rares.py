@@ -195,7 +195,7 @@ POOLS = {
         ("Crowned Way Greathelm", "head", A, "plate", "plate_healer"),
         ("Unbowed Leggings", "legs", A, "mail", "sharpshooter"),
         ("Carved-Stone Circlet", "head", A, "cloth", "arcane_crit"),
-        ("Ancient Court Ring", "ring", A, None, "caster")],
+        ("Sentinel's Court Ring", "ring", A, None, "caster")],
     "The Long Lantern": [
         ("Long Lantern Tome", "off_hand", W, "tome", "holy"),
         ("Chain-of-Lights Vest", "chest", A, "leather", "hunter_precise"),

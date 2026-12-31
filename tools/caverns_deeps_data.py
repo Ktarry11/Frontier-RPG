@@ -135,7 +135,7 @@ LOOT = {
     "The Forgotten Champion": [("Applause", "main_hand", P, "sword_2h", "strength_crit"), ("Sand-Scoured Spaulders", "shoulder", A, "plate", "tank_any"), ("Empty Arena Laurel", "head", A, "leather", "agility"), ("Arena Netter's Hauberk", "chest", A, "mail", "hunter_precise")],
     "The First Smith": [("First Forged Greataxe", "main_hand", P, "axe_2h", "strength_haste"), ("Coal-Black Smith's Gloves", "hands", A, "plate", "tank_any"), ("Bellows-Hide Boots", "feet", A, "leather", "healer"), ("Cinder-Caught Ring", "ring", A, None, "fire")],
     "The First One They Buried": [("Shroud of the First", "back", A, None, "healer"), ("Cairn-Stone Cudgel", "main_hand", P, "mace_1h", "tank_weapon"), ("Grave-Goods Girdle", "waist", A, "mail", "mail_caster"), ("Cold-Ground Slippers", "feet", A, "cloth", "frost")],
-    "The Beast Under the City": [("Underscale Shield", "off_hand", P, "shield", "tank_weapon"), ("Ancient Hide Leggings", "legs", A, "leather", "feral"), ("Bedrock Warhelm", "head", A, "plate", "strength_haste"), ("Dusty Archivist's Mantle", "shoulder", A, "cloth", "haste_caster")],
+    "The Beast Under the City": [("Underscale Shield", "off_hand", P, "shield", "tank_weapon"), ("City-Beast Hide Leggings", "legs", A, "leather", "feral"), ("Bedrock Warhelm", "head", A, "plate", "strength_haste"), ("Dusty Archivist's Mantle", "shoulder", A, "cloth", "haste_caster")],
 }
 #: one more each on the five last bosses: (name, LINES key of tools/build_fallen_bluff_loot.py, what it says, the effect)
 TRINKETS = {

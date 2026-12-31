@@ -88,7 +88,7 @@ POOLS = {
     "The Lamp Eater": [("Lamp-Eater's Lure", "ranged", "of the Invoker", _w("wand"), I), ("Lamplit Robe", "chest", "of the Sorcerer", _a("cloth"), I), ("Scale-Lit Girdle", "waist", "of the Prophet", _a("cloth"), H), ("Swallowed Star Pendant", "neck", "of the Restorer", None, H)],
     "The Khan Underfoot": [("Axe of the Khan Underfoot", "two_hand", "of the Champion", _w("axe_2h"), S), ("Heel-Plate Helm", "head", "of the Champion", _a("plate"), S), ("Far Side Shield", "off_hand", "of the Defender", _w("shield"), S), ("Rider's Unlit Spaulders", "shoulder", "of the Tiger", _a("leather"), A)],
     "The First Dark": [("Shadowless Staff", "two_hand", "of the Invoker", _w("staff"), I), ("Lightless Hood", "head", "of the Prophet", _a("cloth"), H), ("Lightless Mail", "chest", "of the Eagle", _a("mail"), X), ("Deep Stair Ring", "ring", "of the Tiger", None, A)],
-    "Old Slow Water": [("Slow Water Bracers", "wrist", "of the Champion", _a("plate"), S), ("Drowned Lantern Hook", "main_hand", "of the Tiger", _w("axe_1h"), A), ("Black-Pool Slippers", "feet", "of the Sorcerer", _a("cloth"), I), ("Ancient Tooth Necklace", "neck", "of the Defender", None, S)],
+    "Old Slow Water": [("Slow Water Bracers", "wrist", "of the Champion", _a("plate"), S), ("Drowned Lantern Hook", "main_hand", "of the Tiger", _w("axe_1h"), A), ("Black-Pool Slippers", "feet", "of the Sorcerer", _a("cloth"), I), ("Slow-Water Tooth Necklace", "neck", "of the Defender", None, S)],
     "The One at the Back": [("Herdsman's Long Staff", "two_hand", "of the Prophet", _w("staff"), H), ("Ghost-Hide Jerkin", "chest", "of the Tiger", _a("leather"), A), ("Dust-Road Greaves", "feet", "of the Eagle", _a("mail"), Y), ("Last Calf's Bell", "off_hand", "of the Prophet", None, H)],
 }
 LORE = {

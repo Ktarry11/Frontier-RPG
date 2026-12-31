@@ -70,7 +70,7 @@ def _w(k):
 
 
 POOLS = {
-    "The Burial Horse": [("Captain's Stirrup-Boots", "feet", "of the Champion", _a("plate"), S), ("Worn Buckle Ring", "ring", "of the Tiger", None, A), ("Horsehair-Crested Helm", "head", "of the Hunt", _a("mail"), Y), ("Silver-Wrapped Sugar Lump", "neck", "of the Restorer", None, H)],
+    "The Burial Horse": [("Captain's Stirrup-Boots", "feet", "of the Champion", _a("plate"), S), ("Harness Buckle Ring", "ring", "of the Tiger", None, A), ("Horsehair-Crested Helm", "head", "of the Hunt", _a("mail"), Y), ("Silver-Wrapped Sugar Lump", "neck", "of the Restorer", None, H)],
     "The Unshorn Ram": [("Grandmother's Shears", "main_hand", "of the Tiger", _w("dagger"), A), ("Shepherd's Gate Fleece", "back", "of the Defender", _a("cloth"), S), ("Forty-Fathom Mittens", "hands", "of the Invoker", _a("cloth"), I), ("Great Curled Horn", "off_hand", "of the Prophet", None, H)],
     "The Twelfth Bearer": [("Bearer's Good Shoulder", "shoulder", "of the Champion", _a("plate"), S), ("Rope-Worn Gloves", "hands", "of the Monkey", _a("leather"), A), ("Pallbearer's Beam", "two_hand", "of the Champion", _w("mace_2h"), S), ("Marching Band Ring", "ring", "of the Eagle", None, X)],
     "The Doorkeeper": [("Lintel Shield", "off_hand", "of the Defender", _w("shield"), S), ("Forgotten Visitor's Cloak", "back", "of the Sorcerer", _a("cloth"), I), ("Latch-Iron Bracers", "wrist", "of the Champion", _a("plate"), S), ("Stranger's House Key", "neck", "of the Tiger", None, A)],

@@ -255,7 +255,7 @@ SETS = {
                     buff("Good Dog", "crit", 14, 5, 3, damage_dealt_pct=5)),
     "ds_cv_arena": ("The Empty Stands", "caverns_deeps", ("Sand-Scoured Spaulders", "Vault-Hinge Legplates", "Coal-Black Smith's Gloves"), DE,
                     shield("The Performer's Outfit", "struck", 12, 6, 3, 8)),
-    "ds_cv_street": ("Last One Out", "caverns_deeps", ("Empty Arena Laurel", "Ancient Hide Leggings", "Bidder's Raised Hand"), AGI,
+    "ds_cv_street": ("Last One Out", "caverns_deeps", ("Empty Arena Laurel", "City-Beast Hide Leggings", "Bidder's Raised Hand"), AGI,
                      buff("The Auctioneer's Finery", "crit", 16, 5, 3, haste=5, damage_dealt_pct=4)),
     "ds_cv_grave": ("Come and Sit Down", "caverns_deeps", ("Shroud of the First", "Leaf-Drift Hood", "Darkroom Wraps"), SPI,
                     ward("Good Company", 14, 5, 3, 7)),

@@ -76,7 +76,7 @@ TRINKETS = {
                        pct("on_crit", 16, 4, "my2_odds", "Long Odds", 3, {"attack_power": 270}, "Your critical strikes have a 16% chance to pay out: 270 Attack Power for 3 turns. Can't happen again for 4 turns.")),
     "The Endless Storm": ("Short Chain's Last Link", "c_nafi", "It's been pulled out as thin as a needle.",
                               proc("on_damage_cast", 13, 5, "Your damaging spells have a 13% chance to set it off: up to 2 other enemies take 42% as much Nature damage. Can't happen again for 5 turns.", splash_damage={"pct": 0.42, "school": "nature", "max_targets": 2})),
-    "The First Axe": ("Worn Whetstone", "a_crit", "It's been down that edge every night since before there were nights.",
+    "The First Axe": ("Hollowed Whetstone", "a_crit", "It's been down that edge every night since before there were nights.",
                                     pct("on_crit", 16, 4, "my2_whet", "Keen", 3, {"attack_power": 150, "haste": 60}, "Your critical strikes have a 16% chance to whet your edge: 150 Attack Power and 6% more haste for 3 turns. Can't happen again for 4 turns.")),
     "The Last Examiner": ("Black Seal of Merit", "c_hit", "He's only ever given out the one.",
                                  pct("on_damage_cast", 14, 5, "my2_star", "Well Done", 4, {"spell_power": 125}, "Your damaging spells have a 14% chance to earn a gold star: 125 Spell Power for 4 turns. Can't happen again for 5 turns.")),

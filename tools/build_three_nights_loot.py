@@ -141,7 +141,7 @@ LOOT = {
         ("Lamplight Dirk", "main_hand", "dagger", "m_crit", "It's no good at all for stabbing. It's very good for finding the place.", N),
         ("Green Light Totem", "ranged", "totem", "h_both", "Leave it on the landing, where they can see it from the bed.",
          pct("on_damage_or_heal_cast", 13, 5, "tn_green_light", "On the Landing", 3, {"damage_dealt_pct": 5, "healing_done_pct": 6}, "Your damaging and healing spells have a 13% chance to put a light On the Landing: 5% more damage and 6% more healing for 3 turns. Can't happen again for 5 turns.")),
-        ("Ancient Lamp Oil", "trinket", ACC, "m_crit", "It's enough for one more night, if you turn it right down.",
+        ("Lantern King's Lamp Oil", "trinket", ACC, "m_crit", "It's enough for one more night, if you turn it right down.",
          hot("on_heal_cast", 15, 3, "tn_old_oil", "Turned Right Down", 4, 2.2, "Your heals have a 15% chance to leave a light on the ally, Turned Right Down, healing them again over 4 turns, growing with your healing power. Can't happen again for 3 turns.")),
         ("Blinding Sunspot", "trinket", ACC, "c_bighaste", "Look away. No, it's come with you.",
          dot("on_damage_cast", 14, 3, "tn_spot", "Burned In", 4, "holy", 2.6, "Your damaging spells have a 14% chance to be Burned In, dealing holy damage over 4 turns that grows with your spell power. Can't happen again for 3 turns.")),
