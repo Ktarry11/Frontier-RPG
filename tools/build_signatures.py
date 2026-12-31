@@ -259,16 +259,17 @@ def main():
                 item["identity"] = ident
                 bad += G.audit_item(trade, sid, item)
                 item["required_level"], item["sell_price"] = LEVEL[i], (300, 1500, 4000, 8000)[i // 2]
-                fit_to_curve(item, .85 if i == 7 else 1.0)      # the same budget as anybody's, to the point
+                fit_to_curve(item, .85 if i == 7 or (kind in ("totem", "idol", "libram") and LEVEL[i] >= 40) else 1.0)      # the same budget as anybody's, to the point
                 like = (trade == "engineering" and pictures.get((trade, o["slot"]))) or pictures.get((o["slot"], o.get("armor_type") if not weapon else kind)) or pictures.get((o["slot"], None if weapon else "cloth"))
                 if like:
                     near = sorted(like, key=lambda x: (abs(x[0] - ILVL[i]), x[1]))[:12]
                     item["icon_id"] = near[(n * 5 + i) % len(near)][1]
                 if trade == "engineering" and kind == "head":
                     item["icon_id"] = f"gear_wow_head_goggles_{worn}_{(15, 24, 33, 42, 51, 58)[(n + (i > 2) * 3) % 6]}"
-                if i == 7:                                      # a little something of its own, and it pays for it
+                relic = kind in ("totem", "idol", "libram") and LEVEL[i] >= 40       # a relic does something, like a trinket (qa_quest_overhaul)
+                if i == 7 or relic:                             # a little something of its own, and it pays for it
                     fits = "heal" if "heal" in ident or ident == "mender" else "int" if G.IDENTITIES[ident][1] == "int_caster" else does_for if does_for not in ("int", "heal") else "tank" if ident in ("tank_any", "bear") else "agi"
-                    item["proc"] = proc(fits, {"tank": ("bloom", "ward", own), "heal": ("calm", "bloom", "holy"), "int": (own, "calm", own, "fury"), "agi": (own, "fury"), "str": (own, "fury")}[fits][n % (4 if fits == "int" else 3 if fits in ("tank", "heal") else 2)], 3, name, sid)
+                    item["proc"] = proc(fits, {"tank": ("bloom", "ward", own), "heal": ("calm", "bloom", "holy"), "int": (own, "calm", own, "fury"), "agi": (own, "fury"), "str": (own, "fury")}[fits][n % (4 if fits == "int" else 3 if fits in ("tank", "heal") else 2)], 3 if i == 7 else i // 2, name, sid)
             elif kind == "trinket":
                 role, does = what.split("-")
                 look = next((v for k, v in PICTURES.items() if k in name.lower()), None) or CARVED[(n * 3 + i) % len(CARVED)]

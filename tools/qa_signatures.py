@@ -106,7 +106,8 @@ def main():
             check(MAKES[made](out, S), f"{sid} ({r['name']}): that isn't {made}")
             if out["kind"] in ("fixed", "armor", "weapon"):
                 check(thing.item_level <= 60 and thing.rarity in ("uncommon", "rare") and thing in me.inventory and thing.name == r["name"], f"{sid} is a bad piece")
-                check(bool(thing.proc) == (out["kind"] == "fixed" or r["skill_required"] == 300), f"{sid} proc")
+                relic = getattr(thing, "weapon_type", None) in ("totem", "idol", "libram") and thing.item_level >= 42      # a relic does something from 40 on
+                check(bool(thing.proc) == (out["kind"] == "fixed" or r["skill_required"] == 300 or relic), f"{sid} proc")
                 from entities.item_budget import budget_ratio
                 got = budget_ratio(out["item"])
                 check(got is None or out["kind"] == "fixed" or got <= 1.12, f"{sid} spends {got} of its budget")

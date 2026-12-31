@@ -258,6 +258,14 @@ def worth(char):
     return base
 
 
+def shown(char):
+    """What his Retaliation hits for, for the sheet and Payback Stance: 0 if he hasn't got it. The stance takes 15% off, and it's in the number already once he's in it."""
+    book = getattr(char, "ability_book", None)
+    if not is_legionnaire(char) or spec_of(char) not in (REQUITAL, None) or book is None or not any(a.ability_id == P + "payback_stance" for a in char.get_learned_abilities()):
+        return 0
+    return int(worth(char) * (1.0 if in_payback(char) else .85))
+
+
 def answer(engine, char, foe, share=1.0, what="Retaliation"):
     """He gives a blow back. Half of it's turned by his temper to begin with; talents turn the rest."""
     base = worth(char) * share

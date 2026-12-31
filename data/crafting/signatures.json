@@ -30707,11 +30707,11 @@
      "weapon_type": "totem",
      "stat_template": "agi_physical",
      "primary_stats": {
-      "agility": 6
+      "agility": 5
      },
      "secondary_stats": {
-      "attack_power": 13,
-      "crit_chance_physical": 6
+      "attack_power": 11,
+      "crit_chance_physical": 5
      },
      "armor_value": 0,
      "required_level": 40,
@@ -30722,7 +30722,16 @@
      "weapon_damage_min": 0,
      "weapon_damage_max": 0,
      "attack_speed": 0.0,
-     "block_value": 0
+     "block_value": 0,
+     "proc": {
+      "trigger": "on_weapon_swing",
+      "chance": 12,
+      "icd": 3,
+      "damage_flat": 50,
+      "school": "nature",
+      "power": "attack",
+      "describe": "Your attacks have a 12% chance to strike for 50 Nature damage. Can't happen again for 3 turns."
+     }
     }
    }
   },
@@ -35179,11 +35188,11 @@
      "weapon_type": "libram",
      "stat_template": "spi_healer",
      "primary_stats": {
-      "intellect": 6,
-      "spirit": 5
+      "intellect": 5,
+      "spirit": 4
      },
      "secondary_stats": {
-      "healing_power": 27
+      "healing_power": 23
      },
      "armor_value": 0,
      "required_level": 54,
@@ -35194,7 +35203,23 @@
      "weapon_damage_min": 0,
      "weapon_damage_max": 0,
      "attack_speed": 0.0,
-     "block_value": 0
+     "block_value": 0,
+     "proc": {
+      "trigger": "on_heal_cast",
+      "chance": 10,
+      "icd": 4,
+      "apply_effect": {
+       "effect_id": "sig_yiannis_paladin_275",
+       "name": "Chania Harbor Libram",
+       "effect_type": "buff",
+       "duration": 3,
+       "stat_mods": {
+        "crit_rating": 26
+       },
+       "on_target": false
+      },
+      "describe": "Your healing spells have a 10% chance to give you 26 Crit Rating for 3 turns. Can't happen again for 4 turns."
+     }
     }
    }
   },

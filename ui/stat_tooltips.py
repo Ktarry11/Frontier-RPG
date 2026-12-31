@@ -180,6 +180,14 @@ def stat_tooltip(member, stat_id):
     if stat_id == "block":
         both = stat_tooltip(member, "block_chance") + stat_tooltip(member, "block_value")
         return both if getattr(member, "block_chance", 0) else both[:2] + [("You need a shield to block.", "dim")]
+    if stat_id == "retaliation":
+        from combat import force as _force
+        from combat.retaliation import more
+        lines = [(f"Retaliation {_force.shown(member):,}", "title"), ("In Payback Stance, about how hard you hit back at whoever hits you, before their armor. A dodge or a parry hits back for half.", "body"),
+                 ("It grows with your weapon and Attack Power, and with your Force in a fight.", "dim")]
+        if more(member) > 0:
+            lines.append((f"  +{more(member) * 100:.0f}% from gear, gems and runes", "good"))
+        return lines
     if stat_id == "expertise":
         from entities.monster import expertise_of
         n = expertise_of(member)

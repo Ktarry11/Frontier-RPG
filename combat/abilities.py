@@ -1477,7 +1477,7 @@ class Ability:
         lines.extend(self.posture_lines())
         if self.ability_id == "legionnaire_payback_stance" and caster is not None and hasattr(caster, "attack_power"):
             from combat import force as _force
-            back = _force.worth(caster) * (1.0 if _force.in_payback(caster) else .85)          # the stance takes 15% off, and it's in the number once he's in it
+            back = _force.shown(caster)
             if back >= 1:
                 lines.append(f"Your Retaliation hits for about {int(back)} with your gear")
         # what it will roughly do for THIS caster (estimate_line)

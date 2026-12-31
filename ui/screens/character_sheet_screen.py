@@ -304,6 +304,9 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
                                  ("Magic Resistance", f"{d['magic_resistance']}", "magic_resistance"), ("  takes off spells", f"{player.get_magic_reduction_percent():.1f}%", "magic_resistance"),
                                  ("Dodge", derived["dodge"], "dodge"), ("Block", derived["block"], "block"), ("Parry", derived["parry"], "parry")):
             b = self._row(screen, x2, b, half, name, value, tip=tip)
+        from combat import force as _force
+        if _force.shown(player):                               # a Legionnaire tank's (a friend of Kyle's, 31 Dec 2026: "Retaliation damage I don't see on anything")
+            b = self._row(screen, x2, b, half, "Retaliation", f"{_force.shown(player):,}", tip="retaliation")
         # MP5 AND HP5, by the names people look for (a friend of Kyle's, 22 Dec 2026: "I tried to find a stat for mp5 and hp5
         # but couldn't locate them")
         a = self._title(screen, L.x + 2, a + 12, half, "Regeneration")
