@@ -48,6 +48,9 @@ RECRUIT_DRINK_BELOW = 0.40
 DRINKS = [(1, 420, 20), (10, 736, 22), (20, 1391, 24), (30, 2101, 26), (38, 2861, 30), (46, 3854, 34), (55, 5357, 38)]
 
 
+GEAR = "geared"
+
+
 def drink_for(level):
     return max((d for d in DRINKS if d[0] <= level), key=lambda d: d[0])
 REST_BELOW = float(os.environ.get("REST_BELOW", 0.6))
@@ -93,8 +96,11 @@ def main():
     ap.add_argument("--runs", type=int, default=3)
     ap.add_argument("--only", default="")
     ap.add_argument("--shard", default="0/1")
+    ap.add_argument("--gear", default="geared", help="the party's gear (tools/sim_endgame.py): h71 is raid gear, which is what anybody in Thunvald has got")
     ap.add_argument("--json", default="")
     args = ap.parse_args()
+    global GEAR
+    GEAR = args.gear
     import sim_endgame as SE
     import sim_viability as V
     from entities.loot_generator import LootGenerator
@@ -156,7 +162,7 @@ def main():
                     runs.append({"error": "no spawns"})
                     break
                 with SE.quiet():
-                    chars = [V.make(s, r, top, "geared", gen) for r, s in SE.PARTY]
+                    chars = [V.make(s, r, top, GEAR, gen) for r, s in SE.PARTY]
                 for i, c in enumerate(chars):
                     c.name = f"P{i}"
                 roles = {id(c): r for c, (r, _s) in zip(chars, SE.PARTY)}
