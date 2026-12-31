@@ -577,7 +577,7 @@ class CreatureManager:
     #: 25 (lesser), 50, or 100 (greater). True is read as 50.
 
     def get_random_creature(self, zone_name, location_type="open_zone", subzone_name=None, quest_targets=None,
-                            beast_lure=False):
+                            beast_lure=False, tracked=None):
         """Get a random weighted creature from an encounter table.
 
         quest_targets (optional set of creature names): kill targets of the player's active, unfinished
@@ -625,6 +625,8 @@ class CreatureManager:
             ]
             wanted_rares = [n for n in rare_names if n in quest_targets]
             rare_chance = self.QUEST_RARE_SPAWN_CHANCE if wanted_rares else self.RARE_SPAWN_CHANCE
+            if tracked and tracked[0] in rare_names:                # following its tracks (world/tracking.py)
+                wanted_rares, rare_chance = [tracked[0]], max(rare_chance, self.RARE_SPAWN_CHANCE * 3)
             if rare_names and random.random() < rare_chance:
                 chosen_creature = random.choice(wanted_rares or rare_names)
                 creature = self.spawn_creature(chosen_creature, zone_name=zone_name)
@@ -647,6 +649,8 @@ class CreatureManager:
             boost = 1.0 + (50 if beast_lure is True else float(beast_lure)) / 100.0
             weights = [w * (boost if classify(n)[0] in SKINNABLE else 1.0)
                        for n, w in zip(creatures, weights)]
+        if tracked:
+            weights = [w * (tracked[1] if n == tracked[0] else 1.0) for n, w in zip(creatures, weights)]
         chosen_creature = random.choices(creatures, weights=weights, k=1)[0]
         
         # Spawn creature

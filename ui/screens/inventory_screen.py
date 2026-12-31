@@ -14,6 +14,7 @@ shuffling, no shared player backpack. Currency IS still shared across the
 party (Party.copper) - that split is deliberate, see entities/party.py.
 """
 import pygame
+from world.party_trades import label as _trade_label
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_DARK_GRAY, COLOR_GOLD, COLOR_LIGHT_GRAY
 from ui.theme import ITEM_LEVEL
 from core.game_states import GameState
@@ -1465,7 +1466,7 @@ class InventoryScreen(BaseScreen):
         # Profession skill line, so gaining skill from gathering shows here as well as in the professions panel.
         # Small type and cut to the screen: with every trade learned it ran under the Close button.
         skills = subject.profession_skills or {}
-        skill_parts = [f"{prof.replace('_', ' ').title()}: {level}" for prof, level in skills.items()]
+        skill_parts = [f"{_trade_label(prof)}: {level}" for prof, level in skills.items()]
         skill_line = "  ".join(skill_parts) if skill_parts else "No gathering professions learned yet."
         skill_line = self.renderer.truncate(skill_line, WIDE_PANEL.width - 110, size="small")
         self.renderer.draw_text(screen, skill_line, (MATERIALS_START_X, 112), size="small", color=CREAM_DIM)
@@ -1528,7 +1529,7 @@ class InventoryScreen(BaseScreen):
             material.name,
             # What it is FOR, and nothing about "tiers". Kyle, 10 Nov: the card "dont need to
             # advertise its 'mid-tier'".
-            material.profession.replace("_", " ").title(),
+            _trade_label(material.profession),
         ]
         if material.description:
             lines.extend(self.renderer.wrap_text(material.description, BODY_W, size="small"))

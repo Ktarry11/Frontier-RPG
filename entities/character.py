@@ -429,6 +429,7 @@ class Character(StatusEffectMixin):
         self.food_buff = None      # (consumable, remaining_duration)
         # what F and Q eat and drink first, picked in the overworld's food picker: {"meal": id, "drink": id}
         self.rest_choice = {}
+        self.camps = {"at": -99.0, "places": []}          # when you last pitched a tent, and where you ever have (world/camp.py)
         #: a cooked DRINK's buff (Kyle, 16 Nov 2026: "cooking we can have a food buff and a drink buff!"): its own slot,
         #: so a meal and a drink stack, as in WoW
         self.drink_buff = None
@@ -4963,6 +4964,7 @@ class Character(StatusEffectMixin):
             "battle_buff": _buff_to_data(self.battle_buff),
             "food_buff": _buff_to_data(self.food_buff),
             "rest_choice": dict(getattr(self, "rest_choice", None) or {}),
+            "camps": {"at": float((getattr(self, "camps", None) or {}).get("at", -99.0)), "places": list((getattr(self, "camps", None) or {}).get("places", []))},
             "drink_buff": _buff_to_data(getattr(self, "drink_buff", None)),
             "ammo_buff": _buff_to_data(self.ammo_buff),
             "oil_buff": _buff_to_data(getattr(self, "oil_buff", None)),
@@ -5150,6 +5152,8 @@ class Character(StatusEffectMixin):
         char.guardian_buff = _buff_from_data(data.get("guardian_buff"))
         char.battle_buff = _buff_from_data(data.get("battle_buff"))
         char.food_buff = _buff_from_data(data.get("food_buff"))
+        kept = data.get("camps") if isinstance(data.get("camps"), dict) else {}
+        char.camps = {"at": float(kept.get("at", -99.0)), "places": [str(z) for z in kept.get("places") or []]}
         char.rest_choice = {k: v for k, v in (data.get("rest_choice") or {}).items() if k in ("meal", "drink")}
         char.drink_buff = _buff_from_data(data.get("drink_buff"))
         char.ammo_buff = _buff_from_data(data.get("ammo_buff"))

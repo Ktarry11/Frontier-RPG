@@ -9,6 +9,7 @@ Recipe, Requires level 1". The bag's card already said more; both now draw from 
     potion's effect, an enchantment's bonus, a material's use;
   * the materials one craft takes.
 """
+from world.party_trades import label as _trade_label
 GREY, RED, GREEN, BLUE, GOLD, STAT = ((170, 170, 170), (220, 70, 70), (120, 220, 140), (130, 180, 220),
                                       (200, 200, 140), (120, 200, 120))
 KNOWN = (150, 205, 245)
@@ -101,7 +102,7 @@ def _effect_lines(out):
 def who_knows(recipe_id, profession, skill, party):
     """[(text, color)]: everybody in the party with the trade, and whether they know this one already. Kyle, 30 Dec 2026: "with recipes it should state if we
     know them already"."""
-    out, trade = [], profession.replace("_", " ").title()
+    out, trade = [], _trade_label(profession)
     for m in getattr(party, "members", None) or ():
         name = str(m.name).split()[0]
         if m.knows_recipe(recipe_id):
@@ -134,7 +135,7 @@ def recipe_lines(item, subject=None, show_state=True, party=None):
         met = True
         if subject is not None:
             met = subject.knows_profession(profession) and subject.profession_skills.get(profession, 0) >= skill
-        lines.append((f"Requires {profession.replace('_', ' ').title()} ({skill})", GREY if met else RED))
+        lines.append((f"Requires {_trade_label(profession)} ({skill})", GREY if met else RED))
         if data.get("specialisation"):
             # an exclusive recipe (world/specialisations.py)
             from world import specialisations as _spec
@@ -145,7 +146,7 @@ def recipe_lines(item, subject=None, show_state=True, party=None):
             lines.extend(who_knows(recipe_id, profession, skill, party))
         elif subject is not None and show_state and not subject.knows_recipe(recipe_id):
             if not subject.knows_profession(profession):
-                lines.append((f"You have not learned {profession.replace('_', ' ').title()}.", RED))
+                lines.append((f"You have not learned {_trade_label(profession)}.", RED))
             elif not met:
                 lines.append((f"Your skill: {subject.profession_skills.get(profession, 0)}", (170, 120, 120)))
     out = data.get("output") or {}

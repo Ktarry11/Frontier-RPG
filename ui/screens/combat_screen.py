@@ -1424,7 +1424,7 @@ class CombatScreen(BaseScreen):
         from entities.consumable import NOT_IN_A_FIGHT
         if getattr(consumable, "consumable_type", None) not in NOT_IN_A_FIGHT:
             return False
-        self.message_log.append("You can't eat or drink in a fight.")
+        self.message_log.append("You can't pitch a tent in a fight." if consumable.consumable_type == "tent" else "You can't eat or drink in a fight.")
         return True
 
     def _use_extra_slot(self, extra_slot):

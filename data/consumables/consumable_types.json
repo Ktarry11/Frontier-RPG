@@ -15898,7 +15898,10 @@
       "sell_price": 188,
       "buff_category": null,
       "consumable_type": "bandage",
-      "description": "Heals 1590 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns.",
+      "grants": {
+        "haste_rating": 60
+      },
+      "description": "Heals 1590 over 3 turns, or all at once outside a fight. It gives 60 Haste Rating while it's working. Whoever you put it on can't be bandaged again for 15 turns.",
       "needs_zone": "Skarhavn"
     },
     {
@@ -15914,11 +15917,14 @@
       "sell_price": 188,
       "buff_category": null,
       "consumable_type": "bandage",
+      "grants": {
+        "armor_pct": 12
+      },
       "cleanse": [
         "bleed",
         "poison"
       ],
-      "description": "It's clean. It'll go round you about four times. Heals 1869 over 3 turns, or all at once outside a fight. It stops any bleeding, and it draws out any poison. Whoever you put it on can't be bandaged again for 15 turns.",
+      "description": "It's clean. It'll go round you about four times. Heals 1869 over 3 turns, or all at once outside a fight. It stops any bleeding, and it draws out any poison. It gives 12% more armor while it's working. Whoever you put it on can't be bandaged again for 15 turns.",
       "needs_zone": "Skarhavn"
     },
     {
@@ -16012,6 +16018,409 @@
       "description": "Heals 744 over 3 turns, or all at once outside a fight. It clears any disease. Whoever you put it on can't be bandaged again for 15 turns."
     },
     {
+      "consumable_id": "fa_cotton_bandage",
+      "name": "Cotton Bandage",
+      "effect_value": 126,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 6,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 26,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 126 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_cotton_bandage",
+      "name": "Heavy Cotton Bandage",
+      "effect_value": 198,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 10,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 38,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 198 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_hempen_bandage",
+      "name": "Hempen Bandage",
+      "effect_value": 192,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 13,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 47,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "armor_pct": 5
+      },
+      "description": "Heals 192 over 3 turns, or all at once outside a fight. It gives 5% more armor while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_hempen_bandage",
+      "name": "Heavy Hempen Bandage",
+      "effect_value": 297,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 17,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 59,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "armor_pct": 5
+      },
+      "description": "Heals 297 over 3 turns, or all at once outside a fight. It gives 5% more armor while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_spidersilk_bandage",
+      "name": "Spidersilk Bandage",
+      "effect_value": 342,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 25,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 83,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "cleanse": [
+        "bleed"
+      ],
+      "description": "Heals 342 over 3 turns, or all at once outside a fight. It stops any bleeding. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_spidersilk_bandage",
+      "name": "Heavy Spidersilk Bandage",
+      "effect_value": 477,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 29,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 95,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "cleanse": [
+        "bleed"
+      ],
+      "description": "Heals 477 over 3 turns, or all at once outside a fight. It stops any bleeding. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_gossamer_bandage",
+      "name": "Gossamer Bandage",
+      "effect_value": 444,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 34,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 110,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "dodge_rating": 25
+      },
+      "description": "Heals 444 over 3 turns, or all at once outside a fight. It gives 25 Dodge Rating while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_gossamer_bandage",
+      "name": "Heavy Gossamer Bandage",
+      "effect_value": 615,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 38,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 122,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "dodge_rating": 25
+      },
+      "description": "Heals 615 over 3 turns, or all at once outside a fight. It gives 25 Dodge Rating while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_thistledown_bandage",
+      "name": "Thistledown Bandage",
+      "effect_value": 537,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 41,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 131,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "damage_taken_pct": -0.05
+      },
+      "description": "Heals 537 over 3 turns, or all at once outside a fight. It gives 5% less damage taken while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_thistledown_bandage",
+      "name": "Heavy Thistledown Bandage",
+      "effect_value": 747,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 45,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 143,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "damage_taken_pct": -0.05
+      },
+      "description": "Heals 747 over 3 turns, or all at once outside a fight. It gives 5% less damage taken while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_dusk_velvet_bandage",
+      "name": "Dusk Velvet Bandage",
+      "effect_value": 570,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 43,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 137,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "shadow_resistance": 25
+      },
+      "description": "Heals 570 over 3 turns, or all at once outside a fight. It gives 25 Shadow Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_dusk_velvet_bandage",
+      "name": "Heavy Dusk Velvet Bandage",
+      "effect_value": 789,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 47,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 149,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "shadow_resistance": 25
+      },
+      "description": "Heals 789 over 3 turns, or all at once outside a fight. It gives 25 Shadow Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_frostweave_bandage",
+      "name": "Frostweave Bandage",
+      "effect_value": 636,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 47,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 149,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "cleanse": [
+        "burn"
+      ],
+      "description": "Heals 636 over 3 turns, or all at once outside a fight. It puts out any burning. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_frostweave_bandage",
+      "name": "Heavy Frostweave Bandage",
+      "effect_value": 885,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 51,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 161,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "cleanse": [
+        "burn"
+      ],
+      "description": "Heals 885 over 3 turns, or all at once outside a fight. It puts out any burning. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_emberweave_bandage",
+      "name": "Emberweave Bandage",
+      "effect_value": 651,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 48,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 152,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "frost_resistance": 25
+      },
+      "description": "Heals 651 over 3 turns, or all at once outside a fight. It gives 25 Frost Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_emberweave_bandage",
+      "name": "Heavy Emberweave Bandage",
+      "effect_value": 912,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 52,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 164,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "frost_resistance": 25
+      },
+      "description": "Heals 912 over 3 turns, or all at once outside a fight. It gives 25 Frost Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_moonsilk_bandage",
+      "name": "Moonsilk Bandage",
+      "effect_value": 777,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 54,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "mana_pct": 8,
+      "description": "Heals 777 over 3 turns, or all at once outside a fight. It gives back 8% of their mana too. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_moonsilk_bandage",
+      "name": "Heavy Moonsilk Bandage",
+      "effect_value": 1092,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 58,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 182,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "mana_pct": 8,
+      "description": "Heals 1092 over 3 turns, or all at once outside a fight. It gives back 8% of their mana too. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_felcloth_bandage",
+      "name": "Felcloth Bandage",
+      "effect_value": 852,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 57,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 179,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "fire_resistance": 25
+      },
+      "description": "Heals 852 over 3 turns, or all at once outside a fight. It gives 25 Fire Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_felcloth_bandage",
+      "name": "Heavy Felcloth Bandage",
+      "effect_value": 1158,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 188,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "fire_resistance": 25
+      },
+      "description": "Heals 1158 over 3 turns, or all at once outside a fight. It gives 25 Fire Resistance while it's working. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_mournweave_bandage",
+      "name": "Heavy Mournweave Bandage",
+      "effect_value": 1590,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 188,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "description": "Heals 1590 over 3 turns, or all at once outside a fight. Whoever you put it on can't be bandaged again for 15 turns."
+    },
+    {
+      "consumable_id": "fa_heavy_stormweave_bandage",
+      "name": "Heavy Stormweave Bandage",
+      "effect_value": 1776,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 188,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "haste_rating": 60
+      },
+      "description": "Heals 1776 over 3 turns, or all at once outside a fight. It gives 60 Haste Rating while it's working. Whoever you put it on can't be bandaged again for 15 turns.",
+      "needs_zone": "Skarhavn"
+    },
+    {
+      "consumable_id": "fa_titanweave_bandage",
+      "name": "Titanweave Bandage",
+      "effect_value": 1683,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 188,
+      "buff_category": null,
+      "consumable_type": "bandage",
+      "grants": {
+        "armor_pct": 12
+      },
+      "description": "Heals 1683 over 3 turns, or all at once outside a fight. It gives 12% more armor while it's working. Whoever you put it on can't be bandaged again for 15 turns.",
+      "needs_zone": "Skarhavn"
+    },
+    {
       "consumable_id": "fa_travelers_kit",
       "name": "Traveler's Field Kit",
       "effect_value": 144,
@@ -16090,6 +16499,105 @@
       "consumable_type": "bandage",
       "whole_party": true,
       "description": "There's enough in it for the whole party: 936 health each over 3 turns, or all at once outside a fight. Nobody who's had some can be bandaged again for 15 turns.",
+      "needs_zone": "Skarhavn"
+    }
+  ],
+  "tents": [
+    {
+      "consumable_id": "fa_linen_tent",
+      "name": "Linen Tent",
+      "effect_value": 25,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 10,
+      "cooldown_seconds": 5,
+      "stack_limit": 1,
+      "vendor_price": 0,
+      "sell_price": 0,
+      "buff_category": null,
+      "consumable_type": "tent",
+      "picture": "assets/buildings/moj_tent_small.png",
+      "description": "Yours to keep. Pitch it anywhere outdoors: everybody's back to full health and mana, and anybody who's down gets up. Under level 60 you wake rested, and at 60 it's 5 Stamina and 5 Spirit for an hour. You can camp once every 20 minutes."
+    },
+    {
+      "consumable_id": "fa_wool_tent",
+      "name": "Wool Tent",
+      "effect_value": 40,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 20,
+      "cooldown_seconds": 5,
+      "stack_limit": 1,
+      "vendor_price": 0,
+      "sell_price": 0,
+      "buff_category": null,
+      "consumable_type": "tent",
+      "picture": "assets/buildings/dw_canvas_tent.png",
+      "description": "Yours to keep. Pitch it anywhere outdoors: everybody's back to full health and mana, and anybody who's down gets up. Under level 60 you wake rested, and at 60 it's 8 Stamina and 8 Spirit for an hour. You can camp once every 20 minutes."
+    },
+    {
+      "consumable_id": "fa_silk_pavilion",
+      "name": "Silk Pavilion",
+      "effect_value": 55,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 32,
+      "cooldown_seconds": 5,
+      "stack_limit": 1,
+      "vendor_price": 0,
+      "sell_price": 0,
+      "buff_category": null,
+      "consumable_type": "tent",
+      "picture": "assets/buildings/fm_field_tent.png",
+      "description": "Yours to keep. Pitch it anywhere outdoors: everybody's back to full health and mana, and anybody who's down gets up. Under level 60 you wake rested, and at 60 it's 11 Stamina and 11 Spirit for an hour. You can camp once every 20 minutes."
+    },
+    {
+      "consumable_id": "fa_mageweave_pavilion",
+      "name": "Mageweave Pavilion",
+      "effect_value": 70,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 45,
+      "cooldown_seconds": 5,
+      "stack_limit": 1,
+      "vendor_price": 0,
+      "sell_price": 0,
+      "buff_category": null,
+      "consumable_type": "tent",
+      "picture": "assets/tiles/sky/props/ff_patched_tent.png",
+      "description": "Yours to keep. Pitch it anywhere outdoors: everybody's back to full health and mana, and anybody who's down gets up. Under level 60 you wake rested, and at 60 it's 14 Stamina and 14 Spirit for an hour. You can camp once every 20 minutes."
+    },
+    {
+      "consumable_id": "fa_runecloth_tent",
+      "name": "Runecloth Tent",
+      "effect_value": 85,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 55,
+      "cooldown_seconds": 5,
+      "stack_limit": 1,
+      "vendor_price": 0,
+      "sell_price": 0,
+      "buff_category": null,
+      "consumable_type": "tent",
+      "picture": "assets/buildings/mg_tauren_tent.png",
+      "description": "Yours to keep. Pitch it anywhere outdoors: everybody's back to full health and mana, and anybody who's down gets up. Under level 60 you wake rested, and at 60 it's 17 Stamina and 17 Spirit for an hour. You can camp once every 20 minutes."
+    },
+    {
+      "consumable_id": "fa_stormweave_pavilion",
+      "name": "Stormweave Pavilion",
+      "effect_value": 100,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 1,
+      "vendor_price": 0,
+      "sell_price": 0,
+      "buff_category": null,
+      "consumable_type": "tent",
+      "picture": "assets/buildings/lh_command_tent.png",
+      "description": "Yours to keep. Pitch it anywhere outdoors: everybody's back to full health and mana, and anybody who's down gets up. Under level 60 you wake rested, and at 60 it's 20 Stamina and 20 Spirit for an hour. You can camp once every 20 minutes.",
       "needs_zone": "Skarhavn"
     }
   ]

@@ -2,7 +2,7 @@
 "+5% proc chance in your own halls, rising with the hall's level"; Kyle, 12 Dec 2026, picked the crafting bonus).
 
 While you're in your town and a finished hall for a profession stands there (catalog.HALLS; blacksmithing's hall is
-the smithy, First Aid's is the healer's house), crafting that profession has a HALL_CHANCE % chance to make one more of a material or a consumable, the
+the smithy, Survival's is the healer's house), crafting that profession has a HALL_CHANCE % chance to make one more of a material or a consumable, the
 same "and one more besides" a specialist's perk gives. It never stacks into two extras: if the perk already made one,
 the hall adds nothing. Hall levels come with building upgrades.
 """

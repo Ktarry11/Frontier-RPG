@@ -17,6 +17,7 @@ Rewards are titles (Collection title entries made here, merged into world/collec
 catalogue entries, world/town/catalog.items). Hidden zones and hidden dungeons are never named.
 """
 import json
+from world.party_trades import label as _trade_label
 import math
 import time
 from pathlib import Path
@@ -108,7 +109,7 @@ def all_achievements():
     except Exception:          # noqa: BLE001
         profs = []
     for prof in profs:
-        pn = prof.replace("_", " ").title()
+        pn = _trade_label(prof)
         for rank, (label, rar) in zip((75, 150, 225, 300, 325, 350)[:4 + _past_300(prof)], (("Apprentice", "common"), ("Journeyman", "common"),
                                                           ("Expert", "uncommon"), ("Artisan", "rare"), ("Master", "epic"), ("Grandmaster", "legendary"))):
             _a(out, f"prof_{prof}_{rank}", "Professions", f"{label} {pn}", f"Reach {rank} skill in {pn}.", rar,
@@ -393,6 +394,10 @@ def _more(out):
            f"Make {n:,} {'thing' if n == 1 else 'things'} with your professions.",
            "common" if n < 250 else "uncommon" if n < 1000 else "rare" if n < 5000 else "epic", n, ("tally", "crafted"),
            title)
+    # CAMPS (world/camp.py): the first tent you pitch in each country
+    for n, title in ((1, None), (10, None), (25, "the Wayfarer"), (60, None), (120, "Who Sleeps Anywhere")):
+        _a(out, f"camps_{n}", "Professions", "A Night Outdoors" if n == 1 else f"Camped in {n} Countries", "Pitch a tent anywhere outdoors." if n == 1 else f"Pitch a tent in {n} different countries.",
+           "common" if n < 10 else "uncommon" if n < 25 else "rare" if n < 120 else "epic", n, ("tally", "camps"), title)
     # STAT THRESHOLDS: anyone in the party reaching a number (Kyle: "party member goes over x stat", and "We can have a
     # few ranks. So that way it's fresh, geared, etc"). Four ranks each, set against what a level 60 actually has
     # (tools/sim_matrix.build, measured 12 Dec 2026): FRESH is a new 60 in quest gear, GEARED is a good set of blues,

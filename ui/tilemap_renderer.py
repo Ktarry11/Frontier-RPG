@@ -1327,6 +1327,12 @@ class TilemapRenderer:
                 cx, cy = camera.world_to_screen(x, y, self.tile_size)
                 self._glint(screen, sid, cx + viewport_rect.x + self.tile_size // 2, cy + viewport_rect.y + self.tile_size // 2)
 
+        # YOUR TENT, with its fire lit (world/camp.py), under everybody's feet but over the ground
+        from world.camp import standing
+        camp = standing(tilemap.name)
+        if camp:
+            self._draw_camp(screen, camera, viewport_rect, camp)
+
         # Draw player position
         if player_pos:
             # player_draw_pos: where the player is DRAWN, part way between two tiles while a step
@@ -2567,6 +2573,41 @@ class TilemapRenderer:
         surf = self._effect("light", light.get("layer", "sun_rays"), (viewport_rect.width, viewport_rect.height), k)
         if surf is not None:
             screen.blit(surf, viewport_rect.topleft, special_flags=pygame.BLEND_ADD)
+
+    #: how tall a pitched tent is, in tiles, and its fire
+    TENT_TALL, FIRE_TALL, FIRE_ART = 4.2, 1.5, "assets/tiles/burning_blade_coven/props/campfire_ring.png"
+
+    def _draw_camp(self, screen, camera, viewport_rect, camp):
+        import math
+        import time
+        ts = self.tile_size
+        cache = self.__dict__.setdefault("_camp_art", {})
+
+        def art(path, tall):
+            if (path, ts) not in cache:
+                try:
+                    im = pygame.image.load(path).convert_alpha()
+                    im = im.subsurface(im.get_bounding_rect())
+                    k = tall * ts / im.get_height()
+                    cache[(path, ts)] = pygame.transform.smoothscale(im, (max(1, int(im.get_width() * k)), max(1, int(im.get_height() * k))))
+                except (pygame.error, OSError, TypeError):
+                    cache[(path, ts)] = None
+            return cache[(path, ts)]
+        sx, sy = camera.world_to_screen(camp["x"], camp["y"], ts)
+        foot = (sx + viewport_rect.x + ts // 2, sy + viewport_rect.y + ts)
+        tent = art(camp["picture"], self.TENT_TALL)
+        if tent is not None:
+            screen.blit(tent, tent.get_rect(midbottom=foot))
+        fire = art(self.FIRE_ART, self.FIRE_TALL)
+        if fire is not None:
+            at = (foot[0] + int(ts * 1.9), foot[1] + ts // 2)
+            glow = int(26 + 8 * math.sin(time.time() * 7) + 5 * math.sin(time.time() * 13))
+            r = int(ts * 2.4)
+            light = pygame.Surface((r * 2, r * 2))
+            for i in range(6):
+                pygame.draw.circle(light, (glow * (i + 1) // 6, glow * (i + 1) // 11, glow * (i + 1) // 30), (r, r), int(r * (1 - i / 6.5)))
+            screen.blit(light, (at[0] - r, at[1] - r - ts // 2), special_flags=pygame.BLEND_RGB_ADD)
+            screen.blit(fire, fire.get_rect(midbottom=at))
 
     def _draw_roamers(self, screen, camera, viewport_rect, roamers, hero=None):
         """The ones that walk (world/roaming.py): big, facing the way they're going, rocking as they step, with a mark

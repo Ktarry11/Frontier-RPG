@@ -93,6 +93,8 @@ Everything's built and shut (`docs/thunvald_plan.md`). The checks, the compressi
 - **Tanks on the armour curve**: block, dodge and parry re-tuned to carry more once Kyle has played a tank (the
   caster and tank shield split itself is built).
 
+- **More Survival**, if Kyle wants it (offered 31 Dec, not picked): traps before a pull, cooking at your own campfire, weather gear, and a camp in a dungeon.
+
 ## 8. Parked by Kyle (not anytime soon)
 - **An hp5 tank.**
 - **A Trade channel** (Kyle, 28 Dec 2026: "Imagine if we could have an entire chat system with NPCs buying and selling shit", then "Add it as a potential later date. Not now. We have a lot of shit and the AH is robust"). The auction house's own traders talk: real listings that you can click, haggling, rivals who undercut each other out loud, and people who react to what's happened. It doesn't need AI. AI chatter could be an optional extra (a small model on the player's own computer, or an online service with the player's own key), and the game would still decide every price and sale.

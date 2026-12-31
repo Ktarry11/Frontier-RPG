@@ -10,6 +10,7 @@ The actions live in world/testing.py; this screen only lays them out. Each tab i
 buttons; the long lists (towns, zones, recruits) scroll with the shared scrollbar.
 """
 import pygame
+from world.party_trades import label as _trade_label
 
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
@@ -253,7 +254,7 @@ class TestingScreen(BaseScreen):
         cols = 4
         for i, prof in enumerate(known):
             r, c = divmod(i, cols)
-            self.renderer.draw_text(screen, f"{prof.replace('_', ' ').title()}: {p.profession_skills.get(prof, 0)} / {p.profession_cap(prof)}",
+            self.renderer.draw_text(screen, f"{_trade_label(prof)}: {p.profession_skills.get(prof, 0)} / {p.profession_cap(prof)}",
                                     (20 + c * 300, y + r * 24), color=COLOR_WHITE)
 
     def _tab_materials(self, screen):

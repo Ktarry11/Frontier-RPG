@@ -75,7 +75,7 @@ BANDAGED = "first_aid_bandaged"
 #: how many turns until that person can be bandaged again (Kyle, 31 Dec 2026: "for like 15 turns"). Every other kind of healing still works on them.
 BANDAGE_WAIT = 15
 #: what nobody has time for in a fight (Kyle, 31 Dec 2026: "remove food from combat")
-NOT_IN_A_FIGHT = ("meal", "drink", "food", "recruit_feast", "recruit_letters", "recruit_story")
+NOT_IN_A_FIGHT = ("tent", "meal", "drink", "food", "recruit_feast", "recruit_letters", "recruit_story")
 
 
 def _clears(effect, schools):
@@ -181,7 +181,7 @@ class Consumable:
         # bars and you are meant to be able to do both at once - the first build shared the cooldown,
         # so drinking while eating silently did nothing: no log line, no mana, no error. Their cost is
         # the twenty seconds of standing still, not a cooldown.
-        # A BANDAGE has a wait of its own (First Aid, 30 Dec 2026), so it goes with a potion and not in place of one
+        # A BANDAGE has a wait of its own (Survival), so it goes with a potion and not in place of one
         if self.consumable_type == "bandage":
             return any(self.can_have_a_bandage(m) for m in (party or [character]))
         if character.consumable_cooldown > 0 and self.consumable_type not in ("meal", "drink"):
@@ -432,7 +432,7 @@ class Consumable:
             log_msg = f"{self._verb()} {self.name}: {names}"
 
         elif self.consumable_type == "bandage":
-            # First Aid (tools/build_first_aid.py): a third of it a turn for three turns, or the whole of it at once when there's no fight on
+            # Survival (tools/build_first_aid.py): a third of it a turn for three turns, or the whole of it at once when there's no fight on
             from combat.status_effects import EffectType, StatusEffect
             data, amount = self._data(), int(self.effect_value)
             kit, schools = self.whole_party(), set(data.get("cleanse") or [])
@@ -440,6 +440,10 @@ class Consumable:
             for m in on:
                 for e in [e for e in (getattr(m, "active_effects", None) or []) if _clears(e, schools)]:
                     m._discard_effect(e) if hasattr(m, "_discard_effect") else m.active_effects.remove(e)
+                if data.get("mana_pct") and getattr(m, "mana", 0):
+                    m.current_mana = min(m.mana, m.current_mana + int(m.mana * data["mana_pct"] / 100))
+                if data.get("grants") and combat_log is not None:                  # what the cloth does, for as long as the bandage is working
+                    m.apply_status_effect(StatusEffect("first_aid_cloth", self.name, EffectType.BUFF, 3, stat_mods=dict(data["grants"]), source_name=self.name, real_time_seconds=None))
                 if combat_log is None:
                     healed = m.heal(amount)
                     log_msg = f"Used {self.name}: +{int(healed or 0)} HP"
@@ -449,6 +453,15 @@ class Consumable:
                     log_msg = (f"{character.name} opens a {self.name}: {amount} health each over 3 turns for {', '.join(x.name for x in on)}" if kit
                                else f"{character.name} puts on a {self.name}: {amount} health over 3 turns" if m is character
                                else f"{character.name} bandages {m.name} with a {self.name}: {amount} health over 3 turns")
+
+        elif self.consumable_type == "tent":
+            from world.camp import pitch
+            from world.market.market import _LIVE
+            if combat_log is not None or _LIVE.get("zone_manager") is None:
+                return False
+            live = _LIVE.get("party")
+            ok, self.last_said = pitch(self, getattr(live, "player", None) or character, live, _LIVE["zone_manager"])
+            return ok                       # yours to keep: it isn't used up
 
         elif self.consumable_type == "status_potion":
             # A potion that puts a status effect on the drinker for a few turns: Free Action (can't be

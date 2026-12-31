@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""First Aid: a third trade that costs nobody a slot, beside Cooking and Fishing. It's safe to run again.
+"""Survival (it was First Aid until 31 Dec 2026, and it's still first_aid in the data and in saves): a third trade that costs nobody a slot, beside Cooking and Fishing. It's safe to run again.
 
     PYTHONPATH=.:tools python3 tools/build_first_aid.py
 
@@ -8,6 +8,7 @@ Kyle, 30 Dec 2026: "So if you have extra then I guess we can work on expanding t
 Cloth goes in, and bandages come out. A bandage works over three turns, so it's more healing than a potion and it's slower, and it's off the potion's wait: you can use both. The same person can't have another one for 15 turns. Out of a fight it all
 works at once. The dressings stop bleeding or draw poison as well, a splint is worth armor, and smelling salts get somebody who's down back on their feet once the fight's over (entities/consumable.py).
 Kyle, 31 Dec 2026: "Expand out first aid and remove food from combat". You put a bandage on your hotbar and pick who it goes on, a field kit goes round everybody, and there are dressings for burns and disease, and numbing pastes.
+Then: "Maybe we can have it turn into a survival profession that adds a bit more like tents to rest in?" and "I like the tent ideas and tracking." Tents are world/camp.py, and tracking is world/tracking.py.
 Whoever teaches Alchemy teaches it (data/training/trainers.json), and it goes from 1 to 350, the last of it shut with the rest of Thunvald.
 """
 import colorsys
@@ -51,6 +52,33 @@ BANDAGES += [
     ("icecap_dressing", "Icecap Dressing", 52, 270, {"cloth_runecloth": 2, "herb_icecap": 1}, DRESSING, ["burn"], "", "d", (.6, .8, 1.15)),
     ("plague_dressing", "Plague Dressing", 56, 292, {"cloth_runecloth": 2, "herb_dreamfoil": 1}, DRESSING, ["disease"], "", "t", (.8, .8, .95)),
 ]
+#: Kyle's sheet of 36 (31 Dec 2026: "We can do normal and heavy, we have lots of cloth"): a plain roll and a heavy one of every cloth, assets/icons/consumables/sv_<cloth>_plain.png and _heavy.png
+ART = {"linen_bandage": "linen_plain", "heavy_linen_bandage": "linen_heavy", "wool_bandage": "wool_plain", "heavy_wool_bandage": "wool_heavy", "silk_bandage": "silk_plain", "heavy_silk_bandage": "silk_heavy",
+       "mageweave_bandage": "mageweave_plain", "heavy_mageweave_bandage": "mageweave_heavy", "runecloth_bandage": "runecloth_plain", "heavy_runecloth_bandage": "runecloth_heavy", "mourners_bandage": "mournweave_plain",
+       "stormweave_bandage": "stormweave_plain", "giants_handkerchief": "titanweave_heavy"}
+#: what a cloth does besides, for the three turns that it's working: (stat, how much, the words for it)
+DOES = {"hempen": ("armor_pct", 5, "5% more armor"), "gossamer": ("dodge_rating", 25, "25 Dodge Rating"), "thistledown": ("damage_taken_pct", -.05, "5% less damage taken"), "dusk_velvet": ("shadow_resistance", 25, "25 Shadow Resistance"),
+        "emberweave": ("frost_resistance", 25, "25 Frost Resistance"), "felcloth": ("fire_resistance", 25, "25 Fire Resistance"), "stormweave": ("haste_rating", 60, "60 Haste Rating"), "titanweave": ("armor_pct", 12, "12% more armor")}
+CLEARS = {"spidersilk": ["bleed"], "frostweave": ["burn"]}
+#: moonsilk gives back this share of somebody's mana along with the health
+MANA = {"moonsilk": 8}
+#: (cloth, its name, level, skill for the plain one, skill for the heavy one, heavy one's from)
+CLOTHS = [("cotton", "Cotton", 6, 20, 50, "t"), ("hempen", "Hempen", 13, 60, 80, "d"), ("spidersilk", "Spidersilk", 25, 135, 165, "d"), ("gossamer", "Gossamer", 34, 178, 200, "d"), ("thistledown", "Thistledown", 41, 215, 240, "d"),
+          ("dusk_velvet", "Dusk Velvet", 43, 222, 248, "d"), ("frostweave", "Frostweave", 47, 252, 272, "d"), ("emberweave", "Emberweave", 48, 256, 276, "d"), ("moonsilk", "Moonsilk", 54, 280, 305, "d"), ("felcloth", "Felcloth", 57, 290, 310, "d")]
+for _c, _n, _lv, _a, _b, _src in CLOTHS:
+    BANDAGES += [(f"{_c}_bandage", f"{_n} Bandage", _lv, _a, {f"cloth_{_c}": 1}, PLAIN, None, "", "t" if _c in ("cotton", "hempen", "spidersilk", "thistledown", "moonsilk") else "d", None),
+                 (f"heavy_{_c}_bandage", f"Heavy {_n} Bandage", min(60, _lv + 4), _b, {f"cloth_{_c}": 2}, HEAVY, None, "", _src, None)]
+    ART[f"{_c}_bandage"], ART[f"heavy_{_c}_bandage"] = f"{_c}_plain", f"{_c}_heavy"
+BANDAGES += [("heavy_mournweave_bandage", "Heavy Mournweave Bandage", 60, 321, {"cloth_mournweave": 3}, .85, None, "", "d", None), ("heavy_stormweave_bandage", "Heavy Stormweave Bandage", 60, 334, {"cloth_stormweave": 3}, .95, None, "", "d", None),
+             ("titanweave_bandage", "Titanweave Bandage", 60, 338, {"cloth_titanweave": 2}, .9, None, "", "t", None)]
+ART.update(heavy_mournweave_bandage="mournweave_heavy", heavy_stormweave_bandage="stormweave_heavy", titanweave_bandage="titanweave_plain")
+#: a tent's yours to keep (world/camp.py): (id, name, level, skill, takes, how good a night it is out of 100, source, picture, how many tiles across)
+TENTS = [("linen_tent", "Linen Tent", 10, 65, {"cloth_linen": 12, "plank_ashwood": 4, "leather_light": 4}, 25, "t", "assets/buildings/moj_tent_small.png"),
+         ("wool_tent", "Wool Tent", 20, 110, {"cloth_wool": 14, "plank_oakheart": 5, "leather_medium": 4}, 40, "t", "assets/buildings/dw_canvas_tent.png"),
+         ("silk_pavilion", "Silk Pavilion", 32, 172, {"cloth_silk": 16, "plank_silverbark": 5, "leather_heavy": 5}, 55, "t", "assets/buildings/fm_field_tent.png"),
+         ("mageweave_pavilion", "Mageweave Pavilion", 45, 238, {"cloth_mageweave": 18, "plank_duskwood": 5, "leather_thick": 6}, 70, "d", "assets/tiles/sky/props/ff_patched_tent.png"),
+         ("runecloth_tent", "Runecloth Tent", 55, 288, {"cloth_runecloth": 20, "plank_duskwood": 6, "leather_rugged": 6}, 85, "t", "assets/buildings/mg_tauren_tent.png"),
+         ("stormweave_pavilion", "Stormweave Pavilion", 60, 346, {"cloth_stormweave": 16, "plank_sylvanheart": 6, "leather_rugged": 8}, 100, "t", "assets/buildings/lh_command_tent.png")]
 #: a kit goes round the whole party: (id, name, level, skill, takes, share for each of them, source, look)
 KIT = .32
 KITS = [("travelers_kit", "Traveler's Field Kit", 16, 85, {"cloth_wool": 3, "leather_light": 1}, KIT, "t", (.08, .8, 1.0)), ("soldiers_kit", "Soldier's Field Kit", 30, 160, {"cloth_silk": 3, "leather_heavy": 1}, KIT, "d", (.0, .9, .85)),
@@ -94,6 +122,17 @@ def main():
         step = 5 if skill > 300 else 10
         recipes["fa_" + cid] = {"name": name, "inputs": dict(takes), "skill_required": skill, "skill_range": [skill + (step + 8 if skill < 300 else step) + step * i for i in range(4)], "count": 1, "output": {"kind": "consumable", "consumable_id": "fa_" + cid},
                                 "source": {"t": "trainer", "d": "drop"}[src], **shut}
+        if look is None or cid in ART or isinstance(look, str):
+            if isinstance(look, str):                                   # a tent: its own picture, small
+                im = Image.open(ROOT / look).convert("RGBA")
+                im = im.crop(im.getbbox())
+                im.thumbnail((90, 90), Image.LANCZOS)
+                box = Image.new("RGBA", (96, 96))
+                box.paste(im, ((96 - im.width) // 2, (96 - im.height) // 2), im)
+                box.save(icons / f"fa_{cid}.png")
+            else:
+                Image.open(icons / f"sv_{ART[cid]}.png").save(icons / f"fa_{cid}.png")
+            return
         im = _hue(ROOT / f"assets/icons/{base}.png" if "/" in base else icons / f"{base}.png", *look)
         if what["consumable_type"] == "bandage" and base.startswith("liq_"):          # the cloth's own color: a light one, and a deeper one for the heavy
             rgb = tuple(int(255 * v) for v in colorsys.hsv_to_rgb(look[0], .3 if look[1] < .8 else .62, 1.0))
@@ -102,14 +141,23 @@ def main():
 
     for cid, name, level, skill, takes, share, clears, words, src, look in BANDAGES:
         heals = int(round(_at(HP_AT, level) * share / 3.0)) * 3
+        cloth = ART.get(cid, "").rsplit("_", 1)[0]
+        clears = clears or CLEARS.get(cloth)
+        does = DOES.get(cloth)
+        extra = f" It gives {does[2]} while it's working." if does else f" It gives back {MANA[cloth]}% of their mana too." if cloth in MANA else ""
+        more = {**({"grants": {does[0]: does[1]}} if does else {}), **({"mana_pct": MANA[cloth]} if cloth in MANA else {})}
         ends = {"bleed": "stops any bleeding", "poison": "draws out any poison", "burn": "puts out any burning", "disease": "clears any disease"}
         also = f" It {', and it '.join(ends[c] for c in clears)}." if clears else ""
-        add(cid, name, level, skill, takes, src, look, "tail_x29_poultice_30" if clears and share == DRESSING else "liq_seep_washed_bandage", consumable_type="bandage", effect_value=heals, **({"cleanse": clears} if clears else {}),
-            description=f"{words + ' ' if words else ''}Heals {heals} over 3 turns, or all at once outside a fight.{also} Whoever you put it on can't be bandaged again for 15 turns.")
+        add(cid, name, level, skill, takes, src, look, "tail_x29_poultice_30" if clears and share == DRESSING else "liq_seep_washed_bandage", consumable_type="bandage", effect_value=heals, **more, **({"cleanse": clears} if clears else {}),
+            description=f"{words + ' ' if words else ''}Heals {heals} over 3 turns, or all at once outside a fight.{also}{extra} Whoever you put it on can't be bandaged again for 15 turns.")
     for cid, name, level, skill, takes, share, src, look in KITS:
         heals = int(round(_at(HP_AT, level) * share / 3.0)) * 3
         add(cid, name, level, skill, takes, src, look, "collection/col_satchel_reagents", consumable_type="bandage", effect_value=heals, whole_party=True,
             description=f"There's enough in it for the whole party: {heals} health each over 3 turns, or all at once outside a fight. Nobody who's had some can be bandaged again for 15 turns.")
+    for cid, name, level, skill, takes, good, src, look in TENTS:
+        add(cid, name, level, skill, takes, src, look, "", consumable_type="tent", effect_value=good, picture=look, sell_price=0, stack_limit=1,
+            description="Yours to keep. Pitch it anywhere outdoors: everybody's back to full health and mana, and anybody who's down gets up. Under level 60 you wake rested, and at 60 it's 10 Stamina and 10 Spirit for an hour.".replace("10 Stamina and 10 Spirit", f"{good // 5} Stamina and {good // 5} Spirit")
+            + " You can camp once every 20 minutes.")
     for cid, name, level, skill, takes, less, src, look in PASTES:
         add(cid, name, level, skill, takes, src, look, "quest_items/qi_clay_jar", consumable_type="status_potion", description=f"Rub it in and you'll feel less of it: you take {less}% less damage for 4 turns.",
             apply_effect={"effect_id": "first_aid_numb", "name": name, "effect_type": "buff", "duration": 4, "stat_mods": {"damage_taken_pct": -less / 100}})
@@ -119,10 +167,10 @@ def main():
     for cid, name, level, skill, takes, share, src, look in SALTS:
         add(cid, name, level, skill, takes, src, look, "alch_x29_antivenom_15", consumable_type="revive", effect_value=share, description=f"One sniff, and somebody who's down gets up again with {share}% of their health and mana. It won't work in the middle of a fight.")
     use["bandages"] = [r for r in made if r["consumable_type"] == "bandage"]
-    for shelf, kind in (("status_potions", "status_potion"), ("revive_items", "revive")):
-        use[shelf] = [r for r in use[shelf] if not r["consumable_id"].startswith("fa_")] + [r for r in made if r["consumable_type"] == kind]
+    for shelf, kind in (("status_potions", "status_potion"), ("revive_items", "revive"), ("tents", "tent")):
+        use[shelf] = [r for r in use.get(shelf, []) if not r["consumable_id"].startswith("fa_")] + [r for r in made if r["consumable_type"] == kind]
     craft["professions"]["first_aid"] = {"recipes": recipes}
-    profs["professions"]["first_aid"] = {"kind": "secondary", "name": "First Aid", "description": "Turn cloth into bandages, and get your friends back on their feet."}
+    profs["professions"]["first_aid"] = {"kind": "secondary", "name": "Survival", "description": "Tents to rest in, tracks to follow, and bandages for when it goes wrong."}
     for who, trades in train["profession_trainers"].items():
         if isinstance(trades, list) and "alchemy" in trades and "first_aid" not in trades:
             trades.append("first_aid")
@@ -130,7 +178,7 @@ def main():
     save(CRAFT, craft)
     save(PROFS, profs)
     save(TRAIN, train)
-    print(f"First Aid: {len(recipes)} recipes, {sum(r['source'] == 'trainer' for r in recipes.values())} of them taught, by {sum('first_aid' in v for v in train['profession_trainers'].values())} trainers")
+    print(f"Survival: {len(recipes)} recipes, {sum(r['source'] == 'trainer' for r in recipes.values())} of them taught, by {sum('first_aid' in v for v in train['profession_trainers'].values())} trainers")
 
 
 if __name__ == "__main__":

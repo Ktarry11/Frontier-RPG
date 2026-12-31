@@ -2,6 +2,7 @@
 Overworld screen. Tilemap-based exploration with camera follow.
 """
 import pygame
+from world.party_trades import label as _trade_label
 import random
 from config import (
     SCREEN_WIDTH, SCREEN_HEIGHT, BUTTON_WIDTH, BUTTON_HEIGHT,
@@ -117,6 +118,7 @@ class OverworldScreen(BaseScreen):
         # these should open menu to select food options"). Clicking Eat or Drink opens it ("meal" / "drink"); a pick
         # is remembered as what F / Q eat (Character.rest_choice). Built each frame while open, like the teleport menu.
         self.rest_picker = None
+        self.survival = None                # the Survival window (ui/survival_panel.py)
         self.rest_picker_rects = []       # [(rect, consumable_id or None for "best")]
         self.rest_picker_close = None
         self.buff_chip_rects = []         # [(rect, slot, consumable, seconds_left)] for hover
@@ -228,6 +230,15 @@ class OverworldScreen(BaseScreen):
                     self.mount_picker = False
             elif event.type == pygame.KEYDOWN and event.key in (pygame.K_ESCAPE, pygame.K_r):
                 self.mount_picker = False
+            return
+        if self.survival:
+            did = self.survival.handle_event(event)
+            if did == "close":
+                self.survival = None
+            elif did:
+                self._notify(did[1], (140, 220, 160) if did[2] else (240, 160, 130), duration=5.0)
+                if did[2]:
+                    self.survival = None
             return
         # The food picker takes over input while it's open, the way the teleport menu does.
         if self.rest_picker:
@@ -496,6 +507,9 @@ class OverworldScreen(BaseScreen):
             if event.key == pygame.K_y:
                 self._use_town_recall()
                 return
+            if event.key == pygame.K_i:
+                self._open_survival()
+                return
             if event.key == pygame.K_f:
                 self._rest("meal")
                 return
@@ -713,6 +727,9 @@ class OverworldScreen(BaseScreen):
             if self.difficulty_button is not None and self.difficulty_button.collidepoint(mouse_pos):
                 self._release_movement_keys()                      # the Difficulty menu (experience rate inside it)
                 self.difficulty_open = True
+                return
+            if getattr(self, "_survival_shown", False) and self.SURVIVAL_BADGE.collidepoint(mouse_pos):
+                self._open_survival()
                 return
             if self.ENCOUNTER_BADGE.collidepoint(mouse_pos):       # the badge is a switch too, like E
                 self.encounters_enabled = not self.encounters_enabled
@@ -1086,6 +1103,38 @@ class OverworldScreen(BaseScreen):
     BADGE_Y = 668
     MAIL_BADGE = pygame.Rect(20, BADGE_Y, 176, 38)
     ENCOUNTER_BADGE = pygame.Rect(206, BADGE_Y, 200, 38)
+    SURVIVAL_BADGE = pygame.Rect(416, BADGE_Y, 250, 38)
+
+    def _open_survival(self):
+        from ui.survival_panel import SurvivalPanel, offered
+        if not offered(self.state_manager.player, self.state_manager.get_party()):
+            self._notify("Nobody with you knows Survival. An Alchemy trainer can teach it.", (240, 200, 140))
+            return
+        self._release_movement_keys()
+        self.survival = SurvivalPanel(self.state_manager, self.zone_manager, self.renderer)
+
+    def _render_survival_badge(self, screen):
+        """Opens the Survival window, and says what you're tracking."""
+        from ui.survival_panel import offered
+        from world import tracking
+        self._survival_shown = offered(self.state_manager.player, self.state_manager.get_party())
+        if not self._survival_shown:
+            return
+        name = tracking.following(getattr(self.zone_manager.current_zone, "name", None))
+        if name and (self.zone_manager.creature_manager.creatures.get(name) or {}).get("is_boss") and not tracking.beaten(name):
+            name = "something rare"
+        r = self.SURVIVAL_BADGE
+        col = (120, 210, 140) if name else (200, 180, 120)
+        pygame.draw.rect(screen, (24, 28, 24), r, border_radius=8)
+        pygame.draw.rect(screen, col, r, 2, border_radius=8)
+        x, y = r.x + 22, r.centery                              # a little tent
+        pygame.draw.polygon(screen, col, ((x, y - 10), (x - 12, y + 9), (x + 12, y + 9)), 2)
+        pygame.draw.line(screen, col, (x, y - 2), (x, y + 9), 2)
+        text = f"Tracking {name}" if name else "Survival (I)"
+        font = self.renderer._get_font()
+        while font.size(text)[0] > r.w - 52:
+            text = text.rstrip("…")[:-1].rstrip() + "…"
+        self.renderer.draw_text(screen, text, (r.x + 42, r.y + 9), color=col)
 
     #: the experience rate switch (world/xp_rate.py): the empty corner under the leader's bars, level with the badges
     XP_TOGGLE_X, XP_TOGGLE_W = 840, 230
@@ -1590,6 +1639,7 @@ class OverworldScreen(BaseScreen):
         if not on:
             pygame.draw.circle(screen, col, (cx, cy), 12, 2)
         self.renderer.draw_text(screen, f"Encounters (E): {'ON' if on else 'OFF'}", (r.x + 40, r.y + 9), color=col)
+        self._render_survival_badge(screen)
 
     def _render_travel_hud(self, screen):
         """Small ride/hearth strip under the viewport (click or press R / H)."""
@@ -2152,14 +2202,14 @@ class OverworldScreen(BaseScreen):
             from world.party_trades import doing
             player = doing(self.state_manager.player, self.state_manager.get_party(), prof, gathering_manager.skill_needed(node.material_id))
             if prof and not player.knows_profession(prof):
-                label = prof.replace("_", " ").title()
+                label = _trade_label(prof)
                 self._notify(f"You need to learn {label} first. A trainer can teach you.", (220, 160, 80))
                 return
             # GATHERING TIERS (Kyle, 11 Dec 2026): a node asks for its material's skill, like WoW's red nodes
             need = gathering_manager.skill_needed(node.material_id)
             have = player.profession_skills.get(prof, 0)
             if prof and have < need:
-                self._notify(f"Requires {prof.replace('_', ' ').title()} ({need}). Your skill is {have}.", (220, 120, 100))
+                self._notify(f"Requires {_trade_label(prof)} ({need}). Your skill is {have}.", (220, 120, 100))
                 return
 
         material_id = self.zone_manager.gather_node(node)
@@ -2183,7 +2233,7 @@ class OverworldScreen(BaseScreen):
         from world.gathering_manager import TIER_SKILL_CAPS
         current_skill = player.profession_skills.get(material.profession, 0)
         skilled_up = gathering_manager.roll_skill_up(material_id, current_skill)
-        label = material.profession.replace("_", " ").title()
+        label = _trade_label(material.profession)
         if skilled_up and current_skill >= player.profession_cap(material.profession):
             self._notify(f"{got} {material.name}. {theirs}{label} is at its cap, so see {'a' if by else 'your'} trainer to go further.", (220, 190, 120))
         elif skilled_up:
@@ -2191,7 +2241,7 @@ class OverworldScreen(BaseScreen):
             if ((getattr(material, "skill_range", None) or [0])[0] or 0) > 300:
                 cap = None          # a level-60 node: the trade's own cap (Master, 325) is the limit
             player.gain_profession_skill(material.profession, 1, cap=cap)
-            self._notify(f"{got} {material.name}. ({theirs}{material.profession.replace('_', ' ').title()} skill up!)", (140, 220, 160))
+            self._notify(f"{got} {material.name}. ({theirs}{_trade_label(material.profession)} skill up!)", (140, 220, 160))
         else:
             self._notify(f"{got} {material.name}.", (140, 220, 160))
 
@@ -3331,6 +3381,8 @@ class OverworldScreen(BaseScreen):
             self.biome_picker.render(screen)
         if self.rest_picker:
             self._render_rest_picker(screen)
+        if self.survival:
+            self.survival.render(screen)
         if self.mount_picker:
             self._render_mount_picker(screen)
         if self.difficulty_open:

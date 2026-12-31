@@ -17,6 +17,7 @@ currently do. The section exists now so the layout doesn't need to be
 rebuilt when crafting arrives; it just gets populated.
 """
 import os
+from world.party_trades import label as _trade_label
 import pygame
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD, COLOR_LIGHT_GRAY
 from core.game_states import GameState
@@ -69,7 +70,7 @@ CRAFT_TABS = {
     "leatherworking": ("leatherworking", "Leatherworking", None),
     "engineering": ("engineering", "Engineering", None),
     "cooking": ("cooking", "Cooking", None),
-    "first_aid": ("first_aid", "First Aid", None),
+    "first_aid": ("first_aid", "Survival", None),
     "jewelcrafting": ("jewelcrafting", "Jewelcrafting", None),
     "enchanting": ("enchanting", "Enchanting", None),
     "runecrafting": ("runecrafting", "Runecrafting", None),
@@ -404,7 +405,7 @@ class ProfessionsScreen(BaseScreen):
         profession, _, station = CRAFT_TABS[self.active_tab]
         if profession in self.own_managers:
             if not player.knows_profession(profession):
-                ok, msg = False, f"You haven't learned {profession.replace('_', ' ').title()}."
+                ok, msg = False, f"You haven't learned {_trade_label(profession)}."
             elif not player.knows_recipe(recipe_id):
                 ok, msg = False, _not_learned_text(self.own_managers[profession].recipes.get(recipe_id) or {}, profession)
             else:
@@ -593,7 +594,7 @@ class ProfessionsScreen(BaseScreen):
 
         labels = dict(PROFESSION_DISPLAY_ORDER)
         ordered = [(k, labels[k]) for k, _ in PROFESSION_DISPLAY_ORDER if k in known]
-        ordered += [(k, k.replace("_", " ").title()) for k in known if k not in labels]
+        ordered += [(k, _trade_label(k)) for k in known if k not in labels]
         # A GRID OF SLIM CARDS (Kyle, 16 Nov 2026: "this orange is wildly ugly and offensive lol. Let's make it sleek
         # and sexy. We have the dark gold look going on... or just to shrink these down and make them elegant!").
         # Two columns, so every trade fits on the screen without scrolling.
@@ -887,7 +888,7 @@ class ProfessionsScreen(BaseScreen):
         # still to be found stays a surprise.
         recipes = [(rid, r) for rid, r in self._craft_recipes(profession) if player.knows_recipe(rid)]
         if not recipes:
-            _who = profession.replace("_", " ").title()
+            _who = _trade_label(profession)
             self.renderer.draw_text(screen, f"No {label} recipes were linked." if view else
                                     f"You don't know any {label} recipes yet. {'An' if _who[0].upper() in 'AEIOU' else 'A'} {_who} trainer will "
                                     f"teach you your first ones.", (PANEL_X, y + 6), color=(200, 180, 140))

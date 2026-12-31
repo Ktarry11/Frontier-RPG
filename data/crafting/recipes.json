@@ -65794,6 +65794,445 @@
           },
           "source": "trainer"
         },
+        "fa_cotton_bandage": {
+          "name": "Cotton Bandage",
+          "inputs": {
+            "cloth_cotton": 1
+          },
+          "skill_required": 20,
+          "skill_range": [
+            38,
+            48,
+            58,
+            68
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_cotton_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_heavy_cotton_bandage": {
+          "name": "Heavy Cotton Bandage",
+          "inputs": {
+            "cloth_cotton": 2
+          },
+          "skill_required": 50,
+          "skill_range": [
+            68,
+            78,
+            88,
+            98
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_cotton_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_hempen_bandage": {
+          "name": "Hempen Bandage",
+          "inputs": {
+            "cloth_hempen": 1
+          },
+          "skill_required": 60,
+          "skill_range": [
+            78,
+            88,
+            98,
+            108
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_hempen_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_heavy_hempen_bandage": {
+          "name": "Heavy Hempen Bandage",
+          "inputs": {
+            "cloth_hempen": 2
+          },
+          "skill_required": 80,
+          "skill_range": [
+            98,
+            108,
+            118,
+            128
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_hempen_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_spidersilk_bandage": {
+          "name": "Spidersilk Bandage",
+          "inputs": {
+            "cloth_spidersilk": 1
+          },
+          "skill_required": 135,
+          "skill_range": [
+            153,
+            163,
+            173,
+            183
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_spidersilk_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_heavy_spidersilk_bandage": {
+          "name": "Heavy Spidersilk Bandage",
+          "inputs": {
+            "cloth_spidersilk": 2
+          },
+          "skill_required": 165,
+          "skill_range": [
+            183,
+            193,
+            203,
+            213
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_spidersilk_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_gossamer_bandage": {
+          "name": "Gossamer Bandage",
+          "inputs": {
+            "cloth_gossamer": 1
+          },
+          "skill_required": 178,
+          "skill_range": [
+            196,
+            206,
+            216,
+            226
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_gossamer_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_heavy_gossamer_bandage": {
+          "name": "Heavy Gossamer Bandage",
+          "inputs": {
+            "cloth_gossamer": 2
+          },
+          "skill_required": 200,
+          "skill_range": [
+            218,
+            228,
+            238,
+            248
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_gossamer_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_thistledown_bandage": {
+          "name": "Thistledown Bandage",
+          "inputs": {
+            "cloth_thistledown": 1
+          },
+          "skill_required": 215,
+          "skill_range": [
+            233,
+            243,
+            253,
+            263
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_thistledown_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_heavy_thistledown_bandage": {
+          "name": "Heavy Thistledown Bandage",
+          "inputs": {
+            "cloth_thistledown": 2
+          },
+          "skill_required": 240,
+          "skill_range": [
+            258,
+            268,
+            278,
+            288
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_thistledown_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_dusk_velvet_bandage": {
+          "name": "Dusk Velvet Bandage",
+          "inputs": {
+            "cloth_dusk_velvet": 1
+          },
+          "skill_required": 222,
+          "skill_range": [
+            240,
+            250,
+            260,
+            270
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_dusk_velvet_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_heavy_dusk_velvet_bandage": {
+          "name": "Heavy Dusk Velvet Bandage",
+          "inputs": {
+            "cloth_dusk_velvet": 2
+          },
+          "skill_required": 248,
+          "skill_range": [
+            266,
+            276,
+            286,
+            296
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_dusk_velvet_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_frostweave_bandage": {
+          "name": "Frostweave Bandage",
+          "inputs": {
+            "cloth_frostweave": 1
+          },
+          "skill_required": 252,
+          "skill_range": [
+            270,
+            280,
+            290,
+            300
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_frostweave_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_heavy_frostweave_bandage": {
+          "name": "Heavy Frostweave Bandage",
+          "inputs": {
+            "cloth_frostweave": 2
+          },
+          "skill_required": 272,
+          "skill_range": [
+            290,
+            300,
+            310,
+            320
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_frostweave_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_emberweave_bandage": {
+          "name": "Emberweave Bandage",
+          "inputs": {
+            "cloth_emberweave": 1
+          },
+          "skill_required": 256,
+          "skill_range": [
+            274,
+            284,
+            294,
+            304
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_emberweave_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_heavy_emberweave_bandage": {
+          "name": "Heavy Emberweave Bandage",
+          "inputs": {
+            "cloth_emberweave": 2
+          },
+          "skill_required": 276,
+          "skill_range": [
+            294,
+            304,
+            314,
+            324
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_emberweave_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_moonsilk_bandage": {
+          "name": "Moonsilk Bandage",
+          "inputs": {
+            "cloth_moonsilk": 1
+          },
+          "skill_required": 280,
+          "skill_range": [
+            298,
+            308,
+            318,
+            328
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_moonsilk_bandage"
+          },
+          "source": "trainer"
+        },
+        "fa_heavy_moonsilk_bandage": {
+          "name": "Heavy Moonsilk Bandage",
+          "inputs": {
+            "cloth_moonsilk": 2
+          },
+          "skill_required": 305,
+          "skill_range": [
+            310,
+            315,
+            320,
+            325
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_moonsilk_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_felcloth_bandage": {
+          "name": "Felcloth Bandage",
+          "inputs": {
+            "cloth_felcloth": 1
+          },
+          "skill_required": 290,
+          "skill_range": [
+            308,
+            318,
+            328,
+            338
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_felcloth_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_heavy_felcloth_bandage": {
+          "name": "Heavy Felcloth Bandage",
+          "inputs": {
+            "cloth_felcloth": 2
+          },
+          "skill_required": 310,
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_felcloth_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_heavy_mournweave_bandage": {
+          "name": "Heavy Mournweave Bandage",
+          "inputs": {
+            "cloth_mournweave": 3
+          },
+          "skill_required": 321,
+          "skill_range": [
+            326,
+            331,
+            336,
+            341
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_mournweave_bandage"
+          },
+          "source": "drop"
+        },
+        "fa_heavy_stormweave_bandage": {
+          "name": "Heavy Stormweave Bandage",
+          "inputs": {
+            "cloth_stormweave": 3
+          },
+          "skill_required": 334,
+          "skill_range": [
+            339,
+            344,
+            349,
+            354
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_heavy_stormweave_bandage"
+          },
+          "source": "drop",
+          "needs_zone": "Skarhavn"
+        },
+        "fa_titanweave_bandage": {
+          "name": "Titanweave Bandage",
+          "inputs": {
+            "cloth_titanweave": 2
+          },
+          "skill_required": 338,
+          "skill_range": [
+            343,
+            348,
+            353,
+            358
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_titanweave_bandage"
+          },
+          "source": "trainer",
+          "needs_zone": "Skarhavn"
+        },
         "fa_travelers_kit": {
           "name": "Traveler's Field Kit",
           "inputs": {
@@ -65893,6 +66332,133 @@
             "consumable_id": "fa_stormweave_kit"
           },
           "source": "drop",
+          "needs_zone": "Skarhavn"
+        },
+        "fa_linen_tent": {
+          "name": "Linen Tent",
+          "inputs": {
+            "cloth_linen": 12,
+            "plank_ashwood": 4,
+            "leather_light": 4
+          },
+          "skill_required": 65,
+          "skill_range": [
+            83,
+            93,
+            103,
+            113
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_linen_tent"
+          },
+          "source": "trainer"
+        },
+        "fa_wool_tent": {
+          "name": "Wool Tent",
+          "inputs": {
+            "cloth_wool": 14,
+            "plank_oakheart": 5,
+            "leather_medium": 4
+          },
+          "skill_required": 110,
+          "skill_range": [
+            128,
+            138,
+            148,
+            158
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_wool_tent"
+          },
+          "source": "trainer"
+        },
+        "fa_silk_pavilion": {
+          "name": "Silk Pavilion",
+          "inputs": {
+            "cloth_silk": 16,
+            "plank_silverbark": 5,
+            "leather_heavy": 5
+          },
+          "skill_required": 172,
+          "skill_range": [
+            190,
+            200,
+            210,
+            220
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_silk_pavilion"
+          },
+          "source": "trainer"
+        },
+        "fa_mageweave_pavilion": {
+          "name": "Mageweave Pavilion",
+          "inputs": {
+            "cloth_mageweave": 18,
+            "plank_duskwood": 5,
+            "leather_thick": 6
+          },
+          "skill_required": 238,
+          "skill_range": [
+            256,
+            266,
+            276,
+            286
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_mageweave_pavilion"
+          },
+          "source": "drop"
+        },
+        "fa_runecloth_tent": {
+          "name": "Runecloth Tent",
+          "inputs": {
+            "cloth_runecloth": 20,
+            "plank_duskwood": 6,
+            "leather_rugged": 6
+          },
+          "skill_required": 288,
+          "skill_range": [
+            306,
+            316,
+            326,
+            336
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_runecloth_tent"
+          },
+          "source": "trainer"
+        },
+        "fa_stormweave_pavilion": {
+          "name": "Stormweave Pavilion",
+          "inputs": {
+            "cloth_stormweave": 16,
+            "plank_sylvanheart": 6,
+            "leather_rugged": 8
+          },
+          "skill_required": 346,
+          "skill_range": [
+            351,
+            356,
+            361,
+            366
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_stormweave_pavilion"
+          },
+          "source": "trainer",
           "needs_zone": "Skarhavn"
         },
         "fa_numbing_paste": {

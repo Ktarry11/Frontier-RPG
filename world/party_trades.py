@@ -26,6 +26,11 @@ class Hands:
         setattr(self.owner if name in _BAGS else self.worker, name, value)
 
 
+def label(trade):
+    """What a trade is called. Survival was First Aid until 31 Dec 2026, and it's still first_aid in every save."""
+    return "Survival" if trade == "first_aid" else str(trade or "").replace("_", " ").title()
+
+
 def of(worker, owner):
     return owner if worker is None or worker is owner else Hands(worker, owner)
 

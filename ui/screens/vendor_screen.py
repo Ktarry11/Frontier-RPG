@@ -22,6 +22,7 @@ Overhauled from the tabs-based version:
    since reagents aren't level-gated.
 """
 import os
+from world.party_trades import label as _trade_label
 import pygame
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
@@ -1462,7 +1463,7 @@ class VendorScreen(BaseScreen):
                 from world.recipe_manager import get_recipe_info
                 prof, rec = get_recipe_info(item.recipe_id)
                 if prof:
-                    slot_label = f"Recipe  ·  {prof.replace('_', ' ').title()} {(rec or {}).get('skill_required', 0)}"
+                    slot_label = f"Recipe  ·  {_trade_label(prof)} {(rec or {}).get('skill_required', 0)}"
             elif self.tabbed and mode == "buy" and not getattr(self.vendor, "tab_by_id", None):
                 # slot and item level, nothing more (Kyle, 4 Dec 2026: "We don't need all the extra nonsense text
                 # after items about who drops it")
@@ -1478,7 +1479,7 @@ class VendorScreen(BaseScreen):
             self.renderer.draw_text(screen, slot_label, (text_x, rect.y + 24), size="small", color=sub_col)
         elif is_mat:
             # Show the profession tag as a sub-label (e.g. "Alchemy · Reagent")
-            prof = item.profession.replace("_", " ").title()
+            prof = _trade_label(item.profession)
             self.renderer.draw_text(screen, prof, (text_x, rect.y + 24),
                                     size="small", color=(120, 160, 120))
 
@@ -1534,7 +1535,7 @@ class VendorScreen(BaseScreen):
                 lines.append(_rep_text(item))
 
         elif is_mat:
-            lines.append(f"{item.profession.replace('_', ' ').title()} Reagent")
+            lines.append(f"{_trade_label(item.profession)} Reagent")
             if item.description:
                 lines.append(item.description)
 

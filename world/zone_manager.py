@@ -413,6 +413,18 @@ class ZoneManager:
         interaction = self.current_zone.get_interaction(self.player_x, self.player_y)
         return interaction
     
+    def _tracked(self):
+        """(what you're tracking, how many times as often) or None (world/tracking.py)."""
+        from world import tracking
+        name = tracking.following(self.current_zone.name)
+        if not name:
+            return None
+        from world.market.market import _LIVE
+        party = _LIVE.get("party")
+        hero = getattr(party, "player", None)
+        level = tracking.skill(hero, party) if hero is not None else 0
+        return (name, tracking.how_much(level)) if level else None
+
     def trigger_encounter(self, player_level=1, allow_hunt=True):
         """Trigger a random encounter scaled to player level.
         
@@ -436,7 +448,7 @@ class ZoneManager:
             return hunted
         enemy = self.creature_manager.get_random_creature(
             zone_name, location_type=location_type, subzone_name=subzone_key, quest_targets=targets,
-            beast_lure=getattr(self, "beast_lure_pct", 0))
+            beast_lure=getattr(self, "beast_lure_pct", 0), tracked=self._tracked())
 
         # Fall back to the open-zone table if a subzone has no table entry, so a geographic region
         # without encounter data never yields None - EXCEPT for a subzone flagged safe, where

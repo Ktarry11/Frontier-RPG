@@ -36,7 +36,7 @@ MARKS = (1, 100)
 FRIENDS_PRICE = {"rare": 0.55, "epic": 0.7}
 #: how often something blue is just a present
 FREE = 0.35
-TRADE_NAMES = {"first_aid": "first aid"}
+TRADE_NAMES = {"first_aid": "survival"}
 _LETTERS = None
 
 
