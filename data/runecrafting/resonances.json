@@ -301,6 +301,19 @@
       ],
       "text": "4% less magic damage taken, and every block strikes back for 90."
     },
+    "paid_in_full": {
+      "name": "Paid in Full",
+      "families": [
+        "retaliation",
+        "thorns",
+        "flinch"
+      ],
+      "effects": {
+        "retaliation_pct": 0.1
+      },
+      "procs": [],
+      "text": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 10% more damage."
+    },
     "fortress": {
       "name": "The Fortress",
       "families": [
@@ -709,6 +722,13 @@
       },
       "text": "With three tanking runes, a further 5% less physical damage and +300 armour."
     },
+    "grudge": {
+      "role": "tank",
+      "effects": {
+        "all_damage": 0.1
+      },
+      "text": "With three tanking runes, everything you do deals 10% more damage."
+    },
     "colossus": {
       "role": "tank",
       "effects": {
@@ -790,6 +810,11 @@
   "upside": {
     "riposte": [],
     "thorns": [],
+    "retaliation": [
+      "retaliation_pct"
+    ],
+    "flinch": [],
+    "patience": [],
     "bulwark": [
       "physical_damage_taken_pct"
     ],

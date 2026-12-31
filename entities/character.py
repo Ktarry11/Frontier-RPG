@@ -904,6 +904,14 @@ class Character(StatusEffectMixin):
             for key, value in _star_effects(self).items():
                 if isinstance(totals.get(key, 0), (int, float)):
                     totals[key] = totals.get(key, 0) + value
+        # AN ENCHANTMENT THAT ISN'T A STAT (Retaliation: world/enchanting.effects)
+        try:
+            from world.enchanting import effects as _enchant_effects
+            for key, value in _enchant_effects(self).items():
+                if isinstance(totals.get(key, 0), (int, float)):
+                    totals[key] = totals.get(key, 0) + value
+        except Exception:
+            pass
         if getattr(self, "soul_runes", None):
             try:
                 from world.runes import effects as _rune_effects

@@ -9539,6 +9539,368 @@
       "source": "drop",
       "sea": true,
       "needs_zone": "Skarhavn"
+    },
+    "ench_chest_lesser_retaliation": {
+      "name": "Enchant Chest: Lesser Retaliation",
+      "inputs": {
+        "strange_dust": 3,
+        "greater_magic_essence": 1
+      },
+      "skill_required": 96,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_lesser_retaliation"
+      },
+      "tool": [
+        "runed_silver_rod",
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        96,
+        106,
+        116,
+        126
+      ],
+      "source": "trainer"
+    },
+    "ench_chest_retaliation": {
+      "name": "Enchant Chest: Retaliation",
+      "inputs": {
+        "vision_dust": 4,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 190,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_retaliation"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "source": "drop"
+    },
+    "ench_chest_major_retaliation": {
+      "name": "Enchant Chest: Major Retaliation",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 2,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 288,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_major_retaliation"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        288,
+        298,
+        308,
+        318
+      ],
+      "source": "trainer"
+    },
+    "ench_chest_stormborn_retaliation": {
+      "name": "Enchant Chest: Stormborn Retaliation",
+      "inputs": {
+        "umbral_dust": 10,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 5
+      },
+      "skill_required": 337,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_stormborn_retaliation"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        337,
+        342,
+        347,
+        352
+      ],
+      "source": "drop",
+      "needs_zone": "Skarhavn"
+    },
+    "ench_gloves_lesser_retaliation": {
+      "name": "Enchant Gloves: Lesser Retaliation",
+      "inputs": {
+        "strange_dust": 3,
+        "greater_magic_essence": 1
+      },
+      "skill_required": 99,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_lesser_retaliation"
+      },
+      "tool": [
+        "runed_silver_rod",
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        99,
+        109,
+        119,
+        129
+      ],
+      "source": "drop"
+    },
+    "ench_gloves_retaliation": {
+      "name": "Enchant Gloves: Retaliation",
+      "inputs": {
+        "vision_dust": 4,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 193,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_retaliation"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        193,
+        203,
+        213,
+        223
+      ],
+      "source": "trainer"
+    },
+    "ench_gloves_major_retaliation": {
+      "name": "Enchant Gloves: Major Retaliation",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 2,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 291,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_major_retaliation"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        291,
+        301,
+        311,
+        321
+      ],
+      "source": "drop"
+    },
+    "ench_gloves_stormborn_retaliation": {
+      "name": "Enchant Gloves: Stormborn Retaliation",
+      "inputs": {
+        "umbral_dust": 10,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 5
+      },
+      "skill_required": 340,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_stormborn_retaliation"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        340,
+        345,
+        350,
+        355
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "ench_shield_lesser_retaliation": {
+      "name": "Enchant Shield: Lesser Retaliation",
+      "inputs": {
+        "strange_dust": 3,
+        "greater_magic_essence": 1
+      },
+      "skill_required": 102,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_lesser_retaliation"
+      },
+      "tool": [
+        "runed_silver_rod",
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        102,
+        112,
+        122,
+        132
+      ],
+      "source": "trainer"
+    },
+    "ench_shield_retaliation": {
+      "name": "Enchant Shield: Retaliation",
+      "inputs": {
+        "vision_dust": 4,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 196,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_retaliation"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        196,
+        206,
+        216,
+        226
+      ],
+      "source": "drop"
+    },
+    "ench_shield_major_retaliation": {
+      "name": "Enchant Shield: Major Retaliation",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 2,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 294,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_major_retaliation"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        294,
+        304,
+        314,
+        324
+      ],
+      "source": "drop"
+    },
+    "ench_shield_stormborn_retaliation": {
+      "name": "Enchant Shield: Stormborn Retaliation",
+      "inputs": {
+        "umbral_dust": 10,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 5
+      },
+      "skill_required": 343,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_stormborn_retaliation"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        343,
+        348,
+        353,
+        358
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "ench_weapon_payback": {
+      "name": "Enchant Weapon: Payback",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 2,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 247,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_payback"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        247,
+        257,
+        267,
+        277
+      ],
+      "source": "trainer"
+    },
+    "ench_weapon_greater_payback": {
+      "name": "Enchant Weapon: Greater Payback",
+      "inputs": {
+        "illusion_dust": 10,
+        "greater_eternal_essence": 3,
+        "nexus_crystal": 1
+      },
+      "skill_required": 303,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_payback"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        303,
+        308,
+        313,
+        318
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_and_one_back": {
+      "name": "Enchant Weapon: And One Back",
+      "inputs": {
+        "umbral_dust": 14,
+        "gem_stormglass": 2,
+        "herb_starpetal_bloom": 6
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_and_one_back"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
     }
   }
 }

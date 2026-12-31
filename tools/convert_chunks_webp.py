@@ -4,11 +4,13 @@
     python3 tools/convert_chunks_webp.py              # convert all of assets/tiles
     python3 tools/convert_chunks_webp.py DIR [DIR...] # just these folders
     python3 tools/convert_chunks_webp.py --dry        # sizes only, nothing written
-    python3 tools/convert_chunks_webp.py --again [--part 1/2]   # the WebP ones too, at quality 80 (26 Dec 2026)
+    python3 tools/convert_chunks_webp.py --again [--part 1/2]   # the WebP ones too, at quality 66 (30 Dec 2026; it was 80 on the 26th)
 
 --again is for the download's size (Kyle, 26 Dec 2026: "we also need to ensure small github download"): about a third off, and you can't
 see it at the size the game draws. A chunk's only swapped if it comes out at least 12% smaller, so a second run changes nothing, and
-only if it's still close to what it was all over (WHOLE, PATCH); one that isn't gets quality 84, and if that shows too it's left alone.
+only if it's still close to what it was all over (WHOLE, PATCH); one that isn't gets quality 70, and if that shows too it's left alone.
+
+30 Dec 2026, "Try to push everything down under 2.5 if you can while maintaining quality": 66 was looked at next to what it came from at twice life size, and can't be told from it. 62 can: it goes soft in the leaves.
 
 Kyle, 20 Nov 2026: "how is this 2.4gb....can we clean up some old useless bloat", then "Let's work on webP
 conversion?". The sky maps already bake WebP (with alpha); this does the same for every opaque chunk, at the same
@@ -42,7 +44,7 @@ def convert(path):
 
 
 #: how close a chunk has to stay to what it was (dB, and for its worst 80x80 patch). Kyle, 26 Dec 2026: "Ensure quality even with compressions they look good"
-WHOLE, PATCH = 38.0, 33.0
+WHOLE, PATCH = 34.0, 30.0
 
 
 _SQ = np.arange(256, dtype=np.int32) ** 2
@@ -65,7 +67,7 @@ def again(path):
     data = path.read_bytes()
     with Image.open(io.BytesIO(data)) as im:
         im.load()
-        for q in (80, 84):
+        for q in (66, 70):
             out = io.BytesIO()
             im.save(out, "WEBP", quality=q, method=6, **({"alpha_quality": 90} if im.mode == "RGBA" else {}))
             new = out.getvalue()

@@ -300,7 +300,6 @@ class EnchantScreen(BaseScreen):
 
     def _render_enchant_panel(self, screen):
         from world import enchanting as E
-        from world.jewelcrafting import stat_text
         py = LIST_Y
         item = self.selected_item
         # ---- the picked piece, as a card
@@ -369,7 +368,7 @@ class EnchantScreen(BaseScreen):
             name = e["name"].split(": ", 1)[-1] if item is not None and not self.show_all else e["name"]
             self.renderer.draw_text(screen, self._fit(name, name_w - 58), (tx, rect.y + 10),
                                     color=COLOR_WHITE if fits or item is None else (130, 130, 135))
-            what = __import__("world.enchanting", fromlist=["proc_line"]).proc_line(e, self.state_manager.player) if e.get("proc") else stat_text(e["stats"])
+            what = E.what(e, self.state_manager.player)
             self.renderer.draw_text(screen, self._fit(what, rect.right - (PANEL_X + name_w) - 70, 14),
                                     (PANEL_X + name_w, rect.y + 12), font_size=14,
                                     color=(140, 220, 160) if (fits or item is None) else (110, 130, 115))
@@ -388,7 +387,7 @@ class EnchantScreen(BaseScreen):
                 e = E.enchant(sid)
                 from ui.hover_text import draw_hover
                 lines = [f"Goes on: {E.group_label(e['group'])}" + (" (any weapon)" if e["group"] == "weapon" else ""),
-                         __import__("world.enchanting", fromlist=["proc_line"]).proc_line(e, self.state_manager.player) if e.get("proc") else stat_text(e["stats"])]
+                         E.what(e, self.state_manager.player)]
                 draw_hover(screen, self.renderer, e["name"], lines, mouse)
                 break
 

@@ -137,8 +137,25 @@ def label(enchant_id):
         return ""
     if e.get("proc"):
         return e["title"]
+    if e.get("says"):
+        return e["says"]                     # one that isn't a stat: +3% Retaliation damage
     from world.jewelcrafting import stat_text
     return stat_text(e["stats"])
+
+
+def effects(character):
+    """What the enchantments on everything they've got on add to the pool that talents and runes go in ({"retaliation_pct": 0.05}): tools/build_retaliation.py."""
+    out = {}
+    for item in (getattr(getattr(character, "equipment", None), "slots", None) or {}).values():
+        e = enchant(getattr(item, "enchant_id", None)) if item is not None and getattr(item, "enchant_id", None) else None
+        for k, v in ((e or {}).get("effects") or {}).items():
+            out[k] = out.get(k, 0) + v
+    return out
+
+
+def what(e, wearer=None):
+    """What a scroll does, in a line, whichever kind it is."""
+    return proc_line(e, wearer) if e.get("proc") else label_of(e)
 
 
 def proc_line(e, wearer=None):
@@ -189,6 +206,8 @@ def apply(player, item, scroll_id):
 def label_of(e):
     if e.get("proc"):
         return e["title"]
+    if e.get("says"):
+        return e["says"]                     # one that isn't a stat: +3% Retaliation damage
     from world.jewelcrafting import stat_text
     return stat_text(e["stats"])
 

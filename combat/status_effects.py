@@ -106,6 +106,8 @@ def _effect_is_worn(effect):
     return str(getattr(effect, "effect_id", "")).startswith(ITEM_PROC_PREFIX)
 
 
+#: what sets off a blow back at whoever hit you, which is what Retaliation makes stronger
+STRUCK_BACK = ("on_damage_taken", "on_block", "on_dodge", "on_parry", "on_avoid")
 _FIGHTER_TRIGGERS = ("on_weapon_swing", "on_damage_taken", "on_block", "on_dodge", "on_parry", "on_avoid")
 
 
@@ -2490,6 +2492,8 @@ class StatusEffectMixin:
             damage_flat = proc.get("damage_flat")
             if damage_flat:
                 damage_flat = int(round(damage_flat * _ws)) + (proc_power(self, proc) if _effect_is_worn(effect) else 0)
+            if damage_flat and trigger in STRUCK_BACK and hasattr(self, "get_talent_effects"):
+                damage_flat = int(round(damage_flat * (1.0 + float(self.get_talent_effects().get("retaliation_pct", 0) or 0))))     # runes and scrolls of Retaliation (tools/build_retaliation.py)
             if damage_flat and target is not None and hasattr(target, "take_damage"):
                 school = proc.get("school", effect.damage_school or "physical")
                 # volley: {"bolts": [2, 3], "most": 9, "name": "Lightning Bolt"}: that many of them, one after another, and each that crits lets off one more (Kyle, 29

@@ -4336,6 +4336,233 @@
       },
       "procs": [],
       "text": "You find 50% more gold. But you deal 7% less damage."
+    },
+    "rune_retaliation_1": {
+      "name": "Lesser Rune of Retaliation",
+      "family": "retaliation",
+      "rank": 1,
+      "capstone": false,
+      "role": "tank",
+      "level": 20,
+      "effects": {
+        "retaliation_pct": 0.1,
+        "magic_damage_taken_pct": 0.02
+      },
+      "procs": [],
+      "text": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 10% more damage. But you take 2% more magic damage."
+    },
+    "rune_retaliation_2": {
+      "name": "Rune of Retaliation",
+      "family": "retaliation",
+      "rank": 2,
+      "capstone": false,
+      "role": "tank",
+      "level": 40,
+      "effects": {
+        "retaliation_pct": 0.17,
+        "magic_damage_taken_pct": 0.03
+      },
+      "procs": [],
+      "text": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 17% more damage. But you take 3% more magic damage."
+    },
+    "rune_retaliation_3": {
+      "name": "Greater Rune of Retaliation",
+      "family": "retaliation",
+      "rank": 3,
+      "capstone": false,
+      "role": "tank",
+      "level": 55,
+      "effects": {
+        "retaliation_pct": 0.25,
+        "magic_damage_taken_pct": 0.04
+      },
+      "procs": [],
+      "text": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 25% more damage. But you take 4% more magic damage."
+    },
+    "rune_retaliation_4": {
+      "name": "Storm-Cut Rune of Retaliation",
+      "family": "retaliation",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "retaliation_pct": 0.4,
+        "magic_damage_taken_pct": 0.08
+      },
+      "procs": [],
+      "text": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 40% more damage. But you take 8% more magic damage."
+    },
+    "rune_flinch_1": {
+      "name": "Lesser Rune of the Flinch",
+      "family": "flinch",
+      "rank": 1,
+      "capstone": false,
+      "role": "tank",
+      "level": 20,
+      "effects": {
+        "all_damage": -0.02
+      },
+      "procs": [
+        {
+          "trigger": "on_damage_taken",
+          "chance": 20,
+          "icd": 3,
+          "describe": "When you're hit, there's a 20% chance to make whoever hit you deal 5% less damage for 2 turns. Can't happen again for 3 turns.",
+          "apply_effect": {
+            "effect_id": "rune_flinch",
+            "name": "Flinching",
+            "effect_type": "debuff",
+            "duration": 2,
+            "stat_mods": {
+              "damage_dealt_pct": -5
+            },
+            "on_target": true
+          }
+        }
+      ],
+      "text": "When you're hit, there's a 20% chance to make whoever hit you deal 5% less damage for 2 turns. But you deal 2% less damage."
+    },
+    "rune_flinch_2": {
+      "name": "Rune of the Flinch",
+      "family": "flinch",
+      "rank": 2,
+      "capstone": false,
+      "role": "tank",
+      "level": 40,
+      "effects": {
+        "all_damage": -0.03
+      },
+      "procs": [
+        {
+          "trigger": "on_damage_taken",
+          "chance": 20,
+          "icd": 3,
+          "describe": "When you're hit, there's a 20% chance to make whoever hit you deal 8% less damage for 2 turns. Can't happen again for 3 turns.",
+          "apply_effect": {
+            "effect_id": "rune_flinch",
+            "name": "Flinching",
+            "effect_type": "debuff",
+            "duration": 2,
+            "stat_mods": {
+              "damage_dealt_pct": -8
+            },
+            "on_target": true
+          }
+        }
+      ],
+      "text": "When you're hit, there's a 20% chance to make whoever hit you deal 8% less damage for 2 turns. But you deal 3% less damage."
+    },
+    "rune_flinch_3": {
+      "name": "Greater Rune of the Flinch",
+      "family": "flinch",
+      "rank": 3,
+      "capstone": false,
+      "role": "tank",
+      "level": 55,
+      "effects": {
+        "all_damage": -0.04
+      },
+      "procs": [
+        {
+          "trigger": "on_damage_taken",
+          "chance": 20,
+          "icd": 3,
+          "describe": "When you're hit, there's a 20% chance to make whoever hit you deal 12% less damage for 2 turns. Can't happen again for 3 turns.",
+          "apply_effect": {
+            "effect_id": "rune_flinch",
+            "name": "Flinching",
+            "effect_type": "debuff",
+            "duration": 2,
+            "stat_mods": {
+              "damage_dealt_pct": -12
+            },
+            "on_target": true
+          }
+        }
+      ],
+      "text": "When you're hit, there's a 20% chance to make whoever hit you deal 12% less damage for 2 turns. But you deal 4% less damage."
+    },
+    "rune_flinch_4": {
+      "name": "Storm-Cut Rune of the Flinch",
+      "family": "flinch",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "all_damage": -0.08
+      },
+      "procs": [
+        {
+          "trigger": "on_damage_taken",
+          "chance": 20,
+          "icd": 3,
+          "describe": "When you're hit, there's a 20% chance to make whoever hit you deal 18% less damage for 2 turns. Can't happen again for 3 turns.",
+          "apply_effect": {
+            "effect_id": "rune_flinch",
+            "name": "Flinching",
+            "effect_type": "debuff",
+            "duration": 2,
+            "stat_mods": {
+              "damage_dealt_pct": -18
+            },
+            "on_target": true
+          }
+        }
+      ],
+      "text": "When you're hit, there's a 20% chance to make whoever hit you deal 18% less damage for 2 turns. But you deal 8% less damage."
+    },
+    "capstone_grudge_1": {
+      "name": "Lesser Capstone Rune of the Grudge",
+      "family": "grudge",
+      "rank": 1,
+      "capstone": true,
+      "level": 25,
+      "effects": {
+        "retaliation_pct": 0.2,
+        "all_damage": -0.08,
+        "rune_grudge": 0.08
+      },
+      "procs": [],
+      "capstone_effect": {
+        "kind": "stats"
+      },
+      "text": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 20% more damage, but everything else you do deals 8% less."
+    },
+    "capstone_grudge_2": {
+      "name": "Capstone Rune of the Grudge",
+      "family": "grudge",
+      "rank": 2,
+      "capstone": true,
+      "level": 45,
+      "effects": {
+        "retaliation_pct": 0.35,
+        "all_damage": -0.13,
+        "rune_grudge": 0.13
+      },
+      "procs": [],
+      "capstone_effect": {
+        "kind": "stats"
+      },
+      "text": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 35% more damage, but everything else you do deals 13% less."
+    },
+    "capstone_grudge_3": {
+      "name": "Greater Capstone Rune of the Grudge",
+      "family": "grudge",
+      "rank": 3,
+      "capstone": true,
+      "level": 60,
+      "effects": {
+        "retaliation_pct": 0.5,
+        "all_damage": -0.2,
+        "rune_grudge": 0.2
+      },
+      "procs": [],
+      "capstone_effect": {
+        "kind": "stats"
+      },
+      "text": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 50% more damage, but everything else you do deals 20% less."
     }
   }
 }

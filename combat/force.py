@@ -248,7 +248,10 @@ def _mark(engine, char, foe, temper, hit):
 
 def answer(engine, char, foe, share=1.0, what="Retaliation"):
     """He gives a blow back. Half of it's turned by his temper to begin with; talents turn the rest."""
-    base = _rap(char) * ANSWER * share * (1.0 + _t(char, "legionnaire_answer_pct")) * (1.0 + (HELD_ANSWER + _t(char, "legionnaire_held_answer")) * level(char) / 100.0)
+    base = _rap(char) * ANSWER * share * (1.0 + _t(char, "legionnaire_answer_pct")) * (1.0 + _t(char, "retaliation_pct")) * (1.0 + (HELD_ANSWER + _t(char, "legionnaire_held_answer")) * level(char) / 100.0)
+    grudge = _t(char, "rune_grudge")                                # the Capstone Rune of the Grudge weakens everything but this
+    if grudge:
+        base *= 1.0 + grudge / max(0.1, 1.0 + _t(char, "all_damage"))
     base /= 1.0 + max(0.0, THINNER - _t(char, "legionnaire_less_thin")) * max(0, len(_foes(engine)) - 1)
     if _has(char, "legionnaire_trying_it"):
         base *= 1.25

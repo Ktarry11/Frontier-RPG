@@ -13443,6 +13443,258 @@
         "agi_ranged"
       ],
       "needs_zone": "Skarhavn"
+    },
+    "enchant_chest_lesser_retaliation": {
+      "name": "Enchant Chest: Lesser Retaliation",
+      "title": "Lesser Retaliation",
+      "group": "chest",
+      "family": "retaliation",
+      "tier": 1,
+      "rank": 0,
+      "level": 20,
+      "skill": 96,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.02
+      },
+      "says": "+2% Retaliation damage"
+    },
+    "enchant_chest_retaliation": {
+      "name": "Enchant Chest: Retaliation",
+      "title": "Retaliation",
+      "group": "chest",
+      "family": "retaliation",
+      "tier": 3,
+      "rank": 1,
+      "level": 40,
+      "skill": 190,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.03
+      },
+      "says": "+3% Retaliation damage"
+    },
+    "enchant_chest_major_retaliation": {
+      "name": "Enchant Chest: Major Retaliation",
+      "title": "Major Retaliation",
+      "group": "chest",
+      "family": "retaliation",
+      "tier": 5,
+      "rank": 2,
+      "level": 55,
+      "skill": 288,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.04
+      },
+      "says": "+4% Retaliation damage"
+    },
+    "enchant_chest_stormborn_retaliation": {
+      "name": "Enchant Chest: Stormborn Retaliation",
+      "title": "Stormborn Retaliation",
+      "group": "chest",
+      "family": "retaliation",
+      "tier": 7,
+      "rank": 3,
+      "level": 60,
+      "skill": 337,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.06
+      },
+      "says": "+6% Retaliation damage"
+    },
+    "enchant_gloves_lesser_retaliation": {
+      "name": "Enchant Gloves: Lesser Retaliation",
+      "title": "Lesser Retaliation",
+      "group": "gloves",
+      "family": "retaliation",
+      "tier": 1,
+      "rank": 0,
+      "level": 20,
+      "skill": 99,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.01
+      },
+      "says": "+1% Retaliation damage"
+    },
+    "enchant_gloves_retaliation": {
+      "name": "Enchant Gloves: Retaliation",
+      "title": "Retaliation",
+      "group": "gloves",
+      "family": "retaliation",
+      "tier": 3,
+      "rank": 1,
+      "level": 40,
+      "skill": 193,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.02
+      },
+      "says": "+2% Retaliation damage"
+    },
+    "enchant_gloves_major_retaliation": {
+      "name": "Enchant Gloves: Major Retaliation",
+      "title": "Major Retaliation",
+      "group": "gloves",
+      "family": "retaliation",
+      "tier": 5,
+      "rank": 2,
+      "level": 55,
+      "skill": 291,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.03
+      },
+      "says": "+3% Retaliation damage"
+    },
+    "enchant_gloves_stormborn_retaliation": {
+      "name": "Enchant Gloves: Stormborn Retaliation",
+      "title": "Stormborn Retaliation",
+      "group": "gloves",
+      "family": "retaliation",
+      "tier": 7,
+      "rank": 3,
+      "level": 60,
+      "skill": 340,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.05
+      },
+      "says": "+5% Retaliation damage"
+    },
+    "enchant_shield_lesser_retaliation": {
+      "name": "Enchant Shield: Lesser Retaliation",
+      "title": "Lesser Retaliation",
+      "group": "shield",
+      "family": "retaliation",
+      "tier": 1,
+      "rank": 0,
+      "level": 20,
+      "skill": 102,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.01
+      },
+      "says": "+1% Retaliation damage"
+    },
+    "enchant_shield_retaliation": {
+      "name": "Enchant Shield: Retaliation",
+      "title": "Retaliation",
+      "group": "shield",
+      "family": "retaliation",
+      "tier": 3,
+      "rank": 1,
+      "level": 40,
+      "skill": 196,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.02
+      },
+      "says": "+2% Retaliation damage"
+    },
+    "enchant_shield_major_retaliation": {
+      "name": "Enchant Shield: Major Retaliation",
+      "title": "Major Retaliation",
+      "group": "shield",
+      "family": "retaliation",
+      "tier": 5,
+      "rank": 2,
+      "level": 55,
+      "skill": 294,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.03
+      },
+      "says": "+3% Retaliation damage"
+    },
+    "enchant_shield_stormborn_retaliation": {
+      "name": "Enchant Shield: Stormborn Retaliation",
+      "title": "Stormborn Retaliation",
+      "group": "shield",
+      "family": "retaliation",
+      "tier": 7,
+      "rank": 3,
+      "level": 60,
+      "skill": 343,
+      "stats": {},
+      "hybrid": false,
+      "effects": {
+        "retaliation_pct": 0.05
+      },
+      "says": "+5% Retaliation damage"
+    },
+    "enchant_weapon_payback": {
+      "name": "Enchant Weapon: Payback",
+      "title": "Payback",
+      "group": "weapon",
+      "family": "payback",
+      "tier": 5,
+      "rank": 0,
+      "level": 45,
+      "skill": 247,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 20,
+        "icd": 2,
+        "damage_flat": 70,
+        "school": "physical",
+        "describe": "When you're hit, there's a 20% chance to strike back for 70 damage. Can't happen again for 2 turns."
+      }
+    },
+    "enchant_weapon_greater_payback": {
+      "name": "Enchant Weapon: Greater Payback",
+      "title": "Greater Payback",
+      "group": "weapon",
+      "family": "payback",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 303,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 20,
+        "icd": 2,
+        "damage_flat": 120,
+        "school": "physical",
+        "describe": "When you're hit, there's a 20% chance to strike back for 120 damage. Can't happen again for 2 turns."
+      }
+    },
+    "enchant_weapon_and_one_back": {
+      "name": "Enchant Weapon: And One Back",
+      "title": "And One Back",
+      "group": "weapon",
+      "family": "payback",
+      "tier": 7,
+      "rank": 2,
+      "level": 60,
+      "skill": 345,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 20,
+        "icd": 2,
+        "damage_flat": 210,
+        "school": "physical",
+        "describe": "When you're hit, there's a 20% chance to strike back for 210 damage. Can't happen again for 2 turns."
+      }
     }
   },
   "disenchant": [

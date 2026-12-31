@@ -5498,6 +5498,241 @@
       ],
       "source": "trainer",
       "needs_zone": "Skarhavn"
+    },
+    "rc_rune_retaliation_1": {
+      "name": "Lesser Rune of Retaliation",
+      "inputs": {
+        "rune_ink_strange": 1,
+        "lesser_astral_essence": 1
+      },
+      "skill_required": 22,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_retaliation_1"
+      },
+      "count": 1,
+      "skill_range": [
+        22,
+        32,
+        42,
+        52
+      ],
+      "source": "trainer"
+    },
+    "rc_rune_retaliation_2": {
+      "name": "Rune of Retaliation",
+      "inputs": {
+        "rune_ink_vision": 1,
+        "greater_mystic_essence": 2,
+        "small_radiant_shard": 1
+      },
+      "skill_required": 142,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_retaliation_2"
+      },
+      "count": 1,
+      "skill_range": [
+        142,
+        152,
+        162,
+        172
+      ],
+      "source": "drop"
+    },
+    "rc_rune_retaliation_3": {
+      "name": "Greater Rune of Retaliation",
+      "inputs": {
+        "rune_ink_illusion": 1,
+        "greater_eternal_essence": 3,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 258,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_retaliation_3"
+      },
+      "count": 1,
+      "skill_range": [
+        258,
+        268,
+        278,
+        288
+      ],
+      "source": "trainer"
+    },
+    "rc_rune_retaliation_4": {
+      "name": "Storm-Cut Rune of Retaliation",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 334,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_retaliation_4"
+      },
+      "count": 1,
+      "skill_range": [
+        334,
+        339,
+        344,
+        349
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "rc_rune_flinch_1": {
+      "name": "Lesser Rune of the Flinch",
+      "inputs": {
+        "rune_ink_strange": 1,
+        "lesser_astral_essence": 1
+      },
+      "skill_required": 37,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_flinch_1"
+      },
+      "count": 1,
+      "skill_range": [
+        37,
+        47,
+        57,
+        67
+      ],
+      "source": "drop"
+    },
+    "rc_rune_flinch_2": {
+      "name": "Rune of the Flinch",
+      "inputs": {
+        "rune_ink_vision": 1,
+        "greater_mystic_essence": 2,
+        "small_radiant_shard": 1
+      },
+      "skill_required": 157,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_flinch_2"
+      },
+      "count": 1,
+      "skill_range": [
+        157,
+        167,
+        177,
+        187
+      ],
+      "source": "trainer"
+    },
+    "rc_rune_flinch_3": {
+      "name": "Greater Rune of the Flinch",
+      "inputs": {
+        "rune_ink_illusion": 1,
+        "greater_eternal_essence": 3,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 268,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_flinch_3"
+      },
+      "count": 1,
+      "skill_range": [
+        268,
+        278,
+        288,
+        298
+      ],
+      "source": "drop"
+    },
+    "rc_rune_flinch_4": {
+      "name": "Storm-Cut Rune of the Flinch",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 343,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_flinch_4"
+      },
+      "count": 1,
+      "skill_range": [
+        343,
+        348,
+        353,
+        358
+      ],
+      "source": "drop",
+      "needs_zone": "Skarhavn"
+    },
+    "rc_capstone_grudge_1": {
+      "name": "Lesser Capstone Rune of the Grudge",
+      "inputs": {
+        "rune_ink_soul": 2,
+        "greater_astral_essence": 2,
+        "large_glimmering_shard": 1
+      },
+      "skill_required": 90,
+      "output": {
+        "kind": "material",
+        "material_id": "capstone_grudge_1"
+      },
+      "count": 1,
+      "skill_range": [
+        90,
+        100,
+        110,
+        120
+      ],
+      "source": "drop"
+    },
+    "rc_capstone_grudge_2": {
+      "name": "Capstone Rune of the Grudge",
+      "inputs": {
+        "rune_ink_dream": 2,
+        "greater_nether_essence": 3,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 212,
+      "output": {
+        "kind": "material",
+        "material_id": "capstone_grudge_2"
+      },
+      "count": 1,
+      "skill_range": [
+        212,
+        222,
+        232,
+        242
+      ],
+      "source": "trainer"
+    },
+    "rc_capstone_grudge_3": {
+      "name": "Greater Capstone Rune of the Grudge",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 4,
+        "nexus_crystal": 1
+      },
+      "skill_required": 292,
+      "output": {
+        "kind": "material",
+        "material_id": "capstone_grudge_3"
+      },
+      "count": 1,
+      "skill_range": [
+        292,
+        302,
+        312,
+        322
+      ],
+      "source": "drop"
     }
   }
 }

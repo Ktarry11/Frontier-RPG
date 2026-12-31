@@ -4,12 +4,14 @@
     PYTHONPATH=. python3 tools/compress_art.py            what it would save
     PYTHONPATH=. python3 tools/compress_art.py --write    do it, and print anything it left alone
     PYTHONPATH=. python3 tools/compress_art.py --write --new    only the ones that git hasn't got yet: what you've just made
+    PYTHONPATH=. python3 tools/compress_art.py --write --tight  the ones that stay without loss, small ones too: the same to the last pixel, packed harder
     PYTHONPATH=. python3 tools/compress_art.py --check    fail if a lot of new big pictures haven't been through it
 
-Every picture over 24 KB is stored again as WebP, UNDER THE SAME NAME. The file still ends in .png and has WebP inside, which pygame
+Every picture over 12 KB is stored again as WebP, UNDER THE SAME NAME. The file still ends in .png and has WebP inside, which pygame
 and Pillow both go by, so no loader, builder or list of files has to know. (To open one in a program that insists, rename a copy to
-.webp.) A picture is only swapped if every see-through pixel comes out exactly as it was and what you can see is within 30 dB at quality
-92, which was looked at three times life size next to the original on 24 Dec 2026 and couldn't be told from it. Icons and small sprites
+.webp.) A picture is only swapped if every see-through pixel comes out exactly as it was and what you can see is within 25 dB at quality
+92, which was looked at twice and three times life size next to the original on 24 and 30 Dec 2026 and couldn't be told from it (the last
+few dB are color bleeding by a pixel at a hard edge, and more quality doesn't change that). Icons and small sprites
 are under the limit and stay as they were. Saving over a file as PNG again is fine: it's just big again until this is next run.
 """
 import io
@@ -22,7 +24,7 @@ import numpy as np
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-FLOOR, WANT = 24 * 1024, 30.0
+FLOOR, WANT = 12 * 1024, 25.0
 
 
 def pictures():
@@ -69,7 +71,41 @@ def squeeze(path):
     return path, was, None, db
 
 
+def tighten(path):
+    """(path, bytes before, new bytes or None): the same picture to the last pixel, packed harder."""
+    p = Path(path)
+    old = p.read_bytes()
+    im = Image.open(io.BytesIO(old))
+    if im.mode not in ("RGB", "RGBA"):
+        im = im.convert("RGBA" if im.mode in ("LA", "PA") or "transparency" in im.info else "RGB")
+    buf = io.BytesIO()
+    im.save(buf, "WEBP", lossless=True, quality=90, method=6, exact=True)
+    new = buf.getvalue()
+    if len(new) > len(old) * 0.96 or not np.array_equal(np.asarray(im), np.asarray(Image.open(io.BytesIO(new)).convert(im.mode))):
+        return path, len(old), None
+    return path, len(old), new
+
+
+def tight():
+    """--tight: every picture of any size that's still stored without loss (30 Dec 2026, Kyle: "Try to push everything down under 2.5 if you can while maintaining quality")."""
+    global FLOOR
+    FLOOR = 1500
+    before = after = done = 0
+    files = [f for f in pictures()]
+    with ProcessPoolExecutor(2) as pool:
+        for path, was, new in pool.map(tighten, files, chunksize=16):
+            before, after = before + was, after + (len(new) if new else was)
+            if new:
+                done += 1
+                if "--write" in sys.argv:
+                    Path(path).write_bytes(new)
+    print(f"{len(files)} pictures kept without loss: {done} packed harder, {before / 1e6:.0f} MB -> {after / 1e6:.0f} MB")
+    return 0
+
+
 def main():
+    if "--tight" in sys.argv:
+        return tight()
     files = list(pictures())
     if "--check" in sys.argv:
         big = sum(Path(f).stat().st_size for f in files) / 1e6

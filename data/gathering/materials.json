@@ -26945,6 +26945,272 @@
       "sell_price": 5000,
       "vendor_price": 600000,
       "icon_id": "enchant_scroll_gloves_agi_greater"
+    },
+    "rune_retaliation_1": {
+      "name": "Lesser Rune of Retaliation",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "early",
+      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 10% more damage. But you take 2% more magic damage. Imprint it on a soul (level 20) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 400,
+      "icon_id": "rune_retaliation_1"
+    },
+    "rune_retaliation_2": {
+      "name": "Rune of Retaliation",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "early",
+      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 17% more damage. But you take 3% more magic damage. Imprint it on a soul (level 40) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 1000,
+      "icon_id": "rune_retaliation_2"
+    },
+    "rune_retaliation_3": {
+      "name": "Greater Rune of Retaliation",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "early",
+      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 25% more damage. But you take 4% more magic damage. Imprint it on a soul (level 55) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 1800,
+      "icon_id": "rune_retaliation_3"
+    },
+    "rune_retaliation_4": {
+      "name": "Storm-Cut Rune of Retaliation",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "endgame",
+      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 40% more damage. But you take 8% more magic damage. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2600,
+      "icon_id": "rune_retaliation_4",
+      "needs_zone": "Skarhavn"
+    },
+    "rune_flinch_1": {
+      "name": "Lesser Rune of the Flinch",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "early",
+      "description": "When you're hit, there's a 20% chance to make whoever hit you deal 5% less damage for 2 turns. But you deal 2% less damage. Imprint it on a soul (level 20) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 400,
+      "icon_id": "rune_flinch_1"
+    },
+    "rune_flinch_2": {
+      "name": "Rune of the Flinch",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "early",
+      "description": "When you're hit, there's a 20% chance to make whoever hit you deal 8% less damage for 2 turns. But you deal 3% less damage. Imprint it on a soul (level 40) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 1000,
+      "icon_id": "rune_flinch_2"
+    },
+    "rune_flinch_3": {
+      "name": "Greater Rune of the Flinch",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "early",
+      "description": "When you're hit, there's a 20% chance to make whoever hit you deal 12% less damage for 2 turns. But you deal 4% less damage. Imprint it on a soul (level 55) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 1800,
+      "icon_id": "rune_flinch_3"
+    },
+    "rune_flinch_4": {
+      "name": "Storm-Cut Rune of the Flinch",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "endgame",
+      "description": "When you're hit, there's a 20% chance to make whoever hit you deal 18% less damage for 2 turns. But you deal 8% less damage. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2600,
+      "icon_id": "rune_flinch_4",
+      "needs_zone": "Skarhavn"
+    },
+    "capstone_grudge_1": {
+      "name": "Lesser Capstone Rune of the Grudge",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "early",
+      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 20% more damage, but everything else you do deals 8% less. A Capstone: one per soul. Imprint it on a soul (level 25) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 1500,
+      "icon_id": "capstone_grudge_1"
+    },
+    "capstone_grudge_2": {
+      "name": "Capstone Rune of the Grudge",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "early",
+      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 35% more damage, but everything else you do deals 13% less. A Capstone: one per soul. Imprint it on a soul (level 45) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2700,
+      "icon_id": "capstone_grudge_2"
+    },
+    "capstone_grudge_3": {
+      "name": "Greater Capstone Rune of the Grudge",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "early",
+      "description": "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 50% more damage, but everything else you do deals 20% less. A Capstone: one per soul. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 3600,
+      "icon_id": "capstone_grudge_3"
+    },
+    "enchant_chest_lesser_retaliation": {
+      "name": "Enchant Chest: Lesser Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "early",
+      "stack_limit": 20,
+      "sell_price": 828,
+      "icon_id": "enchant_scroll_chest_sta_greater",
+      "description": "A scroll holding an enchantment for chest armor. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_chest_retaliation": {
+      "name": "Enchant Chest: Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "early",
+      "stack_limit": 20,
+      "sell_price": 1580,
+      "icon_id": "enchant_scroll_chest_sta_greater",
+      "description": "A scroll holding an enchantment for chest armor. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_chest_major_retaliation": {
+      "name": "Enchant Chest: Major Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "early",
+      "stack_limit": 20,
+      "sell_price": 2364,
+      "icon_id": "enchant_scroll_chest_sta_greater",
+      "description": "A scroll holding an enchantment for chest armor. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_chest_stormborn_retaliation": {
+      "name": "Enchant Chest: Stormborn Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2756,
+      "icon_id": "enchant_scroll_chest_sta_greater",
+      "description": "A scroll holding an enchantment for chest armor. Read it onto gear with the Enchant button in your bags.",
+      "needs_zone": "Skarhavn"
+    },
+    "enchant_gloves_lesser_retaliation": {
+      "name": "Enchant Gloves: Lesser Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "early",
+      "stack_limit": 20,
+      "sell_price": 852,
+      "icon_id": "enchant_scroll_gloves_agi_greater",
+      "description": "A scroll holding an enchantment for gloves. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_gloves_retaliation": {
+      "name": "Enchant Gloves: Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "early",
+      "stack_limit": 20,
+      "sell_price": 1604,
+      "icon_id": "enchant_scroll_gloves_agi_greater",
+      "description": "A scroll holding an enchantment for gloves. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_gloves_major_retaliation": {
+      "name": "Enchant Gloves: Major Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "early",
+      "stack_limit": 20,
+      "sell_price": 2388,
+      "icon_id": "enchant_scroll_gloves_agi_greater",
+      "description": "A scroll holding an enchantment for gloves. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_gloves_stormborn_retaliation": {
+      "name": "Enchant Gloves: Stormborn Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2780,
+      "icon_id": "enchant_scroll_gloves_agi_greater",
+      "description": "A scroll holding an enchantment for gloves. Read it onto gear with the Enchant button in your bags.",
+      "needs_zone": "Skarhavn"
+    },
+    "enchant_shield_lesser_retaliation": {
+      "name": "Enchant Shield: Lesser Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "early",
+      "stack_limit": 20,
+      "sell_price": 876,
+      "icon_id": "enchant_scroll_shield_block_greater",
+      "description": "A scroll holding an enchantment for shields. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_shield_retaliation": {
+      "name": "Enchant Shield: Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "early",
+      "stack_limit": 20,
+      "sell_price": 1628,
+      "icon_id": "enchant_scroll_shield_block_greater",
+      "description": "A scroll holding an enchantment for shields. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_shield_major_retaliation": {
+      "name": "Enchant Shield: Major Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "early",
+      "stack_limit": 20,
+      "sell_price": 2412,
+      "icon_id": "enchant_scroll_shield_block_greater",
+      "description": "A scroll holding an enchantment for shields. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_shield_stormborn_retaliation": {
+      "name": "Enchant Shield: Stormborn Retaliation",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2804,
+      "icon_id": "enchant_scroll_shield_block_greater",
+      "description": "A scroll holding an enchantment for shields. Read it onto gear with the Enchant button in your bags.",
+      "needs_zone": "Skarhavn"
+    },
+    "enchant_weapon_payback": {
+      "name": "Enchant Weapon: Payback",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "early",
+      "stack_limit": 20,
+      "sell_price": 2036,
+      "icon_id": "enchant_scroll_weapon_str_greater",
+      "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_weapon_greater_payback": {
+      "name": "Enchant Weapon: Greater Payback",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2484,
+      "icon_id": "enchant_scroll_weapon_str_greater",
+      "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_weapon_and_one_back": {
+      "name": "Enchant Weapon: And One Back",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2820,
+      "icon_id": "enchant_scroll_weapon_str_greater",
+      "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant button in your bags.",
+      "needs_zone": "Skarhavn"
     }
   }
 }

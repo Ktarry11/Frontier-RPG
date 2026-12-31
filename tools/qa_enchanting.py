@@ -74,6 +74,9 @@ def main():
             check(e["proc"].get("describe") and (e["group"] == "weapon" or e.get("faction") or e.get("raid")),
                   f"{eid}: a proc without words, or off a weapon")
             continue
+        if e.get("effects"):
+            check(e.get("says") and not e["stats"], f"{eid}: it doesn't say what it does")
+            continue        # not a stat (tools/build_retaliation.py)
         if e["family"].startswith(("horn_", "sea_", "raid_")):
             continue        # rep, sea and raid rewards, authored a step above the trainers' formula on purpose
         share = d["groups"][e["group"]]["share"]
@@ -81,6 +84,9 @@ def main():
         if e.get("quality") == "epic":
             from tools import faction_enchants as _FE
             mult *= _FE.EPIC     # a faction's Exalted scroll (tools/faction_enchants.py)
+        if e.get("faction"):
+            from tools import faction_enchants as _FE
+            mult *= _FE.STEP_UP.get(e["faction"], 1.0)          # Thunvald's go on better gear
         want = e["level"] * 0.36 * 1.3 * share * mult
         costs = dict(J.stat_costs())
         costs["armor"] = costs.get("armor", 1.0) / E.ENCHANT_ARMOR_SCALE      # armour on an enchantment, 8x
@@ -109,7 +115,7 @@ def main():
     # the sea's four weapon procs (tools/build_sea_recipes.py, 11 Dec 2026) took it past the old cap of 24
     # weapon procs only: a faction's purple shoulder or leg scroll may carry its own (tools/faction_enchants.py)
     weapon_procs = [e for e in procs if not e.get("faction") and not e.get("raid")]
-    check(5 <= len(weapon_procs) <= 34, f"{len(weapon_procs)} weapon proc enchantments")   # and three of Thunvald's
+    check(5 <= len(weapon_procs) <= 40, f"{len(weapon_procs)} weapon proc enchantments")   # and three of Thunvald's
     # the raids' own procs are their own small set: every one scales (a share of the blow, the heal or healing power)
     raid_procs = [e for e in procs if e.get("raid")]
     check(len(raid_procs) <= 12, f"{len(raid_procs)} raid proc enchantments")

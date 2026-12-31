@@ -23,7 +23,7 @@ Every country has at least two ores and two herbs (`GROWS` in the builder). Each
 Grandmaster: 325 to 350, level 60, 300 gold, from the same trainers.
 
 ## What there is to make
-339 recipes in eleven trades (Kyle, 30 Dec: "Have more of each crafting. Don't skimp out."). 258 are taught, 42 are off a boss (every one of the 42 raid and open-world bosses has a pattern of its own), and 39 turn up on anybody in Thunvald, and on nobody anywhere else (`entities/recipe_drops.py`). The second helping's rows are in `tools/thunvald_crafting_more.py`.
+345 recipes in eleven trades (Kyle, 30 Dec: "Have more of each crafting. Don't skimp out."). 258 are taught, 42 are off a boss (every one of the 42 raid and open-world bosses has a pattern of its own), and 39 turn up on anybody in Thunvald, and on nobody anywhere else (`entities/recipe_drops.py`). The second helping's rows are in `tools/thunvald_crafting_more.py`.
 
 - **Gear**: 166 pieces. 128 rares (56 at item level 80 and 72 at 83), so every kind of armor has a piece for every job in it and every kind of weapon has one that's taught, and 38 epics at 86, one to a boss. 43 of them do something. Embers raise the epics the way they raise T1's, to 89, 92 and 95, but it takes a Grandmaster and twice as many (`world/raid_craft.py`).
 - **Enchanting**: 39, with a scroll for each job on each slot, and six for a weapon that do something. The plain ones are sized by the trainers' own formula (`_scroll` in the builder, `tools/qa_enchanting.py`).

@@ -83,6 +83,8 @@ NAMED = [
     ("thornwall", "The Thornwall", ["thorns", "riposte", "rampart"], {"magic_damage_taken_pct": -0.04},
      [{"trigger": "on_block", "chance": 100, "icd": 0, "damage_flat": 90, "school": "physical"}],
      "4% less magic damage taken, and every block strikes back for 90."),
+    ("paid_in_full", "Paid in Full", ["retaliation", "thorns", "flinch"], {"retaliation_pct": 0.10}, [],
+     "Your Retaliation, and anything else of yours that strikes back at whoever hit you, does 10% more damage."),
     ("fortress", "The Fortress", ["bulwark", "ironhide", "bastion"], {"physical_damage_taken_pct": -0.04, "armor": 300},
      [], "4% less physical damage taken and +300 armour."),
     ("spellwall", "The Spellwall", ["warding", "steadfast", "last_stand"],
@@ -153,6 +155,7 @@ PACTS = {
     "dancer": ("tank", {"physical_damage_taken_pct": -0.15}, "With three tanking runes, the extra physical damage is halved."),
     "anvil": ("tank", {"physical_damage_taken_pct": -0.05, "armor": 300},
               "With three tanking runes, a further 5% less physical damage and +300 armour."),
+    "grudge": ("tank", {"all_damage": 0.10}, "With three tanking runes, everything you do deals 10% more damage."),
     "colossus": ("tank", {"healing_received_pct": 0.17}, "With three tanking runes, the heal penalty is halved."),
     "mirror": ("tank", {"physical_damage_taken_pct": -0.10}, "With three tanking runes, the extra physical damage is halved."),
     "blood_rite": ("healing", {"max_health_pct": 0.10}, "With three healing runes, the health penalty is halved."),
@@ -168,7 +171,7 @@ PACTS = {
 
 #: per family: the effect keys that are its upside (procs are always upside)
 UPSIDE = {
-    "riposte": [], "thorns": [], "bulwark": ["physical_damage_taken_pct"], "warding": ["magic_damage_taken_pct"],
+    "riposte": [], "thorns": [], "retaliation": ["retaliation_pct"], "flinch": [], "patience": [], "bulwark": ["physical_damage_taken_pct"], "warding": ["magic_damage_taken_pct"],
     "bastion": ["max_health_pct"], "ironhide": ["armor"], "evasion": ["dodge_rating"],
     "last_stand": ["low_health_damage_reduction_pct"], "second_wind": [], "rampart": [], "wild_hide": [],
     "menace": ["threat_generation_pct"], "steadfast": ["stun_duration_reduction_pct"],
