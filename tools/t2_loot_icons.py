@@ -62,6 +62,9 @@ def main():
             if it.get("weapon_type"):
                 icon = f"gear_t2w_{slug(it['name'])}"
                 if not (GEAR / f"{icon}.png").exists():
+                    from entities.item import seed_name          # its picture's still filed under the name it had first
+                    icon = f"gear_t2w_{slug(seed_name(it['name']))}"
+                if not (GEAR / f"{icon}.png").exists():
                     bad.append(f"{it['name']} has no picture")
                     continue
             elif slot == "back":

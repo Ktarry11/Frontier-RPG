@@ -48,6 +48,7 @@ Everything's built and shut (`docs/thunvald_plan.md`). The checks, the compressi
 
 ## 2. Dungeons whose doors are already on the map
 
+- **The expansion's called Crown of Storms** (Kyle, 31 Dec 2026). Its opening screen's four backgrounds and logo are asked for (`docs/title_crown_of_storms_prompts.md`). They stay out of the rotation until Kyle says to unlock Thunvald.
 - **The Heartwood Hollow**, the World Tree's dungeon, sealed behind Heartwatch until Kyle calls it
   (`docs/worldtree_build_log.md`).
 

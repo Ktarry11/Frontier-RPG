@@ -158,7 +158,7 @@ CLAM_PEARLS = [["gem_lagoon_pearl", 0.3], ["gem_black_lip_pearl", 0.1], ["gem_da
 
 #: creature materials by name (entities/mob_materials.py reads this file beside mob_materials.json)
 SEA_DROPS = {
-    "leather_leviathan_scale": {"creatures": ["Grandmother Coil", "The Pale Shark", "Anglerfish Lure Staff", "The Trench Ghost",
+    "leather_leviathan_scale": {"creatures": ["Grandmother Coil", "The Pale Shark", "The Lure", "The Trench Ghost",
                                               "The Walking Hill", "The Bell Mother", "The Boiling Fist",
                                               "The Vent King", "Gulper Eel", "Trench Hagfish"],
                                 "zones": ["The Kelp Halls", "The Reef Wall", "The Glow Plains", "The Lantern Trench",

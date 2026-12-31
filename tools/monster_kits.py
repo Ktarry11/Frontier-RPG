@@ -4522,7 +4522,7 @@ UNDERDARK_KITS = {
         ("I Was Right", "buff", 0, 7, 20, "arcane",
          {"duration": 5, "stat_mods": {"spell_power": 56, "crit_chance_spell": 8}, "self_only": True}),
     ],
-    "what_walks_in_the_dim": [
+    "dim_stalker": [
         ("Something Taller Than You", "damage", 94, 0, 0, "shadow", {}),
         ("Unlit Mauling", "damage", 108, 5, 0, "physical", {}),
         ("The Lumen Cannot See Here", "debuff", 30, 4, 0, "shadow",
@@ -5992,7 +5992,7 @@ ABYSSAL_KITS = {
         ("Annealed", "buff", 0, 6, 0, "fire",
          {"duration": 4, "stat_mods": {"armor": 96}, "self_only": True}),
     ],
-    "the_thing_in_the_throat": [
+    "throat_leech": [
         ("Out of the Throat", "damage", 218, 0, 0, "frost", {}),
         ("Cold That Should Not Be", "dot", 54, 3, 0, "frost", {"duration": 4}),
         ("Pulled Down", "debuff", 0, 6, 0, "frost",
@@ -6609,7 +6609,7 @@ ARATHI_KITS = {
         ("Every One of Them Mine", "buff", 0, 6, 0, "physical",
          {"duration": 5, "stat_mods": {"attack_power": 58, "armor": 50}, "self_only": True}),
     ],
-    "what_they_dug_into": [
+    "the_buried_flame": [
         ("Reaching Dark", "damage", 126, 0, 0, "magic", {}),
         ("Below the Waterline", "dot", 46, 3, 0, "magic", {"duration": 5}),
         ("Flood the Workings", "debuff", 40, 5, 0, "magic",

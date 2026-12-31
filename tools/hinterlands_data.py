@@ -52,7 +52,7 @@ ROSTER = {
     "Old Gnasher": _m("beast_large", 50, 50, "qg_palemane_howler", "boss", "physical", ["Bite", "Chain's Too Long", "Smells Your Hand"], STAIR, 2.3),
     "Vile Priestess Hexx": _m("humanoid_caster", 51, 51, "zm_troll_warrior", "boss", "shadow", ["Black Words", "Higher, She Says", "Marks Your Forehead"], STAIR, 2.4),
     "The Wind Under the Stair": _m("elemental_caster", 51, 51, "cv_last_wind", "boss", "nature", ["Rattles It", "Finds the Gap", "Three Years in a Cupboard"], STAIR, 2.4),
-    "The Newest Step": _m("elemental_bruiser", 52, 52, "golem_stone_4", "boss", "physical", ["Wet Mortar", "One More", "Square on the Corners"], STAIR, 2.5),
+    "Step Nine Thousand and One": _m("elemental_bruiser", 52, 52, "golem_stone_4", "boss", "physical", ["Wet Mortar", "One More", "Square on the Corners"], STAIR, 2.5),
     "The Imagined God": _m("elemental_caster", 52, 52, "um_heron_of_seven_necks", "boss", "holy", ["Looks Down", "All That Light", "Doesn't Know Your Name"], STAIR, 2.5),
     # ---------------------------------------------------------------- the Stair Under the Stair
     "Fallen Axe-Bearer": _m("undead_warrior", 51, 52, "hin_fallen_axe", "warrior", "physical", ["Broken Axe", "Broken Arm", "Gets Back Up"], UNDER),
@@ -73,7 +73,7 @@ ROSTER = {
     "Rock-Sick Bat": _m("beast_fast", 49, 50, "cs_shardlight_bat", "beast", "nature", ["Bites", "Glows at You", "Flies Into the Wall"], ROCK),
     "The Slow Green": _m("elemental_bruiser", 51, 51, "mar_noxious_slime", "boss", "nature", ["Leans on You", "Gets Everywhere", "Isn't in Any Hurry"], ROCK, 2.4),
 }
-HEAVY = {"Toll-Keeper Mazj'in": "Paid in Full", "Old Gnasher": "End of the Chain", "Vile Priestess Hexx": "Throws You Off", "The Wind Under the Stair": "Every Door at Once", "The Newest Step": "Set in Place", "The Imagined God": "The Whole Sky",
+HEAVY = {"Toll-Keeper Mazj'in": "Paid in Full", "Old Gnasher": "End of the Chain", "Vile Priestess Hexx": "Throws You Off", "The Wind Under the Stair": "Every Door at Once", "Step Nine Thousand and One": "Set in Place", "The Imagined God": "The Whole Sky",
          "The First One Over": "Takes You With Him", "Ix'wani the Sandal Keeper": "A Perfect Fit", "The Pile of the Fallen": "Everybody Lands", "High Priest Mal'kiri": "Both Hands", "Falling Ghost": "Nine Hundred Years of It", "The Pushing Hand": "One Good Push",
          "The Last of Shadra's Daughters": "Both Fangs", "The Slow Green": "All of It"}
 HEROIC_ONLY = ("The Imagined God", "The Pushing Hand")
@@ -108,7 +108,7 @@ POOLS = {
     "Old Gnasher": [("Gnasher's Collar", "neck", "of the Tiger", None, A), ("Kennel-Hide Jerkin", "chest", "of the Monkey", _a("leather"), A), ("Empty Chain Belt", "waist", "of the Champion", _a("plate"), S), ("Old Tooth Knuckles", "main_hand", "of the Hunt", _w("fist_weapon"), A)],
     "Vile Priestess Hexx": [("Robe of Black Words", "chest", "of the Sorcerer", _a("cloth"), I), ("Hexx's Mourning Beads", "neck", "of the Prophet", None, H), ("Skyward Staff", "two_hand", "of the Invoker", _w("staff"), I), ("Priestess's Quiet Slippers", "feet", "of the Restorer", _a("cloth"), H)],
     "The Wind Under the Stair": [("Draftstring Bow", "ranged", "of the Hunt", _w("bow"), A), ("Shoulders of the Shut Door", "shoulder", "of the Eagle", _a("mail"), Y), ("Crooked Cloak", "back", "of the Restorer", _a("cloth"), H), ("Stairless Boots", "feet", "of the Tiger", _a("leather"), A)],
-    "The Newest Step": [("Capstone Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Square-Cut Breastplate", "chest", "of the Defender", _a("plate"), S), ("Mortar-Wet Gloves", "hands", "of the Restorer", _a("mail"), H), ("Mason's Plumb Line", "ranged", "of the Sorcerer", _w("wand"), I)],
+    "Step Nine Thousand and One": [("Capstone Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Square-Cut Breastplate", "chest", "of the Defender", _a("plate"), S), ("Mortar-Wet Gloves", "hands", "of the Restorer", _a("mail"), H), ("Mason's Plumb Line", "ranged", "of the Sorcerer", _w("wand"), I)],
     "The Imagined God": [("Crown of an Empty Seat", "head", "of the Prophet", _a("cloth"), H), ("Lightedge Blade", "main_hand", "of the Champion", _w("sword_1h"), S), ("Seven-Necked Mantle", "shoulder", "of the Invoker", _a("cloth"), I), ("Overlook Leggings", "legs", "of the Tiger", _a("leather"), A)],
     "The First One Over": [("Wrist-Grabber's Gauntlets", "hands", "of the Champion", _a("plate"), S), ("First Over's Broken Glaive", "two_hand", "of the Tiger", _w("polearm"), A), ("Old Grudge Pendant", "neck", "of the Defender", None, S), ("Backless Hauberk", "chest", "of the Eagle", _a("mail"), Y)],
     "Ix'wani the Sandal Keeper": [("Last Matching Boots", "feet", "of the Prophet", _a("cloth"), H), ("Black Bone Shoehorn", "main_hand", "of the Sorcerer", _w("dagger"), I), ("Shelf-Dust Cowl", "head", "of the Invoker", _a("cloth"), I), ("Sandal-Strap Bracers", "wrist", "of the Monkey", _a("leather"), A)],
@@ -134,7 +134,7 @@ LORE = {
     "Old Gnasher": "The Vilebranch raised wolves to run down anybody who changed their mind. He's the last of the old line. He's on a very long chain, and he's got no teeth on the left side, and he was somebody's once.",
     "Vile Priestess Hexx": "She tells the dead that it's only a bit higher. She's told them that for so long that she's started telling it to herself. She believes that there's a face up there, and that it's turned away, and that it'll turn back.",
     "The Wind Under the Stair": "They needed the air to be still, so that the mortar would set. So they caught the wind that lives in this valley, and they shut it in under the fourth flight. It's why nothing in the Hinterlands can fly.",
-    "The Newest Step": "It's tonight's step. It isn't finished, and it's got everybody's hands on it.",
+    "Step Nine Thousand and One": "It's tonight's step. It isn't finished, and it's got everybody's hands on it.",
     "The Imagined God": "If enough people look at an empty chair for long enough, then something will come and sit in it. It's very bright, and it's got her face, or what they remember of it. It hasn't got the first idea who any of them are.",
     "The Last of Shadra's Daughters": "She's got a thread out to every tree in the hollow, and she's sitting in the middle of it with one foot on each. She's waiting for one of them to be her mother.",
     "The Slow Green": "It eats rock, and it isn't fussy. It's worked out that if it lies still, then things come and stand on it.",

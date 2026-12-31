@@ -50,7 +50,7 @@ PLANS[CABINET] = dict(
     links=[([(86, 50), (86, 34)], 13, "star"), ([(72, 14), (54, 8)], 5, "star"), ([(100, 14), (118, 8)], 5, "star")], pools=[], more_doors=[FAST],
     floors={"tile": (CS + "marble_grid", .6), "star": (CS + "star_tiles", .56), "wood": (CS + "library_wood", .7), "velvet": (DM + "carpet_w", .85), "eye": (CS + "blue_silver_paving", .8), "glow": ("lowsky/glow_ground", .95)}, walls={"wall": (CS + "wall_study_blue", .3)},
     glows=[("glow", (170, 214, 255), 6.0, .4), ("eye", (140, 190, 255), 2.4, .14)],
-    bosses=[(40, 128, "The Night Porter"), (132, 128, "Miss Pinn"), (138, 62, "The Open Jar"), (34, 62, "The Moth That Wouldn't Keep Still"), (86, 22, "The Astronomer Royal")],
+    bosses=[(40, 128, "The Night Porter"), (132, 128, "Miss Pinn"), (138, 62, "The Open Jar"), (34, 62, "The Restless Specimen"), (86, 22, "The Astronomer Royal")],
     heroic_bosses=[(86, 62, "The First Star")], final="The Astronomer Royal",
     dressing=[*ring("cs_crystal_lantern", 4, 34, 62, 19, 17, (30, 90, 150, 210, 270, 330)), *ring("cs_crystal_lantern", 4, 138, 62, 19, 17, (30, 90, 150, 210, 270, 330)), *each(4, ("ip_shop_counter", 86, 146), ("cs_glowing_book", 78, 30), ("cs_glowing_book", 94, 30), ("na_drafting_table", 24, 134), ("na_drafting_table", 148, 134))],
     bits=[], chests=[(52, 8), (120, 8), (148, 84), (24, 84)],

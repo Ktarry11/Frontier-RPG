@@ -115,7 +115,7 @@ ROSTER = [
     ("Grubbis Tallow", "humanoid_caster", "grubbis_tallow", 37, 38, True),
     ("Overseer Ratch", "humanoid_warrior", "overseer_ratch", 38, 39, True),
     ("The Pick-Mother", "vermin_swarm", "the_pick_mother", 39, 40, True),
-    ("The Buried Flame", "elemental_caster", "what_they_dug_into", 40, 40, True),
+    ("The Buried Flame", "elemental_caster", "the_buried_flame", 40, 40, True),
 ]
 
 #: zone -> (open-zone table, {subzone key: table}). Subzone keys MUST match the SUBZONES names in

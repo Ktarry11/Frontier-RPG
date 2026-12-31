@@ -28,7 +28,7 @@
         "icd": 5,
         "apply_effect": {
           "effect_id": "item_still_warm",
-          "name": "Warm Blanket",
+          "name": "Still Warm",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
@@ -62,7 +62,7 @@
         "chance": 10,
         "icd": 5,
         "apply_effect": {
-          "effect_id": "item_good_night__all",
+          "effect_id": "item_good_night",
           "name": "Good Night",
           "effect_type": "buff",
           "duration": 3,
@@ -90,21 +90,6 @@
       },
       "slot": "trinket",
       "kind": "sp_use"
-    },
-    "Tally Stone": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "strength": 76
-        },
-        "name": "One More Bead",
-        "describe": "Use: gain 76 strength for 3 turns. A free action, every 10 turns."
-      },
-      "slot": "trinket",
-      "kind": "str_use"
     },
     "Thirty Travelers' Beacon": {
       "proc": {
@@ -2139,7 +2124,7 @@
           "druid_ferocious_bite"
         ],
         "apply_effect": {
-          "effect_id": "item_every_shape_at_once",
+          "effect_id": "item_wild_shapes",
           "name": "Wild Shapes",
           "effect_type": "buff",
           "duration": 3,
@@ -2550,7 +2535,7 @@
         "chance": 10,
         "icd": 5,
         "apply_effect": {
-          "effect_id": "item_nearly_a_face",
+          "effect_id": "item_half_a_face",
           "name": "Half a Face",
           "effect_type": "buff",
           "duration": 3,
@@ -2605,7 +2590,7 @@
           "primalist_primal_rush"
         ],
         "apply_effect": {
-          "effect_id": "item_friends__neighbours",
+          "effect_id": "item_friends_and_neighbors",
           "name": "Friends and Neighbors",
           "effect_type": "buff",
           "duration": 3,
@@ -2632,7 +2617,7 @@
           "druid_ferocious_bite"
         ],
         "apply_effect": {
-          "effect_id": "item_heard_you_coming",
+          "effect_id": "item_sharp_hearing",
           "name": "Sharp Hearing",
           "effect_type": "buff",
           "duration": 3,
@@ -2835,7 +2820,7 @@
         "chance": 12,
         "icd": 6,
         "apply_effect": {
-          "effect_id": "item_all_four_lit",
+          "effect_id": "item_four_flames_lit",
           "name": "Four Flames Lit",
           "effect_type": "buff",
           "duration": 3,

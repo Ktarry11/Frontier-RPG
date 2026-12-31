@@ -20,7 +20,7 @@ LOOT = {
     "Something Rich and Strange": [("Death Knell", "main_hand", P, "mace_1h", "high_healer"), ("Coral Spaulders", "shoulder", A, "mail", "mail_caster"), ("Sailcloth Vestment", "chest", A, "cloth", "high_healer"), ("Pearl-Sewn Slippers", "feet", A, "cloth", "arcane_crit")],
 }
 TRINKETS = {
-    "Something Rich and Strange": ("Those Are Pearls", "c_big", "There are two of them, and they're very well matched. You keep them in different pockets, because of how they look at each other.",
+    "Something Rich and Strange": ("Drowned Man's Pearls", "c_big", "There are two of them, and they're very well matched. You keep them in different pockets, because of how they look at each other.",
         pct("on_damage_cast", 14, 5, "my17_pearls", "Sea-Change", 4, {"spell_power": 128}, "Your damaging spells have a 14% chance to grant 128 Spell Power for 4 turns. Can't happen again for 5 turns.")),
 }
 LORE = {CHANGE: "There's an old song about a drowned man. It says that nothing of him's gone, it's only been changed. His bones are coral, and his eyes are pearls, and somebody rings a bell for him every hour. The sailors in Dead Reckoning all know it, and they've all got a different tune. This is where it happens. It's still going on."}

@@ -2975,7 +2975,7 @@
             "icd": 5,
             "describe": "Your damaging spells have a 12% chance to give you 6% more damage for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
-              "effect_id": "set_ink_still_wet",
+              "effect_id": "set_wet_ink",
               "name": "Wet Ink",
               "effect_type": "buff",
               "duration": 3,
@@ -3821,7 +3821,7 @@
             "icd": 5,
             "describe": "Your critical strikes have a 16% chance to give you 5% more damage for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
-              "effect_id": "set_again__again_",
+              "effect_id": "set_encore",
               "name": "Encore",
               "effect_type": "buff",
               "duration": 3,

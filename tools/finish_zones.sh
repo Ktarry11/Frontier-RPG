@@ -9,7 +9,7 @@ cd "$(dirname "$0")/.." || exit 1
 export PYTHONPATH=. SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy
 log=$(mktemp -d); bad=0
 run() { if ! python3 "tools/$1.py" "${@:2}" >"$log/$1.txt" 2>&1; then echo "FAILED $1 ($log/$1.txt)"; bad=1; fi; }
-run build_road_sets --write; run build_mythic; run build_heroic_rewards; run build_item_effects; run spread_boss_loot --write; run drip_stats --fix; run build_late_gem_patterns
+run build_road_sets --write; run build_mythic; run plain_attacks; run build_heroic_rewards; run build_item_effects; run spread_boss_loot --write; run drip_stats --fix; run build_late_gem_patterns
 run vary_clones --write; run build_shop_uniques --write; run curve_pass; run t2_loot_icons; run build_collection --write
 git checkout -q -- assets/icons/gear
 run build_atlas_abilities; run bake_zone_maps; run bake_world_maps; run ship_maps

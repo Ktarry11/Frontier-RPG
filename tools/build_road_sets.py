@@ -59,7 +59,7 @@ SUITS = {
     "rs_stormrigged": ("Storm-Rigged Mail", "lashings", "mail", "strength_haste", (60, 110, 128), ((2, AP), (3, HA)), splash("crit", 18, 4, 40, "nature", 2),
                        (("Bosun Grell Tarpot", "Storm-Rigged Boots", "feet"), ("Sailmaker Oona Flay", "Storm-Rigged Girdle", "waist"), ("Powder-Master Juss Wick", "Storm-Rigged Gauntlets", "hands"), ("Quartermaster Nadd Kell", "Storm-Rigged Legguards", "legs"), ("Captain Ardessa Rake", "Storm-Rigged Hauberk", "chest"))),
     "rs_starcounter": ("The Star-Counter's Vestments", "low_sky", "cloth", "high_healer", (62, 72, 150), ((2, HP), (3, MP)), mend("Starlight", 18, 4, 3, 1.8),
-                       (("The Night Porter", "Star-Counter's Slippers", "feet"), ("Miss Pinn", "Star-Counter's Cuffs", "wrist"), ("The Open Jar", "Star-Counter's Sash", "waist"), ("The Moth That Wouldn't Keep Still", "Star-Counter's Cowl", "head"), ("The Astronomer Royal", "Star-Counter's Robe", "chest"))),
+                       (("The Night Porter", "Star-Counter's Slippers", "feet"), ("Miss Pinn", "Star-Counter's Cuffs", "wrist"), ("The Open Jar", "Star-Counter's Sash", "waist"), ("The Restless Specimen", "Star-Counter's Cowl", "head"), ("The Astronomer Royal", "Star-Counter's Robe", "chest"))),
     "rs_resonant": ("Resonant Regalia", "glittervein_dungeon", "cloth", "haste_caster", (150, 96, 170), ((2, SP), (3, HA)), mana("spell", 12, 4, 4),
                     (("Pitboss Grebble Vask", "Resonant Sandals", "feet"), ("The Sump", "Resonant Gloves", "hands"), ("Resonance", "Resonant Mantle", "shoulder"), ("The Siphon", "Resonant Leggings", "legs"), ("The Standing Wave", "Resonant Robe", "chest"))),
     "rs_stonehide": ("Stonehide Harness", "maraudon", "leather", "bear", (124, 112, 92), ((2, T), (3, DO)), shield("Stone Skin", "struck", 12, 6, 3, 8),
@@ -129,8 +129,14 @@ JOINS = {
 }
 
 
+def _first(name):
+    from entities.item import seed_name
+    return seed_name(name)
+
+
 def _slug(s):
-    return re.sub(r"[^a-z0-9]+", "_", s.lower().replace("'", "")).strip("_")
+    from entities.item import seed_name                  # filed under the name it had first (data/items/renamed.json)
+    return re.sub(r"[^a-z0-9]+", "_", seed_name(s).lower().replace("'", "")).strip("_")
 
 
 #: a base picture picked by hand, where the usual one doesn't look like the thing
@@ -220,7 +226,7 @@ def build():
             lv = level_of(tab, boss)
             req = min((i.get("required_level") or 99) for i in tab[boss])
             d = item(piece, slot, kind, identity, lv, flavor=flavor, required=req, armor=None if kind else "accessory")
-            d.update(set_id=sid, icon_id=dye(BASES.get(piece) or resolve_icon(slot=slot, armor_type=None, weapon_type=kind, rarity="rare", seed=f"road:{piece}"), JOINS[sid][4] if sid in JOINS else (128, 124, 116), _slug(piece)))
+            d.update(set_id=sid, icon_id=dye(BASES.get(piece) or resolve_icon(slot=slot, armor_type=None, weapon_type=kind, rarity="rare", seed=f"road:{_first(piece)}"), JOINS[sid][4] if sid in JOINS else (128, 124, 116), _slug(piece)))
             tab[boss].append(d)
             where = "off_hand" if slot in slots else "ring1" if slot == "ring" else slot
             slots[where], top, need = piece, max(top, lv), max(need, req)
@@ -228,7 +234,7 @@ def build():
         if sid in JOINS:
             whole, slot, kind, identity, color, does, flavor = JOINS[sid]
             d = item(whole, slot, kind, identity, top + 3, "epic", flavor, required=need)
-            d.update(proc=does, icon_id=dye(BASES.get(whole) or resolve_icon(slot=slot, weapon_type=kind, rarity="rare", seed=f"road:{whole}"), color, "epic_" + _slug(whole)))
+            d.update(proc=does, icon_id=dye(BASES.get(whole) or resolve_icon(slot=slot, weapon_type=kind, rarity="rare", seed=f"road:{_first(whole)}"), color, "epic_" + _slug(whole)))
             (GEAR / f"{d['icon_id']}.png").rename(GEAR / f"gear_epic_road_{_slug(whole)}.png")
             d["icon_id"] = f"gear_epic_road_{_slug(whole)}"
             joins[whole] = {"halves": [h[1] for h in halves], "item": d}

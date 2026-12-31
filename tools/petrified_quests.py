@@ -23,7 +23,7 @@ FETCH_DROPS = {
     "Slab-Cutter": [("ptsq_wedge", "Company Wedge", "It's got a number on it, and a stamp that says 'PROPERTY OF.'")],
 }
 CALLED = {"Fin in the Road": "fins", "Malachite Ray": "rays", "Plastered Gull": "gulls", "Hermit in a Cannon": "hermits", "Half-Set Crewman": "crew", "Battering Hammerhead": "hammerheads", "Serpentine Eel": "eels", "Kelp-Stand Snapper": "snappers", "Carnelian Octopus": "octopus", "Rose-Quartz Polyp": "polyps",
-          "Spined Gurnard": "gurnards", "Quartz Jelly": "jellies", "Slab-Cutter": "cutters", "Company Ganger": "gangers", "Crashing Breaker": "breakers", "Old Topaz": "Topaz", "The Amethyst Widow": "Widow", "The Hole in the Calm": "don't fish for", "Shaft Hand": "hands",
+          "Spined Gurnard": "gurnards", "Quartz Jelly": "jellies", "Slab-Cutter": "cutters", "Company Ganger": "gangers", "Crashing Breaker": "breakers", "Old Topaz": "Topaz", "The Amethyst Widow": "Widow", "The Unfished Giant": "don't fish for", "Shaft Hand": "hands",
           "The Grouper in the Shaft": "grouper", "Ganger Holt Slade": "Slade", "Ninety-One Needles": "needles", "The Sunken Anchor": "anchor", "The Last Wet Fathom": "fathom", "The Cave Breather": "breathing", "Dripping Bumphead": "bumpheads", "The Swimming Moon": "moon", "Tunnel Gurnard": "gurnards"}
 
 FIGHTS = {
@@ -209,7 +209,7 @@ QUESTS = [
     Q("pts_dont_fish", "The Hole in the Calm", TOMASZ, "Line-Cutter's", 54, 54,
       "There's one hole that I didn't tell you about. It's out in the Calm, and it's my father's. I said that he sat for nineteen days, and he let a grouper go. That's what he told my mother. "
       "It wasn't a grouper. It's white, and it's as long as this ship. He'd got the line in his hand, and it came up under him, and it looked at him out of the one eye, and he said that it was like being read. He cut the line. He told me, 'There's one that we don't fish for, Tomek, and you leave it alone, and it'll leave us.' And it always has. But it's come in. It's followed the thumping, and it's gone wrong with it, it took a boat off the ice last night with two of the Company in it. I liked it better when I was scared of it and it was *out there*. I'm too old for this one. I've still got his knife.",
-      [boss("The Hole in the Calm", R)],
+      [boss("The Unfished Giant", R)],
       "If it looks at you, then look back. He said that he'd wished he had.",
       "It's gone down? It turned over, and it went straight down?\n\nThen it was only old. It was on its way, and the noise had got it lost. They all go down there at the end, that Brother told me. He says that they're the ones who come up again in the spring, about as long as your thumb.\n\nI've filled in the hole. I put the knife in it first. I don't think he let it go because he was frightened. I think that it *asked* him.",
       R),

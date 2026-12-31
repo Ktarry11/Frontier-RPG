@@ -491,7 +491,7 @@ JEWEL_SETS = {
         "bonuses": {"2": {"stats": {'healing_power': 45}}, "3": {"proc": {'trigger': 'on_heal_cast', 'chance': 10, 'icd': 2, 'ticks_only': True, 'grant_resource': {'resource': 'mana', 'pct_max': 0.02}, 'describe': 'Each tick of your heals over time has a chance to return 2% of your mana.'}}}},
     "fq_tidecaller": {
         "name": "The Tidecaller's Promise", "ident": "tide_healer",
-        "pieces": [("Tidecaller's Shell", 'neck', 'Hold it to your ear and you hear the sea, and something calling back.'), ("Tidecaller's Ring", 'ring', 'Mother-of-pearl, cool and always a little wet.'), ("Tidecaller's Loop", 'ring', "Worn by a shaman who promised the sea she'd send everyone home.")],
+        "pieces": [("Tidecaller's Shell Necklace", 'neck', 'Hold it to your ear and you hear the sea, and something calling back.'), ("Tidecaller's Ring", 'ring', 'Mother-of-pearl, cool and always a little wet.'), ("Tidecaller's Loop", 'ring', "Worn by a shaman who promised the sea she'd send everyone home.")],
         "bonuses": {"2": {"stats": {'healing_power': 30, 'mp5': 6}}, "3": {"proc": {'trigger': 'on_heal_cast', 'chance': 12, 'icd': 3, 'splash_heal': {'pct': 0.3, 'max_targets': 2}, 'describe': 'Your heals have a chance to wash over up to two other allies for 30% as much.'}}}},
     "fq_lightbearer": {
         "name": "The Lightbearer's Vow", "ident": "healer_crit",
@@ -592,6 +592,12 @@ CLOAKS = [
 ]
 
 
+def _first(name):
+    """The name a piece had first: its id and its picture are still filed under it (data/items/renamed.json)."""
+    from entities.item import seed_name
+    return seed_name(name)
+
+
 def stock_rows(late=False):
     """[(id, name, slot, kind, type, identity, flavour, effect)] in shelf order: the sets, then the named pieces."""
     rows = []
@@ -600,7 +606,7 @@ def stock_rows(late=False):
             name = f"{word} {NOUN[(armour, slot)]}"
             rows.append((name, slot, "armor", armour, ident, flav, None))
     if late:
-        return [("fq_" + n.lower().replace(" ", "_").replace("'", "").replace("-", "_"),) + r
+        return [("fq_" + _first(n).lower().replace(" ", "_").replace("'", "").replace("-", "_"),) + r
                 for r in rows for n in [r[0]]]
     rows += UNIQUE
     rows += [(name, "back", "armor", None, ident, flav, ("proc", proc)) for name, ident, flav, proc in CLOAKS]
@@ -609,7 +615,7 @@ def stock_rows(late=False):
         rows += [(name, slot, "armor", None,
                   SECOND_RING[set_id] if len(rings) > 1 and name == rings[1] else st["ident"], flav, None)
                  for name, slot, flav in st["pieces"]]
-    return [("fq_" + n.lower().replace(" ", "_").replace("'", "").replace("-", "_"),) + r
+    return [("fq_" + _first(n).lower().replace(" ", "_").replace("'", "").replace("-", "_"),) + r
             for r in rows for n in [r[0]]]
 
 
@@ -721,7 +727,7 @@ HEROIC_ONLY = {
                                "You point it, and everybody leans in.", "gear_epic_second_to_last_note"),
     "Falling Ghost": ("hl_caught_him", "Rescuer's Catching Mitts", "hands", "armor", "cloth", "healer",
                                       "All that you had to do was put your arms out. In nine hundred years, nobody had.", "gear_epic_caught_him"),
-    "The Newest Step": ("hl_fish_cut_stone", "Belt of the Fish-Cut Stone", "waist", "armor", "plate", "strength_hit",
+    "Step Nine Thousand and One": ("hl_fish_cut_stone", "Belt of the Fish-Cut Stone", "waist", "armor", "plate", "strength_hit",
                                    "It's a belt with a stone set in it, and there's a fish on the stone. He never thought that it would. She did.", "gear_epic_fish_cut_stone"),
     "The Held Breath": ("ds_the_last_thing_they_all_said", "Memorial Locket", "neck", "armor", None, "spirit_healer",
                         "It's a small round bottle on a chain, with the cork in. It fogs up when you hold it. If you put it to your ear, somebody's just about to speak.", "gear_epic_the_last_thing_they_all_said"),
@@ -1085,7 +1091,7 @@ def own_epic_icons(items):
             continue
         src = gear / "source_fq" / f"fq_{TRINKET_ART[d['name']]}.png" if d["name"] in TRINKET_ART else \
             gear / f"{LATE_ART.get(d['name'], d['icon_id'])}.png"
-        own = ("gear_epic_hh_" if d.get("hidden_heroic") else "gear_epic_fq_") + re.sub(r"[^a-z0-9]+", "_", d["name"].lower()).strip("_")
+        own = ("gear_epic_hh_" if d.get("hidden_heroic") else "gear_epic_fq_") + re.sub(r"[^a-z0-9]+", "_", _first(d["name"]).lower()).strip("_")
         # a ring or neck whose picture another Frontier piece already wears takes the next unused one from the
         # jewellery pool fetched on 4 Dec 2026 (assets/icons/gear/source_fq/jewel_*.png): twenty jewellery sets
         # ran the crafting palette dry

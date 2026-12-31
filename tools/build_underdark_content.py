@@ -89,7 +89,7 @@ UNDERDARK_CREATURES = {
     "The Thousandth Shard": C("elemental_bruiser", 36, 36, "the_thousandth_shard", True, 1.8),
     "Marsh-Mother Ysmil": C("aquatic_basic", 36, 36, "marsh_mother_ysmil", True, 1.7),
     "Archivist Thelun": C("humanoid_caster", 37, 37, "archivist_thelun", True, 1.8),
-    "Dim Stalker": C("demon_hound", 37, 37, "what_walks_in_the_dim", True, 1.8),
+    "Dim Stalker": C("demon_hound", 37, 37, "dim_stalker", True, 1.8),
     "The Half-Written": C("elemental_caster", 37, 37, "the_half_written", True, 1.8),
 }
 

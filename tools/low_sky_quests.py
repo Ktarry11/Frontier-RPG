@@ -23,7 +23,7 @@ FETCH_DROPS = {
 }
 CALLED = {"Lamp Eel": "eels", "Blackwater Clinger": "clingers", "Causeway Owl": "owls", "Wick-Snatcher": "wick-snatchers", "Dripstone Walker": "dripstone", "Roof-Dropper": "roof-droppers", "Bailiff of the Count": "bailiffs", "Star-Taker": "star-takers", "Dust Moth": "dust moths", "Silk-Mite": "silk-mites",
           "Dry-Lake Digger": "diggers", "Patch of Dark": "patch of dark", "Soot Bat": "bats", "Chimney Crawler": "crawlers", "Nursery Grub": "grubs", "Half-Stuffed Beast": "half done", "Miss Pinn": "Miss Pinn", "The Astronomer Royal": "the Astronomer Royal",
-          "Auntie": "Auntie", "Bailiff Morrow": "Bailiff Morrow", "The Moth That Wouldn't Keep Still": "wouldn't keep still", "The Night Porter": "Night Porter", "The Open Jar": "jar", "The Corker": "put the cork in"}
+          "Auntie": "Auntie", "Bailiff Morrow": "Bailiff Morrow", "The Restless Specimen": "wouldn't keep still", "The Night Porter": "Night Porter", "The Open Jar": "jar", "The Corker": "put the cork in"}
 
 FIGHTS = {
     "lsk_lids_on": dict(zone=SKY, at=[134, 100], radius=5, level=45, waves=[["Wick-Snatcher", "Wick-Snatcher"], ["Wick-Snatcher", "Wick-Snatcher", "Causeway Owl"], ["Wick-Snatcher", "Wick-Snatcher", "Wick-Snatcher"]], where="the east side of Lampblack, by the winch",
@@ -150,7 +150,7 @@ QUESTS = [
     Q("lsk_keep_still", "The Moth That Wouldn't Keep Still", PERRIN, "Unpinned", 48, 50,
       "I've got the first gallery open! They're just sitting on the tops of the cases, drying off. It's like being in a cloud. But there's the big one. He hatched with a pin through him, and he wouldn't keep still, and he won't let me near him. He's broken eleven cases, and there's things in the other ones. And somebody's left the lid off a jar in the Killing Jars, and it's got up and it's walking around. "
       "He's in such a lot of pain. I don't think that you can help him. I think that you'd better stop him, and I'm sorry, I can't do it.",
-      [boss("The Moth That Wouldn't Keep Still", CB), boss("The Open Jar", CB)],
+      [boss("The Restless Specimen", CB), boss("The Open Jar", CB)],
       "I held the net for that one. I'd like you to know that.",
       "Was it quick? You can say that it was quick.\n\nI've written him a label. I didn't put a number on it. It only says that he was a very good flier. I'm going to hang it up outside, somewhere high.",
       D, nxt="lsk_still_counting"),

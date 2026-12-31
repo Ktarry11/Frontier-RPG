@@ -19,7 +19,7 @@ FETCH_DROPS = {
 }
 CALLED = {"Silvermane Howler": "silvermanes", "Grounded Razorbeak": "gryphons", "Vilebranch Scout": "scouts", "Shadra's Broodling": "spiders", "Granite Bear": "bears", "Ravine Shrieker": "shriekers", "Queen of the Roost": "Queen", "The Grey Follower": "Grey",
           "Saltwater Snapjaw": "snapjaws", "Vilebranch Headhunter": "headhunters", "Vilebranch Soul-Drummer": "drummers", "Cliff Gryphon": "gryphons", "Jade Ooze of the Rock": "oozes", "Seradane Sleepwalker": "sleepwalkers", "Grandfather Snapjaw": "Grandfather", "The Fallen Climber": "fell",
-          "Dead Step-Layer": "dead", "Vilebranch Kennel Dog": "dogs", "Bottled Gust": "gusts", "Toll-Keeper Mazj'in": "Mazj'in", "Old Gnasher": "Gnasher", "Vile Priestess Hexx": "Hexx", "The Wind Under the Stair": "wind", "The Newest Step": "step", "The Imagined God": "chair",
+          "Dead Step-Layer": "dead", "Vilebranch Kennel Dog": "dogs", "Bottled Gust": "gusts", "Toll-Keeper Mazj'in": "Mazj'in", "Old Gnasher": "Gnasher", "Vile Priestess Hexx": "Hexx", "The Wind Under the Stair": "wind", "Step Nine Thousand and One": "step", "The Imagined God": "chair",
           "Fallen Axe-Bearer": "axe-bearers", "Fallen Headhunter": "headhunters", "Fallen Witch Doctor": "doctors", "Landing Ghost": "ghosts", "The First One Over": "first", "Ix'wani the Sandal Keeper": "Ix'wani", "The Pile of the Fallen": "landed", "High Priest Mal'kiri": "Mal'kiri", "Falling Ghost": "falling", "The Pushing Hand": "hand",
           "Web-Hung Broodmother": "broodmothers", "Thread-Runner": "runners", "The Last of Shadra's Daughters": "daughters", "Creeping Green": "green", "Rock-Sick Bat": "bats", "The Slow Green": "green"}
 
@@ -128,7 +128,7 @@ QUESTS = [
     Q("hin_the_top_step", "The Newest Step", GRANNY, "Last Step's", 50, 52,
       "It's been one each. It's a good rule, that, and it's fair. It's one stone, and it's yours, and you cut it as best you can. This one's different. It's everybody's hands at once, and nobody's in particular. It's what happens when you want a thing so much that you've forgotten what it was. It'll never let them stop, that one. "
       "It'll go on laying itself down in front of them until they've gone right out through the sky. You break that, and they'll have a minute. It'll only be a minute, when there's nothing in front of them to put a foot on. It's all that you need, really, for somebody to turn around.",
-      [boss("The Newest Step", J)],
+      [boss("Step Nine Thousand and One", J)],
       "Mind the edge. I used to say that to everybody, and it's still good advice.",
       "I felt that in my hip.\n\nThey've all stopped. They're just stood there on the stair, in the dark, with their stones in their arms. They don't know what to do.\n\nThat's my fault, that is. I ought to have said something on the way down. I said 'Good morning', but I ought to have stopped, and taken hold of somebody's face.\n\nNow, the mason's got an idea, and I've got one too, and they're not the same. You'd better hear the both of them.",
       V),

@@ -55,7 +55,7 @@ ROSTER = {
     "The Night Porter": _m("humanoid_warrior", 48, 48, "dm_lamplighter", "boss", "physical", ["Lamp on a Pole", "Boot", "We're Shut"], CABINET, 2.4),
     "Miss Pinn": _m("humanoid_caster", 48, 48, "cv_schoolmistress", "boss", "arcane", ["Long Pin", "Beautiful Handwriting", "In Alphabetical Order"], CABINET, 2.4),
     "The Open Jar": _m("elemental_caster", 49, 49, "fw_toxic_ooze", "boss", "nature", ["Fumes", "Something Sweet", "Lid"], CABINET, 2.5),
-    "The Moth That Wouldn't Keep Still": _m("beast_large", 49, 49, "cs_lantern_moth", "boss", "physical", ["Wing Edge", "Batters", "Pulls the Pin Out"], CABINET, 2.6),
+    "The Restless Specimen": _m("beast_large", 49, 49, "cs_lantern_moth", "boss", "physical", ["Wing Edge", "Batters", "Pulls the Pin Out"], CABINET, 2.6),
     "The Astronomer Royal": _m("humanoid_caster", 50, 50, "dm_boss_ilthalas", "boss", "arcane", ["Brass Dividers", "Forty Thousand and Eleven", "Don't Talk to Him"], CABINET, 2.7),
     "The First Star": _m("elemental_bruiser", 50, 50, "cs_star_wisp", "boss", "arcane", ["Very Old Light", "Swings Low", "It Was Here Before the Roof"], CABINET, 2.6),
     # ---------------------------------------------------------------- the caves
@@ -66,7 +66,7 @@ ROSTER = {
     "Half-Stuffed Beast": _m("beast_large", 46, 48, "cs_glass_skinned_specimen", "bruiser", "nature", ["Too Many Elbows", "Hasn't Got the Hang of It", "Leans on You"], SPIN),
     "Auntie": _m("beast_large", 48, 48, "cs_blight_grub", "boss", "nature", ["Big Soft Shove", "Round You Twice", "Busy, Dear"], SPIN, 2.5),
 }
-HEAVY = {"The Night Porter": "Out", "Miss Pinn": "Mounts You", "The Open Jar": "Deep Breath", "The Moth That Wouldn't Keep Still": "Up Against the Glass", "The Astronomer Royal": "And Begins Again", "The First Star": "All of It at Once",
+HEAVY = {"The Night Porter": "Out", "Miss Pinn": "Mounts You", "The Open Jar": "Deep Breath", "The Restless Specimen": "Up Against the Glass", "The Astronomer Royal": "And Begins Again", "The First Star": "All of It at Once",
          "The Corker": "Hammers It Home", "Auntie": "Tucks You In Tight"}
 HEROIC_ONLY = ("The First Star",)
 TABLES = {
@@ -99,7 +99,7 @@ POOLS = {
     "The Night Porter": [("Porter's Pole-Lamp", "two_hand", "of the Physician", _w("staff"), H), ("Locksmith's Coat", "chest", "of the Tiger", _a("leather"), A), ("Doorstep Sabatons", "feet", "of the Defender", _a("plate"), S), ("Shop Sign Shield", "off_hand", "of the Defender", _w("shield"), S)],
     "Miss Pinn": [("Miss Pinn's Longest Pin", "main_hand", "of the Sorcerer", _w("dagger"), I), ("Spotless Cuffs", "wrist", "of the Invoker", _a("cloth"), I), ("Reading Chain", "neck", "of the Prophet", None, H), ("Moth Handler's Gloves", "hands", "of the Restorer", _a("cloth"), H)],
     "The Open Jar": [("Bottle Stopper Ring", "ring", "of the Defender", None, S), ("Fume-Eaten Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Glass-Lidded Buckler", "off_hand", "of the Eagle", _w("shield"), X), ("Mask Tied Behind", "head", "of the Monkey", _a("leather"), A)],
-    "The Moth That Wouldn't Keep Still": [("Specimen Pin Greatsword", "two_hand", "of the Champion", _w("sword_2h"), S), ("Wing-Dust Drape", "back", "of the Restorer", _a("cloth"), H), ("Battered Eyespot Helm", "head", "of the Eagle", _a("mail"), Y), ("Flutter Bow", "ranged", "of the Hunt", _w("bow"), A)],
+    "The Restless Specimen": [("Specimen Pin Greatsword", "two_hand", "of the Champion", _w("sword_2h"), S), ("Wing-Dust Drape", "back", "of the Restorer", _a("cloth"), H), ("Battered Eyespot Helm", "head", "of the Eagle", _a("mail"), Y), ("Flutter Bow", "ranged", "of the Hunt", _w("bow"), A)],
     "The Astronomer Royal": [("Old Sky Robe", "chest", "of the Invoker", _a("cloth"), I), ("Royal Dividers", "main_hand", "of the Champion", _w("sword_1h"), S), ("Running Tally Ring", "ring", "of the Prophet", None, H), ("Star-Counter's Greaves", "legs", "of the Eagle", _a("plate"), X)],
     "The First Star": [("Ancient Starlight Wand", "ranged", "of the Invoker", _w("wand"), I), ("Crown of the First Night", "head", "of the Defender", _a("plate"), S), ("Star-Hung Leggings", "legs", "of the Hunt", _a("mail"), A), ("Caged Cinder Pendant", "neck", "of the Restorer", None, H)],
     "The Corker": [("Bung Hammer of the Flue", "two_hand", "of the Champion", _w("mace_2h"), S), ("Draft-Proof Jerkin", "chest", "of the Tiger", _a("leather"), A), ("Eleven-Foot Muffler", "neck", "of the Prophet", None, H), ("Corker's Gauntlets", "hands", "of the Defender", _a("plate"), S)],
@@ -112,7 +112,7 @@ LORE = {
     "The Night Porter": "He's let nobody in after hours for three hundred years. It's always after hours. He's got a lamp and a very loud pair of boots, and he polishes both.",
     "Miss Pinn": "She's got lovely writing. She does the name first, and then the number, and then the pin. She'll tell you that they don't feel it. She's never asked one.",
     "The Open Jar": "You put them in the jar, and there's something at the bottom of it that smells of almonds, and they go to sleep. Then somebody forgot to put the lid back. It's been getting out and about.",
-    "The Moth That Wouldn't Keep Still": "They took it for a big one. It was dark, and it was warm, and they got it into the case, and then it hatched. It's got a pin through it as long as a spear, and it's still trying to fly.",
+    "The Restless Specimen": "They took it for a big one. It was dark, and it was warm, and they got it into the case, and then it hatched. It's got a pin through it as long as a spear, and it's still trying to fly.",
     "The Astronomer Royal": "He counted the real ones, once, for a queen. Then the world broke in half, and when he looked up they'd moved. He couldn't forgive them. He walked down into the ground until he found some that stayed where they were put, and he's counted them every night since. He gets one less each time, and he starts again.",
     "The First Star": "It was the first one on the roof, and the rest of them came from it. It ought to have spun ten thousand years ago. It thought that somebody should stay and keep a light on for the little ones. He put it in the top drawer.",
     "The Corker": "He doesn't say what he's called. He was cold, and there was a draft, and he had a hammer. He's sat under it ever since to see that nobody lets it out again.",

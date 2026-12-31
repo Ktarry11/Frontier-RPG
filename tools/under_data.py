@@ -80,7 +80,7 @@ def _w(k):
 
 POOLS = {
     "The White Kodo": [("White Horn Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Herd-Pale Leggings", "legs", "of the Tiger", _a("leather"), A), ("Cloak of the Long Road", "back", "of the Prophet", _a("cloth"), H), ("Hoof-Dust Vial", "neck", "of the Sorcerer", None, I)],
-    "Second Shadow Cloak": [("Backstabbing Claw", "main_hand", "of the Tiger", _w("dagger"), A), ("Striped Hood", "head", "of the Monkey", _a("leather"), A), ("Mail of the Quick Look", "chest", "of the Eagle", _a("mail"), Y), ("Paranoid's Ring", "ring", "of the Invoker", None, I)],
+    "Second Shadow": [("Backstabbing Claw", "main_hand", "of the Tiger", _w("dagger"), A), ("Striped Hood", "head", "of the Monkey", _a("leather"), A), ("Mail of the Quick Look", "chest", "of the Eagle", _a("mail"), Y), ("Paranoid's Ring", "ring", "of the Invoker", None, I)],
     "The Diving Roc": [("Downward Bow", "ranged", "of the Hunt", _w("bow"), A), ("Green-Lit Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Talon-Ribbed Gauntlets", "hands", "of the Champion", _a("plate"), S), ("Falling Storm Feather", "back", "of the Eagle", _a("cloth"), Y)],
     "The Hand Over the Fire": [("Singed Handguards", "hands", "of the Defender", _a("plate"), S), ("Five-Finger Cinch", "waist", "of the Tiger", _a("leather"), A), ("Palmful of Light", "off_hand", "of the Restorer", None, H), ("Cold-Handed Ring", "ring", "of the Sorcerer", None, I)],
     "Sergeant Ruk's Ghost": [("Ruk's Long Gun", "ranged", "of the Hunt", _w("gun"), A), ("Buttoned Watch-Coat", "chest", "of the Eagle", _a("mail"), Y), ("Cannon Rammer", "two_hand", "of the Champion", _w("polearm"), S), ("Boots of the Third Watch", "feet", "of the Defender", _a("plate"), S)],

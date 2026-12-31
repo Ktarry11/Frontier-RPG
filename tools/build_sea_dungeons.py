@@ -168,7 +168,8 @@ def build_loot(bad):
         rarity = "epic" if boss in finals else "rare"
         built = []
         for (name, slot, kind, typ, ident) in items:
-            iid = "sdg_" + kit_slug(name)
+            from entities.item import seed_name          # its id is still the name it had first
+            iid = "sdg_" + kit_slug(seed_name(name))
             d, b = BFR.author_unique(iid, name, slot, kind, typ, ident, ILVL, rarity, "", 0)
             bad += [f"{boss}: {x}" for x in b]
             for k in ("price", "faction", "flavor_text"):

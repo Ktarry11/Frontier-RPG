@@ -54,7 +54,7 @@ ABYSSAL_CREATURES = {
     "Axleback": C("beast_large", 45, 45, "axleback", True, 1.7),
     "The Wide Sink Mother": C("beast_large", 46, 46, "the_wide_sink_mother", True, 1.8),
     "Glasswall Warden": C("elemental_bruiser", 46, 46, "glasswall_warden", True, 1.8),
-    "Throat Leech": C("aquatic_basic", 46, 46, "the_thing_in_the_throat", True, 1.9),
+    "Throat Leech": C("aquatic_basic", 46, 46, "throat_leech", True, 1.9),
     "Longcollapse": C("beast_large", 47, 47, "longcollapse", True, 1.9),
     "Underlight": C("elemental_caster", 47, 47, "underlight", True, 2.0),
 }
