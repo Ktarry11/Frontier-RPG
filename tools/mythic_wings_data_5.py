@@ -72,7 +72,7 @@ LOOT = {
 TRINKETS = {
     "The False Calf": ("Calf's Bell", "s_big", "There's never been a calf. It rings all the same.",
                                 pct("on_weapon_swing", 12, 5, "my5_smell", "Clears the Room", 4, {"attack_power": 160, "haste": 50}, "Your attacks have a 12% chance to clear some space: 160 Attack Power and 5% more haste for 4 turns. Can't happen again for 5 turns.")),
-    "The Hungry Armor": ("Visor, Shut", "t_block", "You can hear breathing in it, if you hold it to your ear.",
+    "The Hungry Armor": ("Shut Visor", "t_block", "You can hear breathing in it, if you hold it to your ear.",
                                       pct("on_damage_taken", 12, 5, "my5_visor", "Nobody Home", 4, {"armor_pct": 14}, "When you're struck you have a 12% chance to step inside it: 14% more armour for 4 turns. Can't happen again for 5 turns.")),
     "The Unlaunched Ship": ("Blank Nameplate", "a_crit", "They couldn't decide, and then it was too late to ask.",
                                      pct("on_crit", 16, 4, "my5_plate", "All Hands", 3, {"attack_power": 270}, "Your critical strikes have a 16% chance to call all hands: 270 Attack Power for 3 turns. Can't happen again for 4 turns.")),

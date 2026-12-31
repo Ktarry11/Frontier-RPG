@@ -91,6 +91,21 @@
       "slot": "trinket",
       "kind": "sp_use"
     },
+    "Tally Stone": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "strength": 76
+        },
+        "name": "One More Bead",
+        "describe": "Use: gain 76 strength for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "str_use"
+    },
     "Thirty Travelers' Beacon": {
       "proc": {
         "trigger": "on_damage_cast",

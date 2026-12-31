@@ -70,7 +70,7 @@ LOOT = {
     "The Song's Listener": [("Giant's Fire Poker", "main_hand", P, "sword_2h", "strength_haste"), ("Mantle of Warm Ash", "back", A, None, "caster"), ("Ember-Eyed Helm", "head", A, "plate", "tank"), ("Belt of Banked Coals", "waist", A, "cloth", "fire")],
 }
 TRINKETS = {
-    "The Flaw in the Great Stone": ("Hairline Crack", "a_crit", "You can't feel it with your thumb. You can hear it, if you hold it up to your ear.",
+    "The Flaw in the Great Stone": ("Hairline Crack Vial", "a_crit", "You can't feel it with your thumb. You can hear it, if you hold it up to your ear.",
                                pct("on_crit", 16, 4, "my4_crack", "Along the Grain", 3, {"attack_power": 265}, "Your critical strikes have a 16% chance to find the grain: 265 Attack Power for 3 turns. Can't happen again for 4 turns.")),
     "The Unsent Letter": ("Blank Envelope", "c_nafi", "You know who it's for.",
                                    proc("on_damage_cast", 13, 5, "Your damaging spells have a 13% chance to send it: up to 2 other enemies take 42% as much Shadow damage. Can't happen again for 5 turns.", splash_damage={"pct": 0.42, "school": "shadow", "max_targets": 2})),

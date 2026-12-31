@@ -157,12 +157,29 @@ SCENES = (
     ("deadwind", "spores"),
     ("azshara", "leaves"),
 )
+#: Crown of Storms (Kyle, 31 Dec 2026, his own four paintings): the expansion's opening. They're cut and ready, and shut with the rest of it until he says
+#: so. Turn CROWN_OPEN on and they lead the rotation, with the expansion's name under the game's (ui/screens/menu_screen.py).
+CROWN_OPEN = False
+CROWN_SCENES = (
+    ("crown_harbor", "snow"),
+    ("crown_storm", "rain"),
+    ("crown_kings", "snow"),
+    ("crown_chain", "motes"),
+)
+
+
+def scene_list():
+    return CROWN_SCENES + SCENES if CROWN_OPEN else SCENES
+
+
 PARTICLES = {
     #  colour, count, size range, velocity (px/s), alpha
     "dust": ((235, 200, 150), 70, (1, 3), ((6, 18), (-4, 2)), 150),
     "ash": ((190, 190, 175), 90, (1, 3), ((-6, 6), (8, 22)), 140),
     "motes": ((255, 245, 210), 60, (1, 3), ((-4, 4), (-10, -3)), 200),
     "spores": ((200, 230, 110), 70, (1, 3), ((-5, 5), (-12, -4)), 170),
+    "snow": ((235, 242, 255), 80, (1, 3), ((-10, 4), (14, 34)), 190),
+    "rain": ((170, 195, 230), 130, (10, 18), ((-70, -50), (520, 700)), 90),
     "leaves": ((205, 90, 40), 45, (2, 4), ((10, 26), (10, 24)), 220),
 }
 #: Kyle, 4 Dec 2026: "the screens are a shaky mess... keep all layers stationary and just move motes of
@@ -186,7 +203,7 @@ def available_scenes(root=None):
     out = []
     if os.path.exists(os.path.join(base, LAYERS[0][0])):
         out.append("valley_of_trials")
-    for key, _p in SCENES:
+    for key, _p in scene_list():
         if all(os.path.exists(os.path.join(base, key, f)) for f in SCENE_LAYERS):
             out.append(key)
     return out
@@ -240,6 +257,8 @@ class ParallaxBackdrop:
         choices = available_scenes(self.root)
         if scene is None:
             pool = [c for c in choices if c != _LAST[0]] or choices
+            if CROWN_OPEN and _LAST[0] is None:                    # the first thing that anybody sees when the game opens
+                pool = [c for c in choices if c.startswith("crown_")] or pool
             scene = random.choice(pool) if pool else "valley_of_trials"
         _LAST[0] = scene
         self.scene = scene
@@ -287,7 +306,7 @@ class ParallaxBackdrop:
             if not sky and _is_magenta_backed(surf):
                 surf = _key_magenta(surf)
             self.layers.append((surf, 0.0, 0.0, depth))
-        kind = dict(SCENES).get(key)
+        kind = dict(scene_list()).get(key)
         if kind in PARTICLES:
             self.particle_kind = kind
             colour, count, (lo, hi), ((vx0, vx1), (vy0, vy1)), alpha = PARTICLES[kind]
@@ -393,6 +412,12 @@ class ParallaxBackdrop:
         if self.particles:
             colour, _n, _s, _v, alpha = PARTICLES[self.particle_kind]
             dot = pygame.Surface((10, 10), pygame.SRCALPHA)
+            if self.particle_kind == "rain":
+                sheet = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
+                for x, y, vx, vy, size, _phase in self.particles:
+                    pygame.draw.line(sheet, (*colour, alpha), (x, y), (x + vx * size / vy, y + size))
+                screen.blit(sheet, (0, 0))
+                return
             for x, y, _vx, _vy, size, phase in self.particles:
                 a = int(alpha * (0.6 + 0.4 * math.sin(self.elapsed * 1.3 + phase)))
                 dot.fill((0, 0, 0, 0))

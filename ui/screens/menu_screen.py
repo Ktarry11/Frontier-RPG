@@ -327,6 +327,29 @@ class MenuScreen(BaseScreen):
         screen.blit(layer, (SCREEN_WIDTH // 2 - layer.get_width() // 2, 204 - layer.get_height() // 2))
 
     @staticmethod
+    def _crown(title):
+        """The expansion's name under the crest, once it's open (ui/parallax.CROWN_OPEN): Kyle's logo when there is one, or lettered here."""
+        from ui import parallax, theme
+        if not parallax.CROWN_OPEN:
+            return title
+        import os
+        path = os.path.join(parallax.TITLE_DIR, "crown_logo.png")
+        if os.path.exists(path):
+            art = pygame.image.load(path).convert_alpha()
+            art = pygame.transform.smoothscale(art, (460, round(460 * art.get_height() / art.get_width())))
+        else:
+            font = pygame.font.Font(theme.FONT_BOLD, 34)
+            words = "CROWN OF STORMS"
+            face, ink = font.render(words, True, (206, 226, 255)), font.render(words, True, (6, 12, 34))
+            art = pygame.Surface((face.get_width() + 12, face.get_height() + 12), pygame.SRCALPHA)
+            for dx, dy in ((-2, 0), (2, 0), (0, -2), (0, 2), (2, 3), (3, 4)):
+                art.blit(ink, (6 + dx, 6 + dy))
+            art.blit(face, (6, 6))
+        out = title.copy()
+        out.blit(art, art.get_rect(midtop=(out.get_width() // 2, 318)))
+        return out
+
+    @staticmethod
     def _build_title():
         """MORE PRESENCE (Kyle, 11 Dec 2026: "a slightly bigger, heavier font or a soft glow would help it hold its
         own against that sky"). Lora Bold at twice the old size, a thin dark outline so it never sinks into a bright
@@ -346,7 +369,7 @@ class MenuScreen(BaseScreen):
             for dx, dy in ((-2, 0), (2, 0), (0, -2), (0, 2), (2, 3), (3, 4)):
                 out.blit(ink, at.move(dx, dy))
             out.blit(face, at)
-            return out
+            return MenuScreen._crown(out)
         font = pygame.font.Font(theme.FONT_BOLD, 66)
         body = font.render(title, True, (255, 236, 200))
         ink = font.render(title, True, (28, 10, 4))

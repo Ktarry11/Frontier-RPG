@@ -20,7 +20,7 @@ LOOT = {
     "Plain Linen": [("Unmarked Cowl", "head", A, "cloth", "frost"), ("Selvage Stave", "main_hand", P, "staff", "high_healer"), ("Forty-Yard Legwraps", "legs", A, "leather", "rogue_crit"), ("Pressed Hauberk", "chest", A, "mail", "hunter")],
 }
 TRINKETS = {
-    "Plain Linen": ("One White Corner", "w_crit", "It's the last bit, the bit that she never got to. You could put anything on it.",
+    "Plain Linen": ("White Cloth Corner", "w_crit", "It's the last bit, the bit that she never got to. You could put anything on it.",
         hot("on_heal_cast", 16, 5, "my16_corner", "Anything You Like", 5, 1.9, "Your heals have a 16% chance to mend the ally again over 5 turns. Can't happen again for 5 turns.")),
 }
 LORE = {FULLING: "Before you can put a color in, you've got to get everything else out. You soak the cloth, and you beat it for a day, and you stretch it on hooks, and then you lay it on the grass and leave it for a month to look at the sky. There were six people who worked in here, and they used to say that theirs was the real job. Anybody could do red."}
