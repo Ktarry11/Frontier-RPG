@@ -21713,33 +21713,31 @@
      "ranks": [
       {
        "name": "Ferrumar, the Last Word",
-       "slot": "main_hand",
+       "slot": "off_hand",
        "item_level": 78,
        "rarity": "epic",
        "armor_type": null,
-       "weapon_type": "sword_1h",
-       "armor_value": 0,
+       "weapon_type": "shield",
+       "armor_value": 2260,
+       "block_value": 263,
        "required_level": 60,
        "sell_price": 1,
-       "flavor_text": "The other fellow always gets to speak first. It's only fair.",
+       "flavor_text": "What do you mean taken? That sounds grim.",
        "identity": "tank",
        "icon_id": "gear_epic_clw_legionnaire_last_word",
        "primary_stats": {
-        "strength": 52,
-        "stamina": 82
+        "strength": 25,
+        "stamina": 51
        },
        "secondary_stats": {
-        "parry_rating": 52,
-        "defense_rating": 41
+        "defense_rating": 25,
+        "block_value": 34
        },
-       "weapon_damage_min": 363,
-       "weapon_damage_max": 492,
-       "attack_speed": 2.7,
        "proc": {
-        "trigger": "on_parry",
-        "chance": 40,
-        "icd": 4,
-        "describe": "When you parry, Ferrumar has a chance to answer: you hit back for 260 damage, the attacker deals 8% less for 3 turns, and you gain 700 armor.",
+        "trigger": "on_block",
+        "chance": 60,
+        "icd": 3,
+        "describe": "When you block, Ferrumar has a chance to answer: the attacker takes 260 damage and deals 8% less for 3 turns, and your Retaliation hits 25% harder for 3 turns.",
         "damage_flat": 260,
         "school": "physical",
         "apply_effect": [
@@ -21755,11 +21753,11 @@
          },
          {
           "effect_id": "clw_last_word",
-          "name": "The Last Word",
+          "name": "Struck a Nerve",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-           "armor": 700
+           "retaliation": 25
           },
           "on_target": false
          }
@@ -21768,33 +21766,31 @@
       },
       {
        "name": "Ferrumar, the Last Word",
-       "slot": "main_hand",
+       "slot": "off_hand",
        "item_level": 81,
        "rarity": "epic",
        "armor_type": null,
-       "weapon_type": "sword_1h",
-       "armor_value": 0,
+       "weapon_type": "shield",
+       "armor_value": 2692,
+       "block_value": 314,
        "required_level": 60,
        "sell_price": 1,
-       "flavor_text": "The other fellow always gets to speak first. It's only fair.",
+       "flavor_text": "What do you mean taken? That sounds grim.",
        "identity": "tank",
        "icon_id": "gear_epic_clw_legionnaire_last_word",
        "primary_stats": {
-        "strength": 61,
-        "stamina": 97
+        "strength": 30,
+        "stamina": 60
        },
        "secondary_stats": {
-        "parry_rating": 61,
-        "defense_rating": 48
+        "defense_rating": 30,
+        "block_value": 40
        },
-       "weapon_damage_min": 430,
-       "weapon_damage_max": 583,
-       "attack_speed": 2.7,
        "proc": {
-        "trigger": "on_parry",
-        "chance": 40,
-        "icd": 4,
-        "describe": "When you parry, Ferrumar has a chance to answer: you hit back for 309 damage, the attacker deals 8% less for 3 turns, and you gain 832 armor.",
+        "trigger": "on_block",
+        "chance": 60,
+        "icd": 3,
+        "describe": "When you block, Ferrumar has a chance to answer: the attacker takes 309 damage and deals 8% less for 3 turns, and your Retaliation hits 25% harder for 3 turns.",
         "damage_flat": 309,
         "school": "physical",
         "apply_effect": [
@@ -21810,11 +21806,11 @@
          },
          {
           "effect_id": "clw_last_word",
-          "name": "The Last Word",
+          "name": "Struck a Nerve",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-           "armor": 832
+           "retaliation": 25
           },
           "on_target": false
          }
@@ -21823,34 +21819,32 @@
       },
       {
        "name": "Ferrumar, the Last Word",
-       "slot": "main_hand",
+       "slot": "off_hand",
        "item_level": 84,
        "rarity": "epic",
        "armor_type": null,
-       "weapon_type": "sword_1h",
-       "armor_value": 0,
+       "weapon_type": "shield",
+       "armor_value": 3206,
+       "block_value": 374,
        "required_level": 60,
        "sell_price": 1,
-       "flavor_text": "The other fellow always gets to speak first. It's only fair.",
+       "flavor_text": "What do you mean taken? That sounds grim.",
        "identity": "tank",
        "icon_id": "gear_epic_clw_legionnaire_last_word",
        "primary_stats": {
-        "strength": 73,
-        "stamina": 116
+        "strength": 36,
+        "stamina": 72
        },
        "secondary_stats": {
-        "parry_rating": 73,
-        "defense_rating": 58
+        "defense_rating": 36,
+        "block_value": 48
        },
-       "weapon_damage_min": 510,
-       "weapon_damage_max": 692,
-       "attack_speed": 2.7,
        "proc": {
-        "trigger": "on_parry",
-        "chance": 40,
-        "icd": 4,
-        "describe": "When you parry, Ferrumar has a chance to answer: you hit back for 369 damage, the attacker deals 8% less for 3 turns, and you gain 993 armor.",
-        "damage_flat": 369,
+        "trigger": "on_block",
+        "chance": 60,
+        "icd": 3,
+        "describe": "When you block, Ferrumar has a chance to answer: the attacker takes 368 damage and deals 8% less for 3 turns, and your Retaliation hits 25% harder for 3 turns.",
+        "damage_flat": 368,
         "school": "physical",
         "apply_effect": [
          {
@@ -21865,11 +21859,11 @@
          },
          {
           "effect_id": "clw_last_word",
-          "name": "The Last Word",
+          "name": "Struck a Nerve",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-           "armor": 993
+           "retaliation": 25
           },
           "on_target": false
          }
@@ -21878,34 +21872,32 @@
       },
       {
        "name": "Ferrumar, the Last Word",
-       "slot": "main_hand",
+       "slot": "off_hand",
        "item_level": 87,
        "rarity": "epic",
        "armor_type": null,
-       "weapon_type": "sword_1h",
-       "armor_value": 0,
+       "weapon_type": "shield",
+       "armor_value": 3819,
+       "block_value": 445,
        "required_level": 60,
        "sell_price": 1,
-       "flavor_text": "The other fellow always gets to speak first. It's only fair.",
+       "flavor_text": "What do you mean taken? That sounds grim.",
        "identity": "tank",
        "icon_id": "gear_epic_clw_legionnaire_last_word",
        "primary_stats": {
-        "strength": 87,
-        "stamina": 138
+        "strength": 43,
+        "stamina": 85
        },
        "secondary_stats": {
-        "parry_rating": 87,
-        "defense_rating": 69
+        "defense_rating": 43,
+        "block_value": 57
        },
-       "weapon_damage_min": 606,
-       "weapon_damage_max": 821,
-       "attack_speed": 2.7,
        "proc": {
-        "trigger": "on_parry",
-        "chance": 40,
-        "icd": 4,
-        "describe": "When you parry, Ferrumar has a chance to answer: you hit back for 440 damage, the attacker deals 8% less for 3 turns, and you gain 1185 armor.",
-        "damage_flat": 440,
+        "trigger": "on_block",
+        "chance": 60,
+        "icd": 3,
+        "describe": "When you block, Ferrumar has a chance to answer: the attacker takes 439 damage and deals 8% less for 3 turns, and your Retaliation hits 25% harder for 3 turns.",
+        "damage_flat": 439,
         "school": "physical",
         "apply_effect": [
          {
@@ -21920,11 +21912,11 @@
          },
          {
           "effect_id": "clw_last_word",
-          "name": "The Last Word",
+          "name": "Struck a Nerve",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-           "armor": 1185
+           "retaliation": 25
           },
           "on_target": false
          }
@@ -21933,34 +21925,32 @@
       },
       {
        "name": "Ferrumar, the Last Word",
-       "slot": "main_hand",
+       "slot": "off_hand",
        "item_level": 90,
        "rarity": "epic",
        "armor_type": null,
-       "weapon_type": "sword_1h",
-       "armor_value": 0,
+       "weapon_type": "shield",
+       "armor_value": 4548,
+       "block_value": 530,
        "required_level": 60,
        "sell_price": 1,
-       "flavor_text": "The other fellow always gets to speak first. It's only fair.",
+       "flavor_text": "What do you mean taken? That sounds grim.",
        "identity": "tank",
        "icon_id": "gear_epic_clw_legionnaire_last_word",
        "primary_stats": {
-        "strength": 104,
-        "stamina": 164
+        "strength": 51,
+        "stamina": 102
        },
        "secondary_stats": {
-        "parry_rating": 104,
-        "defense_rating": 82
+        "defense_rating": 51,
+        "block_value": 68
        },
-       "weapon_damage_min": 719,
-       "weapon_damage_max": 974,
-       "attack_speed": 2.7,
        "proc": {
-        "trigger": "on_parry",
-        "chance": 40,
-        "icd": 4,
-        "describe": "When you parry, Ferrumar has a chance to answer: you hit back for 522 damage, the attacker deals 8% less for 3 turns, and you gain 1406 armor.",
-        "damage_flat": 522,
+        "trigger": "on_block",
+        "chance": 60,
+        "icd": 3,
+        "describe": "When you block, Ferrumar has a chance to answer: the attacker takes 523 damage and deals 8% less for 3 turns, and your Retaliation hits 25% harder for 3 turns.",
+        "damage_flat": 523,
         "school": "physical",
         "apply_effect": [
          {
@@ -21975,11 +21965,11 @@
          },
          {
           "effect_id": "clw_last_word",
-          "name": "The Last Word",
+          "name": "Struck a Nerve",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-           "armor": 1406
+           "retaliation": 25
           },
           "on_target": false
          }
@@ -21988,34 +21978,32 @@
       },
       {
        "name": "Ferrumar, the Last Word",
-       "slot": "main_hand",
+       "slot": "off_hand",
        "item_level": 93,
        "rarity": "epic",
        "armor_type": null,
-       "weapon_type": "sword_1h",
-       "armor_value": 0,
+       "weapon_type": "shield",
+       "armor_value": 5417,
+       "block_value": 632,
        "required_level": 60,
        "sell_price": 1,
-       "flavor_text": "The other fellow always gets to speak first. It's only fair.",
+       "flavor_text": "What do you mean taken? That sounds grim.",
        "identity": "tank",
        "icon_id": "gear_epic_clw_legionnaire_last_word",
        "primary_stats": {
-        "strength": 124,
-        "stamina": 195
+        "strength": 60,
+        "stamina": 121
        },
        "secondary_stats": {
-        "parry_rating": 124,
-        "defense_rating": 98
+        "defense_rating": 60,
+        "block_value": 81
        },
-       "weapon_damage_min": 854,
-       "weapon_damage_max": 1157,
-       "attack_speed": 2.7,
        "proc": {
-        "trigger": "on_parry",
-        "chance": 40,
-        "icd": 4,
-        "describe": "When you parry, Ferrumar has a chance to answer: you hit back for 622 damage, the attacker deals 8% less for 3 turns, and you gain 1675 armor.",
-        "damage_flat": 622,
+        "trigger": "on_block",
+        "chance": 60,
+        "icd": 3,
+        "describe": "When you block, Ferrumar has a chance to answer: the attacker takes 620 damage and deals 8% less for 3 turns, and your Retaliation hits 25% harder for 3 turns.",
+        "damage_flat": 620,
         "school": "physical",
         "apply_effect": [
          {
@@ -22030,11 +22018,11 @@
          },
          {
           "effect_id": "clw_last_word",
-          "name": "The Last Word",
+          "name": "Struck a Nerve",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-           "armor": 1675
+           "retaliation": 25
           },
           "on_target": false
          }
@@ -22043,34 +22031,32 @@
       },
       {
        "name": "Ferrumar, the Last Word",
-       "slot": "main_hand",
+       "slot": "off_hand",
        "item_level": 96,
        "rarity": "epic",
        "armor_type": null,
-       "weapon_type": "sword_1h",
-       "armor_value": 0,
+       "weapon_type": "shield",
+       "armor_value": 6452,
+       "block_value": 752,
        "required_level": 60,
        "sell_price": 1,
-       "flavor_text": "The other fellow always gets to speak first. It's only fair.",
+       "flavor_text": "What do you mean taken? That sounds grim.",
        "identity": "tank",
        "icon_id": "gear_epic_clw_legionnaire_last_word",
        "primary_stats": {
-        "strength": 148,
-        "stamina": 233
+        "strength": 72,
+        "stamina": 144
        },
        "secondary_stats": {
-        "parry_rating": 148,
-        "defense_rating": 117
+        "defense_rating": 72,
+        "block_value": 96
        },
-       "weapon_damage_min": 1015,
-       "weapon_damage_max": 1375,
-       "attack_speed": 2.7,
        "proc": {
-        "trigger": "on_parry",
-        "chance": 40,
-        "icd": 4,
-        "describe": "When you parry, Ferrumar has a chance to answer: you hit back for 742 damage, the attacker deals 8% less for 3 turns, and you gain 1998 armor.",
-        "damage_flat": 742,
+        "trigger": "on_block",
+        "chance": 60,
+        "icd": 3,
+        "describe": "When you block, Ferrumar has a chance to answer: the attacker takes 739 damage and deals 8% less for 3 turns, and your Retaliation hits 25% harder for 3 turns.",
+        "damage_flat": 739,
         "school": "physical",
         "apply_effect": [
          {
@@ -22085,11 +22071,11 @@
          },
          {
           "effect_id": "clw_last_word",
-          "name": "The Last Word",
+          "name": "Struck a Nerve",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-           "armor": 1998
+           "retaliation": 25
           },
           "on_target": false
          }
@@ -22098,34 +22084,32 @@
       },
       {
        "name": "Ferrumar, the Last Word",
-       "slot": "main_hand",
+       "slot": "off_hand",
        "item_level": 99,
        "rarity": "epic",
        "armor_type": null,
-       "weapon_type": "sword_1h",
-       "armor_value": 0,
+       "weapon_type": "shield",
+       "armor_value": 7685,
+       "block_value": 896,
        "required_level": 60,
        "sell_price": 1,
-       "flavor_text": "The other fellow always gets to speak first. It's only fair.",
+       "flavor_text": "What do you mean taken? That sounds grim.",
        "identity": "tank",
        "icon_id": "gear_epic_clw_legionnaire_last_word",
        "primary_stats": {
-        "strength": 176,
-        "stamina": 278
+        "strength": 86,
+        "stamina": 171
        },
        "secondary_stats": {
-        "parry_rating": 176,
-        "defense_rating": 139
+        "defense_rating": 86,
+        "block_value": 114
        },
-       "weapon_damage_min": 1207,
-       "weapon_damage_max": 1635,
-       "attack_speed": 2.7,
        "proc": {
-        "trigger": "on_parry",
-        "chance": 40,
-        "icd": 4,
-        "describe": "When you parry, Ferrumar has a chance to answer: you hit back for 884 damage, the attacker deals 8% less for 3 turns, and you gain 2381 armor.",
-        "damage_flat": 884,
+        "trigger": "on_block",
+        "chance": 60,
+        "icd": 3,
+        "describe": "When you block, Ferrumar has a chance to answer: the attacker takes 880 damage and deals 8% less for 3 turns, and your Retaliation hits 25% harder for 3 turns.",
+        "damage_flat": 880,
         "school": "physical",
         "apply_effect": [
          {
@@ -22140,11 +22124,11 @@
          },
          {
           "effect_id": "clw_last_word",
-          "name": "The Last Word",
+          "name": "Struck a Nerve",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-           "armor": 2381
+           "retaliation": 25
           },
           "on_target": false
          }

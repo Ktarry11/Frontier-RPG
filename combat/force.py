@@ -24,6 +24,8 @@ ANSWER = 1.75
 #: and his own strikes are worth this much of what they'd be on somebody who doesn't hit back
 OWN = 0.44
 THINNER = 0.80
+#: Riposte (William, 31 Dec 2026): one he dodges or parries gets this much of a Retaliation, and builds this much Force
+RIPOSTE, RIPOSTE_FORCE = 0.5, 4
 #: and how many a turn build Force
 BUILDING = 5
 #: Stone Temper's all Physical, so it has armor to get through
@@ -246,13 +248,19 @@ def _mark(engine, char, foe, temper, hit):
         _put(foe, STATUS["stone"], "Crushed", 4, char, {"armor_pct": -(10.0 + _t(char, "legionnaire_crush_armor"))}, debuff=True, icon="legionnaire_status_crushed")
 
 
-def answer(engine, char, foe, share=1.0, what="Retaliation"):
-    """He gives a blow back. Half of it's turned by his temper to begin with; talents turn the rest."""
+def worth(char):
+    """What one Retaliation comes to right now, with one enemy up and before its armor."""
     from combat.retaliation import more
-    base = _rap(char) * ANSWER * share * (1.0 + _t(char, "legionnaire_answer_pct")) * (1.0 + more(char)) * (1.0 + (HELD_ANSWER + _t(char, "legionnaire_held_answer")) * level(char) / 100.0)
+    base = _rap(char) * ANSWER * (1.0 + _t(char, "legionnaire_answer_pct")) * (1.0 + more(char)) * (1.0 + (HELD_ANSWER + _t(char, "legionnaire_held_answer")) * level(char) / 100.0)
     grudge = _t(char, "rune_grudge")                                # the Capstone Rune of the Grudge weakens everything but this
     if grudge:
         base *= 1.0 + grudge / max(0.1, 1.0 + _t(char, "all_damage"))
+    return base
+
+
+def answer(engine, char, foe, share=1.0, what="Retaliation"):
+    """He gives a blow back. Half of it's turned by his temper to begin with; talents turn the rest."""
+    base = worth(char) * share
     base /= 1.0 + max(0.0, THINNER - _t(char, "legionnaire_less_thin")) * max(0, len(_foes(engine)) - 1)
     if _has(char, "legionnaire_trying_it"):
         base *= 1.25
@@ -284,18 +292,22 @@ def snapshot(members):
     snap = {}
     for m in members or []:
         if is_legionnaire(m):
+            m._turned_aside = False
             snap[id(m)] = (m, int(getattr(m, "current_health", 0) or 0), sum(int(getattr(e, "absorb", 0) or 0) for e in (getattr(m, "active_effects", None) or [])))
     return snap
 
 
 def after_enemy_action(engine, enemy, snap):
-    """Whoever was struck answers, or loses hold of some of it. Blocked and absorbed blows count. Dodged ones don't."""
+    """Whoever was struck answers, or loses hold of some of it. Blocked and absorbed blows count. One he dodges or parries gets a riposte."""
     for m, hp, shield in (snap or {}).values():
         if not m.is_alive():
             continue
         now = sum(int(getattr(e, "absorb", 0) or 0) for e in (getattr(m, "active_effects", None) or []))
         lost = max(0, hp - int(m.current_health)) + max(0, shield - now)
         if lost <= 0:
+            if getattr(m, "_turned_aside", False) and in_payback(m) and enemy is not None and enemy.is_alive():
+                gain(m, RIPOSTE_FORCE, "turned it aside", engine)
+                answer(engine, m, enemy, RIPOSTE, "Riposte")
             continue
         m._force_last_blow = lost
         spec = spec_of(m)

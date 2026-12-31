@@ -104,8 +104,11 @@ class ClassWeaponPanel:
         line = lambda t, col, size=14, step=18: (r.draw_text(screen, t, (x, line.y), font_size=size, color=col), setattr(line, "y", line.y + step))      # noqa: E731
         line.y = y
         line(item_kind(item) or "", kit.CREAM_DIM)
-        lo, hi = card_damage(item)
-        line(f"{lo} to {hi} damage, speed {item.attack_speed:g}", kit.CREAM)
+        if item.weapon_type == "shield":
+            line(f"{int(item.armor_value)} Armor, {int(item.block_value)} Block", kit.CREAM)
+        else:
+            lo, hi = card_damage(item)
+            line(f"{lo} to {hi} damage, speed {item.attack_speed:g}", kit.CREAM)
         for k, v in item.primary_stats.items():
             line(f"+{int(v)} {k.title()}", kit.CREAM)
         for k, v in item.secondary_stats.items():

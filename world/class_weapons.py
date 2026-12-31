@@ -127,8 +127,10 @@ def turn(character, item, form, bag=None):
         return False, "It's already that."
     worn, bag = _worn_in(character, item), bag or character
     new = make(c["id"], form, c["rank"])
-    far = "ranged"
-    if worn and (worn == far) != (new.slot == far):          # from the hands to the shooting slot, or back: it comes off, changes, and goes on again
+    place = lambda slot: slot if slot in ("ranged", "off_hand") else "hands"         # noqa: E731
+    was = "ranged" if worn == "ranged" else place(item.slot)
+    # from the hands to the shooting slot or a shield's arm, or back (or a second blade that's turning into a two-hander): it comes off, changes, and goes on again
+    if worn and (was != place(new.slot) or worn == "off_hand" and character.equipment._is_two_handed(new)):
         if len(bag.inventory) + 2 >= bag.inventory_capacity:
             return False, "Make some room in your bags first."
         character.equipment.slots[worn] = None
@@ -144,7 +146,8 @@ def turn(character, item, form, bag=None):
             for old in [i for i in character.inventory if getattr(i, "is_gear", True)]:
                 character.inventory.remove(old)
                 bag.inventory.append(old)
-        return True, f"It's {item.name} now."
+        empty = new.slot == "off_hand" and character.equipment.get_equipped("main_hand") is None
+        return True, f"It's {item.name} now." + (" You'll want a weapon for your other hand." if empty else "")
     off = character.equipment.get_equipped("off_hand")
     if worn == "main_hand" and off is not None and character.equipment._is_two_handed(new) \
             and not character.unequip_item("off_hand", into=bag):
@@ -153,6 +156,20 @@ def turn(character, item, form, bag=None):
     if worn:
         character._recalculate_derived_stats()
     return True, f"It's {item.name} now."
+
+
+def mend(character):
+    """A form that's been made into something else since the save (the Last Word was a sword before 31 Dec 2026) is what it is now, and if it's in the wrong hand it goes in the bags."""
+    for item in [i for i in list(character.inventory) + list(character.equipment.slots.values()) if i is not None and of(i)]:
+        c = of(item)
+        f = next((x["ranks"][0] for x in forms(item) if x["key"] == c["form"]), None)
+        if f is None or f["weapon_type"] == item.weapon_type:
+            continue
+        worn = _worn_in(character, item)
+        _become(item, c["form"], c["rank"])
+        if worn and worn != item.slot:
+            character.equipment.slots[worn] = None
+            character.inventory.append(item)
 
 
 # ------------------------------------------------------------------------------------------------ making it stronger

@@ -28,6 +28,8 @@ def chains():
 # ------------------------------------------------------------------------------------------------ the weapons
 #: what a class weapon's stats come to, beside an ordinary epic of its level
 OVER = 1.04
+#: the armor and block that every raid shield has at 75
+SHIELD = (1898, 221)
 
 
 def ranked(cid, form, fitted=True):
@@ -44,6 +46,7 @@ def ranked(cid, form, fitted=True):
         d = storied.shape({"slot": form["slot"], "item_level": 75, "rarity": "epic", "weapon_type": form["weapon"], "mix": {"stamina": 1.0}, "does": ["crit:mend", "x", None]}, il, "epic", 60)
         size[il] = d["primary_stats"]["stamina"]
     out, first = [], RANKS[0][0]
+    grow = lambda il: gear_level(il, "epic") / gear_level(75, "epic")                    # noqa: E731  (a shield's armor and block: every raid's shield grows by this)
     form = dict(form)
     if fitted:                                            # the mix is the chain's own, and one factor puts it exactly where the level says
         by = OVER / spent(cid, form)
@@ -52,11 +55,15 @@ def ranked(cid, form, fitted=True):
     for il, *_ in RANKS:
         g = size[il] / size[first]
         w = _weapon_hit(gear_level(il, "epic")) / _weapon_hit(gear_level(75, "epic"))
-        out.append({"name": form["name"], "slot": form["slot"], "item_level": il, "rarity": "epic", "armor_type": None, "weapon_type": form["weapon"], "armor_value": 0,
+        out.append({"name": form["name"], "slot": form["slot"], "item_level": il, "rarity": "epic", "armor_type": None, "weapon_type": form["weapon"],
+                    "armor_value": round(SHIELD[0] * grow(il)) if form["weapon"] == "shield" else 0, **({"block_value": round(SHIELD[1] * grow(il))} if form["weapon"] == "shield" else {}),
                     "required_level": 60, "sell_price": 1, "flavor_text": form["flavor"], "identity": form["identity"], "icon_id": icon_of(cid, form),
                     "primary_stats": {k: round(v * g) for k, v in form["primary"].items()}, "secondary_stats": {k: round(v * g) for k, v in form["secondary"].items()},
-                    "weapon_damage_min": round(hit["weapon_damage_min"] * w), "weapon_damage_max": round(hit["weapon_damage_max"] * w), "attack_speed": hit["attack_speed"],
+                    **({} if form["weapon"] == "shield" else {"weapon_damage_min": round(hit["weapon_damage_min"] * w), "weapon_damage_max": round(hit["weapon_damage_max"] * w), "attack_speed": hit["attack_speed"]}),
                     "proc": form["effect"](g)})
+        if form["weapon"] == "shield":
+            from tools.curve_pass import fix_armour
+            fix_armour(out[-1])
     return out
 
 
@@ -127,7 +134,7 @@ def fights():
 
 # ------------------------------------------------------------------------------------------------ checking
 #: his own lines, or his jokes: they stand as they are
-KYLES = ("What mage?", "No one likes a stamina stacker.", "Stop fighting and just pull already.")
+KYLES = ("What mage?", "No one likes a stamina stacker.", "Stop fighting and just pull already.", "What do you mean taken? That sounds grim.")
 
 
 def spoken():

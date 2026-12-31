@@ -368,6 +368,31 @@ def get_class_secondary_resource(char_class):
 _SCALES_COST_WITH_RANK = {ResourceType.MANA}
 
 
+class _Bare:
+    """A caster with nothing on, to read a skill's base off: no attack, spell or healing power, and fists. Everything else about them (level, spec, talents) is as it is."""
+
+    attack_power = ranged_attack_power = spell_power = healing_power = combat_spell_power = combat_healing_power = 0
+
+    class equipment:                                           # noqa: N801  (it's asked what's in his hands, and there's nothing)
+        slots = {}
+        get_main_hand_weapon = get_ranged_weapon = staticmethod(lambda: None)
+
+    def __init__(self, who):
+        self.__dict__["_who"] = who
+
+    def __getattr__(self, name):
+        return getattr(self.__dict__["_who"], name)
+
+    def get_effective_spell_power(self, *_a, **_k):
+        return 0
+
+    def _offhand_weapon(self):
+        return None
+
+    def get_weapon_damage_roll(self, *_a, **_k):
+        return 0
+
+
 class Ability:
     """An ability that a character can use. Supports multiple ranks."""
 
@@ -1450,10 +1475,22 @@ class Ability:
         # WHAT A FORM OR STANCE GIVES (Kyle, 27 Nov 2026: "a lot of these forms just say you shape-shifting but they
         # don't say what they add"): its stats, its resource and its threat, from the same tables that apply them
         lines.extend(self.posture_lines())
+        if self.ability_id == "legionnaire_payback_stance" and caster is not None and hasattr(caster, "attack_power"):
+            from combat import force as _force
+            back = _force.worth(caster) * (1.0 if _force.in_payback(caster) else .85)          # the stance takes 15% off, and it's in the number once he's in it
+            if back >= 1:
+                lines.append(f"Your Retaliation hits for about {int(back)} with your gear")
         # what it will roughly do for THIS caster (estimate_line)
         if self.effect_type not in ("buff", "debuff") or self.absorb or self.absorb_pct_max_health:
             est = self.estimate_line(caster)
             if est:
+                # THE BASE IS WHAT IT DOES WITH NOTHING ON (Kyle, 31 Dec 2026: "Things should never be below baseline ever"). The number off the rank table left out what the cast
+                # takes off it (an area's share, a spec's own factor) and took a good weapon for granted, so gear looked as if it made a skill weaker.
+                base = self.base_line(caster)
+                at = next((i for i, x in enumerate(lines) if x.startswith("Base ")), None)
+                if base and at is not None:
+                    tail = lines[at].partition("  |  Restores ")
+                    lines[at] = base + tail[1] + tail[2]
                 lines.append(est)
         # A PROC THAT HEALS SAYS FOR HOW MUCH (Kyle, 3 Dec 2026: "Earth shield should state what it heals for and it
         # has charges"): the heal at this caster's level and healing power, its charges and how often it can fire.
@@ -1606,6 +1643,18 @@ class Ability:
         spec = self._damage_multiplier(caster, "healing", recipient=recipient)
         size = (base + power * _scaling_coef(self, "heal", caster)) * _hf.SHIELD_FACTOR * identity * spec
         return max(1, int(size * (1.0 + (pot or 0.0))))
+
+    def base_line(self, caster):
+        """The estimate again for the same caster with no gear and no power (_Bare), in the words of a Base line. Never above the estimate, because they're one formula."""
+        import re
+        t = self.estimate_line(_Bare(caster)) or ""
+        t = t.split(", plus an off-hand")[0].replace(" with your gear", "").replace(" each", "")
+        t = re.sub(r" \(\d+ a turn\)", "", t)
+        for old, new in (("Hits for about ", "Base damage: "), ("Deals about ", "Base damage: "), ("Heals for about ", "Base healing: "), ("Heals ally about ", "Base healing: "),
+                         ("Heals about ", "Base healing: ")):
+            if t.startswith(old):
+                return (new + t[len(old):]).replace(", heals about ", "  |  Base healing: ").replace(" now, then ", " now, plus ")
+        return ""
 
     def estimate_line(self, caster):
         """WHAT IT WILL ROUGHLY DO for this caster, with their gear, talents and buffs right now (Kyle, 26 Nov 2026:

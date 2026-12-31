@@ -51,6 +51,14 @@
         "category": "quest",
         "description": "A strip of dyed hide on a bone pole. Every pennant is a boast, and each of these is a boast that did not pan out.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_axe_heads",
+        "name": "Orgrimmar Axe Head",
+        "category": "quest",
+        "description": "There's a Warsong mark on it, and a hoof print on the mark.",
+        "chance": 0.75,
+        "thread": "th_splintertree_supplies"
       }
     ],
     "Kolkar Marauder": [
@@ -76,6 +84,14 @@
         "category": "quest",
         "description": "A small crate with a Ratchet customs stamp half burned out. It rattles. It might be rum.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_razor_bandages",
+        "name": "Crate of Razor Hill Bandages",
+        "category": "quest",
+        "description": "There's a Southsea boot print on the lid.",
+        "chance": 1.0,
+        "thread": "th_missing_shipments"
       }
     ],
     "Witchwing Harpy": [
@@ -737,6 +753,14 @@
         "category": "quest",
         "description": "It's been stamped with a very small H.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_razor_arrows",
+        "name": "Crate of Razor Hill Arrows",
+        "category": "quest",
+        "description": "It's stenciled for Razor Hill, and it's half empty. The other half's in the caravans.",
+        "chance": 1.0,
+        "thread": "th_missing_shipments"
       }
     ],
     "Witchwing Windcaller": [
@@ -1820,6 +1844,14 @@
         "category": "quest",
         "description": "Hill-fed mutton, dark and close-grained. The Tarren Mill common room can tell this from sheep at forty paces.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_ram_shank",
+        "name": "Hillsbrad Ram Shank",
+        "category": "quest",
+        "description": "It'll want about four hours.",
+        "chance": 0.75,
+        "thread": "th_anything_but_fish"
       }
     ],
     "Hillsbrad Farmhand": [
@@ -2615,6 +2647,14 @@
         "category": "quest",
         "description": "Pulled in off a line and reset the way it was found.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_jungle_leech",
+        "name": "Jungle Leech",
+        "category": "quest",
+        "description": "It's in a jar, and it's looking at you as well as it can.",
+        "chance": 0.75,
+        "thread": "th_surgeons_leeches"
       }
     ],
     "Nightpelt Panther": [
@@ -2701,6 +2741,14 @@
         "description": "Salt-stiff and brown at the folds. A name, a round and a price, and the price is far too good.",
         "chance": 0.16,
         "starts_quest": "stvc_wager_slip"
+      },
+      {
+        "item_id": "th_croc_hide",
+        "name": "Oiled Crocolisk Hide",
+        "category": "quest",
+        "description": "You've left it in the river all night, and it's dry on the inside.",
+        "chance": 0.75,
+        "thread": "th_waxed_coats"
       }
     ],
     "Drumhide Gorilla": [
@@ -2846,6 +2894,14 @@
         "category": "quest",
         "description": "It's got a number on it, and a tire mark.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_racing_axle",
+        "name": "Racing Axle",
+        "category": "quest",
+        "description": "It's bent at one end, and somebody's scratched 'SORRY' on the other.",
+        "chance": 0.75,
+        "thread": "th_proper_tractor"
       }
     ],
     "Dustwheel Boilerman": [
@@ -2855,6 +2911,14 @@
         "category": "quest",
         "description": "Blued through in a ring where it ran too hot.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_little_boiler",
+        "name": "Little Boiler",
+        "category": "quest",
+        "description": "It fits in the palm of your hand, and it's ticking over.",
+        "chance": 1.0,
+        "thread": "th_arm_for_edwin"
       }
     ],
     "Dustwheel Wheelman": [
@@ -3775,6 +3839,22 @@
         "name": "Unbroken Plainstrider Feather",
         "description": "Long, grey, and every barb still zipped. Snix will know.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_best_feather",
+        "name": "The Best Feather",
+        "category": "quest",
+        "description": "It's nearly as long as your arm, and there isn't a bite in it.",
+        "chance": 1.0,
+        "thread": "th_something_from_the_ground"
+      },
+      {
+        "item_id": "th_strider_leg",
+        "name": "Plainstrider Drumstick",
+        "category": "quest",
+        "description": "You could knock somebody out with it.",
+        "chance": 0.75,
+        "thread": "th_anything_but_fish"
       }
     ],
     "Ashdune Basilisk": [
@@ -8390,6 +8470,14 @@
         "category": "quest",
         "description": "A sheet of thin, tough skin off a cloudskate's wing. Light comes through it the colour of weak tea.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_cloudskate_skin",
+        "name": "Cloudskate Skin",
+        "category": "quest",
+        "description": "You've had to put a rock in the bag with it.",
+        "chance": 0.75,
+        "thread": "th_zeppelin_patches"
       }
     ],
     "Nesting Thunderbeak": [
@@ -8474,6 +8562,14 @@
         "category": "quest",
         "description": "It's been carried a good long way in somebody's sock.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_span_pin",
+        "name": "Southspan Pin",
+        "category": "quest",
+        "description": "It's as long as your forearm, and it's cut so true that it slides through your fingers.",
+        "chance": 0.75,
+        "thread": "th_bridge_pins"
       }
     ],
     "Abandoned Saw Construct": [
@@ -8558,6 +8654,14 @@
         "category": "quest",
         "description": "The end's been wrapped in a wet cloth by somebody who knew how.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_guarded_honey",
+        "name": "Comb of Guarded Honey",
+        "category": "quest",
+        "description": "It's nearly black, and it tastes of about nine flowers.",
+        "chance": 0.75,
+        "thread": "th_honey_for_the_cake"
       }
     ],
     "Levy Assessor": [
@@ -9854,6 +9958,14 @@
         "category": "quest",
         "description": "Somebody's been keeping count of something.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_snapper_steak",
+        "name": "Snapper Steak",
+        "category": "quest",
+        "description": "It's a good firm cut. It had a good firm grip, too.",
+        "chance": 0.75,
+        "thread": "th_sixty_dinners"
       }
     ],
     "Dragonmaw Netter": [
@@ -11265,6 +11377,14 @@
         "category": "quest",
         "description": "The weevils had it in a heap, ready for the winter.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_wheat_boar",
+        "name": "Wheat-Fed Boar Joint",
+        "category": "quest",
+        "description": "It smells like a bakery.",
+        "chance": 0.75,
+        "thread": "th_sixty_dinners"
       }
     ],
     "Pearbore Beetle": [
@@ -14086,6 +14206,14 @@
         "category": "quest",
         "description": "It's the blackest thing that you've ever seen. It looks like a hole in your hand.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_mourning_silk",
+        "name": "Mourning-Moth Cocoon",
+        "category": "quest",
+        "description": "It's black, it's soft, and it sighs a little when you pick it up.",
+        "chance": 0.75,
+        "thread": "th_skiff_sails"
       }
     ],
     "Pallbearer, Fourth Class": [
@@ -14341,6 +14469,14 @@
         "category": "quest",
         "description": "It's as long as your arm, and it's still got some fight in it.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_gray_shell",
+        "name": "Holed Gray Shell",
+        "category": "quest",
+        "description": "There's a neat little hole in it. Something's been at it.",
+        "chance": 0.75,
+        "thread": "th_shells_for_edson"
       }
     ],
     "Dark Strand Cultist": [
@@ -14350,6 +14486,14 @@
         "category": "quest",
         "description": "It's curved, and it's as clear as water. You can see your own thumb through it, a good deal bigger.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_lamp_wick",
+        "name": "Coil of Lamp Wick",
+        "category": "quest",
+        "description": "It's damp, and it smells of incense now.",
+        "chance": 0.75,
+        "thread": "th_splintertree_supplies"
       }
     ],
     "Highborne Shade": [
@@ -14367,6 +14511,14 @@
         "description": "It's in a very old hand. It asks for the pleasure of the company of Cerellean Whiteclaw, at the lighting of the lamps, on an evening ten thousand years ago.",
         "chance": 0.2,
         "starts_quest_id": "dsh_the_pleasure_of_your_company"
+      },
+      {
+        "item_id": "th_bell_silver",
+        "name": "Highborne Bell Silver",
+        "category": "quest",
+        "description": "It's a buckle, and it hums for a long time if you tap it.",
+        "chance": 0.75,
+        "thread": "th_the_flat_bell"
       }
     ],
     "Shadow That Shrank": [
@@ -14510,6 +14662,14 @@
         "category": "quest",
         "description": "It's from an upstairs window. There's a thumbprint in it.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_slug_tallow",
+        "name": "Lump of Slug Tallow",
+        "category": "quest",
+        "description": "It's soft, it's yellow, and water runs straight off it. So does everything else.",
+        "chance": 0.75,
+        "thread": "th_dry_boots"
       }
     ],
     "Singed Moth": [
@@ -14552,6 +14712,14 @@
         "category": "quest",
         "description": "It's been numbered already. Somebody was hopeful.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_amber_wax",
+        "name": "Cake of Amber Wax",
+        "category": "quest",
+        "description": "It's got a light of its own, very small, right in the middle.",
+        "chance": 0.75,
+        "thread": "th_candles_for_the_altar"
       }
     ],
     "Crusted Digger": [
@@ -14770,6 +14938,14 @@
         "category": "quest",
         "description": "He'd been saving it.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_acorn_ham",
+        "name": "Acorn-Fed Ham",
+        "category": "quest",
+        "description": "It smells of woods and butter.",
+        "chance": 0.75,
+        "thread": "th_anything_but_fish"
       }
     ],
     "Leaf-Pile Spider": [
@@ -14779,6 +14955,14 @@
         "category": "quest",
         "description": "It's got a web in it, and a name-tag.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_leaf_silk",
+        "name": "Hank of Leaf-Spider Silk",
+        "category": "quest",
+        "description": "It weighs nothing, and you can't break it. You did try.",
+        "chance": 0.75,
+        "thread": "th_rope_that_holds"
       }
     ],
     "Hallow Sawyer": [
@@ -14916,6 +15100,14 @@
         "category": "quest",
         "description": "It's warm. It's rocking a bit.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_noon_lizard",
+        "name": "Noon-Baked Lizard",
+        "category": "quest",
+        "description": "It's still hot, and it stays that way, even in your pack.",
+        "chance": 0.75,
+        "thread": "th_taste_of_the_sun"
       }
     ],
     "Sunstruck Hyena": [
@@ -15003,6 +15195,14 @@
         "category": "quest",
         "description": "It rolls uphill if you let go of it.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_uphill_eel_bait",
+        "name": "Piece of Uphill Eel",
+        "category": "quest",
+        "description": "You have to keep hold of it. It wants the ceiling.",
+        "chance": 0.75,
+        "thread": "th_bait_that_falls_up"
       }
     ],
     "Barrel Rustler": [
@@ -15045,6 +15245,14 @@
         "category": "quest",
         "description": "It's caught on the horn. It smells of ram, and a bit of thyme.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_headwater_stone",
+        "name": "Stone From the Headwaters",
+        "category": "quest",
+        "description": "It's gray, it's round, and it was stuck in a ram.",
+        "chance": 1.0,
+        "thread": "th_other_mountains"
       }
     ],
     "Haulage Toll-Man": [
@@ -15095,6 +15303,14 @@
         "category": "quest",
         "description": "'Now you are six.' She'll be nineteen.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_blank_sheet",
+        "name": "Blank Sheet",
+        "category": "quest",
+        "description": "It's good heavy paper, and it's stopped struggling.",
+        "chance": 0.75,
+        "thread": "th_blank_pages"
       }
     ],
     "Sorting Clerk, Night Shift": [
@@ -16242,6 +16458,14 @@
         "description": "It's a tin lid, and it's been chewed. Somebody's scratched 'JOAQUIN, DON'T TOUCH' into the top of it with a nail.",
         "chance": 0.12,
         "starts_quest_id": "arr_dont_touch"
+      },
+      {
+        "item_id": "th_fox_ocher",
+        "name": "Pinch of Fox Ocher",
+        "category": "quest",
+        "description": "It's red, and it's got hairs in it.",
+        "chance": 0.75,
+        "thread": "th_three_colors"
       }
     ],
     "Flash-Flood Dust Devil": [
@@ -16260,6 +16484,14 @@
         "category": "quest",
         "description": "It's red at one end and grey at the other, and there's a green line between them that wasn't there last year.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_striped_stone",
+        "name": "Striped Stone",
+        "category": "quest",
+        "description": "It's red, then white, then red again. You count nine stripes.",
+        "chance": 1.0,
+        "thread": "th_other_mountains"
       }
     ],
     "Shadowforge Warrior": [
@@ -16332,6 +16564,14 @@
         "category": "quest",
         "description": "They've been sharpened every day for four hundred years, and there's not much left of them.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_peacock_tail",
+        "name": "Gilded Peafowl Feather",
+        "category": "quest",
+        "description": "It's got an eye on the end, and it's looking down its nose at you.",
+        "chance": 1.0,
+        "thread": "th_hat_with_a_feather"
       }
     ],
     "Catch Gnawer": [
@@ -16575,6 +16815,14 @@
         "category": "quest",
         "description": "There's a maker's name on it, from Kul Tiras.",
         "chance": 0.75
+      },
+      {
+        "item_id": "th_razor_oil",
+        "name": "Cask of Fish Oil",
+        "category": "quest",
+        "description": "It's been under the sea and back, and it still smells of fish.",
+        "chance": 1.0,
+        "thread": "th_missing_shipments"
       }
     ],
     "Bandit Cutthroat": [
@@ -20487,23 +20735,31 @@
     ],
     "Thrundvar, the Engine That Hungers": [
       {
-        "item_id": "clwq_invited_flame",
-        "name": "Flame That Was Asked",
-        "category": "quest",
-        "description": "It isn't in anything. It's just floating along beside you.",
-        "chance": 1.0,
-        "icon_id": "cb_ember_tin"
-      },
-      {
         "item_id": "lift_thrundvar_gear",
         "name": "Thrundvar's Gear",
         "category": "quest",
         "description": "It's still turning, very slowly, in your hand. Torvah Gloomwalker needs it for the lift at the foot of the Fallen Bluff.",
         "icon_id": "cb_gear",
         "chance": 1.0
+      },
+      {
+        "item_id": "clwq_invited_flame",
+        "name": "Flame That Was Asked",
+        "category": "quest",
+        "description": "It isn't in anything. It's just floating along beside you.",
+        "chance": 1.0,
+        "icon_id": "cb_ember_tin"
       }
     ],
     "The Hinge": [
+      {
+        "item_id": "lift_hinge_pin",
+        "name": "The Hinge's Pin",
+        "category": "quest",
+        "description": "The pin that the Hinge hung on. There isn't a mark on it. Torvah Gloomwalker needs it for the lift at the foot of the Fallen Bluff.",
+        "icon_id": "cb_brass_tube",
+        "chance": 1.0
+      },
       {
         "item_id": "clwq_undescribed_light",
         "name": "Something in a Bag",
@@ -20519,14 +20775,6 @@
         "description": "Everything else does, a little, when you're holding it.",
         "chance": 1.0,
         "icon_id": "cb_brass_fitting"
-      },
-      {
-        "item_id": "lift_hinge_pin",
-        "name": "The Hinge's Pin",
-        "category": "quest",
-        "description": "The pin that the Hinge hung on. There isn't a mark on it. Torvah Gloomwalker needs it for the lift at the foot of the Fallen Bluff.",
-        "icon_id": "cb_brass_tube",
-        "chance": 1.0
       }
     ],
     "Neyani Gloomwalker, the Unbloomed": [
@@ -20587,6 +20835,14 @@
     ],
     "Shadow of Tethys": [
       {
+        "item_id": "lift_tethys_chain",
+        "name": "Tethys's Chain",
+        "category": "quest",
+        "description": "It's been at the bottom of the sea for longer than anybody can say, and there's no rust on it. Torvah Gloomwalker needs it for the lift at the foot of the Fallen Bluff.",
+        "icon_id": "qi_shackle",
+        "chance": 1.0
+      },
+      {
         "item_id": "clwq_unspent_minutes",
         "name": "Handful of Unspent Minutes",
         "category": "quest",
@@ -20601,14 +20857,6 @@
         "description": "You try to write that you weren't frightened. It won't come out.",
         "chance": 1.0,
         "icon_id": "cb_vial_dust"
-      },
-      {
-        "item_id": "lift_tethys_chain",
-        "name": "Tethys's Chain",
-        "category": "quest",
-        "description": "It's been at the bottom of the sea for longer than anybody can say, and there's no rust on it. Torvah Gloomwalker needs it for the lift at the foot of the Fallen Bluff.",
-        "icon_id": "qi_shackle",
-        "chance": 1.0
       }
     ],
     "Darkmaster Gandling": [
@@ -21121,6 +21369,336 @@
         "category": "quest",
         "description": "It's been rubbed so thin that you've got to tilt it to read it.",
         "chance": 0.75
+      }
+    ],
+    "Venture Co. Hauler": [
+      {
+        "item_id": "th_saw_blades",
+        "name": "Splintertree Saw Blade",
+        "category": "quest",
+        "description": "Somebody's painted a cog over the wolf's head. The paint's still tacky.",
+        "chance": 0.75,
+        "thread": "th_splintertree_supplies"
+      }
+    ],
+    "Press-Ganger": [
+      {
+        "item_id": "th_cargo_slip",
+        "name": "Ascendancy Cargo Slip",
+        "category": "quest",
+        "description": "It's got a cart number, a weight and a thumbprint on it. There's nothing under 'contents'.",
+        "chance": 0.75,
+        "thread": "th_cargo_slips"
+      }
+    ],
+    "Zhevra Courser": [
+      {
+        "item_id": "th_zhevra_hair",
+        "name": "Zhevra Tail Hair",
+        "category": "quest",
+        "description": "It's one black, one white and one that couldn't decide.",
+        "chance": 0.75,
+        "thread": "th_something_from_the_ground"
+      }
+    ],
+    "Servant Who Stayed On": [
+      {
+        "item_id": "th_bell_silver",
+        "name": "Highborne Bell Silver",
+        "category": "quest",
+        "description": "It's a buckle, and it hums for a long time if you tap it.",
+        "chance": 0.75,
+        "thread": "th_the_flat_bell"
+      }
+    ],
+    "Salt-Tear Wisp": [
+      {
+        "item_id": "th_tear_salt",
+        "name": "Pinch of Tear Salt",
+        "category": "quest",
+        "description": "It's very fine and very white, and you feel a bit better for having thrown some over your shoulder.",
+        "chance": 0.75,
+        "thread": "th_salt_in_the_soup"
+      }
+    ],
+    "Wrack Roc": [
+      {
+        "item_id": "th_roc_egg",
+        "name": "Roc's Egg",
+        "category": "quest",
+        "description": "It's warm, it's speckled, and you need both arms for it.",
+        "chance": 1.0,
+        "thread": "th_honey_for_the_cake"
+      }
+    ],
+    "Shadowprey Shore Crab": [
+      {
+        "item_id": "th_quiet_crab",
+        "name": "Quiet Crab",
+        "category": "quest",
+        "description": "It isn't doing anything at all.",
+        "chance": 0.75,
+        "thread": "th_sixty_dinners"
+      }
+    ],
+    "Cask Rat": [
+      {
+        "item_id": "th_theramore_cask",
+        "name": "Cask of Theramore Red",
+        "category": "quest",
+        "description": "There's a lighthouse burned into the lid, and there are teeth marks round the lighthouse.",
+        "chance": 0.75,
+        "thread": "th_weak_ale"
+      }
+    ],
+    "Thistle Bear": [
+      {
+        "item_id": "th_bear_grease",
+        "name": "Tub of Bear Grease",
+        "category": "quest",
+        "description": "It gets on everything. It's on the tub, and the lid, and you.",
+        "chance": 0.75,
+        "thread": "th_tether_grease"
+      }
+    ],
+    "Bell-Moth": [
+      {
+        "item_id": "th_bell_wax",
+        "name": "Lump of Bell-Moth Wax",
+        "category": "quest",
+        "description": "It's gold, and it rings very faintly if you flick it.",
+        "chance": 0.75,
+        "thread": "th_thirty_one_lamps"
+      }
+    ],
+    "Pollen Wisp": [
+      {
+        "item_id": "th_gold_pollen",
+        "name": "Handful of Gold Pollen",
+        "category": "quest",
+        "description": "It's in a bag, inside another bag, and your eyes are still streaming.",
+        "chance": 0.75,
+        "thread": "th_canopy_pollen"
+      }
+    ],
+    "Saltspine Siren": [
+      {
+        "item_id": "th_siren_ink",
+        "name": "Shell of Siren's Ink",
+        "category": "quest",
+        "description": "It's black until you tip it, and then it's the green of deep water.",
+        "chance": 0.75,
+        "thread": "th_particular_ink"
+      }
+    ],
+    "Hearse Horse": [
+      {
+        "item_id": "th_hearse_hair",
+        "name": "Hank of White Horsehair",
+        "category": "quest",
+        "description": "It's as white as milk, and it's been combed every day for thirty years.",
+        "chance": 0.75,
+        "thread": "th_white_horsehair"
+      }
+    ],
+    "Isle Screecher": [
+      {
+        "item_id": "th_isle_feather",
+        "name": "Isle Screecher Feather",
+        "category": "quest",
+        "description": "It's green on the one side and very loud.",
+        "chance": 1.0,
+        "thread": "th_feathers_for_ugak"
+      }
+    ],
+    "Owl, Up Too Early": [
+      {
+        "item_id": "th_owl_feather",
+        "name": "Tired Owl's Feather",
+        "category": "quest",
+        "description": "It's brown, it's soft, and it's half asleep.",
+        "chance": 1.0,
+        "thread": "th_feathers_for_ugak"
+      }
+    ],
+    "Stormcrest Gull": [
+      {
+        "item_id": "th_storm_feather",
+        "name": "Stormcrest Feather",
+        "category": "quest",
+        "description": "It gives you a little shock whenever you forget about it.",
+        "chance": 1.0,
+        "thread": "th_feathers_for_ugak"
+      }
+    ],
+    "Tideshell Crab": [
+      {
+        "item_id": "th_pink_shell",
+        "name": "Tideshell",
+        "category": "quest",
+        "description": "It's the pink of the inside of a cat's ear.",
+        "chance": 0.75,
+        "thread": "th_shells_for_edson"
+      }
+    ],
+    "Homesick Crab": [
+      {
+        "item_id": "th_homesick_shell",
+        "name": "Homesick Shell",
+        "category": "quest",
+        "description": "You put it to your ear, and it's asking you for directions.",
+        "chance": 0.75,
+        "thread": "th_shells_for_edson"
+      }
+    ],
+    "Reed Lurker": [
+      {
+        "item_id": "th_reed_lurker_eye",
+        "name": "Reed Lurker in a Jar",
+        "category": "quest",
+        "description": "It's still lurking.",
+        "chance": 1.0,
+        "thread": "th_late_homework"
+      }
+    ],
+    "Cliffspring Fisher": [
+      {
+        "item_id": "th_fisher_snout",
+        "name": "Cliffspring Snout",
+        "category": "quest",
+        "description": "It's mostly whiskers.",
+        "chance": 1.0,
+        "thread": "th_late_homework"
+      }
+    ],
+    "Flatfin Stinger": [
+      {
+        "item_id": "th_flatfin_stinger",
+        "name": "Flatfin Stinger",
+        "category": "quest",
+        "description": "It's as long as a pencil, and it's a good deal sharper.",
+        "chance": 1.0,
+        "thread": "th_late_homework"
+      }
+    ],
+    "Rimeguard Sentinel": [
+      {
+        "item_id": "th_rime_steel",
+        "name": "Piece of Rime Steel",
+        "category": "quest",
+        "description": "It's so cold that it's sticky. Your glove's still on the last one.",
+        "chance": 0.75,
+        "thread": "th_skate_blades"
+      }
+    ],
+    "Goldleaf Sprite": [
+      {
+        "item_id": "th_gold_leaf",
+        "name": "Real Gold Leaf",
+        "category": "quest",
+        "description": "It's a leaf, and it's gold, and it's both of those all the way through.",
+        "chance": 1.0,
+        "thread": "th_leaf_book"
+      }
+    ],
+    "Overgrown Topiary": [
+      {
+        "item_id": "th_hedge_leaf",
+        "name": "Runaway Hedge Leaf",
+        "category": "quest",
+        "description": "It's been clipped into a very small square, and it's furious about it.",
+        "chance": 1.0,
+        "thread": "th_leaf_book"
+      }
+    ],
+    "Twig That Got Left Behind": [
+      {
+        "item_id": "th_walking_twig",
+        "name": "Twig That Got Left Behind",
+        "category": "quest",
+        "description": "It's stopped wriggling, but it's still pointing north.",
+        "chance": 0.75,
+        "thread": "th_the_right_wood"
+      }
+    ],
+    "Gold Sapling": [
+      {
+        "item_id": "th_gold_heart",
+        "name": "Gold Heartwood",
+        "category": "quest",
+        "description": "It's heavy, and it's warm, and there's no end to the grain.",
+        "chance": 0.75,
+        "thread": "th_the_right_wood"
+      }
+    ],
+    "Green on the Copper": [
+      {
+        "item_id": "th_verdigris",
+        "name": "Scraping of Verdigris",
+        "category": "quest",
+        "description": "It's the green of a very old penny.",
+        "chance": 0.75,
+        "thread": "th_three_colors"
+      }
+    ],
+    "Strikeglass Shardling": [
+      {
+        "item_id": "th_storm_blue",
+        "name": "Sliver of Storm Blue",
+        "category": "quest",
+        "description": "It isn't blue until you hold it up, and then it's the only blue that there is.",
+        "chance": 0.75,
+        "thread": "th_three_colors"
+      }
+    ],
+    "Rim Condor": [
+      {
+        "item_id": "th_condor_plume",
+        "name": "Condor's Plume",
+        "category": "quest",
+        "description": "It's black, and it's as long as your arm, and it still has some wind in it.",
+        "chance": 1.0,
+        "thread": "th_hat_with_a_feather"
+      }
+    ],
+    "Syndicate Prospector": [
+      {
+        "item_id": "th_hillsbrad_linen",
+        "name": "Bolt of Hillsbrad Linen",
+        "category": "quest",
+        "description": "There's a coal smudge on it, and a very neat hem under the smudge.",
+        "chance": 0.75,
+        "thread": "th_good_linen"
+      }
+    ],
+    "Garden Clockwork Owl": [
+      {
+        "item_id": "th_owl_gear",
+        "name": "Clockwork Owl's Gear",
+        "category": "quest",
+        "description": "It's brass, it's the size of a button, and it hoots if you spin it.",
+        "chance": 0.75,
+        "thread": "th_arm_for_edwin"
+      }
+    ],
+    "Glasswing Darter": [
+      {
+        "item_id": "th_darter_wing",
+        "name": "Glasswing",
+        "category": "quest",
+        "description": "You can see your hand through it. You can only just see the wing.",
+        "chance": 0.75,
+        "thread": "th_desert_glass"
+      }
+    ],
+    "Seedvault Borer": [
+      {
+        "item_id": "th_borer_barley",
+        "name": "Pouch of Borer's Barley",
+        "category": "quest",
+        "description": "It's clean seed. It's a good deal cleaner than what it came out of.",
+        "chance": 0.75,
+        "thread": "th_seed_barley"
       }
     ]
   }

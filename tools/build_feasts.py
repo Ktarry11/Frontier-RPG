@@ -64,7 +64,8 @@ def main():
                    "buff_category": "food" if kind == "meal" else "drink", "stat_bonuses": stats, "party": True, "picture": picture(art)}
             con["feasts" if kind == "meal" else "kegs"].append(row)
             need = {MEATS[i]: 5 if not second else 4, SIDES[(i + second * 3) % 9]: 3, "salt": 1} if kind == "meal" else {"cook_ale" if not second or "Stout" in name else "cook_honey" if "Mead" in name else "cook_fruit": 4, "cook_water": 2, "cook_spice" if i > 3 else "cook_flour": 1}
-            need = {k: v for k, v in need.items()}
+            if kind == "drink" and i:                                     # from skill 75 up something in it has to be picked (tools/qa_cooking_vendor_gate.py)
+                need[("herb_mageroyal", "herb_bruiseweed", "herb_kingsblood", "herb_wild_steelbloom", "herb_goldthorn", "herb_firebloom", "herb_sungrass", "herb_golden_sansam")[i - 1]] = 2
             taught = (i + second + (kind == "drink")) % 2 == 0
             at = skill + (4 if second else 0) + (2 if kind == "drink" else 0)
             book[cid] = {"name": name, "inputs": need, "skill_required": min(300, at), "output": {"kind": "consumable", "consumable_id": cid}, "count": 1, "skill_range": [at + 15, at + 35, at + 55, at + 75], "source": "trainer" if taught else "drop"}

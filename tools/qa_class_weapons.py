@@ -118,6 +118,17 @@ def main():
                     w.equipment.slots["off_hand"] = Item(item_id="qa_shield", name="QA Shield", slot="off_hand", item_level=1, rarity="common", weapon_type="shield")
                     ok, words = CW.turn(w, item, two["key"], p)
                     check(ok and w.equipment.slots["off_hand"] is None and any(i.name == "QA Shield" for i in p.inventory), f"{who}: a shield's still up behind a two-hander ({words})")
+                arm = next((f for f in row["forms"] if f["ranks"][0]["weapon_type"] == "shield"), None)
+                if arm:                                    # a shield goes on the other arm, comes back to the hand, and a save from when it was a sword is put right
+                    CW.turn(w, item, arm["key"], p)
+                    check(w.equipment.slots["off_hand"] is item and item.block_value and item.armor_value, f"{who}: {arm['label']} isn't on the arm")
+                    CW.turn(w, item, one["key"], p)
+                    check(w.equipment.slots["main_hand"] is item or w.equipment.slots["off_hand"] is item, f"{who}: it isn't in the hand again")
+                    CW.turn(w, item, arm["key"], p)
+                    w.equipment.slots["off_hand"], w.equipment.slots["main_hand"], item.slot, item.weapon_type = None, item, "main_hand", "sword_1h"
+                    CW.mend(w)
+                    check(item.weapon_type == "shield" and item in w.inventory and w.equipment.slots["main_hand"] is None, f"{who}: an old save's sword stays a sword")
+                    check(w.equip_item(item), f"{who}: the shield won't go on")
                 # ------------------------------------------------------ making it stronger
                 check(not CW.strengthen(p, item, w)[0], f"{who}: it got stronger for nothing")
                 p.storied_deeds = ["uncharted", "untamed", "unbound", "t2_normal", "t2_uncharted", "t2_untamed", "t2_unbound"]

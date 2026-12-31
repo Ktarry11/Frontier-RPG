@@ -4224,11 +4224,13 @@ class Character(StatusEffectMixin):
             roll = random.uniform(0, 100)
             if roll < self.dodge:
                 self._avoided_last_attack = True
+                self._turned_aside = True                  # a Legionnaire hits back for it (combat/force.after_enemy_action)
                 self._fire_avoidance_procs(("on_dodge", "on_avoid"), attacker)
                 return 0
             roll -= self.dodge
             if roll < self.parry:
                 self._avoided_last_attack = True
+                self._turned_aside = True                  # a Legionnaire hits back for it (combat/force.after_enemy_action)
                 self._fire_avoidance_procs(("on_parry", "on_avoid"), attacker)
                 return 0
             roll -= self.parry
@@ -5093,6 +5095,8 @@ class Character(StatusEffectMixin):
         from entities.loot_item import LootItem
         char.inventory = [(Item.from_dict(i) if "slot" in i else LootItem.from_dict(i))
                           for i in data.get("inventory", [])]
+        from world.class_weapons import mend
+        mend(char)
         char.auto_sell_junk = bool(data.get("auto_sell_junk", False))
         
         # Restore consumables (Phase 6). Currency is no longer stored on
