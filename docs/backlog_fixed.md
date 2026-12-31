@@ -8,6 +8,10 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 31 Dec 2026 (GitHub's history)
+
+- **The old pictures are out of GitHub's history** (Kyle: "Sure. Go for that. We download the zip each time"): 145,216 old versions of pictures, 6.18 GB, which takes the whole history from 9.7 GB to 3.93 GB. Every commit is still there, and so is every version of the code, the data and the writing, every picture that's in the game, and all 807 painted sheets on `art-sources`. Commit ids from before today have changed, so an old id in a doc won't be found. An old commit may show an earlier version of a picture, or be missing one. **Never push from a copy made before 31 Dec 2026**: it'd bring the old pictures back.
+
 ## 30 Dec 2026 (Thunvald's factions, a lot more crafting, mana, and high keys)
 
 - **Every recipe that makes something you use says what it does on its own line**: bombs, gadgets, cures, splints and smelling salts were blank, and that was 91 of them (`_in_short` in `ui/screens/professions_screen.py`). The Healer's House is First Aid's hall in your own town (`world/town/halls.py`).
