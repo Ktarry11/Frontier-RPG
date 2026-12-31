@@ -361,7 +361,34 @@ def record_key(zone, key, tm=None):
             item = make_key(rid)
             if item is not None:
                 lines.append(("key", item))
+        if _part_wanted(rid):
+            lines.append(("part", part_of(rid)))
     return lines
+
+
+def part_of(raid_id):
+    """What this raid's last boss has on it that opens another one (raids.json "part"), as an item for the bags, or None. Kyle, 31 Dec 2026: "I want a lock on fallen bluffs. You get the items from the other 3 raids"."""
+    p = (get(raid_id) or {}).get("part")
+    if not p:
+        return None
+    from entities.loot_item import LootItem
+    return LootItem(p["item"], p["name"], category="quest", rarity="epic", stack_limit=1, sell_price=0, icon_id=p.get("icon"), description=p["text"])
+
+
+def _part_wanted(raid_id):
+    """It's left every week until the raid it's for is open to this character, or it's already been handed in."""
+    p = (get(raid_id) or {}).get("part")
+    return bool(p) and not unlocked(p["for"])
+
+
+def give_part(player, item):
+    """It's never lost to a full bag. -> what's said, or "" if they've got one already."""
+    if any(getattr(i, "item_id", None) == item.item_id for i in player.inventory):
+        return ""
+    player.inventory.append(item)
+    from world.quest_manager import get_quest_manager
+    get_quest_manager().refresh_gather_progress(player)
+    return f"You take {item.name}. It's one of the three that Torvah Gloomwalker needs for the lift at the Fallen Bluff."
 
 
 def make_key(raid_id):

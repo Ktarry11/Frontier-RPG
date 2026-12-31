@@ -158,6 +158,9 @@ def main():
     for cre, rr in MQ3.FETCH_DROPS.items():
         for r in rr:
             rows.append((cre, r[0], r[1], r[2], r[3] if len(r) > 3 else B.RATE))
+    for raid in json.loads((ROOT / "data/raids/raids.json").read_text(encoding="utf-8"))["raids"].values():
+        if raid.get("part"):                            # the lift's three parts, off the last boss of each of the other raids
+            rows.append((raid["bosses"][-1], raid["part"]["item"], raid["part"]["name"], raid["part"]["text"], 1.0))
 
     from world.quest_dialogue_mulgore_act7 import QUEST_TOPICS
     B.SQ = MQ3
@@ -185,7 +188,7 @@ def main():
     dd = json.loads(B.DROPS.read_text(encoding="utf-8"))
     for cre, iid, nm, desc, ch in rows:
         have = {r["item_id"]: r for r in dd["drops"].get(cre, [])}
-        have[iid] = {"item_id": iid, "name": nm, "category": "quest", "description": desc, "chance": ch}
+        have[iid] = {**have.get(iid, {}), "item_id": iid, "name": nm, "category": "quest", "description": desc, "chance": ch}
         dd["drops"][cre] = list(have.values())
     B.DROPS.write_text(json.dumps(dd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 

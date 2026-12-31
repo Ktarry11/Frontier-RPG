@@ -237,7 +237,24 @@ def build():
         "with me a while, because there's something I'd like to give you.",
         [dialogue("the_lifts", "the_fourth_attempt", "the_horn")],
         "Sit on the counterweight, if you like. It's the only thing out here that's never moved.",
-        "Take it, it's yours. Blow it at the foot of the lifts and the way up opens, and the Horn will "
-        "follow you up.\n\nThat's all I'll say today. The rest of it's for when we're standing at the top.",
+        "Take it, it's yours. Blow it when you're ready to go up, and the Horn will "
+        "follow you. The lift's the trouble now. Come and see me about that.\n\nThat's all I'll say today. The rest of it's for when we're standing at the top.",
         requires_quests=["mq7_thralls_watch", "mq7_the_camp_holds", "mq7_names_at_the_well"]))
+
+    # ============================================================================== THE LIFT
+    # Kyle, 31 Dec 2026: "I want a lock on fallen bluffs. You get the items from the other 3 raids". The last boss of each of the others has one on it (data/raids/raids.json "part", world/raid.part_of), and this quest is what opens the raid.
+    A(Q("mq7_parts_for_the_lift", "Parts for the Lift", F_TORVAH,
+        "The lift won't move, and I know why. Everything we've bolted to that pad has gone soft and gray by morning: "
+        "our iron, the army's iron, all of it. I've been asking about for something that won't rot, and there are three "
+        "things I'd trust. The dig under Gallery Zero has a creature in it called the Hinge, and it hangs on a pin that "
+        "nothing has ever worn down. The Shadow of Tethys, out at the Sunless Call, was held to the sea floor by a chain "
+        "that never rusted. And under the First House there's an engine called Thrundvar with a gear in it that hasn't "
+        "stopped turning since before there were people. Bring me the pin, the chain and the gear, and I'll get you up there.",
+        [{"type": "fetch", "target": "lift_hinge_pin", "count": 1, "label": "The Hinge's Pin, from Gallery Zero"},
+         {"type": "fetch", "target": "lift_tethys_chain", "count": 1, "label": "Tethys's Chain, from the Sunless Call"},
+         {"type": "fetch", "target": "lift_thrundvar_gear", "count": 1, "label": "Thrundvar's Gear, from the Underforge"}],
+        "Nobody goes after those alone. Take the best people you've got, and take your time. The bluffs aren't going anywhere.",
+        "Put them down here, gently. Look at that. I left our own bolts beside them for a minute, and it's the bolts that "
+        "are going gray.\n\nGive me an hour with the pad. When you're ready, step on, and it'll take you up.",
+        requires_quests=["mq7_the_horn"]))
     return out

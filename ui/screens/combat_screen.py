@@ -747,7 +747,12 @@ class CombatScreen(BaseScreen):
                         if zm is not None and getattr(zm, "pending_spawn", None) is not None:
                             from world.raid import record_kill as _raid_kill
                             for kind, item in _raid_kill(zm, zm.pending_spawn, zone=getattr(self, "_coop_pulled_zone", None)):
-                                if kind == "key" and item is not None:
+                                if kind == "part":
+                                    from world.raid import give_part
+                                    said = give_part(self.state_manager.player, item)
+                                    if said:
+                                        self.message_log.append(said)
+                                elif kind == "key" and item is not None:
                                     self.state_manager.player.add_to_inventory(item) \
                                         if hasattr(self.state_manager.player, "add_to_inventory") \
                                         else self.state_manager.player.inventory.append(item)

@@ -18,7 +18,14 @@
       "key_icon": "raid_key_gallery_zero",
       "loot": "data/loot/raid_gallery_zero_loot.json",
       "trash_epic_chance": 0.01,
-      "material_chance": 0.15
+      "material_chance": 0.15,
+      "part": {
+        "for": "fallen_bluff",
+        "item": "lift_hinge_pin",
+        "name": "The Hinge's Pin",
+        "icon": "cb_brass_tube",
+        "text": "The pin that the Hinge hung on. There isn't a mark on it. Torvah Gloomwalker needs it for the lift at the foot of the Fallen Bluff."
+      }
     },
     "sunless_call": {
       "name": "The Sunless Call",
@@ -61,6 +68,13 @@
           "after": "The Drowning Hand",
           "sealed": "The Drowning Hand fills the bottom of the wall. There's no way past it while it's moving."
         }
+      },
+      "part": {
+        "for": "fallen_bluff",
+        "item": "lift_tethys_chain",
+        "name": "Tethys's Chain",
+        "icon": "qi_shackle",
+        "text": "It's been at the bottom of the sea for longer than anybody can say, and there's no rust on it. Torvah Gloomwalker needs it for the lift at the foot of the Fallen Bluff."
       }
     },
     "underforge": {
@@ -101,6 +115,13 @@
           "after": "Thrundvar, the Engine That Hungers",
           "sealed": "The way out runs past the Engine's cradle, and the Engine is still in it."
         }
+      },
+      "part": {
+        "for": "fallen_bluff",
+        "item": "lift_thrundvar_gear",
+        "name": "Thrundvar's Gear",
+        "icon": "cb_gear",
+        "text": "It's still turning, very slowly, in your hand. Torvah Gloomwalker needs it for the lift at the foot of the Fallen Bluff."
       }
     },
     "fallen_bluff": {
@@ -151,8 +172,8 @@
         "The Mourning Mother",
         "Cairne Bloodhoof, Unmade"
       ],
-      "unlock_quest": "mq7_the_horn",
-      "sealed": "The lift pad's dead under your feet. Nothing on the bluffs will move for you until the horn's been blown here, and you haven't got it.",
+      "unlock_quest": "mq7_parts_for_the_lift",
+      "sealed": "The lift pad's dead under your feet, and every bolt in it has gone soft and gray. It needs parts that won't rot, and the last boss of each of the other three raids has one. Torvah Gloomwalker's at the siege camp, and she'll know what to do with them.",
       "key_name": "The Fifth Horn",
       "key_text": "A war horn that's been up the bluffs and come down again. Blow it at the foot of the lifts and the way up opens, whoever you are.",
       "key_icon": "raid_key_fallen_bluff",

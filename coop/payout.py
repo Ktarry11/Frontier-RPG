@@ -133,7 +133,12 @@ def settle(sm, guest, msg):
                 sm.save_game()
                 return lines
             for _kind, item in record_key(zone, key):
-                if item is not None and player.add_to_inventory(item):
+                if _kind == "part":
+                    from world.raid import give_part
+                    said = give_part(player, item)
+                    if said:
+                        lines.append((said, GOOD))
+                elif item is not None and player.add_to_inventory(item):
                     lines.append((f"{item.name} drops for you. Learn it from your bags and the raid opens for all your "
                                   "characters.", GOOD))
     if not foes:
