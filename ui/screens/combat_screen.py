@@ -1129,13 +1129,17 @@ class CombatScreen(BaseScreen):
         self.state_manager.save_game()
         self.state_manager.transition_to(GameState.SPIRIT_REST if wiped else GameState.OVERWORLD)
 
-    def _coop_mirror_item(self, where, index):
+    def _coop_mirror_item(self, where, index, target=None):
         """A potion, food or bomb from our bar in a friend's fight: the host uses its copy, and our own stack goes
         down when the fight's over (coop/payout.py)."""
         g = self._coop_mirror()
         if g is None:
             return
-        self._coop_fights().act("item", item=(where, int(index)))
+        n = None
+        if target is not None:
+            from coop.mirror import num_of
+            n = num_of(g.mirror, target)
+        self._coop_fights().act("item", item=(where, int(index)), target=n)
 
     def _coop_mirror_send(self, do, target=None, hand=None):
         """Our choice in a friend's fight goes to the host to be done."""
@@ -1319,19 +1323,21 @@ class CombatScreen(BaseScreen):
             if hotbar_content.consumable_type != "bandage" and not hotbar_content.can_use(actor):
                 self.message_log.append("Can't use that consumable now!")
                 return
-            self._coop_mirror_item("hotbar", hotbar_slot)        # a friend's fight: the host uses it
+            self._use_bandage(actor, hotbar_content, "hotbar", hotbar_slot) if self._picks_who(hotbar_content) else self._coop_mirror_item("hotbar", hotbar_slot)        # a friend's fight: the host uses it
             return
         if isinstance(hotbar_content, Consumable):
             consumable = hotbar_content
             if self._no_time_for(consumable):
                 return
             if not consumable.can_use(actor, self._bandage_party(consumable)):
-                self.message_log.append("Nobody needs a bandage right now, or they've had one already." if consumable.consumable_type == "bandage" else "Can't use that consumable now!")
+                self.message_log.append("Everybody's been bandaged too recently." if consumable.consumable_type == "bandage" else "Can't use that consumable now!")
+                return
+            if self._picks_who(consumable):
+                self._use_bandage(actor, consumable, "hotbar", hotbar_slot)
                 return
             success = self._use_consumable(actor, consumable)
             if success:
-                if consumable.quantity <= 0:
-                    actor.hotbar[hotbar_slot] = None
+                self._used_up(actor, consumable)
                 if consumable.consumable_type != "bandage":
                     actor.consumable_cooldown = consumable.cooldown_seconds
             return
@@ -1360,6 +1366,52 @@ class CombatScreen(BaseScreen):
                 self.message_log.append(f"{consumable.name} needs an enemy to throw it at.")
             return ok
         return consumable.use(actor, self.message_log, party=self._bandage_party(consumable))
+
+    def _used_up(self, actor, consumable):
+        """The last of a stack comes off every bar it's on and out of the bags: two people can share one stack."""
+        if consumable.quantity > 0 or getattr(consumable, "storied", None):
+            return
+        everybody = {id(m): m for m in [actor, self.state_manager.player, *(self.combat_engine.allies if self.combat_engine is not None else [])] if m is not None}
+        for m in everybody.values():
+            for bar in (getattr(m, "hotbar", None) or [], getattr(m, "extra_slots", None) or []):
+                for i, c in enumerate(bar):
+                    if c is consumable:
+                        bar[i] = None
+            if consumable in (getattr(m, "consumables", None) or []):
+                m.consumables.remove(consumable)
+
+    def _picks_who(self, consumable):
+        """A bandage asks who it's for (Kyle, 31 Dec 2026: "Don't make them smart heal"). A field kit is for everybody."""
+        return getattr(consumable, "consumable_type", None) == "bandage" and not consumable.whole_party()
+
+    def _use_bandage(self, actor, consumable, where, slot, target=None):
+        """A bandage off the bar: pick somebody, the way a heal does. target: a co-op friend has picked already."""
+        if getattr(self.combat_engine, "_unmapped_no_consumables", False):
+            self.message_log.append("Curse of Empty Pockets: you can't use potions or bandages on this run.")
+            return
+        party = self._bandage_party(consumable)
+        valid = [m for m in party if consumable.can_have_a_bandage(m)]
+        if not valid:
+            self.message_log.append("Everybody's been bandaged too recently.")
+        elif target is not None or party == [actor]:
+            self._put_bandage_on((where, slot), actor, target or actor)
+        else:
+            self.targeting_mode = (("bandage", where, slot), slot, consumable, actor)
+            self.targeting_valid_targets = valid
+            self.targeting_hovered = actor if actor in valid else valid[0]
+            self.message_log.append(f"{consumable.name}: choose who to bandage.")
+
+    def _put_bandage_on(self, spot, actor, target):
+        self.targeting_mode, self.targeting_valid_targets, self.targeting_hovered = None, [], None
+        where, slot = spot
+        if getattr(self.combat_engine, "_coop_mirror", False):
+            self._coop_mirror_item(where, slot, target)
+            return
+        bar = actor.extra_slots if where == "extra" else actor.hotbar
+        bandage = bar[slot]
+        if target not in (self._bandage_party(bandage) or []) or not bandage.use(actor, self.message_log, on=target):
+            self.message_log.append(f"{target.name} can't be bandaged right now.")
+        self._used_up(actor, bandage)
 
     def _bandage_party(self, consumable):
         """Everybody a bandage could go on in this fight, or None for anything that isn't one."""
@@ -1400,19 +1452,21 @@ class CombatScreen(BaseScreen):
             if slot_content.consumable_type != "bandage" and not slot_content.can_use(actor):
                 self.message_log.append("Can't use that consumable now!")
                 return
-            self._coop_mirror_item("extra", extra_slot)
+            self._use_bandage(actor, slot_content, "extra", extra_slot) if self._picks_who(slot_content) else self._coop_mirror_item("extra", extra_slot)
             return
         if isinstance(slot_content, Consumable):
             consumable = slot_content
             if self._no_time_for(consumable):
                 return
             if not consumable.can_use(actor, self._bandage_party(consumable)):
-                self.message_log.append("Nobody needs a bandage right now, or they've had one already." if consumable.consumable_type == "bandage" else "Can't use that consumable now!")
+                self.message_log.append("Everybody's been bandaged too recently." if consumable.consumable_type == "bandage" else "Can't use that consumable now!")
+                return
+            if self._picks_who(consumable):
+                self._use_bandage(actor, consumable, "extra", extra_slot)
                 return
             success = self._use_consumable(actor, consumable)
             if success:
-                if consumable.quantity <= 0:
-                    actor.extra_slots[extra_slot] = None
+                self._used_up(actor, consumable)
                 if consumable.consumable_type != "bandage":
                     actor.consumable_cooldown = consumable.cooldown_seconds
             return
@@ -1550,6 +1604,9 @@ class CombatScreen(BaseScreen):
 
     def _execute_ability(self, actor, ability_id, target):
         """Cast an ability after targeting is done."""
+        if isinstance(ability_id, tuple):                       # a bandage, and who it's for
+            self._put_bandage_on(ability_id[1:], actor, target)
+            return
         if getattr(self.combat_engine, "_coop_mirror", False):
             # a friend's fight: the host casts it (the weapon hand, if an imbue asked, rides along)
             ab = actor.ability_book.get_ability(ability_id) if hasattr(actor, "ability_book") else None

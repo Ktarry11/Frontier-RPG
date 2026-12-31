@@ -369,7 +369,12 @@ class HostFight:
                 return
             item = bar[slot]
             before = getattr(item, "quantity", 0)
-            if where == "extra":
+            if screen._picks_who(item):                      # a bandage: they've picked who it's for
+                target = self.by_num(msg.get("target")) if msg.get("target") is not None else None
+                if target is None:
+                    return
+                screen._use_bandage(actor, item, where, slot, target)
+            elif where == "extra":
                 screen._use_extra_slot(slot)
             else:
                 screen._use_hotbar_slot(slot)

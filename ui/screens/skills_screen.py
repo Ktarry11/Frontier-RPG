@@ -283,7 +283,10 @@ class SkillsScreen(BaseScreen):
             # what they always have from who they are, and what's in their own pockets: Core and nowhere else
             from world.personal_kits import passive_entries_for
             out += [("passive", e, None) for e in passive_entries_for(player)]
-            out += [("item", c, None) for c in player.consumables]
+            # a recruit can keep the party's things on their bar too: they're all in the hero's bags (31 Dec 2026)
+            hero = self.game_state_manager.player
+            shared = hero.consumables if getattr(player, "recruit_id", None) and hero is not None and hero is not player else []
+            out += [("item", c, None) for c in list(player.consumables) + list(shared)]
         if self.unlearned:
             out += [("later", a, None) for a in self._to_come(player, None)]
         return out

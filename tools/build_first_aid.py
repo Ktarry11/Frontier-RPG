@@ -5,9 +5,9 @@
 
 Kyle, 30 Dec 2026: "So if you have extra then I guess we can work on expanding things like cooking, fishing, and".
 
-Cloth goes in, and bandages come out. A bandage works over three turns, so it's more healing than a potion and it's slower, and it's off the potion's wait: you can use both. Nobody can have another one for six turns. Out of a fight it all
+Cloth goes in, and bandages come out. A bandage works over three turns, so it's more healing than a potion and it's slower, and it's off the potion's wait: you can use both. The same person can't have another one for 15 turns. Out of a fight it all
 works at once. The dressings stop bleeding or draw poison as well, a splint is worth armor, and smelling salts get somebody who's down back on their feet once the fight's over (entities/consumable.py).
-Kyle, 31 Dec 2026: "Expand out first aid and remove food from combat". In a fight a bandage goes on whoever in the party is hurt worst, a field kit goes round everybody, and there are dressings for burns and disease, and numbing pastes.
+Kyle, 31 Dec 2026: "Expand out first aid and remove food from combat". You put a bandage on your hotbar and pick who it goes on, a field kit goes round everybody, and there are dressings for burns and disease, and numbing pastes.
 Whoever teaches Alchemy teaches it (data/training/trainers.json), and it goes from 1 to 350, the last of it shut with the rest of Thunvald.
 """
 import colorsys
@@ -105,11 +105,11 @@ def main():
         ends = {"bleed": "stops any bleeding", "poison": "draws out any poison", "burn": "puts out any burning", "disease": "clears any disease"}
         also = f" It {', and it '.join(ends[c] for c in clears)}." if clears else ""
         add(cid, name, level, skill, takes, src, look, "tail_x29_poultice_30" if clears and share == DRESSING else "liq_seep_washed_bandage", consumable_type="bandage", effect_value=heals, **({"cleanse": clears} if clears else {}),
-            description=f"{words + ' ' if words else ''}Heals {heals} over 3 turns, or all at once outside a fight.{also} In a fight it goes on whoever in your party needs it most. Nobody can be bandaged again for 6 turns.")
+            description=f"{words + ' ' if words else ''}Heals {heals} over 3 turns, or all at once outside a fight.{also} Whoever you put it on can't be bandaged again for 15 turns.")
     for cid, name, level, skill, takes, share, src, look in KITS:
         heals = int(round(_at(HP_AT, level) * share / 3.0)) * 3
         add(cid, name, level, skill, takes, src, look, "collection/col_satchel_reagents", consumable_type="bandage", effect_value=heals, whole_party=True,
-            description=f"There's enough in it for the whole party: {heals} health each over 3 turns, or all at once outside a fight. Nobody can be bandaged again for 6 turns.")
+            description=f"There's enough in it for the whole party: {heals} health each over 3 turns, or all at once outside a fight. Nobody who's had some can be bandaged again for 15 turns.")
     for cid, name, level, skill, takes, less, src, look in PASTES:
         add(cid, name, level, skill, takes, src, look, "quest_items/qi_clay_jar", consumable_type="status_potion", description=f"Rub it in and you'll feel less of it: you take {less}% less damage for 4 turns.",
             apply_effect={"effect_id": "first_aid_numb", "name": name, "effect_type": "buff", "duration": 4, "stat_mods": {"damage_taken_pct": -less / 100}})

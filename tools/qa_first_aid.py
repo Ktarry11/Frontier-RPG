@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""First Aid works (tools/build_first_aid.py): bandages heal what they say over three turns, and at once outside a fight; one every six turns; they don't touch the potion's wait; the dressings clear what they say; the salts and splints are real.
+"""First Aid works (tools/build_first_aid.py): bandages heal what they say over three turns, and at once outside a fight; one every 15 turns for each person, and you pick who; they don't touch the potion's wait; the dressings clear what they say; the salts and splints are real.
 
     PYTHONPATH=.:tools python3 tools/qa_first_aid.py
 """
@@ -54,7 +54,7 @@ def main():
         for _ in range(3):
             c.tick_status_effects()
         check(abs(c.current_health - 1 - d["effect_value"]) <= max(3, d["effect_value"] * .02), f"{r['name']} heals {c.current_health - 1} in a fight, and it says {d['effect_value']}")
-        for _ in range(4):
+        for _ in range(13):
             c.tick_status_effects()
         check(cons.get_consumable(cid).can_use(c), f"{r['name']} never comes off its wait")
     # in a fight it goes on whoever needs it most, a kit goes round, and food stays in the bag (31 Dec 2026)
@@ -69,13 +69,18 @@ def main():
         return any(e.effect_id == what for e in h.active_effects)
     a, b, c = hero("Ana", 1.0), hero("Bo", .3), hero("Cy", .6)
     log = []
-    check(cons.get_consumable("fa_runecloth_bandage").use(a, log, party=[a, b, c]) and on(b, BANDAGED) and not on(a, BANDAGED), f"a bandage didn't go on whoever's hurt worst: {log}")
-    check(cons.get_consumable("fa_runecloth_bandage").use(a, log, party=[a, b, c]) and on(c, BANDAGED), "the second one didn't go on the next")
-    check(not cons.get_consumable("fa_runecloth_bandage").use(a, log, party=[a, b, c]), "somebody who's fine got a bandage")
+    check(cons.get_consumable("fa_runecloth_bandage").use(a, log, party=[a, b, c], on=c) and on(c, BANDAGED) and not on(a, BANDAGED) and not on(b, BANDAGED), f"a bandage didn't go on the person who was picked: {log}")
+    check(not cons.get_consumable("fa_runecloth_bandage").use(a, log, on=c), "somebody was bandaged twice running")
+    check(cons.get_consumable("fa_runecloth_bandage").use(a, log, on=b), "one person's wait stops somebody else's bandage")
+    hurt = b.current_health
+    b.heal(50)
+    check(b.current_health > hurt, "being bandaged stops other healing")
+    mark = next(e for e in b.active_effects if e.effect_id == BANDAGED)
+    check(mark.duration == 15, f"the wait's {mark.duration} turns")
     for cid, dot in (("fa_icecap_dressing", dict(damage_school="fire")), ("fa_plague_dressing", dict(damage_school="nature", dispel_type="disease")), ("fa_goldthorn_dressing", dict(damage_school="nature", dispel_type="poison"))):
         a, b = hero("Ana", .9), hero("Bo", .3)
         a.apply_status_effect(StatusEffect("ill", "Ill", EffectType.DOT, 9, potency=1, real_time_seconds=None, **dot))
-        check(cons.get_consumable(cid).use(b, log, party=[a, b]) and on(a, BANDAGED) and not on(a, "ill"), f"{cid} didn't go to whoever had what it clears")
+        check(cons.get_consumable(cid).use(b, log, on=a) and not on(a, "ill"), f"{cid} doesn't clear what it says")
     a, b, c = hero("Ana", 1.0), hero("Bo", .3), hero("Cy", 0)
     c.current_health = 0
     kit = cons.get_consumable("fa_surgeons_kit")
@@ -97,10 +102,12 @@ def main():
     from types import SimpleNamespace as NS
     from combat.autoplay import Turn
     a, b = hero("Ana", 1.0), hero("Bo", .3)
-    a.consumables = [cons.get_consumable("fa_runecloth_bandage")]
     turn = Turn.__new__(Turn)
     turn.actor, turn.engine = a, NS(living_allies=lambda: [a, b], pets=[], party=None, combat_log=[])
-    check(turn.bandage() and on(b, BANDAGED) and not a.consumables, "a recruit with a bandage lets their friend bleed")
+    a.consumables = [cons.get_consumable("fa_runecloth_bandage")]
+    check(not turn.bandage(), "a recruit used a bandage that wasn't on their hotbar")
+    a.hotbar[3] = a.consumables.pop()
+    check(turn.bandage() and on(b, BANDAGED) and a.hotbar[3] is None, "a recruit with a bandage on their hotbar lets their friend bleed")
     taught = sum(r["source"] == "trainer" for r in recipes.values())
     check(.35 <= taught / len(recipes) <= .6, f"{taught} of {len(recipes)} are taught")
     for b in bad:
