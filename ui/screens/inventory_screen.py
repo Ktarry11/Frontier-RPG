@@ -550,6 +550,9 @@ class InventoryScreen(BaseScreen):
         _party = getattr(self.state_manager.get_party(), "members", None) if hasattr(self.state_manager, "get_party") else None
         if consumable.use(subject, party=_party):
             self.equip_error = getattr(consumable, "last_said", None) or f"Used {consumable.name}."
+            if getattr(consumable, "party_feast", False) and getattr(self.state_manager, "zone_manager", None) is not None:
+                from world.camp import lay
+                lay(consumable, self.state_manager.zone_manager)
             # use() decrements the stack; an empty one leaves a dead slot in the
             # grid that still hovers and still accepts clicks, so it goes here.
             pool = self._consumable_source(subject).consumables

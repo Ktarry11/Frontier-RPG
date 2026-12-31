@@ -65359,6 +65359,762 @@
           ],
           "source": "drop",
           "needs_zone": "Skarhavn"
+        },
+        "feast_campfire_supper": {
+          "name": "Campfire Supper",
+          "inputs": {
+            "meat_lean": 5,
+            "cook_flour": 3,
+            "salt": 1
+          },
+          "skill_required": 45,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_campfire_supper"
+          },
+          "count": 1,
+          "skill_range": [
+            60,
+            80,
+            100,
+            120
+          ],
+          "source": "trainer"
+        },
+        "feast_farmhands_breakfast": {
+          "name": "Farmhand's Breakfast",
+          "inputs": {
+            "meat_lean": 4,
+            "cook_mushroom": 3,
+            "salt": 1
+          },
+          "skill_required": 49,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_farmhands_breakfast"
+          },
+          "count": 1,
+          "skill_range": [
+            64,
+            84,
+            104,
+            124
+          ],
+          "source": "drop"
+        },
+        "feast_keg_of_small_ale": {
+          "name": "Keg of Small Ale",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_flour": 1
+          },
+          "skill_required": 47,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_small_ale"
+          },
+          "count": 1,
+          "skill_range": [
+            62,
+            82,
+            102,
+            122
+          ],
+          "source": "drop"
+        },
+        "feast_keg_of_barley_stout": {
+          "name": "Keg of Barley Stout",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_flour": 1
+          },
+          "skill_required": 51,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_barley_stout"
+          },
+          "count": 1,
+          "skill_range": [
+            66,
+            86,
+            106,
+            126
+          ],
+          "source": "trainer"
+        },
+        "feast_roadside_cookout": {
+          "name": "Roadside Cookout",
+          "inputs": {
+            "meat_lean": 5,
+            "cook_roots": 3,
+            "salt": 1
+          },
+          "skill_required": 80,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_roadside_cookout"
+          },
+          "count": 1,
+          "skill_range": [
+            95,
+            115,
+            135,
+            155
+          ],
+          "source": "drop"
+        },
+        "feast_fishers_chowder_pot": {
+          "name": "Fisher's Chowder Pot",
+          "inputs": {
+            "meat_lean": 4,
+            "cook_cheese": 3,
+            "salt": 1
+          },
+          "skill_required": 84,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_fishers_chowder_pot"
+          },
+          "count": 1,
+          "skill_range": [
+            99,
+            119,
+            139,
+            159
+          ],
+          "source": "trainer"
+        },
+        "feast_keg_of_brown_ale": {
+          "name": "Keg of Brown Ale",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_flour": 1
+          },
+          "skill_required": 82,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_brown_ale"
+          },
+          "count": 1,
+          "skill_range": [
+            97,
+            117,
+            137,
+            157
+          ],
+          "source": "trainer"
+        },
+        "feast_barrel_of_apple_cider": {
+          "name": "Barrel of Apple Cider",
+          "inputs": {
+            "cook_fruit": 4,
+            "cook_water": 2,
+            "cook_flour": 1
+          },
+          "skill_required": 86,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_barrel_of_apple_cider"
+          },
+          "count": 1,
+          "skill_range": [
+            101,
+            121,
+            141,
+            161
+          ],
+          "source": "drop"
+        },
+        "feast_hunters_table": {
+          "name": "Hunter's Table",
+          "inputs": {
+            "meat_thick": 5,
+            "cook_stock": 3,
+            "salt": 1
+          },
+          "skill_required": 115,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_hunters_table"
+          },
+          "count": 1,
+          "skill_range": [
+            130,
+            150,
+            170,
+            190
+          ],
+          "source": "trainer"
+        },
+        "feast_barracks_stew_pot": {
+          "name": "Barracks Stew Pot",
+          "inputs": {
+            "meat_thick": 4,
+            "cook_roots": 3,
+            "salt": 1
+          },
+          "skill_required": 119,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_barracks_stew_pot"
+          },
+          "count": 1,
+          "skill_range": [
+            134,
+            154,
+            174,
+            194
+          ],
+          "source": "drop"
+        },
+        "feast_keg_of_amber_ale": {
+          "name": "Keg of Amber Ale",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_flour": 1
+          },
+          "skill_required": 117,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_amber_ale"
+          },
+          "count": 1,
+          "skill_range": [
+            132,
+            152,
+            172,
+            192
+          ],
+          "source": "drop"
+        },
+        "feast_keg_of_oat_stout": {
+          "name": "Keg of Oat Stout",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_flour": 1
+          },
+          "skill_required": 121,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_oat_stout"
+          },
+          "count": 1,
+          "skill_range": [
+            136,
+            156,
+            176,
+            196
+          ],
+          "source": "trainer"
+        },
+        "feast_caravan_dinner": {
+          "name": "Caravan Dinner",
+          "inputs": {
+            "meat_rich": 5,
+            "cook_mushroom": 3,
+            "salt": 1
+          },
+          "skill_required": 150,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_caravan_dinner"
+          },
+          "count": 1,
+          "skill_range": [
+            165,
+            185,
+            205,
+            225
+          ],
+          "source": "drop"
+        },
+        "feast_herbalists_table": {
+          "name": "Herbalist's Table",
+          "inputs": {
+            "meat_rich": 4,
+            "cook_ale": 3,
+            "salt": 1
+          },
+          "skill_required": 154,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_herbalists_table"
+          },
+          "count": 1,
+          "skill_range": [
+            169,
+            189,
+            209,
+            229
+          ],
+          "source": "trainer"
+        },
+        "feast_keg_of_red_ale": {
+          "name": "Keg of Red Ale",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_flour": 1
+          },
+          "skill_required": 152,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_red_ale"
+          },
+          "count": 1,
+          "skill_range": [
+            167,
+            187,
+            207,
+            227
+          ],
+          "source": "trainer"
+        },
+        "feast_barrel_of_pear_cider": {
+          "name": "Barrel of Pear Cider",
+          "inputs": {
+            "cook_fruit": 4,
+            "cook_water": 2,
+            "cook_flour": 1
+          },
+          "skill_required": 156,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_barrel_of_pear_cider"
+          },
+          "count": 1,
+          "skill_range": [
+            171,
+            191,
+            211,
+            231
+          ],
+          "source": "drop"
+        },
+        "feast_harvest_supper": {
+          "name": "Harvest Supper",
+          "inputs": {
+            "meat_rich": 5,
+            "cook_cheese": 3,
+            "salt": 1
+          },
+          "skill_required": 185,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_harvest_supper"
+          },
+          "count": 1,
+          "skill_range": [
+            200,
+            220,
+            240,
+            260
+          ],
+          "source": "trainer"
+        },
+        "feast_miners_lunch": {
+          "name": "Miner's Lunch",
+          "inputs": {
+            "meat_rich": 4,
+            "cook_honey": 3,
+            "salt": 1
+          },
+          "skill_required": 189,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_miners_lunch"
+          },
+          "count": 1,
+          "skill_range": [
+            204,
+            224,
+            244,
+            264
+          ],
+          "source": "drop"
+        },
+        "feast_keg_of_strong_ale": {
+          "name": "Keg of Strong Ale",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 187,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_strong_ale"
+          },
+          "count": 1,
+          "skill_range": [
+            202,
+            222,
+            242,
+            262
+          ],
+          "source": "drop"
+        },
+        "feast_keg_of_smoked_stout": {
+          "name": "Keg of Smoked Stout",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 191,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_smoked_stout"
+          },
+          "count": 1,
+          "skill_range": [
+            206,
+            226,
+            246,
+            266
+          ],
+          "source": "trainer"
+        },
+        "feast_warband_dinner": {
+          "name": "Warband Dinner",
+          "inputs": {
+            "meat_prime": 5,
+            "cook_roots": 3,
+            "salt": 1
+          },
+          "skill_required": 215,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_warband_dinner"
+          },
+          "count": 1,
+          "skill_range": [
+            230,
+            250,
+            270,
+            290
+          ],
+          "source": "drop"
+        },
+        "feast_sunday_soup_pot": {
+          "name": "Sunday Soup Pot",
+          "inputs": {
+            "meat_prime": 4,
+            "cook_spice": 3,
+            "salt": 1
+          },
+          "skill_required": 219,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_sunday_soup_pot"
+          },
+          "count": 1,
+          "skill_range": [
+            234,
+            254,
+            274,
+            294
+          ],
+          "source": "trainer"
+        },
+        "feast_keg_of_black_ale": {
+          "name": "Keg of Black Ale",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 217,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_black_ale"
+          },
+          "count": 1,
+          "skill_range": [
+            232,
+            252,
+            272,
+            292
+          ],
+          "source": "trainer"
+        },
+        "feast_barrel_of_clover_mead": {
+          "name": "Barrel of Clover Mead",
+          "inputs": {
+            "cook_honey": 4,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 221,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_barrel_of_clover_mead"
+          },
+          "count": 1,
+          "skill_range": [
+            236,
+            256,
+            276,
+            296
+          ],
+          "source": "drop"
+        },
+        "feast_tavern_spread": {
+          "name": "Tavern Spread",
+          "inputs": {
+            "meat_marbled": 5,
+            "cook_ale": 3,
+            "salt": 1
+          },
+          "skill_required": 245,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_tavern_spread"
+          },
+          "count": 1,
+          "skill_range": [
+            260,
+            280,
+            300,
+            320
+          ],
+          "source": "trainer"
+        },
+        "feast_iron_kettle_supper": {
+          "name": "Iron Kettle Supper",
+          "inputs": {
+            "meat_marbled": 4,
+            "cook_flour": 3,
+            "salt": 1
+          },
+          "skill_required": 249,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_iron_kettle_supper"
+          },
+          "count": 1,
+          "skill_range": [
+            264,
+            284,
+            304,
+            324
+          ],
+          "source": "drop"
+        },
+        "feast_keg_of_old_ale": {
+          "name": "Keg of Old Ale",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 247,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_old_ale"
+          },
+          "count": 1,
+          "skill_range": [
+            262,
+            282,
+            302,
+            322
+          ],
+          "source": "drop"
+        },
+        "feast_keg_of_iron_stout": {
+          "name": "Keg of Iron Stout",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 251,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_iron_stout"
+          },
+          "count": 1,
+          "skill_range": [
+            266,
+            286,
+            306,
+            326
+          ],
+          "source": "trainer"
+        },
+        "feast_victory_dinner": {
+          "name": "Victory Dinner",
+          "inputs": {
+            "meat_aged": 5,
+            "cook_honey": 3,
+            "salt": 1
+          },
+          "skill_required": 272,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_victory_dinner"
+          },
+          "count": 1,
+          "skill_range": [
+            287,
+            307,
+            327,
+            347
+          ],
+          "source": "drop"
+        },
+        "feast_scholars_dinner": {
+          "name": "Scholar's Dinner",
+          "inputs": {
+            "meat_aged": 4,
+            "cook_roots": 3,
+            "salt": 1
+          },
+          "skill_required": 276,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_scholars_dinner"
+          },
+          "count": 1,
+          "skill_range": [
+            291,
+            311,
+            331,
+            351
+          ],
+          "source": "trainer"
+        },
+        "feast_keg_of_winter_ale": {
+          "name": "Keg of Winter Ale",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 274,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_winter_ale"
+          },
+          "count": 1,
+          "skill_range": [
+            289,
+            309,
+            329,
+            349
+          ],
+          "source": "trainer"
+        },
+        "feast_barrel_of_spiced_mead": {
+          "name": "Barrel of Spiced Mead",
+          "inputs": {
+            "cook_honey": 4,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 278,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_barrel_of_spiced_mead"
+          },
+          "count": 1,
+          "skill_range": [
+            293,
+            313,
+            333,
+            353
+          ],
+          "source": "drop"
+        },
+        "feast_champions_banquet": {
+          "name": "Champion's Banquet",
+          "inputs": {
+            "meat_select": 5,
+            "cook_spice": 3,
+            "salt": 1
+          },
+          "skill_required": 296,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_champions_banquet"
+          },
+          "count": 1,
+          "skill_range": [
+            311,
+            331,
+            351,
+            371
+          ],
+          "source": "trainer"
+        },
+        "feast_fortress_banquet": {
+          "name": "Fortress Banquet",
+          "inputs": {
+            "meat_select": 4,
+            "cook_stock": 3,
+            "salt": 1
+          },
+          "skill_required": 300,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_fortress_banquet"
+          },
+          "count": 1,
+          "skill_range": [
+            315,
+            335,
+            355,
+            375
+          ],
+          "source": "drop"
+        },
+        "feast_keg_of_champions_ale": {
+          "name": "Keg of Champion's Ale",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 298,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_champions_ale"
+          },
+          "count": 1,
+          "skill_range": [
+            313,
+            333,
+            353,
+            373
+          ],
+          "source": "drop"
+        },
+        "feast_keg_of_mountain_stout": {
+          "name": "Keg of Mountain Stout",
+          "inputs": {
+            "cook_ale": 4,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 300,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "feast_keg_of_mountain_stout"
+          },
+          "count": 1,
+          "skill_range": [
+            317,
+            337,
+            357,
+            377
+          ],
+          "source": "trainer"
         }
       }
     },

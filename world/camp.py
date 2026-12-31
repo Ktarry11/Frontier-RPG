@@ -12,7 +12,8 @@ SKILL = 2                  # how much the first camp in a country teaches
 RESTED = "survival_rested"
 
 #: what's standing on the map now: {"zone", "x", "y", "picture"}, or None. It isn't saved: you packed it up when you left.
-HERE = {"camp": None}
+#: "table" is the party's feast or keg, the same way
+HERE = {"camp": None, "table": None}
 
 
 def clock():
@@ -138,6 +139,22 @@ def _talk(party):
             get_banter_manager().since_scene = 1e9
     except Exception:                                               # noqa: BLE001 - a quiet night's still a night
         pass
+
+
+def lay(feast, zm):
+    """A party feast's been eaten, or a keg tapped (tools/build_feasts.py): it stands beside you until you leave the map."""
+    zone = getattr(zm, "current_zone", None)
+    at = _spot(zone, zm.get_player_pos()) if zone is not None and getattr(feast, "party_feast", False) else None
+    if at:
+        HERE["table"] = {"zone": zone.name, "x": at[0], "y": at[1], "picture": feast._data().get("picture") or ("assets/props/town/fp_feast_table.png" if feast.consumable_type == "meal" else "assets/props/th_barrel_and_mug.png"),
+                         "tall": 2.0 if feast.consumable_type == "meal" else 1.7}
+
+
+def table(zone_name):
+    t = HERE["table"]
+    if t and t["zone"] != zone_name:
+        HERE["table"] = t = None
+    return t
 
 
 def standing(zone_name):

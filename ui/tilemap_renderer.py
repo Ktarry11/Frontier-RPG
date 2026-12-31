@@ -1328,8 +1328,11 @@ class TilemapRenderer:
                 self._glint(screen, sid, cx + viewport_rect.x + self.tile_size // 2, cy + viewport_rect.y + self.tile_size // 2)
 
         # YOUR TENT, with its fire lit (world/camp.py), under everybody's feet but over the ground
-        from world.camp import standing
+        from world.camp import standing, table
         camp = standing(tilemap.name)
+        laid = table(tilemap.name)
+        if laid:
+            self._draw_table(screen, camera, viewport_rect, laid)
         if camp:
             self._draw_camp(screen, camera, viewport_rect, camp)
 
@@ -2576,6 +2579,23 @@ class TilemapRenderer:
 
     #: how tall a pitched tent is, in tiles, and its fire
     TENT_TALL, FIRE_TALL, FIRE_ART = 4.2, 1.5, "assets/tiles/burning_blade_coven/props/campfire_ring.png"
+
+    def _draw_table(self, screen, camera, viewport_rect, laid):
+        """The party's feast or keg (world/camp.lay)."""
+        ts = self.tile_size
+        cache = self.__dict__.setdefault("_table_art", {})
+        key = (laid["picture"], ts)
+        if key not in cache:
+            try:
+                im = pygame.image.load(laid["picture"]).convert_alpha()
+                im = im.subsurface(im.get_bounding_rect())
+                k = laid["tall"] * ts / im.get_height()
+                cache[key] = pygame.transform.smoothscale(im, (max(1, int(im.get_width() * k)), max(1, int(im.get_height() * k))))
+            except (pygame.error, OSError):
+                cache[key] = None
+        if cache[key] is not None:
+            sx, sy = camera.world_to_screen(laid["x"], laid["y"], ts)
+            screen.blit(cache[key], cache[key].get_rect(midbottom=(sx + viewport_rect.x + ts // 2, sy + viewport_rect.y + ts)))
 
     def _draw_camp(self, screen, camera, viewport_rect, camp):
         import math

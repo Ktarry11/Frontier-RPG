@@ -1086,6 +1086,8 @@ class OverworldScreen(BaseScreen):
             if choice.use(member, party=self._rest_party()):
                 if getattr(choice, "party_feast", False):
                     served |= {id(m) for m in self._rest_party()}
+                    from world.camp import lay
+                    lay(choice, self.zone_manager)
                 fed += 1
                 used[choice.name] = used.get(choice.name, 0) + 1
                 if choice.quantity <= 0 and choice in pool:

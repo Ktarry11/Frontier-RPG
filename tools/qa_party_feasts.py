@@ -37,10 +37,18 @@ def findings():
     for cid in feasts:
         if "whole party" not in cm.consumables_db[cid]["description"]:
             bad.append(f"{cid}: its description doesn't say it's shared")
-    for cid in ("meal_seafarers_feast", "drink_bluff_plains_mead"):
+    # one of each at every level (tools/build_feasts.py)
+    for kind in ("meal", "drink"):
+        levels = sorted(cm.consumables_db[c]["required_level"] for c in feasts if cm.consumables_db[c]["consumable_type"] == kind)
+        if not levels or levels[0] > 12 or max(b - a for a, b in zip(levels, levels[1:])) > 7:
+            bad.append(f"party {kind}s: there's a gap in {levels}")
+    for cid in feasts:
         p = party()
         p[2].current_health = 0
         cm.get_consumable(cid).use(p[0], party=p)
+        pic = cm.consumables_db[cid].get("picture")
+        if pic and not (ROOT / pic).is_file():
+            bad.append(f"{cid}: nothing to put on the map")
         if [fed(m) for m in p] != [True, True, False]:
             bad.append(f"{cid}: fed {[fed(m) for m in p]}, wanted the two living members")
     p = party()
