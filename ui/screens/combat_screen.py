@@ -643,7 +643,7 @@ class CombatScreen(BaseScreen):
             # the player's own slot 1 - or said nothing at all where the player's bar was empty.
             # One actor, asked the same way in both places.
             actor = self._acting_member() or self.state_manager.player
-            from entities.consumable import Consumable
+            from entities.consumable import NOT_IN_A_FIGHT, Consumable
             # The click-only extra slots are hovered too - they are drawn from the same actor's
             # extra_slots and had no hover handling at all, so an ability parked there (a weapon
             # imbue, say) was the one button on screen you could not read.
@@ -653,6 +653,8 @@ class CombatScreen(BaseScreen):
                 for i, rect in enumerate(rects):
                     if rect.collidepoint(event.pos):
                         slot_content = slots[i] if i < len(slots) else None
+                        if getattr(slot_content, "consumable_type", None) in NOT_IN_A_FIGHT:
+                            slot_content = None
                         if isinstance(slot_content, Consumable):
                             # an icon has no name on it, so a potion says what it is on hover too
                             self.hovered_ability = _ConsumableTip(slot_content, actor)
@@ -1312,15 +1314,19 @@ class CombatScreen(BaseScreen):
         # Consumables fire immediately without targeting
         from entities.consumable import Consumable
         if isinstance(hotbar_content, Consumable) and getattr(self.combat_engine, "_coop_mirror", False):
-            if not hotbar_content.can_use(actor):
+            if self._no_time_for(hotbar_content):
+                return
+            if hotbar_content.consumable_type != "bandage" and not hotbar_content.can_use(actor):
                 self.message_log.append("Can't use that consumable now!")
                 return
             self._coop_mirror_item("hotbar", hotbar_slot)        # a friend's fight: the host uses it
             return
         if isinstance(hotbar_content, Consumable):
             consumable = hotbar_content
-            if not consumable.can_use(actor):
-                self.message_log.append("Can't use that consumable now!")
+            if self._no_time_for(consumable):
+                return
+            if not consumable.can_use(actor, self._bandage_party(consumable)):
+                self.message_log.append("Nobody needs a bandage right now, or they've had one already." if consumable.consumable_type == "bandage" else "Can't use that consumable now!")
                 return
             success = self._use_consumable(actor, consumable)
             if success:
@@ -1343,7 +1349,7 @@ class CombatScreen(BaseScreen):
         turn, like an attack; everything else is used as before (a potion does not spend the turn)."""
         engine = self.combat_engine
         if engine is not None and getattr(engine, "_unmapped_no_consumables", False):
-            self.message_log.append("Curse of Empty Pockets: you can't use potions, food or drink on this run.")
+            self.message_log.append("Curse of Empty Pockets: you can't use potions or bandages on this run.")
             return False
         if getattr(consumable, "consumable_type", None) == "explosive":
             enemies = engine.enemies_in_reach(actor) if engine is not None else []
@@ -1353,7 +1359,21 @@ class CombatScreen(BaseScreen):
             elif not ok:
                 self.message_log.append(f"{consumable.name} needs an enemy to throw it at.")
             return ok
-        return consumable.use(actor, self.message_log)
+        return consumable.use(actor, self.message_log, party=self._bandage_party(consumable))
+
+    def _bandage_party(self, consumable):
+        """Everybody a bandage could go on in this fight, or None for anything that isn't one."""
+        if getattr(consumable, "consumable_type", None) != "bandage" or self.combat_engine is None:
+            return None
+        return [a for a in self.combat_engine.living_allies() if a not in self.combat_engine.pets]
+
+    def _no_time_for(self, consumable):
+        """Food and drink are for between fights (Kyle, 31 Dec 2026: "remove food from combat")."""
+        from entities.consumable import NOT_IN_A_FIGHT
+        if getattr(consumable, "consumable_type", None) not in NOT_IN_A_FIGHT:
+            return False
+        self.message_log.append("You can't eat or drink in a fight.")
+        return True
 
     def _use_extra_slot(self, extra_slot):
         """Attempt to use a click-only extra slot. Mirrors _use_hotbar_slot
@@ -1375,15 +1395,19 @@ class CombatScreen(BaseScreen):
 
         from entities.consumable import Consumable
         if isinstance(slot_content, Consumable) and getattr(self.combat_engine, "_coop_mirror", False):
-            if not slot_content.can_use(actor):
+            if self._no_time_for(slot_content):
+                return
+            if slot_content.consumable_type != "bandage" and not slot_content.can_use(actor):
                 self.message_log.append("Can't use that consumable now!")
                 return
             self._coop_mirror_item("extra", extra_slot)
             return
         if isinstance(slot_content, Consumable):
             consumable = slot_content
-            if not consumable.can_use(actor):
-                self.message_log.append("Can't use that consumable now!")
+            if self._no_time_for(consumable):
+                return
+            if not consumable.can_use(actor, self._bandage_party(consumable)):
+                self.message_log.append("Nobody needs a bandage right now, or they've had one already." if consumable.consumable_type == "bandage" else "Can't use that consumable now!")
                 return
             success = self._use_consumable(actor, consumable)
             if success:
@@ -3068,8 +3092,11 @@ class CombatScreen(BaseScreen):
         
         # Hotbar buttons
         from entities.consumable import Consumable
+        from entities.consumable import NOT_IN_A_FIGHT
         for i, rect in enumerate(self.hotbar_positions):
             hotbar_content = player.hotbar[i] if i < len(player.hotbar) else None
+            if getattr(hotbar_content, "consumable_type", None) in NOT_IN_A_FIGHT:
+                hotbar_content = None                       # still on the bar outside a fight
             
             if hotbar_content:
                 # Check if it's a Consumable or ability
@@ -3162,6 +3189,8 @@ class CombatScreen(BaseScreen):
         from entities.consumable import Consumable as _Consumable
         for i, rect in enumerate(self.extra_slot_positions):
             slot_content = player.extra_slots[i] if i < len(player.extra_slots) else None
+            if getattr(slot_content, "consumable_type", None) in NOT_IN_A_FIGHT:
+                slot_content = None
 
             if slot_content:
                 if isinstance(slot_content, _Consumable):

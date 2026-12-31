@@ -40,7 +40,7 @@ def findings():
     for cid in ("meal_seafarers_feast", "drink_bluff_plains_mead"):
         p = party()
         p[2].current_health = 0
-        cm.get_consumable(cid).use(p[0], [], party=p)
+        cm.get_consumable(cid).use(p[0], party=p)
         if [fed(m) for m in p] != [True, True, False]:
             bad.append(f"{cid}: fed {[fed(m) for m in p]}, wanted the two living members")
     p = party()

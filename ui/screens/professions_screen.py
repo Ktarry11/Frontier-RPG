@@ -797,9 +797,9 @@ class ProfessionsScreen(BaseScreen):
                     text = ("Well fed: " if cons.consumable_type == "meal" else "") + bonus_text(cons.stat_bonuses)
                 elif cons.effect_value:
                     text = {"health_potion": f"Restores {cons.restore_amount()} health",
-                            "mana_potion": f"Restores {cons.restore_amount()} mana", "bandage": f"Heals {int(cons.effect_value)} over 3 turns"}.get(cons.consumable_type, "")
+                            "mana_potion": f"Restores {cons.restore_amount()} mana", "bandage": f"Heals {'everybody for ' if 'whole party' in cons.description else ''}{int(cons.effect_value)} over 3 turns"}.get(cons.consumable_type, "")
                 if cons.consumable_type == "bandage":
-                    text += "".join(f" and {does}" for word, does in (("bleeding", "stops bleeding"), ("poison", "clears poison")) if word in (cons.description or "")).replace(" and stops bleeding and clears", ", stops bleeding and clears")
+                    text += "".join(f" and {does}" for word, does in (("bleeding", "stops bleeding"), ("poison", "clears poison"), ("burning", "stops burning"), ("disease", "clears disease")) if word in (cons.description or "")).replace(" and stops bleeding and clears", ", stops bleeding and clears")
                 text = text or self._in_short(cons)
             stem = icon_for(consumable_id)
             path = f"assets/icons/consumables/{stem}.png" if stem else None

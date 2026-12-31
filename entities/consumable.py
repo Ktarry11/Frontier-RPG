@@ -72,6 +72,19 @@ def well_fed_seconds(consumable_id):
 
 #: the mark that says you've been bandaged lately
 BANDAGED = "first_aid_bandaged"
+#: what nobody has time for in a fight (Kyle, 31 Dec 2026: "remove food from combat")
+NOT_IN_A_FIGHT = ("meal", "drink", "food", "recruit_feast", "recruit_letters", "recruit_story")
+
+
+def _clears(effect, schools):
+    """Whether a dressing that clears these ends this effect: by its kind (poison, disease), or as a wound that bleeds or burns."""
+    if not schools:
+        return False
+    from combat.status_effects import EffectType
+    hurts = getattr(effect, "effect_type", None) == EffectType.DOT
+    school = str(getattr(effect, "damage_school", None) or "physical")
+    return getattr(effect, "dispel_type", None) in schools or (hurts and ("bleed" in schools and school == "physical" or "burn" in schools and school == "fire"))
+
 
 
 class Consumable:
@@ -137,8 +150,26 @@ class Consumable:
 
         self.quantity = 1  # number in this stack
     
-    def can_use(self, character):
-        """Check if character can use this consumable."""
+    def _data(self):
+        from entities.consumable_manager import get_consumable_manager
+        return get_consumable_manager().consumables_db.get(self.consumable_id) or {}
+
+    def bandages(self, character, party=None):
+        """Who this bandage would go on right now. A field kit goes on everybody who can have one. Any other goes on the
+        one person who needs it most: somebody with what it clears first, then whoever's hurt worst. No party given (the
+        bag, outside a fight): it goes on the person you clicked."""
+        def free(m):
+            return getattr(m, "current_health", 0) > 0 and not any(getattr(e, "effect_id", None) == BANDAGED for e in (getattr(m, "active_effects", None) or []))
+        data = self._data()
+        those = [m for m in (party or [character]) if free(m)]
+        if data.get("whole_party") or party is None:
+            return those
+        schools = set(data.get("cleanse") or [])
+        needs = [m for m in those if m.current_health < m.health or any(_clears(e, schools) for e in m.active_effects)]
+        return [min(needs, key=lambda m: (not any(_clears(e, schools) for e in m.active_effects), m.current_health / max(1, m.health)))] if needs else []
+
+    def can_use(self, character, party=None):
+        """Check if character can use this consumable. party: who's in the fight with them, for a bandage."""
         if character.level < self.required_level:
             return False
         from world.challenges import no_potion
@@ -154,7 +185,7 @@ class Consumable:
         # the twenty seconds of standing still, not a cooldown.
         # A BANDAGE has a wait of its own (First Aid, 30 Dec 2026), so it goes with a potion and not in place of one
         if self.consumable_type == "bandage":
-            return not any(getattr(e, "effect_id", None) == BANDAGED for e in (getattr(character, "active_effects", None) or []))
+            return bool(self.bandages(character, party))
         if character.consumable_cooldown > 0 and self.consumable_type not in ("meal", "drink"):
             return False
         # A FLASK fills both elixir slots (Kyle, 14 Dec 2026: "proper raid flasks (battle + guardian)"), so it needs
@@ -206,7 +237,9 @@ class Consumable:
         Apply consumable effect to character. Returns True if successful.
         This is called from combat engine or inventory screen.
         """
-        if not self.can_use(character):
+        if combat_log is not None and self.consumable_type in NOT_IN_A_FIGHT:
+            return False
+        if not self.can_use(character, party):
             return False
         
         # Apply effect based on type
@@ -403,19 +436,21 @@ class Consumable:
         elif self.consumable_type == "bandage":
             # First Aid (tools/build_first_aid.py): a third of it a turn for three turns, or the whole of it at once when there's no fight on
             from combat.status_effects import EffectType, StatusEffect
-            from entities.consumable_manager import get_consumable_manager
-            schools = set((get_consumable_manager().consumables_db.get(self.consumable_id) or {}).get("cleanse") or [])
-            for e in list(getattr(character, "active_effects", None) or []):
-                bleeds = getattr(e, "effect_type", None) == EffectType.DOT and str(getattr(e, "damage_school", None) or "physical") == "physical"
-                if (getattr(e, "dispel_type", None) in schools) or ("bleed" in schools and bleeds):
-                    character._discard_effect(e) if hasattr(character, "_discard_effect") else character.active_effects.remove(e)
-            if combat_log is None:
-                healed = character.heal(int(self.effect_value))
-                log_msg = f"Used {self.name}: +{int(healed or 0)} HP"
-            else:
-                character.apply_status_effect(StatusEffect("first_aid_bandage", self.name, EffectType.HOT, 3, potency=int(self.effect_value) // 3, source_name=self.name, real_time_seconds=None))
-                character.apply_status_effect(StatusEffect(BANDAGED, "Bandaged", EffectType.DEBUFF, 6, source_name=self.name, real_time_seconds=None))
-                log_msg = f"{character.name} puts on a {self.name}: {int(self.effect_value)} health over 3 turns"
+            data, amount = self._data(), int(self.effect_value)
+            kit, schools = bool(data.get("whole_party")), set(data.get("cleanse") or [])
+            on = self.bandages(character, party if kit or combat_log is not None else None)
+            for m in on:
+                for e in [e for e in (getattr(m, "active_effects", None) or []) if _clears(e, schools)]:
+                    m._discard_effect(e) if hasattr(m, "_discard_effect") else m.active_effects.remove(e)
+                if combat_log is None:
+                    healed = m.heal(amount)
+                    log_msg = f"Used {self.name}: +{int(healed or 0)} HP"
+                else:
+                    m.apply_status_effect(StatusEffect("first_aid_bandage", self.name, EffectType.HOT, 3, potency=amount // 3, source_name=self.name, real_time_seconds=None))
+                    m.apply_status_effect(StatusEffect(BANDAGED, "Bandaged", EffectType.DEBUFF, 6, source_name=self.name, real_time_seconds=None))
+                    log_msg = (f"{character.name} opens a {self.name}: {amount} health each over 3 turns for {', '.join(x.name for x in on)}" if kit
+                               else f"{character.name} puts on a {self.name}: {amount} health over 3 turns" if m is character
+                               else f"{character.name} bandages {m.name} with a {self.name}: {amount} health over 3 turns")
 
         elif self.consumable_type == "status_potion":
             # A potion that puts a status effect on the drinker for a few turns: Free Action (can't be

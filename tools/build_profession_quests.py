@@ -75,9 +75,10 @@ def main():
     R = _load_all_recipes()
     ex = exclusive_ids()
     npcs = {r["npc_id"]: r for r in json.loads((ROOT / "data/npcs/ambient_npcs.json").read_text(encoding="utf-8"))["npcs"]}
+    teaches = json.loads((ROOT / "data/training/trainers.json").read_text(encoding="utf-8"))["profession_trainers"]     # what the game goes by
     other = given_elsewhere()
     taken = {q.get("reward_recipe") for q in other.values() if q.get("reward_recipe")}
-    already = collections.Counter(q.get("giver_npc_id") for q in other.values())
+    already = collections.Counter(q.get("giver_npc_id") for k, q in other.items() if not q.get("prestige"))
     # a pattern a hidden seller stocks stays theirs (Kyle's secrets stay secret, and so does what they sell)
     from world.secrets import get_secrets
     sec = get_secrets()
@@ -88,6 +89,9 @@ def main():
     # and a faction's reward patterns stay the faction's (bought with standing, data/factions/factions.json)
     from world.faction_manager import reward_stock
     hidden_stock |= set(reward_stock())
+    # a quest that's already in the game keeps the pattern and the pay it's got, whatever's come along since
+    was = {q["quest_id"]: q for q in json.loads(OUT.read_text(encoding="utf-8"))["quests"]} if OUT.is_file() else {}
+    taken |= {q["reward_recipe"] for q in was.values()}
     bad, qs = [], []
     # a job with an errand: a component off the creatures of a nearby zone first (tools/profession_quests.ERRANDS)
     errand_of = {}
@@ -111,7 +115,7 @@ def main():
             rows.append((c, iid, iname, idesc, B.RATE))
     for qid, giver, trade, level, (rid, n, label), title, desc, accept, done in jobs:
         g = npcs.get(giver)
-        if g is None or trade not in (g.get("trains_profession") or []):
+        if g is None or trade not in teaches.get(giver, g.get("trains_profession") or []):
             bad.append(f"{qid}: {giver} doesn't train {trade}")
             continue
         prof, r = R.get(rid, (None, None))
@@ -122,7 +126,9 @@ def main():
         best = None
         # a world drop first, then an ordinary seller's pattern; a trade whose first ones start late reaches further
         # (and when a trade's world patterns above the test are all spoken for, one a little below it)
-        for sources, below, reach in (({"drop"}, -5, 45), ({"drop", "vendor"}, -5, 45), ({"drop", "vendor"}, -5, 90),
+        if qid in was and was[qid]["reward_recipe"] in R:
+            best = (0, 0, was[qid]["reward_recipe"])
+        for sources, below, reach in () if best else (({"drop"}, -5, 45), ({"drop", "vendor"}, -5, 45), ({"drop", "vendor"}, -5, 90),
                                       ({"drop", "vendor"}, 40, 90)):
             for wid, (p, w) in R.items():
                 sk = w.get("skill_required", 0)
@@ -139,7 +145,7 @@ def main():
             bad.append(f"{qid}: no world pattern of {trade} between {skill + 5} and {skill + 90} is free")
             continue
         taken.add(best[2])
-        xp, cu = PAY[level]
+        xp, cu = (was[qid]["reward_exp"], was[qid]["reward_gold"]) if qid in was else PAY[level]
         if qid in PQ.CODA:
             desc = desc + " " + PQ.CODA[qid]
         qs.append(dict(quest_id=qid, title=title, giver_npc_id=giver, turn_in_npc_id=giver, zone=zone_key(g["zone"]),

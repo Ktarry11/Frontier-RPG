@@ -271,6 +271,7 @@ class Turn:
             if basic is not None and self.cast(basic, random.choice(self.foes)) and self.done:
                 return
         self.potion()
+        self.bandage()
         for job in (self.tank, self.stop_a_cast, self.brace, self.asked_for, self.heal, self.cleanse, self.raise_up, self.stay_alive, self.fight):
             for _ in range(3):                                      # a free action leaves the turn with them: go round again
                 if self.done:
@@ -308,6 +309,36 @@ class Turn:
             for bar in (a.hotbar, getattr(a, "extra_slots", None) or []):
                 for i, s in enumerate(bar):
                     if s is pot:
+                        bar[i] = None
+        return True
+
+    def bandage(self):
+        """Theirs, or the party's out of the hero's bags (31 Dec 2026). It goes on whoever's hurt worst, and it doesn't take the turn."""
+        if getattr(self.engine, "_unmapped_no_consumables", False):
+            return False
+        a = self.actor
+        party = [m for m in self.engine.living_allies() if m not in self.engine.pets]
+        low = [m for m in party if _frac(m) < 0.6]
+        if not low or min(_frac(m) for m in low) >= 0.5 and len(low) < 3:
+            return False
+        from entities.consumable import Consumable
+        hero = getattr(getattr(self.engine, "party", None), "player", None)
+        shared = [c for c in hero.consumables if c.quantity > LEAVES] if getattr(a, "recruit_id", None) and hero is not None and hero is not a else []
+        bags = [c for c in shared + list(a.consumables) + [s for s in list(a.hotbar) + list(getattr(a, "extra_slots", []) or []) if isinstance(s, Consumable)]
+                if c.consumable_type == "bandage" and c.quantity > 0 and c.can_use(a, party) and any(m in low for m in c.bandages(a, party))]
+        if not bags:
+            return False
+        # a kit when three of them need it, and one good bandage when it's one
+        roll = max(bags, key=lambda c: (c.effect_value or 0) * (sum(m in low for m in c.bandages(a, party))))
+        if not roll.use(a, self.engine.combat_log, party=party):
+            return False
+        if roll.quantity <= 0:
+            for bag in (a.consumables, getattr(hero, "consumables", None) or []):
+                if roll in bag:
+                    bag.remove(roll)
+            for bar in (a.hotbar, getattr(a, "extra_slots", None) or []):
+                for i, s in enumerate(bar):
+                    if s is roll:
                         bar[i] = None
         return True
 

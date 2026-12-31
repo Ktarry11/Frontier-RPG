@@ -745,6 +745,161 @@
       "unique_item_defs": []
     },
     {
+      "quest_id": "pq_first_aid_1",
+      "title": "Bandages for the Night Watch",
+      "giver_npc_id": "pt_taurajo_herbs",
+      "turn_in_npc_id": "pt_taurajo_herbs",
+      "zone": "camp_taurajo",
+      "level_min": 12,
+      "level_max": 12,
+      "description": "Camp Taurajo's night watch walks the thorn fences in the dark, and the quillboar leave broken spines in the grass for them to find. Apothecary Runetotem picked eleven out of one young brave's foot last week. He's got the herbs for it and no clean cloth at all, because the braves have been wrapping everything in old saddle blankets. Four Heavy Linen Bandages would see the watch through to the next caravan. Roll them yourself and bring them to him at the camp.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "fa_heavy_linen_bandage",
+          "count": 4,
+          "label": "Heavy Linen Bandage"
+        }
+      ],
+      "accept_text": "Boil the linen before you cut it. The last batch wasn't boiled, and the braves smelled of kodo for days.",
+      "turn_in_text": "White, and tight at the edges. The watch goes out at dusk, and this time they'll carry something better than a blanket. Take this with you, my mother worked it out and no trainer has it.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "first_aid",
+        "skill": 35,
+        "level": 12,
+        "specialised": "any"
+      },
+      "reward_recipe": "fa_hempen_dressing",
+      "reward_exp": 700,
+      "reward_gold": 1500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_first_aid_2",
+      "title": "The Road Out of the Sepulcher",
+      "giver_npc_id": "pt_sepulcher_herbs",
+      "turn_in_npc_id": "pt_sepulcher_herbs",
+      "zone": "sepulcher",
+      "level_min": 20,
+      "level_max": 20,
+      "description": "The Forsaken don't bleed much, but the people who travel with them do. Apothecary Grimsby has watched three caravans of living merchants leave the Sepulcher without so much as a bandage between them, and the worgen in Silverpine heard every one of them coming. Burying strangers is dull work, he says, and the ground's hard. He wants two Traveler's Field Kits to hang by the gate, where anybody with a pulse can take what they need. Make them up and bring them to him.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "fa_travelers_kit",
+          "count": 2,
+          "label": "Traveler's Field Kit"
+        }
+      ],
+      "accept_text": "Pack for the living. They'll need a great deal more looking after than we do.",
+      "turn_in_text": "Cloth, straps, and everything where a shaking hand can find it. They'll hang by the gate from tonight. Here's something I wrote down when I still had a use for it.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "first_aid",
+        "skill": 85,
+        "level": 20,
+        "specialised": "any"
+      },
+      "reward_recipe": "fa_heavy_wool_bandage",
+      "reward_exp": 1300,
+      "reward_gold": 3500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_first_aid_3",
+      "title": "A Fever in the Undercity",
+      "giver_npc_id": "pt_uc_herbs",
+      "turn_in_npc_id": "pt_uc_herbs",
+      "zone": "undercity",
+      "level_min": 28,
+      "level_max": 28,
+      "description": "A newcomer family has taken a room above the canals in the Undercity, because it was cheap and nobody had told them why. Now the father has a fever, and Apothecary Aldous is the only one down there who's gone to look at him. She hasn't treated a warm patient in years, and her old dressings have turned to dust in their drawer. She needs three Fever Dressings, made fresh by somebody with warm hands. Bring them to her in the Apothecarium.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "fa_fever_dressing",
+          "count": 3,
+          "label": "Fever Dressing"
+        }
+      ],
+      "accept_text": "Fresh liferoot, not dried. I can't smell the difference any more, so I'm trusting you.",
+      "turn_in_text": "He asked me whether my hands were always this cold. They are, and he laughed, so I think he'll live. Take this page, it was no good to me in a drawer.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "first_aid",
+        "skill": 150,
+        "level": 28,
+        "specialised": "any"
+      },
+      "reward_recipe": "fa_heavy_silk_bandage",
+      "reward_exp": 2000,
+      "reward_gold": 6000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_first_aid_4",
+      "title": "What the Ice Does to Hands",
+      "giver_npc_id": "pt_ev_herbs",
+      "turn_in_npc_id": "pt_ev_herbs",
+      "zone": "everlook",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "Everlook's haulers pull sleds over the ice all day, and the ropes take the skin off their palms by noon. Herbalist Fennra Mossgrip sells them a salve, but the salve freezes before it dries, and then the bandage freezes to the salve. She's found that mageweave stays soft however cold it gets, and nobody in town will sell her any at a price she'd call decent. Five Mageweave Bandages would keep a whole sled team pulling. Roll them and bring them to her at Everlook.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "fa_mageweave_bandage",
+          "count": 5,
+          "label": "Mageweave Bandage"
+        }
+      ],
+      "accept_text": "Wrap one round your own hand first and pull on something. If it slips, it's no good to anybody.",
+      "turn_in_text": "Soft as a kitten, and it's been in the snow all morning. The haulers can pay me by the hand, so that's two each. This pattern's yours, and I'm only charging you a favor for it.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "first_aid",
+        "skill": 205,
+        "level": 42,
+        "specialised": "any"
+      },
+      "reward_recipe": "fa_strong_numbing_paste",
+      "reward_exp": 3000,
+      "reward_gold": 11000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_first_aid_5",
+      "title": "Three for the Plaguelands",
+      "giver_npc_id": "pt_au_herbs",
+      "turn_in_npc_id": "pt_au_herbs",
+      "zone": "aurelion",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Three healers from Aurelion are going down to the Plaguelands, and none of them has ever been anywhere that smelled bad. Herbalist Lioren Paske taught all three, and she'd stop them if she could. She can't, so she's packing their bags instead. Every bag needs a Plague Dressing right at the top, for the day when one of them forgets their gloves. Make three and bring them to her in Aurelion before the healers go down.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "fa_plague_dressing",
+          "count": 3,
+          "label": "Plague Dressing"
+        }
+      ],
+      "accept_text": "Put more dreamfoil in than you think is sensible. I've read what that air does to a scratch.",
+      "turn_in_text": "One for each of them, and each of them will say they don't need it. I said the same to my own teacher once. This was hers, and I'd like somebody to go on using it.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "first_aid",
+        "skill": 292,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "fa_wake_the_dead",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
+      "unique_item_defs": []
+    },
+    {
       "quest_id": "pq_engineering_1",
       "title": "Grenades for the Harbour",
       "giver_npc_id": "pt_ratchet_essence",

@@ -65694,6 +65694,288 @@
           "source": "drop",
           "needs_zone": "Skarhavn"
         },
+        "fa_cooling_dressing": {
+          "name": "Cooling Dressing",
+          "inputs": {
+            "cloth_wool": 2,
+            "herb_mageroyal": 1
+          },
+          "skill_required": 90,
+          "skill_range": [
+            108,
+            118,
+            128,
+            138
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_cooling_dressing"
+          },
+          "source": "trainer"
+        },
+        "fa_fever_dressing": {
+          "name": "Fever Dressing",
+          "inputs": {
+            "cloth_silk": 2,
+            "herb_liferoot": 1
+          },
+          "skill_required": 150,
+          "skill_range": [
+            168,
+            178,
+            188,
+            198
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_fever_dressing"
+          },
+          "source": "trainer"
+        },
+        "fa_kelp_dressing": {
+          "name": "Kelp Dressing",
+          "inputs": {
+            "cloth_silk": 2,
+            "herb_stranglekelp": 1
+          },
+          "skill_required": 185,
+          "skill_range": [
+            203,
+            213,
+            223,
+            233
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_kelp_dressing"
+          },
+          "source": "trainer"
+        },
+        "fa_icecap_dressing": {
+          "name": "Icecap Dressing",
+          "inputs": {
+            "cloth_runecloth": 2,
+            "herb_icecap": 1
+          },
+          "skill_required": 270,
+          "skill_range": [
+            288,
+            298,
+            308,
+            318
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_icecap_dressing"
+          },
+          "source": "drop"
+        },
+        "fa_plague_dressing": {
+          "name": "Plague Dressing",
+          "inputs": {
+            "cloth_runecloth": 2,
+            "herb_dreamfoil": 1
+          },
+          "skill_required": 292,
+          "skill_range": [
+            310,
+            320,
+            330,
+            340
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_plague_dressing"
+          },
+          "source": "trainer"
+        },
+        "fa_travelers_kit": {
+          "name": "Traveler's Field Kit",
+          "inputs": {
+            "cloth_wool": 3,
+            "leather_light": 1
+          },
+          "skill_required": 85,
+          "skill_range": [
+            103,
+            113,
+            123,
+            133
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_travelers_kit"
+          },
+          "source": "trainer"
+        },
+        "fa_soldiers_kit": {
+          "name": "Soldier's Field Kit",
+          "inputs": {
+            "cloth_silk": 3,
+            "leather_heavy": 1
+          },
+          "skill_required": 160,
+          "skill_range": [
+            178,
+            188,
+            198,
+            208
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_soldiers_kit"
+          },
+          "source": "drop"
+        },
+        "fa_surgeons_kit": {
+          "name": "Surgeon's Field Kit",
+          "inputs": {
+            "cloth_mageweave": 3,
+            "leather_thick": 1
+          },
+          "skill_required": 235,
+          "skill_range": [
+            253,
+            263,
+            273,
+            283
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_surgeons_kit"
+          },
+          "source": "trainer"
+        },
+        "fa_runecloth_kit": {
+          "name": "Runecloth Field Kit",
+          "inputs": {
+            "cloth_runecloth": 4,
+            "leather_rugged": 1
+          },
+          "skill_required": 296,
+          "skill_range": [
+            314,
+            324,
+            334,
+            344
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_runecloth_kit"
+          },
+          "source": "drop"
+        },
+        "fa_stormweave_kit": {
+          "name": "Stormweave Field Kit",
+          "inputs": {
+            "cloth_stormweave": 4,
+            "leather_rugged": 1
+          },
+          "skill_required": 336,
+          "skill_range": [
+            341,
+            346,
+            351,
+            356
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_stormweave_kit"
+          },
+          "source": "drop",
+          "needs_zone": "Skarhavn"
+        },
+        "fa_numbing_paste": {
+          "name": "Numbing Paste",
+          "inputs": {
+            "herb_bruiseweed": 2,
+            "vial_empty": 1
+          },
+          "skill_required": 115,
+          "skill_range": [
+            133,
+            143,
+            153,
+            163
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_numbing_paste"
+          },
+          "source": "trainer"
+        },
+        "fa_strong_numbing_paste": {
+          "name": "Strong Numbing Paste",
+          "inputs": {
+            "herb_blindweed": 2,
+            "vial_leaded": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            243,
+            253,
+            263,
+            273
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_strong_numbing_paste"
+          },
+          "source": "drop"
+        },
+        "fa_giants_numbing_paste": {
+          "name": "Giant's Numbing Paste",
+          "inputs": {
+            "herb_frostveil_bloom": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 342,
+          "skill_range": [
+            347,
+            352,
+            357,
+            362
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_giants_numbing_paste"
+          },
+          "source": "drop",
+          "needs_zone": "Skarhavn"
+        },
+        "fa_oakheart_splint": {
+          "name": "Oakheart Splint",
+          "inputs": {
+            "plank_oakheart": 1,
+            "cloth_wool": 1
+          },
+          "skill_required": 130,
+          "skill_range": [
+            148,
+            158,
+            168,
+            178
+          ],
+          "count": 1,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "fa_oakheart_splint"
+          },
+          "source": "drop"
+        },
         "fa_rough_splint": {
           "name": "Rough Splint",
           "inputs": {

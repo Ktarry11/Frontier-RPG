@@ -33,6 +33,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIR = ROOT / ".cache" / "maps"
 INDEX = DIR / "index.json"
+#: the maps that come with the game, already built (tools/ship_maps.py writes them; tools/qa_ship_maps.py checks them).
+#: Kyle, 31 Dec 2026: "We download the zip each time", and a new folder has nothing saved, so every zip built all 889
+#: maps on its first launch. They're checked by what's in the files, never by when a file was written.
+SHIPPED = ROOT / "assets" / "world_maps"
 VERSION = 3
 #: files that change with nearly every update and that no builder reads. A module that's only imported can mention one of
 #: these without it counting; one that ran can't.
@@ -236,12 +240,35 @@ class _Watch:
 
 
 # ------------------------------------------------------------------------------------------------ the maps
+def _size(rel):
+    try:
+        return os.path.getsize(ROOT / rel)
+    except OSError:
+        return -1
+
+
+def shipped_index():
+    """The name of every map that comes with the game and is still what its builder would make. The pictures go by their
+    size, because there are 2 GB of them to read; the code and the data go by what's in them."""
+    if os.environ.get("FRONTIER_NO_MAP_CACHE"):
+        return set()
+    try:
+        got = json.loads(zlib.decompress((SHIPPED / "index.z").read_bytes()))
+    except (OSError, ValueError, zlib.error):
+        return set()
+    if got.get("version") != VERSION or any(_size(p) != z for p, z in got["pictures"]):
+        return set()
+    same = [(_size(f) if isinstance(h, int) else sha(f)) == h for f, h in got["files"]]
+    return {name for name, needs in got["maps"].items() if all(same[i] for i in needs)}
+
+
 class MapCache:
     """`cache(name, build)` -> the saved map when what it's made from hasn't changed, else build() and save it."""
 
     def __init__(self):
         self.on, self.kept, self.built = usable(), 0, []
         self.index = {"version": VERSION, "maps": {}, "pictures": {}}
+        self.shipped = shipped_index()
         if not self.on:
             return
         try:
@@ -257,9 +284,20 @@ class MapCache:
     def _path(name):
         return DIR / (re.sub(r"[^A-Za-z0-9]+", "_", name) + "_" + hashlib.sha1(name.encode()).hexdigest()[:6] + ".pkl.z")
 
+    def _ready_made(self, name):
+        if name in self.shipped:
+            try:
+                zone = pickle.loads(zlib.decompress((SHIPPED / self._path(name).name).read_bytes()))
+                self.kept += 1
+                return zone
+            except Exception:                                       # noqa: BLE001 - a bad download: build it
+                pass
+        return None
+
     def __call__(self, name, build):
         if not self.on:
-            return build()
+            zone = self._ready_made(name)
+            return build() if zone is None else zone
         was = self.index["maps"].get(name)
         if was and all(sha(f) == h for f, h in was.items()):
             try:
@@ -268,6 +306,9 @@ class MapCache:
                 return zone
             except Exception:                                       # noqa: BLE001 - half-written: build it
                 pass
+        zone = self._ready_made(name)
+        if zone is not None:
+            return zone
         with _Watch() as seen:
             zone = build()
         files, pics = seen.made_from()

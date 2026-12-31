@@ -62,9 +62,9 @@ def findings():
     bad = []
     from tools import handbuilt_first_caves as first
     from tools import handbuilt_brill as brill
-    real_dir, real_index = M.DIR, M.INDEX
+    real_dir, real_index, real_shipped = M.DIR, M.INDEX, M.SHIPPED
     with tempfile.TemporaryDirectory() as t:
-        M.DIR, M.INDEX = Path(t), Path(t) / "index.json"
+        M.DIR, M.INDEX, M.SHIPPED = Path(t), Path(t) / "index.json", Path(t) / "none"        # not the ones that ship ready-made
         try:
             one = M.MapCache()
             made = {"Skull Rock": one("Skull Rock", lambda: first.generate("Skull Rock")), "Brill": one("Brill", brill.generate_brill)}
@@ -93,7 +93,7 @@ def findings():
             if ran != ["Brill"]:
                 bad.append(f"after a change to Brill's builder, these were built: {ran}")
         finally:
-            M.DIR, M.INDEX = real_dir, real_index
+            M.DIR, M.INDEX, M.SHIPPED = real_dir, real_index, real_shipped
             M._sha.pop("tools/handbuilt_brill.py", None)
     return bad
 

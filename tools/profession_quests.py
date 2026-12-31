@@ -249,6 +249,55 @@ QUESTS = [
      "Low heat and patience. An egg this big cooks from the outside in, and it won't be hurried.",
      "Golden all the way through. The climbers can keep bringing eggs, and I'll keep pretending I made these. "
      "Here's a recipe for your trouble."),
+    # ================================================================================================ FIRST AID
+    ("pq_first_aid_1", "pt_taurajo_herbs", "first_aid", 12, ("fa_heavy_linen_bandage", 4, "Heavy Linen Bandage"),
+     "Bandages for the Night Watch",
+     "Camp Taurajo's night watch walks the thorn fences in the dark, and the quillboar leave broken spines in the grass "
+     "for them to find. Apothecary Runetotem picked eleven out of one young brave's foot last week. He's got the herbs "
+     "for it and no clean cloth at all, because the braves have been wrapping everything in old saddle blankets. Four "
+     "Heavy Linen Bandages would see the watch through to the next caravan. Roll them yourself and bring them to him "
+     "at the camp.",
+     "Boil the linen before you cut it. The last batch wasn't boiled, and the braves smelled of kodo for days.",
+     "White, and tight at the edges. The watch goes out at dusk, and this time they'll carry something better than a "
+     "blanket. Take this with you, my mother worked it out and no trainer has it."),
+    ("pq_first_aid_2", "pt_sepulcher_herbs", "first_aid", 20, ("fa_travelers_kit", 2, "Traveler's Field Kit"),
+     "The Road Out of the Sepulcher",
+     "The Forsaken don't bleed much, but the people who travel with them do. Apothecary Grimsby has watched three "
+     "caravans of living merchants leave the Sepulcher without so much as a bandage between them, and the worgen in "
+     "Silverpine heard every one of them coming. Burying strangers is dull work, he says, and the ground's hard. He "
+     "wants two Traveler's Field Kits to hang by the gate, where anybody with a pulse can take what they need. Make "
+     "them up and bring them to him.",
+     "Pack for the living. They'll need a great deal more looking after than we do.",
+     "Cloth, straps, and everything where a shaking hand can find it. They'll hang by the gate from tonight. Here's "
+     "something I wrote down when I still had a use for it."),
+    ("pq_first_aid_3", "pt_uc_herbs", "first_aid", 28, ("fa_fever_dressing", 3, "Fever Dressing"),
+     "A Fever in the Undercity",
+     "A newcomer family has taken a room above the canals in the Undercity, because it was cheap and nobody had told "
+     "them why. Now the father has a fever, and Apothecary Aldous is the only one down there who's gone to look at "
+     "him. She hasn't treated a warm patient in years, and her old dressings have turned to dust in their drawer. She "
+     "needs three Fever Dressings, made fresh by somebody with warm hands. Bring them to her in the Apothecarium.",
+     "Fresh liferoot, not dried. I can't smell the difference any more, so I'm trusting you.",
+     "He asked me whether my hands were always this cold. They are, and he laughed, so I think he'll live. Take this "
+     "page, it was no good to me in a drawer."),
+    ("pq_first_aid_4", "pt_ev_herbs", "first_aid", 42, ("fa_mageweave_bandage", 5, "Mageweave Bandage"),
+     "What the Ice Does to Hands",
+     "Everlook's haulers pull sleds over the ice all day, and the ropes take the skin off their palms by noon. "
+     "Herbalist Fennra Mossgrip sells them a salve, but the salve freezes before it dries, and then the bandage "
+     "freezes to the salve. She's found that mageweave stays soft however cold it gets, and nobody in town will sell "
+     "her any at a price she'd call decent. Five Mageweave Bandages would keep a whole sled team pulling. Roll them "
+     "and bring them to her at Everlook.",
+     "Wrap one round your own hand first and pull on something. If it slips, it's no good to anybody.",
+     "Soft as a kitten, and it's been in the snow all morning. The haulers can pay me by the hand, so that's two each. "
+     "This pattern's yours, and I'm only charging you a favor for it."),
+    ("pq_first_aid_5", "pt_au_herbs", "first_aid", 58, ("fa_plague_dressing", 3, "Plague Dressing"),
+     "Three for the Plaguelands",
+     "Three healers from Aurelion are going down to the Plaguelands, and none of them has ever been anywhere that "
+     "smelled bad. Herbalist Lioren Paske taught all three, and she'd stop them if she could. She can't, so she's "
+     "packing their bags instead. Every bag needs a Plague Dressing right at the top, for the day when one of them "
+     "forgets their gloves. Make three and bring them to her in Aurelion before the healers go down.",
+     "Put more dreamfoil in than you think is sensible. I've read what that air does to a scratch.",
+     "One for each of them, and each of them will say they don't need it. I said the same to my own teacher once. This "
+     "was hers, and I'd like somebody to go on using it."),
     # =============================================================================================== ENGINEERING
     ("pq_engineering_1", "pt_ratchet_essence", "engineering", 12, ("eng_bomb_iron", 3, "Iron Grenade"),
      "Grenades for the Harbour",

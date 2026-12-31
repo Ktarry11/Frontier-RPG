@@ -57,6 +57,50 @@ def main():
         for _ in range(4):
             c.tick_status_effects()
         check(cons.get_consumable(cid).can_use(c), f"{r['name']} never comes off its wait")
+    # in a fight it goes on whoever needs it most, a kit goes round, and food stays in the bag (31 Dec 2026)
+    def hero(name, frac):
+        with contextlib.redirect_stdout(io.StringIO()):
+            h = Character(name, "Warrior", 60)
+        h._recalculate_derived_stats()
+        h.current_health = max(1, int(h.health * frac))
+        return h
+
+    def on(h, what):
+        return any(e.effect_id == what for e in h.active_effects)
+    a, b, c = hero("Ana", 1.0), hero("Bo", .3), hero("Cy", .6)
+    log = []
+    check(cons.get_consumable("fa_runecloth_bandage").use(a, log, party=[a, b, c]) and on(b, BANDAGED) and not on(a, BANDAGED), f"a bandage didn't go on whoever's hurt worst: {log}")
+    check(cons.get_consumable("fa_runecloth_bandage").use(a, log, party=[a, b, c]) and on(c, BANDAGED), "the second one didn't go on the next")
+    check(not cons.get_consumable("fa_runecloth_bandage").use(a, log, party=[a, b, c]), "somebody who's fine got a bandage")
+    for cid, dot in (("fa_icecap_dressing", dict(damage_school="fire")), ("fa_plague_dressing", dict(damage_school="nature", dispel_type="disease")), ("fa_goldthorn_dressing", dict(damage_school="nature", dispel_type="poison"))):
+        a, b = hero("Ana", .9), hero("Bo", .3)
+        a.apply_status_effect(StatusEffect("ill", "Ill", EffectType.DOT, 9, potency=1, real_time_seconds=None, **dot))
+        check(cons.get_consumable(cid).use(b, log, party=[a, b]) and on(a, BANDAGED) and not on(a, "ill"), f"{cid} didn't go to whoever had what it clears")
+    a, b, c = hero("Ana", 1.0), hero("Bo", .3), hero("Cy", 0)
+    c.current_health = 0
+    kit = cons.get_consumable("fa_surgeons_kit")
+    check(kit.use(a, log, party=[a, b, c]) and on(a, BANDAGED) and on(b, BANDAGED) and not on(c, BANDAGED) and kit.quantity == 0, "a field kit doesn't go round the party")
+    a, b = hero("Ana", .3), hero("Bo", .3)
+    was = a.current_health, b.current_health
+    check(cons.get_consumable("fa_surgeons_kit").use(a, party=[a, b]) and a.current_health > was[0] and b.current_health > was[1], "a field kit outside a fight doesn't heal everybody")
+    for row in cons.consumables_db.values():
+        if row["consumable_type"] in ("meal", "drink", "food"):
+            h = hero("Ana", .5)
+            h.level = 60
+            food = cons.get_consumable(row["consumable_id"])
+            check(not food.use(h, []) and food.quantity == 1, f"{row['name']} can be eaten in a fight")
+    import world.challenges as CH
+    was_on, CH.on = CH.on, lambda what, *a, **k: what == "dry"
+    check(not cons.get_consumable("fa_runecloth_bandage").can_use(hero("Ana", .5)), "Dry Throat lets bandages through")
+    CH.on = was_on
+    # and a recruit reaches for one by themselves
+    from types import SimpleNamespace as NS
+    from combat.autoplay import Turn
+    a, b = hero("Ana", 1.0), hero("Bo", .3)
+    a.consumables = [cons.get_consumable("fa_runecloth_bandage")]
+    turn = Turn.__new__(Turn)
+    turn.actor, turn.engine = a, NS(living_allies=lambda: [a, b], pets=[], party=None, combat_log=[])
+    check(turn.bandage() and on(b, BANDAGED) and not a.consumables, "a recruit with a bandage lets their friend bleed")
     taught = sum(r["source"] == "trainer" for r in recipes.values())
     check(.35 <= taught / len(recipes) <= .6, f"{taught} of {len(recipes)} are taught")
     for b in bad:
