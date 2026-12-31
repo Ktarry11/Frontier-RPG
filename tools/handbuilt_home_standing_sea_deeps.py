@@ -2,7 +2,7 @@
 Hand-built: the Standing Sea's dungeon and its two caves (docs/standing_sea_brief.md, 25 Dec 2026).
 
 THE BIG ONE (180x192), level 37-39. It's inside the wave, and it's an ear. It's the whole of the secret, if anybody ever looks at the map.
-    The Lobe (the way in)     The Bowl  1 The Shark at the Very Front     The Little Flap     Round the Rim  2 Captain Tull, One Arm Up  /  3 The Undertow     The Inner Fold     The Way In to It  4 The Big One
+    The Lobe (the way in)     The Bowl  1 The Shark at the Very Front     The Little Flap     Round the Rim  2 Captain Tull  /  3 The Undertow     The Inner Fold     The Way In to It  4 The Big One
     The One Behind It (heroic only)  The Seventh Wave
 THE BIG DRUM (120x116), level 34-36 ..... a drum from above, with two sticks lying across it
 THE SQUEEZEBOX (156x92), level 36-38 .... an accordion, pulled right out
@@ -42,7 +42,7 @@ PLANS[BIG] = dict(
     },
     links=[([(74, 172), (74, 186)], 13, "pale"), ([(76, 166), (92, 148), (110, 134)], 13, "blue"), ([(64, 166), (44, 146), (34, 134)], 11, "blue"), ([(150, 110), (150, 94), (142, 80)], 13, "blue"), ([(34, 66), (44, 82), (64, 88)], 11, "blue"), ([(134, 58), (150, 48), (162, 42)], 9, "deep")],
     pools=[], floors={"pale": ("cold_lands/ground/cl_river_ice", .74), "blue": (WT + "wt_sea", .8), "deep": (FE + "fe_sea_deep", .95), "deck": ("worldtree/ground/wt_heartwood_floor", .62)}, walls={"wall": (FE + "fe_sea_deep", .34)}, glows=[("deep", (150, 220, 255), 3.0, .16), ("pale", (170, 255, 250), 3.0, .08)],
-    bosses=[(86, 154, "The Shark at the Very Front"), (138, 118, "Captain Tull, One Arm Up"), (62, 46, "The Undertow"), (82, 88, "The Big One, Listening"), (165, 38, "The Seventh Wave")], final="The Big One, Listening",
+    bosses=[(86, 154, "The Shark at the Very Front"), (138, 118, "Captain Tull"), (62, 46, "The Undertow"), (82, 88, "The Big One"), (165, 38, "The Seventh Wave")], final="The Big One",
     dressing=[*each(5, ("stv_boat_wreck", 120, 58), ("stv_boat_wreck", 110, 126)), *each(4, ("stv_ships_bell", 150, 112), ("stv_anchor", 36, 54), ("stv_rowboat", 62, 176), ("dh_rowboat", 26, 118)), *each(3, ("stv_buoy", 86, 180), ("sn_rope_coil", 124, 136))], bits=[], chests=[(24, 132), (96, 94), (158, 116)],
 )
 PLANS[DRUM] = dict(
@@ -50,17 +50,17 @@ PLANS[DRUM] = dict(
     rooms={"The Way In": room(lobes((60, 98, 12, 9)), "sand", edge=[("sn_driftwood_salt", 3)]), "The Skin": room(lobes((58, 50, 36, 26), (84, 38, 16, 13)), "shelf", edge=[("cv_tide_rocks", 4), ("cv_driftwood", 3)]), "_wet": room(lobes((58, 48, 22, 15)), "wet", **_bare), "The Blowhole": room(lobes((22, 18, 12, 9)), "sand", edge=[("cv_tide_rocks", 4)])},
     links=[([(60, 98), (60, 110)], 13, "sand"), ([(60, 94), (59, 74)], 13, "sand"), ([(38, 34), (28, 24)], 9, "shelf")], pools=[(34, 58, 8, 5, 0), (84, 58, 8, 5, 0), (90, 34, 6, 4, 0)], water=(FE + "fe_sea_shallow", .95, FE + "fe_sea_mid", .95), solid_pools=0.8,
     floors={"sand": (FE + "fe_beach_sand", .8), "shelf": ("caverns/ground/cv_g1_19", .9), "wet": ("caverns/ground/cv_g1_15", .85)}, walls={"wall": (FE + "fe_sea_cliff", .45)}, glows=[("wet", (170, 230, 255), 4.0, .18)],
-    bosses=[(60, 42, "Old Thump, Who Keeps Time")], final="Old Thump, Who Keeps Time", fixed_spawns=False, dressing=[*each(11, ("cv_splash", 58, 32)), *each(5, ("stv_boat_wreck", 30, 44))], bits=[], chests=[(18, 18), (92, 46)],
+    bosses=[(60, 42, "Old Thump")], final="Old Thump", fixed_spawns=False, dressing=[*each(11, ("cv_splash", 58, 32)), *each(5, ("stv_boat_wreck", 30, 44))], bits=[], chests=[(18, 18), (92, 46)],
 )
 PLANS[BOX] = dict(
     seed=3703,
     rooms={"The Way In": room(lobes((78, 74, 12, 8)), "sand", edge=[("fe_clam_basin", 3)]), "The Folds": room(poly((44, 22), (70, 12), (104, 16), (118, 32), (108, 52), (76, 56), (48, 48)), "shelf", edge=[("fe_clam_basin", 3), ("cv_tide_rocks", 4)]), "The Low Note": room(lobes((22, 38, 16, 17)), "deep", edge=[("sea_tube_sponges", 5)]), "The High Notes": room(lobes((138, 24, 12, 13)), "sand", edge=[("sea_tube_sponges", 5)])},
     links=[([(78, 74), (78, 86)], 13, "sand"), ([(78, 68), (78, 48)], 13, "sand"), ([(50, 36), (30, 38)], 13, "shelf"), ([(112, 32), (130, 26)], 9, "shelf")], pools=[(98, 34, 7, 5, 0)], water=(FE + "fe_sea_shallow", .95, FE + "fe_sea_mid", .95), solid_pools=0.8,
     floors={"sand": (FE + "fe_beach_sand", .8), "shelf": ("caverns/ground/cv_g1_19", .95), "deep": (FE + "fe_sea_deep", .95)}, walls={"wall": (FE + "fe_sea_deep", .34)}, glows=[("deep", (150, 220, 255), 4.0, .2)],
-    bosses=[(22, 38, "The Eel With a Tune in Him")], final="The Eel With a Tune in Him", fixed_spawns=False, dressing=[*each(8, ("sea_tube_sponges", 20, 26), ("sea_tube_sponges", 78, 18)), *each(6, ("sea_sea_fan", 60, 24), ("sea_sea_fan", 104, 46))], bits=[], chests=[(142, 26), (58, 44)],
+    bosses=[(22, 38, "The Humming Eel")], final="The Humming Eel", fixed_spawns=False, dressing=[*each(8, ("sea_tube_sponges", 20, 26), ("sea_tube_sponges", 78, 18)), *each(6, ("sea_sea_fan", 60, 24), ("sea_sea_fan", 104, 46))], bits=[], chests=[(142, 26), (58, 44)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-BA, LF, CW, SG, SK = "Sailor, Still Bailing", "Lantern-Fish That Got Lost", "Pocket of Cold Water", "Siren Who's Forgotten Hers", "Crab in the Captain's Hat"
+BA, LF, CW, SG, SK = "Bailing Sailor", "Lost Lantern-Fish", "Pocket of Cold Water", "Songless Siren", "Crab in the Captain's Hat"
 TRASH = {BIG: [(72, 174, 37, (CW, CW, LF)), (34, 128, 37, (LF, LF, LF)), (106, 136, 37, (CW, CW, BA)), (118, 128, 38, (BA, BA, CW)), (150, 106, 38, (BA, BA, BA)), (138, 80, 38, (SG, CW, CW)), (108, 50, 38, (LF, SG, LF)), (82, 44, 39, (CW, CW, SG)), (40, 72, 39, (SG, SG, CW))]}
 
 

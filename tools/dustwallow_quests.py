@@ -19,12 +19,12 @@ FETCH_DROPS = {
     "Bluefen Fisher": [("dwmq_fork", "Officer's Fish Fork", "It's silver, it's got an anchor on it, and a murloc's been using it to comb himself.")],
     "Salvage Cutthroat": [("dwmq_doorknob", "Brass Doorknob", "There's a number on the plate. It's off somebody's front door.")],
     "Ashfen Raptor": [("dwmq_feather", "Long Red Feather", "It's got a curl in it, like handwriting.")],
-    "Somebody's Neighbor": [("dwmq_key", "House Key", "It's cold right through, and it doesn't weigh anything until you stop looking at it.")],
+    "Dead Neighbor": [("dwmq_key", "House Key", "It's cold right through, and it doesn't weigh anything until you stop looking at it.")],
 }
 #: what somebody calls them, where that isn't their whole name
-CALLED = {"The Pilot, Bringing Her In": "pilot", "Causeway Crocolisk": "crocolisk", "Lantern Midges": "midges", "Withervine Choker": "Withervine", "Drowned Levy": "drowned", "Pantry Spider": "spiders", "Something in a Jar": "jar", "Gull-Eater Crab": "crabs", "Tidefury Hydra": "hydra", "Rim Eel": "eels", "Rimwater Makrura": "makrura",
-          "Somebody's Neighbor": "neighbors", "Cellar Militia": "militia", "Stonemaul Straggler": "stragglers", "Ashfen Raptor": "raptors", "Cinderfen Whelp": "whelps", "Emberden Hatchling": "hatchlings", "Rake-Born Drakonid": "drakonids", "Burnt Bog Lord": "bog lords", "Peat-Fire": "peat-fires",
-          "Cooper Hask, Who Drinks With His Work": "Cooper Hask", "The Harbormaster, Still Signing Them In": "the Harbormaster", "Madam Speaker, Who Has the Floor": "Madam Speaker"}
+CALLED = {"The Drowned Pilot": "pilot", "Causeway Crocolisk": "crocolisk", "Lantern Midges": "midges", "Withervine Choker": "Withervine", "Drowned Levy": "drowned", "Pantry Spider": "spiders", "Jarred Specimen": "jar", "Gull-Eater Crab": "crabs", "Tidefury Hydra": "hydra", "Rim Eel": "eels", "Rimwater Makrura": "makrura",
+          "Dead Neighbor": "neighbors", "Cellar Militia": "militia", "Stonemaul Straggler": "stragglers", "Ashfen Raptor": "raptors", "Cinderfen Whelp": "whelps", "Emberden Hatchling": "hatchlings", "Rake-Born Drakonid": "drakonids", "Burnt Bog Lord": "bog lords", "Peat-Fire": "peat-fires",
+          "Cooper Hask": "Cooper Hask", "The Drowned Harbormaster": "the Harbormaster", "Madam Speaker": "Madam Speaker"}
 
 
 def ex(x, y, label, zone, radius=5):
@@ -191,7 +191,7 @@ QUESTS = [
     Q("dwm_none_of_hobs_business", "None of Hob's Business", HOB, "Next-Door's", 37, 39,
       "I mind my own business, me. I've lived on this hill for thirty years, and I've never looked over that hedge. So I couldn't tell you that there's spiders got into her pantry. I couldn't tell you that they come out of there at night the size of a dog, and they go past my window with a jam jar each. And I certainly couldn't tell you that one of the jars waved. "
       "If somebody was to go down there and tread on a few, then I'd not have seen them do it. I'd have been looking the other way, like I always do.",
-      [kill("Pantry Spider", 6, zone=LD), kill("Something in a Jar", 4, zone=LD)],
+      [kill("Pantry Spider", 6, zone=LD), kill("Jarred Specimen", 4, zone=LD)],
       "I didn't see you, and you didn't see me.",
       "I never asked you to.\n\nWas there one with a blue lid? He was a carter. He'd come up here to ask me the way, and I said that I didn't know, she might. That's all I said. I only said, 'You could try next door.'",
       R),
@@ -265,7 +265,7 @@ QUESTS = [
     Q("dwm_is_it_this_street", "Is It This Street", FAYE, "Bellringer's", 40, 42,
       "You'll have seen the neighbors, on the Rim. That's what we call them. They're grey, and they walk up and down, and they stop where a door would be. I don't think that they were in the city. I think that they were on the way home to it. They were coming up from the fields, or they'd stopped to talk, and it went, and there was nothing to come home to. So they can't. They ask you if it's this street. It's awful, because it was. "
       "I ring the bell for them, but it only makes them look up. Would you see to a few of them? And if they've got a key on them, then bring it to me. I've had an idea about the keys.",
-      [kill("Somebody's Neighbor", 6, zone=M), fetch("dwmq_key", 3)],
+      [kill("Dead Neighbor", 6, zone=M), fetch("dwmq_key", 3)],
       "Say good evening to them first. It doesn't cost you anything.",
       "They're ever so cold.\n\nI'm going to hang them on the rope, just under the clapper. Then when I ring it, they'll all go as well. You know the noise that keys make when somebody's come in, and they drop them in the dish? That's what I want it to sound like.",
       M),
@@ -286,7 +286,7 @@ QUESTS = [
     Q("dwm_the_bar", "Hard Over", BARNABY, "Lightkeeper's", 40, 42,
       "There's a pilot out there, off the flats, and I know him. He's Dan Orrin. He'd row out to the big ships, and he'd bring them in over the bar, and he never lost a plank. He was out on it when the city went. He's drowned, he must've been out there for days, looking for the harbor mouth. And he's still doing it. He's calling ships in. We had a boat last month, and she heard him, and she turned hard over, right where he said. "
       "It was right, too. It would've been right, if there'd been a harbor. Stop him for me. He'd be sick about it, if he knew.",
-      [kill("The Pilot, Bringing Her In", 1, zone=M)],
+      [kill("The Drowned Pilot", 1, zone=M)],
       "You'll hear him before you see him. He's got a lovely voice.",
       "He gave me my first job. I held the lamp.\n\nI'll ring down to the boats tonight, and tell them that it's the light that they want to go by now, and nothing else. That's me, then. I always thought that it was him who did the hard part.",
       M),
@@ -300,14 +300,14 @@ QUESTS = [
     Q("dwm_three_and_a_stop", "Three, and a Stop", GRIFF, "Stair-Cutter's", 41, 42,
       "Ye think I'm daft, but put your hand on that rock. It's three, and then it stops, and then it's three. Rock doesn't do that. I built half of those cellars. They went right under the whole place, wine and cheese and coal, and they were all joined up. And whatever it was that took the city, it cut off at the ground. I've measured it. It took the houses, and it left the floors. "
       "I've got the stair down to where the first door is. I got it open about an inch, and somebody put a broom handle through at me, and shouted, 'Not on the rota!' There's folk in there, and they've got a militia, and they're not right. There's old Cooper Hask, and he's rolling barrels at anybody who knocks. You'll have to go through him.",
-      [boss("Cooper Hask, Who Drinks With His Work", C1), kill("Cellar Militia", 5, zone=C1)],
+      [boss("Cooper Hask", C1), kill("Cellar Militia", 5, zone=C1)],
       "You'll want to go canny. They've been in the dark for three years.",
       "There were beds? There was washing?\n\nAnd how many of them are there? No, don't tell me, I've got to sit down. I've been up here for three years, cutting a stair to a hole, and I told everybody that I was doing it for the exercise.",
       M, elite=True, requires_quests=["dwm_the_list"], nxt="dwm_whats_the_motion"),
     Q("dwm_whats_the_motion", "What's the Motion", GRIFF, "Minute-Taker's", 41, 42,
       "They've got a parliament down there. Did you see all of those benches? There's a woman with a chain on, and she's got the floor, and she's had it since the second week. She won't let any of them up the stair. And I looked, there's no lock on that door. There never was! There's a book by her chair. It's the minutes of every meeting that they've ever had. "
       "She'll not give it up, so you'll need to go through Madam Speaker to get it. Then take it to Margery. She can read anything. I want to know why they've never come up.",
-      [boss("Madam Speaker, Who Has the Floor", C1), ask("up")],
+      [boss("Madam Speaker", C1), ask("up")],
       "Mind the gavel, she's got a good arm on her.",
       "I've got to put this down for a minute.\n\nThere's a hundred and sixty names in the back of it. They're alive, or they were last month. I've got every one of them on my list. I've got Amos Till. He's on the committee for candles.",
       M, turn_in_npc_id=MARGERY, elite=True, nxt="dwm_the_wrong_side"),
@@ -320,8 +320,8 @@ QUESTS = [
       M, elite=True, nxt="dwm_signing_them_in"),
     Q("dwm_signing_them_in", "Signing Them In", TOBIN, "Port-Authority", 43, 44,
       "The Harbormaster's down there, isn't he? There's a dock under the city, right down at the bottom, and he had his office in it, because he said that it was quieter. He was waiting for the Anne Marie. She was due in on the Monday, and she was late, and he wouldn't go up until she'd docked. There's a light on, Griff's seen it through the grating, and there's somebody sitting there and writing. "
-      "I'm in his hat. I've been doing his job, and I've been doing it badly, and I've been waiting for him to walk in and tell me so. Go down through the Water Gate. There's something in the dock, and we only know it as What Came Up the Chain, and you'll need to get by it. If he's what I think he is, then he ought to be let off.",
-      [boss("What Came Up the Chain", C3), boss("The Harbormaster, Still Signing Them In", C3)],
+      "I'm in his hat. I've been doing his job, and I've been doing it badly, and I've been waiting for him to walk in and tell me so. Go down through the Water Gate. There's something in the dock, and we only know it as The Chain Climber, and you'll need to get by it. If he's what I think he is, then he ought to be let off.",
+      [boss("The Chain Climber", C3), boss("The Drowned Harbormaster", C3)],
       "He takes his tea black. I don't know why I'm telling you that.",
       "This is the book. It's every night, for three years. 'Nothing came in tonight, and I've lit the lamp.' It's the same on every page. And there's a bit here at the back.\n\n'If Wray's still up there, he'll have had to take over. He's a worrier, but he's got a good eye, and he's never late. I ought to have told him so.'\n\nCould you give me a minute? I'm going to go and stand over there.",
       M, elite=True, nxt="dwm_the_other_list"),

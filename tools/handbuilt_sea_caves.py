@@ -19,7 +19,7 @@ THE PALE MEANDER, the Coral: off the Lightless Shelf in the Coral Gardens (127,9
 THE WHALE FALL, the Abyss: on the Whispering Ledges of the Lantern Trench (87,105). THE CARCASS. In through the tail and up through
     the ribs to the skull. The whalers who came for its ambergris have moored their boat in its belly and hung up their lamps, and
     they're still clocking on. Gnawmaw the Hagfish Queen among the ribs; Morrow the Last Flenser in the whalers' pocket (optional);
-    What Ate the Whale in the skull.
+    The Whale Eater in the skull.
 
 THE BUILDING is tools/cave_kit.py. Bake: PYTHONPATH=. python3 tools/cave_kit.py bake tools.handbuilt_sea_caves
 """
@@ -36,7 +36,7 @@ PARENT = {c: OUTSIDE[c][0] for c in CAVES}
 TIER = {HOLE: "shallows", GROTTO: "kelp", MEANDER: "coral", FALL: "abyss"}
 SLUG = {HOLE: "humming_hole", GROTTO: "bladder_grotto", MEANDER: "pale_meander", FALL: "whale_fall"}
 BAKED = {c: f"assets/tiles/sea/baked_{SLUG[c]}" for c in CAVES}
-FINAL = {HOLE: "The Sleeping Note", GROTTO: "The Listener in the Stem", MEANDER: "The Pallid Heart", FALL: "What Ate the Whale"}
+FINAL = {HOLE: "The Sleeping Note", GROTTO: "The Listener in the Stem", MEANDER: "The Pallid Heart", FALL: "The Whale Eater"}
 OPTIONAL = {HOLE: "Mrrgle the Hum-Struck", GROTTO: "Mother Swell", MEANDER: "The Glowing Count", FALL: "Morrow, the Last Flenser"}
 G = "sea/ground/"
 
@@ -194,7 +194,7 @@ P_FALL = _plan(
     floors={"ooze": (G + "ab_bone_ooze", .80), "bone": (G + "ab_glow_silt", .84), "whisper": (G + "ab_whisper_silt", .90),
             "planks": (G + "ab_bacterial_mat", .72)},
     walls={"wall": (G + "ab_trench_rock", .72), "wall_dark": (G + "ab_vent_basalt", .72), "wall_bone": (G + "ab_mineral_crust", .86)},
-    bosses=[(54, 48, "Gnawmaw the Hagfish Queen"), (84, 109, "Morrow, the Last Flenser"), (156, 58, "What Ate the Whale")],
+    bosses=[(54, 48, "Gnawmaw the Hagfish Queen"), (84, 109, "Morrow, the Last Flenser"), (156, 58, "The Whale Eater")],
     chests=[(120, 9), (118, 40), (104, 111)], edge=_BONE, bits=[("ab_bones_helmet", 1), ("ab_glow_anemones", 1), ("sea_sea_stars", 1)],
     dressing=[
         # the crew: the boat, the lamps, the pots and the tryworks, all of it in its belly

@@ -22,7 +22,7 @@ THE EMPTY GLADE (58-60): Moonglade with nobody in it
   Nobody                 them). Heroic: Halt in the Name of Nobody (interrupt it).
   Nobody's Garden        In Bloom, stacks on the back row (dispel the magic); Don't Pick the Flowers: every blow's answered (stop hitting it).
                          Heroic: Hay Fever, jumping (cure the disease).
-  The Lake, Overhead     The Whole Lake Comes Down (all brace); Lungful of Lake, jumping (cure the disease). Heroic: Under It (heal them free).
+  The Upside-Down Lake     The Whole Lake Comes Down (all brace); Lungful of Lake, jumping (cure the disease). Heroic: Under It (heal them free).
   The Man Who Went Back  Stay for Breakfast, a healing absorb (heal them free); You're the Dream sends spells back (hold them). Heroic: the
   to Sleep               morning gets closer (a race).
   Keeper Remulos,        Walks On in His Sleep (interrupt it); Four Hooves, a warned blow that carries (brace). Heroic: Grove Mist slows the
@@ -37,7 +37,7 @@ THE DROWNED MOON (60, two floors): what the elves locked up
   Ilsaveth
   The Mirror-Wright      Every Word Reversed sends spells back (hold them); Your Reflection steps out (kill it). Heroic: Seven Years of It, stacks
                          on the back row (dispel the magic).
-  The Fish That          Heard You Coming takes someone's next turn (be braced); Ringing in the Water slows the healer (cure the poison). Heroic: the
+  The Fish That          Sharp Hearing takes someone's next turn (be braced); Ringing in the Water slows the healer (cure the poison). Heroic: the
   Listened               eels go for the healer (pull them off).
   The Tide Engine        High Tide on a row (brace); Low Tide: the plates close and every blow's answered (stop hitting it). Heroic: it's winding up
                          (a race).
@@ -183,18 +183,18 @@ class Ysolde(MoongladeBoss):
              _cast("Halt!", every=(0, 5), first=4, school="nature", **H)]
 
 
-@boss("Nobody's Garden")
+@boss("The Wild Garden")
 class NobodysGarden(MoongladeBoss):
     MECHS = [_stack("In Bloom", school="nature"), _wall("Don't Pick the Flowers"), _spread("Hay Fever", every=(0, 4), first=4, **H)]
 
 
-@boss("The Lake, Overhead")
+@boss("The Upside-Down Lake")
 class TheLakeOverhead(MoongladeBoss):
     KIT = (0.54, 0.42)
     MECHS = [_soak("The Whole Lake Comes Down", school="frost"), _spread("Lungful of Lake", school="frost"), _absorb("Under It", every=(0, 6), first=4, school="frost", **H)]
 
 
-@boss("The Man Who Went Back to Sleep")
+@boss("The Heavy Sleeper")
 class TheManWhoWentBackToSleep(MoongladeBoss):
     KIT = (0.52, 0.18)
     MECHS = [_absorb("Stay for Breakfast", school="nature"), _reflect("You're the Dream", first=4), _race("Nearly Morning")]
@@ -237,9 +237,9 @@ class TheMirrorWright(MoongladeBoss):
              _stack("Seven Years of It", every=(0, 3), first=3, **H)]
 
 
-@boss("The Fish That Listened")
+@boss("The Listening Fish")
 class TheFishThatListened(MoongladeBoss):
-    MECHS = [_steal("Heard You Coming", first=3), _slow("Ringing in the Water", school="frost"),
+    MECHS = [_steal("Sharp Hearing", first=3), _slow("Ringing in the Water", school="frost"),
              M("fixate", "Here They Come", every=(0, 5), first=4, creatures=["Blind Cave Eel"], **H)]
 
 

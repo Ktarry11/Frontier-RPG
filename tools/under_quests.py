@@ -14,24 +14,24 @@ R, M, D, H = "nadir", "well_of_embers", "deepest_well", "kodo_road"
 ROSALIND, NOKOMA, WENDELL, UGHRA, ANNIKA = "wbw_windows", "wbw_herd", "wbw_broken", "wbw_thorn", "wbw_gulf"
 AT = TW.SPOTS
 
-STARTER_DROPS = {"Soldier, Let Go": [("wbwq_tag", "Soldier's Tag", "There's a name on it, and a street in the Crossroads. It's been worn on the inside of the shirt.", 0.12)]}
+STARTER_DROPS = {"Freed Soldier": [("wbwq_tag", "Soldier's Tag", "There's a name on it, and a street in the Crossroads. It's been worn on the inside of the shirt.", 0.12)]}
 STARTER_IDS = {"wbwq_tag": "wbw_the_name_on_the_tag"}
 FETCH_DROPS = {
-    "One Who Puts Them Out": [("wbwq_ember", "Ember, Still Going", "It's no bigger than a pea, and it's warm right through your glove.")],
-    "Thunder Lizard, Other Side": [("wbwq_spark", "Spark Gland", "It's cold to the touch, and it makes the hairs stand up on your arm.")],
-    "Hyena, Other Side": [("wbwq_pelt", "Thick Blue Pelt", "It's a good deal warmer than it looks.")],
-    "Thornweaver, Let Go": [("wbwq_thorn", "Speaking Thorn", "It's as long as your hand, and there are marks burned in it in rows.")],
+    "Lamp Snuffer": [("wbwq_ember", "Living Ember", "It's no bigger than a pea, and it's warm right through your glove.")],
+    "Ghostly Thunder Lizard": [("wbwq_spark", "Spark Gland", "It's cold to the touch, and it makes the hairs stand up on your arm.")],
+    "Ghostly Hyena": [("wbwq_pelt", "Thick Blue Pelt", "It's a good deal warmer than it looks.")],
+    "Freed Thornweaver": [("wbwq_thorn", "Speaking Thorn", "It's as long as your hand, and there are marks burned in it in rows.")],
 }
-CALLED = {"Hyena, Other Side": "hyena", "Raptor, Other Side": "raptor", "Vulture, Walking": "vulture", "Scorpion Under the Stone": "scorpion", "Kodo, Other Side": "kodo", "Thunder Lizard, Other Side": "thunder lizard", "Crocolisk at the Window": "crocolisk", "Bristleback, Let Go": "boar-men", "Thornweaver, Let Go": "thornweaver",
-          "Soldier, Let Go": "soldier", "Kolkar, Let Go": "Kolkar", "One Who Puts Them Out": "puts them out", "The White Kodo": "white", "Second Shadow": "shadow", "The Roc That Flies Down": "roc", "The Hand Over the Fire": "Hand", "Sergeant Ruk, Still at His Post": "Ruk", "The Two Who Fell Together": "spiders", "What Eats the Lamps": "eats the lamps",
+CALLED = {"Ghostly Hyena": "hyena", "Ghostly Raptor": "raptor", "Walking Vulture": "vulture", "Scorpion Under the Stone": "scorpion", "Ghostly Kodo": "kodo", "Ghostly Thunder Lizard": "thunder lizard", "Crocolisk at the Window": "crocolisk", "Freed Bristleback": "boar-men", "Freed Thornweaver": "thornweaver",
+          "Freed Soldier": "soldier", "Freed Kolkar": "Kolkar", "Lamp Snuffer": "puts them out", "The White Kodo": "white", "Second Shadow": "shadow", "The Diving Roc": "roc", "The Hand Over the Fire": "Hand", "Sergeant Ruk's Ghost": "Ruk", "The Fallen Pair": "spiders", "The Lamp Eater": "eats the lamps",
           "The Khan Underfoot": "khan", "Old Slow Water": "slow water", "The One at the Back": "at the back", "Blind Crocolisk": "crocolisk", "Follower of the Herd": "hyena"}
 
 FIGHTS = {
-    "wbw_the_gold_road": dict(zone=TW.NAME, at=AT["gold_a"], radius=6, level=39, waves=[["One Who Puts Them Out", "One Who Puts Them Out"], ["Kolkar, Let Go", "One Who Puts Them Out", "One Who Puts Them Out"], ["Kolkar, Let Go", "One Who Puts Them Out", "Kolkar, Let Go", "One Who Puts Them Out"]], where="the first bend of the gold road",
+    "wbw_the_gold_road": dict(zone=TW.NAME, at=AT["gold_a"], radius=6, level=39, waves=[["Lamp Snuffer", "Lamp Snuffer"], ["Freed Kolkar", "Lamp Snuffer", "Lamp Snuffer"], ["Freed Kolkar", "Lamp Snuffer", "Freed Kolkar", "Lamp Snuffer"]], where="the first bend of the gold road",
                               intro="Captain Droga's put a spear in the ground at each side of the road. \"This one's the Hendry camp,\" she says, and she points at the star between your boots. \"There are six of them, and a baby.\"\n\nIt's very quiet. Then the next star along goes out, and there's something standing on it, and it's looking at yours.",
                               between=["It isn't trying to hurt you. It keeps on looking past you, at the light. It holds out its hands to it, the way that you would.", "The ground's shaking. There are riders coming down the road, and there's no sound of hooves at all. \"Hold here,\" says the Captain. \"I don't care what else you do. You hold *here*.\""],
                               won="It's still burning. You get down on your knees to look. There's a kettle on it now, and somebody's stirring something.\n\nCaptain Droga sits down on the road. She takes off her helmet.\n\n\"They'll never know,\" she says. \"That's how you can tell that you've done it right.\""),
-    "wbw_nobody_at_it": dict(zone=TW.NAME, at=AT["cluster"], radius=6, level=40, waves=[["Hyena, Other Side", "Raptor, Other Side", "Hyena, Other Side"], ["Vulture, Walking", "Hyena, Other Side", "Raptor, Other Side", "Vulture, Walking"], ["Kodo, Other Side", "Raptor, Other Side", "Kodo, Other Side"]], where="the brightest place at the Other Crossroads",
+    "wbw_nobody_at_it": dict(zone=TW.NAME, at=AT["cluster"], radius=6, level=40, waves=[["Ghostly Hyena", "Ghostly Raptor", "Ghostly Hyena"], ["Walking Vulture", "Ghostly Hyena", "Ghostly Raptor", "Walking Vulture"], ["Ghostly Kodo", "Ghostly Raptor", "Ghostly Kodo"]], where="the brightest place at the Other Crossroads",
                              intro="They've lit it. You can feel it come up through the ground, all at once, like a door being opened. It's as wide as a house, and it's burning just outside the Crossroads' south wall, and there's nobody sitting at it.\n\nThey're coming in from the dark. There are hundreds of them, soldiers, and boar-men, and Kolkar, and they're walking next to each other. And everything that hunts out there has smelled them moving, and it's coming in behind.",
                              between=["An old man in a torn tabard gets to the edge of the light, and he stops. He doesn't seem to be sure that he's allowed. Mother Oyelaran gets up, and she takes him by the elbow, and she finds him a place.", "They sit down, a row at a time. They hold their hands out. Nobody's touching it. They only want to be near it."],
                              won="Nobody's making a sound. They're all sitting down.\n\nIt goes on for a long time. Then one of them, at the front, lies back and shuts his eyes, and he's gone. There's only the light where he was. Then there's another.\n\n\"There,\" says Cornelius Ashdown. He's looking at somebody in the third row. \"There he is. Look at that. He's kept his hat.\""),
@@ -54,7 +54,7 @@ QUESTS = [
     Q("wbw_look_down", "Look Down", ISHAAN, "Watcher's", 37, 38,
       "You've just climbed down a well, and you've come up out of one, and you're wondering which way's up. It's all right. I was sick in a bucket. Stand still for a minute, and don't look for the sky, there isn't one. Look at your feet. "
       "Those are fires. Every one's got somebody sitting at it, straight under your boots, with their feet toward yours. I keep the count. It's all I'm for. You'll have to learn to walk about down here before you're any use to me, and there's plenty that hunts by the light. The hyenas lie up round the small camps, and they wait for one of us to come and look at it. The raptors don't wait. I'd like there to be fewer of them on the road to the well, since it's the only road that we've got, and you look as if you can manage a hyena.",
-      [kill("Hyena, Other Side", 7, zone=R), kill("Raptor, Other Side", 5, zone=R)],
+      [kill("Ghostly Hyena", 7, zone=R), kill("Ghostly Raptor", 5, zone=R)],
       "They're the same as the ones that you know. They'll come at you from the side that you're not used to, that's all.",
       "You've got your feet now. It takes most people a week.\n\nI'll tell you what I didn't want to tell you when you'd only just got here. Four hundred of them have gone out since the first of the month. It's not weather, and it's not because they've moved camp.\n\nI'd like you to talk to Tamsin.",
       R, nxt="wbw_one_and_one_and_one"),
@@ -90,21 +90,21 @@ QUESTS = [
     Q("wbw_noon", "It's Noon on the Other Side", ROSALIND, "Window-Keeper's", 38, 38,
       "You'll have to shade your eyes. That's the Forgotten Pools, that is, from the bottom. It's the middle of the day. I come here when I can't remember what color grass is. "
       "They're all windows, every bit of water. The thing about a window is that it works both ways. The crocolisks down here have found out. They lie along the edge with their noses against it, and they wait for something to come and drink on the other side, and then they go *through*. There was a zebra. There was a woman doing her washing. I got to her in time, I got hold of her ankle, and I pushed. She'll think that it was a crocolisk that had her. I'd like them cleared off the edges, and the thunder lizards too. They come for the light, and they've cracked it in two places.",
-      [kill("Crocolisk at the Window", 6, zone=R), kill("Thunder Lizard, Other Side", 4, zone=R)],
+      [kill("Crocolisk at the Window", 6, zone=R), kill("Ghostly Thunder Lizard", 4, zone=R)],
       "Don't put your foot in it. You'd come up in the middle of somebody's picnic with a sword in your hand.",
       "That's clear now. Come and look, before it clouds over.\n\nThere she is! It's the girl with the fish. She's got her face in again. She's brought somebody to see.\n\nThey're all waving. Wave back, would you? She'll have been telling them for a week, and I don't suppose that anybody's believed her.",
       R),
     Q("wbw_sparks", "I Can Hear His Hammer", HURGAN, "Smith's", 38, 39,
       "Do you hear that? He's just stopped. He'll have gone for his dinner. I set my day by him. I've never met him, and I couldn't tell you his name, and I know that he's got a bad left knee and he's left-handed. "
       "I've got an idea. If the light comes through from their side, then it'll go through from ours. Imogen says that it's so faint that you'd never see it, unless it was all in the one place. The thunder lizards have got a gland in the neck. It's where they keep the spark. If I had half a dozen of those, then I could make a lamp that'd shine up through the floor of that forge. Then if one of those cold ones ever came for him, he'd have a warning. He'd see it between his feet. I've told nobody else, they'd say that it was a daft use of my time.",
-      [fetch("wbwq_spark", 6), kill("Vulture, Walking", 4, zone=R)],
+      [fetch("wbwq_spark", 6), kill("Walking Vulture", 4, zone=R)],
       "Keep them apart in the bag. They don't get on, and there's a vulture that follows me when I've got one on me.",
       "Hold it steady. It's going in now, and I've got the shutter shut.\n\nI've opened it, and closed it, and opened it. It's three short ones.\n\nHe's stopped hammering. I can hear him breathing. And there, did you hear that? That was the hammer, on the floor. He did it three times.",
       R),
     Q("wbw_the_names", "They Can't Hear Me", UGHRA, "Thorn-Speaker's", 38, 39,
       "I've sat with them for a year. They're not so bad, once they've nobody to be frightened of. They'd come in at night, and they'd sit by the thorns, and I'd say the old words with them, and after a while one of them would lie down. That was how it was supposed to go. "
       "They've stopped lying down. Something's told them that there's no need. The boar-men go straight by me now with their eyes shut. The thornweavers were the last who'd listen, and they've gone too. They've taken the speaking thorns, and those have got the names on. If you haven't said the name, then they can't rest. I don't want to fight them. I've been trying to talk to them for a month, and I've got a broken wrist. Get me the thorns. You'll have to put them down to do it, and I'll say the words for each one, I promise you that.",
-      [fetch("wbwq_thorn", 6), kill("Bristleback, Let Go", 6, zone=R)],
+      [fetch("wbwq_thorn", 6), kill("Freed Bristleback", 6, zone=R)],
       "They won't cry out. It's worse when they don't, and I'd have you know that beforehand.",
       "I've got them all. I've said them, and I've said them again to be sure.\n\nThere was one that I knew. He'd used to bring me water, the winter that I was tied up. He'd wait until the others were asleep.\n\nHe's lying down now. I stayed until it was finished.",
       R),
@@ -132,7 +132,7 @@ QUESTS = [
     Q("wbw_thirty_between", "Embers for the Old Woman", DROGA, "Spear-Captain's", 39, 40,
       "I've got twenty spears, and there's an old woman out there with a poker who's holding more ground than any of them. I'm going to push it back. "
       "Here's what I know. The ones that do it are gray, and they're slow, and they don't want a fight. It's what puts them out that I'm after, and that's the touch. Don't let one get past you with its hands free. The Kolkar are another matter. They ride with them, and they've got their weapons, and they were killers when they were alive. They carry off what's been put out. I watched them. They get their hands under it, and they *lift*, and there's a light in it still, a small one. So it isn't gone, it's only been taken. If you can get the embers back off them, then Imogen thinks that she can put them in the ground again.",
-      [fetch("wbwq_ember", 7), kill("Kolkar, Let Go", 5, zone=R)],
+      [fetch("wbwq_ember", 7), kill("Freed Kolkar", 5, zone=R)],
       "If your hands go numb, then come away. Don't wait until you stop minding.",
       "That's seven of them. That's seven *camps*.\n\nImogen's out there now with a trowel. She's got the chart, and she's putting each one of them back where it goes. She did the first one as I was coming in. It took, and it flared up, and we all heard somebody say, 'I must've dropped off.'\n\nThey weren't dead. I don't know what they were. They'd just been put out.",
       R, nxt="wbw_the_gold_road"),
@@ -161,28 +161,28 @@ QUESTS = [
     Q("wbw_second_shadow", "You've Got Two", ANNIKA, "Pilot's", 39, 39,
       "Stand in front of the lantern. Now, turn round. How many shadows have you got? You've got the one. That's what you want. "
       "There was a man here on Friday, a rope-maker, and he'd got two. I didn't like to say anything. I thought that it was the light. One of them was his, and it did what he did, and the other one had got a tail. It's a raptor. It's a gray one, with stripes, and it walks behind you so close that you'll never see it unless there's a lamp in front. He went off along the edge of the Gulf, and he was whistling. I've got his hat. And there are the soldiers, they've been walking up and down along the edge all night, and they've still got their swords. I keep on looking over my shoulder, and I've only got this one lantern, and I need it for the ships.",
-      [boss("Second Shadow", R), kill("Soldier, Let Go", 5, zone=R)],
+      [boss("Second Shadow", R), kill("Freed Soldier", 5, zone=R)],
       "Walk toward the light, and look at the ground. When there's one too many, then don't turn round, just hit it.",
       "There's only the one of you now. I've had a good look.\n\nThere's a ship going over. She's a big one, with four lamps. I think that she's the *Constance*, she always comes in too close.\n\nThere, she's put her helm over. I know that she can't see me. I know that. But she did put her helm over.",
       R),
     Q("wbw_it_dives_up", "It Dives Up", ANNIKA, "Lamp-Holder's", 40, 40,
       "Watch the ships' lamps. Don't watch the ships, watch the dark in between. Do you see something go across? It's a bird. It's a very, very big one. "
       "It nests on Dreadmist, on the end that hangs down. It doesn't fly up, there isn't an up for it to fly to. It lets go of the rock, and it *falls*, a long way out into the Gulf, and then it opens its wings and it comes at the lights from underneath. It thinks that they're fish. It had the mast light off a grain boat on Sunday. I could hear them shouting, very faintly. They'll have run on to the rocks if I hadn't. Well, I don't know that I did anything. But there were eleven men on that boat, and I'd like the next one not to have to depend on me. You'll find vultures all over the path up, they're after what it drops.",
-      [boss("The Roc That Flies Down", R), kill("Vulture, Walking", 4, zone=R)],
+      [boss("The Diving Roc", R), kill("Walking Vulture", 4, zone=R)],
       "Hang on to something. If you go over that edge, then I couldn't tell you where you'd stop.",
       "That's the way in to Ratchet clear, then. It's as clear as I've ever seen it.\n\nI counted nine of them in tonight. There's nobody on the pier down there but me, and I said, 'Mind your heads,' to every one.\n\nIt's silly of me, and I can't stop doing it. You'd think that somebody else would've told them.",
       R),
     Q("wbw_where_he_keeps_them", "Where He Keeps Them", TAMSIN, "Ember-Follower's", 39, 40,
       "I followed them. Don't tell the Captain. I'd got my lantern shut, and I ran along behind that khan of theirs for eleven miles, in the dark, in my socks. "
       "It's a well. It's south of the big window, there's a mouth in the rock with a red light in it. He's got them all down there. I saw it. It isn't embers, it's the whole camp, with the kettle, and the blankets. He's *furnishing* it. There's a great cold Hand that sits over the first one, feeling round it. After that there's an old sergeant, his name's Ruk, he was one of ours, and he's still on guard. I called out to him. He said, 'Password.' I didn't know it. I don't believe that they've got one. You'll have to go through them both, and then you'll be in among the lights.",
-      [boss("The Hand Over the Fire", M), boss("Sergeant Ruk, Still at His Post", M)],
+      [boss("The Hand Over the Fire", M), boss("Sergeant Ruk's Ghost", M)],
       "Tell the sergeant that he's relieved. I should think that he'd like to hear it from somebody.",
       "You told him? What did he say?\n\nHe said, 'About time.'\n\nThat's the most like a sergeant that I ever heard. I'm all right. I'm only out of breath. I've been running about, that's all it is.",
       M, nxt="wbw_step_for_step"),
     Q("wbw_step_for_step", "Step for Step", ISHAAN, "Fire-Bringer's", 39, 40,
       "I've got the count. It's eleven thousand, less four hundred and six, and I can tell you where every one of the four hundred and six is. They're in that well. They're all still burning. If they were to go out down there, then I don't think that anybody would ever wake up. "
       "There's a pair of spiders hanging over the drop. They'd been one above and one below, and they fell together. Then there's something that eats the lamps. It isn't any of ours, it came up from under us, and I don't like to think about that. And then there's the khan. He's got them all round him in a ring. You'll find that he's hard to hit. He's spent his whole life putting his foot where somebody else had just put theirs. So don't do what you'd do. Do something that you've never done.",
-      [boss("The Two Who Fell Together", M), boss("What Eats the Lamps", M), boss("The Khan Underfoot", M)],
+      [boss("The Fallen Pair", M), boss("The Lamp Eater", M), boss("The Khan Underfoot", M)],
       "I'll be at the chart. If they come on again, then I'll be the first to know it.",
       "I saw it! I was holding the pencil. It was all black, right across the west, and then it was as if somebody'd thrown a handful of sparks. They all came on at once. It's four hundred and five.\n\nI've counted it nine times. There's one short.\n\nIt's the khan's own. He'd had a fire of his own, once. I looked it up. Nobody's ever lit it again.",
       M, nxt="wbw_nowhere_to_sit"),

@@ -245,7 +245,7 @@ SPECS = {
         ("Nursery Candle-Stub", "trinket", "accessory", "int_heal",
          "The deepest gallery is the warm one. That is where she keeps them."),
     ],
-    "What They Dug Into": [
+    "The Buried Flame": [
         ("Sump-Forged Greatsword", "main_hand", "sword_2h", "str_int",
          "The kobolds did not make this and did not want to find it. They were digging for ore."),
         ("Deepwater Scale Vest", "chest", "plate", "str_tank",

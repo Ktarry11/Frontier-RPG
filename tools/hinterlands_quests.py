@@ -9,19 +9,19 @@ N = "stair_under_the_stair"
 (SASSI, RIX, VOLTARO, GRANNY, ELDER, WILF, ZUKA, OTHA, MARROK, JERZA, DRUM, MISHTA, TANJI, MORAG) = ("hin_innkeeper", "hin_shop", "hin_smith", "hin_granny", "hin_elder", "hin_mason", "hin_herbs", "hin_cook", "hin_hide", "hin_boat", "hin_drum", "hin_guard", "hin_soup", "hin_rescue")
 ANGUS, RHONA, DOUGAL, ELSA, NKECHI, YSONDE, JUMA, ZALANI, ZUNJARI = "hin_bothy", "hin_gate", "hin_brewer", "hin_elf", "hin_spider", "hin_dream", "hin_look", "hin_altar", "hin_stone"
 
-STARTER_DROPS = {"Vilebranch Headhunter": [("hinq_token", "Net-Weight, Carved", "It's a stone with a hole in it, off of a fishing net. Somebody's scratched a boat on the one side, and on the other side there's a woman waving.", 0.12)]}
+STARTER_DROPS = {"Vilebranch Headhunter": [("hinq_token", "Carved Net-Weight", "It's a stone with a hole in it, off of a fishing net. Somebody's scratched a boat on the one side, and on the other side there's a woman waving.", 0.12)]}
 STARTER_IDS = {"hinq_token": "hin_something_to_finish"}
 FETCH_DROPS = {
     "Vilebranch Headhunter": [("hinq_chip", "Chip Off a Step", "It's a corner of new stone, and there's a thumbprint in the dust on it.")],
-    "Grounded Razorbeak": [("hinq_primary", "Flight Feather, Unused", "It's as long as your arm, and there isn't a mark on it. It's never been anywhere.")],
+    "Grounded Razorbeak": [("hinq_primary", "Fresh Flight Feather", "It's as long as your arm, and there isn't a mark on it. It's never been anywhere.")],
     "Saltwater Snapjaw": [("hinq_snapmeat", "Good Bit of the Turtle", "There's only one good bit, and this is it.")],
     "Shadra's Broodling": [("hinq_silk", "Hank of Hollow Silk", "You could hang a bridge off it. It hums when you walk.")],
 }
-CALLED = {"Silvermane Howler": "silvermanes", "Grounded Razorbeak": "gryphons", "Vilebranch Scout": "scouts", "Shadra's Broodling": "spiders", "Granite Bear": "bears", "Ravine Shrieker": "shriekers", "Queen of the Roost": "Queen", "The Grey Who Walks Behind": "Grey",
-          "Saltwater Snapjaw": "snapjaws", "Vilebranch Headhunter": "headhunters", "Vilebranch Soul-Drummer": "drummers", "Cliff Gryphon": "gryphons", "Jade Ooze of the Rock": "oozes", "Seradane Sleepwalker": "sleepwalkers", "Grandfather Snapjaw": "Grandfather", "The One Who Fell Off": "fell",
-          "Step-Layer, Long Dead": "dead", "Vilebranch Kennel Dog": "dogs", "Gust That Can't Get Out": "gusts", "Toll-Keeper Mazj'in": "Mazj'in", "Old Gnasher": "Gnasher", "Vile Priestess Hexx": "Hexx", "The Wind Under the Stair": "wind", "The Newest Step": "step", "What They Thought Was Up There": "chair",
-          "Fallen Axe-Bearer": "axe-bearers", "Fallen Headhunter": "headhunters", "Fallen Witch Doctor": "doctors", "Landing Ghost": "ghosts", "The First One Over": "first", "Ix'wani, Who Pairs the Sandals": "Ix'wani", "Everybody Who Landed": "landed", "High Priest Mal'kiri, Who Did the Pushing": "Mal'kiri", "Somebody Who's Still Falling": "falling", "The Hand in Your Back": "hand",
-          "Web-Hung Broodmother": "broodmothers", "Thread-Runner": "runners", "The Last of Shadra's Daughters": "daughters", "Green That Got In": "green", "Rock-Sick Bat": "bats", "The Slow Green": "green"}
+CALLED = {"Silvermane Howler": "silvermanes", "Grounded Razorbeak": "gryphons", "Vilebranch Scout": "scouts", "Shadra's Broodling": "spiders", "Granite Bear": "bears", "Ravine Shrieker": "shriekers", "Queen of the Roost": "Queen", "The Grey Follower": "Grey",
+          "Saltwater Snapjaw": "snapjaws", "Vilebranch Headhunter": "headhunters", "Vilebranch Soul-Drummer": "drummers", "Cliff Gryphon": "gryphons", "Jade Ooze of the Rock": "oozes", "Seradane Sleepwalker": "sleepwalkers", "Grandfather Snapjaw": "Grandfather", "The Fallen Climber": "fell",
+          "Dead Step-Layer": "dead", "Vilebranch Kennel Dog": "dogs", "Bottled Gust": "gusts", "Toll-Keeper Mazj'in": "Mazj'in", "Old Gnasher": "Gnasher", "Vile Priestess Hexx": "Hexx", "The Wind Under the Stair": "wind", "The Newest Step": "step", "The Imagined God": "chair",
+          "Fallen Axe-Bearer": "axe-bearers", "Fallen Headhunter": "headhunters", "Fallen Witch Doctor": "doctors", "Landing Ghost": "ghosts", "The First One Over": "first", "Ix'wani the Sandal Keeper": "Ix'wani", "The Pile of the Fallen": "landed", "High Priest Mal'kiri": "Mal'kiri", "Falling Ghost": "falling", "The Pushing Hand": "hand",
+          "Web-Hung Broodmother": "broodmothers", "Thread-Runner": "runners", "The Last of Shadra's Daughters": "daughters", "Creeping Green": "green", "Rock-Sick Bat": "bats", "The Slow Green": "green"}
 
 FIGHTS = {
     "hin_the_long_way_up": dict(zone="Hinterlands East", at=[104, 188], radius=5, level=51, waves=[["Vilebranch Headhunter", "Vilebranch Headhunter", "Vilebranch Soul-Drummer"], ["Vilebranch Headhunter", "Vilebranch Soul-Drummer", "Vilebranch Soul-Drummer"], ["Vilebranch Headhunter", "Vilebranch Headhunter", "Vilebranch Soul-Drummer", "Vilebranch Soul-Drummer"]], where="the foot of the stair at Jintha'Alor",
@@ -222,28 +222,28 @@ QUESTS = [
     Q("hin_dust_on_their_hands", "Dust on Their Hands", MISHTA, "Cliff-Path", 49, 51,
       "They come down the path, some nights. They'll look like somebody whom you know. They've got the dust on their hands, and they don't blink, and they walk straight through the village and down into the water, and they come out again with a stone. You don't stop them. You don't want to. "
       "It's what's behind them that I mind. There's one of them who never got as far as laying his. He went off the top. I don't know if he fell, or if somebody helped him, and he's been climbing back up it ever since, and he's angry. He takes hold of people. He's around the foot of the stair, with the headhunters. We all know him as the one who fell. Would you lay him down for me?",
-      [kill("The One Who Fell Off", 1, zone=V), kill("Vilebranch Headhunter", 4, zone=V)],
+      [kill("The Fallen Climber", 1, zone=V), kill("Vilebranch Headhunter", 4, zone=V)],
       "He'll come at you from above. I don't know how, there isn't any above. Look up anyway.",
       "Is he lying down?\n\nHe'd got something in his hand, didn't he? He always had it shut. What was it?\n\nIt's a bit of a robe. It's a priestess's robe, it's got the hem on it.\n\nSo he didn't fall, then. I thought not. I'll take that up to the Elder. There was a boy in his family who went up there to be a priest, and they sent a very nice letter.",
       V),
     Q("hin_where_they_landed", "Where They Landed", MISHTA, "Under-Stair", 51, 52,
       "There's a door at the foot of the stair. It's low down, and it's got moss on it, and we never go near it. They used to throw people off the top. You knew that? It was for three hundred years. Everybody down here will tell you about it, and they'll shake their heads, and nobody will ever say where they went. They landed right there, and the ground gave way after a while. "
       "I went and put my ear to the door. There's hammering in there. It's the same as up above, only it's going the other way. They're building it down! I think that they're looking for her too. There's one in there who went over first, and he's made himself the captain of it, and he takes hold of anybody who comes in. And there's Ix'wani, she was a witch doctor, she's got all of their shoes. You'd have to get by them both.",
-      [boss("The First One Over", N), boss("Ix'wani, Who Pairs the Sandals", N)],
+      [boss("The First One Over", N), boss("Ix'wani the Sandal Keeper", N)],
       "Stay on the ledge, and don't look into the middle. If somebody goes by you, then don't try to catch him. He's too heavy, and he won't thank you.",
       "He was the first? And she's got them all in pairs?\n\nI've been thinking about that all night. Somebody down there's been looking after their shoes.\n\nMy great-aunt went over. She'd red sandals, with a bead on the strap. I don't suppose that you... But of course you'd no time.\n\nDid you really? She's kept them *polished*?",
       V, nxt="hin_who_did_the_pushing"),
     Q("hin_who_did_the_pushing", "Who Did the Pushing", ZALANI, "Kind Word's", 51, 52,
       "His name's still up there on the altar. High Priest Mal'kiri. He's got a very handsome stone. It says that he was gentle. They taught us about him, when I was learning. He'd take you by the arm, and he'd walk you out to the edge, and he'd tell you that you were chosen, and you'd turn your face up. He'd got such a lovely voice. "
       "I used to practice it. I'd practice his voice, with the broom. I want you to go down there and find him, and I want it to be over with. He's in a temple that he's had them make for him, and he's past the place where they all come down. That's the worst of it. There's so many who landed that they've gone together into one. You'll have to go through them. Tell them that I'm sorry. I was only sweeping, but I'm sorry.",
-      [boss("Everybody Who Landed", N), boss("High Priest Mal'kiri, Who Did the Pushing", N)],
+      [boss("The Pile of the Fallen", N), boss("High Priest Mal'kiri", N)],
       "He'll say something kind to you. Keep your back to a wall when he does it.",
       "What did he say to you? No, don't tell me. I'd only hear it in his voice.\n\nI went back up to the altar this morning. I took a hammer. I've never hit a thing in my life, and I made a terrible mess of it, but you can't read the 'gentle' anymore.\n\nThen I swept up. I can't help it.",
       V, nxt="hin_still_falling"),
     Q("hin_still_falling", "Still Falling", DRUM, "Last Landing's", 51, 52,
       "There's a gap in the beat. I've told people about it, and they think that it's me. It's about once in every four minutes, and there's a little rush of air, and then it's gone. I've been hearing it since I was a boy. Zalani came back from that place, and she sat down by me, and she heard it as well, and she went white. It's somebody going past. "
       "He never landed. He went off that stair nine hundred years ago, and there wasn't a bottom yet, or he missed it. He just goes around. Can you think what that's like? You've got your arms out, and your eyes shut, and you're waiting for it. All that he wants is to hit something. You go down there, to the last step that they've made, and you be the thing that he hits. I'll drum for you. I'll give him something to come down on.",
-      [boss("Somebody Who's Still Falling", N)],
+      [boss("Falling Ghost", N)],
       "When it goes cold, that's him coming around. Get your feet apart, and don't step back.",
       "I heard it! I was right on the beat, and I heard him land!\n\nThere was nothing after that. I counted out four minutes, and I counted out four more. There wasn't any rush of air. It's just the sea.\n\nI've played eleven years, and I've never had a rest that was really a rest. I'm going to sit here and I'm going to listen to it.",
       V),

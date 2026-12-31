@@ -26,49 +26,49 @@ def _m(template, lo, hi, sprite, shape, school, names, where=PENNY, mult=None):
 
 ROSTER = {
     # ---------------------------------------------------------------- the Penny
-    "Nearly a Pony": _m("beast_fast", 20, 22, "cs_meadow_strider", "beast", "physical", ["Neighs, Sort Of", "Pecks You", "Tries to Canter"]),
-    "Wish That It'd Stop Raining": _m("elemental_caster", 20, 22, "sk_cloud_jelly", "caster", "frost", ["Rains on You", "Follows You About", "Rains on You Harder"]),
-    "Wish to Be a Bit Taller": _m("humanoid_warrior", 20, 22, "tf_bolted_scarecrow", "warrior", "physical", ["Pats You on the Head", "Can't Hear You Down There", "Gets Something Off a High Shelf"]),
-    "Wants His Penny Back": _m("humanoid_rogue", 21, 23, "cs_salvage_bandit", "warrior", "physical", ["It's His by Rights", "Hook on a Stick", "Turns You Upside Down"]),
+    "Half-Wished Pony": _m("beast_fast", 20, 22, "cs_meadow_strider", "beast", "physical", ["Neighs, Sort Of", "Pecks You", "Tries to Canter"]),
+    "Rainy Day Wish": _m("elemental_caster", 20, 22, "sk_cloud_jelly", "caster", "frost", ["Rains on You", "Follows You About", "Rains on You Harder"]),
+    "Tall Wish": _m("humanoid_warrior", 20, 22, "tf_bolted_scarecrow", "warrior", "physical", ["Pats You on the Head", "Can't Hear You Down There", "Gets Something Off a High Shelf"]),
+    "Penny Thief": _m("humanoid_rogue", 21, 23, "cs_salvage_bandit", "warrior", "physical", ["It's His by Rights", "Hook on a Stick", "Turns You Upside Down"]),
     "Green on the Copper": _m("elemental_bruiser", 20, 23, "st_sap_ooze", "bruiser", "nature", ["Rubs Off on You", "Creeps", "Gets in the Cracks"]),
     "The Wish for a Million Gold": _m("elemental_bruiser", 23, 23, "rl_gilded_golem", "rare", "physical", ["One, Two, Three", "Slams Its Own Front Door", "Loses Count", "Starts Again"], mult=1.7),
     "Longshanks Grubb": _m("humanoid_rogue", 23, 23, "mar_gizlock_digger", "rare", "physical", ["Swings the Ladder Round", "Two Rungs at a Time", "Never Give Up Hope, He'll Have It", "Kicks It Away"], mult=1.7),
     # ---------------------------------------------------------------- the Falling Star
-    "Said It in Anger": _m("elemental_caster", 22, 24, "cs_spark_imp", "caster", "fire", ["And Another Thing", "Slams a Door", "Didn't Mean It"], STAR),
-    "Wish That Nobody Heard": _m("elemental_caster", 22, 24, "cs_cloudborn_shade", "caster", "shadow", ["Never Mind", "It Doesn't Matter", "Takes Your Warm"], STAR),
+    "Angry Wish": _m("elemental_caster", 22, 24, "cs_spark_imp", "caster", "fire", ["And Another Thing", "Slams a Door", "Didn't Mean It"], STAR),
+    "Unheard Wish": _m("elemental_caster", 22, 24, "cs_cloudborn_shade", "caster", "shadow", ["Never Mind", "It Doesn't Matter", "Takes Your Warm"], STAR),
     "Spark Off the Tail": _m("elemental_bruiser", 22, 24, "sk_falling_star", "bruiser", "fire", ["Whoosh", "Lands on You", "Bounces"], STAR),
-    "Moth, Following a Star": _m("beast_fast", 22, 24, "cs_lantern_moth", "beast", "nature", ["Flutters", "Round and Round Your Head", "Bumps Into Your Lamp"], STAR),
-    "Hired to Fetch It Back": _m("humanoid_warrior", 23, 25, "bandit_human_3", "warrior", "physical", ["Sign Here", "In the Sack", "Terms and Conditions"], STAR),
-    "The Wish That Everybody'd Be Quiet": _m("humanoid_warrior", 25, 25, "ob_silence_keeper", "rare", "shadow", ["Shush", "Not Another Word", "Iron Glove Over Your Mouth", "Ten Minutes"], STAR, 1.7),
+    "Stargazing Moth": _m("beast_fast", 22, 24, "cs_lantern_moth", "beast", "nature", ["Flutters", "Round and Round Your Head", "Bumps Into Your Lamp"], STAR),
+    "Hired Wish-Diver": _m("humanoid_warrior", 23, 25, "bandit_human_3", "warrior", "physical", ["Sign Here", "In the Sack", "Terms and Conditions"], STAR),
+    "The Wish for Quiet": _m("humanoid_warrior", 25, 25, "ob_silence_keeper", "rare", "shadow", ["Shush", "Not Another Word", "Iron Glove Over Your Mouth", "Ten Minutes"], STAR, 1.7),
     "The First Star Tonight": _m("elemental_caster", 25, 25, "um_sun_that_came_through", "rare", "fire", ["I See It", "I Wish I May", "I Wish I Might", "Only the One Tonight"], STAR, 1.7),
     # ---------------------------------------------------------------- the Dandelion
     "Lamp-Moth": _m("beast_fast", 23, 24, "cs_wither_moth", "beast", "nature", ["Flaps in Your Face", "Burning Wings", "There's Always More"], DANDY),
     "Dust of an Old Wish": _m("beast_large", 23, 24, "cs_fallen_starlight", "beast", "physical", ["Gets in Your Eyes", "Settles on You", "Remembers What It Was"], DANDY),
     "Half a Wish": _m("elemental_caster", 23, 25, "sk_fading_wisp", "caster", "arcane", ["I Wish That", "If Only", "Oh, Never Mind"], DANDY),
     "Second Thought": _m("elemental_caster", 24, 25, "cs_hollow_shade", "caster", "shadow", ["Are You Sure", "What If It Works", "Pulls You Back"], DANDY),
-    "Wish That Wants to Go": _m("elemental_bruiser", 24, 25, "cs_star_wisp", "bruiser", "nature", ["Tugs", "Pulls Harder", "Lets Go of You"], DANDY),
-    "The Pony That Got Too Big": _m("beast_large", 23, 23, "ps_woolly_mammoth", "boss", "physical", ["Wants His Oats", "Sits in the Flower Bed", "Nuzzles"], DANDY, 2.4),
+    "Restless Wish": _m("elemental_bruiser", 24, 25, "cs_star_wisp", "bruiser", "nature", ["Tugs", "Pulls Harder", "Lets Go of You"], DANDY),
+    "The Oversized Pony": _m("beast_large", 23, 23, "ps_woolly_mammoth", "boss", "physical", ["Wants His Oats", "Sits in the Flower Bed", "Nuzzles"], DANDY, 2.4),
     "The Small Print": _m("humanoid_caster", 24, 24, "cv_demon_clerk", "boss", "shadow", ["Subject to Availability", "See Overleaf", "You Did Sign It"], DANDY, 2.4),
     "The Wish to Be Left Alone": _m("elemental_bruiser", 24, 24, "um_hollow_chest", "boss", "physical", ["Pulls the Covers Up", "Go Away", "And Shut the Door"], DANDY, 2.4),
     "The Wish With No Penny": _m("elemental_caster", 25, 25, "md_boss_moondream", "boss", "arcane", ["Whose Are You", "Holds Its Breath", "Everybody's Voice at Once"], DANDY, 2.6),
-    "The Last Breath Somebody Wished On": _m("elemental_caster", 25, 25, "cv_last_wind", "boss", "nature", ["Cold on Your Neck", "Draws In", "Goes Out Slowly"], DANDY, 2.6),
+    "The Birthday Breath": _m("elemental_caster", 25, 25, "cv_last_wind", "boss", "nature", ["Cold on Your Neck", "Draws In", "Goes Out Slowly"], DANDY, 2.6),
     # ---------------------------------------------------------------- the caves
     "Tadpole With Prospects": _m("beast_fast", 20, 21, "mar_mire_toad", "beast", "physical", ["Is Going to Be a Duke", "Has Nearly Got Legs", "Demands a Bow"], BUCKET),
     "Rust on the Hoop": _m("elemental_bruiser", 20, 22, "ooze_acid_1", "bruiser", "nature", ["Flakes on You", "Bites a Bit Off", "Orange All Over Your Boots"], BUCKET),
-    "The Frog, Not a Prince": _m("beast_large", 22, 22, "toad_giant", "boss", "physical", ["Puckers Up", "On One Knee", "Bows Very Low"], BUCKET, 2.3),
-    "Crumb, Getting Ideas": _m("elemental_bruiser", 22, 23, "st_pumice_golem", "bruiser", "physical", ["Gets Everywhere", "Down Your Collar", "Rolls Off the Table"], CAKE),
-    "Candle, Sulking": _m("elemental_caster", 22, 24, "er_ward_lamp", "caster", "fire", ["Smokes at You", "Drips", "Wasn't Ready"], CAKE),
-    "The Candle That Won't Go Out": _m("humanoid_caster", 24, 24, "di_flamekeeper", "boss", "fire", ["Goes Right Down", "Comes Back Up", "Missed One"], CAKE, 2.3),
+    "The Wishing Frog": _m("beast_large", 22, 22, "toad_giant", "boss", "physical", ["Puckers Up", "On One Knee", "Bows Very Low"], BUCKET, 2.3),
+    "Ambitious Crumb": _m("elemental_bruiser", 22, 23, "st_pumice_golem", "bruiser", "physical", ["Gets Everywhere", "Down Your Collar", "Rolls Off the Table"], CAKE),
+    "Sulking Candle": _m("elemental_caster", 22, 24, "er_ward_lamp", "caster", "fire", ["Smokes at You", "Drips", "Wasn't Ready"], CAKE),
+    "The Stubborn Candle": _m("humanoid_caster", 24, 24, "di_flamekeeper", "boss", "fire", ["Goes Right Down", "Comes Back Up", "Missed One"], CAKE, 2.3),
 }
-HEAVY = {"The Pony That Got Too Big": "Thinks He's a Lap Dog", "The Small Print": "Clause Nineteen", "The Wish to Be Left Alone": "Slams the Lid", "The Wish With No Penny": "Comes Down on You", "The Last Breath Somebody Wished On": "Lets It All Go", "The Frog, Not a Prince": "Leaps to His Conclusion", "The Candle That Won't Go Out": "Happy Birthday to Him"}
-HEROIC_ONLY = ("The Last Breath Somebody Wished On",)
+HEAVY = {"The Oversized Pony": "Thinks He's a Lap Dog", "The Small Print": "Clause Nineteen", "The Wish to Be Left Alone": "Slams the Lid", "The Wish With No Penny": "Comes Down on You", "The Birthday Breath": "Lets It All Go", "The Wishing Frog": "Leaps to His Conclusion", "The Stubborn Candle": "Happy Birthday to Him"}
+HEROIC_ONLY = ("The Birthday Breath",)
 TABLES = {
-    PENNY: {"open_zone": {"Nearly a Pony": 4, "Wish That It'd Stop Raining": 3, "Green on the Copper": 2}, "subzones": {
-        "Ha'penny": None, "Under the Rope": {"Nearly a Pony": 6, "Wish That It'd Stop Raining": 3}, "Her Crown": {"Green on the Copper": 5, "Nearly a Pony": 3, "The Wish for a Million Gold": 0}, "The Penny Shore": {"Green on the Copper": 6, "Wish That It'd Stop Raining": 2},
-        "Her Nose": {"Nearly a Pony": 6, "Green on the Copper": 3}, "The Date": {"Wants His Penny Back": 8, "Green on the Copper": 2, "Longshanks Grubb": 0}, "Her Good Name": {"Wish to Be a Bit Taller": 6, "Wish That It'd Stop Raining": 5}}},
-    STAR: {"open_zone": {"Moth, Following a Star": 4, "Wish That Nobody Heard": 3}, "subzones": {
-        "Last Resort": None, "The Near Point": {"Moth, Following a Star": 6, "Wish That Nobody Heard": 3}, "The Star": {"Moth, Following a Star": 5, "Wish That Nobody Heard": 4}, "The High Tail": {"Spark Off the Tail": 6, "Said It in Anger": 5, "The First Star Tonight": 0},
-        "The Middle Tail": {"Wish That Nobody Heard": 6, "Said It in Anger": 4, "The Wish That Everybody'd Be Quiet": 0}, "The Low Tail": {"Hired to Fetch It Back": 7, "Spark Off the Tail": 2}, "The Far End": {"Spark Off the Tail": 4, "Moth, Following a Star": 4}}},
+    PENNY: {"open_zone": {"Half-Wished Pony": 4, "Rainy Day Wish": 3, "Green on the Copper": 2}, "subzones": {
+        "Ha'penny": None, "Under the Rope": {"Half-Wished Pony": 6, "Rainy Day Wish": 3}, "Her Crown": {"Green on the Copper": 5, "Half-Wished Pony": 3, "The Wish for a Million Gold": 0}, "The Penny Shore": {"Green on the Copper": 6, "Rainy Day Wish": 2},
+        "Her Nose": {"Half-Wished Pony": 6, "Green on the Copper": 3}, "The Date": {"Penny Thief": 8, "Green on the Copper": 2, "Longshanks Grubb": 0}, "Her Good Name": {"Tall Wish": 6, "Rainy Day Wish": 5}}},
+    STAR: {"open_zone": {"Stargazing Moth": 4, "Unheard Wish": 3}, "subzones": {
+        "Last Resort": None, "The Near Point": {"Stargazing Moth": 6, "Unheard Wish": 3}, "The Star": {"Stargazing Moth": 5, "Unheard Wish": 4}, "The High Tail": {"Spark Off the Tail": 6, "Angry Wish": 5, "The First Star Tonight": 0},
+        "The Middle Tail": {"Unheard Wish": 6, "Angry Wish": 4, "The Wish for Quiet": 0}, "The Low Tail": {"Hired Wish-Diver": 7, "Spark Off the Tail": 2}, "The Far End": {"Spark Off the Tail": 4, "Stargazing Moth": 4}}},
 }
 _N = {"ore_tin": 3, "ore_silver": 4, "ore_iron": 2, "herb_liferoot": 5, "herb_bruiseweed": 3, "herb_wild_steelbloom": 2, "wood_goldenleaf_tree": 3}
 NODES = {"sunken_queen": {"slots": 24, "active_percent": 0.45, "table": _N}, "falling_star": {"slots": 20, "active_percent": 0.45, "table": {**_N, "ore_iron": 4, "ore_gold": 1}}}
@@ -86,27 +86,27 @@ def _w(k):
 POOLS = {
     "The Wish for a Million Gold": [("Mansion Door Breastplate", "chest", "of the Defender", _a("plate"), S), ("Money Brick", "main_hand", "of the Champion", _w("mace_1h"), S), ("Bulging Money Belt", "waist", "of the Monkey", _a("leather"), A), ("Gold Piece Ring", "ring", "of the Invoker", None, I)],
     "Longshanks Grubb": [("Bottom Ladder Rung", "two_hand", "of the Hunt", _w("polearm"), A), ("Climbing Boots", "feet", "of the Tiger", _a("leather"), A), ("Grubb's Wide Hat", "head", "of the Eagle", _a("mail"), Y), ("Bottled Hope", "neck", "of the Restorer", None, H)],
-    "The Wish That Everybody'd Be Quiet": [("Rusty Weekend Gauntlets", "hands", "of the Champion", _a("plate"), S), ("Earmuff Hood", "head", "of the Sorcerer", _a("cloth"), I), ("Two-Handed Silencer", "two_hand", "of the Defender", _w("mace_2h"), S), ("Ten Minute Ring", "ring", "of the Prophet", None, H)],
+    "The Wish for Quiet": [("Rusty Weekend Gauntlets", "hands", "of the Champion", _a("plate"), S), ("Earmuff Hood", "head", "of the Sorcerer", _a("cloth"), I), ("Two-Handed Silencer", "two_hand", "of the Defender", _w("mace_2h"), S), ("Ten Minute Ring", "ring", "of the Prophet", None, H)],
     "The First Star Tonight": [("Evening Star Wand", "ranged", "of the Sorcerer", _w("wand"), I), ("First Star Shawl", "back", "of the Restorer", _a("cloth"), H), ("Star-Lit Hauberk", "chest", "of the Hunt", _a("mail"), A), ("Finders Keepers Pendant", "neck", "of the Champion", None, S)],
-    "The Pony That Got Too Big": [("Big Pink Ribbon", "waist", "of the Prophet", _a("cloth"), H), ("Unwanted Tusk", "main_hand", "of the Champion", _w("sword_1h"), S), ("Woolly Shoulders", "shoulder", "of the Tiger", _a("leather"), A), ("Garden Gate Greaves", "legs", "of the Champion", _a("plate"), S)],
+    "The Oversized Pony": [("Big Pink Ribbon", "waist", "of the Prophet", _a("cloth"), H), ("Unwanted Tusk", "main_hand", "of the Champion", _w("sword_1h"), S), ("Woolly Shoulders", "shoulder", "of the Tiger", _a("leather"), A), ("Garden Gate Greaves", "legs", "of the Champion", _a("plate"), S)],
     "The Small Print": [("Rolled-Up Clause", "main_hand", "of the Invoker", _w("dagger"), I), ("Fine Print Robe", "chest", "of the Sorcerer", _a("cloth"), I), ("Clerk's Sharp Cuffs", "wrist", "of the Monkey", _a("mail"), A), ("Ink-Black Leggings", "legs", "of the Tiger", _a("leather"), A)],
     "The Wish to Be Left Alone": [("Inner Lid Shield", "off_hand", "of the Defender", _w("shield"), S), ("Pulled-Up Covers", "back", "of the Prophet", _a("cloth"), H), ("Do Not Disturb Mask", "head", "of the Champion", _a("plate"), S), ("Bedroom Door Bolt", "main_hand", "of the Hunt", _w("mace_1h"), A)],
     "The Wish With No Penny": [("Turn-Taking Stick", "two_hand", "of the Restorer", _w("staff"), H), ("Four Hundred People's Breastplate", "chest", "of the Champion", _a("plate"), S), ("Plain Stranger's Mantle", "shoulder", "of the Eagle", _a("mail"), Y), ("Unloosed Bow", "ranged", "of the Hunt", _w("bow"), A)],
-    "The Last Breath Somebody Wished On": [("Candle Blower's Pipe", "two_hand", "of the Sorcerer", _w("staff"), I), ("Puffed-Cheek Mask", "head", "of the Tiger", _a("leather"), A), ("Slippers of Seven O'Clock", "feet", "of the Prophet", _a("cloth"), H), ("Stalk-Green Greaves", "legs", "of the Defender", _a("plate"), S)],
-    "The Frog, Not a Prince": [("Coronet of the Bucket", "head", "of the Restorer", _a("cloth"), H), ("Webbed Gauntlets", "hands", "of the Hunt", _a("mail"), A), ("Royal Lily Pad", "off_hand", "of the Eagle", _w("shield"), X), ("Frog Prince's Ring", "ring", "of the Monkey", None, A)],
-    "The Candle That Won't Go Out": [("Hundred-Year Wick", "ranged", "of the Invoker", _w("wand"), I), ("Icing-Stiff Boots", "feet", "of the Champion", _a("plate"), S), ("Wedding Cake Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Birthday Sash", "waist", "of the Prophet", _a("cloth"), H)],
+    "The Birthday Breath": [("Candle Blower's Pipe", "two_hand", "of the Sorcerer", _w("staff"), I), ("Puffed-Cheek Mask", "head", "of the Tiger", _a("leather"), A), ("Slippers of Seven O'Clock", "feet", "of the Prophet", _a("cloth"), H), ("Stalk-Green Greaves", "legs", "of the Defender", _a("plate"), S)],
+    "The Wishing Frog": [("Coronet of the Bucket", "head", "of the Restorer", _a("cloth"), H), ("Webbed Gauntlets", "hands", "of the Hunt", _a("mail"), A), ("Royal Lily Pad", "off_hand", "of the Eagle", _w("shield"), X), ("Frog Prince's Ring", "ring", "of the Monkey", None, A)],
+    "The Stubborn Candle": [("Hundred-Year Wick", "ranged", "of the Invoker", _w("wand"), I), ("Icing-Stiff Boots", "feet", "of the Champion", _a("plate"), S), ("Wedding Cake Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Birthday Sash", "waist", "of the Prophet", _a("cloth"), H)],
 }
 LORE = {
     DANDY: "There are some wishes that can't be granted, and it isn't anybody's fault. They won't throw them away. They built a hall up here, at the top of the star, and they light a lamp for each one, and somebody comes round and reads them out, once a year. It's been empty of people for years. It isn't empty now.",
     BUCKET: "Everything that gets granted goes back up in this. It's been coming up crooked since Tuesday, and a man in Taurajo leaned over and looked down the well, and something looked up at him and asked if he was a princess.",
     CAKE: "He took a great big breath, and he got four of them. If you leave one then it doesn't count. It's been waiting on the end of a star for a hundred years for somebody to come and finish it off.",
-    "The Pony That Got Too Big": "She'd asked for a pony, and she was four, and they couldn't find one. They sent what they'd got. He was very small when he set out. They had to fetch him back in the end, through the roof, and they built him a stable here, and he's never understood what he did.",
+    "The Oversized Pony": "She'd asked for a pony, and she was four, and they couldn't find one. They sent what they'd got. He was very small when he set out. They had to fetch him back in the end, through the roof, and they built him a stable here, and he's never understood what he did.",
     "The Small Print": "It got into a wish for a long life. It was only one line, and nobody read it out, and the man's still alive, if you can call it that. They took it out of the world and locked it up here. It's got hold of a pen.",
     "The Wish to Be Left Alone": "Everybody's made this one. They've mostly changed their minds by supper. This is the one that didn't. It got exactly what it asked for, and it's got the lid down, and it's been listening for somebody's feet on the stairs ever since.",
     "The Wish With No Penny": "Four hundred people lay awake on the one night, and they thought the same thing, and not one of them would have dreamed of saying so. It doesn't know whose it is. It's been round and asked, and they all looked at their shoes.",
-    "The Last Breath Somebody Wished On": "He'd saved it up. He wished with the very last of it, and it was for somebody else, and it came up here too late to be any good to her. It's gone round and round this room ever since. It's trying to get back in.",
-    "The Frog, Not a Prince": "He wished that he was a prince, and they wrote back and said no. He's had some cards printed. He's got a very good speaking voice, and he'll tell you all about the palace, if you'll just come a little bit closer.",
-    "The Candle That Won't Go Out": "There were five of them, and he's the one in the middle. He saw the others go, and he ducked. He's been burning in there for a hundred years, and he thinks that he's won, and he can't think why nobody's cheering.",
+    "The Birthday Breath": "He'd saved it up. He wished with the very last of it, and it was for somebody else, and it came up here too late to be any good to her. It's gone round and round this room ever since. It's trying to get back in.",
+    "The Wishing Frog": "He wished that he was a prince, and they wrote back and said no. He's had some cards printed. He's got a very good speaking voice, and he'll tell you all about the palace, if you'll just come a little bit closer.",
+    "The Stubborn Candle": "There were five of them, and he's the one in the middle. He saw the others go, and he ducked. He's been burning in there for a hundred years, and he thinks that he's won, and he can't think why nobody's cheering.",
 }
 TOWN = dict(
     map=TW, inn="wsh_innkeeper", trainers={"wsh_cook": ["cooking"], "wsh_clerk": ["enchanting"], "wsh_sorter": ["mining", "jewelcrafting"]},

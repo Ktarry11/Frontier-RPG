@@ -22,8 +22,8 @@ FETCH_DROPS = {
     "Roof-Dropper": [("lskq_hook", "Climbing Claw", "It'd hold your weight, and it held theirs.")],
 }
 CALLED = {"Lamp Eel": "eels", "Blackwater Clinger": "clingers", "Causeway Owl": "owls", "Wick-Snatcher": "wick-snatchers", "Dripstone Walker": "dripstone", "Roof-Dropper": "roof-droppers", "Bailiff of the Count": "bailiffs", "Star-Taker": "star-takers", "Dust Moth": "dust moths", "Silk-Mite": "silk-mites",
-          "Dry-Lake Digger": "diggers", "Patch of Dark": "patch of dark", "Soot Bat": "bats", "Chimney Crawler": "crawlers", "Nursery Grub": "grubs", "Something Half Done": "half done", "Miss Pinn, Who Does the Labels": "Miss Pinn", "The Astronomer Royal, Still Counting": "the Astronomer Royal",
-          "Auntie, Who's Nearly Done": "Auntie", "Bailiff Morrow, With the Big Net": "Bailiff Morrow", "The Moth That Wouldn't Keep Still": "wouldn't keep still", "The Night Porter": "Night Porter", "The Jar That Was Left Open": "jar", "Whoever Put the Cork In": "put the cork in"}
+          "Dry-Lake Digger": "diggers", "Patch of Dark": "patch of dark", "Soot Bat": "bats", "Chimney Crawler": "crawlers", "Nursery Grub": "grubs", "Half-Stuffed Beast": "half done", "Miss Pinn": "Miss Pinn", "The Astronomer Royal": "the Astronomer Royal",
+          "Auntie": "Auntie", "Bailiff Morrow": "Bailiff Morrow", "The Moth That Wouldn't Keep Still": "wouldn't keep still", "The Night Porter": "Night Porter", "The Open Jar": "jar", "The Corker": "put the cork in"}
 
 FIGHTS = {
     "lsk_lids_on": dict(zone=SKY, at=[134, 100], radius=5, level=45, waves=[["Wick-Snatcher", "Wick-Snatcher"], ["Wick-Snatcher", "Wick-Snatcher", "Causeway Owl"], ["Wick-Snatcher", "Wick-Snatcher", "Wick-Snatcher"]], where="the east side of Lampblack, by the winch",
@@ -136,28 +136,28 @@ QUESTS = [
     Q("lsk_a_draft", "If There's a Draft", LUKA, "Draft-Finder's", 44, 46,
       "In the club we've got a rule: if there's a draft, then there's a door. I've been sitting at this hole for a month. There's air coming out of it, and it smells of outside! It's only a little bit, like somebody's got their thumb over the end. You say that there's a thing with wings that wants to go up. I'd like to go up too. I'd like it very much. "
       "It's full of crawlers and bats, and I'm a biology teacher. Go up and see what's blocking it, and if somebody put the cork in then ask him to take it out.",
-      [boss("Whoever Put the Cork In", FL), kill("Chimney Crawler", 5, zone=FL), kill("Soot Bat", 4, zone=FL)],
+      [boss("The Corker", FL), kill("Chimney Crawler", 5, zone=FL), kill("Soot Bat", 4, zone=FL)],
       "I'll hold the rope. I'm good at holding the rope.",
       "He did it because he was cold? It was a hundred years ago, and he had a draft on his neck, so he shut the sky?\n\nI'm going to laugh about that, but not today. So it's a cork. It's only a cork! It's as big as a church, and it's got a ring in the top. I've got four hundred metres of rope, and I've been wondering what for.",
       L, nxt="lsk_forty_thousand_keys"),
     Q("lsk_forty_thousand_keys", "Forty Thousand Locks", EMMET, "Lock-Picker's", 47, 49,
       "You're going to let them out, aren't you? You can't do it yet. He's got four hundred in there, in the Cabinet, and some of them aren't finished. If the rest go and those don't, then they'll be the only ones. I know that building. I know which stair creaks. The assistants have got the case keys on a ring, and the Night Porter's got the front door, and it's Miss Pinn who's got the pins. "
       "I walked out once. I should've walked out with my arms full. Would you go in for me?",
-      [boss("The Night Porter", CB), boss("Miss Pinn, Who Does the Labels", CB), fetch("lskq_key", 4)],
+      [boss("The Night Porter", CB), boss("Miss Pinn", CB), fetch("lskq_key", 4)],
       "She'll be very nice to you. Don't let her measure you.",
       "That's her best pin. She used to let us sharpen it, if we'd been good.\n\nI've sent Perrin round to start on the cases. He was on his break outside, and he's a decent lad, he's only slow to make up his mind. There's one in the Pinning Room that's been making a noise. I'd leave that one till last.",
       L, nxt="lsk_keep_still"),
     Q("lsk_keep_still", "The Moth That Wouldn't Keep Still", PERRIN, "Unpinned", 48, 50,
       "I've got the first gallery open! They're just sitting on the tops of the cases, drying off. It's like being in a cloud. But there's the big one. He hatched with a pin through him, and he wouldn't keep still, and he won't let me near him. He's broken eleven cases, and there's things in the other ones. And somebody's left the lid off a jar in the Killing Jars, and it's got up and it's walking around. "
       "He's in such a lot of pain. I don't think that you can help him. I think that you'd better stop him, and I'm sorry, I can't do it.",
-      [boss("The Moth That Wouldn't Keep Still", CB), boss("The Jar That Was Left Open", CB)],
+      [boss("The Moth That Wouldn't Keep Still", CB), boss("The Open Jar", CB)],
       "I held the net for that one. I'd like you to know that.",
       "Was it quick? You can say that it was quick.\n\nI've written him a label. I didn't put a number on it. It only says that he was a very good flier. I'm going to hang it up outside, somewhere high.",
       D, nxt="lsk_still_counting"),
     Q("lsk_still_counting", "Still Counting", EMMET, "Royal", 48, 50,
       "There's only the Dome now. I'm not frightened of the Astronomer Royal, I'm frightened of what he'll say. He'll be up there with the glass, and he'll be at about thirty thousand, and he won't hear you come in. He was kind to me, you know. He showed me how to look next to a thing so that you can see it. He watched his whole sky come loose, when the world broke, and he's been trying to hold on to this one with both hands. "
       "He won't stop. I think that he can't. Will you go up and stop him?",
-      [boss("The Astronomer Royal, Still Counting", CB)],
+      [boss("The Astronomer Royal", CB)],
       "If he asks you what number you got, then I'd say that you lost count.",
       "He's stopped, then.\n\nI used to think that I'd be glad. What would you have said to him, if he'd have listened? I'd like to write it in the book, on the last line, where the number goes.",
       L, nxt="lsk_the_last_line"),
@@ -243,7 +243,7 @@ QUESTS = [
     Q("lsk_when_it_goes", "When It Goes", NAN, "Bright-Week", 45, 48,
       "He went dark on Sunday. I'd been told, so I was ready. It's all right. There's a bit of thread hanging down, and there's a bundle on the end of it, and it swings. But there are bailiffs about, and there's one called Bailiff Morrow, and he's got the biggest net of the lot, and he's written it down in his book. I saw him do it. He licked his pencil. He's out on the Low Shelf, in the dark part, and he said that he'd be along on Friday. "
       "I've never wished any harm to anybody. I'd like it if he didn't get to Friday.",
-      [kill("Bailiff Morrow, With the Big Net", 1, zone=D), kill("Bailiff of the Count", 5, zone=D)],
+      [kill("Bailiff Morrow", 1, zone=D), kill("Bailiff of the Count", 5, zone=D)],
       "I'll sit here. If it hatches then somebody ought to be here.",
       "It was last night! I'd nodded off, and I felt something on my hand.\n\nIt was sat there, as big as a coat, all wet. It looked at me. I told it about my day. Then it went up, and it was off along the roof with the others. I'll come up here tomorrow just the same. There's a very little one, look, right next to where he was.",
       L, requires_quests=["lsk_the_one_that_wasnt_there", "lsk_what_drips"]),
@@ -261,10 +261,10 @@ QUESTS = [
       "Don't look down. It's the same as looking up, and that's worse.",
       "They'll do nicely. I've put one by every tenth rung, and it's a lovely thing to hold on to, as well.\n\nThe caver lad came up with me this morning. He got as far as the last hundred, and you could see a bit of blue. He just hung there. I didn't say anything. You'd be surprised how often it's the last hundred that they can't do.",
       L),
-    Q("lsk_the_bird", "The Bird They Named It After", ANSELM, "Long-Legged", 44, 46,
-      "My grandfather didn't only make it up, you know. There was a heron. He was here before anybody was, and he stood on the Plough, on one leg, and he fished for stars. He'd stab at the reflections. He never got one, and he never stopped. Grandfather put him on the chart because he thought that it was the bravest thing that he ever saw. Well, he's still there. That's The Bird They Named It After, and he's stabbed the ferry. "
+    Q("lsk_the_bird", "The Namesake Bird", ANSELM, "Long-Legged", 44, 46,
+      "My grandfather didn't only make it up, you know. There was a heron. He was here before anybody was, and he stood on the Plough, on one leg, and he fished for stars. He'd stab at the reflections. He never got one, and he never stopped. Grandfather put him on the chart because he thought that it was the bravest thing that he ever saw. Well, he's still there. That's The Namesake Bird, and he's stabbed the ferry. "
       "He's blind now, and he's gone strange, and he can't tell a lamp from a star. I can't do it. I've got him over my bed.",
-      [kill("The Bird They Named It After", 1, zone=L)],
+      [kill("The Namesake Bird", 1, zone=L)],
       "He goes for the light. I'd leave your lamp behind.",
       "I went and got him, and I put him in the water by the Plough, where he liked to stand.\n\nIt's a funny thing. When he'd gone under, there was one light there that didn't move with the ripples. I'll swear to that. I leaned over to have a look, and it went out. I think that he had one after all.",
       L),
@@ -286,7 +286,7 @@ QUESTS = [
     Q("lsk_auntie", "Auntie", IONNA, "Twice-Wound", 46, 48,
       "There's a big one, in behind the Nursery. She hangs on one thread, and she's been spinning in there for a year. All of the small ones go to her first. I call her Auntie. She was lovely. But it's gone bad in there, with the air as it is. The grubs have started to spin on top of each other, and there are some that came out half done, and she's wound them all in, and she's winding still. She doesn't know when to stop. She had me by the foot. "
       "I don't want to say it. She's never going to finish. Somebody's got to let the little ones out from under her.",
-      [boss("Auntie, Who's Nearly Done", SP), kill("Nursery Grub", 5, zone=SP), kill("Something Half Done", 4, zone=SP)],
+      [boss("Auntie", SP), kill("Nursery Grub", 5, zone=SP), kill("Half-Stuffed Beast", 4, zone=SP)],
       "She'll be nice about it. She'll be nice right up until you can't move your arms.",
       "I cut the thread, after. It took me all night, with the one arm.\n\nThere were nineteen in there that were still going. I've got them in a row on my cot. They're all humming, and they're all humming the same thing. I don't have to sleep, so I've said that I'll sit up. I expect that they'll want to be told what to do.",
       D),

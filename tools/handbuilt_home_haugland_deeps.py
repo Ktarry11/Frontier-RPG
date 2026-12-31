@@ -2,7 +2,7 @@
 Hand-built: Haugland's dungeon and its two caves (docs/haugland_brief.md, 27 Dec 2026).
 
 THE LONG BARROW (204x172), level 60 ...... a passage, and rooms off it to either side, the way that they were always built, and there's a king at the end of it who's been getting the vote out
-    The Passage   1 The Doorkeeper, Who Wants Your Name   The Double Bed: 2 Two Kings in the One Bed   The Counting Room: 3 The Show of Hands   The Grave Goods: 4 The Worm on the Grave Goods   The End of the Passage: 5 King Skuli, Who's Got the Votes   The Back Room (heroic only)
+    The Passage   1 The Doorkeeper   The Double Bed: 2 The Two Buried Kings   The Counting Room: 3 The Show of Hands   The Grave Goods: 4 The Worm on the Grave Goods   The End of the Passage: 5 King Skuli   The Back Room (heroic only)
 THE HANGING GRAVES (128x128), 60 ......... the oldest, on their ropes, and there's nothing under them
 THE CROWNED SETT (124x120), 60 ........... they dug in from the side
 
@@ -76,7 +76,7 @@ PLANS[BARROW] = dict(
                   **contours("lodge", [(102, 112, 14, 9)], [("kerb", 1.12), ("flag", 1.0), ("kerb", .5)], .02, 3), "bed": ("wool", _box(44, 111, 17, 11)), "bedline": ("rug", _line([(44, 99), (44, 123)], .7)), "pillow1": ("chalk", _box(36, 103, 5, 2.6)), "pillow2": ("chalk", _box(52, 103, 5, 2.6)),
                   **heaps("hoard", [("gold", 150, 58, 11), ("gold", 164, 48, 8), ("gold", 138, 52, 6), ("gold", 172, 54, 5), ("gold", 152, 46, 5)], 9), **petals("dais", 94, 38, 17, 15, [("kerb", 1.0), ("slab", .86), ("rug", .66), ("kerb", .34)], 8, .05)},
     glows=[("earth", (255, 206, 96), 5.0, .12), ("dark", (120, 210, 190), 6.0, .10), ("flag", (255, 190, 110), 5.0, .05)],
-    bosses=[(102, 112, "The Doorkeeper, Who Wants Your Name"), (44, 112, "Two Kings in the One Bed"), (160, 112, "The Show of Hands"), (154, 54, "The Worm on the Grave Goods"), (94, 38, "King Skuli, Who's Got the Votes"), (28, 40, "The Teller, Who's Still Counting")], final="King Skuli, Who's Got the Votes",
+    bosses=[(102, 112, "The Doorkeeper"), (44, 112, "The Two Buried Kings"), (160, 112, "The Show of Hands"), (154, 54, "The Worm on the Grave Goods"), (94, 38, "King Skuli"), (28, 40, "The Teller")], final="King Skuli",
     dressing=[("th_crystal_torch", 90, 164, 6, "core"), ("th_crystal_torch", 114, 164, 6, "core"), ("th_crystal_torch", 90, 146, 6, "core"), ("th_crystal_torch", 114, 146, 6, "core"), ("th_war_banner", 84, 104, 8, "core"), ("th_war_banner", 120, 104, 8, "core"), ("th_ancestor", 74, 26, 11, "core"), ("th_ancestor", 114, 26, 11, "core"), ("th_war_banner", 94, 20, 9, "core"), ("th_gong", 146, 128, 6, "core"), ("th_barrel_and_mug", 136, 62, 6, "core")], bits=[], chests=[(60, 128), (176, 42), (182, 112)],
 )
 _HUNG = [(40, 40), (58, 34), (76, 38), (90, 48), (34, 58), (92, 66), (52, 52), (74, 56), (48, 72), (80, 74)]
@@ -87,7 +87,7 @@ PLANS[GRAVES] = dict(
     floors={"flag": ("moonglade/ground/mg_barrow_flags", 1.10), "ledge": (TH + "studded_slabs", .92), "sky": (TH + "open_sky", 1.12), "net": ("caelora/ground/cs_rope_net", .86), "box": (TH + "tarred_planks", 1.30), "rope": (TH + "stubble", 1.24)}, walls={"wall": (TH + "scree", .56)},
     floor_shapes={**contours("drop", [(64, 54, 33, 23)], [("sky", 1.10)], .05, 5), "walk1": ("net", _line([(64, 84), (64, 26)], 3.4)), "walk2": ("net", _line([(24, 56), (104, 56)], 3.2)), "mid": ("net", _box(64, 55, 13, 9.5, n=4)),
                   **{f"rope{i}": ("rope", _line([(x, y - 9), (x, y)], .34)) for i, (x, y) in enumerate(_HUNG)}, **{f"box{i}": ("box", _box(x, y, 1.9, 4.0, .12 * ((i % 3) - 1), 6)) for i, (x, y) in enumerate(_HUNG)}},
-    glows=[("ledge", (190, 220, 255), 5.0, .10)], bosses=[(64, 54, "What's Been at the Ropes")], final="What's Been at the Ropes", fixed_spawns=False, dressing=[("th_crystal_torch", 54, 104, 6, "core"), ("th_crystal_torch", 74, 104, 6, "core")], bits=[], chests=[(26, 40), (102, 40)],
+    glows=[("ledge", (190, 220, 255), 5.0, .10)], bosses=[(64, 54, "The Rope Gnawer")], final="The Rope Gnawer", fixed_spawns=False, dressing=[("th_crystal_torch", 54, 104, 6, "core"), ("th_crystal_torch", 74, 104, 6, "core")], bits=[], chests=[(26, 40), (102, 40)],
 )
 PLANS[SETT] = dict(
     seed=6703,
@@ -98,7 +98,7 @@ PLANS[SETT] = dict(
     glows=[("flag", (255, 206, 96), 4.0, .10)], bosses=[(62, 33, "The Badger With the Crown On")], final="The Badger With the Crown On", fixed_spawns=False, dressing=[("ashx_frost_sarcophagus", 50, 24, 7, "core"), ("th_ancestor", 76, 24, 10, "core")], bits=[], chests=[(22, 78), (102, 78)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-HV, OG, LH, DH = "Hired Vote", "Guard Who Wasn't Relieved", "Loose Hand", "Harper Who Went In With Him"
+HV, OG, LH, DH = "Hired Vote", "Tired Guard", "Loose Hand", "Buried Harper"
 TRASH = {BARROW: [(102, 154, (HV, HV, HV)), (96, 142, (OG, HV, OG)), (108, 132, (HV, DH, HV, HV)), (84, 116, (OG, OG, LH)), (120, 108, (LH, LH, LH, OG)), (74, 112, (OG, DH, OG)), (30, 100, (DH, OG, DH)), (58, 126, (HV, DH, HV, OG)), (134, 112, (LH, HV, LH)), (174, 98, (LH, LH, HV, LH)), (150, 124, (LH, HV, LH, HV)), (158, 86, (OG, LH, OG, LH)), (170, 58, (HV, OG, HV)), (134, 58, (OG, DH, OG, HV)), (112, 34, (OG, HV, DH, OG)), (76, 52, (HV, HV, DH, OG)), (82, 28, (OG, DH, HV, OG)), (52, 40, (DH, DH, DH))]}
 
 

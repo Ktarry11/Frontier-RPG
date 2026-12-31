@@ -14,17 +14,17 @@ REED, ILSA, MOURNER = "tarren_mill_miller", "hbw_purgation_castaway", "sepulcher
 STARTER_DROPS = {"Barrel Rustler": [("bkwq_bottle", "Bottle Going the Wrong Way", "There's a letter in it. It was thrown into the sea off Southshore, and it's addressed to 'Whoever's Downstream'.", 0.25)]}
 STARTER_IDS = {"bkwq_bottle": "bkw_message_in_a_bottle"}
 FETCH_DROPS = {
-    "Uphill Eel": [("bkwq_eel", "Uphill Eel, Coiled", "It's coiled the other way to the ones that you're used to.")],
+    "Uphill Eel": [("bkwq_eel", "Coiled Uphill Eel", "It's coiled the other way to the ones that you're used to.")],
     "Barrel Rustler": [("bkwq_barrel", "Barrel With a Name on It", "It says 'Halfsack, Millward, This Way Up'.")],
     "Salted Scarecrow": [("bkwq_straw", "Salt-Stiff Straw", "It rings a bit, if you flick it.")],
     "Crag Ram": [("bkwq_wool", "Tuft of Crag Wool", "It's caught on the horn. It smells of ram, and a bit of thyme.")],
     "Haulage Toll-Man": [("bkwq_receipt", "Haulage Receipt", "It's for a hundred weight of iron. In the box for 'Cost', somebody's drawn a smile.")],
-    "Deckhand Who Stayed On": [("bkwq_button", "Company Button", "It's got three stars on it, and it's still got a bit of thread.")],
+    "Loyal Deckhand": [("bkwq_button", "Company Button", "It's got three stars on it, and it's still got a bit of thread.")],
     "Mudflat Murloc": [("bkwq_cleat", "Brass Cleat", "It's been polished, and then somebody's worn it as a hat.")],
 }
 CALLED = {"Homesick Crab": "crabs", "Uphill Eel": "eels", "Barrel Rustler": "rustlers", "Mudflat Murloc": "murlocs", "Salted Scarecrow": "scarecrows", "Cider-Drunk Boar": "boars", "Wayward Wave": "waves", "Crag Ram": "rams", "Haulage Toll-Man": "goblins", "Haulage Ganger": "gangers",
-          "Bank-Side Stone": "stones", "Deckhand Who Stayed On": "deckhands", "Pump Fitter": "goblins", "Grit in the Works": "grit", "Paying Tenant": "tenants", "Pool Shrimp": "shrimp", "Mags Rustbucket, in the Big Suit": "diving suit", "The Shoal, All Together": "shoal", "Captain Oakes, Still Going Down": "captain",
-          "Old Mother Tarn, Who Wants It Back": "Old Mother Tarn", "The Landlord of the Low Tide": "Landlord", "The Gull That Owns the Bridge": "gull", "The Convenience": "Convenience", "Ganger Brakk, Paid by the Ton": "Brakk", "The Ram at the Top": "ram", "Hill Herring": "fish"}
+          "Bank-Side Stone": "stones", "Loyal Deckhand": "deckhands", "Pump Fitter": "goblins", "Grit in the Works": "grit", "Paying Tenant": "tenants", "Pool Shrimp": "shrimp", "Mags Rustbucket": "diving suit", "The Great Shoal": "shoal", "Captain Oakes": "captain",
+          "Old Mother Tarn": "Old Mother Tarn", "The Landlord of the Low Tide": "Landlord", "The Bridge Gull": "gull", "The Convenience": "Convenience", "Ganger Brakk": "Brakk", "The Ram at the Top": "ram", "Hill Herring": "fish"}
 
 FIGHTS = {
     "bkw_hold_the_net": dict(zone=VALLEY, at=[92, 60], radius=5, level=20, waves=[["Barrel Rustler", "Barrel Rustler"], ["Barrel Rustler", "Barrel Rustler", "Uphill Eel"], ["Barrel Rustler", "Barrel Rustler", "Barrel Rustler"]], where="the west bank under the Up-Falls",
@@ -158,7 +158,7 @@ QUESTS = [
     Q("bkw_the_big_suit", "The Big Suit", IFEOMA, "Font-Diver's", 21, 24,
       "There's a way in under Tarn's Head, behind the fall. I went in as far as I dared. It's a temple. I'm quite serious, it's got pillars. It's got everything in it that the sea ever lost, and there's a goblin in a diving suit who's going through it with a sack. She was sent to find out what's wrong with the river, and I think that she knows, and I think that she's not going to tell anybody until she's finished. "
       "Past her it's all fish. There's one shoal in there that must be ten thousand strong, and it's stopped being a lot of fish. It's started being one thing. You won't get past the font with that in the way.",
-      [boss("Mags Rustbucket, in the Big Suit", C), boss("The Shoal, All Together", C), kill("Hill Herring", 6, zone=C)],
+      [boss("Mags Rustbucket", C), boss("The Great Shoal", C), kill("Hill Herring", 6, zone=C)],
       "Don't chip the blue tiles, if you can help it. Somebody laid those.",
       "I've got her report. It says 'Still Looking', and it's got a list of prices on the back.\n\nI felt bad about the fish. They only stuck together because they were frightened. There's a lady by the ship on the east side who'd like a word before you go any further. She's got a friend in there.",
       U, nxt="bkw_eyes_shut_q"),
@@ -172,14 +172,14 @@ QUESTS = [
     Q("bkw_i_have_the_ship", "I Have the Ship", VOSS, "Watch-Relief", 22, 24,
       "The captain's round on the east side, where the pillars have come down. The floor's all on a slant. That'd suit him, it's like a deck in a gale. He'll draw on you, because you're coming up the side without permission, and I'd let him. He's been waiting a year for something to happen to him. His men are with him, the ones that I'd have trusted with anything, and they'll go where he goes. They always did. "
       "I'll be right behind you. I'll wait until he's down on one knee, and then I'm going to go and do my job.",
-      [boss("Captain Oakes, Still Going Down", C)],
+      [boss("Captain Oakes", C)],
       "If he salutes, then salute him back. I'd take it as a kindness.",
       "He opened his eyes. He looked at me, and he looked at the pillars, and he said, 'Voss, are we in a church?'\n\nI said that we were, and then I said it, the way it's written, and I didn't get a word wrong. He thought about it for a bit, and he gave me the ship. And he sat down, and he let go of all of it, and then it was only a coat.\n\nI've got the ship. I'm going to see about some oxen.",
       U, nxt="bkw_old_mother_tarn"),
     Q("bkw_old_mother_tarn", "Old Mother Tarn", ALDITH, "Tarn-Keeper's", 22, 24,
       "There's only her left. You'd think I'd know what to tell you, wouldn't you? I've got her in my name. My grandmother used to talk to her while she swept. She said that Tarn never asked for anything, and that you wanted to watch people like that, because one day they'd stop. She's called in every drop that she ever gave. The whole sea came with it. She can't hold that. She'll split this hill, and it'll all go down at once, and there's a town at the bottom. "
       "You'll have to make her let go. She won't hear anybody until she does. Go up to the top step, and don't be kind too early.",
-      [boss("Old Mother Tarn, Who Wants It Back", C)],
+      [boss("Old Mother Tarn", C)],
       "Come back and tell me what she looks like. We've only ever had the one side of the conversation.",
       "She's put it down, then. She's just sat there? What did she say?\n\n'Is it the first of the year?'\n\nOh, you poor old thing. Give me a minute, would you? Then we've got to decide what we're going to do, and there's two of us up here with very different ideas, and I'm afraid it's you who she's met.",
       U),
@@ -289,7 +289,7 @@ QUESTS = [
     Q("bkw_the_best_cider", "The Best Cider", ROSAMUND, "Pike's", 18, 21,
       "I ought to be ruined. There's sea in the roots, and it's right up in the apples, and you'd think it'd taste like a boot. It's the best thing I've ever made. It's sharp, and it's a bit wild, and there's something at the back of it like standing on a cliff. I sold eleven barrels to the Undercity, and they can't taste anything, and they asked for more. But there's a gull. It thinks that the bridge is its own. It's had my hat, and it's had my lunch, and it won't let the carts across. And while the barrels are standing there the boars get into them. "
       "I've got a load that's due out on Thursday. I'd like my bridge back. The hat's up to you.",
-      [kill("The Gull That Owns the Bridge", 1, zone=V), kill("Cider-Drunk Boar", 4, zone=V)],
+      [kill("The Bridge Gull", 1, zone=V), kill("Cider-Drunk Boar", 4, zone=V)],
       "Don't take any food up there. Don't even think about any.",
       "That's the first cart over since the harvest! I've named the barrel after it. It's called Old Screamer.\n\nIf the river goes back to how it was, then I suppose that I'll go back to how I was as well. It was a perfectly nice cider. I sold it to people who were thirsty.",
       V),
@@ -331,7 +331,7 @@ QUESTS = [
     Q("bkw_paid_by_the_ton", "Paid by the Ton", SKIZZ, "Skizz's", 21, 23,
       "Before you say it, I know. I know what they think of me. But I'm not Haulage any more! I started it. It was only me, and a raft, and a good idea. Then I took on a ganger, and he took on some more, and they had a meeting, and I wasn't asked. The ganger's called Brakk, and he gets paid by the ton, and he doesn't care what of. He's cutting down the top of the hill to have something to send. I only wanted to move a few baths! "
       "They've got my raft. Get the gangers out of there, and get Brakk, and I'll go straight. I mean it. I've bought a tie.",
-      [kill("Haulage Ganger", 6, zone=U), kill("Ganger Brakk, Paid by the Ton", 1, zone=U)],
+      [kill("Haulage Ganger", 6, zone=U), kill("Ganger Brakk", 1, zone=U)],
       "He's very strong. I hired him for it. I've thought about that a lot.",
       "I've got the raft back. It's smaller than I remembered.\n\nI've had an idea, and it's completely honest, so stop me if I'm doing it wrong. There's all that stuff lying about up here that's come from somewhere. People would like it back. What if you moved it for them, and they paid you what it cost? And that was all? I feel sick. Is this what it's like?",
       U),

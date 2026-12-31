@@ -24,14 +24,14 @@ def _m(template, lo, hi, sprite, shape, school, names, where=CITY, mult=None):
 
 
 ROSTER = {
-    "Gutter Rat, Bigger Than You'd Think": _m("beast_fast", 56, 57, "dn_gutter_rat", "beast", "physical", ["Bites Your Heel", "Up Your Sleeve", "Brings a Friend"]),
+    "Oversized Gutter Rat": _m("beast_fast", 56, 57, "dn_gutter_rat", "beast", "physical", ["Bites Your Heel", "Up Your Sleeve", "Brings a Friend"]),
     "Gull Off the Weathervane": _m("beast_fast", 56, 57, "dn_gull", "beast", "physical", ["Beak", "Goes for the Bread", "Swings Round With the Wind"]),
-    "Crow That Reads Over Your Shoulder": _m("beast_fast", 56, 57, "dn_crow", "beast", "shadow", ["Pecks at the Good Bits", "Tears a Page", "Tells the Others"]),
-    "Slate That Slid": _m("elemental_bruiser", 56, 57, "dn_slate_golem", "bruiser", "physical", ["Comes Down Edge First", "Clatters", "Six Hundredweight of Roof"]),
+    "Nosy Crow": _m("beast_fast", 56, 57, "dn_crow", "beast", "shadow", ["Pecks at the Good Bits", "Tears a Page", "Tells the Others"]),
+    "Falling Slate": _m("elemental_bruiser", 56, 57, "dn_slate_golem", "bruiser", "physical", ["Comes Down Edge First", "Clatters", "Six Hundredweight of Roof"]),
     "Gargoyle Come Loose": _m("beast_large", 57, 58, "dn_gargoyle", "beast", "physical", ["Spits Rainwater", "Stone Claws", "Drops On You"]),
     "Eel Up the Downpipe": _m("beast_fast", 57, 58, "dn_eel", "beast", "nature", ["Out of the Pipe", "Whole Yard of Mouth", "Slides Back Down"]),
-    "Lamplighter, Still on His Rounds": _m("undead_basic", 57, 58, "dn_lamp", "bruiser", "fire", ["Long Pole", "Lights You", "Good Evening, Sir"]),
-    "Copper Dome, Walking": _m("elemental_bruiser", 57, 58, "dn_copper_golem", "bruiser", "nature", ["Rings When You Hit It", "Green Fist", "Rolls"]),
+    "Ghostly Lamplighter": _m("undead_basic", 57, 58, "dn_lamp", "bruiser", "fire", ["Long Pole", "Lights You", "Good Evening, Sir"]),
+    "Walking Copper Dome": _m("elemental_bruiser", 57, 58, "dn_copper_golem", "bruiser", "nature", ["Rings When You Hit It", "Green Fist", "Rolls"]),
     "Climber From Below": _m("undead_basic", 58, 59, "dn_parishioner", "bruiser", "frost", ["Cold Hands", "Holds On to Your Ankle", "Is This Heaven?"]),
     "Stone-Thief in a Wet Coat": _m("humanoid_rogue", 58, 59, "dn_warden", "warrior", "physical", ["Crowbar", "Swings His Lantern", "It's for the Stair"]),
     "Jelly Like a Street Lamp": _m("elemental_caster", 57, 58, "dn_jelly", "caster", "arcane", ["Glows Brighter", "Trails", "Goes Out"]),
@@ -40,32 +40,32 @@ ROSTER = {
     "The Heron on the High Gutter": _m("beast_fast", 58, 58, "dn_rare_heron", "rare", "physical", ["Waits", "Goes On Waiting", "Beak Like a Railing", "Never Moved, That You Saw"], mult=1.7),
     "Eight Arms and an Umbrella": _m("beast_large", 59, 59, "dn_rare_kraken", "rare", "frost", ["One for Each of You", "Takes the Plank Away", "Opens the Umbrella", "Under the Bridge Again"], mult=1.8),
     # ---------------------------------------------------------------- Evensong
-    "Parishioner, Mid-Hymn": _m("undead_basic", 58, 59, "dn_parishioner", "bruiser", "frost", ["Hymn Book", "Shushes You", "Second Verse"], SONG),
-    "Chorister, Holding the Note": _m("undead_basic", 58, 59, "dn_chorister", "caster", "holy", ["High and Clear", "Breath", "Looks at You Over the Book"], SONG),
+    "Singing Parishioner": _m("undead_basic", 58, 59, "dn_parishioner", "bruiser", "frost", ["Hymn Book", "Shushes You", "Second Verse"], SONG),
+    "Ghostly Chorister": _m("undead_basic", 58, 59, "dn_chorister", "caster", "holy", ["High and Clear", "Breath", "Looks at You Over the Book"], SONG),
     "Verger With the Plate": _m("undead_warrior", 58, 59, "dg_drowned_chaplain", "warrior", "shadow", ["Rattles the Plate", "Long Stick", "No Buttons, Please"], SONG),
     "Mason on the Bishop's Stair": _m("elemental_bruiser", 59, 59, "dn_mason", "bruiser", "physical", ["Hod", "Mortar", "Somebody's Front Wall"], SONG),
     "Jelly in the Rafters": _m("elemental_caster", 58, 59, "dn_jelly", "caster", "arcane", ["Hangs There", "Lets Down a String", "Pale Light"], SONG),
-    "The Ringer Who Can't Let Go": _m("undead_warrior", 59, 59, "dn_bell_boss", "boss", "physical", ["Clapper", "Deaf as a Post", "And Again"], SONG, 2.5),
-    "The Choir, All Breathing In": _m("undead_basic", 59, 59, "dn_choir_boss", "boss", "holy", ["Four Parts", "Flat, but Only Slightly", "From the Top"], SONG, 2.5),
-    "The Organ With the River in It": _m("elemental_bruiser", 59, 59, "dn_organ_boss", "boss", "frost", ["Wrong Note", "Pedal", "Wheezes"], SONG, 2.6),
-    "The Sexton Who Dug Up": _m("undead_warrior", 59, 59, "dn_sexton_boss", "boss", "physical", ["Six Feet of Shovel", "Wet Clay", "There's a Place for You"], SONG, 2.6),
-    "The Bishop Who's Building a Stair": _m("humanoid_caster", 59, 59, "t1_bishop", "boss", "holy", ["Crook", "Lays a Hand on You", "They're Waiting for Us"], SONG, 2.8),
-    "Whoever's Been Answering": _m("beast_large", 59, 59, "dn_answer_boss", "boss", "arcane", ["Good Handwriting", "Long Soft Arm", "It's Only Me"], SONG, 2.7),
+    "The Bound Bell-Ringer": _m("undead_warrior", 59, 59, "dn_bell_boss", "boss", "physical", ["Clapper", "Deaf as a Post", "And Again"], SONG, 2.5),
+    "The Breathless Choir": _m("undead_basic", 59, 59, "dn_choir_boss", "boss", "holy", ["Four Parts", "Flat, but Only Slightly", "From the Top"], SONG, 2.5),
+    "The Flooded Organ": _m("elemental_bruiser", 59, 59, "dn_organ_boss", "boss", "frost", ["Wrong Note", "Pedal", "Wheezes"], SONG, 2.6),
+    "The Upside-Down Sexton": _m("undead_warrior", 59, 59, "dn_sexton_boss", "boss", "physical", ["Six Feet of Shovel", "Wet Clay", "There's a Place for You"], SONG, 2.6),
+    "The Stair-Building Bishop": _m("humanoid_caster", 59, 59, "t1_bishop", "boss", "holy", ["Crook", "Lays a Hand on You", "They're Waiting for Us"], SONG, 2.8),
+    "The Prayer Answerer": _m("beast_large", 59, 59, "dn_answer_boss", "boss", "arcane", ["Good Handwriting", "Long Soft Arm", "It's Only Me"], SONG, 2.7),
     # ---------------------------------------------------------------- the caves
     "Moth in the Winter Coats": _m("vermin_sneaky", 56, 57, "wt_leafwing_moth", "beast", "nature", ["Eats Your Cuff", "Flutters", "Wool Dust"], ATTIC),
     "Dressmaker's Dummy": _m("elemental_bruiser", 56, 57, "dn_dummy", "bruiser", "physical", ["Pins Showing", "Turns When You're Not Looking", "Your Measurements"], ATTIC),
-    "Somebody's Best Hat": _m("elemental_caster", 57, 57, "dn_hat_boss", "boss", "shadow", ["Hatpin", "Veil", "Sits Down on You"], ATTIC, 2.4),
+    "Haunted Hat": _m("elemental_caster", 57, 57, "dn_hat_boss", "boss", "shadow", ["Hatpin", "Veil", "Sits Down on You"], ATTIC, 2.4),
     "Wishing Carp": _m("beast_fast", 57, 58, "coral_wall_grouper", "beast", "arcane", ["Nudges You", "Coin in Its Mouth", "Mouths Something"], FONT),
     "Font Eel": _m("beast_fast", 57, 58, "dn_eel", "beast", "nature", ["Round the Ladder", "Blessed, Technically", "Bites"], FONT),
-    "The Pike Who's Had Every Wish": _m("beast_large", 58, 58, "dn_pike", "boss", "arcane", ["Two Hundred Years of Coins", "Knows What You'd Ask", "Snap"], FONT, 2.4),
+    "The Wishing Pike": _m("beast_large", 58, 58, "dn_pike", "boss", "arcane", ["Two Hundred Years of Coins", "Knows What You'd Ask", "Snap"], FONT, 2.4),
 }
-HEAVY = {"The Ringer Who Can't Let Go": "The Tenor Bell", "The Choir, All Breathing In": "All Four Hundred", "The Organ With the River in It": "Sixty-Four-Foot Pipe", "The Sexton Who Dug Up": "Puts His Back Into It", "The Bishop Who's Building a Stair": "Cornerstone", "Whoever's Been Answering": "Love, Whoever",
-         "Somebody's Best Hat": "Brim to Brim", "The Pike Who's Had Every Wish": "Granted"}
-HEROIC_ONLY = ("Whoever's Been Answering",)
+HEAVY = {"The Bound Bell-Ringer": "The Tenor Bell", "The Breathless Choir": "All Four Hundred", "The Flooded Organ": "Sixty-Four-Foot Pipe", "The Upside-Down Sexton": "Puts His Back Into It", "The Stair-Building Bishop": "Cornerstone", "The Prayer Answerer": "Love, Whoever",
+         "Haunted Hat": "Brim to Brim", "The Wishing Pike": "Granted"}
+HEROIC_ONLY = ("The Prayer Answerer",)
 TABLES = {
-    CITY: {"open_zone": {"Gutter Rat, Bigger Than You'd Think": 4, "Gull Off the Weathervane": 3, "Slate That Slid": 2}, "subzones": {
-        "Eaves": None, "The Long Nave": {"Gargoyle Come Loose": 5, "Crow That Reads Over Your Shoulder": 4}, "The Chimneys": {"Lamplighter, Still on His Rounds": 5, "Slate That Slid": 4}, "The Copper Quarter": {"Copper Dome, Walking": 5, "Gull Off the Weathervane": 3, "The Cock Off the Steeple": 0},
-        "The Bishop's Leads": {"Stone-Thief in a Wet Coat": 5, "Climber From Below": 4}, "The Monasteries": {"Crow That Reads Over Your Shoulder": 4, "Jelly Like a Street Lamp": 4}, "The Gutters": {"Gutter Rat, Bigger Than You'd Think": 4, "Eel Up the Downpipe": 4, "The Heron on the High Gutter": 0},
+    CITY: {"open_zone": {"Oversized Gutter Rat": 4, "Gull Off the Weathervane": 3, "Falling Slate": 2}, "subzones": {
+        "Eaves": None, "The Long Nave": {"Gargoyle Come Loose": 5, "Nosy Crow": 4}, "The Chimneys": {"Ghostly Lamplighter": 5, "Falling Slate": 4}, "The Copper Quarter": {"Walking Copper Dome": 5, "Gull Off the Weathervane": 3, "The Cock Off the Steeple": 0},
+        "The Bishop's Leads": {"Stone-Thief in a Wet Coat": 5, "Climber From Below": 4}, "The Monasteries": {"Nosy Crow": 4, "Jelly Like a Street Lamp": 4}, "The Gutters": {"Oversized Gutter Rat": 4, "Eel Up the Downpipe": 4, "The Heron on the High Gutter": 0},
         "The Steeples": {"Pike in the Shallow End": 4, "Jelly Like a Street Lamp": 3, "Eight Arms and an Umbrella": 0}}},
 }
 _N = {"herb_stranglekelp": 3, "herb_golden_sansam": 2, "herb_dreamfoil": 2, "ore_thorium": 3, "ore_mithril": 2, "ore_truesilver": 1}
@@ -85,27 +85,27 @@ POOLS = {
     "The Cock Off the Steeple": [("Copper Spur", "main_hand", "of the Tiger", _w("dagger"), A), ("Greened Breastplate", "chest", "of the Defender", _a("plate"), S), ("Tail-Feather Cloak", "back", "of the Prophet", _a("cloth"), H), ("Weathervane Pendant", "neck", "of the Sorcerer", None, I)],
     "The Heron on the High Gutter": [("Railing-Long Spear", "two_hand", "of the Champion", _w("polearm"), S), ("Grey-Feather Leggings", "legs", "of the Tiger", _a("leather"), A), ("Statue's Boots", "feet", "of the Prophet", _a("cloth"), H), ("Patient Ring", "ring", "of the Champion", None, S)],
     "Eight Arms and an Umbrella": [("Black Umbrella", "two_hand", "of the Sorcerer", _w("staff"), I), ("Pallbearer's Gloves", "hands", "of the Monkey", _a("leather"), A), ("Ink-Dipped Hood", "head", "of the Invoker", _a("cloth"), I), ("Coil-Link Belt", "waist", "of the Eagle", _a("mail"), Y)],
-    "The Ringer Who Can't Let Go": [("Two Turns of Bell-Rope", "waist", "of the Champion", _a("plate"), S), ("Small Bell Clapper", "main_hand", "of the Restorer", _w("mace_1h"), H), ("Ear-Stopped Helm", "head", "of the Champion", _a("plate"), S), ("Hand-Worn Wraps", "wrist", "of the Tiger", _a("leather"), A)],
-    "The Choir, All Breathing In": [("White Surplice", "chest", "of the Prophet", _a("cloth"), H), ("Tuning Fork", "off_hand", "of the Restorer", None, H), ("Descant Hoop", "ring", "of the Invoker", None, I), ("Processional Sandals", "feet", "of the Eagle", _a("mail"), Y)],
-    "The Organ With the River in It": [("Organ Pipe Gun", "ranged", "of the Hunt", _w("gun"), A), ("Tempest Organ Stop", "neck", "of the Sorcerer", None, I), ("Pedal-Plate Greaves", "feet", "of the Defender", _a("plate"), S), ("Bellows-Leather Jerkin", "chest", "of the Tiger", _a("leather"), A)],
-    "The Sexton Who Dug Up": [("Gravedigger's Spade", "two_hand", "of the Champion", _w("axe_2h"), S), ("Clay-Heavy Pauldrons", "shoulder", "of the Champion", _a("plate"), S), ("Lych Gate Key", "neck", "of the Tiger", None, A), ("Measuring Cord", "waist", "of the Invoker", _a("cloth"), I)],
-    "The Bishop Who's Building a Stair": [("Crook of the Rising Way", "two_hand", "of the Prophet", _w("staff"), H), ("Cornerstone Shield", "off_hand", "of the Defender", _w("shield"), S), ("Water-Stained Miter", "head", "of the Sorcerer", _a("cloth"), I), ("Lime-Dusted Gauntlets", "hands", "of the Eagle", _a("plate"), X)],
-    "Whoever's Been Answering": [("Knowing Quill", "ranged", "of the Invoker", _w("wand"), I), ("Mantle of Unsent Letters", "shoulder", "of the Prophet", _a("cloth"), H), ("Long Soft Gloves", "hands", "of the Tiger", _a("leather"), A), ("Unknown Noble's Signet", "ring", "of the Tiger", None, A)],
-    "Somebody's Best Hat": [("The Hat Itself", "head", "of the Prophet", _a("cloth"), H), ("Long Hatpin", "main_hand", "of the Tiger", _w("dagger"), A), ("Ribbon-Tied Bracers", "wrist", "of the Eagle", _a("mail"), Y), ("Sunday Brooch", "neck", "of the Invoker", None, I)],
-    "The Pike Who's Had Every Wish": [("Corded Coin", "neck", "of the Champion", None, S), ("Pike-Jaw Crossbow", "ranged", "of the Hunt", _w("crossbow"), A), ("Wish-Bright Handguards", "hands", "of the Defender", _a("plate"), S), ("Scale-Sewn Leggings", "legs", "of the Eagle", _a("mail"), Y)],
+    "The Bound Bell-Ringer": [("Two Turns of Bell-Rope", "waist", "of the Champion", _a("plate"), S), ("Small Bell Clapper", "main_hand", "of the Restorer", _w("mace_1h"), H), ("Ear-Stopped Helm", "head", "of the Champion", _a("plate"), S), ("Hand-Worn Wraps", "wrist", "of the Tiger", _a("leather"), A)],
+    "The Breathless Choir": [("White Surplice", "chest", "of the Prophet", _a("cloth"), H), ("Tuning Fork", "off_hand", "of the Restorer", None, H), ("Descant Hoop", "ring", "of the Invoker", None, I), ("Processional Sandals", "feet", "of the Eagle", _a("mail"), Y)],
+    "The Flooded Organ": [("Organ Pipe Gun", "ranged", "of the Hunt", _w("gun"), A), ("Tempest Organ Stop", "neck", "of the Sorcerer", None, I), ("Pedal-Plate Greaves", "feet", "of the Defender", _a("plate"), S), ("Bellows-Leather Jerkin", "chest", "of the Tiger", _a("leather"), A)],
+    "The Upside-Down Sexton": [("Gravedigger's Spade", "two_hand", "of the Champion", _w("axe_2h"), S), ("Clay-Heavy Pauldrons", "shoulder", "of the Champion", _a("plate"), S), ("Lych Gate Key", "neck", "of the Tiger", None, A), ("Measuring Cord", "waist", "of the Invoker", _a("cloth"), I)],
+    "The Stair-Building Bishop": [("Crook of the Rising Way", "two_hand", "of the Prophet", _w("staff"), H), ("Cornerstone Shield", "off_hand", "of the Defender", _w("shield"), S), ("Water-Stained Miter", "head", "of the Sorcerer", _a("cloth"), I), ("Lime-Dusted Gauntlets", "hands", "of the Eagle", _a("plate"), X)],
+    "The Prayer Answerer": [("Knowing Quill", "ranged", "of the Invoker", _w("wand"), I), ("Mantle of Unsent Letters", "shoulder", "of the Prophet", _a("cloth"), H), ("Long Soft Gloves", "hands", "of the Tiger", _a("leather"), A), ("Unknown Noble's Signet", "ring", "of the Tiger", None, A)],
+    "Haunted Hat": [("The Hat Itself", "head", "of the Prophet", _a("cloth"), H), ("Long Hatpin", "main_hand", "of the Tiger", _w("dagger"), A), ("Ribbon-Tied Bracers", "wrist", "of the Eagle", _a("mail"), Y), ("Sunday Brooch", "neck", "of the Invoker", None, I)],
+    "The Wishing Pike": [("Corded Coin", "neck", "of the Champion", None, S), ("Pike-Jaw Crossbow", "ranged", "of the Hunt", _w("crossbow"), A), ("Wish-Bright Handguards", "hands", "of the Defender", _a("plate"), S), ("Scale-Sewn Leggings", "legs", "of the Eagle", _a("mail"), Y)],
 }
 LORE = {
     SONG: "There's a service every evening. There's been one every evening for two hundred years, and it's always the same evening. Everybody's in their own place, and they've got their good coats on. There's an old lady in the fourth row who saves a seat. The Bishop used to preach on patience. He's changed the text.",
     ATTIC: "The top floor of number eleven, Tallow Street, is the only dry room in the whole city. The family don't use it much. They come up, now and again, for the Christmas things, and they stand there dripping, and they look at how dry it all is, and it bothers them, and they go back down.",
     FONT: "It's for wishes now. You drop a coin in, and you don't hear it land. The brothers up on the roof have always said that there's a bottom to it. They've never said who told them.",
-    "The Ringer Who Can't Let Go": "He was told to ring until somebody came. It was the night of the flood. He rang, and nobody came, and he rang, and the water got to the belfry, and he's a man who does what he's told. His hands have grown round the rope. You're the first person who's ever come.",
-    "The Choir, All Breathing In": "They'd got as far as the breath before the last verse. If you've ever sung with other people, then you'll know what it's like, just for that moment, when everybody's ribs go out together. They've been in it for two hundred years. It's the happiest that any of them has ever been.",
-    "The Organ With the River in It": "It was the biggest in the north. It took eleven men to pump it. It breathes by itself now, in and out, with the whole of the river going through the pipes, and it's still playing. It's only that there are some notes in it that nobody ever wrote.",
-    "The Sexton Who Dug Up": "He'd put away everybody in this city, sooner or later, and he'd always dug down. Then the Bishop came to him with a drawing. It took him a week to turn the idea over in his head. He said, 'It's all just digging, sir, isn't it? It's only which way you throw it.'",
-    "The Bishop Who's Building a Stair": "He's a good man. He's buried his own children, and he's sat up with other people's. He's told them for years that somebody's up there, and that they're listening, because the bread comes down. And then one evening he thought, 'If they can hear us, and they don't come, then we'd better go to them.' He's used every stone in Tallow Street.",
-    "Whoever's Been Answering": "The bread came from the roofs. The candles did, and the blankets. But there were other letters, that nobody up there ever wrote, in very good handwriting. They said, 'Come down to the river stairs after dark, and don't tell anybody, and bring the little one.' It's lived in this lake since before there was a city in it. It learned to read from the prayers.",
-    "Somebody's Best Hat": "It was for a wedding. It cost eleven weeks' wages. It was going to be worn the once, and be looked at by everybody, and then it was going to be talked about for years. It rained on the day. It's been in the box, and it's been getting ready.",
-    "The Pike Who's Had Every Wish": "They think that they're throwing them to God. It's a fish. It's swallowed eleven thousand coins, and there was a wish on every one, and it's heard them all. It knows who wanted what about whom. It's never told anybody. It isn't that it's kind, it's that nobody ever asked it.",
+    "The Bound Bell-Ringer": "He was told to ring until somebody came. It was the night of the flood. He rang, and nobody came, and he rang, and the water got to the belfry, and he's a man who does what he's told. His hands have grown round the rope. You're the first person who's ever come.",
+    "The Breathless Choir": "They'd got as far as the breath before the last verse. If you've ever sung with other people, then you'll know what it's like, just for that moment, when everybody's ribs go out together. They've been in it for two hundred years. It's the happiest that any of them has ever been.",
+    "The Flooded Organ": "It was the biggest in the north. It took eleven men to pump it. It breathes by itself now, in and out, with the whole of the river going through the pipes, and it's still playing. It's only that there are some notes in it that nobody ever wrote.",
+    "The Upside-Down Sexton": "He'd put away everybody in this city, sooner or later, and he'd always dug down. Then the Bishop came to him with a drawing. It took him a week to turn the idea over in his head. He said, 'It's all just digging, sir, isn't it? It's only which way you throw it.'",
+    "The Stair-Building Bishop": "He's a good man. He's buried his own children, and he's sat up with other people's. He's told them for years that somebody's up there, and that they're listening, because the bread comes down. And then one evening he thought, 'If they can hear us, and they don't come, then we'd better go to them.' He's used every stone in Tallow Street.",
+    "The Prayer Answerer": "The bread came from the roofs. The candles did, and the blankets. But there were other letters, that nobody up there ever wrote, in very good handwriting. They said, 'Come down to the river stairs after dark, and don't tell anybody, and bring the little one.' It's lived in this lake since before there was a city in it. It learned to read from the prayers.",
+    "Haunted Hat": "It was for a wedding. It cost eleven weeks' wages. It was going to be worn the once, and be looked at by everybody, and then it was going to be talked about for years. It rained on the day. It's been in the box, and it's been getting ready.",
+    "The Wishing Pike": "They think that they're throwing them to God. It's a fish. It's swallowed eleven thousand coins, and there was a wish on every one, and it's heard them all. It knows who wanted what about whom. It's never told anybody. It isn't that it's kind, it's that nobody ever asked it.",
 }
 TOWN = dict(
     map=TW, inn="dnc_innkeeper", trainers={"dnc_tiler": ["mining"], "dnc_baker": ["cooking"], "dnc_troll": ["fishing"], "dnc_tauren": ["leatherworking", "skinning"]},

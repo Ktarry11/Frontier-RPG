@@ -3,7 +3,7 @@ Hand-built: the Slack Tide's dungeon and its two caves (docs/slack_tide_brief.md
 
 THE OFFICE OF TOMORROW'S WEATHER (184x164), level 44-46. This is where they decide it. It's the little picture that they'd put on the map: a sun with a cloud in front.
     The Front Desk (south, in the cloud)     Showers (the cloud's left)  1 Scattered Showers     Fronts (the cloud's right)  2 The Cold Front
-    The Forecast Room (the edge of the sun)  3 The Forecaster, Who's Never Wrong     The Sun  4 Director Fayre, Who Only Does Fine     The Red Ray (heroic only, the west)  Red Sky in the Morning
+    The Forecast Room (the edge of the sun)  3 The Forecaster     The Sun  4 Director Fayre     The Red Ray (heroic only, the west)  Red Sky in the Morning
     eight rays, and every one of them's somebody's office
 THE PUDDLE (112x116), level 42-44 ........ a drop of rain, just about to land, and it's all the tide that's left
 THE STILL MIDDLE (140x132), level 44-46 .. a storm from straight above, with two arms going round, and nothing at all in the middle
@@ -54,7 +54,7 @@ PLANS[OFFICE] = dict(
     pools=[(24, 112, 6, 4, 0), (32, 126, 5, 3, 0)], water=(SK + "vy_rain_pool", .9, SK + "sk_lake_deep", .8), solid_pools=0.8,
     floors={"marble": (CS + "marble_grid", .66), "tile": (CS + "glazed_tiles", .6), "bronze": (SK + "ae_marble_bronze", .8), "gold": (SK + "ae_gold_floor", .74), "carpet": (SK + "ab_blue_carpet", .8), "red": (SK + "sk_cloud_dusk", .8)}, walls={"wall": (SK + "ab_wall_white_gold", .36)},
     glows=[("gold", (255, 226, 140), 5.0, .26), ("red", (255, 130, 100), 4.0, .24)],
-    bosses=[(28, 120, "Scattered Showers"), (120, 122, "The Cold Front"), (72, 94, "The Forecaster, Who's Never Wrong"), (114, 50, "Director Fayre, Who Only Does Fine")], heroic_bosses=[(36, 42, "Red Sky in the Morning")], final="Director Fayre, Who Only Does Fine",
+    bosses=[(28, 120, "Scattered Showers"), (120, 122, "The Cold Front"), (72, 94, "The Forecaster"), (114, 50, "Director Fayre")], heroic_bosses=[(36, 42, "Red Sky in the Morning")], final="Director Fayre",
     dressing=[*each(3, ("ip_desk", 62, 140), ("ip_desk", 84, 140), ("ip_bench", 60, 150), ("ip_bench", 84, 150)), *ring("ae_orb_lantern", 4, 114, 52, 25, 22, (20, 160, 200, 340)), *each(4, ("cs_lens_telescope", 54, 86), ("ip_map_table", 84, 98))], bits=[], chests=[(140, 52), (16, 130), (132, 134)],
 )
 PLANS[PUDDLE] = dict(
@@ -72,7 +72,7 @@ PLANS[STILL] = dict(
     bosses=[(70, 58, "Perfectly Calm")], final="Perfectly Calm", fixed_spawns=False, dressing=[*each(3, ("ip_chair", 76, 66), ("ip_tea_table", 80, 62))], bits=[], chests=[(122, 24), (18, 100)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-CL, DZ, GU, TH, SU, AP = "Clerk With Good News", "Bit of Drizzle", "Gust in a Hurry", "Thunder, Filed", "Sunbeam, On Duty", "Apology Slip"
+CL, DZ, GU, TH, SU, AP = "Clerk With Good News", "Bit of Drizzle", "Gust in a Hurry", "Filed Thunder", "Working Sunbeam", "Apology Slip"
 TRASH = {OFFICE: [(72, 144, 44, (CL, CL, AP)), (40, 122, 44, (DZ, DZ, CL, DZ)), (104, 126, 44, (GU, GU, CL, AP)), (72, 116, 45, (CL, AP, AP, SU)), (56, 100, 45, (DZ, GU, CL, CL)), (90, 88, 45, (SU, SU, CL, AP)), (104, 72, 46, (SU, TH, SU, CL)), (136, 62, 46, (TH, TH, SU, AP)), (96, 40, 46, (SU, SU, CL, TH)), (58, 46, 46, (AP, AP, SU, SU))]}
 
 

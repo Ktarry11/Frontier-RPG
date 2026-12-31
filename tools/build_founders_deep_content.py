@@ -149,7 +149,7 @@ def kit(name):
         "Lady Ermina Vael": [dot("Weeping", int(b * 0.45), 5, 4, school="shadow", dispel_type="magic"),
                              hit_with("Widow's Veil", int(b * 0.6), {"hit_chance": -15}, 2, school="shadow",
                                       cooldown=6),
-                             heal("Kept Vigil", int(b * 0.8), cooldown=9, school="shadow")],
+                             heal("The Long Vigil", int(b * 0.8), cooldown=9, school="shadow")],
         "Founder Casimir Ardenne": [dmg("Light of the Founders", int(b * 0.9), cooldown=5, school="holy", is_aoe=True),
                                     stun_hit("Founder's Rebuke", int(b * 0.6), cooldown=7, school="holy"),
                                     dot("Charter-Burn", int(b * 0.25), 5, 3, school="holy", dispel_type="magic"),

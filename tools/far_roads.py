@@ -221,17 +221,17 @@ FIGHTS = {
                      intro="She's got a pencil behind each ear, and she's brought a set of scales with her on a trolley. \"With the interest,\" says Skarn Emberledger, \"it comes to one canyon.\"",
                      between=["\"I'm adding that on,\" she says. She licks the pencil, she writes three names down, and then she takes a hammer off the trolley."],
                      won="The scales have tipped over. She picks up one of the little weights and looks at it, and then she puts it in her pocket and goes home."),
-    "the_likeness": dict(zone="Southern Stranglethorn", door="Booty Bay", level=42, waves=[["Bloodsail Bosun", "Bloodsail Cannoneer", "Bloodsail Swab"], ["Corrie Vance, Who's You"]], where="the cape road, outside Booty Bay",
+    "the_likeness": dict(zone="Southern Stranglethorn", door="Booty Bay", level=42, waves=[["Bloodsail Bosun", "Bloodsail Cannoneer", "Bloodsail Swab"], ["Corrie Vance"]], where="the cape road, outside Booty Bay",
                          intro="She's halfway through telling them about the ogre when she sees you. She's wearing your old armor, or something very like it. \"Oh, bother,\" she says. \"Lads, there's an impostor.\"",
                          between=["\"I've been practicing this bit,\" says the woman who says that she's you, and she does the thing with her sword that you do. It's quite good. She's a bit slow on the turn."],
                          won="\"All right, all right, you do it better!\" She's sitting in the road with her hands up, laughing. \"You drop your shoulder. I'd never have got that from the stories.\""),
 }
 BOSSES = {
     "Quartermaster Skarn Emberledger": ("humanoid_warrior", 46, 2.0, "dark_iron_warlord", "boss", "fire", ["Hammer Off the Trolley", "Compound Interest", "Throws the Weights"], "Final Demand"),
-    "Corrie Vance, Who's You": ("humanoid_warrior", 42, 2.0, "bandit_human_4", "boss", "physical", ["Drops a Shoulder", "Does the Thing With the Sword", "Tells the One About the Ogre"], "Your Best Move"),
+    "Corrie Vance": ("humanoid_warrior", 42, 2.0, "bandit_human_4", "boss", "physical", ["Drops a Shoulder", "Does the Thing With the Sword", "Tells the One About the Ogre"], "Your Best Move"),
 }
 TUNE = {"the_rent": (0.95, 0.95), "the_likeness": (1.1, 1.25)}
-BOSS_TUNE = {"Quartermaster Skarn Emberledger": (1.8, 1.15), "Corrie Vance, Who's You": (2.0, 1.4)}
+BOSS_TUNE = {"Quartermaster Skarn Emberledger": (1.8, 1.15), "Corrie Vance": (2.0, 1.4)}
 
 
 def _a(k):

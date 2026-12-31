@@ -10,7 +10,7 @@ THE MAKERS' YARD: whoever made the animals has gone home
   Meant to Be a Fish
   The Colour That Got    Still Wet slows the healer (poison); Every Colour There Is sends spells back (hold them); Nameless Colour, a doom (curse)
   Out
-  The Kiln, Still Hot    The Door's Open (all brace); Hotter (a race); Baked In, a healing absorb (heal them free)
+  The Hot Kiln    The Door's Open (all brace); Hotter (a race); Baked In, a healing absorb (heal them free)
   The Wheel              Round Again (interrupt it); Thrown Off the Wheel takes someone's next turn (be braced); Wet Clay, stacks on the tank (cover them)
   The First Attempt        Three phases. Like This? (brace); from 65%, Copies of a Copy (kill them); from 30%, it's nearly right (harder every turn). Start Over puts
   (last)                 its health back (interrupt it).
@@ -30,10 +30,10 @@ THE HOUR THAT STUCK: the same room, three times
 THE FESTIVAL HOUSE: every guest thinks that one of the others is ill
   The Doorman            Open Wide (interrupt him); Not Tonight, a warned blow (brace); Coat Check: somebody's held (dispel the magic)
   The Cook               Something in the Soup, jumping (disease); Seconds, on whoever's lowest (heal through it); The Whole Tray (all brace)
-  The Lady With All the  Red Queen, a doom (curse); Up Her Sleeve sends spells back (hold them); The Other Players (kill them)
+  The Lady of Red Cards  Red Queen, a doom (curse); Up Her Sleeve sends spells back (hold them); The Other Players (kill them)
   Red Cards
   Doctor Maerel          Take Two of These slows the healer (poison); Bleeding the Patient, a healing absorb (heal them free); This Won't Hurt takes a next turn (be braced)
-  The Rose That Was Fed  Reaching for You (burst them free); Thorns Up: every blow's answered (stop hitting it); Pollen on the Tongue, stacks on the back row (dispel the magic)
+  The Overfed Rose  Reaching for You (burst them free); Thorns Up: every blow's answered (stop hitting it); Pollen on the Tongue, stacks on the back row (dispel the magic)
   The Ninth Dance        Change Partners goes for the healer (pull them off); Trodden Toes, stacks on the tank (cover them); Faster (a race)
   The Guest Who Brought  Three phases. The First Cough, jumping (disease); from 65%, Everyone Feels Marvellous (kill them); from 30%, the fever breaks, harder every turn.
   It (last)              A Kiss on Both Cheeks (all brace).
@@ -56,7 +56,7 @@ THE OLD DRAG, two floors: down through what was here before
   The First Smith        Still Glowing, stacks on the back row (dispel the magic); Hammer and Anvil (all brace); Tempered: spells come back (hold them)
   The First One They     Whose Turn Is It, a healing absorb (heal them free); Come and Sit by Me (kill them); Cold Ground: somebody's held (dispel the magic)
   Buried
-  What the City Sat On   Three phases. It Rolls Over (all brace); from 65%, what lives on it comes for the healer (pull them off); from 30%, it's waking up, harder every
+  The Beast Under the City   Three phases. It Rolls Over (all brace); from 65%, what lives on it comes for the healer (pull them off); from 30%, it's waking up, harder every
   (last)                 turn. Two Hundred Years of Rent, a doom (curse).
 """
 import json
@@ -125,22 +125,22 @@ class TheOffcut(AgeDeep):
     MECHS = [_blow("Swings Whatever's Loose"), _summon("More Bits", "Wet Clay Hand", first=4), _stack("Badly Stuck On", school="nature")]
 
 
-@boss("Legs, Assorted")
+@boss("Heap of Legs")
 class LegsAssorted(AgeDeep):
     MECHS = [_row("Trodden On", first=2), _vuln("Everybody at Once", first=3), _remove("Tangled Up In It", first=5)]
 
 
-@boss("The Horse That Was Meant to Be a Fish")
+@boss("The Fish-Horse")
 class TheHorseFish(AgeDeep):
     MECHS = [_drain("Wants the Water", school="frost"), _wall("Thrashing", first=4), _spread("Pond Fever")]
 
 
-@boss("The Colour That Got Out")
+@boss("The Escaped Color")
 class TheColour(AgeDeep):
     MECHS = [_slow("Still Wet"), _reflect("Every Colour There Is"), _doom("Nameless Colour", first=4, school="arcane")]
 
 
-@boss("The Kiln, Still Hot")
+@boss("The Hot Kiln")
 class TheKiln(AgeDeep):
     MECHS = [_soak("The Door's Open", school="fire"), _race("Hotter"), _absorb("Baked In", first=5, school="fire")]
 
@@ -155,16 +155,16 @@ class TheFirstDraft(AgeDeep):
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("The First Attempt holds up its own hand and counts the fingers. It gets a different answer. It pulls two smaller ones out of its side to see if they know.",
                    "\"Like this,\" says the First Draft. It's got your voice nearly right. \"Is it like this? Is it like this?\"")
-    MECHS = [_blow("Clumsy Swing"), _summon("Copies of a Copy", "Eyeless Try", phase=2), _wild("Nearly Right"), _again("Start Over", school="nature")]
+    MECHS = [_blow("Clumsy Swing"), _summon("Copies of a Copy", "Eyeless Try", phase=2), _wild("Near Miss"), _again("Start Over", school="nature")]
 
 
 # ============================================================================== THE HOUR THAT STUCK
-@boss("The Kettle, Just Boiling")
+@boss("The Boiling Kettle")
 class TheKettle(AgeDeep):
     MECHS = [_cast("Whistling", school="fire", first=2), _stack("Scalded", at="tank", school="fire"), _soak("Boiling Over", school="fire", first=4)]
 
 
-@boss("Wren Adley, Who's Only Just Started")
+@boss("Wren Adley, New Hire")
 class WrenAdley(AgeDeep):
     MECHS = [_steal("Mind the Step", first=3), _spread("Lamp Oil Everywhere"), _row("Shutters in the Wind")]
 
@@ -174,7 +174,7 @@ class TheBoat(AgeDeep):
     MECHS = [_blow("Straight Through the Wall"), _absorb("Held Under", school="frost", first=4), _fix("The Crew Come Up", "Water on the Stairs")]
 
 
-@boss("Wren Adley, Half an Hour Later")
+@boss("Wren Adley, Worn Out")
 class WrenAdleyLater(AgeDeep):
     MECHS = [_reflect("Said It Before"), _slow("She's Been Up All Night", school="shadow"), _vuln("Every Stair in the House")]
 
@@ -198,27 +198,27 @@ class TheKeeper(AgeDeep):
 
 
 # ============================================================================== THE FESTIVAL HOUSE
-@boss("The Doorman, Who Looked at Your Tongue")
+@boss("The Doorman")
 class TheDoorman(AgeDeep):
     MECHS = [_cast("Open Wide", first=2), _blow("Not Tonight", first=4), _hold("Coat Check")]
 
 
-@boss("The Cook Who Tasted Everything")
+@boss("The Greedy Cook")
 class TheCook(AgeDeep):
     MECHS = [_spread("Something in the Soup"), _drain("Seconds"), _soak("The Whole Tray")]
 
 
-@boss("The Lady With All the Red Cards")
+@boss("The Lady of Red Cards")
 class TheLadyRed(AgeDeep):
     MECHS = [_doom("Red Queen"), _reflect("Up Her Sleeve", first=4), _summon("The Other Players", "Masked Guest", first=3)]
 
 
-@boss("Doctor Maerel, Quite Well, Thank You")
+@boss("Doctor Maerel")
 class DoctorMaerel(AgeDeep):
     MECHS = [_slow("Take Two of These"), _absorb("Bleeding the Patient", first=4), _steal("This Won't Hurt", first=5)]
 
 
-@boss("The Rose That Was Fed")
+@boss("The Overfed Rose")
 class TheRose(AgeDeep):
     MECHS = [_remove("Reaching for You", school="nature"), _wall("Thorns Up", first=4), _stack("Pollen on the Tongue", school="nature")]
 
@@ -228,7 +228,7 @@ class TheNinthDance(AgeDeep):
     MECHS = [_fix("Change Partners", "Waltzing Pair", first=2), _vuln("Trodden Toes"), _race("Faster")]
 
 
-@boss("The Guest Who Brought It")
+@boss("The Sick Guest")
 class TheGuestWhoBroughtIt(AgeDeep):
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("\"I do feel wonderful,\" says the guest, and every one of the others says it too, in the same breath. The doors open, and they come in, smiling.",
@@ -237,12 +237,12 @@ class TheGuestWhoBroughtIt(AgeDeep):
 
 
 # ============================================================================== THE NINTH GENERATION
-@boss("Sergeant Ruk, Who Takes the Register")
+@boss("Sergeant Ruk, Drill Teacher")
 class SergeantRuk(AgeDeep):
     MECHS = [_cast("Name!", first=2, school="fire"), _hold("Late Again"), _blow("Six of the Best", first=4)]
 
 
-@boss("Mistress Vhal, School Dinners")
+@boss("Mistress Vhal")
 class MistressVhal(AgeDeep):
     MECHS = [_slow("Eat It All"), _absorb("Finish What's on Your Plate"), _soak("The Whole Pot", first=4, school="nature")]
 
@@ -252,12 +252,12 @@ class TheSkeleton(AgeDeep):
     MECHS = [_remove("Loose in the Cupboard", first=3), _stack("Bone Dust", school="shadow"), _wall("Ribs Shut", first=5)]
 
 
-@boss("Mister Gort, Games")
+@boss("Mister Gort")
 class MisterGort(AgeDeep):
     MECHS = [_fix("Fetch!", "Kennel Retriever", first=2), _row("One More Lap"), _race("Extra Time")]
 
 
-@boss("Professor Nix, Dead Languages")
+@boss("Professor Nix")
 class ProfessorNix(AgeDeep):
     MECHS = [_reflect("Repeat After Me", first=2), _doom("An Irregular Curse"), _summon("Open Your Books", "Chalk Imp", first=4)]
 
@@ -281,17 +281,17 @@ class TheStreetSweeper(AgeDeep):
     MECHS = [_slow("Dust in the Eyes"), _row("The Long Broom"), _remove("Swept Up", first=5)]
 
 
-@boss("The Auctioneer, Going Twice")
+@boss("The Auctioneer")
 class TheAuctioneer(AgeDeep):
     MECHS = [_cast("Going Once", first=2), _doom("Sold!", first=3), _wall("Any More Bids?", first=4)]
 
 
-@boss("Whatever's in Box Eleven")
+@boss("Box Eleven")
 class BoxEleven(AgeDeep):
     MECHS = [_steal("Opens a Crack", first=3), _drain("A Hand Comes Out"), _spread("Mothballs", school="shadow")]
 
 
-@boss("The Champion Nobody Told")
+@boss("The Forgotten Champion")
 class TheChampionNobodyTold(AgeDeep):
     MECHS = [_blow("Crowd-Pleaser"), _vuln("Nobody's Clapping"), _race("One Last Bout")]
 
@@ -306,7 +306,7 @@ class TheFirstBuried(AgeDeep):
     MECHS = [_absorb("Whose Turn Is It"), _summon("Come and Sit by Me", "First-Camp Shade", first=4), _hold("Cold Ground", first=5)]
 
 
-@boss("What the City Sat On")
+@boss("The Beast Under the City")
 class WhatTheCitySatOn(AgeDeep):
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("It opens an eye. The eye's as wide as a cart, and there's a street reflected in it. Things that have been living on it start to climb down.",

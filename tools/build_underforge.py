@@ -14,7 +14,7 @@ should mostly be named. Not 100% though". Its one T1 token, off the last boss, i
                        Bound Choir
     THE FOUNDRY        the First House's forge floor: the Foundry Sentinel; Calyx, the Living Crucible; Corvane,
                        Isselt and Brannoc, the Grafted; and Lancer Prime Kaedris, if you want him
-    THE STORM HEART    open once both wings are done: Forgemaster Ilvane Ostra; Thrundvar, the Engine That Hungers
+    THE STORM HEART    open once both wings are done: Forgemaster Ilvane Ostra; Thrundvar
 
 This writes the raid's creatures (level 60, raid strength), their kits, their sprites and their encounter tables. Every
 trash kind has three or four abilities and most have a trick (combat/encounters/underforge.py). Health and damage are
@@ -44,7 +44,7 @@ PARENT = "The Sunward Crown"
 
 SKARNVALD, VEYTHRAR, SENTINEL = "Skarnvald, the Gate-Thane", "Skald-Chief Vey'thrar", "The Foundry Sentinel"
 CALYX, CORVANE, ILVANE = "Calyx, the Living Crucible", "Corvane the Grafted", "Forgemaster Ilvane Ostra"
-THRUNDVAR = "Thrundvar, the Engine That Hungers"
+THRUNDVAR = "Thrundvar"
 BOSSES = [SKARNVALD, VEYTHRAR, SENTINEL, CALYX, CORVANE, ILVANE, THRUNDVAR]
 ISSELT, BRANNOC, KAEDRIS = "Isselt the Grafted", "Brannoc the Grafted", "Lancer Prime Kaedris"
 #: what only a fight calls in (the Grafted come in with Corvane; the conduits with the Engine)

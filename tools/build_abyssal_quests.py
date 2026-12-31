@@ -187,7 +187,7 @@ STARTER_DROPS = {
     "Cartfall Scavenger": [("ab_sealed_waybill", "Sealed Waybill",
                             "A cargo manifest, still sealed, for a cart that never arrived.",
                             0.22)],
-    "Limestone Crawler": [("ab_second_peg_head", "Peg Head, Snapped",
+    "Limestone Crawler": [("ab_second_peg_head", "Snapped Peg Head",
                            "The top four inches of a survey stake, with a number still legible.",
                            0.24)],
 }
@@ -638,7 +638,7 @@ def audit(quests):
             bad.append(f"{q['quest_id']}: escort")
 
     rares = {"The First Down", "Axleback", "The Wide Sink Mother", "Glasswall Warden",
-             "The Thing in the Throat", "Longcollapse", "Underlight"}
+             "Throat Leech", "Longcollapse", "Underlight"}
     for q in quests:
         for o in q["objectives"]:
             if o.get("target") in rares:

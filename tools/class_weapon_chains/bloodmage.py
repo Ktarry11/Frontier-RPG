@@ -3,7 +3,7 @@ from tools.class_weapon_chains import boss_down, buff, curse, dot, fetch, fight,
 
 ID, CLASS, TITLE = "bloodmage", "Bloodmage", "The Seventh Share"
 FI, SS, DE = "Fenris Isle", "Silverpine South", "Deadwind East"
-START = {"item_id": "clwq_seven_cups", "name": "Silver Cup, One of Seven", "icon": "qi_chalice",
+START = {"item_id": "clwq_seven_cups", "name": "Seventh Silver Cup", "icon": "qi_chalice",
          "description": "There's a seven on the bottom of it. However well you wash it, there's a drop of red in it again by the morning."}
 PEOPLE = [
     who("rosamund", "Rosamund Vantalle", SS, 84, 98, "human", "female", "human/female/earth_w9", "Come in before the moon does. You can hang your coat on the big one. He doesn't mind."),
@@ -14,7 +14,7 @@ FORMS = [
          lambda g: proc("crit", 22, 4, f"Your critical strikes have a chance to call in the Moon's Debt: you attack again at once, and gain {round(66 * g)} Agility for 3 turns.",
                         buff("moon_debt", "The Moon's Debt", 3, agility=round(66 * g)), extra_attack=True),
          "It's always a bit sharper on the bright nights."),
-    form("house_that_stands", "Eternal", "Sanguithar, the House That Stands", "main_hand", "sword_1h", "tank", ("gear_epic_sword_1h_3", .98, .9, .85), {"agility": 44, "stamina": 52}, {"dodge_rating": 26, "defense_rating": 26},
+    form("house_that_stands", "Eternal", "Sanguithar, the Unbroken House", "main_hand", "sword_1h", "tank", ("gear_epic_sword_1h_3", .98, .9, .85), {"agility": 44, "stamina": 52}, {"dodge_rating": 26, "defense_rating": 26},
          lambda g: proc("damage_taken", 15, 5, f"When you're hit, the family has a chance to share it out: you heal for {round(420 * g)}, and gain a ward that absorbs 6% of your maximum health for 3 turns.",
                         ward("shared_out", "Shared Out", 3, .06), heal_flat=round(420 * g)),
          "There's seven of us in here, dear. You'll have to do better than that."),
@@ -64,7 +64,7 @@ QUESTS = [
 ]
 DROPS = {
     "Jandice Barov": ("clwq_sanguithar", "Dull Sanguithar", "It's been dusted by somebody who didn't like touching it.", 1.0, "cb_bone_shard"),
-    "Ixaveth, Mother of Hooks": ("clwq_given_blood", "Phial That Was Offered", "She'd tied it with a bow.", 1.0, "qi_vial"),
+    "Ixaveth, Mother of Hooks": ("clwq_given_blood", "Offered Phial", "She'd tied it with a bow.", 1.0, "qi_vial"),
 }
 CREATURES = {
     "Doctor Radomir Sangrave": ("humanoid_caster", 61, 2.4, "sm_boss_bloodmage", "boss", "shadow", ["Doctor's Lancet", "Bedside Manner", "One for Himself"], "The Whole Bottle"),

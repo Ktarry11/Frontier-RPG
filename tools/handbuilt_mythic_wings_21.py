@@ -2,7 +2,7 @@
 Hand-built: the Well of Embers' mythic wing (docs/mythic_design.md, 27 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE OTHER NOON (200x168). There's a stone, and there's daylight behind it. It's the Barrens in the middle of the day, gold from one side to the other, and nothing in it has got a shadow. That's because the shadows are all down here.
-    Out of the Dark    The Long Grass    The Shade (1 Your Own Two Feet)    The Waterhole (off to the side)    High Noon (2 the Sun, From Behind)
+    Out of the Dark    The Long Grass    The Shade (1 Your Own Shadow)    The Waterhole (off to the side)    High Noon (2 the Sun, From Behind)
 """
 import math
 
@@ -36,10 +36,10 @@ def build(ring, grid, each):
         walls={"wall": ("barrens/grass/red_grass_mix", .35)},
         glows=[("gold", (255, 220, 130), 6.0, .24), ("tall", (255, 210, 110), 5.0, .16), ("green", (190, 255, 160), 5.0, .18), ("blaze", (255, 226, 130), 8.0, .3), ("stars", (90, 120, 240), 4.0, .2), ("dark", (90, 120, 230), 4.0, .16), ("flowers", (255, 226, 160), 5.0, .2)],
         dressing=[*each(9, ("br_umbrella_acacia", 56, 106), ("br_umbrella_acacia", 80, 122)), *each(5, ("br_termite_mound", 40, 118), ("br_raptor_nest", 88, 126)), *each(7, ("br_kodo_skeleton", 148, 100))],
-        chests=[(24, 52), (94, 102), (160, 108)], bosses=[(121, 67, "Your Own Two Feet"), (158, 44, "The Sun, From Behind")], final="The Sun, From Behind", bits=[],
+        chests=[(24, 52), (94, 102), (160, 108)], bosses=[(121, 67, "Your Own Shadow"), (158, 44, "The Hidden Sun")], final="The Hidden Sun", bits=[],
     )}
 
 
-GR, HE, MI = "Grass Fire, Standing Up", "Heat Off the Ground", "Hart With No Shadow"
+GR, HE, MI = "Living Grass Fire", "Heat Off the Ground", "Hart With No Shadow"
 TRASH = {NOON: [(40, 128, (HE, GR, HE, GR)), (60, 104, (MI, HE, MI, HE)), (84, 130, (GR, GR, HE, GR)), (92, 90, (MI, MI, HE, MI)), (42, 66, (HE, MI, HE)), (126, 64, (GR, HE, GR, MI)), (146, 106, (MI, GR, MI, HE)), (150, 64, (GR, HE, GR, HE, GR))]}
 SHADES = {NOON: 0.0}

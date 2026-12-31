@@ -3,8 +3,8 @@ Hand-built: the Quiet Kingdom's dungeon and its cave (docs/quiet_kingdom_brief.m
 
 THE KING'S SECOND FUNERAL (150x190), level 14-17. King Osmund the Brief reigned for nine days, and the funeral was the only thing that he was ever really there for. The
 people who ran it had been hired by the day, and they saw no reason to stop. The place is a coffin, seen from above: wide at the shoulders and narrow at the feet.
-    The Foot ............. the narrow end, south    1 The Herald of Nobody in Particular
-    The Funeral Tea ...... off the east side        2 Mother Suet, Who Does the Ham
+    The Foot ............. the narrow end, south    1 The Nameless Herald
+    The Funeral Tea ...... off the east side        2 Mother Suet
     The Bell Room ........ off the west side        3 Old Bell-Rope
     The Shoulders ........ the widest part          4 The Weeping Committee
     The Head ............. the north end            5 The Stand-In                    (heroic only: The First Funeral)
@@ -45,7 +45,7 @@ PLANS[FUNERAL] = dict(
     pools=[], more_doors=[FAST],
     floors={"marble": (PL + "uther_marble", .62), "carpet": (PL + "cathedral_runner", .8), "plank": ("caelora/ground/cs_inn_planks", .7), "flag": (PL + "mossy_flag", .8), "bier": (MG + "petal_carpet", .85)},
     walls={"wall": (DW + "rock_wall", .5)}, glows=[("carpet", (190, 130, 255), 1.6, .08), ("bier", (170, 200, 255), 3.0, .26)],
-    bosses=[(75, 162, "The Herald of Nobody in Particular"), (130, 130, "Mother Suet, Who Does the Ham"), (18, 134, "Old Bell-Rope"), (75, 84, "The Weeping Committee"), (75, 36, "The Stand-In")],
+    bosses=[(75, 162, "The Nameless Herald"), (130, 130, "Mother Suet"), (18, 134, "Old Bell-Rope"), (75, 84, "The Weeping Committee"), (75, 36, "The Stand-In")],
     heroic_bosses=[(52, 58, "The First Funeral")], final="The Stand-In",
     dressing=[*grid(("ip_bench",), 2, (52, 57, 62, 88, 93, 98), (104, 110, 116, 122, 138, 144, 150)), *grid(("ip_bench",), 2, (48, 54, 60, 90, 96, 102), (96, 72, 66, 60)), *each(6, ("ek_angel_statue", 58, 26), ("ek_angel_statue", 92, 26), ("uc_throne", 75, 20)),
               *each(4, ("spirit_brazier", 66, 42), ("spirit_brazier", 84, 42), ("spirit_brazier", 66, 154), ("spirit_brazier", 84, 154), ("uc_coffin_stack", 42, 72), ("uc_coffin_stack", 108, 72)),
@@ -65,7 +65,7 @@ PLANS[VAULT] = dict(
     bits=[("dw_gravestone", 2)], chests=[(14, 98), (104, 84), (14, 68), (104, 54), (14, 38)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-PB, HM, FT, CC, RW = "Pallbearer, Fourth Class", "Hired Mourner", "Footman of the Late King", "Cold Cut", "Relative Nobody Invited"
+PB, HM, FT, CC, RW = "Junior Pallbearer", "Hired Mourner", "Footman of the Late King", "Cold Cut", "Uninvited Relative"
 TRASH = {FUNERAL: [(75, 174, 14, (PB, PB, FT, HM)), (66, 142, 14, (HM, HM, PB, FT)), (86, 126, 14, (PB, FT, HM, PB)), (108, 130, 14, (RW, RW, FT, HM)), (132, 118, 15, (CC, CC, RW, FT)), (42, 130, 14, (HM, PB, HM, PB)), (16, 122, 15, (PB, PB, HM, FT)),
                    (75, 104, 15, (FT, RW, HM, PB)), (44, 86, 15, (HM, HM, FT, RW)), (106, 86, 15, (PB, FT, PB, RW)), (92, 60, 16, (FT, FT, HM, RW)), (56, 74, 16, (RW, PB, HM, FT)), (75, 54, 16, (FT, HM, PB, FT))]}
 

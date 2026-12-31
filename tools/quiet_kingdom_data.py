@@ -39,19 +39,19 @@ ROSTER = {
     "Mourning-Moth": _m("beast_fast", 13, 16, "cs_lantern_moth", "beast", "nature", ["Black Wings", "Ate Your Sleeve", "Itching Dust"]),
     "Funeral Tout": _m("humanoid_rogue", 14, 16, "scholo_boss_alchemist", "warrior", "physical", ["Hard Sell", "Sign Here", "Only the Best for Him"]),
     # ---------------------------------------------------------------- rares
-    "Number One in the Queue": _m("undead_caster", 14, 14, "wraith_pale", "rare", "shadow", ["I Was Here First", "Stands on Your Foot", "Not Moving", "Three Hundred Years, and You Turn Up"], mult=1.7),
-    "Old Never-Been-Ridden": _m("beast_large", 15, 15, "strat_deathcharger", "rare", "fire", ["Hot Hoof", "Over the Fence", "Thrown", "Nobody's Managed It Yet"], mult=1.7),
+    "First in Line": _m("undead_caster", 14, 14, "wraith_pale", "rare", "shadow", ["I Was Here First", "Stands on Your Foot", "Not Moving", "Three Hundred Years, and You Turn Up"], mult=1.7),
+    "Old Unridden": _m("beast_large", 15, 15, "strat_deathcharger", "rare", "fire", ["Hot Hoof", "Over the Fence", "Thrown", "Nobody's Managed It Yet"], mult=1.7),
     "Archduke of Crows": _m("beast_fast", 16, 16, "dw_rare_crow_king", "rare", "physical", ["Royal Beak", "The Whole Court at Once", "Pinned by the Cloak", "He's Got a Crown on, but It's Not His"], mult=1.7),
-    "Aunt Drusilla, Who Was Left Nothing": _m("undead_caster", 14, 14, "scholo_boss_noble_lady", "rare", "shadow", ["Handbag", "After All I Did for Him", "A Few Words", "She's Contesting It"], mult=1.7),
+    "Aunt Drusilla": _m("undead_caster", 14, 14, "scholo_boss_noble_lady", "rare", "shadow", ["Handbag", "After All I Did for Him", "A Few Words", "She's Contesting It"], mult=1.7),
     # ---------------------------------------------------------------- the King's Second Funeral
-    "Pallbearer, Fourth Class": _m("undead_warrior", 14, 17, "zombie_5", "bruiser", "physical", ["Dropped a Corner", "One, Two, Lift", "Under It"], FUNERAL),
+    "Junior Pallbearer": _m("undead_warrior", 14, 17, "zombie_5", "bruiser", "physical", ["Dropped a Corner", "One, Two, Lift", "Under It"], FUNERAL),
     "Hired Mourner": _m("undead_caster", 14, 17, "banshee", "caster", "shadow", ["Wail", "Louder Wail", "Set You Off as Well"], FUNERAL),
     "Footman of the Late King": _m("undead_warrior", 14, 17, "skeleton_warrior_1", "warrior", "physical", ["Halberd", "No Hats in Here", "Stands to Attention"], FUNERAL),
-    "Relative Nobody Invited": _m("undead_warrior", 14, 17, "zombie_1", "warrior", "physical", ["Big Hug", "How Did You Know Him", "Straight to the Buffet"], FUNERAL),
+    "Uninvited Relative": _m("undead_warrior", 14, 17, "zombie_1", "warrior", "physical", ["Big Hug", "How Did You Know Him", "Straight to the Buffet"], FUNERAL),
     "Cold Cut": _m("undead_warrior", 15, 15, "ghoul_gaunt", "beast", "physical", ["Greasy Hand", "Off the Bone", "Turned a Bit"], FUNERAL),
     "Gentleman in the Front Row": _m("undead_caster", 17, 17, "spectre_1", "caster", "shadow", ["Boo", "Rotten Fruit", "Get Off"], FUNERAL),
-    "The Herald of Nobody in Particular": _m("undead_warrior", 14, 14, "dm_noble_host", "boss", "physical", ["Staff on the Floor", "Name and Business", "Raises His Voice"], FUNERAL, 2.4),
-    "Mother Suet, Who Does the Ham": _m("undead_warrior", 15, 15, "strat_boss_flesh_golem", "boss", "physical", ["Carving Knife", "A Bit on the Turn", "Seconds"], FUNERAL, 2.4),
+    "The Nameless Herald": _m("undead_warrior", 14, 14, "dm_noble_host", "boss", "physical", ["Staff on the Floor", "Name and Business", "Raises His Voice"], FUNERAL, 2.4),
+    "Mother Suet": _m("undead_warrior", 15, 15, "strat_boss_flesh_golem", "boss", "physical", ["Carving Knife", "A Bit on the Turn", "Seconds"], FUNERAL, 2.4),
     "Old Bell-Rope": _m("undead_warrior", 15, 15, "strat_boss_ghoul_runt", "boss", "physical", ["Swings Round", "Ringing in Your Ears", "Can't Hear You"], FUNERAL, 2.4),
     "The Weeping Committee": _m("undead_caster", 16, 16, "scholo_boss_ghost_lady", "boss", "frost", ["Wet Handkerchief", "Chest Cold", "Paid by the Hour"], FUNERAL, 2.4),
     "The Stand-In": _m("undead_caster", 17, 17, "strat_boss_baron", "boss", "shadow", ["Stage Sword", "Real Sword", "Forgets Himself"], FUNERAL, 2.7),
@@ -61,14 +61,14 @@ ROSTER = {
     "Bed-Bug of Unusual Size": _m("beast_fast", 13, 15, "ob_bonegnasher", "beast", "nature", ["Nip", "In the Blankets", "Comes Up in a Lump"], VAULT),
     "The Landlord of the Cheap Seats": _m("humanoid_warrior", 15, 15, "sc_boss_crowbar_dunn", "boss", "physical", ["Crowbar", "Late Fee", "Puts the Rent Up"], VAULT, 2.4),
 }
-HEAVY = {"The Herald of Nobody in Particular": "Announces You", "Mother Suet, Who Does the Ham": "Whole Leg of It", "Old Bell-Rope": "Feet First", "The Weeping Committee": "All Together Now",
+HEAVY = {"The Nameless Herald": "Announces You", "Mother Suet": "Whole Leg of It", "Old Bell-Rope": "Feet First", "The Weeping Committee": "All Together Now",
          "The Stand-In": "Big Finish", "The First Funeral": "Lid", "The Landlord of the Cheap Seats": "Eviction"}
 HEROIC_ONLY = ("The First Funeral",)
 TABLES = {LAND: {"open_zone": {"Queue Jumper": 4, "Loose Page of the Guest List": 3, "Salt-Tear Wisp": 2}, "subzones": {
-    "The Back of the Queue": {"Queue Jumper": 5, "Loose Page of the Guest List": 3}, "The Front of the Queue": {"Funeral Tout": 5, "Queue Jumper": 3, "Number One in the Queue": 0}, "Kingswake": None,
-    "The Long Wait": {"Queue Jumper": 4, "Loose Page of the Guest List": 4, "Aunt Drusilla, Who Was Left Nothing": 0}, "The Short Wait": {"Funeral Tout": 3, "Queue Jumper": 4},
+    "The Back of the Queue": {"Queue Jumper": 5, "Loose Page of the Guest List": 3}, "The Front of the Queue": {"Funeral Tout": 5, "Queue Jumper": 3, "First in Line": 0}, "Kingswake": None,
+    "The Long Wait": {"Queue Jumper": 4, "Loose Page of the Guest List": 4, "Aunt Drusilla": 0}, "The Short Wait": {"Funeral Tout": 3, "Queue Jumper": 4},
     "The Cheap Seats": {"Restless Pauper": 5, "Three to a Grave": 3}, "The Weeping Garden": {"Weeping Statue": 4, "Salt-Tear Wisp": 4},
-    "The King's Door": {"Funeral Tout": 5, "Loose Page of the Guest List": 3}, "The Last Stables": {"Hearse Horse": 4, "Night Groom": 4, "Old Never-Been-Ridden": 0},
+    "The King's Door": {"Funeral Tout": 5, "Loose Page of the Guest List": 3}, "The Last Stables": {"Hearse Horse": 4, "Night Groom": 4, "Old Unridden": 0},
     "The Crow Court": {"Court Crow": 5, "Mourning-Moth": 4, "Archduke of Crows": 0}}}}
 NODES = {"quiet_kingdom": {"slots": 20, "active_percent": 0.45, "table": {"ore_tin": 4, "ore_copper": 2, "ore_weakstone": 1, "ore_rough_iron": 2, "herb_mageroyal": 3, "herb_bruiseweed": 3, "herb_earthroot": 2, "wood_ashwood": 2},
                            "fishing": {"slots": 4, "active_percent": 0.7, "table": {"fish_loch_frenzy": 3, "fish_longjaw_mud_snapper": 3, "fish_bristle_whisker_catfish": 2}}}}
@@ -84,17 +84,17 @@ def _w(k):
 
 
 POOLS = {
-    "Number One in the Queue": [("First Ticket", "off_hand", "of the Invoker", None, I), ("Balcony Boots", "feet", "of the Defender", _a("plate"), S),
+    "First in Line": [("First Ticket", "off_hand", "of the Invoker", None, I), ("Balcony Boots", "feet", "of the Defender", _a("plate"), S),
                                 ("Three-Hundred-Year Cloak", "back", "of the Owl", _a("cloth"), I), ("Ring of Thin Patience", "ring", "of the Prophet", None, H)],
-    "Old Never-Been-Ridden": [("Bitten-Through Bridle", "waist", "of the Hunt", _a("mail"), A), ("Hoof-Struck Hammer", "main_hand", "of the Physician", _w("mace_1h"), H),
+    "Old Unridden": [("Bitten-Through Bridle", "waist", "of the Hunt", _a("mail"), A), ("Hoof-Struck Hammer", "main_hand", "of the Physician", _w("mace_1h"), H),
                               ("Thrown Rider's Leggings", "legs", "of the Tiger", _a("leather"), A), ("Horse-Brass Pendant", "neck", "of the Champion", None, S)],
     "Archduke of Crows": [("Crow-Feather Mantle", "shoulder", "of the Monkey", _a("leather"), A), ("Archducal Beak", "main_hand", "of the Tiger", _w("dagger"), A),
                           ("Magpie's Favorite Ring", "ring", "of the Invoker", None, I), ("Hood of the Whole Court", "head", "of the Sorcerer", _a("cloth"), I)],
-    "Aunt Drusilla, Who Was Left Nothing": [("Drusilla's Handbag", "off_hand", "of the Restorer", None, H), ("Poisoned Hatpin", "main_hand", "of the Monkey", _w("dagger"), A),
+    "Aunt Drusilla": [("Drusilla's Handbag", "off_hand", "of the Restorer", None, H), ("Poisoned Hatpin", "main_hand", "of the Monkey", _w("dagger"), A),
                                             ("Unpaid Mourning Gloves", "hands", "of the Prophet", _a("cloth"), H), ("Promised Brooch", "neck", "of the Eagle", None, X)],
-    "The Herald of Nobody in Particular": [("Herald's Long Staff", "two_hand", "of the Owl", _w("staff"), I), ("Tabard-Lined Hauberk", "chest", "of the Hunt", _a("mail"), A),
+    "The Nameless Herald": [("Herald's Long Staff", "two_hand", "of the Owl", _w("staff"), I), ("Tabard-Lined Hauberk", "chest", "of the Hunt", _a("mail"), A),
                                            ("White Gloves of Announcing", "hands", "of the Restorer", _a("cloth"), H), ("Floor-Thumper's Greaves", "feet", "of the Champion", _a("plate"), S)],
-    "Mother Suet, Who Does the Ham": [("Suet's Carving Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Ham-Bone Cudgel", "two_hand", "of the Champion", _w("mace_2h"), S),
+    "Mother Suet": [("Suet's Carving Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Ham-Bone Cudgel", "two_hand", "of the Champion", _w("mace_2h"), S),
                                       ("Starched Apron", "chest", "of the Defender", _a("plate"), S), ("Napkin-Ring", "ring", "of the Restorer", None, H)],
     "Old Bell-Rope": [("Bell-Rope Belt", "waist", "of the Monkey", _a("leather"), A), ("Little Bell Clapper", "main_hand", "of the Owl", _w("mace_1h"), Y),
                       ("Earplugs", "head", "of the Restorer", _a("leather"), H), ("Ringer's Wraps", "wrist", "of the Owl", _a("cloth"), I)],
@@ -110,8 +110,8 @@ POOLS = {
 LORE = {
     FUNERAL: "King Osmund the Brief reigned for nine days, and he had a lovely funeral. The people who ran it were hired by the day, so they never finished. They've got an actor on the throne now, and three hundred years of people waiting outside to see him.",
     VAULT: "It's where they put the people who couldn't pay. They still can't, and the Landlord's put the rent up.",
-    "The Herald of Nobody in Particular": "He's announced everybody who's come through that door for three hundred years, and he's never got one of the names right. Once he's told you to sit down, you'll find that you're sitting down.",
-    "Mother Suet, Who Does the Ham": "She does the ham for every funeral. It's the same ham. It's been out for three hundred years, and it's started to have opinions, and when it gets up off the plate it takes her side.",
+    "The Nameless Herald": "He's announced everybody who's come through that door for three hundred years, and he's never got one of the names right. Once he's told you to sit down, you'll find that you're sitting down.",
+    "Mother Suet": "She does the ham for every funeral. It's the same ham. It's been out for three hundred years, and it's started to have opinions, and when it gets up off the plate it takes her side.",
     "Old Bell-Rope": "He was told to ring it until somebody said to stop. He's gone quite deaf, so somebody may have.",
     "The Weeping Committee": "There are four of them, or there might be five, and they've been crying in shifts for so long that they've run together. If one of them sets you off then you'll set off whoever's next to you.",
     "The Stand-In": "He was only meant to do the one evening. He's got the crown and he's got the voice, and he's learnt nearly all of the words. The sword that he waves about is made of wood, and the other one isn't.",
@@ -156,7 +156,7 @@ STARTER_IDS = {"qkq_invoice": "qk_second_hand"}
 FETCH_DROPS = {
     "Restless Pauper": [("qkq_peg", "Wooden Grave Peg", "It's a peg with a notch in it. Nell cut a different notch for everybody.")],
     "Mourning-Moth": [("qkq_black_silk", "Moth-Black Silk", "It's the blackest thing that you've ever seen. It looks like a hole in your hand.")],
-    "Pallbearer, Fourth Class": [("qkq_handle", "Coffin Handle", "It's been dropped so many times that it's gone flat on one side.")],
+    "Junior Pallbearer": [("qkq_handle", "Coffin Handle", "It's been dropped so many times that it's gone flat on one side.")],
 }
 CALLED = {}
 
@@ -315,7 +315,7 @@ QUESTS = [
       "It's the one that had something in its eye! It always is. You can't season a pie with grief, it goes right through the pastry.\n\nA pinch, and no more than a pinch. Here you are, and there's a hot one in the bag for the road.",
       U),
     Q("qk_a_good_handle", "A Good Handle", SMITH, "Coffin-Maker's", 14, 16,
-      "Those are my handles that they're using in there, and they're dropping them! I can hear it from here. My great-great-grandad made those for the first funeral, and they were good for one trip up a hill with six men. They've been up and down it every day since. Those bearers are all Fourth Class, too. They only had to pass a test that they'd got two hands, and I've met one who hadn't. There were four on the king's own coffin. Go in and get them off whichever Pallbearer, Fourth Class has got them.",
+      "Those are my handles that they're using in there, and they're dropping them! I can hear it from here. My great-great-grandad made those for the first funeral, and they were good for one trip up a hill with six men. They've been up and down it every day since. Those bearers are all Fourth Class, too. They only had to pass a test that they'd got two hands, and I've met one who hadn't. There were four on the king's own coffin. Go in and get them off whichever Junior Pallbearer has got them.",
       [fetch("qkq_handle", 4)],
       "If there's anybody on the other end, then ask them to put it down gently.",
       "Would you look at that? It's gone flat all down the one side.\n\nI can beat that out. I'll put them by for somebody who'll only want them the once. That's all that I've ever asked of anybody.",

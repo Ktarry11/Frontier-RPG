@@ -2,8 +2,8 @@
 Hand-built: the Backwater's dungeon and its two caves (docs/backwater_brief.md, 24 Dec 2026).
 
 THE FIRST CUP (176x156), level 22-24. It's under Tarn's Head, and it's the jug that the river used to be poured out of. You come in at the foot, and you're a very small thing in it.
-    The Foot (south)     The Drip Tray (west)  1 Mags Rustbucket, in the Big Suit     The Belly (the middle)  2 The Shoal, All Together     The Handle (east)  3 Captain Oakes, Still Going Down
-    The Neck     The Lip (north)  4 Old Mother Tarn, Who Wants It Back     The Dry Shelf (heroic only, the north-west)  The First Drop
+    The Foot (south)     The Drip Tray (west)  1 Mags Rustbucket     The Belly (the middle)  2 The Great Shoal     The Handle (east)  3 Captain Oakes
+    The Neck     The Lip (north)  4 Old Mother Tarn     The Dry Shelf (heroic only, the north-west)  The First Drop
 THE PUMP HOUSE (112x116), level 21-23 .. a wheel lying on its back, with four spokes, and it's going round
 THE OLD MOUTH (152x112), level 18-20 ... a sea cave with no sea in it, the shape of a crab, and there's a crab in it
 
@@ -41,7 +41,7 @@ PLANS[CUP] = dict(
     links=[([(86, 142), (86, 152)], 13, "stone"), ([(86, 138), (86, 104)], 13, "stone"), ([(62, 98), (44, 104), (32, 106)], 11, "wet"), ([(24, 98), (22, 80), (24, 64)], 9, "wet"), ([(110, 96), (126, 100), (140, 98)], 11, "stone"), ([(150, 54), (136, 36), (112, 24)], 11, "tile"), ([(86, 70), (86, 28)], 13, "stone")],
     pools=[(86, 86, 14, 9, 0), (152, 78, 5, 8, 0), (104, 22, 7, 5, 0)], water=(FE + "river_shallow", 1.0, FE + "river_deep", 1.0), solid_pools=0.8, more_doors=[FAST],
     floors={"stone": (CS + "marble_grid", .58), "tile": (CS + "blue_silver_paving", .66), "wet": (FE + "river_gravel", .9)}, walls={"wall": (DW + "rock_wall", .42)}, glows=[("tile", (150, 205, 255), 3.0, .14)],
-    bosses=[(22, 106, "Mags Rustbucket, in the Big Suit"), (86, 64, "The Shoal, All Together"), (148, 62, "Captain Oakes, Still Going Down"), (86, 18, "Old Mother Tarn, Who Wants It Back")], heroic_bosses=[(24, 56, "The First Drop")], final="Old Mother Tarn, Who Wants It Back",
+    bosses=[(22, 106, "Mags Rustbucket"), (86, 64, "The Great Shoal"), (148, 62, "Captain Oakes"), (86, 18, "Old Mother Tarn")], heroic_bosses=[(24, 56, "The First Drop")], final="Old Mother Tarn",
     dressing=[*each(5, ("sm_stone_column", 64, 76), ("sm_stone_column", 108, 76), ("sm_stone_column", 64, 98), ("sm_stone_column", 108, 98), ("sm_stone_column", 140, 104)), *each(3, ("gz_bronze_urn", 72, 134), ("gz_bronze_urn", 100, 134), ("stv_buoy", 96, 146)), *each(5, ("stv_boat_wreck", 154, 100), ("dh_wrecked_skiff", 34, 116))], bits=[], chests=[(14, 100), (160, 54), (66, 32)],
 )
 PLANS[PUMP] = dict(

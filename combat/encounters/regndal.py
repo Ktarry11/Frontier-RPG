@@ -2,20 +2,20 @@
 Regndal's fights (tools/regndal_data.py, docs/regndal_brief.md): the Rain-Wives' Hall (60), Where It Turns Round and Inside Old Drip.
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
-  The Croc Who Lies Across the Door    Whole Length of It, a warned blow; Rolls Over With All of You, holds somebody; below 40% she's awake, she hits harder every turn. Heroic: Shuts the Door, everybody braces
+  The Doorway Croc    Whole Length of It, a warned blow; Rolls Over With All of You, holds somebody; below 40% she's awake, she hits harder every turn. Heroic: Shuts the Door, everybody braces
   The Orchid in the Font               Smells Like Home, a doom (dispel); Shuts on You, holds somebody; Opens Up, a shell that bursts (break it). Heroic: Pollen, spreads (dispel)
-  The Frog Who Sings Bass              Hits the Low One, everybody braces; Takes a Breath, a cast (interrupt it); The Rest of the Choir, adds. Heroic: Ringing in Your Ears, stacks on the tank
+  The Bass Frog              Hits the Low One, everybody braces; Takes a Breath, a cast (interrupt it); The Rest of the Choir, adds. Heroic: Ringing in Your Ears, stacks on the tank
   The Serpent on the Rain Stair        All the Way to the Top, a row; Up Two and Down One, a cast (interrupt it); below 50% it goes round faster, builds. Heroic: Wet Through, slows the healer (dispel)
-  Ragnfrid, Who's Still Waiting        Is That You?, a warned blow on the tank that leaves it open; She Asks, a cast (interrupt it); below 65% the rain comes up, a row; below 30% she drops the bowl, everybody braces. Heroic: Her Sisters, adds
-  Everything Anybody Threw Away        Hits You With a Wardrobe, a warned blow; Flying Letters, a doom (dispel); All of It, at Once, everybody braces; below 50% it builds every turn. Heroic all through
-  The Drop That Can't Decide           Up, a row; Makes Up Its Mind, everybody braces. Heroic: Takes You Along, holds somebody
-  The Ape Who Throws It Back           Throws the Anvil, a warned blow; Everything Off the Shelf, a row. Heroic: Has Another One Ready, builds every turn
+  Ragnfrid        Is That You?, a warned blow on the tank that leaves it open; She Asks, a cast (interrupt it); below 65% the rain comes up, a row; below 30% she drops the bowl, everybody braces. Heroic: Her Sisters, adds
+  The Walking Rubbish Heap        Hits You With a Wardrobe, a warned blow; Flying Letters, a doom (dispel); All of It, at Once, everybody braces; below 50% it builds every turn. Heroic all through
+  The Wavering Drop           Up, a row; Makes Up Its Mind, everybody braces. Heroic: Takes You Along, holds somebody
+  The Throwing Ape           Throws the Anvil, a warned blow; Everything Off the Shelf, a row. Heroic: Has Another One Ready, builds every turn
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("The Croc Who Lies Across the Door")
+@boss("The Doorway Croc")
 class TheCrocAcrossTheDoor(Patterned):
     KIT = (0.80, 0.94)
     PHASES = (0.4,)
@@ -31,7 +31,7 @@ class TheOrchidInTheFont(Patterned):
              M("spread", "Pollen", heroic=True, every=(0, 4), first=3, power=(0, 0.11), dispel="disease", school="nature")]
 
 
-@boss("The Frog Who Sings Bass")
+@boss("The Bass Frog")
 class TheFrogWhoSingsBass(Patterned):
     KIT = (0.78, 0.94)
     MECHS = [M("soak", "Hits the Low One", every=(7, 6), first=3, turns=2, power=(0.60, 1.6), school="nature"), M("cast", "Takes a Breath", every=(6, 5), first=2, window=2, power=(0.32, 0.9), school="nature", punish=(3, 9)), M("summon", "The Rest of the Choir", every=(8, 7), first=5, creature="Choir Frog", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
@@ -47,7 +47,7 @@ class TheSerpentOnTheRainStair(Patterned):
              M("slow", "Wet Through", heroic=True, at="healer", every=(0, 6), first=3, power=(0, 45), turns=(0, 4), dispel="magic", school="frost")]
 
 
-@boss("Ragnfrid, Who's Still Waiting")
+@boss("Ragnfrid")
 class Ragnfrid(Patterned):
     KIT = (0.62, 0.98)
     PHASES = (0.65, 0.3)
@@ -57,7 +57,7 @@ class Ragnfrid(Patterned):
              M("soak", "Drops the Bowl", phase=3, every=(6, 5), first=1, turns=2, power=(0.62, 1.6), school="frost"), M("summon", "Her Sisters", heroic=True, every=(0, 7), first=4, creature="Hall-Sister", count=(0, 2), hp=(0, 0.06), damage=(0, 0.5))]
 
 
-@boss("Everything Anybody Threw Away")
+@boss("The Walking Rubbish Heap")
 class EverythingAnybodyThrewAway(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
@@ -65,13 +65,13 @@ class EverythingAnybodyThrewAway(Patterned):
     MECHS = [M("blow", "Hits You With a Wardrobe", at="tank", every=(5, 5), first=2, turns=2, power=(1.0, 2.0), spill=(0.3, 0.4)), M("doom", "Flying Letters", every=(7, 7), first=3, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.5), dispel="magic", school="shadow"), M("soak", "All of It, at Once", every=(7, 6), first=5, turns=2, power=(0.60, 1.5)), M("ramp", "Everybody's, Now", phase=2, per=(3, 3), cap=(6, 6))]
 
 
-@boss("The Drop That Can't Decide")
+@boss("The Wavering Drop")
 class TheDropThatCantDecide(Patterned):
     KIT = (0.88, 0.98)
     MECHS = [M("row", "Up", every=(5, 5), first=2, turns=2, power=(0.42, 1.0), school="frost"), M("soak", "Makes Up Its Mind", every=(7, 6), first=4, turns=2, power=(0.58, 1.5), school="frost"), M("hold", "Takes You Along", heroic=True, every=(0, 6), first=5, count=(0, 2), turns=(0, 2), power=(0, 0.3), school="frost")]
 
 
-@boss("The Ape Who Throws It Back")
+@boss("The Throwing Ape")
 class TheApeWhoThrowsItBack(Patterned):
     KIT = (0.88, 0.98)
     MECHS = [M("blow", "Throws the Anvil", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4)), M("row", "Everything Off the Shelf", every=(6, 5), first=4, turns=2, power=(0.42, 1.0)), M("ramp", "Has Another One Ready", heroic=True, per=(0, 3), cap=(0, 6))]

@@ -494,7 +494,7 @@
       "zone": "barskog",
       "level_min": 60,
       "level_max": 60,
-      "description": "The first night? That's the old end, that is. The bark's come off some of those four times over. I don't guess at a name. If I put up the wrong one then that's somebody who's lost *twice*. I'll tell you how you do it, it's buttons. Everybody's got their own buttons in Barskog, you carve them for your children, and there's the house on the back. If I had a button then I could tell you whose it was to the day. So you'll have to go and get me some off the ones who are still looking. Somebody Still Looking, that's what we put on the tree when we don't know. They're at the Stillness, and round the old stump. I know that it's not a nice thing to ask. They'll hang on to you, and you'll have to be firm. But I think that they'd *want* to be told who they were. I know that I would. Get me nine, and I'll match them up against the old trees.",
+      "description": "The first night? That's the old end, that is. The bark's come off some of those four times over. I don't guess at a name. If I put up the wrong one then that's somebody who's lost *twice*. I'll tell you how you do it, it's buttons. Everybody's got their own buttons in Barskog, you carve them for your children, and there's the house on the back. If I had a button then I could tell you whose it was to the day. So you'll have to go and get me some off the ones who are still looking. Lost Searcher, that's what we put on the tree when we don't know. They're at the Stillness, and round the old stump. I know that it's not a nice thing to ask. They'll hang on to you, and you'll have to be firm. But I think that they'd *want* to be told who they were. I know that I would. Get me nine, and I'll match them up against the old trees.",
       "objectives": [
         {
           "type": "fetch",
@@ -584,7 +584,7 @@
       "zone": "night_hall",
       "level_min": 60,
       "level_max": 60,
-      "description": "He forgot himself? In all of that time? I shouldn't laugh. I'm not laughing. I've just got something in what's left of my eye. Then somebody's got to go and tell him! And I know where. There's a gate in the northeast, between two trees, and there's nothing there by day. But at night there's a hall. I've stood outside of it. There was a fire, and a table, and I could see my name on a card. I didn't like to go in. I thought that I mightn't come out again. You'd come out. You've got somebody waiting up for you. They'll not let you just walk up to him, mind. There's the First Hound, she'll want to bring you back to the door. There's the Man Who Blows the Horn, and he's not used to being talked to. And there are Three Who Came In Together, and they'll each want to tell you about it. You'll have to get by them all. Be as gentle as you can.",
+      "description": "He forgot himself? In all of that time? I shouldn't laugh. I'm not laughing. I've just got something in what's left of my eye. Then somebody's got to go and tell him! And I know where. There's a gate in the northeast, between two trees, and there's nothing there by day. But at night there's a hall. I've stood outside of it. There was a fire, and a table, and I could see my name on a card. I didn't like to go in. I thought that I mightn't come out again. You'd come out. You've got somebody waiting up for you. They'll not let you just walk up to him, mind. There's the First Hound, she'll want to bring you back to the door. There's the Man Who Blows the Horn, and he's not used to being talked to. And there are The Three Strangers, and they'll each want to tell you about it. You'll have to get by them all. Be as gentle as you can.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -594,13 +594,13 @@
         },
         {
           "type": "kill_boss",
-          "target": "The Man Who Blows the Horn",
+          "target": "The Horn Blower",
           "count": 1,
           "zone": "night_hall"
         },
         {
           "type": "kill_boss",
-          "target": "Three Who Came In Together",
+          "target": "The Three Strangers",
           "count": 1,
           "zone": "night_hall"
         }
@@ -696,7 +696,7 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Stag They've Never Caught",
+          "target": "The Uncaught Stag",
           "count": 1,
           "zone": "night_hall"
         },
@@ -1349,7 +1349,7 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Elk Who Holds the Ford",
+          "target": "The Ford Elk",
           "count": 1,
           "zone": "barskog"
         },
@@ -1543,7 +1543,7 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Worm Who's Read Every Ring",
+          "target": "The Old Ring Worm",
           "count": 1,
           "zone": "inside_the_grandmother"
         },
@@ -1835,7 +1835,7 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The She-Bear Who Was Nearly Asleep",
+          "target": "The Sleepy She-Bear",
           "count": 1,
           "zone": "winter_den"
         },

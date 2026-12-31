@@ -30,7 +30,7 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 # ================================================================ THE RAISED HAND
 @boss("The Garrison of One")
 class TheGarrison(WingBoss):
-    MECHS = [_cast("Who Goes There", school="physical"), _row("Tips the Barricade", first=2), _doom("What's the Password", first=5), _summon("Changing of the Guard", "Soldier Who Never Heard", first=4)]
+    MECHS = [_cast("Who Goes There", school="physical"), _row("Tips the Barricade", first=2), _doom("What's the Password", first=5), _summon("Changing of the Guard", "Deaf Soldier", first=4)]
 
 
 @boss("The Stone King of Arathor")
@@ -64,19 +64,19 @@ class TheNextEruption(LastOne):
 
 
 # ================================================================ THE BURNED HERD
-@boss("The Grey Mare, Still Smoking")
+@boss("The Smoking Mare")
 class TheGreyMare(WingBoss):
     MECHS = [_blow("Kicks Out"), _hold("Went Back In for You", school="fire", first=4), _slow("Smoke in the Lungs", dispel="disease", school="fire"), _drain("Is It You", school="physical", first=5)]
 
 
-@boss("The One They Were All Following")
+@boss("The Herd Leader")
 class TheLeader(LastOne):
     PHASE_LINES = ("You can hear the rest of them catching up.", "She can smell the river.")
-    MECHS = [_soak("Stampede"), _steal("Runs You Down"), _spread("On Fire Still", school="fire", dispel="magic", first=5), _summon("The Rest Catch Up", "Horse Made of Smoke", phase=2), _wild("Smells the River")]
+    MECHS = [_soak("Stampede"), _steal("Runs You Down"), _spread("On Fire Still", school="fire", dispel="magic", first=5), _summon("The Rest Catch Up", "Smoke Horse", phase=2), _wild("Smells the River")]
 
 
 # ================================================================ THE TOY SHOP
-@boss("The Doll Nobody Collected")
+@boss("The Forgotten Doll")
 class TheDoll(WingBoss):
     MECHS = [_hold("Sit Still for Me"), _vuln("Puts the Pins In"), _cast("Mama", first=4), _doom("Pulls a Loose Thread", first=5)]
 
@@ -93,10 +93,10 @@ class TheRabbit(WingBoss):
     MECHS = [_row("Both Back Feet", first=2), _steal("What Were You Called", first=5), _reflect("Slips Between", first=4), _vuln("Mind the Teeth")]
 
 
-@boss("What Was Reaching Back")
+@boss("The Reaching Hand")
 class TheBottomOfIt(LastOne):
     PHASE_LINES = ("It's started passing things through. They were ours, once.", "The circle's getting wider. It's got its shoulder through.")
-    MECHS = [_remove("Pulls You Through", school="arcane"), _doom("Half of You's Gone Already", school="arcane", dispel="magic", first=4), _absorb("Out of Reach", school="arcane", first=5), _summon("Gives One Back", "White Dove, Hollow-Eyed", phase=2), _wild("Up to the Shoulder")]
+    MECHS = [_remove("Pulls You Through", school="arcane"), _doom("Half of You's Gone Already", school="arcane", dispel="magic", first=4), _absorb("Out of Reach", school="arcane", first=5), _summon("Gives One Back", "Hollow-Eyed Dove", phase=2), _wild("Up to the Shoulder")]
 
 
 # ================================================================ THE FIRST SNOWFLAKE
@@ -112,12 +112,12 @@ class TheFirstWinter(LastOne):
 
 
 # ================================================================ THE BROKEN HEART
-@boss("The Flower That Grew Anyway")
+@boss("The Stubborn Flower")
 class TheFlower(WingBoss):
     MECHS = [_stack("Hay Fever", school="nature", dispel="disease", answer="cure it (disease)"), _remove("Roots Come Up Under You", school="nature", first=4), _again("Turns to the Light", first=5), _wall("All Thorns", first=6)]
 
 
-@boss("Grief, Wearing Her Face")
+@boss("Grief With Her Face")
 class Grief(LastOne):
     PHASE_LINES = ("Everything that loved him gets up.", "She won't let go of you.")
     MECHS = [_soak("It Comes in Waves"), _absorb("Heavy Heart", school="physical", first=4), _doom("Should've Been You", first=5), _summon("Everything That Loved Him", "Little Light With No Keeper", phase=2), _wild("Won't Let Go of It")]

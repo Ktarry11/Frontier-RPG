@@ -28,14 +28,14 @@ def _m(template, lo, hi, sprite, shape, school, names, where=MIRROR, mult=None):
 
 ROSTER = {
     # ---------------------------------------------------------------- the Salt Mirror
-    "Salt Crust, Walking": _m("elemental_bruiser", 33, 34, "ol_salt_golem", "bruiser", "physical", ["Flat Hand", "Six-Sided", "Dries You Out"]),
+    "Walking Salt Crust": _m("elemental_bruiser", 33, 34, "ol_salt_golem", "bruiser", "physical", ["Flat Hand", "Six-Sided", "Dries You Out"]),
     "Blue-Tailed Skink": _m("beast_fast", 33, 34, "lizard_rock", "beast", "physical", ["Quick Bite", "Drops Its Tail", "Licks the Salt Off You"]),
     "Rim Condor": _m("beast_fast", 33, 35, "vulture_1", "beast", "physical", ["Hooked Beak", "Folds Its Wings", "Ten Feet of Shadow"]),
-    "Reflection, Loose": _m("elemental_caster", 34, 35, "ol_reflection", "caster", "frost", ["Cold Hand, Same as Yours", "A Step Behind You", "Ripples"]),
+    "Loose Reflection": _m("elemental_caster", 34, 35, "ol_reflection", "caster", "frost", ["Cold Hand, Same as Yours", "A Step Behind You", "Ripples"]),
     "Salt-Cutter": _m("humanoid_warrior", 34, 35, "sc_splitstone_tunneler", "warrior", "physical", ["Long Saw", "Pry Bar", "Salt in the Cut"]),
     "Hill Scorpion": _m("beast_large", 33, 34, "scorpion", "beast", "nature", ["Pincers", "Tail Over the Top", "Under the Stone"]),
     "The Ram's Head of Tunupa": _m("elemental_bruiser", 35, 35, "sk_crystal_elemental", "rare", "physical", ["Shoulder of the Mountain", "Forty Thousand Summers", "Cracks From Side to Side", "Sheds a Slab"], mult=1.7),
-    "Your Own Good Self": _m("elemental_caster", 35, 35, "md_moonwater", "rare", "frost", ["Does What You Did", "Does It Better", "Looks Tired", "Won't Let You Go First"], mult=1.7),
+    "Your Own Reflection": _m("elemental_caster", 35, 35, "md_moonwater", "rare", "frost", ["Does What You Did", "Does It Better", "Looks Tired", "Won't Let You Go First"], mult=1.7),
     # ---------------------------------------------------------------- the Red Lagoon
     "James's Flamingo": _m("beast_fast", 35, 36, "ol_flamingo", "beast", "physical", ["Bent Beak", "All Turn at Once", "Wings Out"], LAGOON),
     "Andean Fox": _m("beast_fast", 35, 36, "az_timber_wolf", "beast", "physical", ["Nips and Runs", "Egg on Its Chin", "Round the Back"], LAGOON),
@@ -46,35 +46,35 @@ ROSTER = {
     "The Grey Cat of the Puna": _m("beast_fast", 37, 37, "panther_2", "rare", "physical", ["You Didn't Hear It", "By the Neck", "Drags It Uphill", "Watches You From the Rocks"], LAGOON, 1.7),
     "The Voice Between the Stations": _m("elemental_caster", 37, 37, "cs_squall_wraith", "rare", "nature", ["Hiss", "Half a Word", "Turns Itself Up", "Loses the Signal"], LAGOON, 1.7),
     # ---------------------------------------------------------------- the Cut
-    "Passenger, Row Thirty": _m("humanoid_rogue", 35, 36, "syndicate_rogue_2", "warrior", "physical", ["Safety Card", "Elbows", "Has to Get Home"], CUT),
+    "Stranded Passenger": _m("humanoid_rogue", 35, 36, "syndicate_rogue_2", "warrior", "physical", ["Safety Card", "Elbows", "Has to Get Home"], CUT),
     "Cabin Crew": _m("humanoid_caster", 35, 36, "cs_salvage_bandit", "caster", "holy", ["Please Sit Down", "Brace", "Points Out the Exits"], CUT),
-    "Block That Got Up": _m("elemental_bruiser", 35, 36, "ol_salt_golem", "bruiser", "physical", ["Square Corner", "Leans", "Salt Dust"], CUT),
+    "Walking Block": _m("elemental_bruiser", 35, 36, "ol_salt_golem", "bruiser", "physical", ["Square Corner", "Leans", "Salt Dust"], CUT),
     "Cutter-Boss Rusk": _m("humanoid_warrior", 35, 35, "sc_boss_crowbar_dunn", "boss", "physical", ["Crowbar", "Straight Down", "Half as Long Again"], CUT, 2.4),
-    "The Salt That Healed": _m("elemental_bruiser", 36, 36, "vh_rime_colossus", "boss", "frost", ["Closes Its Hand", "New Crust", "Over the Top of You"], CUT, 2.5),
+    "The Healed Salt": _m("elemental_bruiser", 36, 36, "vh_rime_colossus", "boss", "frost", ["Closes Its Hand", "New Crust", "Over the Top of You"], CUT, 2.5),
     "First Officer Whitlock": _m("humanoid_caster", 36, 36, "sc_splitstone_sentry", "boss", "holy", ["Checklist", "Says It Again, Louder", "Has the Controls"], CUT, 2.5),
-    "Reflection With Nobody Over It": _m("elemental_caster", 36, 37, "ol_reflection", "caster", "frost", ["Reaches Up", "Still Smiling", "Takes Your Place"], UNDER),
+    "Empty Reflection": _m("elemental_caster", 36, 37, "ol_reflection", "caster", "frost", ["Reaches Up", "Still Smiling", "Takes Your Place"], UNDER),
     "Homesick Light": _m("elemental_caster", 36, 37, "cs_star_wisp", "caster", "arcane", ["Old Glow", "Somebody's Porch Lamp", "Gone When You Look"], UNDER),
     "Falling Passenger": _m("undead_basic", 36, 37, "cs_sealed_fellow", "bruiser", "shadow", ["Grabs at You", "Still Going", "Hasn't Landed"], UNDER),
     "Blackout": _m("elemental_bruiser", 36, 37, "sk_hollow_storm", "bruiser", "shadow", ["One Goes Out", "Then the Next", "Whole Streets at a Time"], UNDER),
-    "What Looks Up": _m("elemental_caster", 36, 36, "ol_reflection", "boss", "frost", ["Opens Its Eyes", "Palm to Palm", "Knows Your Face"], UNDER, 2.5),
-    "The Moon You Had": _m("elemental_caster", 37, 37, "dh_starved_light", "boss", "arcane", ["Pale Light", "Pulls at the Water", "Same Side as Always"], UNDER, 2.5),
+    "The Upward Gaze": _m("elemental_caster", 36, 36, "ol_reflection", "boss", "frost", ["Opens Its Eyes", "Palm to Palm", "Knows Your Face"], UNDER, 2.5),
+    "The Lost Moon": _m("elemental_caster", 37, 37, "dh_starved_light", "boss", "arcane", ["Pale Light", "Pulls at the Water", "Same Side as Always"], UNDER, 2.5),
     "Captain Lowell Pruitt": _m("humanoid_warrior", 37, 37, "db_captain_lowell_pruitt", "boss", "physical", ["Flashlight", "This Is Your Captain", "Rolls Up His Sleeves"], UNDER, 2.7),
-    "The Last Night of It": _m("elemental_caster", 37, 37, "sun_shadow_of_tethys", "boss", "shadow", ["Dims", "No More After This", "Shuts the Door Quietly"], UNDER, 2.6),
+    "The Last Night": _m("elemental_caster", 37, 37, "sun_shadow_of_tethys", "boss", "shadow", ["Dims", "No More After This", "Shuts the Door Quietly"], UNDER, 2.6),
     # ---------------------------------------------------------------- the caves
     "Ghost Shrimp of the Reef": _m("beast_fast", 33, 34, "cs_glasswater_crab", "beast", "physical", ["Snaps", "Flicks Backward", "Glass Legs"], SHORE),
     "Eel in the Coral": _m("beast_fast", 34, 35, "kelp_silt_eel", "beast", "nature", ["Out of the Hole", "Back in the Hole", "Tight Knot"], SHORE),
-    "The Reef, Remembering": _m("elemental_bruiser", 35, 35, "dg_holdfast_colossus", "boss", "nature", ["Coral Fist", "High Water", "Stinging Fronds"], SHORE, 2.4),
+    "The Remembering Reef": _m("elemental_bruiser", 35, 35, "dg_holdfast_colossus", "boss", "nature", ["Coral Fist", "High Water", "Stinging Fronds"], SHORE, 2.4),
     "Fumarole": _m("elemental_bruiser", 35, 36, "elemental_fire_2", "bruiser", "fire", ["Hot Breath", "Yellow Smoke", "Cracks the Ground"], SUN),
     "Mud Pot": _m("elemental_caster", 35, 37, "dw_mud_horror", "caster", "nature", ["Blup", "Hot Gray Slap", "Up to the Knee"], SUN),
-    "The One That Goes at Dawn": _m("elemental_caster", 37, 37, "um_sun_that_came_through", "boss", "fire", ["Draws Its Breath In", "Fifty Feet Straight Up", "Comes Down as Rain"], SUN, 2.5),
+    "The Dawn Leaver": _m("elemental_caster", 37, 37, "um_sun_that_came_through", "boss", "fire", ["Draws Its Breath In", "Fifty Feet Straight Up", "Comes Down as Rain"], SUN, 2.5),
 }
-HEAVY = {"Cutter-Boss Rusk": "Drops the Block", "The Salt That Healed": "The Whole Sheet Shuts", "First Officer Whitlock": "Final Approach", "What Looks Up": "Changes Places With You", "The Moon You Had": "Full, and Very Close", "Captain Lowell Pruitt": "Brace, Brace",
-         "The Last Night of It": "All the Lights in the World", "The Reef, Remembering": "The Tide That Was Here", "The One That Goes at Dawn": "Right on Time"}
-HEROIC_ONLY = ("The Last Night of It",)
+HEAVY = {"Cutter-Boss Rusk": "Drops the Block", "The Healed Salt": "The Whole Sheet Shuts", "First Officer Whitlock": "Final Approach", "The Upward Gaze": "Changes Places With You", "The Lost Moon": "Full, and Very Close", "Captain Lowell Pruitt": "Brace, Brace",
+         "The Last Night": "All the Lights in the World", "The Remembering Reef": "The Tide That Was Here", "The Dawn Leaver": "Right on Time"}
+HEROIC_ONLY = ("The Last Night",)
 TABLES = {
-    MIRROR: {"open_zone": {"Salt Crust, Walking": 4, "Blue-Tailed Skink": 3, "Rim Condor": 2}, "subzones": {
-        "Saltholm": None, "The Rim Road": {"Rim Condor": 5, "Blue-Tailed Skink": 3}, "The Cones": {"Salt Crust, Walking": 6, "Blue-Tailed Skink": 3}, "The Polygons": {"Salt Crust, Walking": 5, "Rim Condor": 3, "The Ram's Head of Tunupa": 0}, "Fish Island": {"Hill Scorpion": 6, "Blue-Tailed Skink": 2},
-        "The Standing Water": {"Reflection, Loose": 6, "Your Own Good Self": 0}, "The Hard Pan": {"Salt-Cutter": 7}, "The Long White": {"Blue-Tailed Skink": 4, "Reflection, Loose": 3, "Rim Condor": 2}}},
+    MIRROR: {"open_zone": {"Walking Salt Crust": 4, "Blue-Tailed Skink": 3, "Rim Condor": 2}, "subzones": {
+        "Saltholm": None, "The Rim Road": {"Rim Condor": 5, "Blue-Tailed Skink": 3}, "The Cones": {"Walking Salt Crust": 6, "Blue-Tailed Skink": 3}, "The Polygons": {"Walking Salt Crust": 5, "Rim Condor": 3, "The Ram's Head of Tunupa": 0}, "Fish Island": {"Hill Scorpion": 6, "Blue-Tailed Skink": 2},
+        "The Standing Water": {"Loose Reflection": 6, "Your Own Reflection": 0}, "The Hard Pan": {"Salt-Cutter": 7}, "The Long White": {"Blue-Tailed Skink": 4, "Loose Reflection": 3, "Rim Condor": 2}}},
     LAGOON: {"open_zone": {"Andean Fox": 4, "Devil in the Dust": 3, "Borax Hulk": 2}, "subzones": {
         "The Stair": {"Andean Fox": 4, "Devil in the Dust": 3}, "The Dishes": {"Copper Thief": 5, "The Voice Between the Stations": 0}, "The Water's Edge": {"James's Flamingo": 6, "Andean Fox": 3}, "The Borax Shore": {"Borax Hulk": 6, "James's Flamingo": 2}, "Morning Ground": {"Scalding Spray": 7},
         "The Stone Tree": {"Devil in the Dust": 5, "Andean Fox": 2, "The Grey Cat of the Puna": 0}, "The Bofedal": {"Andean Fox": 5, "Devil in the Dust": 2}, "The Leg": {"Copper Thief": 4, "Devil in the Dust": 3}}},
@@ -94,18 +94,18 @@ def _w(k):
 
 POOLS = {
     "The Ram's Head of Tunupa": [("Old Shoreline Slab", "off_hand", "of the Defender", _w("shield"), S), ("Salt-Rimed Pauldrons", "shoulder", "of the Champion", _a("plate"), S), ("Tunupa's Tear", "neck", "of the Restorer", None, H), ("Forty-Thousand-Summer Boots", "feet", "of the Hunt", _a("mail"), A)],
-    "Your Own Good Self": [("Mirrored Gloves", "hands", "of the Tiger", _a("leather"), A), ("Mirrored Edge", "main_hand", "of the Monkey", _w("sword_1h"), A), ("Mirror-Faced Hood", "head", "of the Sorcerer", _a("cloth"), I), ("Ripple Ring", "ring", "of the Prophet", None, H)],
+    "Your Own Reflection": [("Mirrored Gloves", "hands", "of the Tiger", _a("leather"), A), ("Mirrored Edge", "main_hand", "of the Monkey", _w("sword_1h"), A), ("Mirror-Faced Hood", "head", "of the Sorcerer", _a("cloth"), I), ("Ripple Ring", "ring", "of the Prophet", None, H)],
     "The Grey Cat of the Puna": [("Grey Cat's Ruff", "back", "of the Monkey", _a("cloth"), A), ("Rock-Watcher's Leggings", "legs", "of the Tiger", _a("leather"), A), ("Uphill Claw", "main_hand", "of the Hunt", _w("fist_weapon"), A), ("Herder's Lost Bell", "neck", "of the Defender", None, S)],
     "The Voice Between the Stations": [("Warm Headphones", "head", "of the Invoker", _a("cloth"), I), ("Bent Aerial Wand", "ranged", "of the Sorcerer", _w("wand"), I), ("Static-Shock Mitts", "hands", "of the Eagle", _a("mail"), Y), ("Torn Weather Report", "off_hand", "of the Restorer", None, H)],
     "Cutter-Boss Rusk": [("Rusk's Third Crowbar", "main_hand", "of the Champion", _w("mace_1h"), S), ("Pit-Prop Shield", "off_hand", "of the Defender", _w("shield"), S), ("Cutter's Knee-Pads", "legs", "of the Champion", _a("plate"), S), ("Saw-Pit Jerkin", "chest", "of the Tiger", _a("leather"), A)],
-    "The Salt That Healed": [("Salt Crust Breastplate", "chest", "of the Defender", _a("plate"), S), ("Crust-Fingered Gloves", "hands", "of the Restorer", _a("cloth"), H), ("Overnight Bracers", "wrist", "of the Eagle", _a("mail"), Y), ("Seamless Ring", "ring", "of the Champion", None, S)],
+    "The Healed Salt": [("Salt Crust Breastplate", "chest", "of the Defender", _a("plate"), S), ("Crust-Fingered Gloves", "hands", "of the Restorer", _a("cloth"), H), ("Overnight Bracers", "wrist", "of the Eagle", _a("mail"), Y), ("Seamless Ring", "ring", "of the Champion", None, S)],
     "First Officer Whitlock": [("Whitlock's Checklist", "off_hand", "of the Prophet", _w("tome"), H), ("Four-Stripe Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Sensible Shoes", "feet", "of the Restorer", _a("cloth"), H), ("Co-Pilot's Stick", "main_hand", "of the Tiger", _w("dagger"), A)],
-    "What Looks Up": [("Handprint Gloves", "hands", "of the Invoker", _a("cloth"), I), ("Upside-Down Cloak", "back", "of the Hunt", _a("cloth"), A), ("Stillwater Staff", "two_hand", "of the Restorer", _w("staff"), H), ("Backwards Belt", "waist", "of the Champion", _a("plate"), S)],
-    "The Moon You Had": [("Moonlit Floor Robe", "chest", "of the Prophet", _a("cloth"), H), ("Tide-Puller's Ring", "ring", "of the Sorcerer", None, I), ("Crescent Hatchet", "main_hand", "of the Hunt", _w("axe_1h"), A), ("Hauberk of the Near Side", "chest", "of the Eagle", _a("mail"), Y)],
+    "The Upward Gaze": [("Handprint Gloves", "hands", "of the Invoker", _a("cloth"), I), ("Upside-Down Cloak", "back", "of the Hunt", _a("cloth"), A), ("Stillwater Staff", "two_hand", "of the Restorer", _w("staff"), H), ("Backwards Belt", "waist", "of the Champion", _a("plate"), S)],
+    "The Lost Moon": [("Moonlit Floor Robe", "chest", "of the Prophet", _a("cloth"), H), ("Tide-Puller's Ring", "ring", "of the Sorcerer", None, I), ("Crescent Hatchet", "main_hand", "of the Hunt", _w("axe_1h"), A), ("Hauberk of the Near Side", "chest", "of the Eagle", _a("mail"), Y)],
     "Captain Lowell Pruitt": [("Captain's Rolled-Sleeve Shirt", "chest", "of the Monkey", _a("leather"), A), ("Rescuer's Flashlight", "ranged", "of the Invoker", _w("wand"), I), ("Passenger Tag", "neck", "of the Defender", None, S), ("Cockpit Fire Axe", "two_hand", "of the Champion", _w("axe_2h"), S)],
-    "The Last Night of It": [("Fading Porch Lamp", "ranged", "of the Restorer", _w("wand"), H), ("Cowl of the Shut Door", "head", "of the Sorcerer", _a("cloth"), I), ("Leggings of the Long Look", "legs", "of the Hunt", _a("mail"), A), ("Starless Dark Dagger", "main_hand", "of the Tiger", _w("dagger"), A)],
-    "The Reef, Remembering": [("Coral-Knuckled Mace", "main_hand", "of the Eagle", _w("mace_1h"), X), ("Fan-Coral Mantle", "shoulder", "of the Invoker", _a("cloth"), I), ("Clam-Shell Bulwark", "off_hand", "of the Champion", _w("shield"), S), ("Dry Sea Waders", "legs", "of the Monkey", _a("leather"), A)],
-    "The One That Goes at Dawn": [("Dawn-Scalded Helm", "head", "of the Defender", _a("plate"), S), ("Kettle-Bottom Girdle", "waist", "of the Prophet", _a("cloth"), H), ("Sulfur-Yellow Spear", "two_hand", "of the Hunt", _w("polearm"), A), ("Steam-Pressed Robe", "chest", "of the Sorcerer", _a("cloth"), I)],
+    "The Last Night": [("Fading Porch Lamp", "ranged", "of the Restorer", _w("wand"), H), ("Cowl of the Shut Door", "head", "of the Sorcerer", _a("cloth"), I), ("Leggings of the Long Look", "legs", "of the Hunt", _a("mail"), A), ("Starless Dark Dagger", "main_hand", "of the Tiger", _w("dagger"), A)],
+    "The Remembering Reef": [("Coral-Knuckled Mace", "main_hand", "of the Eagle", _w("mace_1h"), X), ("Fan-Coral Mantle", "shoulder", "of the Invoker", _a("cloth"), I), ("Clam-Shell Bulwark", "off_hand", "of the Champion", _w("shield"), S), ("Dry Sea Waders", "legs", "of the Monkey", _a("leather"), A)],
+    "The Dawn Leaver": [("Dawn-Scalded Helm", "head", "of the Defender", _a("plate"), S), ("Kettle-Bottom Girdle", "waist", "of the Prophet", _a("cloth"), H), ("Sulfur-Yellow Spear", "two_hand", "of the Hunt", _w("polearm"), A), ("Steam-Pressed Robe", "chest", "of the Sorcerer", _a("cloth"), I)],
 }
 LORE = {
     CUT: "A plane came down on the flat on the first night. It went through the crust, and by the morning the crust had healed. The captain got a hundred and twelve people off it first. They've been digging it out ever since, and it was a year before anybody noticed that the plane had gone, and that they'd kept on digging.",
@@ -113,14 +113,14 @@ LORE = {
     SHORE: "There was a lake here, forty thousand years ago, as big as a country. It dried up and left the salt, and it left this hill, and the hill's a reef. The cactus on top of it doesn't know that. The reef does.",
     SUN: "It only goes at dawn. The ground's cold then, and the steam shows. There were tours, and they'd drive up in the dark to be on time for it. Nobody's told it that there isn't a dawn up here to speak of, and it's been holding its breath.",
     "Cutter-Boss Rusk": "He's a salt man, and he was a good one, and the captain asked him how you'd make a hole. He said that you couldn't, it'd close. The captain said, 'Then we'll cut faster.' He's cut the same trench nine hundred times.",
-    "The Salt That Healed": "You can drive a truck across it, and it'll crack behind you, and by the morning it'll be whole. It isn't angry. It's a floor, and somebody keeps on putting a hole in it.",
+    "The Healed Salt": "You can drive a truck across it, and it'll crack behind you, and by the morning it'll be whole. It isn't angry. It's a floor, and somebody keeps on putting a hole in it.",
     "First Officer Whitlock": "She landed the thing. He'd frozen for about four seconds, and she took it, and she's never told anybody that. She thinks that he's wrong about the hole. She's his first officer. She's said it twice, and she's logged it, and she's stood by him.",
-    "What Looks Up": "Everybody has somebody underneath them who does what they do. It works very well, so long as you're there. This one's been left by itself.",
-    "The Moon You Had": "You'd know it anywhere. It's got the same side turned toward you. It isn't the moon, it's only the light off it, and it's been on its way to you for a long time, and it never was any good at stopping.",
+    "The Upward Gaze": "Everybody has somebody underneath them who does what they do. It works very well, so long as you're there. This one's been left by itself.",
+    "The Lost Moon": "You'd know it anywhere. It's got the same side turned toward you. It isn't the moon, it's only the light off it, and it's been on its way to you for a long time, and it never was any good at stopping.",
     "Captain Lowell Pruitt": "He stood at the bottom of the slide, and he counted them off, and he told every one of them that he'd get them home. He was still saying it when he saw the stars. He's a man who does what he says. There isn't anything else the matter with him.",
-    "The Last Night of It": "The light's still coming, and some night there'll be the last of it. It's not a wicked thing. It's got to come in behind all the rest, and turn off the lamps.",
-    "The Reef, Remembering": "It was alive for nine thousand years, and it's been dead for forty. That's not so long, for a reef. It hears you splash about, and it thinks that the water's come back.",
-    "The One That Goes at Dawn": "It's never been late. Every guide in the province set his watch by it. It's been waiting for the sun to come up over the right mountain.",
+    "The Last Night": "The light's still coming, and some night there'll be the last of it. It's not a wicked thing. It's got to come in behind all the rest, and turn off the lamps.",
+    "The Remembering Reef": "It was alive for nine thousand years, and it's been dead for forty. That's not so long, for a reef. It hears you splash about, and it thinks that the water's come back.",
+    "The Dawn Leaver": "It's never been late. Every guide in the province set his watch by it. It's been waiting for the sun to come up over the right mountain.",
 }
 TOWN = dict(
     map=TW, inn="oll_innkeeper", trainers={"oll_cook": ["cooking"], "oll_herbs": ["herbalism", "alchemy"], "oll_salter": ["mining"], "oll_photo": ["enchanting"]},

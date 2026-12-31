@@ -33,12 +33,12 @@ ROSTER = {
     "Sunk Wood Owl": _m("beast_fast", 28, 29, "ey_owl", "beast", "physical", ["Talons", "No Sound at All", "Drops"]),
     "Sunk Wood Stag": _m("beast_large", 28, 29, "ey_stag", "beast", "physical", ["Antlers", "Stamps", "Red to the Knees"]),
     "Rose Bear": _m("beast_large", 28, 29, "ey_bear", "beast", "physical", ["Swats", "Leans on You", "Woken Up Too Soon"]),
-    "Drift That Got Up": _m("elemental_bruiser", 29, 30, "ey_drift", "warrior", "fire", ["Falls on You", "Heavy", "Packs Down"]),
+    "Walking Snowdrift": _m("elemental_bruiser", 29, 30, "ey_drift", "warrior", "fire", ["Falls on You", "Heavy", "Packs Down"]),
     "Slow Melt": _m("elemental_caster", 29, 30, "ey_melt", "caster", "fire", ["Runs Down Your Neck", "Warm Water", "Finds the Gap in Your Boots"]),
     "White-Edge Wolf": _m("beast_fast", 28, 29, "ey_white_wolf", "beast", "frost", ["Cold Teeth", "Runs You Out on the Ice", "Waits"]),
     "Stag Gone White": _m("beast_large", 29, 30, "ey_white_stag", "beast", "frost", ["Antlers Like Glass", "Kicks", "Doesn't Blink"]),
-    "What Comes Up White": _m("elemental_caster", 29, 30, "ey_white_walker", "caster", "frost", ["Hard Frost", "Splits", "Gets In at the Door"]),
-    "The Fox That Went Over": _m("beast_fast", 28, 28, "ey_rare_fox", "rare", "frost", ["Cold Brush", "Looks Back at You", "Bites and Lets Go", "Wants You to Follow"], mult=1.7),
+    "The White Breath": _m("elemental_caster", 29, 30, "ey_white_walker", "caster", "frost", ["Hard Frost", "Splits", "Gets In at the Door"]),
+    "The Frozen Fox": _m("beast_fast", 28, 28, "ey_rare_fox", "rare", "frost", ["Cold Brush", "Looks Back at You", "Bites and Lets Go", "Wants You to Follow"], mult=1.7),
     "Grandmother Russet": _m("beast_large", 29, 29, "ey_rare_bear", "rare", "physical", ["Old Paw", "Sits on You", "Deep Growl", "Wants Her Den Back"], mult=1.7),
     "The First Shovel": _m("elemental_bruiser", 30, 30, "ey_rare_engine", "rare", "fire", ["Bent Scoop", "Leaks", "Still Digging", "Doesn't Know the Way Home"], mult=1.8),
     # ---------------------------------------------------------------- the Warmworks
@@ -46,28 +46,28 @@ ROSTER = {
     "Press-Hand": _m("humanoid_warrior", 29, 30, "ey_presser", "warrior", "physical", ["Tongs", "Lamp Oil", "Paid by the Block"], WORKS),
     "Steam Off the Press": _m("elemental_caster", 29, 30, "ey_melt", "caster", "fire", ["Scalds", "Hisses", "Can't Get Out"], WORKS),
     "White in the Works": _m("elemental_caster", 29, 30, "ey_white_walker", "caster", "frost", ["Hard Frost", "Splits", "Came In Under the Door"], WORKS),
-    "Foreman Nix Brisk, Paid by the Ton": _m("humanoid_warrior", 30, 30, "ey_boss_foreman", "boss", "physical", ["Clipboard", "Pistol", "Shouts the Odds"], WORKS, 2.5),
+    "Foreman Nix Brisk": _m("humanoid_warrior", 30, 30, "ey_boss_foreman", "boss", "physical", ["Clipboard", "Pistol", "Shouts the Odds"], WORKS, 2.5),
     "The Big Shovel": _m("elemental_bruiser", 30, 30, "ey_boss_shovel", "boss", "physical", ["Saw Blade", "Other Saw Blade", "Full Steam"], WORKS, 2.5),
-    "The White That Got In": _m("elemental_caster", 30, 30, "ey_boss_white", "boss", "frost", ["Bites Clean Through", "Cold Off Its Back", "Makes Itself at Home"], WORKS, 2.6),
-    "Madam Merrick, Who Owns the Warm": _m("humanoid_caster", 30, 30, "ey_boss_madam", "boss", "frost", ["Cold Look", "Small Print", "Pulls Her Furs Round Her"], WORKS, 2.6),
-    "What They Pressed": _m("elemental_bruiser", 30, 30, "t1_pressed", "boss", "fire", ["Hot Hand", "Sticks to You", "Wants to Be Snow"], WORKS, 2.8),
+    "The Indoor Blizzard": _m("elemental_caster", 30, 30, "ey_boss_white", "boss", "frost", ["Bites Clean Through", "Cold Off Its Back", "Makes Itself at Home"], WORKS, 2.6),
+    "Madam Merrick": _m("humanoid_caster", 30, 30, "ey_boss_madam", "boss", "frost", ["Cold Look", "Small Print", "Pulls Her Furs Round Her"], WORKS, 2.6),
+    "The Pressed Ice": _m("elemental_bruiser", 30, 30, "t1_pressed", "boss", "fire", ["Hot Hand", "Sticks to You", "Wants to Be Snow"], WORKS, 2.8),
     "The Knock": _m("elemental_caster", 30, 30, "ey_boss_knock", "boss", "nature", ["Bright", "Loud", "Bright Again"], WORKS, 2.7),
     # ---------------------------------------------------------------- the caves
     "Moth in the Flue": _m("beast_fast", 27, 28, "ey_soot_moth", "beast", "shadow", ["Sooty Wings", "In Your Face", "All at Once"], FLUE),
     "Chimney Mole": _m("beast_large", 27, 28, "ey_soot_mole", "beast", "physical", ["Digging Claw", "Shoves", "Brings the Bricks Down"], FLUE),
-    "Soot That Won't Settle": _m("elemental_caster", 28, 28, "ey_boss_soot", "boss", "shadow", ["Black Paw", "Cinders", "Goes Up Your Sleeve"], FLUE, 2.4),
+    "Drifting Soot": _m("elemental_caster", 28, 28, "ey_boss_soot", "boss", "shadow", ["Black Paw", "Cinders", "Goes Up Your Sleeve"], FLUE, 2.4),
     "Wolf in the Larder": _m("beast_fast", 28, 29, "ey_white_wolf", "beast", "frost", ["Cold Teeth", "Drags It Off", "Had the Hams"], CELLAR),
     "Frost on the Shelf": _m("elemental_caster", 28, 29, "ey_white_walker", "caster", "frost", ["Hard Frost", "Splits", "Creeps Along the Wall"], CELLAR),
     "Old January": _m("beast_large", 29, 29, "ey_boss_january", "boss", "frost", ["Tusk", "Weight", "Breathes on You"], CELLAR, 2.4),
 }
-HEAVY = {"Foreman Nix Brisk, Paid by the Ton": "Time and a Half", "The Big Shovel": "Takes the Whole Corner Off", "The White That Got In": "Shuts the Door Behind It", "Madam Merrick, Who Owns the Warm": "All of It, at Once", "What They Pressed": "Slumps Over You", "The Knock": "Right Overhead",
-         "Soot That Won't Settle": "Whole Chimney of It", "Old January": "Sits Down"}
+HEAVY = {"Foreman Nix Brisk": "Time and a Half", "The Big Shovel": "Takes the Whole Corner Off", "The Indoor Blizzard": "Shuts the Door Behind It", "Madam Merrick": "All of It, at Once", "The Pressed Ice": "Slumps Over You", "The Knock": "Right Overhead",
+         "Drifting Soot": "Whole Chimney of It", "Old January": "Sits Down"}
 HEROIC_ONLY = ("The Knock",)
 TABLES = {
     LAND: {"open_zone": {"Madder Wolf": 3, "Emberley Fox": 4, "Driftfoot Hare": 3, "Rustback Beetle": 2, "Undersnow Mole": 2}, "subzones": {
-        "Emberley": None, "The Thickfall": {"Drift That Got Up": 5, "Slow Melt": 4}, "The Sunk Wood": {"Sunk Wood Stag": 4, "Sunk Wood Owl": 4, "Snow-Light Moth": 3, "Grandmother Russet": 0}, "The Link": {"Rustback Beetle": 6, "Undersnow Mole": 3},
-        "The Treetops": {"Rose Bear": 4, "Undersnow Mole": 2, "Driftfoot Hare": 2}, "Old Harrow": {"Snow-Light Moth": 5, "Sunk Wood Owl": 2, "Rose Bear": 2}, "The White Edge": {"White-Edge Wolf": 5, "Stag Gone White": 3, "The Fox That Went Over": 0},
-        "The Takings": {"What Comes Up White": 6, "Stag Gone White": 2, "The First Shovel": 0}}},
+        "Emberley": None, "The Thickfall": {"Walking Snowdrift": 5, "Slow Melt": 4}, "The Sunk Wood": {"Sunk Wood Stag": 4, "Sunk Wood Owl": 4, "Snow-Light Moth": 3, "Grandmother Russet": 0}, "The Link": {"Rustback Beetle": 6, "Undersnow Mole": 3},
+        "The Treetops": {"Rose Bear": 4, "Undersnow Mole": 2, "Driftfoot Hare": 2}, "Old Harrow": {"Snow-Light Moth": 5, "Sunk Wood Owl": 2, "Rose Bear": 2}, "The White Edge": {"White-Edge Wolf": 5, "Stag Gone White": 3, "The Frozen Fox": 0},
+        "The Takings": {"The White Breath": 6, "Stag Gone White": 2, "The First Shovel": 0}}},
 }
 _N = {"herb_kingsblood": 3, "herb_wild_steelbloom": 2, "herb_liferoot": 2, "ore_iron": 4, "ore_silver": 1, "ore_mithril": 1}
 NODES = {"erythra": {"slots": 24, "active_percent": 0.42, "table": _N}}
@@ -83,29 +83,29 @@ def _w(k):
 
 
 POOLS = {
-    "The Fox That Went Over": [("Two-Tone Fur Collar", "neck", "of the Tiger", None, A), ("Frost-Whitened Hood", "head", "of the Prophet", _a("cloth"), H), ("Foxfoot Boots", "feet", "of the Monkey", _a("leather"), A), ("Snow-Blind Hauberk", "chest", "of the Eagle", _a("mail"), Y)],
+    "The Frozen Fox": [("Two-Tone Fur Collar", "neck", "of the Tiger", None, A), ("Frost-Whitened Hood", "head", "of the Prophet", _a("cloth"), H), ("Foxfoot Boots", "feet", "of the Monkey", _a("leather"), A), ("Snow-Blind Hauberk", "chest", "of the Eagle", _a("mail"), Y)],
     "Grandmother Russet": [("Russet Hide Mantle", "shoulder", "of the Tiger", _a("leather"), A), ("Den-Mother's Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Bearskin Rug Cloak", "back", "of the Defender", _a("cloth"), S), ("Honey-Stained Cuffs", "wrist", "of the Prophet", _a("cloth"), H)],
     "The First Shovel": [("Shovel Scoop Shield", "off_hand", "of the Defender", _w("shield"), S), ("Rivet-Backed Gloves", "hands", "of the Eagle", _a("mail"), Y), ("Bent Axle Mace", "main_hand", "of the Champion", _w("mace_1h"), S), ("Pressure Gauge Ring", "ring", "of the Sorcerer", None, I)],
-    "Foreman Nix Brisk, Paid by the Ton": [("Brisk's Pistol", "ranged", "of the Hunt", _w("gun"), A), ("Horned Hard Hat", "head", "of the Champion", _a("plate"), S), ("Tally-Man's Belt", "waist", "of the Eagle", _a("mail"), Y), ("Red Pencil Stub", "ranged", "of the Invoker", _w("wand"), I)],
+    "Foreman Nix Brisk": [("Brisk's Pistol", "ranged", "of the Hunt", _w("gun"), A), ("Horned Hard Hat", "head", "of the Champion", _a("plate"), S), ("Tally-Man's Belt", "waist", "of the Eagle", _a("mail"), Y), ("Red Pencil Stub", "ranged", "of the Invoker", _w("wand"), I)],
     "The Big Shovel": [("Half a Saw Blade", "two_hand", "of the Champion", _w("axe_2h"), S), ("Boilerplate Leggings", "legs", "of the Defender", _a("plate"), S), ("Driver's Oily Vest", "chest", "of the Tiger", _a("leather"), A), ("Whistle Chain", "neck", "of the Prophet", None, H)],
-    "The White That Got In": [("Ice Splinter Dagger", "main_hand", "of the Tiger", _w("dagger"), A), ("Rimed Handwraps", "hands", "of the Sorcerer", _a("cloth"), I), ("Cold-Cracked Girdle", "waist", "of the Champion", _a("plate"), S), ("Draft-Stopper Cloak", "back", "of the Invoker", _a("cloth"), I)],
-    "Madam Merrick, Who Owns the Warm": [("Merrick's Red Furs", "shoulder", "of the Restorer", _a("cloth"), H), ("Walking Cane of the Company", "two_hand", "of the Invoker", _w("staff"), I), ("Lady's Winter Gloves", "hands", "of the Tiger", _a("leather"), A), ("Ring of Good Winters", "ring", "of the Eagle", None, X)],
-    "What They Pressed": [("Printing Press Shield", "off_hand", "of the Defender", _w("shield"), S), ("Fireside Robe", "chest", "of the Prophet", _a("cloth"), H), ("Red-Hot Tongs", "main_hand", "of the Champion", _w("axe_1h"), S), ("Vat-Stained Mail Leggings", "legs", "of the Eagle", _a("mail"), Y)],
+    "The Indoor Blizzard": [("Ice Splinter Dagger", "main_hand", "of the Tiger", _w("dagger"), A), ("Rimed Handwraps", "hands", "of the Sorcerer", _a("cloth"), I), ("Cold-Cracked Girdle", "waist", "of the Champion", _a("plate"), S), ("Draft-Stopper Cloak", "back", "of the Invoker", _a("cloth"), I)],
+    "Madam Merrick": [("Merrick's Red Furs", "shoulder", "of the Restorer", _a("cloth"), H), ("Walking Cane of the Company", "two_hand", "of the Invoker", _w("staff"), I), ("Lady's Winter Gloves", "hands", "of the Tiger", _a("leather"), A), ("Ring of Good Winters", "ring", "of the Eagle", None, X)],
+    "The Pressed Ice": [("Printing Press Shield", "off_hand", "of the Defender", _w("shield"), S), ("Fireside Robe", "chest", "of the Prophet", _a("cloth"), H), ("Red-Hot Tongs", "main_hand", "of the Champion", _w("axe_1h"), S), ("Vat-Stained Mail Leggings", "legs", "of the Eagle", _a("mail"), Y)],
     "The Knock": [("Bow of the Clear Sky", "ranged", "of the Hunt", _w("bow"), A), ("Bell Helm", "head", "of the Champion", _a("plate"), S), ("Thunder-Hemmed Kilt", "legs", "of the Sorcerer", _a("cloth"), I), ("Nine-Count Band", "ring", "of the Prophet", None, H)],
-    "Soot That Won't Settle": [("Chimney Sweep's Brush", "two_hand", "of the Invoker", _w("staff"), I), ("Black Hood", "head", "of the Tiger", _a("leather"), A), ("Cinder-Holed Cloak", "back", "of the Prophet", _a("cloth"), H), ("Fireplace Andiron", "main_hand", "of the Champion", _w("mace_1h"), S)],
+    "Drifting Soot": [("Chimney Sweep's Brush", "two_hand", "of the Invoker", _w("staff"), I), ("Black Hood", "head", "of the Tiger", _a("leather"), A), ("Cinder-Holed Cloak", "back", "of the Prophet", _a("cloth"), H), ("Fireplace Andiron", "main_hand", "of the Champion", _w("mace_1h"), S)],
     "Old January": [("January's Tusk", "main_hand", "of the Tiger", _w("sword_1h"), A), ("Winter-Store Greaves", "feet", "of the Defender", _a("plate"), S), ("Smokehouse Mantle", "shoulder", "of the Eagle", _a("mail"), Y), ("Stairway Candle", "off_hand", "of the Restorer", None, H)],
 }
 LORE = {
     WORKS: "There's a yard, and there's a press, and it runs day and night. They cut the snow out in blocks, and they squeeze it, and what comes out goes into a blue tin about as big as your fist. You put one in a cradle, and it'll keep a baby warm until the spring. It says so on the lid, and it's true.",
     FLUE: "Every house in Old Harrow had a fire in it, and they all went into the one chimney, since it was cheaper on bricks. When the snow came up over the roofs they put another yard on the top of it, and then another. There were ninety feet of it when it went over. There are still fires in some of those houses.",
     CELLAR: "They dug it in the days when it was only an ordinary valley, and it snowed white. You'd put your apples in, and your hams, and a block or two of ice off the pond, and shut the door on it. When the red snow came nobody needed a cold cellar. They'd shut the door, and they forgot what they'd left inside.",
-    "Foreman Nix Brisk, Paid by the Ton": "He isn't a bad man to work for, if you're quick. He's got a daughter at a good school, and he's worked out what she costs him in tons. He knows that it's coming up white behind them. It's in the tally, in a column by itself, and it hasn't got a heading.",
+    "Foreman Nix Brisk": "He isn't a bad man to work for, if you're quick. He's got a daughter at a good school, and he's worked out what she costs him in tons. He knows that it's coming up white behind them. It's in the tally, in a column by itself, and it hasn't got a heading.",
     "The Big Shovel": "There used to be three men in it, and a boy to shout. Now there's only the one of them, and he can't hear anything, and he can't see over the front. If he's told to dig, then he digs. He dug through a wall on Tuesday, and there was a family behind it having their tea.",
-    "The White That Got In": "It's what's under the red. It's been there all of this time, waiting, with a mountain of warm lying on top of it. They cut one block too many, and it put its head up through the hole. It's found a room with a good stout door, and it likes it.",
-    "Madam Merrick, Who Owns the Warm": "She was born in Old Harrow, in the last white winter, before any of the red came down. There were two girls in one bed. In the morning there was only the one of them who woke up. She's got a fur for every year since, and she wears them all at once, and she's still cold.",
-    "What They Pressed": "You can squeeze the warm out of a thing, but it doesn't stop belonging where it was. They've had a whole winter's snow through that press, and it's all gone down into the one vat, and it's thick, and it's red, and it's as hot as an oven. It wants to go back up and come down again. That's all it's ever done.",
+    "The Indoor Blizzard": "It's what's under the red. It's been there all of this time, waiting, with a mountain of warm lying on top of it. They cut one block too many, and it put its head up through the hole. It's found a room with a good stout door, and it likes it.",
+    "Madam Merrick": "She was born in Old Harrow, in the last white winter, before any of the red came down. There were two girls in one bed. In the morning there was only the one of them who woke up. She's got a fur for every year since, and she wears them all at once, and she's still cold.",
+    "The Pressed Ice": "You can squeeze the warm out of a thing, but it doesn't stop belonging where it was. They've had a whole winter's snow through that press, and it's all gone down into the one vat, and it's thick, and it's red, and it's as hot as an oven. It wants to go back up and come down again. That's all it's ever done.",
     "The Knock": "It comes when the snow's stopped. You'll have counted, and you'll have got to forty, or to ninety, and there's one great crack out of a clear sky, and it starts falling again. Nobody minds it. They say, 'There it is,' and they pick up their knitting. It's a different matter when you're standing right underneath.",
-    "Soot That Won't Settle": "It's what went up the chimney. It's had forty years of everybody's supper, and all of their letters that they didn't want to keep. Then the chimney fell over, and there wasn't any up for it to go to. It walks from one end to the other. It's looking for the sky.",
+    "Drifting Soot": "It's what went up the chimney. It's had forty years of everybody's supper, and all of their letters that they didn't want to keep. Then the chimney fell over, and there wasn't any up for it to go to. It walks from one end to the other. It's looking for the sky.",
     "Old January": "He was a very small mammoth when he wandered in after the apples. They shut the door, and they didn't look. He's eaten everything in there, and he's lain down against the back wall, and he's got the last of the real winter in under his coat with him. He hasn't been warm for forty years. It's never crossed his mind.",
 }
 TOWN = dict(

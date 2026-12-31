@@ -106,7 +106,7 @@ ORIGINALS = [
      "A towering grey heron with seven long necks. Every beak holds something it took.",
      [_k("Peck", 340), _k("Seven Strikes", 160, 4, is_aoe=True), _k("Wing Buffet", 420, 5),
       _rage("Every Neck at Once", "physical", 160)]),
-    ("The Sun That Came Through", "um_sun_that_came_through", "elemental_caster",
+    ("The Fallen Sun", "um_sun_that_came_through", "elemental_caster",
      "A tall figure of black void whose head is a dying red sun. Its light is going out.",
      [_k("Ember Touch", 350, 0, "fire"), _k("Red Light", 330, 4, "fire"), _k("Flare", 230, 5, "fire",
                                                                             is_aoe=True),

@@ -37,10 +37,10 @@ def build(ring, grid, each):
         dressing=[*each(5, ("rr_stone_lantern", 140, 160), ("rr_stone_lantern", 160, 160), ("rr_stone_lantern", 142, 146), ("rr_stone_lantern", 159, 144), ("rr_stone_lantern", 138, 121), ("rr_stone_lantern", 128, 134), ("rr_stone_lantern", 112, 118), ("rr_stone_lantern", 108, 131),
                           ("rr_stone_lantern", 60, 112), ("rr_stone_lantern", 40, 108), ("rr_stone_lantern", 34, 62), ("rr_stone_lantern", 54, 52)), *ring("rr_stone_lantern", 5, 100, 34, 27, 15, (20, 65, 115, 160, 200, 245, 295, 340)), *each(12, ("rr_great_cedar", 100, 30)),
                   *each(4, ("rr_jizo_row", 104, 82), ("rr_jizo_row", 118, 80), ("rr_jizo_row", 132, 84), ("rr_jizo_row", 124, 95)), *each(7, ("rr_tea_stall", 20, 128)), *each(8, ("rr_maple_red", 54, 80), ("rr_maple_gold", 84, 118)), *each(6, ("rr_wayside_shrine", 164, 126)), *each(3, ("rr_staff_rack", 144, 152), ("rr_firewood", 30, 142))],
-        chests=[(14, 138), (126, 84), (130, 26)], bosses=[(78, 128, "The Man Who Turned Round"), (100, 44, "The Road, Coming the Other Way")], final="The Road, Coming the Other Way", bits=[],
+        chests=[(14, 138), (126, 84), (130, 26)], bosses=[(78, 128, "The Man Who Turned Back"), (100, 44, "The Returning Road")], final="The Returning Road", bits=[],
     )}
 
 
-WG, LB, CN = "Walker, Heading Home", "Lantern Lit for Somebody Else", "Crow That Knows Both Ways"
+WG, LB, CN = "Homeward Pilgrim", "Stranger's Lantern", "Crossroads Crow"
 TRASH = {OTHER: [(152, 142, (WG, LB, WG, CN)), (158, 122, (LB, WG, LB, WG)), (116, 124, (WG, CN, WG, LB)), (52, 106, (CN, WG, CN, WG)), (36, 82, (LB, WG, CN, WG)), (22, 130, (CN, CN, LB)), (116, 88, (LB, LB, WG, LB)), (50, 52, (WG, LB, CN, WG, WG))]}
 SHADES = {OTHER: 0.2}

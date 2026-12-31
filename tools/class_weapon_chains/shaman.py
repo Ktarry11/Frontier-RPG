@@ -60,7 +60,7 @@ QUESTS = [
          "There you are, old friend.\n\nIt won't look at me. No, I don't expect it to. You'd better be the one who holds it."),
     step(ID, 6, "The Last Coal of the First House", "The Underforge of the First House", "mahgra", "mahgra",
          "It wants all four of them back in it before it'll wake. I can give it a stone from the Peak, and Tovan's sent a jar of the river. The wind goes where it likes, and I think that it's taken a liking to you. But it needs a fire that's never been bound by anybody.\n\nThere's a forge under the First House where the fire was invited in. It's stayed for a thousand years because it was asked to. Something down there has stopped being polite about it. There's an engine called Thrundvar that eats and eats. Put it out, and then ask the fire if it would like to come with you.".replace("stopped being polite about it", "forgotten its manners"),
-         [boss_down("Thrundvar, the Engine That Hungers", "The Underforge of the First House"), fetch("clwq_invited_flame")],
+         [boss_down("Thrundvar", "The Underforge of the First House"), fetch("clwq_invited_flame")],
          "Say the word before you reach for it. I mean it.",
          "It came with you. You didn't have to carry it at all, did you? It's just been following you down the street.\n\nLook at the hammer. Look at the faces on the totem. They've got their eyes open."),
     step(ID, 7, "Drogath the Taker", WM, "mahgra", "mahgra",
@@ -71,7 +71,7 @@ QUESTS = [
 ]
 DROPS = {
     "Khan Temir of the Tenth Banner": ("clwq_hammer_head", "Head of Raugrim", "It's a lump of dark metal with a storm going around inside it, very slowly.", 1.0, "cb_storm_cell"),
-    "Thrundvar, the Engine That Hungers": ("clwq_invited_flame", "Flame That Was Asked", "It isn't in anything. It's just floating along beside you.", 1.0, "cb_ember_tin"),
+    "Thrundvar": ("clwq_invited_flame", "Willing Flame", "It isn't in anything. It's just floating along beside you.", 1.0, "cb_ember_tin"),
 }
 CREATURES = {
     "Drogath the Taker": ("humanoid_caster", 61, 2.4, "br_overlord", "boss", "nature", ["Bolt on a Leash", "Iron in the Vein", "Takes What He's Owed"], "Hammer of Four Irons"),

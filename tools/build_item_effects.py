@@ -40,8 +40,8 @@ TABLE = {
     "Coffee-Stained Page": ("ap_crit", "Shaded In", None),
     "Warm Supper Plate": ("sp_proc", "Still Warm", None),
     "Crust of Fresh Bread": ("str_use", "Smells of Home", None),
-    "Town Crier's Bell": ("hp_proc", "Good Night, All", None),
-    "Father's Ticket Stub": ("sp_use", "I Shan't Be Long", None),
+    "Town Crier's Bell": ("hp_proc", "Good Night", None),
+    "Father's Ticket Stub": ("sp_use", "Back in a Moment", None),
     "Sylva's Lost Address": ("str_use", "One More Bead", None),
     "Thirty Travelers' Beacon": ("sp_proc", "Pretty Light", None),
     # ---- 30s
@@ -155,7 +155,7 @@ TABLE = {
     "Gate-Lamp Lens": ("mana_heal", "Lamplight", None),
     "Ilthalas's Orrery": ("sp_use", "Aligned Stars", None),
     "The Stopped Clock, Restarted": ("sp_use", "Catching Up", None),
-    "Idol of the Last Shape": ("relic_buff", "Every Shape at Once", ("DRUID_CAT", "attack_power")),
+    "Idol of the Last Shape": ("relic_buff", "Wild Shapes", ("DRUID_CAT", "attack_power")),
     # Moonglade's three dungeons (23 Dec 2026)
     "Carpenter's Thumb-Guard": ("ap_use", "Measured Twice", None),
     "Bedtime Medicine": ("mana_heal", "One Spoonful", None),
@@ -183,8 +183,8 @@ TABLE = {
     "Practice Mask": ("sp_proc", "Nearly You", None),
     "Heart of Amber": ("mana_crit", "Five Minutes' Peace", None),
     "First Word of the Throat": ("ap_use", "Hello", None),
-    "Speech-Giver's Totem": ("relic_buff", "Friends, Neighbours", ("TOTEM_SHOCK", "spell_power")),
-    "Idol of the Planted Ear": ("relic_buff", "Heard You Coming", ("DRUID_CAT", "attack_power")),
+    "Speech-Giver's Totem": ("relic_buff", "Friends and Neighbors", ("TOTEM_SHOCK", "spell_power")),
+    "Idol of the Planted Ear": ("relic_buff", "Sharp Hearing", ("DRUID_CAT", "attack_power")),
     "Hello Box": ("sp_use", "Says It Again", None),
     # Un'Goro (21 Dec 2026)
     "Forty-First Cell Lock": ("tank_use", "Locked In", None),
@@ -195,7 +195,7 @@ TABLE = {
     "Ember of the Open Roof": ("sp_proc", "Up and Out", None),
     "Tooth of King Mosh": ("ap_use", "Bigger Than You", None),
     "Eye of the Duchess": ("sp_proc", "She's Seen You", None),
-    "Pylon Regulator": ("sp_use", "All Four Lit", None),
+    "Pylon Regulator": ("sp_use", "Four Flames Lit", None),
     "Libram of the Last Column": ("relic_dmg", "Entered in the List", ("LIB_STRIKE",)),
     # Maraudon (20 Dec 2026)
     "Khan's Spirit Totem": ("relic_mana", "Spirit of the Khans", ("TOTEM_NUKE",)),
@@ -204,7 +204,7 @@ TABLE = {
     # the Hollow Below (20 Dec 2026)
     "High Shaman's Spring Totem": ("relic_splash", "Water of the Old Spring", ("TOTEM_HEAL",)),
     # ---- 60s
-    "Every Gun Loaded": ("sp_use", "Every Gun", None),
+    "Every Gun Loaded": ("sp_use", "Full Broadside", None),
     "Black Lattice Shard": ("sp_proc", "Lattice Light", None),
     "Couto's Charm": ("ap_crit", "Couto's Nerve", None),
     "Unsung Hero's Medal": ("hp_proc", "Unsung Verse", None),
@@ -234,12 +234,12 @@ TABLE = {
     "Scale-Pan of the Arbiter": ("mana_cast", "Fair Measure", None),
     "Blazerunner's Heel": ("ap_dot", "Hot Footprint", "fire"),
     "Ember of the Open Roof": ("sp_dot", "Open Roof", "fire"),
-    "Pylon Regulator": ("sp_haste", "All Four Lit", None),
+    "Pylon Regulator": ("sp_haste", "Four Flames Lit", None),
     # Silithus
     "Third Row Tooth": ("ap_crit", "Third Row", None),
     "Nameless Badge": ("ward_block", "Unnamed Watch", None),
     "Merchant's Thumb": ("ap_haste", "Thumb on the Scale", None),
-    "Practice Mask": ("sp_proc", "Nearly a Face", None),
+    "Practice Mask": ("sp_proc", "Half a Face", None),
     "Heart of Amber": ("mana_cast", "Amber Pulse", None),
     "First Word of the Throat": ("ap_splash", "First Word", "nature"),
     "Hello Box": ("sp_splash", "Hello", "nature"),

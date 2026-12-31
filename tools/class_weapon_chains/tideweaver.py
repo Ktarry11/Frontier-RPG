@@ -22,7 +22,7 @@ FORMS = [
          lambda g: proc("damage_taken", 15, 5, f"When you're hit, the Leviathan has a chance to roll over: you gain {round(1000 * g)} armor and {round(80 * g)} Stamina for 3 turns, and whatever hit you deals 8% less damage.",
                         buff("old_leviathan", "The Old Leviathan", 3, armor=round(1000 * g), stamina=round(80 * g)), curse("swamped", "Swamped", 3, damage_dealt_pct=-8)),
          "They dropped anchor on her once and had a picnic. She was very good about it."),
-    form("slack_water", "Wellspring", "Thal'maris, Slack Water", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_2", .52, .9, 1.1), {"intellect": 38, "spirit": 32, "stamina": 16}, {"healing_power": 138},
+    form("slack_water", "Wellspring", "Thal'maris, the Still Water", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_2", .52, .9, 1.1), {"intellect": 38, "spirit": 32, "stamina": 16}, {"healing_power": 138},
          lambda g: proc("heal_cast", 16, 4, "Your heals have a chance to bring slack water: the ally's healed over 4 turns for 95% of your healing power, and a ward absorbs 5% of their maximum health.",
                         hot("slack_water", "Slack Water", 4, .95), ward("still_water", "Still Water", 3, .05, healed=True)),
          "There's a minute between the tides when nothing pulls on you at all."),

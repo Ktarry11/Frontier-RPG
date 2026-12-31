@@ -25,7 +25,7 @@ The lines they say are plain: what happens, never why. Nothing here names an arc
   The Bottled Storm        lightning through the cracks, and when it's low enough, the cork goes
   Old Mother Thistle       every sleep she puts on someone feeds her garden
   The Heron of Seven Necks steals what protects you and keeps it
-  The Sun That Came Through  dying: it hits harder every turn and takes more every turn
+  The Fallen Sun  dying: it hits harder every turn and takes more every turn
 """
 import random
 
@@ -518,7 +518,7 @@ class TheHeronOfSevenNecks(Original):
         return True
 
 
-@boss("The Sun That Came Through")
+@boss("The Fallen Sun")
 class TheSunThatCameThrough(Original):
     OPEN = "The red sun on its shoulders gutters. Its light is going out."
     PHASES = (0.3,)

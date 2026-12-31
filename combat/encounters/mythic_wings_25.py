@@ -9,25 +9,25 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
 # ================================================================ THE OUTSIDE OF THE DOOR
-@boss("The One Who Knocks")
+@boss("The Knocking Dead")
 class TheOneWhoKnocks(WingBoss):
-    MECHS = [_blow("Broken Rhythm", first=3), _slow("Cold Right Through His Coat", dispel="magic", school="frost", first=2), _fix("Is That Somebody?", "Hound That's Not Allowed In", first=4), _absorb("Pulls His Hood Up", school="frost", first=6)]
+    MECHS = [_blow("Broken Rhythm", first=3), _slow("Cold Right Through His Coat", dispel="magic", school="frost", first=2), _fix("Is That Somebody?", "Banished Hound", first=4), _absorb("Pulls His Hood Up", school="frost", first=6)]
 
 
-@boss("The Door That's Never Been Opened")
+@boss("The Sealed Door")
 class TheDoorNeverOpened(LastOne):
     PHASE_LINES = ("There's a crack of light down the side of it. It's as thin as a hair. Everybody inside has stopped talking.",
                    "It's off its top hinge. You can see right in, and there's the table, and there's the lamp, and there isn't anybody there. There hasn't been for a very long time.")
-    MECHS = [_reflect("Shut in Your Face", first=5), _doom("They Said It Was the Wind", dispel="curse", school="shadow", first=2), _remove("Left Out on the Step", school="frost", first=4), _summon("Somebody Looks Out", "Somebody at the Window", phase=2), _wild("Bangs in the Wind")]
+    MECHS = [_reflect("Shut in Your Face", first=5), _doom("They Said It Was the Wind", dispel="curse", school="shadow", first=2), _remove("Left Out on the Step", school="frost", first=4), _summon("Somebody Looks Out", "Face at the Window", phase=2), _wild("Bangs in the Wind")]
 
 
 # ================================================================ THE FIRST GRAVE
-@boss("The Dog Who Dug It")
+@boss("The Digging Dog")
 class TheDogWhoDugIt(WingBoss):
     MECHS = [_hold("In You Go", school="physical", first=3), _steal("Stolen Glove", first=5), _row("Flying Dirt", school="nature", first=2), _vuln("Gets You by the Scruff", first=4)]
 
 
-@boss("The First One They Ever Put In")
+@boss("The First Buried")
 class TheFirstIn(LastOne):
     PHASE_LINES = ("He's standing. He's got a flower behind his ear, and he's looking round at the stones, and he's asked you what they're all for.",
                    "He's seen the barrow. He's understood it, all at once, all of the ones who came after. The ground's gone soft right up to the ring.")
@@ -35,12 +35,12 @@ class TheFirstIn(LastOne):
 
 
 # ================================================================ UNDER THE TABLE
-@boss("The Hound Who's Had All of Them")
+@boss("The Bone-Fed Hound")
 class TheBoneHound(WingBoss):
     MECHS = [_absorb("He's Got a Bone", school="physical", first=5), _vuln("Down to the Marrow", first=2), _spread("Dribbles on Everybody", school="nature", dispel="disease", first=3), _blow("Sits on You", first=4)]
 
 
-@boss("What's Been Holding On to Their Ankles")
+@boss("The Ankle Grabber")
 class HoldingTheirAnkles(LastOne):
     PHASE_LINES = ("It's let go of one of them. There's a crash, a long way overhead, and somebody's said, 'Oh.' It's got a hand free.",
                    "It's let go of all of them. There are chairs going back, all the way up the table, and it's holding on to you instead, with everything it's got.")

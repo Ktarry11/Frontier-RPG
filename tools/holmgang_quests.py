@@ -17,21 +17,21 @@ AT = TW.SPOTS
 
 STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
-    "Ring Goat": [("hlmq_rod", "Hazel Rod, Chewed", "It's off the edge of somebody's ring. It's been eaten from both ends.")],
+    "Ring Goat": [("hlmq_rod", "Chewed Hazel Rod", "It's off the edge of somebody's ring. It's been eaten from both ends.")],
     "Silver Otter": [("hlmq_ring", "Ring From the Bottom", "It's a big plain one. An otter's been keeping it under its arm.")],
-    "Lake Eagle": [("hlmq_plume", "Helmet Plume, Blue", "It's horsehair. It's been lining a nest.")],
+    "Lake Eagle": [("hlmq_plume", "Blue Helmet Plume", "It's horsehair. It's been lining a nest.")],
     "Hired Second": [("hlmq_tab", "Second's Tab", "It's a strip of cloth with a name on it, and what he's owed.")],
     "Mist Off the Lake": [("hlmq_mist", "Bottle of the Mist", "You've got the cork in. It's going round and round in there, looking for the way out.")],
 }
-CALLED = {"Ringside Crab": "crab", "Ring Goat": "goat", "Silver Otter": "otter", "Lake Eagle": "eagle", "Mist Off the Lake": "mist", "Somebody's Reflection": "reflection", "Duel-Sworn": "sworn", "Hired Second": "second", "The Umpire": "umpire", "The Undefeated Goat": "goat", "The Shoal With the One Idea": "shoal",
-          "Brynja, Who Was Winning": "brynja", "Every Sword That Was Ever Dropped": "sword", "Ivar and Ingvar, Who've Forgotten What It Was": "ivar", "The First Duelist": "first", "Hrolf, Who's Never Lost": "hrolf", "Something That Somebody Said": "said", "The Oath That Nobody Kept": "oath", "Loose Buckler": "buckler", "The Shield That Got Up and Left": "shield"}
+CALLED = {"Ringside Crab": "crab", "Ring Goat": "goat", "Silver Otter": "otter", "Lake Eagle": "eagle", "Mist Off the Lake": "mist", "Stolen Reflection": "reflection", "Duel-Sworn": "sworn", "Hired Second": "second", "The Umpire": "umpire", "The Undefeated Goat": "goat", "The Single-Minded Shoal": "shoal",
+          "Brynja": "brynja", "The Dropped Swords": "sword", "Ivar and Ingvar": "ivar", "The First Duelist": "first", "Hrolf": "hrolf", "Old Insult": "said", "The Unkept Oath": "oath", "Loose Buckler": "buckler", "The Runaway Shield": "shield"}
 
 FIGHTS = {
     "hlm_call_him_out": dict(zone=TW.NAME, at=AT["ring"], radius=6, level=60, waves=[["Hired Second", "Hired Second"], ["Hired Second", "Hired Second", "Duel-Sworn"], ["Duel-Sworn", "Duel-Sworn", "Hired Second", "Hired Second"]], where="the Hazel Ring, on midsummer's evening",
                              intro="Every boat on the lake's here, and they've all got a lamp in. Ynga's standing in the ring, by herself, with her three shields.\n\n\"Hrolf the Champion!\" It's Gellir, and he's got a very big voice. It goes out over the water, and it comes back. \"In the matter of Thorolf, and forty marks of silver!\"\n\nThere isn't anybody coming.\n\n\"If he isn't here by sunset,\" says Gellir, a bit quieter, \"then he's lost.\"\n\nThere are some men getting out of the boats. They've all won something here, at one time or another, and they don't look as if they'd like to hear that the champion can be wrong.",
                              between=["\"It'll be all of us,\" one of them's saying. \"If he goes then it's every judgment that he ever stood behind. It's my *farm*!\" He's nearly crying, and he's got an ax.", "Ynga's on her second shield. \"I'm not fighting you,\" she says to a man twice her size. \"I haven't got anything to say to you.\" She hits him anyway. She's not slow at all."],
                              won="The sun's going. There's a bit of it left, about as wide as your thumb.\n\nEverybody's watching the water. There's no boat.\n\nThen the light's gone.\n\n\"Then he's lost,\" says Gellir. He's supposed to say who was right. He opens his mouth to do it, and he looks at Ynga, and she's put her shield down.\n\n\"No,\" she says. \"I don't want it like *that*.\""),
-    "hlm_everybody_up": dict(zone=TW.NAME, at=AT["look"], radius=6, level=60, waves=[["Somebody's Reflection", "Somebody's Reflection", "Lake Eagle"], ["Somebody's Reflection", "Somebody's Reflection", "Mist Off the Lake"], ["Somebody's Reflection", "Somebody's Reflection", "Somebody's Reflection", "Mist Off the Lake"]], where="the top of the ladder, in the middle of the lake",
+    "hlm_everybody_up": dict(zone=TW.NAME, at=AT["look"], radius=6, level=60, waves=[["Stolen Reflection", "Stolen Reflection", "Lake Eagle"], ["Stolen Reflection", "Stolen Reflection", "Mist Off the Lake"], ["Stolen Reflection", "Stolen Reflection", "Stolen Reflection", "Mist Off the Lake"]], where="the top of the ladder, in the middle of the lake",
                              intro="There's a hand on the top rung, and then there's a hat. It's somebody's grandfather. He stands on the stones, and he looks at the sky, and he looks at the wrong side of the sky, which is where it usually is.\n\n\"It's very bright, isn't it?\" he says to nobody.\n\nThere are two hundred people coming up behind him. The lake's gone very still. There's a face in the water for every one of them, and the faces aren't happy about it.",
                              between=["\"That's *me*,\" says Brynja. She's looking over the side at a big furious woman with her arm up. \"Is that what I look like?\" She steps back from the edge. The other one doesn't.", "Hrolf's at the bottom of the ladder, holding on to it, so that it won't wobble. He's been there all the time. \"Next one up,\" he's saying, \"and mind the third rung.\""],
                              won="The water's only water. There are two hundred people sitting on the rim of the stones, with their boots in it.\n\nThe last one up's a tall man in an apron. He's got flour on his arms. He's got a ladle, and I don't think that he knows that he's brought it.\n\nYnga's standing there with her fists shut.\n\n\"You've got my nose,\" says Thorolf. \"I'm so sorry. I've been thinking about it for twenty-two years, what I'd say to you, and I'd got something much better than that.\""),
@@ -88,7 +88,7 @@ QUESTS = [
     Q("hlm_what_he_swore", "Say It So That I Can Hear", SIBBE, "Stone-Keeper's", 60, 60,
       "I heard him. I hear all of them. I've never been asked. It's not my place to go round telling people what somebody said. "
       "But I'm an old woman, and it's a long time ago, and I'd want to have it right. It doesn't go away, you know. What you say on the stone goes down through it, and it stays there. There's steps round the back. I used to go down with a lamp and tidy up. I can't now. They've got so *loud*. It's all the ones who swore to something that wasn't so. 'If I'm lying may I drop down dead.' And they went home, and they had their dinner. All of that's got to go somewhere, and it's got together down there, and it's grown. It's an oath that nobody kept, nine hundred years of them, and it'd have the lamp out of my hand. You put it down, and the rest will hush up. Clear out some of that muttering while you're at it. And then stand by the wall, on the left. His was very quiet. You'll have to put your ear right up against it.",
-      [boss("The Oath That Nobody Kept", C), kill("Something That Somebody Said", 6, zone=C)],
+      [boss("The Unkept Oath", C), kill("Old Insult", 6, zone=C)],
       "Don't promise it anything. It'll hold you to it.",
       "You heard it, then. You say it back to me, and we'll see if it's the same.\n\n*'I swear that I'll not lift a hand to my friend, and that's all that I've got to say. I don't care about the silver.'*\n\nThat's it. That's what I've got. He'd got a cold.\n\nI thought at the time, 'You silly man. You've got to say something that you can *win*.'\n\nYou'd better take it to Gellir. He'll have to call it. It's sunset tomorrow, and there'll be every boat on the lake.",
       R, nxt="hlm_call_him_out"),
@@ -109,7 +109,7 @@ QUESTS = [
     Q("hlm_beat_him_properly", "Somebody's Got to Beat Him Properly", YNGA, "Never-Lost's", 60, 60,
       "He's *known* about it for eleven years. He's put me on my back nine times, and he's picked me up nine times, and he's been looking at me as if he'd got something in his throat, and I thought that it was because he was *sorry for me*. "
       "I ought to do it. I've trained my entire life for it. And I can't. I know what I'd do, I'd get him down, and I'd see his face, and I'd say, 'Are you all right?' I did it last year. It's how my father lost, isn't it? I've got it from him. So it can't be me. You go down there. There's the first of them all in the practice ring, the First Duelist, she's the one who started it, and she doesn't let anybody through to him who can't get past her. Then it's Hrolf. He's never lost, and he's going to try. He won't be able to help it. Don't you be nice about it. Don't you dare stop. You put him down flat, and then you tell him that he's allowed to have been wrong.",
-      [boss("The First Duelist", D), boss("Hrolf, Who's Never Lost", D)],
+      [boss("The First Duelist", D), boss("Hrolf", D)],
       "I'll be at the top of the ladder. I'll be holding the top of it.",
       "What did he do?\n\nHe *laughed*, lying there?\n\nHe was lying on his back on the glass, and he laughed until he'd got tears running into his ears, and he said, 'Thank you.' And then he said, 'I was wrong. Oh, I was wrong, I was so wrong.' He just kept on saying it. Like somebody who's been let have a drink of water.\n\n(She's wiping her nose on her glove.)\n\nAnd is there anybody down there who's tall? He'd be about sixty. He'd have an apron.\n\nThere's a man who does the *cooking*?",
       R, nxt="hlm_everybody_up"),
@@ -131,7 +131,7 @@ QUESTS = [
     Q("hlm_rematch", "Everybody Down There Was Robbed", STEINAR, "Sand-Raker's", 60, 60,
       "You see that patch? No, you don't, because I've raked it. But I know where it was. It was just there, it was about as big as a plate. "
       "I'd watered the sand. You've got to, it blows. And I did it a bit late, and I missed a bit, and there was a girl called Brynja who'd got her man on his knees with her arm up. And her foot went. That was my fault. I've not told anybody. I was nineteen, and I was the lad, and I thought that they'd throw me in. She lost her mother's house. She went down the ladder, and I've been raking this ring for forty-four years as if you could rake it out. I'd like you to go and tell her that there was a wet patch. She'll want to fight you about it, so you'd best let her. And there's two old boys at the long table, Ivar and Ingvar. They both fell over at the same time, and that was before me, but I'd feel better if somebody'd bang their heads together.",
-      [boss("Brynja, Who Was Winning", D), boss("Ivar and Ingvar, Who've Forgotten What It Was", D)],
+      [boss("Brynja", D), boss("Ivar and Ingvar", D)],
       "Say it to her quick, before she's got her shield up.",
       "She said *what*?\n\n'I *knew* it,' and that was all? Forty-four years, and she said, 'I knew it, I've drawn a line round it,' and she kissed you on both cheeks?\n\n(He's leaning on the rake. He's got his eyes shut.)\n\nAnd it was a horse. I'll be blowed. It really was about a horse.\n\nI don't think that I'll do the ring today. I think I'll leave it how it is. Look at that. You can see where everybody's been.",
       R),
@@ -153,7 +153,7 @@ QUESTS = [
     Q("hlm_four_thousand_and_twelve", "There's One Missing", OTTAR, "Strap-Oiler's", 60, 60,
       "I've got a job for you, if you can keep a secret. It's not a big one. It's only a bit embarrassing. "
       "There's a cellar at the back of the camp. It's where the old shields go, when they're split, and it's my evenings, I go up there and do the straps. There's four thousand and twelve. There's four thousand and *eleven*. There's a gap on the bottom row, and there are marks on the floor, and I've been finding things knocked over. I sat up with a lamp. It came round the end of the shelf at about two in the morning, on its own legs, and it looked at me. I didn't know what to say to it. I just said, 'You did very well,' and it went for me. And now there's every loose buckler in the place getting up and following it about. I don't blame it one bit! But I can't have it loose, there'll be somebody hurt. See if you can get it to lie down.",
-      [boss("The Shield That Got Up and Left", N), kill("Loose Buckler", 6, zone=N)],
+      [boss("The Runaway Shield", N), kill("Loose Buckler", 6, zone=N)],
       "Don't try to pick it up by the strap. It hates that.",
       "Is it back on its shelf? Which way up?\n\nI've been thinking about it. You put them on the wall, and you say, 'That was a good shield, it stopped eleven swords.' And nobody ever thinks that there were eleven *swords*.\n\nI've taken it off the bottom row. I've put it by the window. There's a view of the lake, and there's a bit of sun in the afternoon, and there's nobody at all behind it.",
       R),
@@ -174,7 +174,7 @@ QUESTS = [
     Q("hlm_the_one_idea", "They've Only Got the One Idea", HAFGRIM, "Reed-Cutter's", 60, 60,
       "Would you mind getting down a bit? It isn't that I'm hiding. I'm just not where anybody'd look. "
       "It's a shoal of fish. I know how it sounds. There's about ten thousand of them, and they come up out of the water in the evening, and they go round over the reeds, all together, like smoke. It was the loveliest thing. I used to bring my lunch. But they've only got the one idea between them, and they've been over there by the rings, looking on, and I think that they've got hold of the wrong one. They all go left, and they all go right, and then they all go at *somebody*. I've had them take my hat off. I'm not going to fight ten thousand fish! I've got to my age without hitting anyone, and I'm not going to begin with something that hasn't got a chin. But it's my reeds that they're doing it in, and I've nowhere else to go.",
-      [boss("The Shoal With the One Idea", R)],
+      [boss("The Single-Minded Shoal", R)],
       "Let them go left. It's when they've gone right that you want to duck.",
       "They've come apart? They're all just *fish*?\n\nI can see them. There's one going over there, and there's one going the other way, and there's one that's stopped to look at a stone. They've got no idea at all, any of them. Isn't that nice?\n\nI've been thinking, though. I've always said that I don't like fighting, and I thought that it meant I was good. You did that for me. I just asked somebody else to.\n\nI'm going to have to think about that one. I'll do it while I'm cutting.",
       R),
@@ -202,7 +202,7 @@ QUESTS = [
     Q("hlm_looks_back", "He Keeps on Looking at Me", MORD, "Nobody's", 60, 60,
       "Don't tread on that. It's only a circle, I'll rub it out. You're the first who's been over here since the spring. "
       "I don't get a lot of company. I'd got used to it. But there's somebody in the water. It's my reflection, or it's somebody's reflection. I go down to wash, and he's there, he's about my age, and I'd put my hand up, and he'd put his hand up. That's all right, that's what they're supposed to do. Only the lake's gone like glass, and he's got clearer, and he's started doing it *first*. He put his hand up this morning, and I hadn't. And he's got both of his arms. I mean that they're both straight. This one of mine never set right. He's the one who won, d'you see? There's one down there for everybody who ever lost, and they've all got their chins up. There were half a dozen of them out on the walk last night. I'd take it as a kindness if you'd make some of them go home. I don't want to have to look at him any longer.",
-      [kill("Somebody's Reflection", 8, zone=R)],
+      [kill("Stolen Reflection", 8, zone=R)],
       "They'll do whatever you do. So do something stupid.",
       "I went down and I had a look. He's back to normal. He's got my arm.\n\nI don't know what I'd expected. I thought that he'd look happier, the one who won. He'd got the same coat on. He looked as if he'd got nobody to talk to.\n\nI'll tell you what the fight was about, if you want. I've never told anybody how it goes. You'd have to sit on the log. It's a short log.",
       R, nxt="hlm_heavier_than_it_looks"),
@@ -216,10 +216,10 @@ QUESTS = [
 ]
 
 # ==================================================================== the second round (29 Dec 2026): they open up behind the ones above, a few at a time
-FETCH_DROPS["Ringside Crab"] = [("hlmq_claw", "Crab Claw, for Two", "It'd feed a family. It'd feed two families, if they were speaking.")]
+FETCH_DROPS["Ringside Crab"] = [("hlmq_claw", "Crab Claw Big Enough for Two", "It'd feed a family. It'd feed two families, if they were speaking.")]
 FETCH_DROPS["Silver Otter"].append(("hlmq_hilt", "Sword From the Bottom", "It's gone green, and there's a mussel on it. Somebody let go of it when he'd lost."))
-FETCH_DROPS["Somebody's Reflection"] = [("hlmq_glass", "Bit of a False Witness", "It's you, in there, only you've got a mustache, and you're shaking your head.")]
-FETCH_DROPS["Loose Buckler"] = [("hlmq_boss", "Buckler, Dented on the Good Side", "It's exactly as big as a dinner plate. Nobody'd ever turned one over.")]
+FETCH_DROPS["Stolen Reflection"] = [("hlmq_glass", "Lying Mirror Shard", "It's you, in there, only you've got a mustache, and you're shaking your head.")]
+FETCH_DROPS["Loose Buckler"] = [("hlmq_boss", "Dented Buckler", "It's exactly as big as a dinner plate. Nobody'd ever turned one over.")]
 TOPICS["hlm_i_heard_him_too"] = {
     "bjornar": ("\"What sort of a king was he?\"", "He was the worst champion that there ever was. My teacher told me, and hers told her. He lost, and he lost, and he *lost*.\n\nHe'd come down here of a morning, and there'd be two people putting their hands on the stone. And there'd be a great crowd behind the one of them. And there'd be nobody at all behind the other. So he'd walk over, and he'd stand there.\n\nIt didn't matter to him who it was. He'd been knocked down by everybody in the country. They all thought the world of him."),
     "word": ("\"What did he put his hand on the stone for?\"", "It's right at the bottom, it's under all of the others. I used to go down there with a lamp, and I'd put my ear on it, when I'd had a bad day. It's so *plain*. He's only young. You can hear that he's got a split lip.\n\nHe says, 'I'll stand on the other side, if there's nobody there.' And somebody laughs, and he laughs too.\n\nThere's a lot of shouting comes after that, and it's all other people. That's the thing about being underneath."),
@@ -256,7 +256,7 @@ QUESTS += [
     Q("hlm_exhibit_q", "The Other Fellow in the Water", PELL, "Cross-Examiner's", 60, 60,
       "I'm obliged to you for coming. We've got the bigger table. It's an oak door. I've had eleven cases through this week, and every one of them was a pleasure, and then we had the matter of the well. "
       "There were two sisters. The first one stood up, and she told us just what'd happened, and she was very clear. And there was a splash, and *she* came in through the door. It was the same woman. She was dripping. She said, 'That's a lie, I never said that.' Well, you can imagine! It's those reflections. They've got a taste for it. They come up out of the Clear Water, and they'll stand there with your own face on and say whatever you *didn't*. They're terribly convincing. I found one of me on Thursday, in my chair, and it was telling a widow that she hadn't got a case. I'd rather like for that not to get about. Would you see them back into the lake? And bring me a few bits of them. I want to know what they've got against us.",
-      [kill("Somebody's Reflection", 8, zone=R), fetch("hlmq_glass", 6)],
+      [kill("Stolen Reflection", 8, zone=R), fetch("hlmq_glass", 6)],
       "You can always tell. Ask it which hand it writes with. It'll have to stop and think.",
       "Would you hold that one up to the lamp? It's most instructive.\n\n(It's about as big as a saucer. There's a small, wet, worried Barnaby in it. He's shaking his head. He's pointing at something behind the two of you, and he won't stop.)\n\nIt isn't lying, you know. I thought that it was. I've had it on my desk for two nights. It only says what I'd rather not have said. It said, 'You knew that he was guilty.' It said, 'You liked the *applause*.'\n\nI ought to throw it back.\n\nI've had it framed. It's on the wall, over my chair, where the judge can see it. I've told Gellir that it's a sort of a clock.\n\nThe sisters settled, by the way. It turned out that neither one of them had wanted the well. They'd only wanted to be asked.",
       R, requires_quests=["hlm_fog_of_it", "hlm_looks_back", "hlm_everybody_up"]),

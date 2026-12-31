@@ -41,7 +41,7 @@ THE PALE MEANDER
 THE WHALE FALL
   Gnawmaw                Her young go for the healer (pull them off); Bored Into, a doom (cure the disease).
   Morrow                 The Long Hook, takes somebody (burst them free); Working the Line, a row (brace).
-  What Ate the Whale     Swallowed Whole, a healing absorb (heal them free); Closes Its Mouth, shared by everyone (all brace).
+  The Whale Eater     Swallowed Whole, a healing absorb (heal them free); Closes Its Mouth, shared by everyone (all brace).
 THE WORLD TREE'S STORMSPLIT
   Old Charwing           Struck Twice jumps (dispel the magic); Can't Fold Its Wings, on a row (brace).
   The Caught Storm       Goes Round Again (interrupt it); Looking for a Way Out, stacks on the tank (cover them).
@@ -183,7 +183,7 @@ DRYWHISKER DEEPS
   Grubbis Tallow         Hot Tallow: (interrupt it); That Candle Is Yours: a doom (dispel the magic).
   Overseer Ratch         Cracks It Again: stacks on the tank (cover them); Get Digging: more of them (kill them).
   The Pick-Mother        That One, Boys: they go for the healer (pull them off); Swings With Both Arms: on a row (brace).
-  What They Dug Into     Fills You Up: a healing absorb (heal them free); The Sump Comes In: shared by everyone (all brace).
+  The Buried Flame     Fills You Up: a healing absorb (heal them free); The Sump Comes In: shared by everyone (all brace).
 THE FIRST CAVES (Durotar, Deathknell and the Echo Isles, 5-16; one plain thing at a time)
   Yarrog Baneshadow      Another One Through, familiars (kill them); Tries the Circle Again (interrupt it).
   Gorge the Corpsegrinder  Down the Back, a warned blow (brace); Something in the Sand jumps (cure the poison).
@@ -426,7 +426,7 @@ class Morrow(OldCaveBoss):
              M("row", "Working the Line", every=(5, 4), first=3, turns=2, power=(0.5, 1.2), school="physical")]
 
 
-@boss("What Ate the Whale")
+@boss("The Whale Eater")
 class WhatAteTheWhale(OldCaveBoss):
     KIT = (0.6, 0.6)
     MECHS = [M("absorb", "Swallowed Whole", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="shadow",
@@ -1231,7 +1231,7 @@ class ThePickMother(OldCaveBoss):
              M("row", "Swings With Both Arms", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical")]
 
 
-@boss("What They Dug Into")
+@boss("The Buried Flame")
 class WhatTheyDugInto(OldCaveBoss):
     MECHS = [M("absorb", "Fills You Up", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="frost",
                punish=(3, 8)),

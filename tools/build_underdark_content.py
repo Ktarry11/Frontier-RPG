@@ -88,8 +88,8 @@ UNDERDARK_CREATURES = {
     "Capgorger": C("beast_large", 35, 35, "capgorger", True, 1.7),
     "The Thousandth Shard": C("elemental_bruiser", 36, 36, "the_thousandth_shard", True, 1.8),
     "Marsh-Mother Ysmil": C("aquatic_basic", 36, 36, "marsh_mother_ysmil", True, 1.7),
-    "Archivist Thelun, Unlisted": C("humanoid_caster", 37, 37, "archivist_thelun", True, 1.8),
-    "What Walks in the Dim": C("demon_hound", 37, 37, "what_walks_in_the_dim", True, 1.8),
+    "Archivist Thelun": C("humanoid_caster", 37, 37, "archivist_thelun", True, 1.8),
+    "Dim Stalker": C("demon_hound", 37, 37, "what_walks_in_the_dim", True, 1.8),
     "The Half-Written": C("elemental_caster", 37, 37, "the_half_written", True, 1.8),
 }
 
@@ -163,10 +163,10 @@ UNDERDARK_ZONE = {
         "The Sunken Archive": {"name": "The Sunken Archive",
                                "creatures": {"Archive Revenant": 5, "Codex Dissident": 4,
                                              "Syndicate Interloper": 3,
-                                             "Archivist Thelun, Unlisted": 0}},
+                                             "Archivist Thelun": 0}},
         "The Dim Reaches": {"name": "The Dim Reaches",
                             "creatures": {"Dim-Walker": 5, "Riftward Aberration": 3, "Archive Revenant": 2,
-                                          "What Walks in the Dim": 0}},
+                                          "Dim Stalker": 0}},
         "The Riftward": {"name": "The Riftward",
                          "creatures": {"The Unfinished": 5, "Riftward Aberration": 4, "Dim-Walker": 2,
                                        "The Half-Written": 0}},
@@ -266,7 +266,7 @@ def underdark_pools():
             mk("Ysmil's Clutch-Brooch", "trinket", "of the Seer", 39,
                "Warm. Pulses, on a cycle, roughly with the Lumen."),
         ],
-        "Archivist Thelun, Unlisted": [
+        "Archivist Thelun": [
             # Struck from the Codex's record for writing down what the cavern told him. He kept writing.
             mk("Thelun's Unlisted Tome", "off_hand", "of the Archmage", 40,
                "The Codex burned their copy. He was not using their copy.", weapon_type="tome"),
@@ -277,7 +277,7 @@ def underdark_pools():
             mk("Expunged Archivist's Band", "ring", "of the Necromancer", 40,
                "His name was filed off it. The groove is still legible."),
         ],
-        "What Walks in the Dim": [
+        "Dim Stalker": [
             mk("Unlit Cleaver", "main_hand", "of the Gladiator", 40,
                "Nobody has described this. Several people have tried.", weapon_type="axe_2h"),
             mk("Dim-Walker's Lightless Mantle", "shoulder", "of the Champion", 40,

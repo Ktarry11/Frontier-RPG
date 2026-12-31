@@ -6821,11 +6821,11 @@
       "zone": "stopped_sea",
       "level_min": 60,
       "level_max": 60,
-      "description": "Everyt'ing stop, mon, all but her. She been goin' round dis bit of water since before I come here. You see de track she wore? I t'ink she lonely. But dere's little ones come off her when she turn, de cold bits, de bits wit' nothin' in dem, and dey just mean. I can't hear her for de noise dey make. Put de Gusts down for me, every Gust Left Over dat you can catch. Den you go and stand in de track, in t'ree places, and you let her go by. She say a name. I want to know if you hear de same one I do.",
+      "description": "Everyt'ing stop, mon, all but her. She been goin' round dis bit of water since before I come here. You see de track she wore? I t'ink she lonely. But dere's little ones come off her when she turn, de cold bits, de bits wit' nothin' in dem, and dey just mean. I can't hear her for de noise dey make. Put de Gusts down for me, every Leftover Gust dat you can catch. Den you go and stand in de track, in t'ree places, and you let her go by. She say a name. I want to know if you hear de same one I do.",
       "objectives": [
         {
           "type": "kill",
-          "target": "Gust Left Over",
+          "target": "Leftover Gust",
           "count": 8,
           "zone": "stopped_sea"
         },
@@ -7090,11 +7090,11 @@
       "zone": "long_burning",
       "level_min": 60,
       "level_max": 60,
-      "description": "The first thing that you want to know is that they aren't frightening. They used to be. I met one last week who'd been at the Sundering, and he told me about his knees. They won everything there was, and there was nothing left to do, so they started writing it down. But they've still got the axes. There's a class of constable on this road who's got a quota, and if he's short by the end of the day then he goes into the Old Quarter and makes it up. I'd like the day to end with him short. It's Street Constable, Second Class, that you're after. The first class have all got desks.",
+      "description": "The first thing that you want to know is that they aren't frightening. They used to be. I met one last week who'd been at the Sundering, and he told me about his knees. They won everything there was, and there was nothing left to do, so they started writing it down. But they've still got the axes. There's a class of constable on this road who's got a quota, and if he's short by the end of the day then he goes into the Old Quarter and makes it up. I'd like the day to end with him short. It's the Junior Street Constable, that you're after. The first class have all got desks.",
       "objectives": [
         {
           "type": "kill",
-          "target": "Street Constable, Second Class",
+          "target": "Junior Street Constable",
           "count": 10,
           "zone": "long_burning"
         }
@@ -10682,7 +10682,7 @@
         },
         {
           "type": "kill_boss",
-          "target": "The Kiln, Still Hot",
+          "target": "The Hot Kiln",
           "count": 1,
           "zone": "the_makers'_yard"
         }
@@ -10895,13 +10895,13 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "Wren Adley, Who's Only Just Started",
+          "target": "Wren Adley, New Hire",
           "count": 1,
           "zone": "the_hour_that_stuck"
         },
         {
           "type": "kill_boss",
-          "target": "Wren Adley, Half an Hour Later",
+          "target": "Wren Adley, Worn Out",
           "count": 1,
           "zone": "the_hour_that_stuck:_half_past"
         }
@@ -11115,13 +11115,13 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "Doctor Maerel, Quite Well, Thank You",
+          "target": "Doctor Maerel",
           "count": 1,
           "zone": "the_festival_house"
         },
         {
           "type": "kill_boss",
-          "target": "The Cook Who Tasted Everything",
+          "target": "The Greedy Cook",
           "count": 1,
           "zone": "the_festival_house"
         }
@@ -11212,7 +11212,7 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Guest Who Brought It",
+          "target": "The Sick Guest",
           "count": 1,
           "zone": "the_festival_house"
         }
@@ -11330,7 +11330,7 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "Professor Nix, Dead Languages",
+          "target": "Professor Nix",
           "count": 1,
           "zone": "the_ninth_generation"
         },
@@ -11552,7 +11552,7 @@
         },
         {
           "type": "kill_boss",
-          "target": "The Auctioneer, Going Twice",
+          "target": "The Auctioneer",
           "count": 1,
           "zone": "the_old_drag"
         }
@@ -11650,7 +11650,7 @@
         },
         {
           "type": "kill_boss",
-          "target": "What the City Sat On",
+          "target": "The Beast Under the City",
           "count": 1,
           "zone": "the_old_drag:_the_first_camp"
         }

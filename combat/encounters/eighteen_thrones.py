@@ -1338,7 +1338,7 @@ class EmberSmith(Courtier):
     MECHS = [M("blow", "Hot Side of the Hammer", every=4, first=2, at="tank", turns=2, power=0.52, school="fire"), M("ramp", "Bellows Going", per=7, cap=6)]
 
 
-@boss("Lamp That Won't Go Out")
+@boss("Undying Lamp")
 class StubbornLamp(Courtier):
     """A small one of Aurvald's. It gets brighter for as long as it's left."""
     HELLO = ("Somebody's lit it, and nobody's ever told it to stop.",)
@@ -1417,7 +1417,7 @@ class StarGuard(Courtier):
                 self.say("He opens the coat, and he gives you all of it back.")
 
 
-@boss("Promise With Nobody In It")
+@boss("Empty Promise")
 class EmptyPromise(Courtier):
     """Somebody said it, and then they went home. It wants to be somebody's."""
     HELLO = ("\"I'll always,\" it says. \"I'll never. I'll *always.*\"",)

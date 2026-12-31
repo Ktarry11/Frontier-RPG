@@ -22,8 +22,8 @@ FETCH_DROPS = {
     "Polisher of the Reeve": [("vdmq_rag", "Polisher's Rag", "It's gone black. You turn it over, and there's a bit of a letter come off on it, back to front.")],
 }
 CALLED = {"Vid Wolf": "wolves", "Long-Grass Ox": "ox", "Antler Hare": "hare", "Rut Boar": "boar", "Shadeless Vulture": "vulture", "Shade-Warden": "warden", "Polisher of the Reeve": "polisher", "Noon-Struck Stone": "stone", "Old Halfacre": "Halfacre", "The King of the Hares": "king", "The Weather Itself": "weather",
-          "Grimulf, Who Minds the Boot": "Grimulf", "The Draft in His Knee": "draft", "Keeper Aldis of the Polish": "Aldis", "The Heart They Gave Him": "heart", "What He'd Rather You Didn't Know": "rather", "Cub That Isn't a Cub": "cub", "The Bear That She Let In": "bear", "Chip Off the Shin": "chip", "Echo of a Mallet": "echo",
-          "The Stroke He Didn't Strike": "stroke"}
+          "Grimulf": "Grimulf", "The Draft in His Knee": "draft", "Keeper Aldis of the Polish": "Aldis", "The Wooden Heart": "heart", "The Giant's Secret": "rather", "False Cub": "cub", "The Tame Bear": "bear", "Chip Off the Shin": "chip", "Echo of a Mallet": "echo",
+          "The Missed Stroke": "stroke"}
 
 FIGHTS = {
     "vdm_no_shade_at_noon": dict(zone=TW.NAME, at=AT["camp"], radius=6, level=60, waves=[["Noon-Struck Stone", "Shadeless Vulture"], ["Noon-Struck Stone", "Noon-Struck Stone", "Shadeless Vulture"], ["Noon-Struck Stone", "Noon-Struck Stone", "Noon-Struck Stone"]], where="the Bright Side, at noon",
@@ -105,14 +105,14 @@ QUESTS = [
     Q("vdm_a_door_in_his_boot", "A Door in His Boot", RUNOLF, "Stair-Climber's", 60, 60,
       "I've been thinking about it from the other end. I've measured that shadow every day since I was twelve. I know him better than his wife did. And there's something the matter with his neck. "
       "He's looking back! It's not much. It's four fingers' width, out here, by the time it's come all of this way. Every one of the others looks where he's going. I put it in a report. A lady came to see me about it, with a bucket, and she was very pleasant. She said that I'd got a smudge on my lens. That was Aldis, she's the Keeper. Now, there are polishers all over him from dawn to dusk, and I've never seen one of them come down with a rag that was clean. What are they getting *off*? Get me some of those rags. And then you'll have to go in. There's a man called Grimulf on the door, and there's a draft on the stair that'd take your head off. I'd come with you. I've got a bad hip, and I'm frightened.",
-      [fetch("vdmq_rag", 6), boss("Grimulf, Who Minds the Boot", D), boss("The Draft in His Knee", D)],
+      [fetch("vdmq_rag", 6), boss("Grimulf", D), boss("The Draft in His Knee", D)],
       "Count the steps. There are four thousand and nine. I've always wanted to know if I'd got that right.",
       "Four thousand and *eleven*? Well, I'm blowed.\n\nI've laid them all out on the grass. Do you see it? It's back to front. That one's an R, and that's an A, and there's an N. They've been rubbing at the same three letters for ninety years, and it keeps on coming up again through the stone.\n\nGrimulf's sitting outside. He's asked me what it says. I hadn't the heart. I told him to wait for the end.",
       D, nxt="vdm_in_his_own_hand"),
     Q("vdm_in_his_own_hand", "In His Own Hand", TOVE, "Truth-Bringer's", 60, 60,
       "It's the floor behind the painting. It's got to be. There's a painting in there of the pass that's forty feet across, and it's *awful*, and they've had nine offers to move it. "
-      "You'll have Keeper Aldis of the Polish to get past. I was at school with her sister. She isn't what you'd think. She used to bring birds home. And there's something up there in his chest that they put in where his heart ought to be, and it's been going too fast lately. You can feel it out here if you lie down. I think that it's heard. Then it'll be him. I don't know what's left of a man in a place like that, it'd only be the thing that he couldn't put down. It's What He'd Rather You Didn't Know, and it'll tell you not to look. I'd not be angry with him, if you can help it. I've been trying, and I can't, quite. He left it where it'd be *found*. I think he might have been waiting for somebody to come up the stairs.",
-      [boss("Keeper Aldis of the Polish", D), boss("The Heart They Gave Him", D), boss("What He'd Rather You Didn't Know", D)],
+      "You'll have Keeper Aldis of the Polish to get past. I was at school with her sister. She isn't what you'd think. She used to bring birds home. And there's something up there in his chest that they put in where his heart ought to be, and it's been going too fast lately. You can feel it out here if you lie down. I think that it's heard. Then it'll be him. I don't know what's left of a man in a place like that, it'd only be the thing that he couldn't put down. It's The Giant's Secret, and it'll tell you not to look. I'd not be angry with him, if you can help it. I've been trying, and I can't, quite. He left it where it'd be *found*. I think he might have been waiting for somebody to come up the stairs.",
+      [boss("Keeper Aldis of the Polish", D), boss("The Wooden Heart", D), boss("The Giant's Secret", D)],
       "Bring it down just as it is. Don't you tidy the spelling.",
       "It's so *short*. I'd thought that it'd be pages.\n\n'I ran, and Hakon stayed. He'd got the smaller sword.'\n\nHe's pressed so hard on 'stayed' that he's gone through.\n\nIt went quiet out here, did you know? The whole shadow gave a sort of a shiver, and it straightened up. Runolf fell off his stool. He says that the neck's right.\n\nI can't be the one who gives it to Askild. I'd enjoy it, and I'd hate myself. Would you do it?",
       D, nxt="vdm_to_his_face"),
@@ -170,14 +170,14 @@ QUESTS = [
     Q("vdm_wipe_your_feet", "Wipe Your Feet", HILD, "Apron-String", 60, 60,
       "Have you eaten? Have another one. I'll talk while you're chewing. It's about what's under the apron. "
       "There's a room in there where they all slept, that first winter. I go in and dust the hooks. There are four hundred and six, and I know every name, and there's one with no name on it at all. It's just got a tuft of brown fur. I used to think that it was somebody's hat. Well, I was in there on Sunday, and I'd got as far as the back, and it *yawned*. She let a bear in, and of course she would! She'd have said, 'You'd better wipe your feet.' And it's still there. It's had pups, and they've had pups, and they all think that they're still small. They're cubs, and there isn't a cub among them. I had one of them get on my knee. I've got a dent. But the old one's woken up, and she's going from hook to hook, and she's smelling them. She can't find anybody. She's getting upset, and she's the size of a *barn*.",
-      [boss("The Bear That She Let In", C), kill("Cub That Isn't a Cub", 5, zone=C)],
+      [boss("The Tame Bear", C), kill("False Cub", 5, zone=C)],
       "If she asks you where everybody is, then say that they've gone in to dinner. It's nearly true.",
       "I sat with her. I took the whole tray. She had her head in my lap, and I couldn't feel my legs.\n\nI told her all of the names. I went right along the row, and I said what became of them, and she listened. There was one that she knew. She put her paw up on the hook. It was just a little boy called Olaf, and he'd lived to be ninety.\n\nShe's gone back off. I've put a new hook up, a bit lower down. It's for you. Well, you'd eaten.",
       R),
     Q("vdm_the_stroke", "The One That He Didn't Do", BROKKI, "Mallet-Holder's", 60, 60,
       "There's a noise in the quarry. You'll hear it if you come and stand here. It goes tap, and tap, and tap. And then it doesn't. "
       "It's my master. It isn't his ghost, he died in his bed, I was there. It's the *rhythm*. You do a thing for forty years and it gets into the walls. There's an echo of that mallet that's still working, it's going all round the pit, knocking bits off that didn't want knocking off. The chips have got up on their edges, and they roll about. That's bad enough. But there's the other one. He'd got the mallet up. He'd got his feet set. And he was told to stop, and he stopped. So where did it *go?* I'll tell you. It's still up there. There's a stroke hanging over the block, with ninety years behind it, and it's getting heavier. I can't finish him with that in the way. I'd never dare to go under it. It'll have to be let down, by somebody quick.",
-      [boss("The Stroke He Didn't Strike", N), kill("Echo of a Mallet", 5, zone=N)],
+      [boss("The Missed Stroke", N), kill("Echo of a Mallet", 5, zone=N)],
       "It'll come from over your right shoulder. He was right-handed.",
       "I heard it land. I was up on the scaffold, and I felt it through my boots.\n\nThat's the best stroke that I ever heard. That's how you do it. It isn't hard, it's only *sure*.\n\nI've eaten the sandwich. I thought it was time. It wasn't a very good sandwich.",
       R),

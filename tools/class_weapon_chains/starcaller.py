@@ -64,7 +64,7 @@ QUESTS = [
 ]
 DROPS = {
     "The Moon's Dream of Itself": ("clwq_two_sided_glass", "Two-Sided Glass", "You look very tired in one side, and the other side's waving.", 1.0, "cb_vent_glass"),
-    "The Chorus of Nine": ("clwq_first_note", "The Note They Start On", "It's in a bottle. If you put your ear to it, everything goes quiet for a while.", 1.0, "cb_highborne_silver"),
+    "The Chorus of Nine": ("clwq_first_note", "The Starting Note", "It's in a bottle. If you put your ear to it, everything goes quiet for a while.", 1.0, "cb_highborne_silver"),
 }
 CREATURES = {
     "The Bright Half": ("demon_caster", 61, 2.0, "md_boss_moondream", "boss", "holy", ["Does All the Shining", "Too Much Noon", "Never Turns Around"], "Look at Me"),

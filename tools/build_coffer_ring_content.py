@@ -15,7 +15,7 @@ docs/coffer_ring_brief.md. Kyle, 28 Nov 2026, on what you fight: all four, "Asce
       The Tithe Yards          the Ascendancy depot: legionaries, binders, lifters, inquisitors
                                                                                   rare: Tallymaster Benedek Penhallow
       The Bonded Stores        the store-houses: what the Ascendancy took, woken up in storage
-                                                                                  rare: Item Four Hundred and Six
+                                                                                  rare: Item 406
       The Sunward Causeway     the road on to the capital: the Causeway's sentinels and the storm
       The Underhang (cave, 19-20)                                                 boss: The Rim-Eater
       The Bonded Vaults (cave, 21-22), the island's finale                        boss: Depot-Marshal Hadria Vence
@@ -102,7 +102,7 @@ ROSTER = {
                               "physical", ["Ring of Teeth", "Chew Through", "Dragged to the Edge", "Hunger"]),
     "Tallymaster Benedek Penhallow": ("humanoid_caster", 21, 21, 1.8, "cs_rare_tallymaster", "ae_officer", "rare",
                                       "arcane", ["Stamp of Office", "Audit", "Bonded", "Everything Accounted For"]),
-    "Item Four Hundred and Six": ("elemental_caster", 21, 21, 1.8, "cs_rare_item_406", "cs_lens_blind", "rare",
+    "Item 406": ("elemental_caster", 21, 21, 1.8, "cs_rare_item_406", "cs_lens_blind", "rare",
                                   "arcane", ["Unlisted Beam", "Contents Unknown", "Held for Inventory",
                                              "Do Not Open"]),
 }
@@ -203,7 +203,7 @@ TABLES = {
             "The Tithe Yards": {"Tithe Yard Legionary": 5, "Tithe Yard Inquisitor": 3, "Cargo Lifter Construct": 4,
                                 "Yard Gravity Binder": 2, "Tallymaster Benedek Penhallow": 0},
             "The Bonded Stores": {"Woken Instrument": 4, "Wandering Orrery": 3, "Crated Specimen": 4,
-                                  "Animated Ledger": 3, "Item Four Hundred and Six": 0},
+                                  "Animated Ledger": 3, "Item 406": 0},
             "The Sunward Causeway": {"Causeway Sentinel": 4, "Squall Wraith": 2, "Wrack Roc": 1},
         },
     },
@@ -226,7 +226,7 @@ POOLS = {
         ("Bonded Clerk's Gloves", "hands", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Yard-Issue Hauberk", "chest", "of the Bear", ("a", "mail"), "str_physical"),
         ("Inventory Seal Ring", "ring", "of the Eagle", None, "str_int_hybrid")],
-    "Item Four Hundred and Six": [
+    "Item 406": [
         ("Unlisted Lens", "trinket", "of the Invoker", None, "int_caster"),
         ("Packing-Straw Wraps", "wrist", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Crate-Lid Bulwark", "off_hand", "of the Bear", ("w", "shield"), "str_physical"),

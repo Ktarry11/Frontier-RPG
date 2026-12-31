@@ -18,9 +18,9 @@ FORMS = [
          lambda g: proc("damage_cast", 22, 4, f"Your spell crits have a chance to start a Great Burning: Fire damage over 4 turns equal to 130% of your spell power, and you gain {round(30 * g)} Haste Rating for 3 turns.",
                         dot("great_burning", "The Great Burning", 4, "fire", 1.3), buff("fanned", "Fanned", 3, haste=round(30 * g)), crit_only=True),
          "You can see it from forty miles off. Ships have been known to turn around."),
-    form("kitchen_fire", "Flameweaving", "Cindraleth, the Kitchen Fire", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_1", .07, 1.1, 1.1), {"intellect": 42, "spirit": 24, "stamina": 18}, {"healing_power": 134, "crit_chance_spell": 12},
+    form("kitchen_fire", "Flameweaving", "Cindraleth, the Hearthfire", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_1", .07, 1.1, 1.1), {"intellect": 42, "spirit": 24, "stamina": 18}, {"healing_power": 134, "crit_chance_spell": 12},
          lambda g: proc("heal_cast", 16, 4, "Your heals have a chance to put the kettle on: the ally's healed over 4 turns for 115% of your healing power, and 3% of your mana comes back.",
-                        hot("kitchen_fire", "Warm Right Through", 4, 1.15), grant_resource={"resource": "mana", "pct_max": .03}),
+                        hot("kitchen_fire", "Warmed by the Light", 4, 1.15), grant_resource={"resource": "mana", "pct_max": .03}),
          "Come in and shut the door. You're letting the warm out."),
 ]
 QUESTS = [

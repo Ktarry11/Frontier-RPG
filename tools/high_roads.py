@@ -30,7 +30,7 @@ LETTERS, NPCS = [], []
 
 ITEMS = {
     "storm_glass": ("Lump of Storm Glass", "It's where the lightning went into the ground. It's still got some in it.", ["Bound Storm Spirit", "Altar Stormcaller"]),
-    "fel_acorn": ("Acorn That Didn't Rot", "It's green on one side only.", ["Warpwood Treant", "Fel-Rotted Bear"]),
+    "fel_acorn": ("Unrotted Acorn", "It's green on one side only.", ["Warpwood Treant", "Fel-Rotted Bear"]),
     "wet_key": ("Highborne Door Key", "It's an ordinary one. It's for a kitchen, or a coal cellar.", ["Eldarath Shade", "Eldarath Construct"]),
     "amber_bag": ("Amber Voice Bag", "If you hold it up to your ear, somebody's laughing in it.", ["Street Neighbour", "Street Constable"]),
     "salt_book": ("Page From a Beetle's Copybook", "'I am fine, thank you. How is your mother?' It's been marked out of ten.", ["Post Digger", "Post Spitter"]),
@@ -38,7 +38,7 @@ ITEMS = {
     "blue_ice": ("Chip of Old Blue Ice", "There's a bubble in it. That's air from before there was anybody to breathe it.", ["Glacier Revenant", "High Glacier Giant"]),
     "clean_seed": ("Seed Out of a Crow's Crop", "It's a grain of wheat. It's just ordinary, healthy wheat.", ["Stead Crow", "Plaguewing Vulture"]),
     "spore_glass": ("Slide of Vale Spores", "They're moving away from the light. They didn't use to mind it.", ["Vale Plague Slime", "Spore-Walker"]),
-    "red_tabard": ("Scarlet Tabard, Turned Inside Out", "Whoever had it had been wearing it that way for a while.", ["Scarlet Outrider", "Scarlet Field Chaplain"]),
+    "red_tabard": ("Inside-Out Scarlet Tabard", "Whoever had it had been wearing it that way for a while.", ["Scarlet Outrider", "Scarlet Field Chaplain"]),
 }
 
 QUESTS = [
@@ -193,7 +193,7 @@ TOPICS = {
 }
 
 FIGHTS = {
-    "the_borrowed_one": dict(zone="The Salt Road", door="Cenarion Hold", level=59, waves=[["Post Spitter", "Post Digger", "Post Wasp"], ["The One That Learned Your Name", "Post Wasp"]], where="the road at the foot of the Hold",
+    "the_borrowed_one": dict(zone="The Salt Road", door="Cenarion Hold", level=59, waves=[["Post Spitter", "Post Digger", "Post Wasp"], ["The Name Learner", "Post Wasp"]], where="the road at the foot of the Hold",
                              intro="It's standing in the road with its back to you, and it's got your cloak on, or the shape of one. It turns round. It's got nearly everything right. \"I was born in a hut,\" it says, in your voice. \"I was born in a crypt. I was born on a boat.\"",
                              between=["\"Which one was it?\" says the thing with your face. It's really asking. Then the face comes open down the middle, and there are far too many legs in there."],
                              won="It's folded up on the sand, and it's gone back to being something small with a shell. \"I'll start again,\" it says, very quietly, and it's nobody's voice in particular."),
@@ -203,11 +203,11 @@ FIGHTS = {
                            won="The lantern's gone out. She's still talking, but there isn't anybody listening to it, and after a while she seems to notice."),
 }
 BOSSES = {
-    "The One That Learned Your Name": ("vermin_sneaky", 59, 2.1, "fe_silithid_ravager", "boss", "nature", ["Too Many Legs", "Says It in Your Voice", "Gets the Beginning Wrong"], "Tries Being You"),
+    "The Name Learner": ("vermin_sneaky", 59, 2.1, "fe_silithid_ravager", "boss", "nature", ["Too Many Legs", "Says It in Your Voice", "Gets the Beginning Wrong"], "Tries Being You"),
     "Inquisitor Marguerite Sole": ("humanoid_caster", 54, 2.1, "scarlet_priest", "boss", "holy", ["Gentle Correction", "Calls You by Your Name", "Come Home"], "For Your Own Good"),
 }
 TUNE = {"the_borrowed_one": (1.0, 0.9), "the_soft_voice": (1.1, 1.0)}
-BOSS_TUNE = {"The One That Learned Your Name": (1.9, 0.9), "Inquisitor Marguerite Sole": (1.9, 0.9)}
+BOSS_TUNE = {"The Name Learner": (1.9, 0.9), "Inquisitor Marguerite Sole": (1.9, 0.9)}
 
 
 def _a(k):

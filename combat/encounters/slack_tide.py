@@ -32,7 +32,7 @@ class ColdFront(Patterned):
              M("wall", "Still Got His Coat On", heroic=True, every=(0, 6), first=4, power=(0, -0.6), turns=2, thorns=(0, 0.25))]
 
 
-@boss("The Forecaster, Who's Never Wrong")
+@boss("The Forecaster")
 class WouldntRain(Patterned):
     KIT = (0.7, 0.82)
     MECHS = [M("cast", "It Won't Rain", every=(6, 5), first=2, window=2, power=(0.32, 0.85), school="holy", punish=(3, 9)),
@@ -41,7 +41,7 @@ class WouldntRain(Patterned):
              M("reflect", "As I Said", heroic=True, every=(0, 6), first=4, turns=2, power=(0, 0.4))]
 
 
-@boss("Director Fayre, Who Only Does Fine")
+@boss("Director Fayre")
 class DirectorFayre(Patterned):
     KIT = (0.6, 0.65)
     PHASES = (0.45,)
@@ -49,7 +49,7 @@ class DirectorFayre(Patterned):
     MECHS = [M("cast", "Isn't It Lovely", every=(6, 4), first=2, window=2, power=(0.32, 0.85), school="holy", punish=(3, 9)),
              M("stack", "Sunstroke", at="back", every=(5, 4), first=3, cap=(3, 3), lasts=(8, 8), power=(0.08, 0.17), dispel="magic", school="fire", answer="dispel it (magic)"),
              M("remove", "Holds Both Your Hands", every=(8, 6), first=5, turns=(3, 3), free=(0.06, 0.09), dot=(0.16, 0.36), school="holy"),
-             M("summon", "More Sunshine", phase=2, every=(8, 6), first=1, creature="Sunbeam, On Duty", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.55)),
+             M("summon", "More Sunshine", phase=2, every=(8, 6), first=1, creature="Working Sunbeam", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.55)),
              M("ramp", "Hotter Tomorrow", phase=2, per=(3, 5), cap=(4, 5)),
              M("absorb", "Nobody's Unhappy Here", heroic=True, every=(0, 7), first=5, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.42), school="holy")]
 

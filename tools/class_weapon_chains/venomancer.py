@@ -10,11 +10,11 @@ PEOPLE = [
     who("fairweather", "Hubert Fairweather", NC, 64, 26, "human", "male", "human/male/earth_m22", "Step right up! No, on second thought, don't. Stay where you are, please."),
 ]
 FORMS = [
-    form("thick_skin", "Fortitude", "Vipraxis, the Old Thick Skin", "two_hand", "mace_2h", "tank", ("gear_epic_mace_2h_2", .3, 1.1, .95), {"agility": 104, "stamina": 150}, {"defense_rating": 82, "dodge_rating": 76},
+    form("thick_skin", "Fortitude", "Vipraxis, the Thick Scale", "two_hand", "mace_2h", "tank", ("gear_epic_mace_2h_2", .3, 1.1, .95), {"agility": 104, "stamina": 150}, {"defense_rating": 82, "dodge_rating": 76},
          lambda g: proc("damage_taken", 15, 5, f"When you're hit, you've a chance to shed it: a ward absorbs 9% of your maximum health for 3 turns, and you gain {round(900 * g)} armor.",
-                        ward("shed_skin", "Shed Skin", 3, .09), buff("thick_skin", "The Old Thick Skin", 3, armor=round(900 * g))),
+                        ward("shed_skin", "Shed Skin", 3, .09), buff("thick_skin", "Thick Scales", 3, armor=round(900 * g))),
          "She's had forty of them. This one's her favorite."),
-    form("long_grass", "Stalking", "Vipraxis, in the Long Grass", "two_hand", "mace_2h", "melee_dps", ("gear_epic_mace_2h_2", .22, 1.1, 1.05), {"agility": 152, "stamina": 66}, {"crit_chance_physical": 74, "hit_rating": 42},
+    form("long_grass", "Stalking", "Vipraxis, the Hidden Snake", "two_hand", "mace_2h", "melee_dps", ("gear_epic_mace_2h_2", .22, 1.1, 1.05), {"agility": 152, "stamina": 66}, {"crit_chance_physical": 74, "hit_rating": 42},
          lambda g: proc("crit", 21, 4, "Your critical strikes have a chance to have been a bite: Nature damage over 5 turns equal to 95% of your attack power, and the target loses 26 Haste Rating.",
                         dot("in_the_grass", "Bitten", 5, "nature", .95, attack=True), curse("going_numb", "Going Numb", 5, haste=-26)),
          "You heard a rustle, and you thought that it was the wind."),
@@ -22,9 +22,9 @@ FORMS = [
          lambda g: proc("damage_cast", 16, 5, "Your damaging spells have a chance to use the Fang: Nature damage over 6 turns equal to 140% of your spell power, and the target takes 4% more damage from everybody while it lasts.",
                         dot("single_fang", "The Single Fang", 6, "nature", 1.4), curse("venom_sick", "Venom-Sick", 6, damage_taken_pct=.04)),
          "She lost the other one on a tax collector."),
-    form("tuesday_dose", "Vizier", "Vipraxis, the Tuesday Dose", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_3", .3, 1.0, 1.1), {"intellect": 40, "spirit": 28, "stamina": 18}, {"healing_power": 138},
+    form("tuesday_dose", "Vizier", "Vipraxis, the Slow Poison", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_3", .3, 1.0, 1.1), {"intellect": 40, "spirit": 28, "stamina": 18}, {"healing_power": 138},
          lambda g: proc("heal_cast", 16, 4, f"Your heals have a chance to give the Tuesday Dose: the ally's healed over 5 turns for 125% of your healing power, and you gain {round(40 * g)} Spirit for 4 turns.",
-                        hot("tuesday_dose", "The Tuesday Dose", 5, 1.25), buff("tuesday", "It's Tuesday", 4, spirit=round(40 * g))),
+                        hot("tuesday_dose", "Slow Poison Dose", 5, 1.25), buff("tuesday", "Poison Building Up", 4, spirit=round(40 * g))),
          "It's the dose that makes the poison. She's very careful about the dose."),
 ]
 QUESTS = [
@@ -64,7 +64,7 @@ QUESTS = [
 ]
 DROPS = {
     "The Night Nurse": ("clwq_nurses_rod", "The Night Nurse's Rod", "It says that you're a little warm. It thinks you ought to have a lie-down.", 1.0, "cb_brass_tube"),
-    "Corvane the Grafted": ("clwq_grafted_gland", "The Bit That Kept the Peace", "It's still whistling, and it's quite a cheerful tune.", 1.0, "cb_sealed_jar"),
+    "Corvane the Grafted": ("clwq_grafted_gland", "Cheerful Whistling Splinter", "It's still whistling, and it's quite a cheerful tune.", 1.0, "cb_sealed_jar"),
 }
 CREATURES = {
     "Fairweather's Cure-All": ("elemental_bruiser", 61, 2.5, "mar_boss_noxxion", "boss", "nature", ["Feeling Better Already", "Hundred Smiles", "Licks It Better"], "Doctor's Not Needed"),

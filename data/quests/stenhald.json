@@ -615,23 +615,23 @@
       "zone": "stenhald",
       "level_min": 60,
       "level_max": 60,
-      "description": "You're the one who's going in? They've said that you can? I've been arms-master here for thirty years, and I put my name down for that door when I was ten. Well, somebody's got to stay on this side and lean on it. I know who's in there. I know them all by their voices. There's Thora, Who Turns the Spit. She's been told that nobody gets up until the boar's done, and it's never done. Then there's the boar. It'll be on about its Third Helping by the time that you get there, and it's had enough, you can hear that it's had enough. And there are Ketil and Kol, Who Haven't Let Go, and they're arm-wrestling. They sat down to it before the soup. They were both of them the strongest man in the world, and there was some doubt about it. You'll have to get by the hounds, as well. They've been under that table for eight hundred years, and they've been getting the scraps.",
+      "description": "You're the one who's going in? They've said that you can? I've been arms-master here for thirty years, and I put my name down for that door when I was ten. Well, somebody's got to stay on this side and lean on it. I know who's in there. I know them all by their voices. There's Thora. She's been told that nobody gets up until the boar's done, and it's never done. Then there's the boar. It'll be on about its Third Helping by the time that you get there, and it's had enough, you can hear that it's had enough. And there are Ketil and Kol, and they're arm-wrestling. They sat down to it before the soup. They were both of them the strongest man in the world, and there was some doubt about it. You'll have to get by the hounds, as well. They've been under that table for eight hundred years, and they've been getting the scraps.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "Thora, Who Turns the Spit",
+          "target": "Thora",
           "count": 1,
           "zone": "long_feast"
         },
         {
           "type": "kill_boss",
-          "target": "The Boar, Third Helping",
+          "target": "The Feast Boar, Carved Again",
           "count": 1,
           "zone": "long_feast"
         },
         {
           "type": "kill_boss",
-          "target": "Ketil and Kol, Who Haven't Let Go",
+          "target": "Ketil and Kol",
           "count": 1,
           "zone": "long_feast"
         },
@@ -726,17 +726,17 @@
       "zone": "stenhald",
       "level_min": 60,
       "level_max": 60,
-      "description": "They're all talking in there. I've had my ear on it. You've got them all worked up. They've not had anybody new come in since the salad. There's the Skald With One More Verse, he'll be between you and the king. He was asked to say a few words. It's a poem about the chain, and he'd got up to where they fasten it, and he doesn't know what comes after that, because nobody ever told him. So he goes back, and he puts in another verse. And then there's King Eystein, Who Said He'd Carve. He's at the top. He'll have the knife in his hand, he's had it in his hand this whole time. I don't think that he's a coward. I used to think so. I think that he was asked something, and he *knew* the answer. Get the cup off him, and let those poor people go home.",
+      "description": "They're all talking in there. I've had my ear on it. You've got them all worked up. They've not had anybody new come in since the salad. There's the Skald With One More Verse, he'll be between you and the king. He was asked to say a few words. It's a poem about the chain, and he'd got up to where they fasten it, and he doesn't know what comes after that, because nobody ever told him. So he goes back, and he puts in another verse. And then there's King Eystein. He's at the top. He'll have the knife in his hand, he's had it in his hand this whole time. I don't think that he's a coward. I used to think so. I think that he was asked something, and he *knew* the answer. Get the cup off him, and let those poor people go home.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Skald With One More Verse",
+          "target": "The Tireless Skald",
           "count": 1,
           "zone": "long_feast"
         },
         {
           "type": "kill_boss",
-          "target": "King Eystein, Who Said He'd Carve",
+          "target": "King Eystein",
           "count": 1,
           "zone": "long_feast:_the_kings_end"
         }
@@ -1202,11 +1202,11 @@
       "zone": "stenhald",
       "level_min": 60,
       "level_max": 60,
-      "description": "That's eleven winters, that is, stacked and split. You could be snowed in until your grandchildren were bored of it. I'm Stig, and I do the wood. I know every stick of it, and I'll thank you not to lean on that one. It's all in how you stack it. You've got to let the air through. If you put it up too tight then it doesn't dry, and if it doesn't dry then it starts to *think*. I had a bad back last spring, and I let my cousin do the end row. He'd put it up like a wall. I went out there with a barrow, and there was a Log That Got Up. It was stood there. It had got arms. There are dozens of them now, and they're going round undoing the others. They've still got my wedges stuck in them. If you could take some of them apart for me then I'd be obliged, and I'd like the wedges back.",
+      "description": "That's eleven winters, that is, stacked and split. You could be snowed in until your grandchildren were bored of it. I'm Stig, and I do the wood. I know every stick of it, and I'll thank you not to lean on that one. It's all in how you stack it. You've got to let the air through. If you put it up too tight then it doesn't dry, and if it doesn't dry then it starts to *think*. I had a bad back last spring, and I let my cousin do the end row. He'd put it up like a wall. I went out there with a barrow, and there was a Walking Log. It was stood there. It had got arms. There are dozens of them now, and they're going round undoing the others. They've still got my wedges stuck in them. If you could take some of them apart for me then I'd be obliged, and I'd like the wedges back.",
       "objectives": [
         {
           "type": "kill",
-          "target": "Log That Got Up",
+          "target": "Walking Log",
           "count": 7,
           "zone": "stenhald"
         },
@@ -1303,7 +1303,7 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Log That Wouldn't Burn",
+          "target": "The Unburned Log",
           "count": 1,
           "zone": "stenhald"
         }
@@ -1397,11 +1397,11 @@
       "zone": "stenhald",
       "level_min": 60,
       "level_max": 60,
-      "description": "Stop there, and don't come any closer to the wall! You just wait for it. (There's a noise like a cart going over a bridge. About a ton of snow goes past the end of your nose.) You're all right now. You've got about four minutes. That's what I do, I shout at people. It's a warm roof, and it's a cold winter, and it all comes off in the end. I can tell you when it's going to go, to the second, my feet can hear it. I can't do anything about the icicles, though. They used to drop, and that was the end of it, you'd go round them with a barrow. Now they get up. You get an Icicle That Let Go, and it'll look about, and it'll look *up*, as if it wants to know who pushed it. And there are moths come round them in clouds, for the shine. I had one in my hat. See if you can't thin the lot of them out for me, in between.",
+      "description": "Stop there, and don't come any closer to the wall! You just wait for it. (There's a noise like a cart going over a bridge. About a ton of snow goes past the end of your nose.) You're all right now. You've got about four minutes. That's what I do, I shout at people. It's a warm roof, and it's a cold winter, and it all comes off in the end. I can tell you when it's going to go, to the second, my feet can hear it. I can't do anything about the icicles, though. They used to drop, and that was the end of it, you'd go round them with a barrow. Now they get up. You get an Fallen Icicle, and it'll look about, and it'll look *up*, as if it wants to know who pushed it. And there are moths come round them in clouds, for the shine. I had one in my hat. See if you can't thin the lot of them out for me, in between.",
       "objectives": [
         {
           "type": "kill",
-          "target": "Icicle That Let Go",
+          "target": "Fallen Icicle",
           "count": 6,
           "zone": "stenhald"
         },
@@ -1872,11 +1872,11 @@
       "zone": "stenhald",
       "level_min": 60,
       "level_max": 60,
-      "description": "There's a stair that goes up inside the wall. It comes out in among the rafters, over the end of the fire, where it all goes out. It's for the sweep. I'm the sweep. I haven't been up it since midwinter, and I'll tell you for why. I got as far as the second landing, and I had my brush, and it was all just hanging there. The smoke was. It wasn't going anywhere, it was only sort of turning round. And I said, 'Hello?' You do say that, don't you, you say it before you've thought. And it stopped turning round. There's something up there that's been living on it. I've heard my dad talk about What Lives on the Smoke, and I'd thought that it was to stop us from climbing. It's got the swifts all stirred up as well, they come down that stair like a sack of knives. You go up there and see to it, and I'll hold the lamp.",
+      "description": "There's a stair that goes up inside the wall. It comes out in among the rafters, over the end of the fire, where it all goes out. It's for the sweep. I'm the sweep. I haven't been up it since midwinter, and I'll tell you for why. I got as far as the second landing, and I had my brush, and it was all just hanging there. The smoke was. It wasn't going anywhere, it was only sort of turning round. And I said, 'Hello?' You do say that, don't you, you say it before you've thought. And it stopped turning round. There's something up there that's been living on it. I've heard my dad talk about The Smoke Eater, and I'd thought that it was to stop us from climbing. It's got the swifts all stirred up as well, they come down that stair like a sack of knives. You go up there and see to it, and I'll hold the lamp.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "What Lives on the Smoke",
+          "target": "The Smoke Eater",
           "count": 1,
           "zone": "chimney_stair"
         },
@@ -1970,11 +1970,11 @@
       "zone": "stenhald",
       "level_min": 60,
       "level_max": 60,
-      "description": "Welcome to the only counter in Thunvald that you can see over! Fizz Underledger, deposits, withdrawals, no questions. I came up with a balloon and a business plan, and I've still got the plan. You'd be amazed what it does for a bank, being under a table. Nobody can find it. I've got one problem, and it's shrinkage. I had nine silver spoons in the vault as security on a loan, and they're gone. So are the thimbles, and so's my *lunch*. The vault's got three locks on it! And then I had a look at the floor. It's boards, isn't it? It's a wooden floor, and there's a gap between the boards, and it's a gap for *them*, but it's a road for us. There's a whole town's worth of stuff down there. There are rats, and there's something else that the rats bring it all to. I don't know what it is, but it's a collector. I'll pay you very fairly to go down and close its account. We've been calling it What Takes the Spoons.",
+      "description": "Welcome to the only counter in Thunvald that you can see over! Fizz Underledger, deposits, withdrawals, no questions. I came up with a balloon and a business plan, and I've still got the plan. You'd be amazed what it does for a bank, being under a table. Nobody can find it. I've got one problem, and it's shrinkage. I had nine silver spoons in the vault as security on a loan, and they're gone. So are the thimbles, and so's my *lunch*. The vault's got three locks on it! And then I had a look at the floor. It's boards, isn't it? It's a wooden floor, and there's a gap between the boards, and it's a gap for *them*, but it's a road for us. There's a whole town's worth of stuff down there. There are rats, and there's something else that the rats bring it all to. I don't know what it is, but it's a collector. I'll pay you very fairly to go down and close its account. We've been calling it The Spoon Thief.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "What Takes the Spoons",
+          "target": "The Spoon Thief",
           "count": 1,
           "zone": "under_the_boards"
         },

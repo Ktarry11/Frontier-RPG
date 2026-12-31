@@ -7,10 +7,10 @@ paper's the size of a door. They only say what they'd say to your face. Nobody h
 """
 from tools.callboard_content import BOSS, F, K, X, ZONES
 
-_ODD = {"Bailer Who Got Up": "Bailers Who Got Up", "Rower Who Got Up": "Rowers Who Got Up", "Hookman of Skarde's": "Hookmen of Skarde's", "Gutter of Skarde's": "Gutters of Skarde's",
+_ODD = {"Risen Bailer": "Bailers Who Got Up", "Risen Rower": "Rowers Who Got Up", "Hookman of Skarde's": "Hookmen of Skarde's", "Gutter of Skarde's": "Gutters of Skarde's",
         "Vid Wolf": "Vid Wolves", "Long-Grass Ox": "Long-Grass Oxen", "Polisher of the Reeve": "Polishers of the Reeve", "Barley Mouse": "Barley Mice", "Birch Elk": "Birch Elk", "Snow Lynx": "Snow Lynxes",
-        "Three O'Clock Wolf": "Three O'Clock Wolves", "Walking Birch": "Walking Birches", "Rider at the Back": "Riders at the Back", "Somebody Still Looking": "Somebodies Still Looking", "Heap of Flour": "Heaps of Flour",
-        "Loose Water": "swells of Loose Water", "Thane Out of Bed": "Thanes Out of Bed", "Kerbstone That Moved": "Kerbstones That Moved"}
+        "Three O'Clock Wolf": "Three O'Clock Wolves", "Walking Birch": "Walking Birches", "Rider at the Back": "Riders at the Back", "Lost Searcher": "Somebodies Still Looking", "Heap of Flour": "Heaps of Flour",
+        "Loose Water": "swells of Loose Water", "Thane Out of Bed": "Thanes Out of Bed", "Walking Kerbstone": "Kerbstones That Moved"}
 
 
 def many(name):
@@ -50,7 +50,7 @@ ZONES["skarhavn"] = dict(name="Skarhavn", sets=[
               "One in forty! I've counted it twice, and then I had my brother count it. Marks are under the board, and help yourself to a tail."),
         kills("back_to_boats", "Put Them Back in Their Boats",
               "The writing's thin and old, and it leans to one side: we build them a boat out of stones, so that they'll stay by us. It's always worked. Now they're getting up, and they're bailing, and there's no water in there to bail. My mother went past me on Tuesday with a bucket. I'd like for somebody to lay them down again, and be gentle. Signed, Old Mother Runa, the Quiet Fleet.",
-              [("Rower Who Got Up", 5, "in the Quiet Fleet"), ("Bailer Who Got Up", 5, "in the Quiet Fleet"), ("Rack Raven", 3, "on the Low Fell"), ("Skar Eagle", 2, "over the shore")],
+              [("Risen Rower", 5, "in the Quiet Fleet"), ("Risen Bailer", 5, "in the Quiet Fleet"), ("Rack Raven", 3, "on the Low Fell"), ("Skar Eagle", 2, "over the shore")],
               "Tell them that it's not leaking. It's what they're worried about, I think.",
               "They're all lying straight, and I've put a fresh stone by each of them. She's got her bucket beside her. Marks are under the board, dear."),
         gather("ram_wool", "Something for Olvir's Hands",
@@ -63,9 +63,9 @@ ZONES["skarhavn"] = dict(name="Skarhavn", sets=[
             "Go before it's dark. You're very small, and nobody'd see you go over.", "Three waves, and I saw every one of them. I'll sleep tonight, or I'd sleep if I weren't minding a lamp. Marks are under the board."),
     ],
     [
-        wanted("told_them", "Wanted: The One He Told Them About",
+        wanted("told_them", "Wanted: The Beast From His Stories",
                "This one's been folded up and unfolded a good many times: I said that I'd had one on the line that was as long as the pier, and they laughed at me. They've been laughing for fifteen years, and there's a verse about it. Well, she's come back, and she's right off the end there, and I want somebody else to have seen her. Signed, Bersi Down-Fisher, the Pier's End.",
-               "The One He Told Them About", "at the Pier's End", "Bring as many as you can, and make sure that one of them's got a good memory for lengths.",
+               "The Beast From His Stories", "at the Pier's End", "Bring as many as you can, and make sure that one of them's got a good memory for lengths.",
                "You saw her. Say it again, will you, and say it a bit louder, so that they can hear it in the hall. There's a large pouch under the board."),
         kills("skarde_lines", "Cut Skarde's Lines",
               "Small and square and very neat, like a label: I worked at that table for nine years, so I know how he does it. The hookmen bring them up, and the gutters sort them. If there's nobody to haul then there's nobody on the table. I should've put my knife down a long time before I did. Signed, Liv, Who Quit Skarde, Skarhavn.",
@@ -91,7 +91,7 @@ ZONES["skarhavn"] = dict(name="Skarhavn", sets=[
                "I've built it up again, and it's been standing for a whole afternoon. I keep on going out to look at it. There's a large pouch under the board."),
         kills("footprints_up", "They're Coming Up Out of the Tide",
               "The bottom half of this is still damp: I walk the line at low water, and I pick up what's been left. I've started finding wet prints, and they're coming up. They go along the Shingle and in among the boats. I followed one lot, and he turned round, and he hadn't any idea who I was, and he'd taught me to row. Signed, Arna Wet-Feet, the Shingle.",
-              [("Rower Who Got Up", 6, "on the Shingle"), ("Bailer Who Got Up", 4, "on the Shingle"), ("Silver Otter", 3, "along the water"), ("Rack Raven", 2, "picking over the beach")],
+              [("Risen Rower", 6, "on the Shingle"), ("Risen Bailer", 4, "on the Shingle"), ("Silver Otter", 3, "along the water"), ("Rack Raven", 2, "picking over the beach")],
               "Take them kindly, if there's a way to do it kindly. They were good men.", "There was only the one set of prints this morning, and they were mine. Marks are under the board, and they're dry."),
         kills("safe_to_haul", "I'd Like to Tar in Peace",
               "It's a big hand and it's in a hurry: I've had an otter in the bucket. I've had a raven in the bucket. One of Skarde's lot came by and put his *foot* in the bucket, and he said that it was an accident. I've got a boat to get wet by the big tide, and I'm spending half the day fishing things out of tar. Signed, Yngvar Tarbrush, the slip.",
@@ -209,9 +209,9 @@ ZONES["sunnavang"] = dict(name="Sunnavang", sets=[
             "Say that it's pie. It isn't, but they'll have got here by then.", "They were all in and sat down, with their hands washed. I made them a pie, in the end, I felt bad. Marks are under the board."),
     ],
     [
-        wanted("not_afraid", "Wanted: The Raven Who Isn't Afraid of Tom",
+        wanted("not_afraid", "Wanted: The Fearless Raven",
                "There's a beak-hole where the name ought to be: Tom's stood in that field for a hundred and ten years, and he's never let a bird settle. This one sits on his hat. He brings his dinner up there, and he eats it, and he drops the bones down Tom's collar. I can't look Tom in the eye. Signed, Egil Crow-Shouter, Tall Tom.",
-               "The Raven Who Isn't Afraid of Tom", "at Tall Tom", "Bring people who can hit something that's moving, and don't stand under the hat.",
+               "The Fearless Raven", "at Tall Tom", "Bring people who can hit something that's moving, and don't stand under the hat.",
                "I've been up the ladder, and I've cleaned out his collar, and I've brushed his hat. He looks ten years younger. There's a large pouch under the board."),
         kills("cabbage_knock", "If It Knocks Back",
               "There's a cabbage leaf glued to it, for a picture, with a hole through the middle: you knock on it, and you wait. If it knocks back then there's a grub in it, and it's as long as I am. They've had two rows. The wasps come for what's left, and it goes off in the sun, and it makes them quarrelsome. Signed, Hilda Green-Knees, the Cabbage Rows.",
@@ -231,9 +231,9 @@ ZONES["sunnavang"] = dict(name="Sunnavang", sets=[
             "If anybody asks who sent you then you can say it was me. I don't mind.", "Thank you. That's all just as it ought to be, and I've had an egg on the strength of it. Marks are under the board."),
     ],
     [
-        wanted("had_the_ducks", "Wanted: What's Had the Ducks",
+        wanted("had_the_ducks", "Wanted: The Duck Thief",
                "There's a row of little marks at the top, and it gets shorter: eleven, on Monday. I've not seen it. I've seen the water go smooth, and then I've seen one duck less. The drake won't get off my foot. I'd like it dealt with before he's the last one, because I don't know how I'd tell him. Signed, Yrsa Reed-Cutter, the Duck Pond.",
-               "What's Had the Ducks", "at the Duck Pond", "Bring everybody that you've got, and keep out of the deep end.",
+               "The Duck Thief", "at the Duck Pond", "Bring everybody that you've got, and keep out of the deep end.",
                "He's got off my foot! He went right out to the middle, and he had a wash. There's a large pouch under the board."),
         kills("red_ones", "That Corner Wants Watching",
               "It's a shaky hand, and it's pressed right through in places: I'm the one with the spoon, so I'd like to be the one who asks. Something in the Red Acre has come up all wrong. It's following people. It's got no eyes, so I don't know how it does it. There's mice come out of there that bite like dogs. I'd be easier in my mind. Signed, Sigurd Red-Spoon, Sunnavang.",

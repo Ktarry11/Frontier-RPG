@@ -8,7 +8,7 @@ from combat.encounters.moonglade_deeps import _blow, _doom, _slow, _soak, _sprea
 from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
-@boss("The Week Nobody Went Out")
+@boss("The Snowed-In Week")
 class TheWeekNobodyWentOut(WingBoss):
     MECHS = [_spread("Wet to the Skin", dispel="magic", school="nature", first=2), _hold("Stuck Indoors", school="nature", first=3), _soak("Gutter Goes", school="nature", first=4), _slow("Bored to Tears", dispel="magic", school="nature", first=6)]
 

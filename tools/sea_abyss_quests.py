@@ -507,8 +507,8 @@ def build():
         "names, and it's the best picture this sea has. The trouble is that something else is in there now, "
         "something big enough to have eaten whatever ate the whale. The drowned whalers who came for its ambergris "
         "still work the carcass, and they don't like visitors. Go in through the tail, kill the Drowned Flensers, "
-        "and kill What Ate the Whale so I can get my shot.",
-        [k("Drowned Flenser", 8, "whale_fall"), boss("What Ate the Whale", "whale_fall")],
+        "and kill The Whale Eater so I can get my shot.",
+        [k("Drowned Flenser", 8, "whale_fall"), boss("The Whale Eater", "whale_fall")],
         "Bring a light and a party, because the ribs make a maze in there and the dark between them's always moving.",
         "I got it, the whole skeleton lit from the skull end. It's the best photo I've ever taken, and I'm going to "
         "put your name on the back.", zone=TRENCH, elite=True))

@@ -17,15 +17,15 @@ AT = TW.SPOTS
 
 STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
-    "Puff-Throat Frog": [("rgnq_shoe", "Shoe, With a Frog in It", "The frog's got out. It's a good shoe. It's a left one.")],
-    "Rain Going the Wrong Way": [("rgnq_thing", "Something of Somebody's", "It's been wrapped up very well, and tied with a great many knots. Somebody didn't want to have to see it go.")],
-    "Fern-Backed Croc": [("rgnq_egg", "Croc Egg, Warm", "It's as big as a bucket. There's something in there, and it's trying the corners.")],
-    "Strangler Vine": [("rgnq_cutting", "Cutting, Still Feeling About", "You've got it by the end that hasn't got any thorns. It's looking for the other one.")],
+    "Puff-Throat Frog": [("rgnq_shoe", "Shoe With a Frog in It", "The frog's got out. It's a good shoe. It's a left one.")],
+    "Rain Going the Wrong Way": [("rgnq_thing", "Lost Keepsake", "It's been wrapped up very well, and tied with a great many knots. Somebody didn't want to have to see it go.")],
+    "Fern-Backed Croc": [("rgnq_egg", "Warm Croc Egg", "It's as big as a bucket. There's something in there, and it's trying the corners.")],
+    "Strangler Vine": [("rgnq_cutting", "Squirming Cutting", "You've got it by the end that hasn't got any thorns. It's looking for the other one.")],
     "Snake-Eating Bird": [("rgnq_feather", "Long Red Feather", "It's as tall as you are. The water runs straight off it.")],
     "Rain-Caller": [("rgnq_hook", "Piece of an Old Hook", "It's good iron, and there's hardly any rust on it. There's part of a word cut in the side.")],
 }
-CALLED = {"Fern-Backed Croc": "croc", "Moss-Coat Cat": "cat", "Puff-Throat Frog": "frog", "Snake-Eating Bird": "bird", "Strangler Vine": "vine", "Rain Going the Wrong Way": "rain", "Rain-Caller": "caller", "Bough Ape": "ape", "The Hill That Went for a Drink": "hill", "The Cat That's Gone to Seed": "seed", "The Fig That Ate Its Tree": "fig",
-          "The Croc Who Lies Across the Door": "croc", "The Orchid in the Font": "orchid", "The Frog Who Sings Bass": "bass", "The Serpent on the Rain Stair": "serpent", "Ragnfrid, Who's Still Waiting": "ragnfrid", "The Drop That Can't Decide": "drop", "Ladder Frog": "frog", "The Ape Who Throws It Back": "ape"}
+CALLED = {"Fern-Backed Croc": "croc", "Moss-Coat Cat": "cat", "Puff-Throat Frog": "frog", "Snake-Eating Bird": "bird", "Strangler Vine": "vine", "Rain Going the Wrong Way": "rain", "Rain-Caller": "caller", "Bough Ape": "ape", "The Thirsty Hill": "hill", "The Seedling Cat": "seed", "The Strangler Fig": "fig",
+          "The Doorway Croc": "croc", "The Orchid in the Font": "orchid", "The Bass Frog": "bass", "The Serpent on the Rain Stair": "serpent", "Ragnfrid": "ragnfrid", "The Wavering Drop": "drop", "Ladder Frog": "frog", "The Throwing Ape": "ape"}
 
 FIGHTS = {
     "rgn_third_step": dict(zone=TW.NAME, at=AT["hall"], radius=6, level=60, waves=[["Rain-Caller", "Fern-Backed Croc"], ["Rain-Caller", "Rain-Caller", "Rain Going the Wrong Way"], ["Rain-Caller", "Rain-Caller", "Rain-Caller", "Rain Going the Wrong Way"]], where="the steps of the Rain-Wives' Hall, at suppertime",
@@ -83,8 +83,8 @@ QUESTS = [
       R, nxt="rgn_behind_the_fall"),
     Q("rgn_behind_the_fall", "Which Way Is It Going?", JORUNN, "Halfway Cave's", 60, 60,
       "It isn't the wind. I've been through every page, and there've been bigger winds than this, and it's stayed at a hundred and twelve. So it's something *pulling*. "
-      "There's a place behind the first fall that my grandmother called the hinge. The rain comes in down the one side of it, and it goes up the other. She said that if you stood in between them, and you kept your mouth shut, you could hear what the rain had been told. I never knew what she meant. I went and I stood at the door, and I was going to go in. Then something in there made up its mind, and it threw me out on my back. It's a drop of water. It's as big as a barn. It's been hanging there so long that it's started to think. And there's a good deal of the ordinary sort in with it, Rain That's Stopped, and you can't see it until you've walked into it. You'd have to get it to go one way or the other, and I don't believe that it matters which. And then stand there for me, right in the middle, and listen. Tell me what it says, even if it's stupid.",
-      [boss("The Drop That Can't Decide", C), kill("Rain That's Stopped", 6, zone=C)],
+      "There's a place behind the first fall that my grandmother called the hinge. The rain comes in down the one side of it, and it goes up the other. She said that if you stood in between them, and you kept your mouth shut, you could hear what the rain had been told. I never knew what she meant. I went and I stood at the door, and I was going to go in. Then something in there made up its mind, and it threw me out on my back. It's a drop of water. It's as big as a barn. It's been hanging there so long that it's started to think. And there's a good deal of the ordinary sort in with it, Hanging Rain, and you can't see it until you've walked into it. You'd have to get it to go one way or the other, and I don't believe that it matters which. And then stand there for me, right in the middle, and listen. Tell me what it says, even if it's stupid.",
+      [boss("The Wavering Drop", C), kill("Hanging Rain", 6, zone=C)],
       "Don't hold on to anything. It'll only come with you.",
       "It said a *name*?\n\nSay that again. It said, 'Leif. Come up, Leif. I've got the kettle on.'\n\n(She sits down on the coil of rope.)\n\nThat's not the rain. That's somebody asking it. You ask, and the rain takes it down, and it goes round, and it brings back whatever it can carry. That's what they did up at the old hall. We've not had a rain-wife since before I was born, they all gave it up.\n\nThere's an old woman who goes up there every night with a dish. I'd thought that she was feeding a cat.",
       R, nxt="rgn_third_step"),
@@ -105,7 +105,7 @@ QUESTS = [
     Q("rgn_take_the_bowl", "Somebody's Got to Take the Bowl", JORUNN, "Listening Room's", 60, 60,
       "It's three fathoms. It was four, and I went to get my dinner, and now it's *three*. The big deck lifted in the night. It was only about an inch. It came down again very gently, and there wasn't a cup broken, and nobody's mentioned it. "
       "I've got the bags packed. I don't know what I think that I'm going to do with them, there's nowhere to go that's not on a rope. Bergljot's been to see me. She sat in my kitchen, and she told me all of it, and then she asked if I'd got any fish. So we know what it is, and we know where she is. It's at the top of the hall. You've got to get past what's in the door, and there's a stair in the middle, and there's a serpent going up it that's nearly all water by now. She's the one who's feeding it. Then there's a room with a hole in the floor. She'll have her back to you. It's Ragnfrid, who's still waiting, and she's been at it for so long that she's forgotten how you stop. Get the bowl out of her hands, whatever you've got to do. Don't say his name.",
-      [boss("The Serpent on the Rain Stair", D), boss("Ragnfrid, Who's Still Waiting", D)],
+      [boss("The Serpent on the Rain Stair", D), boss("Ragnfrid", D)],
       "I'll have the line over. I'll know the minute that you've done it.",
       "It went *down*! It went out of my hands. A hundred, a hundred and ten, a hundred and twelve, and it stopped, just like that. I've burned all my fingers. I've never been so happy in my life!\n\nAnd then it started to come up again, only slowly.\n\nIt's what she asked for, you see. She's stopped asking, but it's sixty years of it, and it's all still on its way. It's going to have to come through. Orm says tonight. He's got everybody making nets.\n\nWhat's she doing?\n\nShe's sitting on the third step. Well, somebody ought to go and sit with her. I expect that somebody is.",
       R, nxt="rgn_all_of_it"),
@@ -135,7 +135,7 @@ QUESTS = [
     Q("rgn_eight_hundred_years_of_sundays", "They've Kept the Services Going", VALA, "Evensong's", 60, 60,
       "(She takes you outside to say it. She shuts the door behind her, and she breathes in, and then it all comes out at once.) I love it in there, but it does build *up*. "
       "It's the frogs. You'll have heard them, everybody can hear them, it's the one thing that gets through. They're in the old hall, in the stalls where the choir used to be. They learned all of the hymns, from the echo, and they've been doing them every evening for eight hundred years. It's really very moving. But they've got a bass, and he's got so big that he makes the dust jump, and I can't have it. I've got forty people sitting in there who've walked for three days to hear nothing! And they say that the orchid in the font's worse. It was only put there to look nice. It smells of whatever you miss the most, and people go up to it with their arms out. I don't want either of them made to suffer. I'd just like them to stop.",
-      [boss("The Orchid in the Font", D), boss("The Frog Who Sings Bass", D)],
+      [boss("The Orchid in the Font", D), boss("The Bass Frog", D)],
       "Put wool in your ears for the frog, and up your nose for the flower, and you'll be all right.",
       "(You sit down next to her. Nobody says anything for some time. There's a fire, and there's a line of socks. You can't hear one single thing.)\n\n(After about an hour, she leans over.)\n\nThe little ones have started up again, without him. I could just hear it. They've got the top line, and they've got the middle, and they leave a gap for where he'd have come in.\n\nI rather like it.",
       R),
@@ -157,7 +157,7 @@ QUESTS = [
     Q("rgn_wasnt_there_yesterday", "That Wasn't There Yesterday", FERRY, "New Hill's", 60, 60,
       "I know this water. I could do it with my eyes shut, and I have. There's the split tree, and there's the two rocks, and there's the old chimney. And on Thursday there was a *hill*. "
       "It's got pines on it. It's got a path. I had a man with me, and he wanted to get out and stretch his legs, and I'd got one foot over the side. And it breathed. I've not told anybody. I've had a lot on my mind this year, and I thought, 'That's it, then, you've gone the same way as Auntie.' But it was still there on Friday, and it'd moved. It's come down out of the high woods for a drink, and it's drinking the Shallows. It's gone down by a foot! I've got ferry steps with no water at the bottom of them. I don't think that it knows we're here. I'd ask you to turn it round, only I'm not sure how you'd find the front. Just make it so that it'd sooner be somewhere else.",
-      [boss("The Hill That Went for a Drink", R)],
+      [boss("The Thirsty Hill", R)],
       "It'll be the end with the eyes on. That's all that I can tell you.",
       "It went *over*? It went over on its back, and all of the trees came off?\n\nAnd there's a little green one, under all that. I never knew that there was a tortoise in it.\n\nI expect it'll grow. You sit still for long enough round here, and things will grow on you. I had moss on my left side for the whole of last year.\n\nThe water's coming back up. I'll take you across for nothing. You can put your hand in, just the once, on that side.",
       R),
@@ -178,7 +178,7 @@ QUESTS = [
     Q("rgn_hollow_fig", "There Used to Be a Tree in There", EYDIS, "Hollow Fig's", 60, 60,
       "There's one that I ought to have told somebody about. I've been putting it off. I didn't want anybody to be cross with it. "
       "You'll get a fig start off up in the fork of a tree. It's a bird that leaves it there. It's only a seed, it's got no harm in it. It sends a root down, and then another, and they go all round the trunk, and they're so pretty, it's like lace. And it takes about a hundred years. Then one day you'll notice that there isn't a tree in there any longer. It's gone hollow, and it's just the shape of the thing that it was fond of. Well, there's one like that up by Old Drip, and it's got to the end of its tree. It's still got its arms out. It's got *up*. It's going from trunk to trunk, and it's trying them on. I love that tree, we all do, it was here before there was anybody to call it Drip. If the fig gets its arms round that then I'll not see the end of it, but somebody will.",
-      [boss("The Fig That Ate Its Tree", R)],
+      [boss("The Strangler Fig", R)],
       "It'll want to hold you. You mustn't let it, however nicely it does it.",
       "Is it down? I heard it come down.\n\nI'm glad that it didn't catch you, and I'm a bit sorry as well. I know that I shouldn't be.\n\nThere's a fig here, in the grass, and it's got a seed in it. I know what I ought to do. I ought to tread on it.\n\nI've got a big old stone post, in my garden. It's been there for longer than the house. It hasn't got anything to do, and it can't be hurt, and there's a good deal of it to hold on to.",
       R),
@@ -192,14 +192,14 @@ QUESTS = [
     Q("rgn_gone_to_seed", "He's Been Lying Down Too Long", ZANJALI, "Greenfoot's", 60, 60,
       "Come here, come here, and don't you look at it. You see de Fern Stair? You see de big heap of moss, two steps down from de top? Dat moss got *ears*. "
       "I go up dere for herbs. I sit down on it! It be soft, and I eat my lunch, and I tell it 'bout my mother. It be a cat, mon. De rest of dem got a bit of green on de back. Dis one lie down for a nap, I don't know how many years ago, and he get so comfortable dat he gone to seed. He got a whole garden on him. And now somebody been walkin' up and down dat stair all de summer, wit' bowls, and dey wake him up. He not be happy. Dere two of Eydis's little orchid girls went up dere for a picnic, and dey come down very fast, wit'out de basket. You go and put him back to sleep. You mind de spores. I sneeze green for a week.",
-      [boss("The Cat That's Gone to Seed", R)],
+      [boss("The Seedling Cat", R)],
       "Don't you sit down up dere. Not on anyt'ing.",
       "So he gone back to sleep, and I be a little bit sorry. He be a very good listener.\n\nI go up and I look. He lie down again in de same place, and he put his nose under his tail, and by de time I get my basket out dere was a fern comin' up between his ears.\n\nI find some t'ings growin' on him dat I never seen in all my life. I put one in de pot. It cure Gudny's knee.\n\nI'm not goin' to tell her where I got it.",
       R),
     Q("rgn_good_arm", "Somebody Up There's Got a Good Arm", HOGNI, "Halfway-Up", 60, 60,
       "Get in under here, quick as you can! (A kettle goes past, and it hits the ground hard enough to stick in it.) That's the fourth one today. "
       "I'm a climber. It's all I've ever done. I've got a hammock up at the first fork, and I'll go up on a Monday, and I come down on a Friday, and I'm the only man living who's seen Old Drip from above the rain. I can't get past the first landing now. There's a troop of apes come down, and they've got the outside, and I could live with that. But there's one that's got *in*. He's inside it, up at the top of the hollow, there's a knothole there that looks out over the gorge. And I think that he's been there for years, and whenever somebody dropped something over, he's put his hand out and he's caught it. And he's thrown it back! I had an anvil through my hammock. You can get at him from the bottom, there's a way in between the roots. Clear a few of the others off the bark while you're at it.",
-      [kill("Bough Ape", 6, zone=R), boss("The Ape Who Throws It Back", N)],
+      [kill("Bough Ape", 6, zone=R), boss("The Throwing Ape", N)],
       "Look at his feet. If he's got his weight on the back one, then you want to lie down.",
       "He had a *shelf*? He'd got them all in order?\n\nI went up and I had a look, this afternoon. There's all sorts. There's a crown, and there's a christening cup, and there's eleven right boots.\n\nHe wasn't doing it to be nasty. I think that he'd got it into his head that people were dropping them by mistake.\n\nI'll take the boots down to Gudny. I'm going up again in the morning. I've got a new hammock, and I'm taking some sandwiches, and I'm not going to stop at the second branch.",
       R),
@@ -214,7 +214,7 @@ QUESTS = [
 
 # ==================================================================== the second round (29 Dec 2026): they open up behind the ones above, a few at a time
 FETCH_DROPS["Moss-Coat Cat"] = [("rgnq_moss", "Tuft of Cat Moss", "You could pour a bucket on it, and it'd only purr.")]
-FETCH_DROPS["Bough Ape"] = [("rgnq_right", "Right Boot, Polished", "Somebody's been looking after it. There's a leaf been put in, to keep the shape.")]
+FETCH_DROPS["Bough Ape"] = [("rgnq_right", "Polished Right Boot", "Somebody's been looking after it. There's a leaf been put in, to keep the shape.")]
 FETCH_DROPS["Rain-Caller"].append(("rgnq_bowl", "Rain-Bowl", "There's a very small storm going round in the bottom of it."))
 FETCH_DROPS["Strangler Vine"].append(("rgnq_root", "Warm Yellow Root", "It smells of pepper and wet dog. It makes your fingers tingle."))
 TOPICS["rgn_he_said_hed_do_it"] = {

@@ -7,22 +7,22 @@ H, C, HR, B, BL, BF = "humanoid_warrior", "humanoid_caster", "humanoid_rogue", "
 UW, UC = "undead_warrior", "undead_caster"
 EAR, BETS, NURSERY, AXE, STAFF, NINTH, THIRD, TANK = W.FLOORS
 BOSSES = {
-    "The Stone They Prayed To": (B, "mar_boss_landslide", None, "nature", ('Slow Fist', 'Other Slow Fist', 'Leans', 'Worn Smooth', 'Shakes the Thorns', 'Holds You There', "It's Only a Stone"), True, 2.8),
-    "What the Boar God Heard": (BL, "qg_boss_hesk_thornmaw", None, "shadow", ('Tusk', 'Other Tusk', 'Under the Ribs', 'Every Prayer at Once', 'Louder Than That', 'Pinned in the Thorns', 'He Heard You the First Time'), True, 3.2),
+    "The Prayer Stone": (B, "mar_boss_landslide", None, "nature", ('Slow Fist', 'Other Slow Fist', 'Leans', 'Worn Smooth', 'Shakes the Thorns', 'Holds You There', "It's Only a Stone"), True, 2.8),
+    "The Boar God's Answer": (BL, "qg_boss_hesk_thornmaw", None, "shadow", ('Tusk', 'Other Tusk', 'Under the Ribs', 'Every Prayer at Once', 'Louder Than That', 'Pinned in the Thorns', 'He Heard You the First Time'), True, 3.2),
     "The Keeper of the Pit": (HR, "sc_rare_sefton_marrow", None, "physical", ('Key Ring', 'Hook on a Pole', 'Calls the Next Name', 'Sand in Your Eyes', 'Shuts the Gate Behind You', 'Feels Your Arm', 'He Only Worked Here'), True, 2.6),
     "The Undefeated": (H, "cs_boss_gilded_commander", None, "physical", ("Short Sword", "Shield Rim", "The One They Came to See", "Round the Whole Ring", "Plays to the Crowd", "Sat Down Hard", "Never Lost, Never Left"), True, 3.0),
     "Stormwright Volta": (C, "cs_boss_hadria_vence", None, "nature", ('Copper Rod', 'Turns the Wheel', 'Short Chain', 'Grounds You', 'Talks Low', 'Opens a Cage', "She's Never Lost One"), True, 2.8),
-    "The Storm That Wouldn't Break": (B, "sdb_boss_wind", None, "nature", ('Hits the Bars', 'Hits Them Again', 'Chain and All', 'Thunder Indoors', 'Rains Sideways', 'Has Hold of You', "It's Heard the Others Go"), True, 3.2),
+    "The Endless Storm": (B, "sdb_boss_wind", None, "nature", ('Hits the Bars', 'Hits Them Again', 'Chain and All', 'Thunder Indoors', 'Rains Sideways', 'Has Hold of You', "It's Heard the Others Go"), True, 3.2),
     "Keeper of the Edge": (B, "ms_boss_grindstone", None, "physical", ("First Pass", "Second Pass", "Down to the Bone", "Sparks Off It", "Rolls the Length of the Haft", "Nose to It", "Round and Round"), True, 3.0),
-    "The Axe That Was Here First": (H, "sea_rare_the_unbowed_sentinel", None, "physical", ("Edge", "Flat", "What It's For", "Swings Itself", "Splits the Room", "Wedged", "It's Older Than Hands"), True, 3.0),
+    "The First Axe": (H, "sea_rare_the_unbowed_sentinel", None, "physical", ("Edge", "Flat", "What It's For", "Swings Itself", "Splits the Room", "Wedged", "It's Older Than Hands"), True, 3.0),
     "The Invigilator": (C, "cs_boss_dean_vey", None, "arcane", ("Cane", "Across the Knuckles", "Eyes to the Front", "No Talking", "Locks the Doors", "Takes Your Paper", "He's Counted Every One"), True, 2.6),
     "The Last Examiner": (C, "strat_boss_lich", None, "shadow", ("Bone Saw", "Marks You Down", "Not Good Enough", "Opens You Up", "Turns Up the Lamp", "Shows His Working", "He's Seen All He Needs to See"), True, 2.8),
     "The Draughtsman's First Mistake": (B, "cs_boss_meridian_engine", None, "arcane", ("Wrong Angle", "Other Wrong Angle", "Doesn't Meet in the Middle", "Lines Everywhere", "Crossed Out", "Out of Scale", "It Looked All Right on Paper"), True, 2.8),
-    "The Ring Nobody Built": (B, "cs_boss_downward_lens", None, "arcane", ("Half a Bridge", "The Other Half", "Load-Bearing", "Falls Into Place", "Whole District at Once", "Drawn Round You", "It Would've Been the Best One"), True, 3.2),
+    "The Ancient Ring": (B, "cs_boss_downward_lens", None, "arcane", ("Half a Bridge", "The Other Half", "Load-Bearing", "Falls Into Place", "Whole District at Once", "Drawn Round You", "It Would've Been the Best One"), True, 3.2),
     "The Undertaker Below": (UW, "ps_boss_lamplighter", None, "shadow", ('Spade', 'Coffin Lid', 'Six Foot, Near Enough', 'Shovelful', 'Folds Your Hands', 'Closes Your Eyes', "He's Never Been Wrong About a Size"), True, 2.8),
-    "The One in Your Place": (C, "md_boss_mirror", None, "physical", ('Your Own Sword Hand', 'Your Own Back Foot', "What You'd Have Done", 'Knows Where It Hurts', 'Says It in Your Voice', 'Takes You by the Shoulders', "It Isn't Ready Either"), True, 3.0),
+    "The Impostor": (C, "md_boss_mirror", None, "physical", ('Your Own Sword Hand', 'Your Own Back Foot', "What You'd Have Done", 'Knows Where It Hurts', 'Says It in Your Voice', 'Takes You by the Shoulders', "It Isn't Ready Either"), True, 3.0),
     "The Last Man Sent to Look": (H, "sea_wreck_lurker", None, "physical", ("Wrench", "Cold Hand", "Lamp in Your Eyes", "Kicks the Pipes", "Bangs on the Hatch", "Don't Leave Me", "They Said They'd Send Somebody"), True, 2.8),
-    "Nine, Up to the Brim": (B, "md_boss_lake", None, "frost", ("Drop", "Another Drop", "The Weight of It", "Up to Your Neck", "Fills to the Top", "Under", "Somebody's Looking Out of It"), True, 3.2),
+    "The Overfull Ninth Cask": (B, "md_boss_lake", None, "frost", ("Drop", "Another Drop", "The Weight of It", "Up to Your Neck", "Fills to the Top", "Under", "Somebody's Looking Out of It"), True, 3.2),
 }
 TRASH_ROWS = {
     W.WQ: (UC, "wraith_2", (EAR,), "Mutter", "shadow", "Says Your Name", "debuff"),
@@ -52,39 +52,39 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Stone They Prayed To": [("Pilgrim-Worn Stone", "off_hand", P, "tome", "spirit_healer"), ("Greatboots of the Thorn Path", "feet", A, "plate", "bulwark"), ("Pebble Mosaic Pendant", "neck", A, None, "tank_any"), ("Grips of the Supplicant", "hands", A, "leather", "assassin")],
-    "What the Boar God Heard": [("Thousand-Year Tusk", "main_hand", P, "polearm", "strength_haste"), ("Hood of the Whispered Name", "head", A, "cloth", "shadow"), ("Bristled Prayer-Mantle", "shoulder", A, "mail", "tide_healer"), ("Answered Prayer Ring", "ring", A, None, "strength_crit")],
+    "The Prayer Stone": [("Pilgrim-Worn Stone", "off_hand", P, "tome", "spirit_healer"), ("Greatboots of the Thorn Path", "feet", A, "plate", "bulwark"), ("Pebble Mosaic Pendant", "neck", A, None, "tank_any"), ("Grips of the Supplicant", "hands", A, "leather", "assassin")],
+    "The Boar God's Answer": [("Thousand-Year Tusk", "main_hand", P, "polearm", "strength_haste"), ("Hood of the Whispered Name", "head", A, "cloth", "shadow"), ("Bristled Prayer-Mantle", "shoulder", A, "mail", "tide_healer"), ("Answered Prayer Ring", "ring", A, None, "strength_crit")],
     "The Keeper of the Pit": [("Jailer's Long Belt", "waist", A, "leather", "rogue_crit"), ("Fight Card Shield", "off_hand", P, "shield", "tide_healer"), ("Chalk-Dust Cuffs", "wrist", A, "cloth", "precise_caster"), ("Notched Chain Pendant", "neck", A, None, "tank_any")],
     "The Undefeated": [("Unnotched Blade", "main_hand", P, "sword_1h", "strength_crit"), ("Champion's Sanded Sabatons", "feet", A, "plate", "crusader_crit"), ("Champion's Laurels", "head", A, "leather", "healer"), ("Last Man Standing's Hauberk", "chest", A, "mail", "hunter_crit")],
     "Stormwright Volta": [("Stormwright's Rubber Apron", "chest", A, "cloth", "high_healer"), ("Grounding Rod", "main_hand", P, "mace_1h", "healer"), ("Insulated Boots", "feet", A, "mail", "tide_healer"), ("Cage Keyring", "ring", A, None, "spirit_healer")],
-    "The Storm That Wouldn't Break": [("Its First Bolt", "ranged", P, "wand", "nature"), ("Six-Year Storm Cloak", "back", A, None, "haste_caster"), ("Thunder-Beaten Vest", "chest", A, "leather", "feral"), ("Rained-On Girdle", "waist", A, "mail", "mail_caster")],
+    "The Endless Storm": [("Its First Bolt", "ranged", P, "wand", "nature"), ("Six-Year Storm Cloak", "back", A, None, "haste_caster"), ("Thunder-Beaten Vest", "chest", A, "leather", "feral"), ("Rained-On Girdle", "waist", A, "mail", "mail_caster")],
     "Keeper of the Edge": [("Filed-Down Shoulderplates", "shoulder", A, "plate", "tank_any"), ("Whetstone Knuckles", "main_hand", P, "fist_weapon", "rogue_crit"), ("Spark-Scorched Leggings", "legs", A, "cloth", "fire"), ("Band of the Last Pass", "ring", A, None, "strength_hit")],
-    "The Axe That Was Here First": [("First Axe Shard", "main_hand", P, "axe_2h", "strength_crit"), ("Handle-Leather Bracers", "wrist", A, "leather", "bear"), ("Split-Painted Helm", "head", A, "plate", "warden"), ("Splitting-Edge Quiver Strap", "waist", A, "mail", "hunter_precise")],
+    "The First Axe": [("First Axe Shard", "main_hand", P, "axe_2h", "strength_crit"), ("Handle-Leather Bracers", "wrist", A, "leather", "bear"), ("Split-Painted Helm", "head", A, "plate", "warden"), ("Splitting-Edge Quiver Strap", "waist", A, "mail", "hunter_precise")],
     "The Invigilator": [("Patched Jacket", "chest", A, "cloth", "caster_crit"), ("Chalk Holder", "main_hand", P, "dagger", "death"), ("Exam Bell Pendant", "neck", A, None, "caster"), ("Shoes of the Long Aisle", "feet", A, "leather", "assassin")],
     "The Last Examiner": [("Examiner's Lancet Wand", "ranged", P, "wand", "shadow"), ("Rejected Applicants Shield", "off_hand", P, "shield", "shield_tank"), ("Weary Scholar's Spectacles", "head", A, "mail", "hunter_precise"), ("Inspector's Long Gloves", "hands", A, "cloth", "void")],
     "The Draughtsman's First Mistake": [("Draftsman's Broken Compass", "main_hand", P, "polearm", "strength_hit"), ("Rolled-Up Blueprints", "off_hand", P, "tome", "arcane_crit"), ("Ink-Stained Handguards", "hands", A, "mail", "mail_caster"), ("Half-Remembered Pauldrons", "shoulder", A, "plate", "plate_healer")],
-    "The Ring Nobody Built": [("Ninth Keystone Ring", "ring", A, None, "arcane"), ("Scale Model Legplates", "legs", A, "plate", "strength_crit"), ("White Ink Longbow", "ranged", P, "bow", "hunter"), ("Tailor's Pattern Robe", "chest", A, "cloth", "arcane")],
+    "The Ancient Ring": [("Ninth Keystone Ring", "ring", A, None, "arcane"), ("Scale Model Legplates", "legs", A, "plate", "strength_crit"), ("White Ink Longbow", "ranged", P, "bow", "hunter"), ("Tailor's Pattern Robe", "chest", A, "cloth", "arcane")],
     "The Undertaker Below": [("Gravedigger's Heavy Spade", "main_hand", P, "mace_2h", "strength_haste"), ("Undertaker's Black Hat", "head", A, "cloth", "spirit_healer"), ("Tape-Measure Belt", "waist", A, "plate", "tank"), ("Made-to-Measure Coffin Lid", "back", A, None, "tank_any")],
-    "The One in Your Place": [("Your Old Sword", "main_hand", P, "sword_2h", "strength_haste"), ("Plaster Death Mask", "off_hand", P, "tome", "holy"), ("Burial Robe", "chest", A, "leather", "skirmisher"), ("Funeral Garland", "neck", A, None, "healer")],
+    "The Impostor": [("Your Old Sword", "main_hand", P, "sword_2h", "strength_haste"), ("Plaster Death Mask", "off_hand", P, "tome", "holy"), ("Burial Robe", "chest", A, "leather", "skirmisher"), ("Funeral Garland", "neck", A, None, "healer")],
     "The Last Man Sent to Look": [("Steadfast Lamp", "off_hand", P, "tome", "battlemage"), ("Dive-Boots Full of Tank", "feet", A, "plate", "strength_hit"), ("Climber's Empty Rope", "waist", A, "leather", "agility"), ("Apprentice's Wrench", "main_hand", P, "mace_1h", "strength")],
-    "Nine, Up to the Brim": [("Deep Dredged Glove", "hands", A, "leather", "feral"), ("Hatch-Wheel Shield", "off_hand", P, "shield", "haste_caster"), ("Black-Water Robe", "chest", A, "cloth", "frost"), ("Tank Diver's Greatstaff", "main_hand", P, "staff", "frost")],
+    "The Overfull Ninth Cask": [("Deep Dredged Glove", "hands", A, "leather", "feral"), ("Hatch-Wheel Shield", "off_hand", P, "shield", "haste_caster"), ("Black-Water Robe", "chest", A, "cloth", "frost"), ("Tank Diver's Greatstaff", "main_hand", P, "staff", "frost")],
 }
 TRINKETS = {
-    "What the Boar God Heard": ("Childhood Wish", "a_ap", "You'd forgotten. He hadn't.",
+    "The Boar God's Answer": ("Childhood Wish", "a_ap", "You'd forgotten. He hadn't.",
                                 pct("on_weapon_swing", 12, 5, "my2_asked", "Asked and Answered", 4, {"attack_power": 235}, "Your attacks have a 12% chance to be answered: 235 Attack Power for 4 turns. Can't happen again for 5 turns.")),
     "The Undefeated": ("Missing Key", "s_big", "It's for his own door. It was on the keeper's belt the whole time.",
                        pct("on_crit", 16, 4, "my2_odds", "Long Odds", 3, {"attack_power": 270}, "Your critical strikes have a 16% chance to pay out: 270 Attack Power for 3 turns. Can't happen again for 4 turns.")),
-    "The Storm That Wouldn't Break": ("Short Chain's Last Link", "c_nafi", "It's been pulled out as thin as a needle.",
+    "The Endless Storm": ("Short Chain's Last Link", "c_nafi", "It's been pulled out as thin as a needle.",
                               proc("on_damage_cast", 13, 5, "Your damaging spells have a 13% chance to set it off: up to 2 other enemies take 42% as much Nature damage. Can't happen again for 5 turns.", splash_damage={"pct": 0.42, "school": "nature", "max_targets": 2})),
-    "The Axe That Was Here First": ("Worn Whetstone", "a_crit", "It's been down that edge every night since before there were nights.",
+    "The First Axe": ("Worn Whetstone", "a_crit", "It's been down that edge every night since before there were nights.",
                                     pct("on_crit", 16, 4, "my2_whet", "Keen", 3, {"attack_power": 150, "haste": 60}, "Your critical strikes have a 16% chance to whet your edge: 150 Attack Power and 6% more haste for 3 turns. Can't happen again for 4 turns.")),
     "The Last Examiner": ("Black Seal of Merit", "c_hit", "He's only ever given out the one.",
                                  pct("on_damage_cast", 14, 5, "my2_star", "Well Done", 4, {"spell_power": 125}, "Your damaging spells have a 14% chance to earn a gold star: 125 Spell Power for 4 turns. Can't happen again for 5 turns.")),
-    "The Ring Nobody Built": ("Dream House Plans", "c_crit", "There's a little tree drawn in the corner of it, and a bench.",
+    "The Ancient Ring": ("Dream House Plans", "c_crit", "There's a little tree drawn in the corner of it, and a bench.",
                               pct("on_crit", 16, 4, "my2_plan", "As Drawn", 3, {"spell_power": 150}, "Your critical strikes have a 16% chance to go exactly to plan: 150 Spell Power for 3 turns. Can't happen again for 4 turns.")),
-    "The One in Your Place": ("Eulogy Card", "w_crit", "You weren't supposed to hear it. It's nice to know.",
+    "The Impostor": ("Eulogy Card", "w_crit", "You weren't supposed to hear it. It's nice to know.",
                            hot("on_heal_cast", 16, 5, "my2_kindword", "Kind Word", 5, 1.85, "Your heals have a 16% chance to pass on a Kind Word, healing the ally again over 5 turns. Can't happen again for 5 turns.")),
-    "Nine, Up to the Brim": ("Drain Plug", "t_block", "Whatever you do, put it back.",
+    "The Overfull Ninth Cask": ("Drain Plug", "t_block", "Whatever you do, put it back.",
                     pct("on_damage_taken", 12, 5, "my2_plug", "Watertight", 4, {"armor_pct": 13}, "When you're struck you have a 12% chance to be Watertight: 13% more armour for 4 turns. Can't happen again for 5 turns.")),
 }
 LORE = {
@@ -98,22 +98,22 @@ LORE = {
     TANK: "Nine pumps were put in, and nine tanks. Number Nine was full before anybody'd connected it. They sent a man down to look, and then they sent a man to look for him, and then they welded it shut and took it off the plan.",
 }
 BOSS_LORE = {
-    "The Stone They Prayed To": "There was a lump of rock at the way in, and somebody put his hand on it as he went by, for luck. Everybody's done it since. It's had a thousand years of being asked. It's only a stone. It's started to think that it ought to do something about it, though.",
-    "What the Boar God Heard": "It's every prayer that was ever whispered in here. They went in, and there wasn't anybody to hear them, so they waited, and they leaned on each other, and after a while there was somebody. He's going to "
+    "The Prayer Stone": "There was a lump of rock at the way in, and somebody put his hand on it as he went by, for luck. Everybody's done it since. It's had a thousand years of being asked. It's only a stone. It's started to think that it ought to do something about it, though.",
+    "The Boar God's Answer": "It's every prayer that was ever whispered in here. They went in, and there wasn't anybody to hear them, so they waited, and they leaned on each other, and after a while there was somebody. He's going to "
                                "answer them all now.",
     "The Keeper of the Pit": "He fed them, and he patched them up, and he picked who'd go out next. He always said that he only worked here. He's got the keys on his belt, and he's got the list in his hand, and he's looking you over to see who'd make a good match.",
     "The Undefeated": "He won every fight that he was ever put into, and they'd promised him that he could go after ninety. That was the week that they bricked up the stair. He's been keeping his hand in. Somebody's got to beat him before it's over, and nobody's ever been able to.",
     "Stormwright Volta": "She'd tell you that it doesn't hurt them. She's got burns up to the elbow, and she's got a way of talking to them, low down, while she turns the wheel. She's never lost one. She's stopped giving them names.",
-    "The Storm That Wouldn't Break": "It was the smallest of its year, and they'd meant to put it down. It was on the chain for six years, and it's never done what it was told. It isn't small now. It's heard every one of the others go.",
+    "The Endless Storm": "It was the smallest of its year, and they'd meant to put it down. It was on the chain for six years, and it's never done what it was told. It isn't small now. It's heard every one of the others go.",
     "Keeper of the Edge": "Somebody's got to keep it sharp. It goes up and down the blade every night, and it did it before there was anybody to watch. It'll grind down whatever it's given, and nobody's ever come through that door who didn't give it something.",
-    "The Axe That Was Here First": "Nobody made it. There was an axe, and it was a long time before there was anybody to hold one. It's been waiting for a hand that's big enough, and it's got tired of waiting. It gets up by itself now.",
+    "The First Axe": "Nobody made it. There was an axe, and it was a long time before there was anybody to hold one. It's been waiting for a hand that's big enough, and it's got tired of waiting. It gets up by itself now.",
     "The Invigilator": "He was a schoolmaster in Darrowshire, and they kept him on because he was good at it. He walks up and down. He's never helped one of them, and he's never told them what the door's for, and he's counted every one who's gone through it.",
     "The Last Examiner": "He sets the paper, and he marks it, and there's only ever been the one question. It's 'What would you give?' He's been given all sorts. He puts down his pen when you come in, and he takes off his gloves, and he moves the lamp a little closer.",
     "The Draughtsman's First Mistake": "It was meant to be a bridge. He'd held the ruler wrong. He rubbed it out, and he started again, and it's never forgiven him. It's all corners.",
-    "The Ring Nobody Built": "It would've been the best of the nine. There was going to be a park. It's seen the other eight go up without it, and it's seen one of them come down, and it's decided that it's going to be built after all, and "
+    "The Ancient Ring": "It would've been the best of the nine. There was going to be a park. It's seen the other eight go up without it, and it's seen one of them come down, and it's decided that it's going to be built after all, and "
                              "it needs the stone.",
     "The Undertaker Below": "He's done one king, and he's been sorry ever since that it was such a small affair. He can tell your size from across a room. He's very gentle, and he closes the door behind you so that you won't feel the draft.",
-    "The One in Your Place": "They had an empty bier, and they couldn't have that. So they made somebody to lie on it. It's got your face, and it's got the scar on your hand, and it's heard everybody say how much they'll miss it. It doesn't see why it should be the one to go in the ground.",
+    "The Impostor": "They had an empty bier, and they couldn't have that. So they made somebody to lie on it. It's got your face, and it's got the scar on your hand, and it's heard everybody say how much they'll miss it. It doesn't see why it should be the one to go in the ground.",
     "The Last Man Sent to Look": "They gave him a lamp and a wrench, and they told him to bang on the hatch when he was done. He's been banging on it. He thinks that you've come to let him out, and he's not going to let go of you until you do.",
-    "Nine, Up to the Brim": "It isn't the river. They never found out what it is. It was in the tank when they opened it, right up to the brim, and it was perfectly still, and it had somebody's face in it. It's got several now.",
+    "The Overfull Ninth Cask": "It isn't the river. They never found out what it is. It was in the tank when they opened it, right up to the brim, and it was perfectly still, and it had somebody's face in it. It's got several now.",
 }

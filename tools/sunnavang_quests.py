@@ -17,13 +17,13 @@ AT = TW.SPOTS
 STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
     "Harvest Beetle": [("snvq_grain", "One Grain of Barley", "You've got to carry it in both arms. It smells like every loaf that you've ever had.")],
-    "Field Raven": [("snvq_bolt", "Zeppelin Bolt, Pecked", "It's been in a nest. Somebody's polished it.")],
+    "Field Raven": [("snvq_bolt", "Pecked Zeppelin Bolt", "It's been in a nest. Somebody's polished it.")],
     "Mead-Drunk Wasp": [("snvq_honey", "Lump of Clover Honey", "The wasp had both arms round it, and it was singing.")],
     "Walking Stook": [("snvq_straw", "Good Long Straw", "It's as thick as a mast, and it's as light as nothing.")],
     "Red Stalk": [("snvq_ear", "Red Ear", "You lay it down any way you like, and when you look again it's pointing north.")],
 }
-CALLED = {"Barley Mouse": "mice", "Field Raven": "raven", "Harvest Beetle": "beetle", "Cabbage Grub": "grub", "Mead-Drunk Wasp": "wasp", "Hedge Boar": "boar", "Walking Stook": "stook", "Red Stalk": "stalk", "Old Long-Whiskers": "whiskers", "The Raven Who Isn't Afraid of Tom": "raven", "What's Had the Ducks": "ducks",
-          "Long-Tail and Company": "Long-Tail", "The Weevil in the Good Sack": "weevil", "The Hay Devil in the Loft": "devil", "The Flail That Nobody's Holding": "flail", "The Old Woman of the Last Sheaf": "Old Woman", "Mole's Cousin": "cousin", "The Gentleman in the Velvet Coat": "velvet", "Pantry Slug": "slug", "The Turnip That Got Up": "turnip"}
+CALLED = {"Barley Mouse": "mice", "Field Raven": "raven", "Harvest Beetle": "beetle", "Cabbage Grub": "grub", "Mead-Drunk Wasp": "wasp", "Hedge Boar": "boar", "Walking Stook": "stook", "Red Stalk": "stalk", "Old Long-Whiskers": "whiskers", "The Fearless Raven": "raven", "The Duck Thief": "ducks",
+          "Long-Tail and Company": "Long-Tail", "The Weevil in the Good Sack": "weevil", "The Hay Devil in the Loft": "devil", "The Dancing Flail": "flail", "The Old Woman of the Last Sheaf": "Old Woman", "Mole's Cousin": "cousin", "The Gentleman in the Velvet Coat": "velvet", "Pantry Slug": "slug", "The Walking Turnip": "turnip"}
 
 FIGHTS = {
     "snv_first_night": dict(zone=TW.NAME, at=AT["crash"], radius=6, level=60, waves=[["Barley Mouse", "Barley Mouse", "Barley Mouse"], ["Harvest Beetle", "Harvest Beetle", "Barley Mouse"], ["Barley Mouse", "Harvest Beetle", "Barley Mouse", "Barley Mouse"]], where="the Lying-Down, at night",
@@ -117,7 +117,7 @@ QUESTS = [
     Q("snv_is_that_all", "Is That All?", TORKEL, "Last Sheaf's", 60, 60,
       "I've carried in forty-four of them. You plait her up, and you tie the ribbon, and you say, 'Stay with us, mother, it's cold out.' And you sit her by the fire until the spring. Then you plow her back in, so that she can start again. "
       "My grandmother said that there wasn't ever just the one of her, and there wasn't ever two. It's always the same Old Woman, she just goes from sheaf to sheaf. She's older than the farm. She's a lot older than the *jars*. So she's in there somewhere, do you see, underneath of all that red. She's not wicked. She's been fed on something that isn't hers. I want you to stop the flail for me, that was my grandad's, and he never could leave a thing half done. And then you'll have to do what I should've done, and cut her down. The Old Woman of the Last Sheaf. I never thought that I'd say it. Do it cleanly, and take your hat off first.",
-      [boss("The Flail That Nobody's Holding", D), boss("The Old Woman of the Last Sheaf", D)],
+      [boss("The Dancing Flail", D), boss("The Old Woman of the Last Sheaf", D)],
       "Tell the flail that it's dinner time. That's what my gran used to shout.",
       "What's that you've got there? It was in the middle of her?\n\nThat's *seed*, that is. That's only ordinary seed. Look how little it is. There's barely a handful.\n\nIt's from before. She's been carrying it. She's had it in the middle of her all of this time, and we've gone on plaiting her up and plowing her in, and there's nobody who ever looked.\n\nI don't know what to do with it. I've got forty thousand people to feed. I'm going to have to go and see somebody. I haven't spoken to him in twenty years.",
       D, nxt="snv_the_old_way"),
@@ -153,14 +153,14 @@ QUESTS = [
     Q("snv_shiny", "HOY!", EGIL, "Crow-Shouter's", 60, 60,
       "I'm sorry, that's a habit. It's got so that I do it in my sleep, and my wife's moved to her sister's. "
       "I've been shouting at ravens for sixty years. It's a job with some respect in it. You shout, and they go up all together like a black sheet off a bed, and you think, 'I did that.' Well, I shouted on Monday, and not one of them moved. They looked at *him*. There's one who isn't afraid of Tom. He's been sat up there on the hat, and he's as black as a boot, and he watches me. And when I'd done he leaned over, and he said, 'Hoy.' He did it in my voice! And all the rest of them laughed. I'm seventy-eight years old, and I can't have that. I want you to thin them out a bit for me, and then I'd like you to go up there and give him something to think about. I'll keep on shouting. It'll cover the noise.",
-      [boss("The Raven Who Isn't Afraid of Tom", R), kill("Field Raven", 8, zone=R)],
+      [boss("The Fearless Raven", R), kill("Field Raven", 8, zone=R)],
       "He'll go for your lunch first. Have you got a lunch that you don't mind losing?",
       "They all went *up!* Did you see it? I gave them one good HOY, and it was like a clap of thunder, and they went up off the clover, and it was black from here to the pond.\n\nHe's gone and sat on the gatepost. He's got a bandage. He looked at me, and I looked at him, and he gave me a sort of a nod.\n\nI've left him a bit of pie out. Don't you tell anybody. It isn't for *him*, it's only that I'd got some over.",
       R),
     Q("snv_ducks", "Nine, and Then Eight", YRSA, "Duck-Counter's", 60, 60,
       "There are eight. There were nine when you came through the gate. I don't like it when it's a number like that, you can see it going down. "
       "I cut the reeds, and I've got a stool, and I count the ducks. It's not much of a life to tell people about, but it's a very nice one to have. I know them all. There's Big Hilde, and there's the one with the foot. Now, there's something that's had them. I've sat here with a lantern. You don't see it come up. There's a duck, and there's a ring in the water, and then you've got only the ring. I put a stick in to see how deep it was, and I've not got the stick any more. It's got an eye. I saw that much. It came up and looked at me, just over the top, and it was *green*, and it was as big as a cartwheel, and it winked. I'm not brave. I only want to get back up to eleven.",
-      [boss("What's Had the Ducks", R)],
+      [boss("The Duck Thief", R)],
       "Stand well back from the edge. That's not the edge. Stand back from *that*.",
       "It spat them *out!* It rolled over, and it gave a great cough, and there they all were, and they were furious.\n\nThat's ten, and eleven, and there's a *twelfth!* There's one here that I've never seen before in my life. He's got a little hat on.\n\nI think that he might have been in there for a very long time.\n\nTwelve's a good number. I like that one. I'm going to stop there.",
       R),
@@ -195,7 +195,7 @@ QUESTS = [
     Q("snv_turnip", "It's on the Stairs", RAGNA, "Seed-Purse's", 60, 60,
       "Have you got a minute? It's about a turnip. I know how that sounds. "
       "I keep my seed in the cellar, over by the cabbages, where it's cool. It's where the turnips are, and it's where Torkel has the spare jars. And there's one of the jars got a crack in it. I found it on Tuesday. It's been dripping for I don't know how long, and it's all gone into the one barrel, and the barrel was *knocking*. So I took the lid off. I'll never do that again. It got up. It's as big as a shed, and it's gone purple in the face, and it doesn't know what it's supposed to do. It got as far as the stairs, and it sat down. And there are slugs that have been at the drips as well, and they've come up red, and they glow. I can't get to my seed. I went to the top of the stairs and I said, 'Shoo.' It said, 'What's *shoo?*'",
-      [boss("The Turnip That Got Up", N), kill("Pantry Slug", 5, zone=N)],
+      [boss("The Walking Turnip", N), kill("Pantry Slug", 5, zone=N)],
       "It isn't being nasty. It's just very big, and it's only been awake since Tuesday.",
       "It's gone back to sleep? Oh, thank goodness for that.\n\nI put it in the ground. I couldn't put it back in the *barrel*. It's out there behind the shop, with some straw round it. It's got its leaves up.\n\nI've mended the crack. I had to hold the jar for a good while, until the glue went off. It was warm. It was going *tick*, very slowly, against my hand.\n\nI've sold that stuff over the counter for years. I'd never held one for that long.",
       R),

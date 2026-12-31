@@ -211,7 +211,7 @@ DAILIES = [
      "Selwen's been walking up and down that beach since breakfast. She says there's a new one on the gold road, down by the end. She thinks that it was a fisherman. They come out to see it, and it's so pretty, and they mean to go home. I know something about that. Go down past the "
      "hills, and see to the Swimmers and to the poor wet lads by the lighthouse. Keep your feet moving the whole time. I'll be counting the minutes up here for you, and I'll shout if you're late.",
      "Don't sit down, not even to do up a boot.", "You weren't late. I'd got my hand on the rope, though. We've got a rope now, it was Hallaya's idea."),
-    ("lhd_short_on_the_quota", "legion", "Short on the Quota", BU, K(("Street Constable, Second Class", 6, BU, "Street Constables"), ("Toll Collector", 4, BU, "Toll Collectors")),
+    ("lhd_short_on_the_quota", "legion", "Short on the Quota", BU, K(("Junior Street Constable", 6, BU, "Street Constables"), ("Toll Collector", 4, BU, "Toll Collectors")),
      "Korrin's got it all written down. They've got a book, and in the book there's a number, and when they haven't reached the number they go into the Old Quarter and they get it there. So every time you knock one of them over on the road there's a door that doesn't get kicked in. I had to have it "
      "explained to me twice. In my day, when demons came, you knew what they were for. Take ten of them off the road, and we'll see how they like filling in the form for that.",
      "If they start to read you a regulation then hit them before the end of it.", "He says that there was a supper on somebody's step last night, with six chairs out. There were six of them! That's what we did today."),

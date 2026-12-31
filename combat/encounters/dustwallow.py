@@ -6,7 +6,7 @@ several mechanics on normal; heroic keeps them, harder, and adds one.
   Madam Speaker           Point of Order, a cast (interrupt it); Struck Off, slows the healer (curse); Division, the room turns on you and she calls her seconders. Heroic: The Ayes Have It, a doom (curse)
   Good Dog                Fetch, pins somebody (burst them free); Worry, bleeds the tank in stacks (heal through, cover them); below 40% Let Off the Lead, faster every turn. Heroic: Howl brings hounds
   Prisoner Eleven         Off Its Hinges, a warned blow on the tank (brace); Riot, all brace; Gets the Keys, takes a next turn. Heroic: Nothing to Lose (a race)
-  What Came Up the Chain  Dragged Under, holds somebody (burst them free); Ink, stacks on the back row (cure the poison); Tide, a row (brace). Heroic: More Arms (kill them)
+  The Chain Climber  Dragged Under, holds somebody (burst them free); Ink, stacks on the back row (cure the poison); Tide, a row (brace). Heroic: More Arms (kill them)
   The Harbormaster        Overdue, a warned blow (brace); Cold Harbor, slows the healer (dispel the magic); Papers, a cast (interrupt); below 45% the stevedores come up (kill them) and the lamp's going out (a race). Heroic: Lost at Sea, a healing absorb
   The Bell (heroic)       Toll, all brace; Ringing, jumps from one to the next (dispel the magic); Six Bells, a doom (dispel the magic)
   Grandmother Sedge       Marinade, stacks on the back row (cure the poison); Into the Pot, holds somebody (burst them free). Heroic: Recipe, a cast (interrupt it)
@@ -16,14 +16,14 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("Cooper Hask, Who Drinks With His Work")
+@boss("Cooper Hask")
 class CooperHask(Patterned):
     MECHS = [M("row", "Mind Your Toes", every=(5, 4), first=2, turns=2, power=(0.6, 1.5), school="physical"),
              M("stack", "Tapped", at="back", every=(4, 3), first=3, cap=(3, 4), lasts=(8, 8), power=(0.09, 0.2), dispel="magic", school="nature", answer="dispel it (magic)"),
              M("cast", "One for the Road", heroic=True, every=(0, 5), first=4, window=2, power=(0.0, 0.8), school="nature", punish=(0, 10))]
 
 
-@boss("Madam Speaker, Who Has the Floor")
+@boss("Madam Speaker")
 class MadamSpeaker(Patterned):
     KIT = (0.84, 1.0)                    # magic goes through a tank's armour
     MECHS = [M("cast", "Point of Order", every=(5, 4), first=3, window=2, power=(0.45, 0.95), school="shadow", punish=(4, 10)),
@@ -50,7 +50,7 @@ class PrisonerEleven(Patterned):
              M("timer", "Nothing to Lose", heroic=True, after=(0, 12), per=(0, 10), cap=(0, 6))]
 
 
-@boss("What Came Up the Chain")
+@boss("The Chain Climber")
 class UpTheChain(Patterned):
     KIT = (0.72, 0.58)                    # nature goes through a tank's armour
     MECHS = [M("remove", "Dragged Under", every=(7, 6), first=3, turns=(3, 3), free=(0.08, 0.1), dot=(0.2, 0.34), school="physical"),
@@ -59,7 +59,7 @@ class UpTheChain(Patterned):
              M("summon", "More Arms", heroic=True, every=(0, 7), first=6, creature="Bilge Lurker", count=(0, 2), hp=(0.05, 0.05), damage=(0.0, 0.55))]
 
 
-@boss("The Harbormaster, Still Signing Them In")
+@boss("The Drowned Harbormaster")
 class Harbormaster(Patterned):
     PHASES = (0.45,)
     PHASE_LINES = ("He looks at the clock. He dips his pen, and he writes, 'Nothing in.' The lamp on the desk goes down a little way by itself.",)

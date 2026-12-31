@@ -939,7 +939,7 @@ class CloudWhelp(NightTrash):
         return super().boss_turn()
 
 
-@boss("Thing From Under the Stairs")
+@boss("Stairwell Thing")
 class UnderStairs(NightTrash):
     """The longer that you leave it, the bigger it was all along."""
     ELITE = True
@@ -976,7 +976,7 @@ class NowhereGiant(NightTrash):
         super().lost(other)
 
 
-@boss("Lightning Off Her Back")
+@boss("Whaleback Lightning")
 class HerLightning(NightTrash):
     """It jumps. It's worse for anybody it's already been to."""
     HELLO = ("The lightning's come down off the clouds to have a look at you.",)
@@ -993,7 +993,7 @@ class HerLightning(NightTrash):
         return super().boss_turn()
 
 
-@boss("Harpooner Who Can't Stop")
+@boss("Frenzied Harpooner")
 class LastHarpooner(NightTrash):
     """There's nothing on the end of the line, and he's still throwing."""
     HELLO = ("\"I've nearly got her,\" says the harpooner. There's nobody left on the wall but him. \"I've nearly *got* her.\"",)
@@ -1039,7 +1039,7 @@ class SongEcho(NightTrash):
             out.setdefault("mend", []).append(min(self.allies(), key=lambda a: a.current_health / max(1, a.health)))
 
 
-@boss("Rubble That Used to Be a Town")
+@boss("Town Rubble")
 class TownRubble(NightTrash):
     """It falls on you, and then there's less of it."""
     MECHS = [M("row", "Down Comes a Wall", every=4, first=2, turns=2, power=0.36)]

@@ -6,8 +6,8 @@ from tools.build_underforge_loot import pct
 B, BF, UW = "elemental_bruiser", "beast_fast", "undead_warrior"
 (OTHER,) = W.FLOORS
 BOSSES = {
-    "The Man Who Turned Round": (UW, "rr_turned_round", None, "physical", ("Takes You by the Collar", "Looks Under Your Hat", "Twenty Times Round", "Staff Across the Shins", "Asks You One More Time", "His Breath in the Cold", "It Has to Be You"), True, 2.8),
-    "The Road, Coming the Other Way": (B, "rr_the_road", None, "physical", ("Every Foot at Once", "Seven Hundred Miles of It", "Puts Its Heel Down", "Uphill", "Straw and Mud", "Doesn't Stop for the Night", "Walks On You for a Change"), True, 3.2),
+    "The Man Who Turned Back": (UW, "rr_turned_round", None, "physical", ("Takes You by the Collar", "Looks Under Your Hat", "Twenty Times Round", "Staff Across the Shins", "Asks You One More Time", "His Breath in the Cold", "It Has to Be You"), True, 2.8),
+    "The Returning Road": (B, "rr_the_road", None, "physical", ("Every Foot at Once", "Seven Hundred Miles of It", "Puts Its Heel Down", "Uphill", "Straw and Mud", "Doesn't Stop for the Night", "Walks On You for a Change"), True, 3.2),
 }
 TRASH_ROWS = {
     W.WG: (UW, "rr_heading_home", (OTHER,), "Bare Staff", "physical", "Hasn't Got Far to Go", "debuff"),
@@ -16,15 +16,15 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Man Who Turned Round": [("Everyday Hat", "head", A, "mail", "hunter"), ("Backwards Straps", "wrist", A, "leather", "rogue_crit"), ("Twentieth Pair of Sandals", "feet", A, "cloth", "high_healer"), ("Grabbed Collar", "shoulder", A, "plate", "bulwark")],
-    "The Road, Coming the Other Way": [("Uprooted Waymarker", "main_hand", P, "staff", "frost"), ("Greaves of Seven Hundred Miles", "legs", A, "plate", "bulwark"), ("Lantern-Lit Vestment", "chest", A, "cloth", "arcane_crit"), ("Mud-Cord Belt", "waist", A, "mail", "mail_caster")],
+    "The Man Who Turned Back": [("Everyday Hat", "head", A, "mail", "hunter"), ("Backwards Straps", "wrist", A, "leather", "rogue_crit"), ("Twentieth Pair of Sandals", "feet", A, "cloth", "high_healer"), ("Grabbed Collar", "shoulder", A, "plate", "bulwark")],
+    "The Returning Road": [("Uprooted Waymarker", "main_hand", P, "staff", "frost"), ("Greaves of Seven Hundred Miles", "legs", A, "plate", "bulwark"), ("Lantern-Lit Vestment", "chest", A, "cloth", "arcane_crit"), ("Mud-Cord Belt", "waist", A, "mail", "mail_caster")],
 }
 TRINKETS = {
-    "The Road, Coming the Other Way": ("Backwards Stamp Book", "a_crit", "There are eighty-eight pages, and a red stamp on every one, and they go from the last to the first. There's one more page at the front of it. It's been stamped too.",
+    "The Returning Road": ("Backwards Stamp Book", "a_crit", "There are eighty-eight pages, and a red stamp on every one, and they go from the last to the first. There's one more page at the front of it. It's been stamped too.",
         pct("on_crit", 16, 4, "my15_book", "Halfway Home", 3, {"attack_power": 276}, "Your critical strikes have a 16% chance to grant 276 Attack Power for 3 turns. Can't happen again for 4 turns.")),
 }
 LORE = {OTHER: "You can walk the road backwards. Nearly nobody does, because all the signs are on the wrong side and it's uphill the whole way. They say that the first one who ever walked it's still out there, going round, and that he's always a little way ahead of you. So if you want to meet him, then you've got to turn round."}
 BOSS_LORE = {
-    "The Man Who Turned Round": "He was rich once, and he sent a beggar away from his door, and he found out afterwards who the beggar was. He's been trying to say sorry ever since. He went round the road twenty times after him and he never caught him up. So he turned round. He's stopped every single person that he's met, and he's looked under their hat, and it's never been them. He's quite sure about you.",
-    "The Road, Coming the Other Way": "People have been walking on it for twelve hundred years. Every one of them wore out a pair of sandals or two, and left them by the side, and the road's got them all. It's never minded. It did always wonder where everybody was going. It's got enough feet now to go and see, and you're standing in the way.",
+    "The Man Who Turned Back": "He was rich once, and he sent a beggar away from his door, and he found out afterwards who the beggar was. He's been trying to say sorry ever since. He went round the road twenty times after him and he never caught him up. So he turned round. He's stopped every single person that he's met, and he's looked under their hat, and it's never been them. He's quite sure about you.",
+    "The Returning Road": "People have been walking on it for twelve hundred years. Every one of them wore out a pair of sandals or two, and left them by the side, and the road's got them all. It's never minded. It did always wonder where everybody was going. It's got enough feet now to go and see, and you're standing in the way.",
 }

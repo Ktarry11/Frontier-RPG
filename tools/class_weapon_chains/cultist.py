@@ -67,11 +67,11 @@ DROPS = {
     "The Chorus of Nine": ("clwq_caught_silence", "Shell Full of Silence", "You can't hear anything in it at all, and it's wonderful.", 1.0, "cb_pearl_storm"),
 }
 CREATURES = {
-    "Ghul'mareth, Who Does the Voice": ("humanoid_caster", 61, 2.4, "db_lord_nightmare", "boss", "shadow", ["Borrowed Prophecy", "Hand Over the Mouth", "Louder, for the Back Row"], "The Underlined Bit"),
+    "Ghul'mareth": ("humanoid_caster", 61, 2.4, "db_lord_nightmare", "boss", "shadow", ["Borrowed Prophecy", "Hand Over the Mouth", "Louder, for the Back Row"], "The Underlined Bit"),
 }
-TUNE = {"Ghul'mareth, Who Does the Voice": (3.8, 3.2)}
+TUNE = {"Ghul'mareth": (3.8, 3.2)}
 FIGHTS = [
-    dict(id="clw_false_prophet", zone=ES, at=(42, 46), radius=6, level=60, trial="ritual", school="shadow", where="the Black Crust", tune={"health": 2.5, "damage": 5.0}, waves=[["Ghul'mareth, Who Does the Voice"]],
+    dict(id="clw_false_prophet", zone=ES, at=(42, 46), radius=6, level=60, trial="ritual", school="shadow", where="the Black Crust", tune={"health": 2.5, "damage": 5.0}, waves=[["Ghul'mareth"]],
          intro="He's sitting back in the chair with his boots up. He puts the horn to his lips, and he takes a breath, and Thaddeck opens the shell. Nothing comes out. Ghul'mareth looks at the horn, and then he looks at you.",
          won="The chain breaks. It's only as thick as a hair, and it makes a noise like a cathedral falling down. In the quiet afterward somebody clears its throat, for the first time in ten thousand years, and it says hello.",
          trial_words={"title": "The prophecy, verse by verse", "verse": "The Walk Into the Sea", "verse_done": "He gets the whole verse out, and your feet start to move by themselves!", "verse_stopped": "You've shouted him down! He's lost the thread!", "hurt": "He bites his tongue, and he has to say that part again.",

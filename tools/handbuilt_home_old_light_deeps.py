@@ -2,9 +2,9 @@
 Hand-built: the Old Light's dungeon, on two floors, and its two caves (docs/old_light_brief.md, 26 Dec 2026).
 
 THE CUT (188x198), level 35-36 .......... the hole that they're cutting in the salt. A plane came down on the flat on the first night, and it went through, and it healed over. They've dug round it so carefully that the hole's the shape of it:
-    The Tail, where you come in    The Aisle    The Port Wing  1 Cutter-Boss Rusk    The Starboard Wing  2 The Salt That Healed    First Class    The Nose  3 First Officer Whitlock    and the stair down
+    The Tail, where you come in    The Aisle    The Port Wing  1 Cutter-Boss Rusk    The Starboard Wing  2 The Healed Salt    First Class    The Nose  3 First Officer Whitlock    and the stair down
 UNDER THE SALT (200x182), level 36-37 .... the other side of the floor. There isn't one. There's the old sky, and there are salt causeways across it from one star to the next, and it's the Southern Cross
-    The First Step    The Middle    The Left Hand  4 What Looks Up    The Right Hand  5 The Moon You Had    The Small One    The Top of the Sky  6 Captain Lowell Pruitt    The Pointer (heroic only)  The Last Night of It
+    The First Step    The Middle    The Left Hand  4 The Upward Gaze    The Right Hand  5 The Lost Moon    The Small One    The Top of the Sky  6 Captain Lowell Pruitt    The Pointer (heroic only)  The Last Night
 THE OLD SHORE (132x120), level 33-35 ..... the reef inside of Fish Island: a scallop, with its hinge at the door and five ribs
 THE MORNING SUN (136x124), level 35-37 ... a boiling pool in the middle and the steam gone out from it in rays
 
@@ -48,7 +48,7 @@ PLANS[CUT] = dict(
     },
     links=[([(94, 188), (94, 150)], 13, "salt"), ([(94, 160), (94, 108)], 13, "aisle"), ([(94, 114), (94, 60)], 13, "aisle"), ([(92, 102), (60, 118)], 13, "wing"), ([(96, 102), (128, 118)], 13, "wing"), ([(94, 62), (94, 30)], 13, "salt")],
     pools=[], floors={"salt": (SF + "sf_salt_white", .84), "aisle": (SF + "sf_salt_dark", 1.0), "wing": (SF + "sf_salt_plates", .8)}, walls={"wall": (SK + "sk_white_stone", .44)}, glows=[("salt", (200, 224, 255), 4.0, .14), ("aisle", (255, 206, 140), 4.0, .16)],
-    bosses=[(38, 130, "Cutter-Boss Rusk"), (150, 130, "The Salt That Healed"), (94, 38, "First Officer Whitlock")], final="First Officer Whitlock",
+    bosses=[(38, 130, "Cutter-Boss Rusk"), (150, 130, "The Healed Salt"), (94, 38, "First Officer Whitlock")], final="First Officer Whitlock",
     dressing=[*each(5, ("gs_lantern_post", 86, 176), ("gs_lantern_post", 102, 176), ("gs_lantern_post", 86, 126), ("gs_lantern_post", 102, 126), ("gs_lantern_post", 86, 74), ("gs_lantern_post", 102, 74)), *each(4, ("si_salt_sledge", 60, 122), ("si_salt_sledge", 124, 118), ("si_salt_stack", 26, 136))], bits=[], chests=[(18, 138), (170, 138), (128, 182)],
 )
 PLANS[UNDER] = dict(
@@ -59,7 +59,7 @@ PLANS[UNDER] = dict(
     },
     links=[([(100, 154), (102, 118), (100, 90)], 12, "salt"), ([(98, 88), (70, 94), (44, 92)], 12, "salt"), ([(102, 88), (132, 80), (158, 78)], 12, "salt"), ([(100, 86), (98, 60), (100, 34)], 13, "salt"), ([(104, 132), (120, 124), (130, 116)], 9, "salt"), ([(38, 98), (28, 122), (26, 148)], 10, "salt")], more_doors=[FAST],
     pools=[], floors={"salt": (SF + "sf_salt_glazed", .86), "star": (OL + "ol_mirror_night", .92)}, walls={"wall": (OL + "ol_mirror_night", .62)}, glows=[("salt", (200, 220, 255), 6.0, .22), ("star", (150, 170, 255), 5.0, .07)],
-    bosses=[(38, 90, "What Looks Up"), (164, 76, "The Moon You Had"), (100, 34, "Captain Lowell Pruitt")], heroic_bosses=[(26, 150, "The Last Night of It")], final="Captain Lowell Pruitt",
+    bosses=[(38, 90, "The Upward Gaze"), (164, 76, "The Lost Moon"), (100, 34, "Captain Lowell Pruitt")], heroic_bosses=[(26, 150, "The Last Night")], final="Captain Lowell Pruitt",
     dressing=[*each(5, ("gs_lantern_post", 92, 158), ("gs_lantern_post", 108, 158)), *each(3, ("ip_chair", 92, 24), ("ip_chair", 108, 24))], bits=[], chests=[(136, 118), (178, 76), (22, 92)],
 )
 PLANS[SHORE] = dict(
@@ -68,7 +68,7 @@ PLANS[SHORE] = dict(
     links=[([(58, 96), (26, 68)], 10, "sand"), ([(62, 92), (42, 40)], 10, "sand"), ([(66, 92), (68, 32)], 12, "bed"), ([(70, 92), (96, 42)], 10, "sand"), ([(74, 96), (108, 70)], 10, "sand")],
     pools=[(20, 66, 6, 4, 0), (104, 34, 6, 4, 0), (114, 72, 5, 3, 0)], water=("echo_isles/materials/vot_water_shallow", .8, "feralas/ground/fe_sea_mid", .7), solid_pools=0.6,
     floors={"sand": ("feralas/ground/fe_beach_sand", .74), "reef": ("shimmering_flats/materials/cen_limestone_wet", .82), "bed": (SF + "sf_salt_ripple", .72)}, walls={"wall": ("shimmering_flats/materials/cen_limestone_wet", .36)}, glows=[("bed", (170, 220, 255), 4.0, .16)],
-    bosses=[(68, 24, "The Reef, Remembering")], final="The Reef, Remembering", fixed_spawns=False, dressing=[*each(4, ("stv_clam", 60, 100), ("stv_clam", 104, 74), ("dc_giant_clam", 34, 28))], bits=[], chests=[(16, 60), (106, 28), (118, 62)],
+    bosses=[(68, 24, "The Remembering Reef")], final="The Remembering Reef", fixed_spawns=False, dressing=[*each(4, ("stv_clam", 60, 100), ("stv_clam", 104, 74), ("dc_giant_clam", 34, 28))], bits=[], chests=[(16, 60), (106, 28), (118, 62)],
 )
 PLANS[SUN] = dict(
     seed=5504,
@@ -76,11 +76,11 @@ PLANS[SUN] = dict(
     links=[([(68, 108), (68, 74)], 13, "red"), ([(44, 60), (16, 60)], 10, "red"), ([(52, 44), (34, 20)], 10, "red"), ([(84, 44), (104, 20)], 10, "red"), ([(92, 60), (120, 62)], 10, "red")],
     pools=[(68, 50, 10, 7, 0), (46, 68, 5, 3, 0), (92, 70, 5, 3, 0)], water=(SF + "sf_salt_thin_mud", .9, "stonetalon/materials/st_mudflow", .95), solid_pools=True,
     floors={"red": (SN + "sn_shaded_red", .95), "yellow": (SF + "sf_alkali_yellow", .82)}, walls={"wall": (SN + "sn_layered_stone", .42)}, glows=[("pool", (255, 214, 150), 6.0, .3)],
-    bosses=[(68, 66, "The One That Goes at Dawn")], final="The One That Goes at Dawn", fixed_spawns=False, dressing=[*ring("sk_mist_fountain", 4, 68, 56, 24, 18, (200, 250, 290, 340))], bits=[], chests=[(14, 60), (106, 18), (122, 62)],
+    bosses=[(68, 66, "The Dawn Leaver")], final="The Dawn Leaver", fixed_spawns=False, dressing=[*ring("sk_mist_fountain", 4, 68, 56, 24, 18, (200, 250, 290, 340))], bits=[], chests=[(14, 60), (106, 18), (122, 62)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-PG, CC, CR, SG = "Passenger, Row Thirty", "Salt-Cutter", "Cabin Crew", "Block That Got Up"
-RF, HM, FL, BL = "Reflection With Nobody Over It", "Homesick Light", "Falling Passenger", "Blackout"
+PG, CC, CR, SG = "Stranded Passenger", "Salt-Cutter", "Cabin Crew", "Walking Block"
+RF, HM, FL, BL = "Empty Reflection", "Homesick Light", "Falling Passenger", "Blackout"
 TRASH = {CUT: [(94, 176, 35, (CC, CC, PG)), (66, 182, 35, (PG, PG, PG)), (94, 150, 35, (PG, PG, CR, PG)), (94, 126, 35, (CR, PG, PG)), (72, 106, 35, (CC, CC, SG)), (54, 122, 35, (CC, SG, CC)), (116, 106, 36, (SG, SG, CC)), (134, 122, 36, (SG, SG, SG)), (94, 90, 36, (CR, CR, PG, PG)), (94, 66, 36, (CR, CR, CR))],
          UNDER: [(100, 146, 36, (RF, RF, FL)), (100, 112, 36, (HM, HM, RF)), (130, 114, 36, (FL, FL, FL)), (72, 94, 36, (RF, BL, RF)), (130, 82, 36, (HM, HM, BL)), (100, 84, 37, (BL, RF, HM)), (99, 62, 37, (FL, FL, BL, FL)), (28, 124, 37, (HM, BL, HM))]}
 

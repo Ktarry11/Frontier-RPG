@@ -51,10 +51,14 @@ def _d(heroic):
 # ====================================================================== THE RECORD
 class AtlasRecord:
     def __init__(self, data=None):
-        d = data or {}
+        from world.zone_renames import attack, creature
+        d = dict(data or {})
+        # what somebody learned under an old name, they still know
+        for part in ("fought", "abilities", "drops", "killed", "flawless"):
+            d[part] = {creature(k): v for k, v in (d.get(part) or {}).items()}
         self.discovered = set(d.get("discovered") or [])
         self.fought = {k: dict(v) for k, v in (d.get("fought") or {}).items()}
-        self.abilities = {k: {x: list(y) for x, y in v.items()} for k, v in (d.get("abilities") or {}).items()}
+        self.abilities = {k: {x: list({attack(n): 1 for n in y}) for x, y in v.items()} for k, v in (d.get("abilities") or {}).items()}
         self.drops = {k: {x: list(y) for x, y in v.items()} for k, v in (d.get("drops") or {}).items()}
         from entities.item import new_name
         self.drops = {b: {d2: list({new_name(n): 1 for n in names}) for d2, names in t.items()} for b, t in self.drops.items()}
@@ -64,7 +68,7 @@ class AtlasRecord:
         #: boss -> {diff: time} beaten with nobody in the party down at the end (the achievements' challenges)
         self.flawless = {k: dict(v) for k, v in (d.get("flawless") or {}).items()}
         #: bosses beaten with nobody but you in the party
-        self.solo = set(d.get("solo") or [])
+        self.solo = {creature(n) for n in d.get("solo") or []}
         #: running counts for the achievements: callboard dailies by tab, timewalking bosses, things crafted
         self.tally = {k: int(v) for k, v in (d.get("tally") or {}).items()}
 

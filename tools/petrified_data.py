@@ -26,10 +26,10 @@ def _m(template, lo, hi, sprite, shape, school, names, where=SEA, mult=None):
 ROSTER = {
     "Fin in the Road": _m("beast_fast", 51, 52, "pt_fin", "beast", "physical", ["Comes Up Under You", "Furrow", "Goes Back Down"]),
     "Malachite Ray": _m("beast_large", 51, 52, "pt_ray", "beast", "nature", ["Tail Like a Whip", "Slab-Winged", "Settles On You"]),
-    "White Gull, Very Heavy": _m("beast_fast", 51, 52, "pt_gull", "beast", "physical", ["Lands", "Takes Your Lunch", "Screams About It"]),
+    "Plastered Gull": _m("beast_fast", 51, 52, "pt_gull", "beast", "physical", ["Lands", "Takes Your Lunch", "Screams About It"]),
     "Hermit in a Cannon": _m("beast_large", 51, 52, "pt_crab", "beast", "physical", ["Claw", "Pulls Its Head In", "Still Loaded"]),
-    "Crewman, Set to the Waist": _m("undead_warrior", 51, 52, "pt_sailor", "warrior", "physical", ["Cutlass", "Holds On to Your Coat", "Asks What Year It Is"]),
-    "Hammerhead, Living Up to It": _m("beast_large", 52, 53, "pt_hammer", "beast", "physical", ["Hits You With Its Face", "Shakes It Off", "Hits You Again"]),
+    "Half-Set Crewman": _m("undead_warrior", 51, 52, "pt_sailor", "warrior", "physical", ["Cutlass", "Holds On to Your Coat", "Asks What Year It Is"]),
+    "Battering Hammerhead": _m("beast_large", 52, 53, "pt_hammer", "beast", "physical", ["Hits You With Its Face", "Shakes It Off", "Hits You Again"]),
     "Serpentine Eel": _m("beast_fast", 52, 53, "pt_eel", "beast", "nature", ["Out of the Weed", "Polished Coils", "Bites and Holds"]),
     "Kelp-Stand Snapper": _m("beast_large", 52, 53, "pt_turtle", "beast", "physical", ["Snap", "Boulder With a Neck", "Doesn't Let Go"]),
     "Carnelian Octopus": _m("beast_fast", 52, 53, "pt_octopus", "beast", "physical", ["Eight at Once", "Clings", "Goes the Color You Are"]),
@@ -38,7 +38,7 @@ ROSTER = {
     "Quartz Jelly": _m("elemental_caster", 53, 54, "pt_jelly", "caster", "arcane", ["Chimes", "Trails a Line", "You Can See Right Through It"]),
     "Slab-Cutter": _m("humanoid_warrior", 53, 54, "pirate_cutthroat_1", "warrior", "physical", ["Splitting Axe", "Wedge", "Paid by the Yard"]),
     "Company Ganger": _m("humanoid_caster", 53, 54, "pirate_bosun", "caster", "fire", ["Short Fuse", "Rope's End", "Reads You the Rules"]),
-    "Breaker, Mid-Fall": _m("elemental_bruiser", 53, 54, "pt_breaker", "bruiser", "nature", ["Finishes Falling", "White on Top", "Gathers Itself"]),
+    "Crashing Breaker": _m("elemental_bruiser", 53, 54, "pt_breaker", "bruiser", "nature", ["Finishes Falling", "White on Top", "Gathers Itself"]),
     "Old Topaz": _m("beast_large", 52, 52, "pt_rare_ray", "rare", "nature", ["Wing Like a Tabletop", "Gold Dust", "Wheels Round", "Goes By Like a Cloud"], mult=1.7),
     "The Amethyst Widow": _m("beast_large", 53, 53, "pt_rare_crab", "rare", "arcane", ["Cut and Polished", "Both Claws", "Sidles", "Won't Be Set in a Ring"], mult=1.7),
     "The Hole in the Calm": _m("beast_large", 54, 54, "pt_rare_shark", "rare", "frost", ["White All Over", "Nobody Heard It", "Takes the Line and the Man", "Comes Round Again"], mult=1.8),
@@ -47,28 +47,28 @@ ROSTER = {
     "Diver on the Company's Clock": _m("humanoid_warrior", 53, 54, "pt_diver", "warrior", "frost", ["Lead Boots", "Bad Air", "Knocks on Your Helmet"], FATHOM),
     "Jet-Banded Krait": _m("beast_fast", 53, 54, "pt_krait", "beast", "nature", ["Quick Bite", "Black and White and Gone", "Round Your Leg"], FATHOM),
     "Lantern With Teeth": _m("beast_large", 53, 54, "pt_lantern", "beast", "shadow", ["Come Closer", "Needle Teeth", "Lights Go Out"], FATHOM),
-    "Trench Hag, Still Soft": _m("beast_fast", 54, 54, "pt_hagfish", "beast", "nature", ["Slime", "Ties Itself in a Knot", "Rasps"], FATHOM),
+    "Soft-Shelled Trench Hag": _m("beast_fast", 54, 54, "pt_hagfish", "beast", "nature", ["Slime", "Ties Itself in a Knot", "Rasps"], FATHOM),
     "The Grouper in the Shaft": _m("beast_large", 54, 54, "pt_boss_grouper", "boss", "physical", ["Lip", "Wedges You", "Been Here Longer Than the Shaft"], FATHOM, 2.5),
     "Ganger Holt Slade": _m("humanoid_warrior", 54, 54, "st_venture_foreman", "boss", "fire", ["Ledger, Corner First", "Powder Burn", "Time Is Money"], FATHOM, 2.5),
     "Ninety-One Needles": _m("beast_large", 54, 54, "pt_boss_urchin", "boss", "nature", ["Number Thirty-Four", "Number Sixty", "Counting"], FATHOM, 2.5),
-    "The Anchor Nobody Weighed": _m("elemental_bruiser", 54, 54, "pt_boss_anchor", "boss", "physical", ["Fluke", "Chain Round You", "Settles In"], FATHOM, 2.6),
+    "The Sunken Anchor": _m("elemental_bruiser", 54, 54, "pt_boss_anchor", "boss", "physical", ["Fluke", "Chain Round You", "Settles In"], FATHOM, 2.6),
     "The Last Wet Fathom": _m("elemental_caster", 54, 54, "db_the_standing_wave", "boss", "frost", ["Cold Slap", "In Your Mouth", "All There Is Left"], FATHOM, 2.8),
     "The Light at the Bottom": _m("beast_large", 54, 54, "pt_boss_lamp", "boss", "shadow", ["Closer Than It Looked", "Cold Teeth", "On and Off"], FATHOM, 2.7),
     # ---------------------------------------------------------------- the caves
-    "Bumphead, Dripping": _m("beast_large", 52, 53, "coral_bumphead_brute", "beast", "physical", ["Bump", "Crunches", "Bump, Again"], POCKET),
+    "Dripping Bumphead": _m("beast_large", 52, 53, "coral_bumphead_brute", "beast", "physical", ["Bump", "Crunches", "Bump, Again"], POCKET),
     "Pocket Crab": _m("beast_fast", 52, 53, "cs_glasswater_crab", "beast", "physical", ["Nip", "Soft Shell", "Waves at You"], POCKET),
-    "What's Been Breathing In Here": _m("beast_large", 53, 53, "sea_ironjaw", "boss", "frost", ["Long Jaw", "Wet Breath", "Uses Up the Air"], POCKET, 2.4),
+    "The Cave Breather": _m("beast_large", 53, 53, "sea_ironjaw", "boss", "frost", ["Long Jaw", "Wet Breath", "Uses Up the Air"], POCKET, 2.4),
     "Reef Feeler": _m("elemental_caster", 52, 53, "pt_polyp", "caster", "nature", ["Brushes Your Face", "Barb", "Opens One After Another"], SWIM),
     "Tunnel Gurnard": _m("beast_fast", 52, 53, "pt_gurnard", "beast", "nature", ["Spines First", "Won't Go Round You", "Backs Up"], SWIM),
-    "The Moon That Swam In": _m("elemental_caster", 53, 53, "pt_boss_moon", "boss", "arcane", ["Pale Hem", "Pulls at You", "Up and Down, Up and Down"], SWIM, 2.4),
+    "The Swimming Moon": _m("elemental_caster", 53, 53, "pt_boss_moon", "boss", "arcane", ["Pale Hem", "Pulls at You", "Up and Down, Up and Down"], SWIM, 2.4),
 }
-HEAVY = {"The Grouper in the Shaft": "Shuts Its Mouth", "Ganger Holt Slade": "Whole Crate of It", "Ninety-One Needles": "All Ninety-One", "The Anchor Nobody Weighed": "Goes Straight Down", "The Last Wet Fathom": "Fills the Room", "The Light at the Bottom": "What It Was Hanging In Front Of",
-         "What's Been Breathing In Here": "Deep Breath", "The Moon That Swam In": "High Tide"}
+HEAVY = {"The Grouper in the Shaft": "Shuts Its Mouth", "Ganger Holt Slade": "Whole Crate of It", "Ninety-One Needles": "All Ninety-One", "The Sunken Anchor": "Goes Straight Down", "The Last Wet Fathom": "Fills the Room", "The Light at the Bottom": "What It Was Hanging In Front Of",
+         "The Cave Breather": "Deep Breath", "The Swimming Moon": "High Tide"}
 HEROIC_ONLY = ("The Light at the Bottom",)
 TABLES = {
-    SEA: {"open_zone": {"Fin in the Road": 5, "Malachite Ray": 3, "White Gull, Very Heavy": 2}, "subzones": {
-        "Dead Reckoning": None, "The Long Swell": {"Fin in the Road": 5, "Malachite Ray": 4, "White Gull, Very Heavy": 2, "Old Topaz": 0}, "The Wreck Field": {"Hermit in a Cannon": 5, "Crewman, Set to the Waist": 5}, "The Flat Calm": {"Fin in the Road": 3, "Malachite Ray": 1, "The Hole in the Calm": 0},
-        "The Kelp Stand": {"Serpentine Eel": 5, "Kelp-Stand Snapper": 4}, "The High Reef": {"Carnelian Octopus": 4, "Rose-Quartz Polyp": 4, "Spined Gurnard": 4, "The Amethyst Widow": 0}, "The Pod": {"Hammerhead, Living Up to It": 5, "Quartz Jelly": 4}, "The Eye": {"Slab-Cutter": 5, "Company Ganger": 3, "Breaker, Mid-Fall": 3}}},
+    SEA: {"open_zone": {"Fin in the Road": 5, "Malachite Ray": 3, "Plastered Gull": 2}, "subzones": {
+        "Dead Reckoning": None, "The Long Swell": {"Fin in the Road": 5, "Malachite Ray": 4, "Plastered Gull": 2, "Old Topaz": 0}, "The Wreck Field": {"Hermit in a Cannon": 5, "Half-Set Crewman": 5}, "The Flat Calm": {"Fin in the Road": 3, "Malachite Ray": 1, "The Hole in the Calm": 0},
+        "The Kelp Stand": {"Serpentine Eel": 5, "Kelp-Stand Snapper": 4}, "The High Reef": {"Carnelian Octopus": 4, "Rose-Quartz Polyp": 4, "Spined Gurnard": 4, "The Amethyst Widow": 0}, "The Pod": {"Battering Hammerhead": 5, "Quartz Jelly": 4}, "The Eye": {"Slab-Cutter": 5, "Company Ganger": 3, "Crashing Breaker": 3}}},
 }
 _N = {"herb_sungrass": 2, "herb_stranglekelp": 4, "ore_mithril": 3, "ore_thorium": 3, "ore_gold": 2, "ore_truesilver": 1}
 NODES = {"malachar": {"slots": 26, "active_percent": 0.42, "table": _N}}
@@ -90,11 +90,11 @@ POOLS = {
     "The Grouper in the Shaft": [("Dinner Plate Scale", "off_hand", "of the Defender", _w("shield"), S), ("Thick-Lipped Helm", "head", "of the Eagle", _a("plate"), X), ("Bitten-Through Cord", "waist", "of the Prophet", _a("cloth"), H), ("Wedge-Tail Waders", "legs", "of the Tiger", _a("leather"), A)],
     "Ganger Holt Slade": [("Slade's Good Coat", "chest", "of the Monkey", _a("leather"), A), ("Slab Hook", "main_hand", "of the Champion", _w("mace_1h"), S), ("Paymaster's Spectacles", "head", "of the Sorcerer", _a("cloth"), I), ("Powder-Black Gauntlets", "hands", "of the Champion", _a("plate"), S)],
     "Ninety-One Needles": [("Needle Thirty-Four", "main_hand", "of the Tiger", _w("dagger"), A), ("Lapis Spine Wand", "ranged", "of the Invoker", _w("wand"), I), ("Pincushion Pauldrons", "shoulder", "of the Eagle", _a("mail"), Y), ("Last Charge Ring", "ring", "of the Prophet", None, H)],
-    "The Anchor Nobody Weighed": [("Anchor Ring", "ring", "of the Champion", None, S), ("Whale Fluke Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Chain-Link Leggings", "legs", "of the Monkey", _a("mail"), A), ("Wet Lead Sinker", "neck", "of the Invoker", None, I)],
+    "The Sunken Anchor": [("Anchor Ring", "ring", "of the Champion", None, S), ("Whale Fluke Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Chain-Link Leggings", "legs", "of the Monkey", _a("mail"), A), ("Wet Lead Sinker", "neck", "of the Invoker", None, I)],
     "The Last Wet Fathom": [("Undrying Robe", "chest", "of the Prophet", _a("cloth"), H), ("Bottle of Last Air", "off_hand", "of the Restorer", None, H), ("Soft-Shell Gloves", "hands", "of the Tiger", _a("leather"), A), ("Tidemark Sabatons", "feet", "of the Eagle", _a("mail"), Y)],
     "The Light at the Bottom": [("Anglerfish Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Drowned Man's Mantle", "shoulder", "of the Monkey", _a("leather"), A), ("Cold Lantern", "off_hand", "of the Invoker", None, I), ("Helm Full of Teeth", "head", "of the Champion", _a("plate"), S)],
-    "What's Been Breathing In Here": [("Diving Bubble Helm", "head", "of the Prophet", _a("cloth"), H), ("Long-Jaw Blade", "two_hand", "of the Champion", _w("sword_2h"), S), ("Wet Leather Wraps", "wrist", "of the Monkey", _a("leather"), A), ("Last Breath Pendant", "neck", "of the Tiger", None, A)],
-    "The Moon That Swam In": [("Moonhem Cloak", "back", "of the Prophet", _a("cloth"), H), ("Pale Bow", "ranged", "of the Hunt", _w("bow"), A), ("Tide-Pulled Belt", "waist", "of the Sorcerer", _a("cloth"), I), ("Bell-Shaped Shield", "off_hand", "of the Defender", _w("shield"), S)],
+    "The Cave Breather": [("Diving Bubble Helm", "head", "of the Prophet", _a("cloth"), H), ("Long-Jaw Blade", "two_hand", "of the Champion", _w("sword_2h"), S), ("Wet Leather Wraps", "wrist", "of the Monkey", _a("leather"), A), ("Last Breath Pendant", "neck", "of the Tiger", None, A)],
+    "The Swimming Moon": [("Moonhem Cloak", "back", "of the Prophet", _a("cloth"), H), ("Pale Bow", "ranged", "of the Hunt", _w("bow"), A), ("Tide-Pulled Belt", "waist", "of the Sorcerer", _a("cloth"), I), ("Bell-Shaped Shield", "off_hand", "of the Defender", _w("shield"), S)],
 }
 LORE = {
     FATHOM: "It goes green, and then it goes blue, and then it goes black. The Company's surveyor measured it, and he said that there were five fathoms of good stone. He'd dropped his lead down the hole to be sure, and it came back up wet. He didn't put that in the report. He did show it to Slade.",
@@ -103,11 +103,11 @@ LORE = {
     "The Grouper in the Shaft": "They dug straight through his house. He'd had it for two hundred years. He came out to see what all the noise was, and he got in the shaft, and he found that he fitted it exactly. They've sent eleven men down to ask him to move.",
     "Ganger Holt Slade": "He's not a cruel man, he'd tell you. He's got a contract. It's four hundred yards of green, two hundred of blue, and all of the black that he can get, because black's what they want this year. He's worked out that if you pump the bottom dry then you'd get one more yard.",
     "Ninety-One Needles": "She had ninety-two. One of the shaft hands has got the other one, and he'll be all right, but he won't be sitting down until the spring. She walks round and round in the blue, very slowly, and wherever she's been there are ninety-one small neat holes.",
-    "The Anchor Nobody Weighed": "It was let go in the middle of the storm. The chain ran out, and it went on running, and it never touched the bottom, because the bottom had only just stopped being there. It's been falling for longer than the ship was afloat. It's very nearly landed.",
+    "The Sunken Anchor": "It was let go in the middle of the storm. The chain ran out, and it went on running, and it never touched the bottom, because the bottom had only just stopped being there. It's been falling for longer than the ship was afloat. It's very nearly landed.",
     "The Last Wet Fathom": "There used to be a whole sea of it. It's kept the last bit safe, down where nobody'd look, with all of the eggs in it. It's never hurt a living thing. Then there was a pipe in the ceiling, and it started to go up the pipe.",
     "The Light at the Bottom": "It's so dark down there that you'd be glad to see anything. There's a small light, and it bobs up and down, like somebody walking home with a lamp. The divers all said the same thing, on the rope. They said, 'It's all right, there's somebody here.'",
-    "What's Been Breathing In Here": "It swam in for a minute, to have a look, and then there was a wall behind it. It's soft, and it's wet, and it's the only thing its age that is. It's worked out that if it breathes in for a week, and then out for a week, there's just enough to go round.",
-    "The Moon That Swam In": "There isn't any tide here now, so you'd think that the moon would've lost interest. The fishermen say that it came down to see what was the matter. It swam in at the one end of the reef, and it's never found the other. It goes up, and it goes down, and the shadows on the wall go with it.",
+    "The Cave Breather": "It swam in for a minute, to have a look, and then there was a wall behind it. It's soft, and it's wet, and it's the only thing its age that is. It's worked out that if it breathes in for a week, and then out for a week, there's just enough to go round.",
+    "The Swimming Moon": "There isn't any tide here now, so you'd think that the moon would've lost interest. The fishermen say that it came down to see what was the matter. It swam in at the one end of the reef, and it's never found the other. It goes up, and it goes down, and the shadows on the wall go with it.",
 }
 TOWN = dict(
     map=TW, inn="pts_innkeeper", trainers={"pts_tauren": ["mining"], "pts_troll": ["leatherworking", "skinning"], "pts_ines": ["fishing", "cooking"]},

@@ -6,13 +6,13 @@
   Mother Dip             Dips Another, a cast (interrupt it); Hot Wax, a healing absorb (heal them free). Heroic: Twists the Wick, a doom (dispel the magic)
   King Guttering         Lights It Off Yours, a cast (interrupt it); Pinches You Out, a warned blow (brace); below 40% the guards come and he burns quicker. Heroic: Somebody Else's Candle, a doom (dispel the magic)
   The Last Inch          (heroic) Asks for One More, holds somebody (burst them free); Won't Go Out, all brace; What's Left, a healing absorb
-  The Smoke That Stayed  Breathes You In, stacks on the back row (dispel the magic); Settles, all brace. Heroic: A Stub Gets Up (kill it)
+  The Lingering Smoke  Breathes You In, stacks on the back row (dispel the magic); Settles, all brace. Heroic: A Stub Gets Up (kill it)
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("Sir Sconce, Who Has the Door")
+@boss("Sir Sconce")
 class SirSconce(Patterned):
     KIT = (0.8, 0.8)
     MECHS = [M("blow", "Shows You Out", at="tank", every=(5, 4), first=3, turns=2, power=(0.95, 2.1), spill=(0.2, 0.4)),
@@ -20,7 +20,7 @@ class SirSconce(Patterned):
              M("steal", "Your Coat, Sir", heroic=True, every=(0, 6), first=2, turns=(0, 2), punish=(0, 8))]
 
 
-@boss("The Batch That Went Wrong")
+@boss("The Bad Batch")
 class BadBatch(Patterned):
     KIT = (0.76, 0.78)
     MECHS = [M("remove", "Sets on You", every=(7, 6), first=3, turns=(3, 3), free=(0.06, 0.09), dot=(0.16, 0.38), school="fire"),
@@ -36,7 +36,7 @@ class HerDustyMajesty(Patterned):
              M("summon", "Her Moths Come Down", heroic=True, every=(0, 7), first=5, creature="Singed Moth", count=(0, 2), hp=(0, 0.04), damage=(0, 0.4))]
 
 
-@boss("Mother Dip, Who Makes Them All")
+@boss("Mother Dip")
 class MotherDip(Patterned):
     KIT = (0.76, 0.76)
     MECHS = [M("cast", "Dips Another", every=(5, 4), first=2, window=2, power=(0.35, 0.9), school="fire", punish=(3, 9)),
@@ -64,7 +64,7 @@ class TheLastInch(Patterned):
              M("absorb", "What's Left", every=(8, 6), first=5, fill=(0.16, 0.26), turns=(4, 4), burst=(0.2, 0.42), school="shadow")]
 
 
-@boss("The Smoke That Stayed")
+@boss("The Lingering Smoke")
 class SmokeThatStayed(Patterned):
     KIT = (0.76, 0.78)
     MECHS = [M("stack", "Breathes You In", at="back", every=(4, 3), first=2, cap=(3, 3), lasts=(8, 8), power=(0.08, 0.16), dispel="magic", school="shadow", answer="dispel it (magic)"),

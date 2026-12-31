@@ -21,14 +21,14 @@ class FleaLandlord(Patterned):
              M("stack", "Itchy All Over", heroic=True, at="back", every=(0, 4), first=2, cap=(0, 3), lasts=(8, 8), power=(0, 0.15), dispel="disease", school="nature", answer="dispel it (disease)")]
 
 
-@boss("The Bell She Lost")
+@boss("The Lost Bell")
 class LostBell(Patterned):
     KIT = (1.0, 1.2)
     MECHS = [M("row", "Rings and Rings", every=(6, 4), first=3, turns=2, power=(0.35, 1.2), school="physical"),
              M("soak", "Wakes Her Up", heroic=True, every=(0, 6), first=5, turns=2, power=(0, 1.7), school="physical")]
 
 
-@boss("The Burr in Her Side")
+@boss("The Great Burr")
 class Burr(Patterned):
     KIT = (1.0, 1.25)
     PHASES = (0.35,)
@@ -38,7 +38,7 @@ class Burr(Patterned):
              M("absorb", "Grows Right Over You", heroic=True, every=(0, 6), first=4, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.5), school="nature")]
 
 
-@boss("The Rat She Never Caught")
+@boss("The Uncaught Rat")
 class DreamMouse(Patterned):
     KIT = (0.9, 1.15)
     MECHS = [M("soak", "Gets Away With You", every=(6, 5), first=2, turns=2, power=(1.0, 1.7), school="shadow"),
@@ -46,14 +46,14 @@ class DreamMouse(Patterned):
              M("blow", "Turns Round", at="tank", every=(7, 6), first=5, turns=2, power=(1.4, 2.2), spill=(0.3, 0.45))]
 
 
-@boss("The Nutcracker, Off Duty")
+@boss("The Nutcracker")
 class Nutcracker(Patterned):
     KIT = (1.0, 1.2)
     MECHS = [M("blow", "Clack, Clack", at="tank", every=(6, 4), first=3, turns=2, power=(0.6, 2.3), spill=(0, 0.4)),
              M("wall", "Stands to Attention", heroic=True, every=(0, 6), first=4, power=(0, -0.6), turns=2, thorns=(0, 0.25))]
 
 
-@boss("The Joke That Nobody Got")
+@boss("The Bad Joke")
 class NobodyGotIt(Patterned):
     KIT = (1.0, 1.2)
     MECHS = [M("row", "Tells It to the Whole Room", every=(6, 4), first=3, turns=2, power=(0.35, 1.2), school="physical"),

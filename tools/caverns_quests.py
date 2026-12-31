@@ -96,7 +96,7 @@ FETCH_DROPS = {
     "Cracklight Scout": [("cvq_fel_tally", "Scout's Tally Stick", "A stick with notches cut into it. They're in groups of a hundred, and it's a very long stick.")],
     "Road Sentinel": [("cvq_moonglass", "Moon-Glass Edge", "A strip of clear glass with an edge on it that'd shave a peach. It's off a sentinel's blade.")],
     # ---- the Quiet Azeroth
-    "Unarrived Traveller": [("cvq_unsent_letter", "Letter to Nobody", "It's got a stamp on it, and a street, and the name of a town, and none of those are places. The envelope's never been opened.")],
+    "Unarrived Traveller": [("cvq_unsent_letter", "Unaddressed Letter", "It's got a stamp on it, and a street, and the name of a town, and none of those are places. The envelope's never been opened.")],
     "Unarrived Builder": [("cvq_house_plan", "Plan of a House", "A pencil drawing of a small house with a blue door. Somebody's written 'kitchen gets the morning sun' in the corner.")],
     "Fever-Struck Boar": [("cvq_quiet_bacon", "Good Side of Boar", "The fever hadn't got into this end of it. It's a very ordinary piece of pork, and it smells of home.")],
     "Quiet Coast Crawler": [("cvq_quiet_shell", "Plain Grey Shell", "It's a crab shell. There's nothing the matter with it at all.")],

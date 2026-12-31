@@ -44,9 +44,9 @@ QUESTS = [
       "You might take your hat off, if you've got one.",
       "They've gone down smiling, all of them. I don't get that very often.\n\nThis came up on the bank after they'd gone, and it's bone dry. I've lived beside water for my whole life, and I've never seen it give anybody something dry.", None, POOL="barrens"),
     q("the_first_time_he_ran", "The Bounty With Your Face On It", "crossroads_bounty_reader", "crossroads", 15, 2,
-      "Don't look at the board. No, don't, look at me. Act as if I'm telling you about my knee.\n\nThere's a new one up. It's got your face on it, and it's a good likeness, and it's from the centaur. They've clubbed together. It's nine kodo and a drum, and that's more than they've ever put up for anybody. There's a rider called Orrag, Who Kept Count, and he was a colt when you first came down this road, and he's written down every one of them that you ever killed. He's coming to the crossroads to collect. "
+      "Don't look at the board. No, don't, look at me. Act as if I'm telling you about my knee.\n\nThere's a new one up. It's got your face on it, and it's a good likeness, and it's from the centaur. They've clubbed together. It's nine kodo and a drum, and that's more than they've ever put up for anybody. There's a rider called Orrag, and he was a colt when you first came down this road, and he's written down every one of them that you ever killed. He's coming to the crossroads to collect. "
       "I'd have thought that you'd like to meet him outside.",
-      [fight("the_count", "Meet Orrag, Who Kept Count, on the road outside the Crossroads")],
+      [fight("the_count", "Meet Orrag, on the road outside the Crossroads")],
       "I tore the bottom off it, so nobody else can claim it. That's a crime, by the way.",
       "He'd a string of beads with him. One for each of them. I've got it here, somebody picked it up. It's as long as this table.\n\nI don't know what you do with a thing like that. I'd thought of putting it up on the board. It'd be a bounty that nobody could take.", None, POOL="count"),
     q("somebody_elses_hero", "Who Saved Far Watch?", "farwatch_officer", "northern_barrens", 16, 4,
@@ -185,7 +185,7 @@ TOPICS = {
 }
 
 FIGHTS = {
-    "the_count": dict(zone="Central Barrens", door="Crossroads", level=16, waves=[["Kolkar Marauder", "Kolkar Stormer"], ["Kolkar Taskmaster", "Kolkar Marauder", "Orrag, Who Kept Count"]], where="the road outside the Crossroads",
+    "the_count": dict(zone="Central Barrens", door="Crossroads", level=16, waves=[["Kolkar Marauder", "Kolkar Stormer"], ["Kolkar Taskmaster", "Kolkar Marauder", "Orrag"]], where="the road outside the Crossroads",
                       intro="He's stopped his riders a good way back from the gate, so that nobody'll be hurt who isn't on the list. He's got a long string of beads, and he holds it up so that you can see it.",
                       between=["\"I was going to say all of their names,\" says Orrag. \"I practiced it. It takes too long.\" He puts the beads down on a flat stone, out of the way."],
                       won="The rest of them don't run. They come up in twos and they pick him up, and one of them looks at you and touches his own chest, and he doesn't take the beads."),
@@ -193,18 +193,18 @@ FIGHTS = {
                        intro="They come down off the top of it head first, without any sound at all. A long way behind them, on the other side, somebody's halfway through a line about a girl and a gate.",
                        between=["He's very big, and he's wearing half of a drum major's coat. He opens his mouth, and what comes out of it's the next line, and it's perfectly in tune."],
                        won="He's still humming when he stops moving. It takes you a while to notice that the humming's coming from over the wall."),
-    "the_saw": dict(zone="The Gilded Canopy", door="Loftwood", level=15, waves=[["Gnawed Rotbark", "Gnawer Root-Borer", "Gnawer Root-Borer"], ["What the Hauler Turned Into"]], where="the roots below Loftwood",
+    "the_saw": dict(zone="The Gilded Canopy", door="Loftwood", level=15, waves=[["Gnawed Rotbark", "Gnawer Root-Borer", "Gnawer Root-Borer"], ["The Changed Hauler"]], where="the roots below Loftwood",
                     intro="You can hear the saw. It runs for a bit, and it catches, and it runs again. Everything in the Rootward that can walk is walking away from it, and it's coming this way.",
                     between=["It pushes two trees apart to look at you. There's a bird's nest in its shoulder, with a bird in it, and it's holding that arm very still."],
                     won="It lowers itself down onto its knees, and it sets its good hand flat on the ground, and the saw runs down. The bird hasn't moved."),
 }
 BOSSES = {
-    "Orrag, Who Kept Count": ("humanoid_warrior", 16, 1.8, "centaur_3", "boss", "physical", ["Counting Spear", "One for Each", "Won't Lose His Place"], "The Last Bead"),
+    "Orrag": ("humanoid_warrior", 16, 1.8, "centaur_3", "boss", "physical", ["Counting Spear", "One for Each", "Won't Lose His Place"], "The Last Bead"),
     "The Chorusmaster": ("humanoid_rogue", 19, 1.9, "worgen_2", "boss", "physical", ["Claw on the Beat", "Second Verse", "From the Top"], "Everybody Now"),
-    "What the Hauler Turned Into": ("elemental_bruiser", 15, 1.8, "cs_rotbark_treant", "boss", "nature", ["Saw Arm", "Drops a Bough", "Mends With Bark"], "Fells Whatever's Next"),
+    "The Changed Hauler": ("elemental_bruiser", 15, 1.8, "cs_rotbark_treant", "boss", "nature", ["Saw Arm", "Drops a Bough", "Mends With Bark"], "Fells Whatever's Next"),
 }
 TUNE = {"the_count": (0.8, 0.6), "the_chorus": (0.9, 0.55), "the_saw": (0.75, 0.8)}                     # tools/sim_quest_fight.py --level
-BOSS_TUNE = {"Orrag, Who Kept Count": (1.6, 0.9), "The Chorusmaster": (1.6, 0.9), "What the Hauler Turned Into": (1.7, 0.9)}
+BOSS_TUNE = {"Orrag": (1.6, 0.9), "The Chorusmaster": (1.6, 0.9), "The Changed Hauler": (1.7, 0.9)}
 
 
 def _a(k):

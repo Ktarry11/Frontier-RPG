@@ -2,7 +2,7 @@
 Hand-built: Tordenvik's dungeon and its two caves (docs/tordenvik_brief.md, 27 Dec 2026).
 
 THE JAR HOUSE (208x220), level 60 ........ six hundred years of lightning, on shelves, with the year on
-    The Loading Floor   The Bottling Room  1 the Bottler   The First Shelves  2 Old Crackle   The Long Shelves  3 Flash, and After
+    The Loading Floor   The Bottling Room  1 the Bottler   The First Shelves  2 Old Crackle   The Long Shelves  3 Lightning Flash
     The Mast Room  4 the Mast   The Cloud Door  5 the Storm Queen   The Empties (heroic only)
 WHERE IT WENT IN (132x120), level 60 ..... under the Glass Wood, and it's all roots, and the roots are glass
 WHERE THE THUNDER GOES (128x112), level 60 it's got to go somewhere
@@ -104,7 +104,7 @@ PLANS[JARS] = dict(
     floor_shapes={"sh1": ("shelf", _shelves(150, 188, 146, 5, 6.4)), "sh2": ("shelf", _shelves(76, 96, 98, 7, 7.0)), "sh3": ("shelf", _shelves(112, 132, 98, 7, 7.0)), "vat": ("slab", _disc(38, 162, 12, 9.6)), "vat2": ("jar", _disc(38, 162, 8.4)), "ring": ("coil", _disc(36, 88, 17, 15.4)), "ring2": ("coil", _disc(36, 88, 9, 7.8)), "burn": ("scorch", _disc(36, 88, 6.6)),
                   "fork": ("jar", _forked(104, 42, 7, 25, .9, 3)), "door": ("cloud", lambda x, y: np.minimum(26 - y + 1.6 * np.sin(x * .35), 30 - np.abs(x - 104))), "sill": ("slab", lambda x, y: np.minimum(1.0 - np.abs(y - 27.4 - 1.6 * np.sin(x * .35)), 30 - np.abs(x - 104)))},
     glows=[("rock", (150, 190, 255), 5.0, .14), ("iron", (255, 200, 130), 4.0, .06)],
-    bosses=[(38, 164, "The Bottler"), (168, 160, "Old Crackle, In Since the First Year"), (104, 122, "Flash, and After"), (36, 90, "The Mast That's Had Enough"), (104, 46, "The Storm Queen, Come for Her Children"), (175, 80, "The Quiet Afterward")], final="The Storm Queen, Come for Her Children",
+    bosses=[(38, 164, "The Bottler"), (168, 160, "Old Crackle"), (104, 122, "Lightning Flash"), (36, 90, "The Splintered Mast"), (104, 46, "The Storm Queen"), (175, 80, "The Quiet Afterward")], final="The Storm Queen",
     dressing=[("cs_storm_rod", x, y, 7, "core") for x, y in ((90, 196), (118, 196), (22, 152), (54, 172), (82, 60), (126, 60))] + [("sc_street_lamp", 84, 144, 6, "core"), ("sc_street_lamp", 124, 144, 6, "core"), ("sc_freight_sledge", 116, 204, 6, "core"), ("vy_lightning_spire", 36, 80, 14, "core"), ("vy_lightning_spire", 74, 44, 12, "core"), ("vy_lightning_spire", 134, 44, 12, "core"), ("sc_crates_small", 188, 90, 5, "core"), ("sc_loom", 164, 70, 5, "core")], bits=[], chests=[(20, 176), (186, 172), (18, 76)],
 )
 PLANS[WENTIN] = dict(
@@ -113,7 +113,7 @@ PLANS[WENTIN] = dict(
     links=[([(66, 106), (66, 119)], 12, "dirt"), ([(54, 96), (34, 78)], 11, "dirt"), ([(78, 96), (98, 76)], 11, "dirt"), ([(66, 94), (66, 54)], 10, "glass"), ([(34, 58), (46, 46)], 10, "glass"), ([(98, 56), (86, 46)], 10, "glass")],
     pools=[], water=(FE + "sea_mid", 1.0, TH + "river_stones", .8), floors={"dirt": (FE + "loam_roots", .92), "glass": (TH + "basalt", 1.05), "vein": (SKY + "vy_lightning_glass_clean", 1.35), "root": (TH + "glacier_ice", 1.05)}, walls={"wall": (FE + "loam_roots", .56)},
     floor_shapes={"fork": ("vein", _forked(66, 38, 9, 27, 1.0, 5)), "r1": ("root", _forked(28, 68, 5, 12, .5, 2)), "r2": ("root", _forked(104, 66, 5, 12, .5, 7)), "r3": ("root", _forked(66, 100, 5, 13, .5, 11)), "trunk": ("root", _disc(66, 38, 5))},
-    glows=[("glass", (160, 214, 255), 5.0, .22)], bosses=[(66, 42, "The Oak That's All Glass")], final="The Oak That's All Glass", fixed_spawns=False, dressing=[("cs_crystal_tree_blue", 44, 30, 9, "core"), ("cs_crystal_tree_blue", 88, 30, 9, "core")], bits=[], chests=[(20, 74), (112, 72)],
+    glows=[("glass", (160, 214, 255), 5.0, .22)], bosses=[(66, 42, "The Glass Oak")], final="The Glass Oak", fixed_spawns=False, dressing=[("cs_crystal_tree_blue", 44, 30, 9, "core"), ("cs_crystal_tree_blue", 88, 30, 9, "core")], bits=[], chests=[(20, 74), (112, 72)],
 )
 PLANS[THUNDER] = dict(
     seed=12153,
@@ -121,7 +121,7 @@ PLANS[THUNDER] = dict(
     links=[([(64, 98), (64, 111)], 12, "rock"), ([(76, 88), (94, 74)], 11, "rock"), ([(52, 88), (32, 70)], 11, "rock"), ([(96, 52), (84, 42)], 11, "rock"), ([(32, 50), (44, 40)], 11, "rock")],
     pools=[], water=(FE + "sea_mid", 1.0, TH + "river_stones", .8), floors={"rock": (TH + "basalt", 1.40), "line": (TH + "basalt", .60), "ring": (TH + "river_stones", 1.1)}, walls={"wall": (TH + "basalt", .74)},
     floor_shapes={"hex": ("line", _hexes(64, 60, 90, 3.4, .20)), **contours("roll", [(64, 33, 21, 12)], [("ring", 1.0), ("rock", .86), ("ring", .56), ("rock", .42)], .08, 6)},
-    glows=[("rock", (170, 180, 230), 4.0, .08)], bosses=[(64, 36, "The One Who Comes After")], final="The One Who Comes After", fixed_spawns=False, dressing=[("th_gong", 52, 90, 6, "core"), ("th_gong", 76, 90, 6, "core")], bits=[], chests=[(108, 70), (18, 64)],
+    glows=[("rock", (170, 180, 230), 4.0, .08)], bosses=[(64, 36, "The Thunder Follower")], final="The Thunder Follower", fixed_spawns=False, dressing=[("th_gong", 52, 90, 6, "core"), ("th_gong", 76, 90, 6, "core")], bits=[], chests=[(108, 70), (18, 64)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 JT, SP, LB, WH = "Jar With Legs", "Shelf-Spark", "Labeler on the Night Shift", "Wire Hound"

@@ -38,7 +38,7 @@ OUT = ROOT / "data/loot/raid_underforge_loot.json"
 TOKENS = ROOT / "data/items/set_tokens.json"
 SKARN, VEY, SENT = "Skarnvald, the Gate-Thane", "Skald-Chief Vey'thrar", "The Foundry Sentinel"
 CALYX, CORV, KAED = "Calyx, the Living Crucible", "Corvane the Grafted", "Lancer Prime Kaedris"
-ILV, THRUN = "Forgemaster Ilvane Ostra", "Thrundvar, the Engine That Hungers"
+ILV, THRUN = "Forgemaster Ilvane Ostra", "Thrundvar"
 
 #: THE T1 TOKEN (Kyle, 13 Dec 2026): "Actually chest." Thrundvar alone carries it, guaranteed, its armour type rolled
 #: from all four.

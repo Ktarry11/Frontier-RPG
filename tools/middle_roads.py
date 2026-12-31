@@ -138,7 +138,7 @@ QUESTS = [
     q("the_second_warden", "The Ring Wants a Warden", "arathi_ring_scholar", "arathi_central", 34, 2,
       "Four circles, one line. You put down the Ring Warden for me, and I wrote a very good paper about it. I'm afraid that I left something out of the paper.\n\nIt was a job, being the Warden. It wasn't a monster, it was a post, and you made a vacancy. It's been open ever since, and the Ring's been looking for somebody who'd do. It's had a stag, and it had a tinker for a while. It's just found itself an ogre. He was called Dunmog, and he was the stupidest one in the hall, and he used to carry the water. He's holding up the stones now, and he's got light coming out of his mouth. "
       "He's asked for you by name. He's very sorry about it, and he says that it hurts.",
-      [fight("the_warden", "Go to Dunmog, Who Was Given the Ring, outside Hammerfall")],
+      [fight("the_warden", "Go to Dunmog, outside Hammerfall")],
       "I've worked out how to close the post. I need about as long as it'd take you to hit an ogre a good many times.",
       "It's shut, and there's nobody needed. I've written VACANCY WITHDRAWN on the big stone, in chalk, and I felt it go.\n\nHe's all right! He's sitting up. He wants to know who's been bringing the water.", None, POOL="ring"),
     q("ambrose_supper", "Supper's at Six", "mh_josette", "menethil_harbor", 33, 1,
@@ -171,21 +171,21 @@ TOPICS = {
 }
 
 FIGHTS = {
-    "the_deed": dict(zone="Eastern Hillsbrad", door="Tarren Mill", level=27, waves=[["Syndicate Bandit", "Syndicate Bandit", "Syndicate Spellbinder"], ["Durnholde Watchman", "Syndicate Spellbinder", "Edric Vaun, Who Had the Papers"]], where="the road outside Tarren Mill",
+    "the_deed": dict(zone="Eastern Hillsbrad", door="Tarren Mill", level=27, waves=[["Syndicate Bandit", "Syndicate Bandit", "Syndicate Spellbinder"], ["Durnholde Watchman", "Syndicate Spellbinder", "Edric Vaun"]], where="the road outside Tarren Mill",
                      intro="He's brought a folding desk. He's set it up in the middle of the road, and he's got the deed on it with a stone at each corner. \"I'd like it noted,\" he says, \"that I asked nicely.\"",
                      between=["\"You'll be hearing from me about the wages,\" says Edric Vaun, looking at the men on the ground. He takes his spectacles off, and he folds them up, and he turns out to have a mace."],
                      won="The desk's gone over. The deed blows across the road and fetches up against the wheel of a hay cart, and nobody goes after it."),
-    "the_warden": dict(zone="Arathi Central", door="Hammerfall", level=35, waves=[["Bound Sentinel", "Ring Wisp", "Bound Sentinel"], ["Dunmog, Who Was Given the Ring"]], where="the stones on the road outside Hammerfall",
+    "the_warden": dict(zone="Arathi Central", door="Hammerfall", level=35, waves=[["Bound Sentinel", "Ring Wisp", "Bound Sentinel"], ["Dunmog"]], where="the stones on the road outside Hammerfall",
                        intro="He's very big, and he's holding a stone in each hand as if they were buckets. There's light coming out between his teeth. \"Dunmog sorry,\" he says. \"It make Dunmog stand up straight.\"",
                        between=["The little lights all go into him, one after another, and he makes a small noise each time. \"Is a lot,\" says Dunmog. \"Please hit Dunmog now.\""],
                        won="It goes out of him all at once, straight up, like a flock of birds. He sits down in the road with a bump. \"Oh,\" says Dunmog. \"Is quiet in there now.\""),
 }
 BOSSES = {
-    "Edric Vaun, Who Had the Papers": ("humanoid_warrior", 27, 1.9, "bandit_human_1", "boss", "physical", ["Notary's Mace", "Clause Four", "Calls the Bailiffs"], "Notice to Quit"),
-    "Dunmog, Who Was Given the Ring": ("elemental_bruiser", 35, 2.0, "ogre_1", "boss", "arcane", ["Swings a Stone", "Light Through the Teeth", "Stands Up Straighter"], "Drops Both Stones"),
+    "Edric Vaun": ("humanoid_warrior", 27, 1.9, "bandit_human_1", "boss", "physical", ["Notary's Mace", "Clause Four", "Calls the Bailiffs"], "Notice to Quit"),
+    "Dunmog": ("elemental_bruiser", 35, 2.0, "ogre_1", "boss", "arcane", ["Swings a Stone", "Light Through the Teeth", "Stands Up Straighter"], "Drops Both Stones"),
 }
 TUNE = {"the_deed": (1.0, 1.15), "the_warden": (1.0, 1.4)}                     # tools/sim_quest_fight.py --level
-BOSS_TUNE = {"Edric Vaun, Who Had the Papers": (1.8, 1.4), "Dunmog, Who Was Given the Ring": (2.0, 1.4)}
+BOSS_TUNE = {"Edric Vaun": (1.8, 1.4), "Dunmog": (2.0, 1.4)}
 
 
 def _a(k):

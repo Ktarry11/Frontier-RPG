@@ -68,7 +68,7 @@ PLANS[MUSTER] = dict(
     floor_shapes={"b1": ("bench", _benches(150, 188, 130, 6, 7.4)), "b2": ("bench", _benches(82, 97, 104, 6, 7.6)), "b3": ("bench", _benches(111, 126, 104, 6, 7.6)), "fire": ("fire", _slab(100.4, 104, 107.6, 142)), "mat": ("rug", _slab(92, 194, 116, 204)), "high": ("table", _slab(74, 40, 134, 46)), "carpet": ("rug", _slab(99, 48, 109, 62)),
                   **heaps("silt", [("silt", 128, 60, 9), ("silt", 74, 56, 8), ("silt", 148, 168, 8), ("silt", 120, 146, 7), ("silt", 84, 100, 7), ("silt", 50, 164, 7)], 51), **contours("rust", [(34, 86, 16, 13)], [("rust", 1.0), ("stone", .80), ("rust", .55), ("stone", .36)], .08, 6), "win": ("sky", _disc(172, 78, 7.4)), "winl": ("lip", _disc(172, 78, 9.4, 7.4))},
     glows=[("plank", (255, 210, 140), 4.0, .04)],
-    bosses=[(104, 192, "The Signpost That Got In First"), (40, 154, "The Butter That Nobody Came Back For"), (168, 150, "Sergeant Hauk, Still Calling the Roll"), (36, 88, "The Nail That Kept On Growing"), (104, 50, "The Recruiter, Very Well Preserved"), (172, 86, "The Wrong Pool, From Underneath")], final="The Recruiter, Very Well Preserved",
+    bosses=[(104, 192, "The Sunken Signpost"), (40, 154, "The Bog Butter"), (168, 150, "Sergeant Hauk"), (36, 88, "The Overgrown Nail"), (104, 50, "The Recruiter"), (172, 86, "The Wrong Pool")], final="The Recruiter",
     dressing=[("sc_long_table", 90, 54, 6, "core"), ("sc_long_table", 120, 54, 6, "core"), ("sc_royal_bench", 104, 34, 8, "core"), ("sc_brazier", 76, 34, 6, "core"), ("sc_brazier", 132, 34, 6, "core"), ("th_war_banner", 86, 30, 8, "core"), ("th_war_banner", 122, 30, 8, "core"), ("sc_street_lamp", 98, 150, 6, "core"), ("sc_street_lamp", 110, 150, 6, "core"), ("th_shield_rack", 20, 78, 6, "core"), ("sc_armory", 36, 76, 9, "core"), ("sc_barrel_rack", 52, 144, 5, "core"), ("fe_dead_snag", 188, 86, 9, "core")], bits=[], chests=[(20, 162), (190, 168), (14, 98)],
 )
 PLANS[GROWS] = dict(
@@ -77,7 +77,7 @@ PLANS[GROWS] = dict(
     links=[([(24, 98), (24, 111)], 12, "red"), ([(36, 76), (52, 62)], 11, "red"), ([(72, 62), (94, 76)], 11, "red"), ([(74, 48), (86, 38)], 11, "crust"), ([(104, 70), (102, 44)], 11, "crust")],
     pools=[(108, 78, 6, 4, 0)], water=(TH + "bog_iron", .72, FE + "river_mud", .7), floors={"red": (TH + "red_clay", .74), "crust": (TH + "bog_iron", 1.0), "vein": (TH + "iron_plates", .95), "band": (TH + "bog_iron", .74)}, walls={"wall": (TH + "red_clay", .40)},
     floor_shapes={**contours("grow", [(98, 30, 18, 12)], [("band", 1.0), ("crust", .84), ("band", .62), ("crust", .46), ("vein", .26)], .10, 4), **contours("g2", [(62, 54, 12, 9)], [("band", 1.0), ("red", .72), ("band", .44), ("red", .28)], .10, 8), **contours("g3", [(26, 84, 11, 9)], [("band", 1.0), ("red", .72)], .12, 9)},
-    glows=[("crust", (255, 140, 70), 4.0, .10)], bosses=[(98, 34, "What Comes Back by Morning")], final="What Comes Back by Morning", fixed_spawns=False, dressing=[("sn_scaffold", 16, 82, 8, "core"), ("th_giant_cart", 38, 90, 6, "core")], bits=[], chests=[(114, 86), (70, 60)],
+    glows=[("crust", (255, 140, 70), 4.0, .10)], bosses=[(98, 34, "The Returning Dead Weight")], final="The Returning Dead Weight", fixed_spawns=False, dressing=[("sn_scaffold", 16, 82, 8, "core"), ("th_giant_cart", 38, 90, 6, "core")], bits=[], chests=[(114, 86), (70, 60)],
 )
 PLANS[BANK] = dict(
     seed=13353,
@@ -85,10 +85,10 @@ PLANS[BANK] = dict(
     links=[([(66, 94), (66, 107)], 12, "mud"), ([(56, 84), (40, 70)], 11, "mud"), ([(76, 84), (98, 70)], 11, "mud"), ([(32, 48), (44, 38)], 11, "clay"), ([(100, 50), (88, 40)], 11, "clay")],
     pools=[(66, 24, 11, 5, 0), (22, 56, 6, 4, 0)], water=(FE + "reed_water", .84, FE + "river_deep", .6), floors={"mud": (FE + "river_mud", .96), "clay": (FE + "loam_roots", .84), "slick": (FE + "river_mud", 1.24), "moss": (FE + "mist_moss", .90)}, walls={"wall": (FE + "loam_roots", .48)},
     floor_shapes={"trail": ("slick", _wiggle(66, 34, 34, 27, 5.5, 1.5, .20)), "trail2": ("slick", _wiggle(66, 88, 88, 14, 2.4, 1.2, .3)), **contours("bed", [(66, 32, 20, 11)], [("moss", 1.0), ("clay", .78)], .12, 6)},
-    glows=[("clay", (170, 210, 190), 4.0, .06)], bosses=[(66, 38, "The Eel Who Knows Where Everybody Went")], final="The Eel Who Knows Where Everybody Went", fixed_spawns=False, dressing=[("fe_nurse_log", 78, 92, 4, "core"), ("stv_rowboat", 28, 66, 4, "core")], bits=[], chests=[(114, 66), (18, 66)],
+    glows=[("clay", (170, 210, 190), 4.0, .06)], bosses=[(66, 38, "The Drowning Eel")], final="The Drowning Eel", fixed_spawns=False, dressing=[("fe_nurse_log", 78, 92, 4, "core"), ("stv_rowboat", 28, 66, 4, "core")], bits=[], chests=[(114, 66), (18, 66)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-BS, BD, SI, ME = "Brown Soldier", "Brown Drummer", "Silt That Got Up", "Muster Eel"
+BS, BD, SI, ME = "Brown Soldier", "Brown Drummer", "Walking Silt", "Muster Eel"
 TRASH = {MUSTER: [(94, 200, (BS, BS, SI)), (116, 198, (BS, SI, BS)), (70, 178, (ME, ME, SI)), (138, 178, (BS, BD, BS)), (28, 160, (SI, SI, ME)), (50, 144, (ME, SI, ME)), (156, 164, (BS, BS, BD)), (182, 142, (BS, BD, BS, BS)), (156, 130, (BS, BS, BS)), (104, 168, (BS, BD, BS)), (70, 136, (SI, ME, SI)), (90, 126, (BS, BD, BS)), (118, 116, (BS, BS, BD, BS)), (66, 100, (SI, BS, SI)),
                   (22, 88, (BS, BS, SI)), (48, 78, (BS, SI, BS)), (144, 96, (ME, SI, ME)), (166, 68, (ME, ME, ME, SI)), (104, 80, (BD, BS, BS, BD)), (58, 60, (SI, BS, SI)), (80, 42, (BS, BD, BS)), (128, 42, (BS, BD, BS))]}
 

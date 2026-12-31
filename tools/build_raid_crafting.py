@@ -200,7 +200,7 @@ GEAR = [
     ("fb_tanners_masterpiece", FB, "tailoring", "The Tanner's Masterpiece", "chest", A, "cloth", "shadow", "Skorrag the Tanner",
      "It's cloth. Everybody asks, so it's written on the label.", None),
     ("fb_nahari_recurve", FB, "woodworking", "Recurve of the Risen Huntress", "ranged", W, "bow", "hunter_crit",
-     "Nahari, the Huntress Who Rises", "It's been broken twice and it's grown back stronger both times.", None),
+     "Nahari", "It's been broken twice and it's grown back stronger both times.", None),
     ("fb_strung_totem", FB, "woodworking", "The Strung Totem", "ranged", W, "totem", "tide_healer", "Oroken, the Strung Shaman",
      "It hangs from your belt on four little chains, and it's never still.",
      hot("on_heal_cast", 15, 3, "fb_strung_totem", "Strung Up", 4, 1.8,

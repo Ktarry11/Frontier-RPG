@@ -126,12 +126,12 @@ ZONES["the_first_morning"] = dict(name="The First Morning", sets=[
             "All three, to the hair! The ground hasn't shifted an inch in a week, and it's not even finished. Marks are under the board."),
     ],
     [
-        wanted("mother_small", "Wanted: The Mother of Everything Small",
+        wanted("mother_small", "Wanted: Mother of Vermin",
                "Neat, and pressed very hard: she's minded the hollow since before I came, and I'd have trusted her with my own. Then the "
                "fever got into her. She thinks that they're all in danger now, and that everybody's come to take them, and she's right on "
                "top of them in there and she won't let one of them out to drink. I can't do it. I've tried twice. Signed, Halle Windmere, "
                "the Nursery.",
-               "The Mother of Everything Small", "Kill the Mother of Everything Small in the Nursery", SHORE,
+               "Mother of Vermin", "Kill the Mother of Everything Small in the Nursery", SHORE,
                "Take a group, and do it quickly, and mind where you're putting your feet.",
                "They've all been down to the water. They keep on looking round for her, so I've sat where she used to sit. There's a large pouch for you."),
         kills("road_to_hills", "Eight Days of Soup",

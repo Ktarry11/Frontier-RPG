@@ -229,7 +229,7 @@ LAYOUTS["The Night Hall"] = [
     Level((224, 206), (112, 205), (112, 197), {
         "The Edge of the Trees": (lobes((112, 166, 22, 15)), None, "snow"),
         "The High Seat": (lobes((112, 40, 29, 26)), (112, 40)),
-        **{n: (lobes((x, y, 14, 11)), None, "snow") for n, x, y in (("The Wrong Turning", 20, 112), ("The Lamp That's Out", 17, 68), ("Somebody's Mitten", 32, 24),
+        **{n: (lobes((x, y, 14, 11)), None, "snow") for n, x, y in (("The Wrong Turning", 20, 112), ("The Dead Lamp", 17, 68), ("Somebody's Mitten", 32, 24),
                                                                    ("The Other Wrong Turning", 204, 112), ("The Snowed-Up Cart", 207, 68), ("The Owl's Tree", 192, 24))}},
         [([(112, 170), (112, 204)], 12, "snow"), (_L, 11, "snow"), ([(224 - x, y) for x, y in _L], 11, "snow")] +
         [([(a if s else 224 - a, b), (c if s else 224 - c, d)], 8, "snow") for s in (1, 0) for a, b, c, d in ((62, 140, 18, 112), (46, 100, 12, 68), (54, 70, 30, 22))],

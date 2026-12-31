@@ -128,7 +128,7 @@ def main():
     from entities.loot_generator import LootGenerator
     from world.creature_manager import CreatureManager
     cm, gen = CreatureManager(), LootGenerator()
-    for run, boss in (("Ragefire Chasm", "Oggleflint"), ("Ragefire Chasm", "What Was Asleep on the Bottom")):
+    for run, boss in (("Ragefire Chasm", "Oggleflint"), ("Ragefire Chasm", "The Bottom Sleeper")):
         tm.mythic_locks = {}
         M.start(run, 0, tm)
         zone = M.WINGS[run]["zone"] if boss.startswith("What") else run

@@ -20,7 +20,7 @@ RAID = "longfall"
 
 
 class DeepBoss(HvalBoss):
-    THINGS = ("Shell He Got Out Of", "Lure of Moragh", "Harp of Drowned Hair", "Trident, Stuck Fast", "Stolen Voice")
+    THINGS = ("Shed Shell", "Lure of Moragh", "Harp of Drowned Hair", "Stuck Trident", "Stolen Voice")
 
 
 class DeepTrash(HvalTrash):
@@ -84,7 +84,7 @@ class Gholm(DeepBoss):
         self._shell()
 
     def short_start(self):
-        self.summon("Shell He Got Out Of", 1, role="short", hp=self.EMPTY, damage=0.0, row="front")
+        self.summon("Shed Shell", 1, role="short", hp=self.EMPTY, damage=0.0, row="front")
 
     def short_won(self):
         self.cracks, self.open_for = 0, 2
@@ -357,11 +357,11 @@ class Uthgar(DeepBoss):
     SCENES = {1: "lf_throne", 2: "lf_throne_still", 3: "lf_throne_hands"}
     MECHS = [M("blow", "Three at Once", every=4, first=2, at="tank", turns=2, power=1.3, answer="defensive cooldown"),
              M("stack", "Crushing Deep", every=3, first=1, at="tank", cap=5, power=0.03, school="frost", dispel="magic")]
-    SHORT = {"name": "Trident, Stuck Fast", "turns": 3, "guard": 0.8, "reward": 0.35, "open": "Empty-Handed", "fights": True, "job": "break it off before he gets it out"}
+    SHORT = {"name": "Stuck Trident", "turns": 3, "guard": 0.8, "reward": 0.35, "open": "Empty-Handed", "fights": True, "job": "break it off before he gets it out"}
     TURN, SWEEP, UNDER, SHAFT, PULL, BARE, HANDS, GRIP, HAND = 4, 0.3, 0.1, 0.055, 0.85, 20, 3, 0.06, 0.018
     NORMAL = {"turn": TURN, "sweep": SWEEP, "under": UNDER, "shaft": SHAFT, "pull": PULL, "bare": BARE, "hands": HANDS, "grip": GRIP, "hand": HAND}
     ATLAS = (("The Current Turns", "Every {v:turn} turns the front row's swept to the back and the back row's swept to the front, for 2 turns. It deals {dmg:sweep} Frost damage to whoever it leaves in front, halved if they're braced, and {dmg:under} a turn while they're there."),
-             ("Trident, Stuck Fast", "At 62% health he throws it. For up to 3 turns it's stuck in the keel, with {hp:shaft} health. Break it, and he deals {v:bare}% less damage from then on, and takes 35% more for 2 turns. If he gets it out again, everyone takes "
+             ("Stuck Trident", "At 62% health he throws it. For up to 3 turns it's stuck in the keel, with {hp:shaft} health. Break it, and he deals {v:bare}% less damage from then on, and takes 35% more for 2 turns. If he gets it out again, everyone takes "
                                      "{dmg:pull} damage."),
              ("Hold Them for Me", "Below 30% health, every {v:hands} turns a Drowned Hand takes hold of 1 person. It's got {hp:hand} health. Until you kill it they're held, for {dmg:grip} damage a turn."))
 
@@ -378,7 +378,7 @@ class Uthgar(DeepBoss):
             self.start_short()
 
     def short_start(self):
-        self.summon("Trident, Stuck Fast", 1, role="short", hp=self.SHAFT, damage=0.0, row="front")
+        self.summon("Stuck Trident", 1, role="short", hp=self.SHAFT, damage=0.0, row="front")
 
     def short_won(self):
         self.broke = True
@@ -492,7 +492,7 @@ class LongGulper(DeepTrash):
     MECHS = [M("ramp", "Room for More", per=9, cap=6), M("row", "Whole Front of the Queue", every=4, first=2, turns=2, power=0.34)]
 
 
-@boss("Deckhand Who Went Over")
+@boss("Drowned Deckhand Ghost")
 class DeckhandOver(DeepTrash):
     """He holds on. He's been holding on ever since."""
     HELLO = ("\"Is it still going?\" says the deckhand. \"The ship. Did they stop for us?\"",)
@@ -508,7 +508,7 @@ class DeckhandOver(DeepTrash):
 
 
 # ====================================================================== the trash: the ship
-@boss("Somebody's Lost Voice")
+@boss("Lost Voice")
 class LostVoice(DeepTrash):
     """It says your name before you can. Put it down and everybody gets their breath back."""
     HELLO = ("\"Hello?\" says something. There's nobody there. \"Hello? It's only me.\"",)

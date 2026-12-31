@@ -2,8 +2,8 @@
 Hand-built: Madderfell's dungeon and its two caves (docs/colorless_country_brief.md, 26 Dec 2026).
 
 THE VAT HOUSE (188x180), level 45-47 ... a ring of great rooms with the loom in the middle of it. You go all the way round, red and then yellow and then blue, before there's a way in.
-    The Drying Hall    The Red Room  1 What Settled in the Red Vat    The Yellow Room  2 The Mordant    The Blue Room  3 Blue-Handed Orrin    The Pattern Room  4 Isaure Vell, Master Dyer    The Loom  5 The Cloth of Every Color
-    The Cloth Store (heroic only)  The Moth That Found It
+    The Drying Hall    The Red Room  1 The Red Vat Sludge    The Yellow Room  2 The Mordant    The Blue Room  3 Blue-Handed Orrin    The Pattern Room  4 Isaure Vell, Master Dyer    The Loom  5 The Cloth of Every Color
+    The Cloth Store (heroic only)  The Cloth Moth
 THE HARE WARREN (128x112), level 44-45 ... white tunnels in the chalk, and it's brighter in there than it is outside
 THE OCHRE PIT (120x116), level 45-46 ..... they dug for yellow, and then for red, and then they broke through into something
 
@@ -47,7 +47,7 @@ PLANS[VATS] = dict(
     pools=[(164, 48, 6, 4, 0), (136, 68, 5, 3, 0)], water=(CC + "blue_dye", .9, CC + "blue_dye", .7), solid_pools=0.8,
     floors={"boards": (CC + "grey_boards", .62), "flags": (CC + "grey_flags", .7), "linen": (CC + "linen", .66), "red": (CC + "red_flags", .8), "yellow": (CC + "yellow_flags", .72), "blue": (CC + "blue_flags", .85), "every": (CC + "every_color", .85), "red_dye": (CC + "red_dye", .95), "yellow_dye": (CC + "yellow_dye", .9)}, walls={"wall": (CC + "grey_wall", .42)},
     glows=[("red", (255, 80, 70), 5.0, .26), ("yellow", (255, 220, 90), 5.0, .22), ("red_dye", (255, 60, 50), 4.0, .3), ("yellow_dye", (255, 225, 70), 4.0, .3), ("blue", (90, 150, 255), 5.0, .28), ("every", (255, 240, 220), 6.0, .24), ("linen", (230, 235, 245), 3.0, .1)],
-    bosses=[(36, 124, "What Settled in the Red Vat"), (40, 60, "The Mordant"), (150, 58, "Blue-Handed Orrin"), (156, 124, "Isaure Vell, Master Dyer"), (94, 106, "The Cloth of Every Color"), (96, 26, "The Moth That Found It")], final="The Cloth of Every Color",
+    bosses=[(36, 124, "The Red Vat Sludge"), (40, 60, "The Mordant"), (150, 58, "Blue-Handed Orrin"), (156, 124, "Isaure Vell, Master Dyer"), (94, 106, "The Cloth of Every Color"), (96, 26, "The Cloth Moth")], final="The Cloth of Every Color",
     dressing=[*each(7, ("cr_vat", 36, 114), ("cy_vat", 40, 48), ("cb_vat", 150, 44)), *each(9, ("cr_ring", 22, 114), ("cy_ring", 26, 48), ("cb_ring", 166, 60)), *each(8, ("cs_silk_stall", 94, 90)), *each(7, ("cs_open_hands_banner", 78, 96), ("cs_open_hands_banner", 110, 96)), *each(5, ("cc_washing_line", 80, 154), ("cc_washing_line", 108, 154), ("cc_washing_line", 80, 166), ("cc_washing_line", 108, 166), ("cc_washing_line", 60, 57), ("cc_washing_line", 116, 54)), *each(6, ("cs_scholar_desk", 156, 114))], bits=[], chests=[(20, 142), (170, 134), (114, 18)],
 )
 PLANS[WARREN] = dict(
@@ -56,7 +56,7 @@ PLANS[WARREN] = dict(
            "The Moot": room(poly((40, 14), (76, 10), (92, 24), (86, 46), (56, 52), (36, 38)), "chalk", edge=_CHALK), "_ring": room(lobes((64, 30, 14, 10)), "straw"), "_bank": room(lobes((58, 88, 12, 5)), "straw")},
     links=[([(22, 94), (44, 88)], 10, "chalk"), ([(84, 82), (100, 76)], 9, "chalk"), ([(44, 80), (28, 62)], 9, "chalk"), ([(64, 74), (66, 46)], 11, "chalk"), ([(28, 48), (44, 36)], 8, "chalk")],
     pools=[(74, 88, 4, 3, 0)], water=(CC + "chalk", 1.0, CC + "chalk", .9), solid_pools=0.6, floors={"chalk": (CC + "chalk", .95), "straw": (CC + "dust", .8)}, walls={"wall": (CC + "chalk_wall", .7)}, glows=[("chalk", (240, 245, 255), 4.0, .14)],
-    bosses=[(64, 30, "Old Jack, Who's Always Been White")], final="Old Jack, Who's Always Been White", fixed_spawns=False, dressing=[*each(8, ("cc_moonstone", 64, 18)), *each(5, ("cc_moonstone", 50, 24), ("cc_moonstone", 78, 24))], bits=[], chests=[(114, 78), (14, 50)],
+    bosses=[(64, 30, "Old Jack")], final="Old Jack", fixed_spawns=False, dressing=[*each(8, ("cc_moonstone", 64, 18)), *each(5, ("cc_moonstone", 50, 24), ("cc_moonstone", 78, 24))], bits=[], chests=[(114, 78), (14, 50)],
 )
 PLANS[OCHRE] = dict(
     seed=5703,
@@ -64,10 +64,10 @@ PLANS[OCHRE] = dict(
            "The Red Bottom": room(poly((22, 16), (56, 10), (74, 22), (72, 44), (46, 54), (20, 44)), "deep", edge=[("cs_split_outcrop", 4)]), "_dig": room(lobes((46, 32, 15, 11)), "ochre")},
     links=[([(88, 96), (60, 88)], 11, "ochre"), ([(100, 88), (102, 58)], 9, "ochre"), ([(40, 76), (44, 46)], 11, "deep")],
     pools=[(34, 88, 5, 3, 0)], water=(CC + "ochre_deep", 1.0, CC + "ochre_deep", .8), solid_pools=0.6, floors={"ochre": (CC + "ochre", .8), "deep": (CC + "ochre_deep", .8)}, walls={"wall": (CC + "ochre_wall", .55)}, glows=[("ochre", (255, 190, 90), 4.0, .16), ("deep", (255, 110, 70), 4.0, .2)],
-    bosses=[(46, 30, "What They Dug Past")], final="What They Dug Past", fixed_spawns=False, dressing=[*each(7, ("st_climbing_rig", 48, 18)), *each(3, ("tau_cook_fire", 96, 98))], bits=[], chests=[(106, 40), (20, 92)],
+    bosses=[(46, 30, "The Buried Clay")], final="The Buried Clay", fixed_spawns=False, dressing=[*each(7, ("st_climbing_rig", 48, 18)), *each(3, ("tau_cook_fire", 96, 98))], bits=[], chests=[(106, 40), (20, 92)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-VH, BG, LI, LS = "Vat Hand, Bleached Through", "Bleached Guard", "Lint", "Loom Spider"
+VH, BG, LI, LS = "Bleached Vat Hand", "Bleached Guard", "Lint", "Loom Spider"
 TRASH = {VATS: [(80, 160, 45, (VH, VH, LI, VH)), (108, 160, 45, (VH, BG, VH, LI)), (58, 144, 45, (LI, LI, LI, VH)), (28, 114, 45, (VH, VH, BG, VH)), (28, 92, 45, (BG, VH, BG, LI)), (28, 72, 45, (LI, VH, LI, VH)), (54, 66, 45, (VH, VH, VH, BG)), (76, 56, 46, (LS, LS, LI, LS)), (112, 56, 46, (BG, LS, BG, VH)), (138, 48, 46, (VH, LI, VH, BG)), (164, 64, 46, (LS, VH, LS, LI)),
                  (164, 92, 46, (BG, BG, LS, VH)), (146, 134, 46, (LS, LS, LS, LI)), (126, 116, 46, (BG, LS, BG, LS, LI)), (78, 98, 46, (LS, LI, LS, LI)), (110, 98, 46, (LI, LS, BG, LS))]}
 

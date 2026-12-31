@@ -6,8 +6,8 @@ out of the roof and putting it into bottles. The place is a spanner: a ring at o
     The Gatehouse ........ the ring, south      1 Shift-Boss Nettie Clamp
     Pump Row ............. the handle           2 Number Four
     The Sump ............. off it, west         3 The Blockage
-    The Bottling Hall .... off it, east         4 Fizwick Drams, Who Tastes It
-    The Main ............. the jaws, north      5 Chief Engineer Grix Fullbore       (heroic only: What's in the Tank)
+    The Bottling Hall .... off it, east         4 Fizwick Drams
+    The Main ............. the jaws, north      5 Chief Engineer Grix Fullbore       (heroic only: The Tank Ooze)
 THE LONG DROP (120x132), level 10-12. It's the deepest hole in the river, and everything that anybody ever dropped in the Southfury rolled down into it in the end. It's a
 fish hook: a shank, a bend, and a barb with something old asleep on it.
 
@@ -51,8 +51,8 @@ PLANS[PUMPS] = dict(
     floors={"plank": ("caelora/ground/cs_inn_planks", .72), "grate": (SK + "ab_iron_plates", .85), "sludge": (DW + "rust_sludge", .7), "belt": (SK + "ab_hazard_bronze", .8), "wet": (AZ + "wet_marble", .6)},
     walls={"wall": (AZ + "dig_earth", .5)},
     glows=[("pool", (120, 210, 230), 3.0, .28), ("wet", (130, 200, 230), 2.4, .2), ("belt", (255, 200, 90), 1.2, .05)],
-    bosses=[(75, 126, "Shift-Boss Nettie Clamp"), (75, 78, "Number Four"), (24, 78, "The Blockage"), (122, 88, "Fizwick Drams, Who Tastes It"), (75, 28, "Chief Engineer Grix Fullbore")],
-    heroic_bosses=[(110, 22, "What's in the Tank")], final="Chief Engineer Grix Fullbore",
+    bosses=[(75, 126, "Shift-Boss Nettie Clamp"), (75, 78, "Number Four"), (24, 78, "The Blockage"), (122, 88, "Fizwick Drams"), (75, 28, "Chief Engineer Grix Fullbore")],
+    heroic_bosses=[(110, 22, "The Tank Ooze")], final="Chief Engineer Grix Fullbore",
     dressing=[*grid(("sg_wellhead",), 6, (66, 84), (58, 66, 100, 112)), *each(4, ("goods_table", 58, 132), ("goods_table", 92, 132), ("ip_shop_counter", 75, 150), ("gs_lantern_post", 62, 146), ("gs_lantern_post", 88, 146)),
               *each(4, ("ab_conveyor", 110, 80), ("ab_conveyor", 122, 80), ("ab_conveyor", 134, 80), ("uc_copper_still", 108, 98), ("uc_copper_still", 134, 98), ("ip_goods_shelf", 120, 102)),
               *each(6, ("uc_plague_vat", 100, 16), ("uc_plague_vat", 50, 16), ("ab_crane", 60, 36), ("ab_crane", 92, 36)), *ring("gs_lantern_post", 5, 75, 28, 30, 11, (20, 160, 200, 340)), *each(4, ("dw_wagon_wreck", 34, 104), ("az_wreck_prow", 18, 74))],

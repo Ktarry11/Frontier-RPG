@@ -8,12 +8,12 @@ from combat.encounters.moonglade_deeps import _blow, _cast, _soak, _stack, _stea
 from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
-@boss("The Man Who Turned Round")
+@boss("The Man Who Turned Back")
 class TheManWhoTurnedRound(WingBoss):
     MECHS = [_steal("Is It You?", first=3), _cast("Says He's Sorry, Very Loudly", first=2), _hold("Won't Let You Past", school="physical", first=5), _blow("Then Why Did You Come This Way", first=6)]
 
 
-@boss("The Road, Coming the Other Way")
+@boss("The Returning Road")
 class TheRoadItself(LastOne):
     PHASE_LINES = ("It's found its feet. There are about nine thousand of them, and they've all started off at once.", "All the lanterns have gone out, one after another, from the bottom of the hill to the top. You can still hear it coming.")
-    MECHS = [_row("Goes Straight Over You", first=3), _stack("Blisters", school="physical", first=2), _soak("The Whole Hill Comes Down With It", school="nature", first=6), _summon("Somebody It Picked Up on the Way", "Walker, Heading Home", phase=2), _wild("Almost Home")]
+    MECHS = [_row("Goes Straight Over You", first=3), _stack("Blisters", school="physical", first=2), _soak("The Whole Hill Comes Down With It", school="nature", first=6), _summon("Somebody It Picked Up on the Way", "Homeward Pilgrim", phase=2), _wild("Almost Home")]

@@ -22,40 +22,40 @@ def _m(template, sprite, shape, school, names, where=LAND, mult=None):
 
 ROSTER = {
     "Stack-Spider": _m("beast_fast", "th_stack_spider", "beast", "nature", ["Out From Between Two Logs", "Ties Your Boots", "As Big as a Cow"]),
-    "Log That Got Up": _m("elemental_bruiser", "th_log_loose", "warrior", "nature", ["Rolls at You", "Splinters", "With the Grain"]),
-    "Icicle That Let Go": _m("elemental_bruiser", "th_eaves_drip", "warrior", "frost", ["Point First", "Wants to Know Who Pushed It", "Drips on You"]),
+    "Walking Log": _m("elemental_bruiser", "th_log_loose", "warrior", "nature", ["Rolls at You", "Splinters", "With the Grain"]),
+    "Fallen Icicle": _m("elemental_bruiser", "th_eaves_drip", "warrior", "frost", ["Point First", "Wants to Know Who Pushed It", "Drips on You"]),
     "Snow Moth": _m("beast_fast", "th_snow_moth", "beast", "frost", ["In Your Hat", "Dust Off Its Wings", "After the Shine"]),
     "Midden Gull": _m("beast_fast", "th_midden_gull", "beast", "physical", ["Has Your Chips", "Screams in Your Ear", "Steps on Your Hand"]),
     "Knot of Midden Rats": _m("beast_large", "th_midden_rat", "beast", "nature", ["All Pull at Once", "Nine Opinions", "Bites, and Bites, and Bites"]),
     "Walking Cinder": _m("elemental_caster", "th_walking_cinder", "caster", "fire", ["Still Going", "Spits", "Yesterday's Fire"]),
     "Clinker Boar": _m("beast_large", "th_clinker_boar", "beast", "physical", ["Like a Chandelier", "Can't Turn", "Scratches Itself on You"]),
-    "The Log That Wouldn't Burn": _m("elemental_bruiser", "th_rare_yule_log", "rare", "fire", ["Nine Days in the Fire", "Warm All Through", "Puts Out a Leaf", "Forty of Us, and We All Sang"], mult=2.0),
+    "The Unburned Log": _m("elemental_bruiser", "th_rare_yule_log", "rare", "fire", ["Nine Days in the Fire", "Warm All Through", "Puts Out a Leaf", "Forty of Us, and We All Sang"], mult=2.0),
     "Grandfather Icicle": _m("elemental_bruiser", "th_rare_icicle", "rare", "frost", ["Been Up There Since the Roof", "A Very Long Arm", "Nobody Heard Him Go", "Comes Down"], mult=2.0),
     "The Gull With the Queen's Spoon": _m("beast_fast", "th_rare_spoon_gull", "rare", "physical", ["Looks You in the Eye", "On Guard", "Calls the Others", "Doesn't Let Go of It"], mult=1.9),
     # ---------------------------------------------------------------- the Long Feast
-    "Guest Who's Had Enough": _m("humanoid_warrior", "th_feast_guest", "warrior", "physical", ["Not Another Bite", "Bangs the Table", "Pushes His Chair Back"], FEAST),
+    "Drunken Guest": _m("humanoid_warrior", "th_feast_guest", "warrior", "physical", ["Not Another Bite", "Bangs the Table", "Pushes His Chair Back"], FEAST),
     "Cup-Bearer": _m("humanoid_warrior", "th_cup_bearer", "warrior", "physical", ["Fills You Up", "Swings the Barrel", "Didn't Ask if You Wanted It"], FEAST),
     "Feast-Hound": _m("beast_fast", "th_feast_hound", "beast", "physical", ["From Under the Table", "Was That Yours?", "Four Hundred Years of Scraps"], FEAST),
     "Candle at the Table": _m("elemental_caster", "th_table_candle", "caster", "fire", ["Burned Down to Here", "Hot Wax", "Leans Over to Look at You"], FEAST),
-    "Thora, Who Turns the Spit": _m("humanoid_warrior", "th_boss_spitboy", "boss", "fire", ["With the Ladle", "Out of My Kitchen", "Once More Round"], FEAST, 2.6),
-    "The Boar, Third Helping": _m("beast_large", "th_boss_boar", "boss", "fire", ["Off the Dish", "Hot Fat", "Goes Through You"], FEAST, 2.7),
-    "Ketil and Kol, Who Haven't Let Go": _m("humanoid_warrior", "th_boss_armwrestle", "boss", "physical", ["With the Other Hand", "Nearly Had Him There", "Uses You as a Table"], FEAST, 2.7),
-    "The Skald With One More Verse": _m("humanoid_caster", "th_boss_toast", "boss", "arcane", ["Where Was I", "The Long Note", "Everybody Now"], FEAST, 2.7),
-    "King Eystein, Who Said He'd Carve": _m("humanoid_warrior", "th_boss_eystein", "boss", "physical", ["We'll Eat First", "The Good Knife", "Sit Down"], FEAST, 2.9),
-    "The Boar, the Next Morning": _m("beast_large", "th_boss_boar_morning", "boss", "nature", ["Gets Up Again", "Remembers", "Eight Hundred and Twelve Years of It"], FEAST, 2.8),
+    "Thora": _m("humanoid_warrior", "th_boss_spitboy", "boss", "fire", ["With the Ladle", "Out of My Kitchen", "Once More Round"], FEAST, 2.6),
+    "The Feast Boar, Carved Again": _m("beast_large", "th_boss_boar", "boss", "fire", ["Off the Dish", "Hot Fat", "Goes Through You"], FEAST, 2.7),
+    "Ketil and Kol": _m("humanoid_warrior", "th_boss_armwrestle", "boss", "physical", ["With the Other Hand", "Nearly Had Him There", "Uses You as a Table"], FEAST, 2.7),
+    "The Tireless Skald": _m("humanoid_caster", "th_boss_toast", "boss", "arcane", ["Where Was I", "The Long Note", "Everybody Now"], FEAST, 2.7),
+    "King Eystein": _m("humanoid_warrior", "th_boss_eystein", "boss", "physical", ["We'll Eat First", "The Good Knife", "Sit Down"], FEAST, 2.9),
+    "The Morning Boar": _m("beast_large", "th_boss_boar_morning", "boss", "nature", ["Gets Up Again", "Remembers", "Eight Hundred and Twelve Years of It"], FEAST, 2.8),
     # ---------------------------------------------------------------- the caves
     "Soot Swift": _m("beast_fast", "th_soot_swift", "beast", "shadow", ["Like a Sack of Knives", "Straight Down the Stair", "In Your Eyes"], CHIMNEY),
-    "What Lives on the Smoke": _m("elemental_caster", "th_boss_smoke", "boss", "shadow", ["Breathes In", "Turns Round", "Says Hello Back"], CHIMNEY, 2.4),
+    "The Smoke Eater": _m("elemental_caster", "th_boss_smoke", "boss", "shadow", ["Breathes In", "Turns Round", "Says Hello Back"], CHIMNEY, 2.4),
     "Under-Board Rat": _m("beast_fast", "rat_plague_2", "beast", "nature", ["Behind You", "Has Your Thimble", "Gnaws"], BOARDS),
-    "What Takes the Spoons": _m("beast_large", "th_boss_spoons", "boss", "physical", ["Counts Them", "Forks", "Would Like Your Buttons"], BOARDS, 2.4),
+    "The Spoon Thief": _m("beast_large", "th_boss_spoons", "boss", "physical", ["Counts Them", "Forks", "Would Like Your Buttons"], BOARDS, 2.4),
 }
-HEAVY = {"Thora, Who Turns the Spit": "The Handle Comes Round", "The Boar, Third Helping": "Hasn't Finished", "Ketil and Kol, Who Haven't Let Go": "The Table Goes", "The Skald With One More Verse": "And They All Fell Down", "King Eystein, Who Said He'd Carve": "Carves", "The Boar, the Next Morning": "Every Night, and Every Morning",
-         "What Lives on the Smoke": "All the Way Up the Stair", "What Takes the Spoons": "The Whole Drawer"}
-HEROIC_ONLY = ("The Boar, the Next Morning",)
+HEAVY = {"Thora": "The Handle Comes Round", "The Feast Boar, Carved Again": "Hasn't Finished", "Ketil and Kol": "The Table Goes", "The Tireless Skald": "And They All Fell Down", "King Eystein": "Carves", "The Morning Boar": "Every Night, and Every Morning",
+         "The Smoke Eater": "All the Way Up the Stair", "The Spoon Thief": "The Whole Drawer"}
+HEROIC_ONLY = ("The Morning Boar",)
 TABLES = {
-    LAND: {"open_zone": {"Stack-Spider": 2, "Snow Moth": 3, "Icicle That Let Go": 2}, "subzones": {
+    LAND: {"open_zone": {"Stack-Spider": 2, "Snow Moth": 3, "Fallen Icicle": 2}, "subzones": {
         "The Long Fire": None, "The High Seat": None, "The Seaward Bench": None, "The Barley Bench": None, "The Elder Bench": None, "The Weapon Wall": None, "The Small Table": None, "The Sledge Yard": None,
-        "The Woodpile": {"Stack-Spider": 5, "Log That Got Up": 5, "The Log That Wouldn't Burn": 0}, "The Roof-Slide": {"Icicle That Let Go": 5, "Snow Moth": 4, "Grandfather Icicle": 0}, "The Midden": {"Midden Gull": 5, "Knot of Midden Rats": 5, "The Gull With the Queen's Spoon": 0}, "The Ash Heap": {"Walking Cinder": 5, "Clinker Boar": 5}}},
+        "The Woodpile": {"Stack-Spider": 5, "Walking Log": 5, "The Unburned Log": 0}, "The Roof-Slide": {"Fallen Icicle": 5, "Snow Moth": 4, "Grandfather Icicle": 0}, "The Midden": {"Midden Gull": 5, "Knot of Midden Rats": 5, "The Gull With the Queen's Spoon": 0}, "The Ash Heap": {"Walking Cinder": 5, "Clinker Boar": 5}}},
 }
 _N = {"herb_dreamfoil": 2, "herb_starpetal_bloom": 2, "herb_icecap": 5, "ore_thorium": 5}
 NODES = {"stenhald": {"slots": 26, "active_percent": 0.42, "table": _N}}
@@ -71,30 +71,30 @@ def _w(k):
 
 
 POOLS = {
-    "The Log That Wouldn't Burn": [("Yule-Bark Breastplate", "chest", "of the Champion", _a("plate"), S), ("Ring of the Gold Seam", "ring", "of the Invoker", None, I), ("Warm Splitting Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Birch Smoke Cloak", "back", "of the Restorer", _a("cloth"), H)],
+    "The Unburned Log": [("Yule-Bark Breastplate", "chest", "of the Champion", _a("plate"), S), ("Ring of the Gold Seam", "ring", "of the Invoker", None, I), ("Warm Splitting Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Birch Smoke Cloak", "back", "of the Restorer", _a("cloth"), H)],
     "Grandfather Icicle": [("Northwest Corner Greaves", "feet", "of the Defender", _a("plate"), S), ("Meltwater Pendant", "neck", "of the Prophet", None, H), ("Eaves-Shadow Hood", "head", "of the Monkey", _a("leather"), A), ("Long Cold Point", "main_hand", "of the Tiger", _w("dagger"), A)],
     "The Gull With the Queen's Spoon": [("Mainsail Feather Mantle", "shoulder", "of the Hunt", _a("mail"), Y), ("Gull-Grip Crossbow", "ranged", "of the Tiger", _w("crossbow"), A), ("Eggshell Bracers", "wrist", "of the Restorer", _a("cloth"), H), ("Child-Sized Band", "ring", "of the Eagle", None, X)],
-    "Thora, Who Turns the Spit": [("Thora's Second-Best Ladle", "main_hand", "of the Champion", _w("mace_1h"), S), ("Fire-Side Apron", "chest", "of the Hunt", _a("mail"), Y), ("Basting-Stained Sleeves", "wrist", "of the Sorcerer", _a("cloth"), I), ("Well-Worn Handle", "off_hand", "of the Prophet", None, H)],
-    "The Boar, Third Helping": [("Crackling Shoulderguards", "shoulder", "of the Champion", _a("plate"), S), ("Corded Tusk", "neck", "of the Tiger", None, A), ("Boar-Bristle Leggings", "legs", "of the Monkey", _a("leather"), A), ("Roast Boar's Apple", "off_hand", "of the Restorer", None, H)],
-    "Ketil and Kol, Who Haven't Let Go": [("Ketil's Good Arm", "hands", "of the Champion", _a("plate"), S), ("Kol's Good Arm", "hands", "of the Hunt", _a("mail"), Y), ("Elbow-Worn Table Leg", "two_hand", "of the Hunt", _w("staff"), A), ("Arm-Wrestler's Ring", "ring", "of the Tiger", None, A)],
-    "The Skald With One More Verse": [("Harp-Gut Longbow", "ranged", "of the Hunt", _w("bow"), A), ("Robe of the Unfinished Line", "chest", "of the Invoker", _a("cloth"), I), ("Long Evening Slippers", "feet", "of the Prophet", _a("cloth"), H), ("Bookmark Wand", "ranged", "of the Sorcerer", _w("wand"), I)],
-    "King Eystein, Who Said He'd Carve": [("Eystein's Carving Knife", "main_hand", "of the Champion", _w("sword_1h"), S), ("Dinner Crown", "head", "of the Eagle", _a("plate"), X), ("Napkin of State", "waist", "of the Invoker", _a("cloth"), I), ("King's Chairback Shield", "off_hand", "of the Defender", _w("shield"), S)],
-    "The Boar, the Next Morning": [("Oft-Healed Hide", "back", "of the Defender", _a("cloth"), S), ("Second-Morning Treads", "feet", "of the Monkey", _a("leather"), A), ("Roasting Spit Staff", "two_hand", "of the Prophet", _w("staff"), H), ("Wishbone Pendant", "neck", "of the Sorcerer", None, I)],
-    "What Lives on the Smoke": [("Flue-Black Cowl", "head", "of the Sorcerer", _a("cloth"), I), ("Long Landing Brush", "two_hand", "of the Hunt", _w("polearm"), A), ("Soot-Filled Belt", "waist", "of the Hunt", _a("mail"), Y), ("Caught Breath Ring", "ring", "of the Restorer", None, H)],
-    "What Takes the Spoons": [("Gauntlets of Mixed Cutlery", "hands", "of the Champion", _a("plate"), S), ("Large Serving Fork", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Button-Sewn Jerkin", "chest", "of the Tiger", _a("leather"), A), ("Unclaimed Wedding Ring", "ring", "of the Prophet", None, H)],
+    "Thora": [("Thora's Second-Best Ladle", "main_hand", "of the Champion", _w("mace_1h"), S), ("Fire-Side Apron", "chest", "of the Hunt", _a("mail"), Y), ("Basting-Stained Sleeves", "wrist", "of the Sorcerer", _a("cloth"), I), ("Well-Worn Handle", "off_hand", "of the Prophet", None, H)],
+    "The Feast Boar, Carved Again": [("Crackling Shoulderguards", "shoulder", "of the Champion", _a("plate"), S), ("Corded Tusk", "neck", "of the Tiger", None, A), ("Boar-Bristle Leggings", "legs", "of the Monkey", _a("leather"), A), ("Roast Boar's Apple", "off_hand", "of the Restorer", None, H)],
+    "Ketil and Kol": [("Ketil's Good Arm", "hands", "of the Champion", _a("plate"), S), ("Kol's Good Arm", "hands", "of the Hunt", _a("mail"), Y), ("Elbow-Worn Table Leg", "two_hand", "of the Hunt", _w("staff"), A), ("Arm-Wrestler's Ring", "ring", "of the Tiger", None, A)],
+    "The Tireless Skald": [("Harp-Gut Longbow", "ranged", "of the Hunt", _w("bow"), A), ("Robe of the Unfinished Line", "chest", "of the Invoker", _a("cloth"), I), ("Long Evening Slippers", "feet", "of the Prophet", _a("cloth"), H), ("Bookmark Wand", "ranged", "of the Sorcerer", _w("wand"), I)],
+    "King Eystein": [("Eystein's Carving Knife", "main_hand", "of the Champion", _w("sword_1h"), S), ("Dinner Crown", "head", "of the Eagle", _a("plate"), X), ("Napkin of State", "waist", "of the Invoker", _a("cloth"), I), ("King's Chairback Shield", "off_hand", "of the Defender", _w("shield"), S)],
+    "The Morning Boar": [("Oft-Healed Hide", "back", "of the Defender", _a("cloth"), S), ("Second-Morning Treads", "feet", "of the Monkey", _a("leather"), A), ("Roasting Spit Staff", "two_hand", "of the Prophet", _w("staff"), H), ("Wishbone Pendant", "neck", "of the Sorcerer", None, I)],
+    "The Smoke Eater": [("Flue-Black Cowl", "head", "of the Sorcerer", _a("cloth"), I), ("Long Landing Brush", "two_hand", "of the Hunt", _w("polearm"), A), ("Soot-Filled Belt", "waist", "of the Hunt", _a("mail"), Y), ("Caught Breath Ring", "ring", "of the Restorer", None, H)],
+    "The Spoon Thief": [("Gauntlets of Mixed Cutlery", "hands", "of the Champion", _a("plate"), S), ("Large Serving Fork", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Button-Sewn Jerkin", "chest", "of the Tiger", _a("leather"), A), ("Unclaimed Wedding Ring", "ring", "of the Prophet", None, H)],
 }
 LORE = {
     FEAST: "They came home from fastening the chain, and there was a dinner. It was eight hundred and twelve years ago. The king was going to sit down and carve, and somebody asked him something, and he said, 'We'll eat first.' He hasn't carved. It isn't over until he's carved, and you can't get up from the king's table until it's over.",
     CHIMNEY: "It's for the sweep. It goes up inside the wall for two landings, and then you come out in among the rafters, and you've got a mile of fire underneath you. It's been dusty up there since midwinter. The smoke's stopped going out.",
     BOARDS: "You've dropped something, at some time or other, and you've heard it roll, and it's gone down between the boards. Everybody's done it, and it's all still down there. Somebody's been sorting it.",
-    "Thora, Who Turns the Spit": "She was told that nobody gets up until the boar's done. She's turned that handle since the first night, and every time that she thinks it's done it's kicked. She was going to be married in the spring. She's kept the dress on a nail by the fire, and it's gone the color of toast.",
-    "The Boar, Third Helping": "They had it on the first night, and there was nothing left of it but the bones, and in the morning it was standing in the yard. They thought that it was the best thing that had ever happened. They had it again. They'd been doing that for nine years before anybody said, 'You know, if it works on a *boar*...'",
-    "Ketil and Kol, Who Haven't Let Go": "They were each of them the strongest man in the world, and there was some doubt about it. They sat down to settle it before the soup. They've not moved so much as an inch. Neither of them's looked away, and it's been eight hundred years, and they've got to be very fond of each other.",
-    "The Skald With One More Verse": "He was asked to say a few words about the chain. He'd got as far as the part where they fasten it, and he looked up to see if the king was enjoying himself, and he saw the king's face. He's been putting in verses ever since. He doesn't want to be the one who gets to the end.",
-    "King Eystein, Who Said He'd Carve": "It was all his idea. He was the cleverest king that they ever had, and he was the kindest, he couldn't stand to see a child go hungry. He went up to see it done, and he was the first man who ever stood that close. Somebody put a cup down in front of him that night, with three words scratched in the bottom of it. He knew the answer. That's what's the matter with him.",
-    "The Boar, the Next Morning": "Nobody's ever stayed to watch it get up. It's bones, and then it isn't. It stands there with the light coming through it, and it looks round at the plates. It's had eight hundred and twelve years to think about it, and it's thought about it every morning, and you're the first person who's been in the room.",
-    "What Lives on the Smoke": "The hall breathes out, in the mornings. It always has. There's something in the chimney that lived on that, and it never did any harm, and one day there wasn't any. It held its breath, to see if it had missed it. It's been holding it since midwinter.",
-    "What Takes the Spoons": "It doesn't eat them. It doesn't sell them. It likes them to be all the same way round. It's got nine hundred and four, and it's got them in order, and there's a gap in the second row, and it thinks about that gap a good deal.",
+    "Thora": "She was told that nobody gets up until the boar's done. She's turned that handle since the first night, and every time that she thinks it's done it's kicked. She was going to be married in the spring. She's kept the dress on a nail by the fire, and it's gone the color of toast.",
+    "The Feast Boar, Carved Again": "They had it on the first night, and there was nothing left of it but the bones, and in the morning it was standing in the yard. They thought that it was the best thing that had ever happened. They had it again. They'd been doing that for nine years before anybody said, 'You know, if it works on a *boar*...'",
+    "Ketil and Kol": "They were each of them the strongest man in the world, and there was some doubt about it. They sat down to settle it before the soup. They've not moved so much as an inch. Neither of them's looked away, and it's been eight hundred years, and they've got to be very fond of each other.",
+    "The Tireless Skald": "He was asked to say a few words about the chain. He'd got as far as the part where they fasten it, and he looked up to see if the king was enjoying himself, and he saw the king's face. He's been putting in verses ever since. He doesn't want to be the one who gets to the end.",
+    "King Eystein": "It was all his idea. He was the cleverest king that they ever had, and he was the kindest, he couldn't stand to see a child go hungry. He went up to see it done, and he was the first man who ever stood that close. Somebody put a cup down in front of him that night, with three words scratched in the bottom of it. He knew the answer. That's what's the matter with him.",
+    "The Morning Boar": "Nobody's ever stayed to watch it get up. It's bones, and then it isn't. It stands there with the light coming through it, and it looks round at the plates. It's had eight hundred and twelve years to think about it, and it's thought about it every morning, and you're the first person who's been in the room.",
+    "The Smoke Eater": "The hall breathes out, in the mornings. It always has. There's something in the chimney that lived on that, and it never did any harm, and one day there wasn't any. It held its breath, to see if it had missed it. It's been holding it since midwinter.",
+    "The Spoon Thief": "It doesn't eat them. It doesn't sell them. It likes them to be all the same way round. It's got nine hundred and four, and it's got them in order, and there's a gap in the second row, and it thinks about that gap a good deal.",
 }
 TOWN = dict(
     map=TW, inn="stn_innkeeper", trainers={"stn_armsman": ["blacksmithing", "mining"], "stn_mapper": ["enchanting"], "stn_seer": ["alchemy", "herbalism"]},

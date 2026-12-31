@@ -3,11 +3,11 @@ Hand-built: the Open Cage's dungeon and its cave (docs/open_cage_brief.md, 24 De
 
 THE CLUTCH (150x186), level 15-19. It's the one egg in the nest that never hatched, and it's as big as a town hall. The shell's cracked right across, and something's been
 living in it. The place is the egg, seen from the side: you come in at the bottom and the crack's across the middle, and there's one way over it.
-    The Bottom of the Egg ... south          1 The Weaver, Who Never Finishes
+    The Bottom of the Egg ... south          1 The Weaver
     The Larder .............. west, outside  2 Auntie Magpie
-    The Rolling Room ........ east, outside  3 Somebody Else's Egg
-    The Yolk ................ the middle     4 What Was Going to Be a Bird
-    The Top of the Egg ...... over the crack 5 The Cuckoo, Who's Been Fed        (heroic only: The One That Jumped)
+    The Rolling Room ........ east, outside  3 Strange Egg
+    The Yolk ................ the middle     4 Half-Made Bird
+    The Top of the Egg ...... over the crack 5 The Cuckoo        (heroic only: The Jumper)
 INSIDE THE BELL (120x128), level 14-17. You climb up the rope, and it's a bell, and it's the shape of one. It's been humming the same note since the last time.
 
 THE BUILDING is tools/cave_kit.py. Bake: PYTHONPATH=. python3 tools/cave_kit.py bake tools.handbuilt_home_open_cage_deeps
@@ -43,8 +43,8 @@ PLANS[CLUTCH] = dict(
     pools=[], more_doors=[FAST],
     floors={"shell": (SK + "sk_white_stone", .74), "straw": (CS + "roost_straw", .8), "plank": (CS + "platform_planks", .8), "nest": (SK + "vy_nest_floor", .86)},
     walls={"wall": (SK + "vy_nest_floor", .34)}, glows=[("shell", (255, 236, 200), 3.0, .12)],
-    bosses=[(75, 158, "The Weaver, Who Never Finishes"), (22, 140, "Auntie Magpie"), (126, 138, "Somebody Else's Egg"), (58, 98, "What Was Going to Be a Bird"), (68, 30, "The Cuckoo, Who's Been Fed")],
-    heroic_bosses=[(124, 70, "The One That Jumped")], final="The Cuckoo, Who's Been Fed",
+    bosses=[(75, 158, "The Weaver"), (22, 140, "Auntie Magpie"), (126, 138, "Strange Egg"), (58, 98, "Half-Made Bird"), (68, 30, "The Cuckoo")],
+    heroic_bosses=[(124, 70, "The Jumper")], final="The Cuckoo",
     dressing=[*each(6, ("wt_wyvern_nest", 40, 92), ("wt_wyvern_nest", 78, 112)), *each(5, ("sf_egg_cluster", 34, 104), ("st_harpy_nest", 92, 168), ("den_eggshell_pile", 72, 88)), *ring(("ip_grain_sacks", "ip_crates_sacks", "wt_seed_pod"), 4, 70, 32, 26, 16, (20, 160, 200, 240, 300, 340)),
               *each(4, ("den_eggshell_pile", 134, 58), ("den_eggshell_pile", 112, 84), ("gs_lantern_post", 62, 170), ("gs_lantern_post", 88, 170)), *each(3, ("ip_trunk", 14, 136), ("ip_chest_small", 28, 132), ("ip_music_box", 14, 148))],
     bits=[], chests=[(138, 54), (34, 28), (14, 142), (138, 154)],

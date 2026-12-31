@@ -24,7 +24,7 @@ def build(Q):
     A(Q("cv_left_on_the_wheel", "Left On the Wheel", BRANNOCH, "Levelstone's",
         "I went in! I know that I shouldn't have, but the door was open, and I'm only flesh. They've got a yard in there, with a bench for every sort of job, and a wheel. Bless me, that wheel! It's still going. They went home and nobody turned it off. I put my hand out to stop it, the way that you would, and it had my "
         "glove, and then it had a good look at me. There's a lot of half-made things stood about in there, and it's making more, and every one of them comes out a bit angrier. You can't leave a wheel running with nobody at it. It's the first thing you're taught.",
-        [boss("The Wheel", D.YARD), boss("The Kiln, Still Hot", D.YARD)],
+        [boss("The Wheel", D.YARD), boss("The Hot Kiln", D.YARD)],
         "And if you'd see to the kiln, while you're in there. That's the second thing you're taught.",
         "Has it stopped? You can hear that it's stopped, can't you? It's as though the hill had put something down.\n\nThey'll be cross when they get back. I'll leave a note. I'll say that it was me, I'm old, what can they do? I got my glove back, look. It's got six fingers now. It's lovely work.",
         C.HILLS, nxt="cv_the_first_attempt", requires_quests=["cv_the_only_mistake"]))
@@ -39,7 +39,7 @@ def build(Q):
     A(Q("cv_the_new_lad", "The New Lad", OSRIC, "Vane's",
         "I got in! I put my shoulder to it, and the door came open, and there's a kettle on. There's a lad in there called Wren, and it's his first night. He's got a new coat on. He said, 'You can't come up,' and I said, 'I'm the relief,' and he said, 'Nobody's told me about that,' and he hit me with a mop. So I went out, and I had a think, and I went back in. He said, "
         "'You can't come up.' He'd never seen me before in his life. I went up by the back stair and I met him again, on the next floor, and he was wet through and he was crying. He can't get to the end of his shift. Somebody's got to send that boy home.",
-        [boss("Wren Adley, Who's Only Just Started", D.HOUR), boss("Wren Adley, Half an Hour Later", D.HALF)],
+        [boss("Wren Adley, New Hire", D.HOUR), boss("Wren Adley, Worn Out", D.HALF)],
         "He's not a bad lad. You'll have to put him down twice, and I'd be sorry about that, if I were you, both times.",
         "He came out of there past me with his coat over his arm! He said, 'Are you the relief?' I said that I was. He said, 'It's a long shift, isn't it?' and he went off down the beach.\n\nHe'll be back in there tonight. I know that. But he got to go off home, down the beach, with his coat over his arm. I don't think that he ever had before.",
         L.SEA, nxt="cv_one_minute_past", requires_quests=["cv_the_queen_of_cups"]))
@@ -54,14 +54,14 @@ def build(Q):
     A(Q("cv_a_doctor_in_the_house", "A Doctor in the House", NURSE, "Greymantle's",
         "They've got a doctor up at the big house, and it's Maerel. I trained with him, and he had beautiful hands. He wrote to me at noon to say that it was only the heat. He wrote at two to say that it was only the heat, and that he'd never felt so well. Then this one came, and it's very neat, and it only says 'come to the party'. The cook's got it as well. I "
         "can tell you that because he sent my patients some soup. I poured it on the ground, and the grass came up red. There's a houseful in there, and those two are giving it to all of them, one with a spoon and the other with a needle.",
-        [boss("Doctor Maerel, Quite Well, Thank You", D.HOUSE), boss("The Cook Who Tasted Everything", D.HOUSE)],
+        [boss("Doctor Maerel", D.HOUSE), boss("The Greedy Cook", D.HOUSE)],
         "Don't shake hands with anybody. Don't eat, and if someone tells you that you look well then I want you to leave the room.",
         "He'd kept my letters? All of them?\n\nHe had such beautiful hands. He wouldn't take his gloves off for you, I don't suppose. I'll tell you what was under them, one day, when I'm not on duty. Now you wash yours, and then wash them again, and I'll pour.",
         C.ROAD, nxt="cv_who_brought_it", requires_quests=["cv_theyre_getting_better"]))
     A(Q("cv_who_brought_it", "Who Brought It", NURSE, "Greymantle's",
         "You trace it back. That's what you do with a fever, you ask who had it first, and who they'd been to see. I've done it. I've got forty names on this sheet with lines drawn between, and they all go up the one staircase. There's a guest in the red bedroom. Nobody's got a name for her. Everybody says that she came with somebody else. They say what lovely colour she's got. She shook "
         "hands with a lady on the road, on her way here, and she's been shaking hands with people ever since. It wasn't her fault. I want that written down. But she's never going to stop, and there are lamps being lit in every village from here to the sea.",
-        [boss("The Guest Who Brought It", D.HOUSE)],
+        [boss("The Sick Guest", D.HOUSE)],
         "She'll be charming. That's the worst of it, she really is.",
         "Then I can draw a line under it. I haven't got a ruler, I'll do it by hand.\n\nIt didn't stop anything, did it? We both know what's coming tomorrow, and it isn't a fever. But I'm a nurse. There's always something coming tomorrow. You do the ward that's in front of you.",
         C.ROAD, requires_quests=["cv_a_doctor_in_the_house"]))
@@ -69,7 +69,7 @@ def build(Q):
     A(Q("cv_dead_languages", "Dead Languages", SATHRELLE, "Sathrelle's",
         "I did my training at the academy. I had Professor Nix, for languages. She was one of the ones who did the killing, a thousand years ago, and she kept all of their words. She'd write one up on the board in the morning. She'd say it, and she'd say what it meant, and then she'd rub it out. She did 'lake'. She did 'lantern'. I think that she's sorry, you know. I don't think she knows that "
         "she is. They've made her Head of Department, and now she's stopped rubbing them out. She's saying them at people, and it kills them. The Headmistress knows, and she's put it in the exam. Somebody's got to close the book.",
-        [boss("Professor Nix, Dead Languages", D.NINTH), boss("The Headmistress", D.NINTH)],
+        [boss("Professor Nix", D.NINTH), boss("The Headmistress", D.NINTH)],
         "If she says something to you, and it's beautiful, then listen to it. And after that I'd duck.",
         "What did she say, at the very end? Can you do the sounds?\n\nThat's 'thank you'. It's how the lake people said it. It hasn't been said out loud in this country for nine hundred years, and she's gone and spent it on you. I'm going to put it on the board tomorrow. I shan't rub it out.",
         L.BURN, nxt="cv_second_place", requires_quests=["cv_the_page_that_isnt_printed"]))
@@ -84,14 +84,14 @@ def build(Q):
     A(Q("cv_two_flights_down", "Two Flights Down", GRATHNOK, "Grathnok's",
         "I'll tell you why it's quiet on my stair. They're all stood at the bottom, listening. There's a street down there! It's the old Drag. The river had it, and the rock went over the top, and I'd have said that it was empty. Only at night I can hear someone sweeping. Then I hear somebody calling out numbers, and it goes up, and it goes up, and then there's a bang. I sat here with my cushion over my head. "
         "I'm no coward. It's only that I've been keeping people from going down for forty years, and it's just come to me that I might've been keeping something from coming up.",
-        [boss("The Street-Sweeper", D.DRAG), boss("The Auctioneer, Going Twice", D.DRAG)],
+        [boss("The Street-Sweeper", D.DRAG), boss("The Auctioneer", D.DRAG)],
         "There's a bank as well. I'd leave the bank be. It's got something in one of the boxes, and it knocks.",
         "He'd still got his broom? That's Old Hakk, that is. He's in the story, he's the one who wouldn't leave. My nan used to say, 'Tidy up, or you'll end up like Hakk,' and I always thought that I wouldn't have minded.\n\nI went down after you, five steps. It's the furthest that I've ever been. It's very clean.",
         L.UNDER, nxt="cv_what_it_sat_on", requires_quests=["cv_the_top_step"]))
     A(Q("cv_what_it_sat_on", "My Bowls Keep Walking", HALKA, "Halka's",
         "My bowls have been walking. I put them on the shelf at night, and they're at the other end by the morning. The baker says it's the diggers, but I know a thing breathing when I feel it. There's a story that's older than the street. They'd walked for a year, and they'd got a man dying, and they came to a red valley that hadn't been there the summer before. It was warm to lie on. So they stopped. They built a "
         "city on it, and it never moved, not once, not for all of the forges and the feet. I think that it liked the noise. It's been so quiet up there since. It's going to turn over, and there are four hundred of us in here.",
-        [boss("The First One They Buried", D.CAMP), boss("What the City Sat On", D.CAMP)],
+        [boss("The First One They Buried", D.CAMP), boss("The Beast Under the City", D.CAMP)],
         "You'll go by the first grave on the way. If he wants somebody to sit with him then you'll have to be firm, but say that Halka was asking after him.",
         "The bowls have stopped. Look at that. Not a rattle.\n\nIt isn't dead, is it? No, I didn't think so. You can't kill a valley. It's only gone back off. I'll tell you what we're going to do, we're going to have some music down here. I've told Loko. We'll have the drums out every seventh night, and we'll stamp. It only wants to know that there's somebody home.",
         L.UNDER, requires_quests=["cv_two_flights_down", "cv_her_bowl"]))
@@ -107,10 +107,10 @@ def build(Q):
 
 
 #: what the giver calls somebody whose whole name's a sentence (the quest's own line has the whole of it)
-CALLED = {"The Wheel": "a wheel", "The Kiln, Still Hot": "the kiln", "The First Attempt": "first attempt", "Wren Adley, Who's Only Just Started": "a lad in there called Wren", "Wren Adley, Half an Hour Later": "on the next floor",
-          "The Keeper of the Stuck Hour": "keeper", "Doctor Maerel, Quite Well, Thank You": "Maerel", "The Cook Who Tasted Everything": "the cook", "The Guest Who Brought It": "a guest in the red bedroom",
-          "Professor Nix, Dead Languages": "Professor Nix", "The Street-Sweeper": "someone sweeping", "The Auctioneer, Going Twice": "calling out numbers", "The First One They Buried": "the first grave",
-          "What the City Sat On": "a red valley"}
+CALLED = {"The Wheel": "a wheel", "The Hot Kiln": "the kiln", "The First Attempt": "first attempt", "Wren Adley, New Hire": "a lad in there called Wren", "Wren Adley, Worn Out": "on the next floor",
+          "The Keeper of the Stuck Hour": "keeper", "Doctor Maerel": "Maerel", "The Greedy Cook": "the cook", "The Sick Guest": "a guest in the red bedroom",
+          "Professor Nix": "Professor Nix", "The Street-Sweeper": "someone sweeping", "The Auctioneer": "calling out numbers", "The First One They Buried": "the first grave",
+          "The Beast Under the City": "a red valley"}
 
 FINALES = {
     "cv_the_first_attempt": [

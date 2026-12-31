@@ -35,7 +35,7 @@ FIGHTS = {
     "Calyx, the Living Crucible": ["Calyx, the Living Crucible"],
     "Corvane the Grafted": ["Corvane the Grafted"],
     "Forgemaster Ilvane Ostra": ["Forgemaster Ilvane Ostra"],
-    "Thrundvar, the Engine That Hungers": ["Thrundvar, the Engine That Hungers"],
+    "Thrundvar": ["Thrundvar"],
     "Lancer Prime Kaedris": ["Lancer Prime Kaedris"],
     "Breach: wisps": ["Gale Wisp", "Gale Wisp", "Crystal-Grafted Apprentice", "Crystal-Grafted Apprentice"],
     "Watch: wardens": ["Kharad Seal-Warden", "Thunderhall Hound", "Thunderhall Hound"],

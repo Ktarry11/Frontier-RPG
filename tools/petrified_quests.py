@@ -14,7 +14,7 @@ R, V, A, T = "malachar", "full_fathom_five", "air_pocket", "swim-through"
 NED, VOGT, BOLO, SESI, AURELIO = "pts_wrecks", "pts_reef", "pts_kelp", "pts_pod", "pts_calm"
 AT = TW.SPOTS
 
-STARTER_DROPS = {"Crewman, Set to the Waist": [("ptsq_letter", "Letter in an Oilskin", "The seal's not broken. It's addressed to 'Whoever Has the Watch.'", 0.12)]}
+STARTER_DROPS = {"Half-Set Crewman": [("ptsq_letter", "Letter in an Oilskin", "The seal's not broken. It's addressed to 'Whoever Has the Watch.'", 0.12)]}
 STARTER_IDS = {"ptsq_letter": "pts_whoever_has_the_watch"}
 FETCH_DROPS = {
     "Hermit in a Cannon": [("ptsq_brass", "Brass Ship's Fitting", "It's green with salt, and it still turns.")],
@@ -22,16 +22,16 @@ FETCH_DROPS = {
     "Kelp-Stand Snapper": [("ptsq_shell", "Plate of Snapper Shell", "It's curved, and it rings like a bowl.")],
     "Slab-Cutter": [("ptsq_wedge", "Company Wedge", "It's got a number on it, and a stamp that says 'PROPERTY OF.'")],
 }
-CALLED = {"Fin in the Road": "fins", "Malachite Ray": "rays", "White Gull, Very Heavy": "gulls", "Hermit in a Cannon": "hermits", "Crewman, Set to the Waist": "crew", "Hammerhead, Living Up to It": "hammerheads", "Serpentine Eel": "eels", "Kelp-Stand Snapper": "snappers", "Carnelian Octopus": "octopus", "Rose-Quartz Polyp": "polyps",
-          "Spined Gurnard": "gurnards", "Quartz Jelly": "jellies", "Slab-Cutter": "cutters", "Company Ganger": "gangers", "Breaker, Mid-Fall": "breakers", "Old Topaz": "Topaz", "The Amethyst Widow": "Widow", "The Hole in the Calm": "don't fish for", "Shaft Hand": "hands",
-          "The Grouper in the Shaft": "grouper", "Ganger Holt Slade": "Slade", "Ninety-One Needles": "needles", "The Anchor Nobody Weighed": "anchor", "The Last Wet Fathom": "fathom", "What's Been Breathing In Here": "breathing", "Bumphead, Dripping": "bumpheads", "The Moon That Swam In": "moon", "Tunnel Gurnard": "gurnards"}
+CALLED = {"Fin in the Road": "fins", "Malachite Ray": "rays", "Plastered Gull": "gulls", "Hermit in a Cannon": "hermits", "Half-Set Crewman": "crew", "Battering Hammerhead": "hammerheads", "Serpentine Eel": "eels", "Kelp-Stand Snapper": "snappers", "Carnelian Octopus": "octopus", "Rose-Quartz Polyp": "polyps",
+          "Spined Gurnard": "gurnards", "Quartz Jelly": "jellies", "Slab-Cutter": "cutters", "Company Ganger": "gangers", "Crashing Breaker": "breakers", "Old Topaz": "Topaz", "The Amethyst Widow": "Widow", "The Hole in the Calm": "don't fish for", "Shaft Hand": "hands",
+          "The Grouper in the Shaft": "grouper", "Ganger Holt Slade": "Slade", "Ninety-One Needles": "needles", "The Sunken Anchor": "anchor", "The Last Wet Fathom": "fathom", "The Cave Breather": "breathing", "Dripping Bumphead": "bumpheads", "The Swimming Moon": "moon", "Tunnel Gurnard": "gurnards"}
 
 FIGHTS = {
-    "pts_new_arrival": dict(zone="Malachar", at=AT["nets"], radius=5, level=53, waves=[["Fin in the Road", "Fin in the Road"], ["Hammerhead, Living Up to It", "Fin in the Road", "Fin in the Road"], ["White Gull, Very Heavy", "Hammerhead, Living Up to It", "White Gull, Very Heavy", "Fin in the Road"]], where="the west side of Dead Reckoning",
+    "pts_new_arrival": dict(zone="Malachar", at=AT["nets"], radius=5, level=53, waves=[["Fin in the Road", "Fin in the Road"], ["Battering Hammerhead", "Fin in the Road", "Fin in the Road"], ["Plastered Gull", "Battering Hammerhead", "Plastered Gull", "Fin in the Road"]], where="the west side of Dead Reckoning",
                             intro="You hear it before you see it. It's a ship, and it's got everything set, and it's coming down the back of the wave with a noise like a saw. Then it stops, and nobody on it does. Perpetua's shouting for the blankets. There are nineteen people lying on the green, groaning, and there's a fin coming up the road, and there's another one behind it.",
                             between=["A cabin boy's sitting up. He's looking at the sea, and he's looking at his hand, flat on the top of it. \"You're all right, love,\" says Xochitl. \"It does that.\"", "They've got fourteen of them onto the deck. There's one old man who won't be carried. He's walking, by himself, very slowly, with his arms held out as if it might start moving."],
                             won="That's all nineteen. Fergal's got soup on, and it's gone to the end of the table. The captain's the last. He stands at the rail with a blanket on and he looks out at it.\n\n\"But it's on the *chart*,\" he says.\n\n\"There we are,\" says Xochitl."),
-    "pts_all_through_the_square": dict(zone="Malachar", at=AT["square"], radius=6, level=54, waves=[["Slab-Cutter", "Slab-Cutter"], ["Company Ganger", "Slab-Cutter", "Slab-Cutter"], ["Company Ganger", "Slab-Cutter", "Company Ganger", "Breaker, Mid-Fall"]], where="the square in Dead Reckoning, at night",
+    "pts_all_through_the_square": dict(zone="Malachar", at=AT["square"], radius=6, level=54, waves=[["Slab-Cutter", "Slab-Cutter"], ["Company Ganger", "Slab-Cutter", "Slab-Cutter"], ["Company Ganger", "Slab-Cutter", "Company Ganger", "Crashing Breaker"]], where="the square in Dead Reckoning, at night",
                                        intro="It's past midnight, and nobody's gone to bed. They're all along the rails with their lamps shut. Then Tomasz puts his finger up. There's a small sound, like somebody running a thumb down a comb, and there it is. It's a fin, and it's as long as your thumb. It's got another one behind it. \"Don't anybody *move*,\" says Perpetua. And there are boots on the planks.",
                                        between=["\"That's Company property!\" There's a man with a sack. He gets as far as the bell, and Gharzul's standing next to it. He doesn't do anything. He only looks down, and he says, \"Do you take salt?\"", "There are hundreds of them. They're coming up through the square in lines, and they go round people's feet. Philippa's got her skirt held up in both hands, and she's crying, and she doesn't seem to have noticed."],
                                        won="They've gone through. You can hear them going away down the trough, like rain on a long roof. The planks have got a thousand tiny scratches in them, all going the same way.\n\nNobody wants to be the first to talk. Then Fergal says that he'll put the kettle on, and somebody ought to fetch it back from the end of the table."),
@@ -54,7 +54,7 @@ QUESTS = [
     Q("pts_sea_rough", "Sea, Rough", PERPETUA, "Harbormistress's", 51, 53,
       "Welcome to Dead Reckoning. You're the thirty-second, and you're the first who's ever walked in on purpose. I'll put you in the log, like this. 'One arrival, on foot, dry.' "
       "Now I'll have to give you the talk. You can walk on it. It'll hold up a cathedral. What you can't do is to stop looking at it. They go through it the way that they'd go through water, and you'll see the fins come along the road with the gravel shutting up behind them. They've got bold this year. They come right up under the decks. We've always had an understanding with them, we take one in twenty and we leave the road alone, but they're hungry, and I've had two people bitten. The gulls are after the same dinner, and a gull here weighs what I do. I'd like it to be safe to get to the pump.",
-      [kill("Fin in the Road", 8, zone=R), kill("White Gull, Very Heavy", 3, zone=R)],
+      [kill("Fin in the Road", 8, zone=R), kill("Plastered Gull", 3, zone=R)],
       "If the gravel stops moving, then you'd better stop too.",
       "That's a good bit quieter. I'll put it down. 'The sea's rough, and there are fewer fins.'\n\nI don't like it, I'll be honest with you. A fin that size ought to have small ones with it. I've been looking back through the log. My grandmother used to write them in every spring, she'd put, 'Little ones came through last night.' I can't find when I last wrote that.",
       R, nxt="pts_one_in_twenty"),
@@ -97,7 +97,7 @@ QUESTS = [
     Q("pts_free_fish", "No Extra Charge for the Fish", TRIXI, "Saleswoman's", 53, 54,
       "Okay, so, hi. I'm off the clock. Can I ask you a thing? You know how there's sometimes a fish in the slab? We don't charge for it. It's a feature. I had a customer send one back. She said that it'd *moved*. "
       "I laughed at her. I put it out by the back stairs. I went out for a sandwich, and I had a look at it, and its eye was over here. And when I'd finished my sandwich its eye was over *here*. I've sold four hundred of those. They're in *kitchens*. I went and told Slade, and he said, 'Then it's fresh, charge extra.' I've got a quota, I've got a mother, I can't be seen doing anything. But the breakers in the Eye come down on the works every time the powder goes off, and if a few cutters were to stop turning up as well, then nobody'd be cutting any slabs for a while. That'd just be weather.",
-      [kill("Slab-Cutter", 7, zone=R), kill("Breaker, Mid-Fall", 4, zone=R)],
+      [kill("Slab-Cutter", 7, zone=R), kill("Crashing Breaker", 4, zone=R)],
       "I never said anything. I said, 'It wipes clean.'",
       "They've stopped the saws! It's all quiet out there.\n\nI took mine back. I carried it, it weighs as much as I do. I put it down in the road, and I sat on the step, and I ate my lunch. It took about an hour. Then there was just a fish-shaped hole in it, and a little line going off down the street.\n\nI'm writing to all four hundred of them. I've got the addresses. I'm really good at letters.",
       R, nxt="pts_down_the_shaft"),
@@ -111,7 +111,7 @@ QUESTS = [
     Q("pts_the_last_of_it", "The Last Wet Fathom", TAHOMA, "Deep Listener's", 54, 54,
       "Sit with me before you go. It won't take long. Put your hand flat. You can feel the pump, everybody can feel that. Now wait until it stops, in between. "
       "There's something frightened under it. I've been listening to that for two years, and I'd thought it was only the stone settling. There's an anchor on its way down through the black, it's been falling since the day of the storm, and it's got their chain caught round it now. There's something with needles that walks round and round in the blue. They're all of them in your road. And at the bottom there's one fathom that never turned. It's got every egg in the sea behind its back. It doesn't know that you're not one of them. You'll have to break the pump, and it'll have to be let wear itself out, like a child that won't be held. I'm sorry, but I don't know another way to do it.",
-      [boss("Ninety-One Needles", V), boss("The Anchor Nobody Weighed", V), boss("The Last Wet Fathom", V)],
+      [boss("Ninety-One Needles", V), boss("The Sunken Anchor", V), boss("The Last Wet Fathom", V)],
       "When it's finished, don't come straight up. Sit down there with it a while. It'd be rude to just go.",
       "I felt it stop. I'd got my hand flat on the green, and it went thump, and I waited, and there wasn't another one.\n\nThen there was something else. It was very slow, I had to hold my breath to be sure. In, and out. In, and out.\n\nIt's the tide, friend. It's about as big as a room. It's going in and out all by itself, down there in the dark, just as if somebody was watching.",
       V, nxt="pts_little_ones"),
@@ -125,7 +125,7 @@ QUESTS = [
     Q("pts_said_something_else", "Breakers Ahead", NED, "Lookout's", 51, 53,
       "They're still at their posts, that's what gets me. That's my ship, the red one. She went in up to the gunwales, and there were some of the crew down in the bilge, and it came in and it set round them. "
       "It didn't kill them. I don't know what you'd call it. It's got into them. They've come up out of there with a stone leg, or they're stone up to here, and they don't know what year it is. They grab hold of your coat, and they say, 'Is it land?' I tell them that it is. They've started going for people who don't answer. I sang out, you know. I did sing out. It'd be a kindness if somebody could tell them that they're relieved.",
-      [kill("Crewman, Set to the Waist", 8, zone=R)],
+      [kill("Half-Set Crewman", 8, zone=R)],
       "You say, 'You are relieved.' They'll say, 'I stand relieved.' They've got to be let say it.",
       "Did they say it? All of them? Did a big fellow say it, with a ring in his ear?\n\nThat's Hollis, and he had the wheel.\n\nI've thought what I ought to have said. It came to me when you'd gone. I ought to have said, 'Hold on to somebody.'",
       R),
@@ -160,7 +160,7 @@ QUESTS = [
     Q("pts_facing_in", "They All Turned Round", SESI, "Whale-Counter's", 53, 54,
       "I'll show you how they are. That's the old bull, he's on the outside. That's his sister. Those two are hers, and there's one that I think's only a friend. They could've run. A whale can outrun a storm. They made a ring, and they put their backs to it, and they put her in the middle. "
       "I come every day and I brush the grit off her. She's twelve feet long. I know it's silly. There's hammerheads that've been butting at the ring. It's that pump, it's got into their skulls, and they go for the nearest thing. They'd never have dared before. There's a bit out of the bull's side. He's stood there for a thousand years, and I'm not having it. And there's the jellies, they drift in over the top, and they sting her, and she can't so much as flinch.",
-      [kill("Hammerhead, Living Up to It", 7, zone=R), kill("Quartz Jelly", 5, zone=R)],
+      [kill("Battering Hammerhead", 7, zone=R), kill("Quartz Jelly", 5, zone=R)],
       "Walk round the outside. We don't go in the ring unless we're asked.",
       "I sat with her last night. It was very still, the thumping had stopped for a minute. I'd got my hand on her.\n\nYou'll have to take my word for this. She's got a crease, just at the corner of her eye. I've brushed that crease every day for six years, and I know it as well as my own hand.\n\nIt was on the *other side* this morning. She'd looked round to see who it was.",
       R),
@@ -195,14 +195,14 @@ QUESTS = [
     Q("pts_a_boat_with_my_name", "The Hat on the E", INES, "Net-Mender's", 52, 54,
       "There's a place in the Kelp where the stone's got a bubble in it. It's off by the far corner, and you can hear it, if you put your ear there. My husband's in it. "
       "He'd gone out to the boat for a net. He was on the bottom when it turned, he'd been diving for the anchor. No, I'm not a thousand years old. It still turns, a bit, here and there. It was a Tuesday. There was a soft place, and he'd gone down in it, and it shut. They cut in after him, and there was a bubble, and there was another one behind it, and they heard something breathing. They were so *pleased*. They came and got me. And it wasn't him. It's got his air. I've been mending nets for eight years. I'd like you to go in there and stop it, and I'd like you to bring me something of his, and I don't mind what it is.",
-      [boss("What's Been Breathing In Here", A), kill("Bumphead, Dripping", 4, zone=A)],
+      [boss("The Cave Breather", A), kill("Dripping Bumphead", 4, zone=A)],
       "The bumpheads won't hurt you if you go slowly. He used to say that they were like cows.",
       "It was in the rowboat? That's his cap. That's his *pencil*.\n\nHe'd been doing the name on the little boat, for a surprise. He's got as far as 'I, N,' and he's done the hat. He's got it the right way round.\n\nHe'd been practicing.",
       R),
     Q("pts_dare", "Swim Through the Reef", GHARZUL, "Reef-Runner's", 52, 53,
       "The children here have got a dare. You go in one end of the reef, and you come out of the other, and you've got to touch the window. I'm a warrior of forty years. I've broken the gate of Theramore. A girl of seven asked me if I was scared. "
       "I said that I was busy. I've been busy for a week. I'm too *wide*. I got as far as the red part and I stuck, and I had to be pulled out by the boots, and they were all very nice about it. That's what I can't bear, everybody here's always so nice. But I saw something. There's a light in there that goes up and down. It's big, and it's pale. The gurnards were all running from it. If those children go in there now, then it'll have them. You're thinner than I am. Go and clear it out. And touch the window for me.",
-      [boss("The Moon That Swam In", T), kill("Tunnel Gurnard", 4, zone=T)],
+      [boss("The Swimming Moon", T), kill("Tunnel Gurnard", 4, zone=T)],
       "You'll want to breathe in at the red part. I didn't think of it.",
       "It was the *moon*? You're telling me that you fought the moon, in a tunnel, for some children's game?\n\nI told the girl. I said that you'd touched the window. She said, 'That's them. What about you?'\n\nI've had an idea. I've been to see the chisel-woman. I'm not going to make it any wider, that'd be cheating. I'm going to stop having seconds.",
       R),

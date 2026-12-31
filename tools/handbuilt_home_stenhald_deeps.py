@@ -2,7 +2,7 @@
 Hand-built: Stenhald's dungeon and its two caves (docs/stenhald_brief.md, 27 Dec 2026).
 
 THE LONG FEAST (212x180), level 60 ....... it's behind the little door in the corner. They sat down eight hundred and twelve years ago, and he hasn't carved yet, so it isn't over
-    The Little Door   The Spit: 1 Thora, Who Turns the Spit   The Dish: 2 The Boar, Third Helping   The Corner Table: 3 Ketil and Kol, Who Haven't Let Go   The Verse: 4 The Skald With One More Verse   The Top of the Table: 5 King Eystein, Who Said He'd Carve   The Next Morning (heroic only)
+    The Little Door   The Spit: 1 Thora   The Dish: 2 The Feast Boar, Carved Again   The Corner Table: 3 Ketil and Kol   The Verse: 4 The Tireless Skald   The Top of the Table: 5 King Eystein   The Next Morning (heroic only)
 THE CHIMNEY STAIR (124x140), 60 .......... two landings and then the rafters
 UNDER THE BOARDS (140x116), 60 ........... there's a gap between the boards, and it's a road
 
@@ -84,7 +84,7 @@ PLANS[FEAST] = dict(
                   **contours("fire", [(38, 134, 13, 8)], [("rim", 1.22), ("coal", 1.0)], .06, 7), **contours("dish", [(176, 132, 18, 12)], [("china", 1.12), ("rim", 1.0), ("gravy", .84), ("crumb", .52)], .02, 8), "groove": ("stitch", _any([_line([(26, 81), (50, 81)], .8), _line([(38, 70), (38, 92)], .8)])), **contours("ring", [(172, 74, 15, 10)], [("hem", 1.06), ("board", .92), ("stitch", .50), ("board", .42)], .01, 9),
                   **contours("top", [(106, 36, 19, 13)], [("china", 1.08), ("rim", .96), ("china", .84)], .01, 10), **contours("bones", [(30, 30, 11, 8)], [("china", 1.0), ("ash", .82)], .06, 11)},
     glows=[("flag", (255, 170, 90), 6.0, .06), ("cloth", (255, 210, 150), 5.0, .04), ("ash", (150, 230, 200), 6.0, .10)],
-    bosses=[(38, 128, "Thora, Who Turns the Spit"), (176, 130, "The Boar, Third Helping"), (38, 80, "Ketil and Kol, Who Haven't Let Go"), (172, 74, "The Skald With One More Verse"), (106, 34, "King Eystein, Who Said He'd Carve"), (30, 30, "The Boar, the Next Morning")], final="King Eystein, Who Said He'd Carve",
+    bosses=[(38, 128, "Thora"), (176, 130, "The Feast Boar, Carved Again"), (38, 80, "Ketil and Kol"), (172, 74, "The Tireless Skald"), (106, 34, "King Eystein"), (30, 30, "The Morning Boar")], final="King Eystein",
     dressing=[("th_crystal_torch", 95, 160, 6, "core"), ("th_crystal_torch", 117, 160, 6, "core"), ("th_barrel_and_mug", 90, 146, 7, "core"), ("th_barrel_and_mug", 122, 104, 7, "core"), ("th_barrel_and_mug", 90, 98, 7, "core"), ("th_barrel_and_mug", 122, 84, 7, "core"), ("th_war_banner", 26, 122, 9, "core"), ("th_war_banner", 50, 122, 9, "core"), ("th_war_banner", 158, 64, 9, "core"), ("th_war_banner", 186, 64, 9, "core"), ("th_gong", 190, 84, 6, "core"),
               ("kh_throne", 106, 22, 11, "core"), ("th_ancestor", 84, 24, 11, "core"), ("th_ancestor", 128, 24, 11, "core"), ("th_shield_rack", 22, 72, 6, "core"), ("th_shield_rack", 54, 72, 6, "core")], bits=[], chests=[(16, 140), (198, 138), (192, 68)],
 )
@@ -95,7 +95,7 @@ PLANS[CHIMNEY] = dict(
     links=[([(62, 118), (62, 138)], 11, "brick"), ([(58, 112), (42, 90)], 9, "brick"), ([(38, 82), (52, 56)], 10, "brick")], pools=[], water=(TH + "foam_sand", 1.0, TH + "pebble_beach", .7),
     floors={"soot": (TH + "ember_ash", .74), "brick": (TH + "block_wall", .76), "smoke": (TH + "cloud_floor", .44), "beam": (TH + "log_wall", 1.12), "nest": (TH + "stubble", .80), "glow": (TH + "lava_crust", .86)}, walls={"wall": (TH + "block_wall", .42)},
     floor_shapes={"beams": ("beam", _any([_BEAM(24), _BEAM(39), _BEAM(54)])), "cross": ("beam", _any([_line([(34, 12), (34, 64)], 2.6), _line([(62, 12), (62, 64)], 3.4), _line([(90, 12), (90, 64)], 2.6)])), "nest1": ("nest", _box(24, 38, 5, 3.6, n=2)), "nest2": ("nest", _box(100, 24, 5, 3.6, n=2)), **contours("grate", [(62, 116, 8, 5)], [("brick", 1.2), ("glow", .9)], .02, 4)},
-    glows=[("smoke", (255, 170, 90), 6.0, .12), ("soot", (255, 150, 70), 5.0, .08)], bosses=[(62, 38, "What Lives on the Smoke")], final="What Lives on the Smoke", fixed_spawns=False, dressing=[("th_tarred_logs", 72, 112, 5, "core")], bits=[], chests=[(28, 86), (102, 50)],
+    glows=[("smoke", (255, 170, 90), 6.0, .12), ("soot", (255, 150, 70), 5.0, .08)], bosses=[(62, 38, "The Smoke Eater")], final="The Smoke Eater", fixed_spawns=False, dressing=[("th_tarred_logs", 72, 112, 5, "core")], bits=[], chests=[(28, 86), (102, 50)],
 )
 _JOIST = [20, 44, 68, 92, 116]
 PLANS[BOARDS] = dict(
@@ -104,10 +104,10 @@ PLANS[BOARDS] = dict(
     links=[([(70, 100), (70, 114)], 11, "dust"), ([(70, 98), (70, 82)], 12, "dust"), ([(24, 80), (24, 56)], 10, "dust"), ([(114, 80), (114, 56)], 10, "dust"), ([(70, 58), (70, 32)], 12, "dust")], pools=[], water=(TH + "foam_sand", 1.0, TH + "pebble_beach", .7),
     floors={"dust": (TH + "cracked_clay", .74), "crack": (TH + "gold_grass", 1.42), "wood": (TH + "tarred_planks", 1.0), "fluff": (TH + "cloud_floor", .66), "silver": (TH + "iron_plates", 1.36), "gold": (TH + "gold_grass", 1.16)}, walls={"wall": (TH + "log_wall", .50)},
     floor_shapes={"cracks": ("crack", _any([_line([(x, 0), (x + 3, 116)], .42) for x in _JOIST])), "fluff1": ("fluff", _any([_blobs((20, 82, 6, 3), (25, 84, 4, 2)), _blobs((104, 50, 7, 3), (110, 52, 4, 2)), _blobs((52, 60, 5, 2.4))])), **contours("hoard", [(70, 24, 17, 9)], [("fluff", 1.24), ("silver", 1.0), ("gold", .52), ("silver", .30)], .08, 6)},
-    glows=[("dust", (255, 226, 170), 5.0, .06)], bosses=[(70, 24, "What Takes the Spoons")], final="What Takes the Spoons", fixed_spawns=False, dressing=[("th_barrel_and_mug", 46, 26, 7, "core"), ("th_barrel_and_mug", 94, 24, 6, "core"), ("th_shield_rack", 58, 98, 5, "core")], bits=[], chests=[(18, 50), (122, 78)],
+    glows=[("dust", (255, 226, 170), 5.0, .06)], bosses=[(70, 24, "The Spoon Thief")], final="The Spoon Thief", fixed_spawns=False, dressing=[("th_barrel_and_mug", 46, 26, 7, "core"), ("th_barrel_and_mug", 94, 24, 6, "core"), ("th_shield_rack", 58, 98, 5, "core")], bits=[], chests=[(18, 50), (122, 78)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-GU, CB, FH, TC = "Guest Who's Had Enough", "Cup-Bearer", "Feast-Hound", "Candle at the Table"
+GU, CB, FH, TC = "Drunken Guest", "Cup-Bearer", "Feast-Hound", "Candle at the Table"
 TRASH = {FEAST: [(100, 146, (GU, CB, GU)), (114, 134, (FH, FH, FH)), (98, 124, (GU, GU, TC)), (114, 108, (CB, GU, CB, GU)), (98, 96, (TC, TC, GU)), (112, 84, (GU, CB, FH, FH)), (72, 134, (FH, CB, FH)), (52, 144, (CB, CB, GU, FH)), (26, 142, (FH, FH, TC)), (142, 132, (GU, FH, GU)), (160, 122, (FH, FH, FH, CB)), (190, 142, (GU, TC, GU, FH)), (72, 82, (GU, GU, CB)), (24, 92, (GU, FH, GU, CB)), (140, 76, (TC, GU, TC)), (160, 84, (CB, GU, TC, GU)), (106, 66, (GU, GU, CB, TC)), (84, 44, (GU, CB, TC, GU)), (128, 44, (CB, GU, GU, TC)), (54, 32, (FH, FH, FH))]}
 
 

@@ -18,20 +18,20 @@ STARTER_DROPS = {"Climber From Below": [("dncq_ticket", "Letter for the Ground",
 STARTER_IDS = {"dncq_ticket": "dnc_captain_at_ratchet"}
 FETCH_DROPS = {
     "Stone-Thief in a Wet Coat": [("dncq_lime", "Bag of Quicklime", "It's stamped with a mitre, and it's dry in the middle.")],
-    "Crow That Reads Over Your Shoulder": [("dncq_prayer", "Stolen Prayer", "It's been folded eight times, and there's a beak-mark in the corner.")],
+    "Nosy Crow": [("dncq_prayer", "Stolen Prayer", "It's been folded eight times, and there's a beak-mark in the corner.")],
     "Eel Up the Downpipe": [("dncq_eel", "Yard of Eel", "It's still arguing.")],
-    "Copper Dome, Walking": [("dncq_copper", "Green Copper Sheet", "It's got rivet holes down the one side, and somebody's initials.")],
+    "Walking Copper Dome": [("dncq_copper", "Green Copper Sheet", "It's got rivet holes down the one side, and somebody's initials.")],
 }
-CALLED = {"Gutter Rat, Bigger Than You'd Think": "rats", "Gull Off the Weathervane": "gulls", "Crow That Reads Over Your Shoulder": "crows", "Slate That Slid": "slates", "Gargoyle Come Loose": "gargoyle", "Eel Up the Downpipe": "eel", "Lamplighter, Still on His Rounds": "lamplighter", "Copper Dome, Walking": "domes",
+CALLED = {"Oversized Gutter Rat": "rats", "Gull Off the Weathervane": "gulls", "Nosy Crow": "crows", "Falling Slate": "slates", "Gargoyle Come Loose": "gargoyle", "Eel Up the Downpipe": "eel", "Ghostly Lamplighter": "lamplighter", "Walking Copper Dome": "domes",
           "Climber From Below": "climb", "Stone-Thief in a Wet Coat": "wet coat", "Jelly Like a Street Lamp": "jelly", "Pike in the Shallow End": "pike", "The Cock Off the Steeple": "steeple", "The Heron on the High Gutter": "heron", "Eight Arms and an Umbrella": "umbrella",
-          "The Ringer Who Can't Let Go": "ringer", "The Choir, All Breathing In": "choir", "The Organ With the River in It": "organ", "The Sexton Who Dug Up": "sexton", "The Bishop Who's Building a Stair": "Bishop", "Somebody's Best Hat": "hat", "Dressmaker's Dummy": "dummy", "The Pike Who's Had Every Wish": "pike", "Font Eel": "eel"}
+          "The Bound Bell-Ringer": "ringer", "The Breathless Choir": "choir", "The Flooded Organ": "organ", "The Upside-Down Sexton": "sexton", "The Stair-Building Bishop": "Bishop", "Haunted Hat": "hat", "Dressmaker's Dummy": "dummy", "The Wishing Pike": "pike", "Font Eel": "eel"}
 
 FIGHTS = {
     "dnc_top_of_the_ladder": dict(zone="Vespermere", at=AT["leads"], radius=6, level=59, waves=[["Climber From Below", "Climber From Below"], ["Stone-Thief in a Wet Coat", "Climber From Below", "Climber From Below"], ["Stone-Thief in a Wet Coat", "Climber From Below", "Stone-Thief in a Wet Coat", "Climber From Below"]], where="the Bishop's Leads",
                                   intro="There's a hand on the gutter. It's wet, and it's got a wedding ring on it. A man comes up over the edge, in his good coat, and he stands on the lead with the water running out of his sleeves, and he looks at the sky. \"Oh,\" he says. \"It's all so *big*.\" There are more of them behind him, and they've got crowbars, and they've been told that there's stone up here.",
                                   between=["Canon Marsh is talking to them. He's got his hands held out, and he's saying it in the old way, the way that they'd know. One of them's sat down. She's taken her shoes off, to let them dry. The others go round her.", "\"Is my mother here?\" somebody asks you. He's about sixty. \"She said that she'd wait by the gate.\""],
                                   won="They go back down. The Canon tells them that it isn't time, and they nod, as if they'd thought as much. The man with the ring's the last. He looks round at all of it once more, the clouds, and the birds, and Drogath's roof.\n\n\"It wants a bit of flashing round that chimney,\" he says, and he goes back down the ladder."),
-    "dnc_six_o_clock": dict(zone="Vespermere", at=AT["bucket"], radius=5, level=59, waves=[["Crow That Reads Over Your Shoulder", "Crow That Reads Over Your Shoulder"], ["Gargoyle Come Loose", "Crow That Reads Over Your Shoulder", "Gargoyle Come Loose"], ["Pike in the Shallow End", "Crow That Reads Over Your Shoulder", "Gargoyle Come Loose", "Jelly Like a Street Lamp"]], where="the bucket at Eaves",
+    "dnc_six_o_clock": dict(zone="Vespermere", at=AT["bucket"], radius=5, level=59, waves=[["Nosy Crow", "Nosy Crow"], ["Gargoyle Come Loose", "Nosy Crow", "Gargoyle Come Loose"], ["Pike in the Shallow End", "Nosy Crow", "Gargoyle Come Loose", "Jelly Like a Street Lamp"]], where="the bucket at Eaves",
                             intro="It's half past five. The rope's gone down with the letter on it, and everybody in the town's here, and nobody's sitting. Agatha's got her hand on the winch. The water's as flat as a slate. And then there's a crow on the rail, and it's got its head on one side, and there's another one. They've never had a letter as good as that one.",
                             between=["The rope twitches. \"That's them,\" says Agatha. \"That's them opening it.\" All over the city, one after another, the lights are going out. Then they come back on.", "Nobody's said anything for ten minutes. You can see them, a long way down. They've come out into the street. There are hundreds of them, and they're all standing in the road with their hats in their hands, and they're looking up."],
                             won="It's six o'clock. The bell rings, underneath, and the rope goes tight.\n\nAgatha winds it up. It takes her four goes to get her fingers to work. There's one letter in it, and it isn't folded very small. It isn't folded at all. She reads it, and she hands it to the Provost, and she goes and stands by the rail with her back to everybody."),
@@ -54,7 +54,7 @@ QUESTS = [
     Q("dnc_felt_slippers", "Mind Your Boots", PROVOST, "Provost's", 56, 58,
       "A very good evening to you. It's always evening, here, we keep their hours. You've come in heavy boots, I see. No, no, nobody ever knows. It's only that there's a family of five underneath you, and they've just this minute put the baby down. "
       "I'll be brief, then. We live on the roofs, and they live in the houses, and there's sixty feet of water in between, and neither of us makes a fuss. But it's got noisy up here. There are rats in the gutters as big as terriers, they gallop, there's no other word for it. And the gulls have taken to dropping things on the slates to crack them. I had a letter up on Tuesday. It said, 'We were sorry to hear that there's a war in Heaven.' I'd like to be able to tell them that it's over.",
-      [kill("Gutter Rat, Bigger Than You'd Think", 8, zone=R), kill("Gull Off the Weathervane", 4, zone=R)],
+      [kill("Oversized Gutter Rat", 8, zone=R), kill("Gull Off the Weathervane", 4, zone=R)],
       "Tobias does a felt slipper. I'd take it as a kindness.",
       "Listen to that. You can hear the clock in number fourteen.\n\nThere's been an answer already. It says, 'We're so glad that you've won.' There's a drawing with it. It's you, I think. You've got wings, and you're hitting a rat with a shovel.",
       R, nxt="dnc_the_bucket"),
@@ -84,7 +84,7 @@ QUESTS = [
     Q("dnc_still_on_his_rounds", "Still on His Rounds", HOB, "Lamp-Trimmer's", 57, 58,
       "I'll tell you who'd know. There's a lamplighter. He does the whole of Tallow Street, and he goes in and out of everywhere, and he's come up here lately because he's run out of lamps. "
       "They've taken the posts, you see, for scaffolding. He's still got his pole, and he's still got to light *something*, it's all he's ever done. There's a dozen of them wandering about on my roofs with a naked flame, and they've been trying to light the pigeons. I had my eyebrows off. You'll have to put them out, I'm sorry to say. And mind the slates as you go by, they've started to come up by themselves and walk about. It's the nails. Somebody's been pulling the nails out from underneath.",
-      [kill("Lamplighter, Still on His Rounds", 7, zone=R), kill("Slate That Slid", 4, zone=R)],
+      [kill("Ghostly Lamplighter", 7, zone=R), kill("Falling Slate", 4, zone=R)],
       "Say 'Good evening' to him. He'll say it back. Whatever else he's forgotten, he's kept hold of that.",
       "He told you? What did he say?\n\n'The little ones are carrying for the Bishop, sir, and very good they are at it.' They've got them on the *hods*.\n\nI've never been angry with one of them before. I didn't know you could be. I'm going to go and hit something with a brush.",
       R),
@@ -98,14 +98,14 @@ QUESTS = [
     Q("dnc_a_bit_heavy", "The Bread's a Bit Heavy", LUCA, "Pie-Maker's", 57, 58,
       "I want to do them something special. It's the baker underneath, at number three. He's dead, I know that they're all dead, but he's a *baker*. I can smell his oven, he gets up at four, the same as me. We've been working back to back for eleven years, with a floor in the middle. "
       "He sent me a recipe! It came up in a tin, with a stone in it. It says, 'For whoever does the bread. Try it with eel.' It's for a pie. It wants a yard and a half of it, fresh, and I'm frightened of them, they come up the downpipes in the Gutters and they look at you. I'll do the pastry. If I get it right I'm going to send him down the first one, and I'm going to put the note in, 'From next door.'",
-      [fetch("dncq_eel", 6), kill("Gutter Rat, Bigger Than You'd Think", 4, zone=R)],
+      [fetch("dncq_eel", 6), kill("Oversized Gutter Rat", 4, zone=R)],
       "Don't let them get in the flour. I mean the rats, but I suppose that I mean both.",
       "It came back! The dish came back, and it was *washed*. There's a note. I've got it off by heart.\n\n'Dear Next Door. A very good crust. I'd have gone a touch longer. You want to mind that back left corner of your oven, it runs hot, mine always did.'\n\nIt *does* run hot! It's the same oven. It's the same *chimney*. I've got a, I don't know what you'd call it. I've got a friend.",
       R),
     Q("dnc_stars_and_lamps", "She's Called Vesper", REN, "Star-Charter's", 57, 58,
       "I'll show you. Put your eye there. That's Tallow Street, and that's the river stairs. Go left a bit. Now, do you see that one, all by itself, a bit yellower than the rest? She's up at three every night. I've got eleven hundred observations of her. I call her Vesper. "
       "Nine have gone out this month. I thought that it was my lens. They don't fade, they're there at midnight, and at one o'clock there's a gap, and it's always a whole house. It's walking up Tallow Street. She's the next but four. I need to get the big telescope pointed the right way, and I can't, because the domes have got up. They've come off their walls, and they roll about, and they ring. I want some sheets of copper off them as well, to make a longer tube. I've got to know if she's all right.",
-      [kill("Copper Dome, Walking", 5, zone=R), fetch("dncq_copper", 5)],
+      [kill("Walking Copper Dome", 5, zone=R), fetch("dncq_copper", 5)],
       "I know how it sounds. She's a lamp in a window. I've never thought that she was a *star*.",
       "I've got her! I've got her, she's there, she's at the table with her darning.\n\nShe's got a bag packed. It's by the door. They've told her that she's got to move out, they're coming for the wall on Thursday.\n\nI've written her a letter. It took me all night. I've never sent one down before. I wrote, 'You don't know me, but I've been up at three as well.'",
       R),
@@ -126,14 +126,14 @@ QUESTS = [
     Q("dnc_a_very_long_way_down", "The Pike in the Font", ABBOT, "Wish-Keeper's", 58, 58,
       "It wasn't ours, the font. They built it up through the roof, so that it'd be nearer. They throw a penny in from underneath, and it falls *up*, and it lands in our basin, and we send them down a blessing. It's worked very well. "
       "They've stopped landing. I've had nothing for a month. Brother Osric leaned in to have a look, and there's a pike in there, as long as a pew. It's been catching them. It must've had thousands. And it spoke to him! It said, 'She only wanted him to look up from his paper.' He's not been right since. I don't know whose that was. I don't know if I ought to. They aren't meant to be heard by just *anybody*. You'd better go down the ladder, and let it out of there, and bring back what it's got.",
-      [boss("The Pike Who's Had Every Wish", F), kill("Font Eel", 4, zone=F)],
+      [boss("The Wishing Pike", F), kill("Font Eel", 4, zone=F)],
       "If it starts to tell you something, then you'd better sing. We do a good loud evening hymn. It hates that, and so do the eels.",
       "There were eleven *thousand*. We've got all of the brothers washing them.\n\nDid it say anything to you?\n\nYou needn't tell me. I'll tell you what we're going to do. We're going to put them back. We'll go along the roofs, all nine of us, and drop one down every chimney, and we'll knock three times. I don't expect that it'll make them come true. I'd like them to know that somebody's been carrying it.",
       R),
     Q("dnc_the_christmas_things", "Something in the Box Room", BERNADETTE, "Lodger's", 56, 57,
       "It's Mrs. Henderson. She's knocking, but it isn't the usual. It's usually two, for 'your lodger snores.' It's been four all night, and I've looked it up in Agatha's book, and four's 'help.' "
       "It'll be the attic. It's the one dry room that they've got, and they never go up there, on account of it gives them the creeps. You can get in by the hatch, it's over on the clay roofs. They've got a trunk with a hat in it. It was for a wedding, two hundred years ago, and it never got worn. I'd be cross. I'd be *very* cross. She says that it's been trying itself on people. And there's a dressmaker's dummy up there as well that's started turning round. Would you see to it, dear? She's got the grandchildren staying.",
-      [boss("Somebody's Best Hat", A), kill("Dressmaker's Dummy", 4, zone=A)],
+      [boss("Haunted Hat", A), kill("Dressmaker's Dummy", 4, zone=A)],
       "Don't put it on. I don't care how nice it looks. It *will* look nice.",
       "It's only two knocks! She's gone back to complaining about the snoring.\n\nI had an idea about that hat. I've sent it down. I put a note on it, 'For Sunday.' And I had a look over the edge, when they were all going in to church, and there she was, in the middle of the road. She'd stopped, so that everybody could walk round her.\n\nShe looked *wonderful*. She looked up. I waved, and I waved like mad.",
       R),
@@ -182,14 +182,14 @@ QUESTS = [
     Q("dnc_until_somebody_comes", "Until Somebody Comes", CANON, "Bell-Answerer's", 58, 59,
       "You'll have to go down. I can't, I've tried it, I get as far as the third rung. It's the tower, and there's a ladder on the inside. You'll find that you can breathe. I'd say that it was a miracle, only I think it's just that they've all been doing it for so long. "
       "The ringer's first. He was told to ring until somebody came, on the night, and nobody did. He's still ringing. I've heard that bell every evening of my life, and I'd never thought what it was *for*. Then there's the choir, they'll be in the stalls, and they're about to start the last verse. They won't let you by in the middle of a hymn. Get them to finish it. And then come back up and tell me what it's like in there. I've got a drawing. I'd so like to know if I've got the windows right.",
-      [boss("The Ringer Who Can't Let Go", V), boss("The Choir, All Breathing In", V)],
+      [boss("The Bound Bell-Ringer", V), boss("The Breathless Choir", V)],
       "When you get to him, say, 'I've come.' I think that you ought to say that before you do anything else.",
       "He let go?\n\nI heard it stop. I was standing here with the book, and it stopped, and I thought that I'd gone deaf. I sat down on the ridge. Then there was that verse. They sang it right to the end, and I'd never heard the end, none of us have, there's an *amen* on it that goes on for about a week.\n\nAnd the windows are red, and gold, and blue? And they're *lit*? I'd got them all gray.",
       V, nxt="dnc_only_which_way"),
     Q("dnc_only_which_way", "Go to, Let Us Build", PROVOST, "Stair-Breaker's", 59, 59,
       "Miriam's just come running, and it's *through*. There's a stone come up through the lead, over the altar, as neat as you like, with the mortar still wet on it. He's got as far as the roof. "
       "He's used Tallow Street. He's used the school. There's ninety families sitting in the road with their furniture, and they aren't complaining, because he's told them that it's nearly done. And it's going to *hold*, that's what frightens me. He'll come up out of there with four thousand people behind him, singing, and they'll look round, and there'll be me. There's an organ in your way, and it's got half the river in it. There's a sexton, and he's cutting the stone. And then there's the Bishop. Don't be rough with him, if it can be helped. He's the best man that they've got. He got tired of waiting, and I don't know that I'd have lasted as long.",
-      [boss("The Organ With the River in It", V), boss("The Sexton Who Dug Up", V), boss("The Bishop Who's Building a Stair", V)],
+      [boss("The Flooded Organ", V), boss("The Upside-Down Sexton", V), boss("The Stair-Building Bishop", V)],
       "Tell him that we've been getting his letters. Tell him we're sorry about the bread.",
       "I took his hand, when you'd brought him up as far as the hatch. It was like holding a fish. He looked at me for a long time. He looked at my waistcoat.\n\n'Are you in charge?' he said, and I said that I did the drains.\n\nHe laughed until he'd got to hold on to the ladder. He said, 'Then you'd better write to them, my son. I don't believe that I've got the nerve.'\n\nAnd he went back down.",
       V, nxt="dnc_what_to_say"),

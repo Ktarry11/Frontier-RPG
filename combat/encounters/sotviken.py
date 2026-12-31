@@ -2,12 +2,12 @@
 Sotviken's fights (tools/sotviken_data.py, docs/sotviken_brief.md): the Long Store (60), Down the Runs and the Lamp Cellar.
 Step 4, the last three countries, so nobody gets to stand still. Several mechanics on normal; heroic keeps them, harder, and adds one.
 
-  Thrumglass, the Jar That Still Beats   Heartquake, a row; Second Beat, everybody braces; Missed Beat, slows the healer (dispel); below 40% Racing, builds. Heroic: Boiling Red, stacks on the tank (dispel)
-  Old Hoister, the Crane That Walks      Iron Claw, holds somebody; Thousand-Barrel Drop, a warned blow; Shakes the Racks, adds. Heroic: Wrecking Swing, a row
+  Thrumglass   Heartquake, a row; Second Beat, everybody braces; Missed Beat, slows the healer (dispel); below 40% Racing, builds. Heroic: Boiling Red, stacks on the tank (dispel)
+  Old Hoister      Iron Claw, holds somebody; Thousand-Barrel Drop, a warned blow; Shakes the Racks, adds. Heroic: Wrecking Swing, a row
   Hakonar, Keeper of the Red Book        Written in Red, a doom (dispel); Final Reckoning, a cast (interrupt it); Vellum Ward, a shell that bursts (break it). Heroic: It Doesn't Add Up, builds every turn
   The Milewyrm                           The Mile Closes, holds two; Hempen Lash, a warned blow that leaves the tank open; Uncoil, everybody braces. Heroic: Friction Fire, spreads (dispel)
   Harborlord Edvard                      Staff of the Harbor, a warned blow; Kindle the Harbor, a cast (interrupt it); Lysby Ablaze, everybody braces; below 65% Rings for the Watch, adds; below 30% Burning the Reserve, builds. Heroic: Shell of Lamplight, bursts (break it)
-  Himmelhval, As She Was Painted         Heroic all through. Moonbreach, a row; Song of the Upper Sky, slows the healer (dispel); Skyfall Fluke, everybody braces; below 50% builds every turn
+  Painted Himmelhval         Heroic all through. Moonbreach, a row; Song of the Upper Sky, slows the healer (dispel); Skyfall Fluke, everybody braces; below 50% builds every turn
   The Crimson Undertow                   Crimson Surge, everybody braces; Red Undertow, holds somebody. Heroic: Fever-Warm, a doom (dispel)
   Everbright                             White Flare, a cast (interrupt it); Runaway Flame, a row. Heroic: Ever Brighter, builds every turn
 """
@@ -15,7 +15,7 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("Thrumglass, the Jar That Still Beats")
+@boss("Thrumglass")
 class TheJarThatStillBeats(Patterned):
     KIT = (0.60, 0.94)
     PHASES = (0.4,)
@@ -24,7 +24,7 @@ class TheJarThatStillBeats(Patterned):
              M("ramp", "Racing", phase=2, per=(3, 4), cap=(6, 6)), M("stack", "Boiling Red", heroic=True, at="tank", every=(0, 3), first=3, cap=(0, 4), lasts=(0, 8), power=(0, 0.14), dispel="magic", school="fire")]
 
 
-@boss("Old Hoister, the Crane That Walks")
+@boss("Old Hoister")
 class TheCrane(Patterned):
     KIT = (0.66, 0.94)
     MECHS = [M("hold", "Iron Claw", every=(8, 7), first=2, count=(1, 1), turns=(2, 2), power=(0.2, 0.3)), M("blow", "Thousand-Barrel Drop", at="tank", every=(6, 5), first=3, turns=2, power=(0.95, 2.05), spill=(0.2, 0.4)), M("summon", "Shakes the Racks", every=(9, 8), first=4, creature="Racked Hook", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
@@ -55,7 +55,7 @@ class Edvard(Patterned):
              M("summon", "Rings for the Watch", phase=2, every=(8, 7), first=1, creature="Night Watchman", count=(1, 2), hp=(0.05, 0.06), damage=(0.4, 0.5)), M("ramp", "Burning the Reserve", phase=3, per=(3, 5), cap=(6, 6)), M("absorb", "Shell of Lamplight", heroic=True, every=(0, 9), first=6, fill=(0, 0.22), turns=(0, 4), burst=(0, 0.38), school="fire")]
 
 
-@boss("Himmelhval, As She Was Painted")
+@boss("Painted Himmelhval")
 class ThePainting(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
@@ -69,7 +69,7 @@ class TheDrop(Patterned):
     MECHS = [M("soak", "Crimson Surge", every=(7, 6), first=3, turns=2, power=(0.58, 1.5), school="fire"), M("hold", "Red Undertow", every=(8, 7), first=2, count=(1, 1), turns=(2, 2), power=(0.2, 0.3)), M("doom", "Fever-Warm", heroic=True, every=(0, 7), first=4, turns=(0, 3), power=(0, 1.0), spill=(0, 0.5), dispel="magic", school="fire")]
 
 
-@boss("Everbright, the Wick That Won't Go Down")
+@boss("Everbright")
 class TheWick(Patterned):
     KIT = (0.88, 0.98)
     MECHS = [M("cast", "White Flare", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="fire", punish=(3, 9)), M("row", "Runaway Flame", every=(6, 5), first=4, turns=2, power=(0.42, 1.0), school="fire"), M("ramp", "Ever Brighter", heroic=True, per=(0, 3), cap=(0, 7))]

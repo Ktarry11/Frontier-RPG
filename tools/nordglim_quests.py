@@ -16,17 +16,17 @@ AT = TW.SPOTS
 
 STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
-    "Line Wolf": [("norq_mitten", "Mitten, Chewed", "It's got a name sewn in it, and it's got tooth marks all round the name.")],
+    "Line Wolf": [("norq_mitten", "Chewed Mitten", "It's got a name sewn in it, and it's got tooth marks all round the name.")],
     "White Mammoth": [("norq_wool", "Armful of White Wool", "It's as light as anything, and it's warm already.")],
-    "Glim Elk": [("norq_antler", "Shed Antler, Still Green at the Tips", "It goes on glowing for about a week.")],
+    "Glim Elk": [("norq_antler", "Green-Tipped Shed Antler", "It goes on glowing for about a week.")],
     "Ice-Window Newt": [("norq_fish", "Somebody Else's Fish", "It's got a hook in it, and it isn't the newt's.")],
-    "Dark That Got Out": [("norq_glass", "Lamp Glass, Gone Black", "You can rub it as much as you like. It isn't soot.")],
+    "Escaped Dark": [("norq_glass", "Blackened Lamp Glass", "You can rub it as much as you like. It isn't soot.")],
 }
-CALLED = {"Glim Elk": "elk", "White Mammoth": "mammoth", "Line Wolf": "wolves", "Ice-Window Newt": "newt", "Glim Moth": "moth", "Wind With Somewhere to Be": "wind", "Dark That Got Out": "dark", "The Elk at the Very Front": "elk", "The Mammoth Who Forgot One Thing": "mammoth", "The Owl That's Only There When It's Light": "owl",
-          "The Footprints With Nobody in Them": "footprints", "What Comes In Under the Door": "door", "The Moth That Ate the Lamps": "moth", "The Wolf at the Back of the Line": "wolf", "The Long Night, Who's Only Sat Down": "night", "Lacing Mole": "mole", "The Beat That Lost Its Place": "beat", "Cub Who Can't Settle": "cub", "Old Hibbe, Who's Been Woken Up": "hibbe"}
+CALLED = {"Glim Elk": "elk", "White Mammoth": "mammoth", "Line Wolf": "wolves", "Ice-Window Newt": "newt", "Glim Moth": "moth", "Wind With Somewhere to Be": "wind", "Escaped Dark": "dark", "The Elk at the Very Front": "elk", "The Forgetful Mammoth": "mammoth", "The Daylight Owl": "owl",
+          "The Walking Footprints": "footprints", "The Creeping Cold": "door", "The Lamp-Eating Moth": "moth", "The Straggler Wolf": "wolf", "The Long Night": "night", "Lacing Mole": "mole", "The Lost Beat": "beat", "Restless Cub": "cub", "Old Hibbe": "hibbe"}
 
 FIGHTS = {
-    "nor_after_you": dict(zone=TW.NAME, at=AT["front"], radius=6, level=60, waves=[["Line Wolf", "Line Wolf", "Dark That Got Out"], ["Dark That Got Out", "Dark That Got Out", "Line Wolf"], ["Dark That Got Out", "Dark That Got Out", "Dark That Got Out", "Line Wolf"]], where="the front of the line, with ninety sledges behind you, all packed",
+    "nor_after_you": dict(zone=TW.NAME, at=AT["front"], radius=6, level=60, waves=[["Line Wolf", "Line Wolf", "Escaped Dark"], ["Escaped Dark", "Escaped Dark", "Line Wolf"], ["Escaped Dark", "Escaped Dark", "Escaped Dark", "Line Wolf"]], where="the front of the line, with ninety sledges behind you, all packed",
                           intro="It's come up green, right along to the edge of the window, and it's all over the snow. Everybody's come out. They've got the tents down and the runners waxed. There are ninety sledges in a line, and nobody's moving.\n\nOn the other side of the track there's the herd. It's all on its feet. There are eleven thousand of them, and they're lit up to the tips, and they aren't moving either.\n\nThey're looking at Aila. She's looking at them.\n\n\"After *you*,\" says Aila.\n\nNobody moves a foot. And everything that's been waiting out in the dark for nineteen days for somebody to be standing still has seen that they are.",
                           between=["\"Keep them off the back!\" It's Nils who's shouting. He's got a mitten in each hand, and he's laying about him with them. Up at the front, Aila's got one foot in the air, and she's put it down again in the same place.", "\"They want *me* to do it,\" she says. She's gone very white. \"They've wanted me to do it the whole time. I don't know where it is! I never did! I only ever got up first!\""],
                           won="That's the last of it. It's gone off over the ice, like water going down a drain.\n\nIt's very quiet. There's steam going up from eleven thousand noses.\n\n\"All right,\" says Aila. Her voice is wobbling. \"If it's only me, then I'm not going round *again*.\"\n\nShe turns her back on the track.\n\nThere's nothing there. It's flat, and it's white, and there isn't a mark on it."),
@@ -80,7 +80,7 @@ QUESTS = [
     Q("nor_only_sat_down", "The Last Lamp Won't Light", EIRA, "Lamp-Line", 60, 60,
       "Has she sent you to help? Good, hold this. It's my last one, and I've had it inside my coat all night, and I'm not going to put it down in there. "
       "I've worked it out. There's the ordinary sort of dark, that's only when there isn't a light. You put a light in it, and that's the end of it. And that's not what we've got. I put my lamp up to it, and it didn't go *away*. It's got an edge on it. I leaned on it! It's got a side, and it's got a sort of a shoulder, and it's breathing. The light's all there, it's on the other side, it's going like mad in there, and there's something that's sat down in front of it. It's the whole night. It's the big one, it's the one that comes in November. I don't know how you'd ask it to budge up. There's bits of dark that have come off it, and they've got out on the ice, and they've been putting their hands over people's lamps. And there's a moth in there who's eaten all of mine. I'd like those back.",
-      [kill("Dark That Got Out", 5, zone=R), boss("The Moth That Ate the Lamps", D), boss("The Long Night, Who's Only Sat Down", D)],
+      [kill("Escaped Dark", 5, zone=R), boss("The Lamp-Eating Moth", D), boss("The Long Night", D)],
       "Be quite firm. I should think that nobody's ever told it to get up before.",
       "It's all green, it's green right up to the edge! Look at the *snow*!\n\nWhat did you say to it? You didn't say anything? You only hit it until it stood up?\n\nI heard it go by. It went over the top of me, very slowly, and it was so tired. It said something. It was like somebody who's been woken up on a wagon. It said, 'Is it *my* stop?'\n\nI told it that it had a good long way to go yet. I gave it a biscuit, and I don't know where that went.\n\nThat's forty lamps! She'd got every one of them, and they're still lit! Go on, they're packing! I can hear the runners!",
       R, nxt="nor_after_you"),
@@ -102,14 +102,14 @@ QUESTS = [
     Q("nor_what_gets_left", "What Gets Left Behind", NILS, "Last-Man's", 60, 60,
       "I'll tell you who I'm worried about. It's the old fellow. He's been behind me for sixty-six years, and I've never turned round, and I've always known just how far off he was. "
       "He's a wolf. He's not like those others. He's got the three heads. My mam told me, she said, 'You don't look round, and you don't run, and you leave him a bit of something.' So I always have. I leave him the crusts. And we've never had any trouble. But we've stopped, and he hasn't, he's never learned how to. He's gone on past me! He's *in front*! He went in down that hole with the rest of the dark, and he doesn't know what to do with himself. And there's a set of footprints that goes up and down in there, they belong to one of my great-aunts, and they've got nobody in them. They'd be company for each other, if they'd only stop fighting. I can't have a thing like that in front of me. I don't know where to look. You get them out of there, and send them round to the back where they belong.",
-      [boss("The Footprints With Nobody in Them", D), boss("The Wolf at the Back of the Line", D)],
+      [boss("The Walking Footprints", D), boss("The Straggler Wolf", D)],
       "Don't you run. You can do whatever else you like.",
       "He's behind me again. I can tell. It's right between the shoulder blades.\n\nThat's better, I feel like myself.\n\nThe footprints have come and all. They're just there by the sledge, side by side, with the toes in. I put a pair of boots out for them. They were gone this morning, and there's a set of tracks going twice round the camp, *skipping*.\n\nYou can be too frightened of what's behind you. I've found that it mostly only wants the crusts.",
       R),
     Q("nor_under_the_door", "There's Always a Gap", SHOP, "Door-Hanger's", 60, 60,
       "I've done something stupid. I've put up a door. "
       "I've lived in a tent all my life, you've got a flap, and it goes where it likes. And we'd been here for two weeks, and I thought, 'I'll have a *door*, like they've got in Stenhald.' Torgeir made me one. It's got a handle on it. And I shut it, and I sat down, and I thought, 'Well, isn't this nice?' And there was this little cold finger on the back of my ankle. It's a draft. It's what comes in under a door. I'd never met one before, we've never had anything for it to come in *under*. I've stuffed it with moss, and I've stuffed it with a cushion, and it only laughs. I followed it home. It lives in the Unlit, first on your left. It's got a whole room, and there isn't a door in the place, and it's that miserable. You go and give it a good hiding. And while you're in there, you could ask it what it *wants*.",
-      [boss("What Comes In Under the Door", D)],
+      [boss("The Creeping Cold", D)],
       "Tuck your trousers in. I can't tell you how much I mean that.",
       "It only wanted to come in? And that was all it was?\n\nIt's never been *asked*. I suppose that you wouldn't. You just put a cushion on it.\n\nI've taken the door down. It's a table now. And I've left the flap open a bit, on that side, and I've put a stool there. It came in last night, when I'd got the stove going. It sat down. I gave it a cup of something, and it went cold straightaway, and it seemed to like it.\n\nIt keeps the milk lovely.",
       R),
@@ -123,7 +123,7 @@ QUESTS = [
     Q("nor_five_more_minutes", "Five More Minutes", INN, "Breakfast-Tray", 60, 60,
       "Did you slam something? Well, somebody did. I heard it, it was just before you came in, and then I heard the *other* thing. "
       "It's Hibbe, he's a bear. He went in for a nap up on the west side, and that was before my gran's gran's time. We've got a rule. You can sing, and you can shout, and the drums can go all night long, he'll sleep through that. It's when it goes *quiet*. We told them, when we stopped, I said, 'Somebody's got to keep walking up and down.' And there he is, he's sat up. He's had such dreams, too, and they've got loose, there's a whole lot of cubs in there with nobody to put them to bed. They're climbing the walls. I've done him a tray. There's porridge, and there's a jug of cream, and there's blackberries. But I'm not taking it in to a bear who's had no sleep. You'd have to settle him down first. I'd be quite brisk about it. I've had six, and I find that it's no use being reasonable.",
-      [boss("Old Hibbe, Who's Been Woken Up", N), kill("Cub Who Can't Settle", 6, zone=N)],
+      [boss("Old Hibbe", N), kill("Restless Cub", 6, zone=N)],
       "In your socks, please! I can hear those boots from here, and he'll hear them sooner.",
       "He's had the lot? He's had the *tray*?\n\nAnd he's gone off again? Oh, well done. Did he turn round three times first? He always does. My gran told me.\n\nI've sent Kauko up there to stand on his drum, just to be going on with. It's only one, two, three, four. But it's something for him to lie there and not listen to.\n\nI could do with that myself. It's been a very long nineteen days.",
       R),
@@ -138,7 +138,7 @@ QUESTS = [
     Q("nor_only_when_its_light", "It Isn't There When I'm Not Looking", MARJA, "Violet-Hour", 60, 60,
       "There's an owl. No, you've missed it. It was *just* there. "
       "It's only there when it's violet. The green goes by, and you'll get this one little edge of violet, and there's an owl in it, with its wings right out. And then the light goes, and there's nothing there! There isn't even a gap! I threw a snowball, and it went straight through where it had been, and then the violet came round again and it had got the snowball on its *head*. I'd not mind. I like a bit of a mystery. But it goes for the moths, they come up to the ice for the green, there's thousands of them, and it's got them all worked up, and they're landing on me. I had one in my ear. You can't count with a moth in your ear. You get them to calm down a bit. And if you see an owl, then you've got about as long as it takes to say so.",
-      [boss("The Owl That's Only There When It's Light", R), kill("Glim Moth", 6, zone=R)],
+      [boss("The Daylight Owl", R), kill("Glim Moth", 6, zone=R)],
       "Look at where it's going to be. It's no good looking at where it is.",
       "You *got* it? When did you do that?\n\n(There's a flicker of violet across the ice. There's an owl sitting on her shoulder. It looks extremely put out. The violet goes by, and there's nobody on her shoulder.)\n\nIt's heavy! It's still there! I can feel its *feet*!\n\nSo it was always there. It's only that you can't always see it. That's a much better sort of a mystery. I'm going to call it Now-and-Then.",
       R),
@@ -152,7 +152,7 @@ QUESTS = [
     Q("nor_four_left", "I've Got Four Left", EIRA, "Lamp-Lighter's", 60, 60,
       "Don't touch that, please! I'm sorry about that. It's just that I've only got the four. I had forty this morning. "
       "I put them in a line. I had them on good tall poles, one every twenty paces, going right in, and I lit them all myself. I was so pleased with it. I got as far as the last one, and I turned round to have a look at how nice they were, and I watched them go out. It was the far end first. It was one, and then the next one, and then the next one. It was coming toward me. It's *hands*, is what it is. It's bits of the dark that've got loose, and they'll walk right up to a lamp, and they'll put a hand over it. They don't knock it down. They do it as if they were being nice. And I'm a lamplighter, and I ran! I want the glasses back. You can't get glass like that, my dad blew them. If you shove those things hard enough then they'll drop it.",
-      [kill("Dark That Got Out", 7, zone=R), fetch("norq_glass", 6)],
+      [kill("Escaped Dark", 7, zone=R), fetch("norq_glass", 6)],
       "Keep yours low, and keep your hand round it, and don't let them see that you mind.",
       "That's six of them. I can do something with six.\n\nThey're black right through, look. It won't rub off. That's not soot, that's where it touched them.\n\n(She takes the hot one out of her coat, and she holds a flame up behind a black one. You'd have thought that you wouldn't see anything. There's a shape on the glass, as plain as a leaf, and every bit of light in the lamp's coming out through the lines in it.)\n\nOh, look at that. It's a *hand*.\n\nThey weren't putting them out. They were only trying to get warm.",
       R),
@@ -174,14 +174,14 @@ QUESTS = [
     Q("nor_gets_as_far_as_three", "The Drum Keeps Skipping", KAUKO, "Drum-Stander's", 60, 60,
       "Stand just there, but do it on the *skin*. Now bend your knees. (It goes 'doom.' It goes 'doom.' It goes 'doom.' You wait, and your stomach drops.) There, did you feel that? It's gone and missed one. "
       "It's never missed one! It's been keeping time since before we came by, it does it on its own, you don't have to play it. We only stand on it for the company. It's how they all keep in step. It's one, two, three, four, and there's eleven thousand feet come down on the one. And since they've stopped, it doesn't know where to put it. It gets to three, and it has a think. I could hear it muttering. There's a way in underneath, where the lacing's gone, and it's moles that've had that, they've chewed right through the cord. The whole skin's going slack. So you've got moles, and you've got a beat in there that's lost its place, and it's getting itself into a state. You get rid of the one, and you count the other one *in*. You'll have to be loud. It's no good being shy with a drum.",
-      [boss("The Beat That Lost Its Place", C), kill("Lacing Mole", 6, zone=C)],
+      [boss("The Lost Beat", C), kill("Lacing Mole", 6, zone=C)],
       "It's in four. If you get lost then just come in on the one, and look as if you meant it.",
       "It goes *doom*, two, three, four, and it goes *doom*, two, three, four. Oh, that's lovely. That's gone right up my back.\n\nWhat did you do about the four? You shouted it? You stood there and you shouted 'four' at it until it did it?\n\nThat's just how my dad taught me.\n\nThey can hear that, you know, right over at the stones. Look at their ears. There's one that's lifted up her foot. She's put it down again.\n\nIt's not time yet. But they'll know it when it is.",
       R),
     Q("nor_it_will_come_to_her", "It'll Come to Her", VESLA, "Knot-in-a-String", 60, 60,
       "She was here again last night. She came right up to the fire, and she stood there, and she looked at me, and I said, 'Yes, love? What is it?' And she'd *forgotten*. "
       "She's a mammoth. She's the oldest of the lot. They don't forget a thing, everybody knows that, you could tread on one of them when you were three and she'd have a word with you about it at your wedding. This one's got every single thing that ever happened, all in there. And there's just the one that she can't find. She knows that it's important. She'll stop in the middle of a mouthful. She goes back to where she was when she thought of it, and it's no good, and she gets herself so upset that she knocks things down. She's been through the woodpile twice. And there's this wind that's got nothing better to do, it goes round and round her ears, I'm sure that it doesn't help. You chase it off her. And you'll have to get her to sit *down*. I always find that it comes to you, if you've stopped looking.",
-      [boss("The Mammoth Who Forgot One Thing", R), kill("Wind With Somewhere to Be", 5, zone=R)],
+      [boss("The Forgetful Mammoth", R), kill("Wind With Somewhere to Be", 5, zone=R)],
       "Don't try to guess it for her. It only puts her off.",
       "She's remembered it? Did she tell you?\n\nNo, I don't suppose that she would. But you saw her face?\n\n(There's a mammoth coming down off the hill. She's coming quite fast. She goes straight by the two of you, and she stops at the woodpile, and she reaches in behind it with her trunk, and she pulls out a very old, flat, gray thing on a string. She hangs it on the end of your tent pole. It's a mitten. It'd be for the *right* hand.)\n\nWell! That's somebody's, that is. Now, who'd be missing one of those?",
       R),
@@ -198,7 +198,7 @@ QUESTS = [
 FETCH_DROPS["White Mammoth"].append(("norq_tallow", "Lump of Mammoth Tallow", "It's as white as the snow. It slides out of your hand, and you've got to chase it."))
 FETCH_DROPS["Glim Elk"].append(("norq_tip", "Green Antler Tip", "It's about as big as your finger. It'd light up a whole tent."))
 FETCH_DROPS["Glim Moth"] = [("norq_sock", "Half of a Sock", "It's glowing. It's been very thoroughly enjoyed.")]
-FETCH_DROPS["Wind With Somewhere to Be"] = [("norq_hatblown", "Hat, Still Going Round", "It takes a while to stop. It'd got as far as thinking that it was a wheel.")]
+FETCH_DROPS["Wind With Somewhere to Be"] = [("norq_hatblown", "Spinning Hat", "It takes a while to stop. It'd got as far as thinking that it was a wheel.")]
 TOPICS["nor_till_we_get_there"] = {
     "vesla": ("\"What did the first Vesla say, exactly?\"", "You get told it along with the poker. It's the first thing, before they'll let you put on a log. 'I'll keep this in for him till we get there.'\n\nShe said for *him*. I've said that a thousand times. I'd thought it was the fire. You do call a fire 'him,' don't you? He's sulking, he's drawing nicely.\n\n(She's got the poker across her knees. She's forgotten about it, and the end's gone cold.)\n\nIt wasn't the fire. There was somebody who she was *bringing* it to."),
     "thorkel": ("\"Why was King Thorkel by himself?\"", "He'd have gone up with the others. And I'll bet you that he was the last one in. He'd have been back down the hill somewhere, going at the pace of whoever'd got the worst knees.\n\nAnd there's his people, down here, and it's a year, and it's two. And it's a hard winter, and somebody says, 'He'll be so cold.' And somebody else says, 'Well, he never left *us*.'\n\nSo they got up. It was four hundred of them, with a herd and a pot. They didn't know the way. They thought that the elk might."),

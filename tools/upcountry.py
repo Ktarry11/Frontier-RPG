@@ -27,7 +27,7 @@ def boss(name, zone):
 LETTERS, NPCS = [], []
 
 ITEMS = {
-    "dry_boot": ("Boot, Nearly Dry", "It's been stuffed with leaves by somebody who meant to come back for it.", ["Zul'Marosh Stonehand", "Rootgrubber Boar"]),
+    "dry_boot": ("Damp Boot", "It's been stuffed with leaves by somebody who meant to come back for it.", ["Zul'Marosh Stonehand", "Rootgrubber Boar"]),
     "race_flag": ("Course Marker Flag", "It's got a number on it, and a tire mark.", ["Dustwheel Scrapper", "Dustwheel Wheelman"]),
     "wax_window": ("Little Wax Shutter", "It's from an upstairs window. There's a thumbprint in it.", ["Tallow Slug", "Runoff"]),
     "ram_bell": ("Bell Off a Strayed Ram", "Each one's got a different note, so that you'll know who's coming.", ["Strayed Ram", "Listening Hound"]),
@@ -42,7 +42,7 @@ ITEMS = {
     "wright_mark": ("Wright's Mark", "It's a little stamp in the iron, and it means that somebody was sure.", ["Overloaded Construct", "Chain-Wind Elemental"]),
     "amber_moss": ("Moss in Amber", "It's still green. You could swear that it's leaning toward the light.", ["Moonlit Wisp", "Hollowbark Treant"]),
     "wage_slip": ("Unsigned Wage Slip", "It's for two silver and a dinner.", ["Rimfall Jackal", "Sunbleached Stalker"]),
-    "lance_pin": ("Wing Pin, Bent Back Straight", "He'd thrown it away, and then he'd gone and looked for it.", ["Lancer Recruit", "Mounted Sky Lancer"]),
+    "lance_pin": ("Straightened Wing Pin", "He'd thrown it away, and then he'd gone and looked for it.", ["Lancer Recruit", "Mounted Sky Lancer"]),
 }
 
 QUESTS = [
@@ -103,7 +103,7 @@ QUESTS = [
     q("pim_other", "Something Else to Say", "slk_clerk", "thunderhead", 46, 1,
       "Good morning, and it's going to rain at eleven! I can just say that now. I said it to the milkman. He told me to mind my own business. It was *wonderful*.\n\n"
       "I've been put in charge of the filing. When it was only ever Fine, they stuffed everything else in the cellar, there's twenty years of weather down there in paper bags, and nobody'd labeled it. It's been getting out. I found a small tornado in the biscuits. They don't mean any harm, they only want to have *happened*. If you could catch me a few, I've drawn up a timetable, and everybody's going to get a turn.",
-      [fetch("small_storm", 8), kill("Hail, by the Sack", 5, "thunderhead")],
+      [fetch("small_storm", 8), kill("Sack of Hail", 5, "thunderhead")],
       "Hold the bag by the top. And if it hums, put it down and walk away.",
       "That's everything up to Michaelmas. There's a gale who's been waiting since before I was born, I've given her a whole Saturday.\n\nThe Director came down to look. She stood in front of the timetable with her umbrella. Then she wrote herself in, at the bottom, in pencil. It says, 'Drizzle, if there's room.'", None, POOL="timetable"),
     q("odd_team", "The Second Cart", "ab_teamster", "fourth_peg", 47, 1,

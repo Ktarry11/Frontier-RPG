@@ -2,7 +2,7 @@
 Hand-built: Vidmark's dungeon and its two caves (docs/vidmark_brief.md, 27 Dec 2026).
 
 THE HOLLOW REEVE (172x250), level 60 ..... a man, a mile high, and you're inside. You go in at the boot and you come out at the eye
-    The Left Boot  1 Grimulf    The Knee  2 The Draft    The Belt  3 Keeper Aldis    The Chest  4 The Heart    Behind the Mouth  5 What He'd Rather You Didn't Know    The Left Eye (heroic only)
+    The Left Boot  1 Grimulf    The Knee  2 The Draft    The Belt  3 Keeper Aldis    The Chest  4 The Heart    Behind the Mouth  5 The Giant\'s Secret    The Left Eye (heroic only)
 UNDER HER APRON (116x108), level 60 ...... four hundred and six hooks, and one bed
 THE SHORT ONE'S QUARRY (116x112), 60 ..... cut down in squares, and stopped in the middle of one
 
@@ -71,7 +71,7 @@ PLANS[REEVE] = dict(
                   "aisle": ("slab", _box(86, 40, 5.5, 17)), "hall": ("slab", _box(86, 37, 19, 7)), "hall_in": ("marble", _box(86, 37, 16.5, 4.8)), "staff": ("boot", _box(154, 62, 3.4, 10)),
                   **contours("nest", [(144, 30, 9, 6)], [("lace", 1.4), ("gold", 1.1), ("sky", .55)], .10, 8)},
     glows=[("sky", (170, 214, 255), 8.0, .32), ("pale", (255, 214, 180), 5.0, .06)],
-    bosses=[(48, 222, "Grimulf, Who Minds the Boot"), (56, 178, "The Draft in His Knee"), (86, 149, "Keeper Aldis of the Polish"), (86, 104, "The Heart They Gave Him"), (86, 40, "What He'd Rather You Didn't Know"), (144, 30, "What's Nesting in His Eye")], final="What He'd Rather You Didn't Know",
+    bosses=[(48, 222, "Grimulf"), (56, 178, "The Draft in His Knee"), (86, 149, "Keeper Aldis of the Polish"), (86, 104, "The Wooden Heart"), (86, 40, "The Giant's Secret"), (144, 30, "The Eye Nester")], final="The Giant's Secret",
     dressing=[("cs_washing_line", 62, 212, 5, "core"), ("dh_barrels", 34, 226, 3, "core"), ("dh_barrels", 134, 214, 3, "core"), ("sn_scaffold", 52, 120, 8, "core"), ("sn_scaffold", 122, 118, 8, "core"), ("th_crystal_torch", 70, 142, 6, "core"), ("th_crystal_torch", 102, 142, 6, "core"), ("th_crystal_torch", 64, 80, 6, "core"), ("th_crystal_torch", 108, 80, 6, "core"), ("th_crystal_torch", 52, 98, 6, "core"), ("th_crystal_torch", 122, 98, 6, "core")], bits=[], chests=[(12, 126), (160, 58), (148, 212)],
 )
 PLANS[APRON] = dict(
@@ -80,7 +80,7 @@ PLANS[APRON] = dict(
     links=[([(58, 96), (58, 106)], 11, "wood"), ([(46, 88), (32, 72)], 10, "wood"), ([(70, 88), (88, 74)], 10, "wood"), ([(28, 56), (42, 38)], 10, "wood"), ([(92, 60), (80, 38)], 10, "wood")],
     pools=[], water=(TH + "foam_sand", 1.0, TH + "pebble_beach", .7), floors={"wood": (TH + "tarred_planks", 1.34), "slab": (TH + "studded_slabs", 1.02), "quilt": ("caelora/ground/cs_patchwork_rugs", 1.0), "rug": (TH + "red_clay", 1.0), "gold": (TH + "gold_grass", 1.2)}, walls={"wall": (TH + "log_wall", .82)},
     floor_shapes={**petals("mat", 58, 92, 12, 6.6, [("rug", 1.0), ("gold", .82), ("rug", .62), ("gold", .34)], 10, .05), "hem": ("rug", _box(60, 27, 23.4, 13.4)), "hem2": ("gold", _box(60, 27, 22.6, 12.6)), "sheet": ("quilt", _box(60, 27, 21.6, 11.6)), **petals("rag", 28, 65, 9, 6, [("rug", 1.0), ("gold", .7), ("rug", .4)], 8, .08)},
-    glows=[("quilt", (255, 200, 130), 6.0, .16), ("wood", (255, 180, 110), 4.0, .06)], bosses=[(60, 26, "The Bear That She Let In")], final="The Bear That She Let In", fixed_spawns=False, dressing=[("th_fire_pit", 28, 60, 6, "core"), ("th_feast_table", 22, 72, 6, "core"), ("th_crystal_torch", 34, 36, 6, "core"), ("th_crystal_torch", 86, 36, 6, "core")], bits=[], chests=[(98, 62), (16, 70)],
+    glows=[("quilt", (255, 200, 130), 6.0, .16), ("wood", (255, 180, 110), 4.0, .06)], bosses=[(60, 26, "The Tame Bear")], final="The Tame Bear", fixed_spawns=False, dressing=[("th_fire_pit", 28, 60, 6, "core"), ("th_feast_table", 22, 72, 6, "core"), ("th_crystal_torch", 34, 36, 6, "core"), ("th_crystal_torch", 86, 36, 6, "core")], bits=[], chests=[(98, 62), (16, 70)],
 )
 PLANS[SHORT] = dict(
     seed=6203,
@@ -88,7 +88,7 @@ PLANS[SHORT] = dict(
     links=[([(58, 98), (58, 110)], 11, "scree"), ([(58, 90), (58, 68)], 13, "scree"), ([(70, 94), (88, 94)], 8, "scree")],
     pools=[], water=(TH + "foam_sand", 1.0, TH + "pebble_beach", .7), floors={"scree": (TH + "scree", 1.06), "stone": (TH + "block_wall", 1.02), "pale": (TH + "marble_sand", .96), "wood": (TH + "tarred_planks", 1.2), "dark": (TH + "block_wall", .72), "chip": (TH + "carved_sand", 1.0)}, walls={"wall": (TH + "scree", .60)},
     floor_shapes={**{f"step{i}": (f, _box(58 + i * 1.2, 43 - i * .5, 39 - i * 5.2, 27 - i * 4.0)) for i, f in enumerate(("scree", "stone", "pale", "dark", "stone"))}, "block": ("chip", _box(63, 41, 9, 6.5)), "half": ("pale", lambda x, y: np.minimum(_box(63, 41, 8, 5.6)(x, y), (x - 62.4 + .6 * np.sin(y * 2.1)))), **heaps("spoil", [("chip", 26, 64, 5), ("pale", 90, 24, 5), ("chip", 92, 62, 4)], 3)},
-    glows=[("scree", (255, 236, 200), 4.0, .06)], bosses=[(60, 38, "The Stroke He Didn't Strike")], final="The Stroke He Didn't Strike", fixed_spawns=False, dressing=[("sn_scaffold", 34, 30, 9, "core"), ("sn_scaffold", 84, 46, 9, "core"), ("th_stone_face", 42, 60, 8, "core"), ("cs_cutters_rack", 48, 90, 4, "core"), ("th_crystal_torch", 70, 88, 6, "core")], bits=[], chests=[(98, 90), (22, 20)],
+    glows=[("scree", (255, 236, 200), 4.0, .06)], bosses=[(60, 38, "The Missed Stroke")], final="The Missed Stroke", fixed_spawns=False, dressing=[("sn_scaffold", 34, 30, 9, "core"), ("sn_scaffold", 84, 46, 9, "core"), ("th_stone_face", 42, 60, 8, "core"), ("cs_cutters_rack", 48, 90, 4, "core"), ("th_crystal_torch", 70, 88, 6, "core")], bits=[], chests=[(98, 90), (22, 20)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 WA, PO, DR, DE = "Boot-Warden", "Polisher on the Ladders", "Draft on the Stair", "Carved Deed"

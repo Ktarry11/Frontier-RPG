@@ -29,7 +29,7 @@ TAG = "fallen_bluff"
 PARENT = "The Fallen Bluff Approach"
 
 WARDEN, PACK, SKORRAG = "The Lift-Warden", "The Hungering Pack", "Skorrag the Tanner"
-NAHARI = "Nahari, the Huntress Who Rises"
+NAHARI = "Nahari"
 OROKEN, DRINKER, MOTHER = "Oroken, the Strung Shaman", "The Vision-Drinker", "The Mourning Mother"
 CHOIR, ENGINE, NEYANI = "The Choir of Elders", "The Ancestor-Engine", "Neyani Gloomwalker, the Unbloomed"
 TOTEM, VORGHAST, IXAVETH = "The Totem of Mouths", "Vorghast, the Butcher of the Bluff", "Ixaveth, Mother of Hooks"
@@ -37,9 +37,9 @@ CAIRNE = "Cairne Bloodhoof, Unmade"
 BOSSES = [WARDEN, PACK, SKORRAG, NAHARI, OROKEN, DRINKER, MOTHER, CHOIR, ENGINE, NEYANI, TOTEM, VORGHAST, IXAVETH, CAIRNE]
 #: what only a fight puts up
 ADDS = ("The Lift Chain", "The Wolf's Head", "The Kodo's Head", "The Lion's Head", "Stolen Hide", "A Shape in the Trees",
-        "Nahari's Hound", "Hide With Nobody In It", "Totem of Cinders", "Totem of Drowning", "Totem of Grinding", "Totem of Howling", "Loose Eye",
-        "Reaching Hand", "One of the Kept", "The One She Held Longest", "The Wheel Itself", "Bound Ancestor", "Bud on the Branch",
-        "Risen by the Call", "A Chain Between Two", "Handmaid of Hooks", "Grabbing Hand", "One of His Arms", "The Other Head")
+        "Nahari's Hound", "Empty Hide", "Totem of Cinders", "Totem of Drowning", "Totem of Grinding", "Totem of Howling", "Loose Eye",
+        "Reaching Hand", "Kept Prisoner", "Her Oldest Prisoner", "The Wheel Itself", "Bound Ancestor", "Bud on the Branch",
+        "Risen by the Call", "A Chain Between Two", "Handmaid of Hooks", "Grabbing Hand", "Severed Arm", "The Other Head")
 MAPS = {"landing": "The Fallen Bluff", "hunter": "The Fallen Bluff: The Hunter Rise", "spirit": "The Fallen Bluff: The Spirit Rise",
         "elder": "The Fallen Bluff: The Elder Rise", "high": "The Fallen Bluff: The High Rise", "sun": "The Fallen Bluff: The Black Sun"}
 STILL = [dmg("Creak", 1)]
@@ -114,12 +114,12 @@ ROWS = {
     CAIRNE: ("humanoid_warrior", [dmg("Swing for Somebody Else", 440), dmg("Whose Hoof Is This", 260, 6)], False, "sun"),
 }
 for _n, _w in (("Totem of Cinders", "spirit"), ("Totem of Drowning", "spirit"), ("Totem of Grinding", "spirit"), ("Totem of Howling", "spirit"),
-               ("Reaching Hand", "spirit"), ("The One She Held Longest", "spirit"), ("The Wheel Itself", "elder"), ("Bud on the Branch", "elder"),
-               ("A Chain Between Two", "high"), ("Grabbing Hand", "sun"), ("One of His Arms", "sun"), ("The Other Head", "sun")):
+               ("Reaching Hand", "spirit"), ("Her Oldest Prisoner", "spirit"), ("The Wheel Itself", "elder"), ("Bud on the Branch", "elder"),
+               ("A Chain Between Two", "high"), ("Grabbing Hand", "sun"), ("Severed Arm", "sun"), ("The Other Head", "sun")):
     ROWS[_n] = ("elemental_bruiser", STILL, False, _w)
-ROWS["Hide With Nobody In It"] = ("humanoid_warrior", [dmg("Empty Sleeve", 280), dmg("Fold Over", 220, 5)], False, "hunter")
+ROWS["Empty Hide"] = ("humanoid_warrior", [dmg("Empty Sleeve", 280), dmg("Fold Over", 220, 5)], False, "hunter")
 ROWS["Loose Eye"] = ("elemental_caster", [dmg("Stare", 150, 0, "arcane")], False, "spirit")
-ROWS["One of the Kept"] = ("humanoid_warrior", [dmg("Don't Leave", 280), dmg("Hold Still", 220, 5)], False, "spirit")
+ROWS["Kept Prisoner"] = ("humanoid_warrior", [dmg("Don't Leave", 280), dmg("Hold Still", 220, 5)], False, "spirit")
 ROWS["Bound Ancestor"] = ("humanoid_warrior", [dmg("Sorry", 290), dmg("Can't Stop It", 230, 5)], False, "elder")
 ROWS["Risen by the Call"] = ("humanoid_warrior", [dmg("Broken Runespear", 290)], False, "high")
 ROWS["Handmaid of Hooks"] = ("humanoid_caster", [dmg("Stitch", 140, 0, "shadow")], False, "high")
@@ -148,11 +148,11 @@ SPRITE = {
     "Butcher's Boy": "na_pitborn_wretch", "Hook Novice": "na_hookwright_pilgrim", "Rack Brute": "na_stitched_brute",
     "Totem of Cinders": "fb_obj_totem_fire", "Totem of Drowning": "fb_obj_totem_water", "Totem of Grinding": "fb_obj_totem_earth",
     "Totem of Howling": "fb_obj_totem_air", "Loose Eye": "fb_obj_eye", "Reaching Hand": "fb_obj_hand", "Grabbing Hand": "fb_obj_hand",
-    "One of the Kept": "fb_risen_brave", "The One She Held Longest": "na_covered_one", "The Wheel Itself": "fb_ancestor_engine",
+    "Kept Prisoner": "fb_risen_brave", "Her Oldest Prisoner": "na_covered_one", "The Wheel Itself": "fb_ancestor_engine",
     "Bound Ancestor": "fb_obj_ancestor", "Bud on the Branch": "fb_obj_bud", "Risen by the Call": "ft_bluff_fallen_brave",
-    "A Chain Between Two": "fb_obj_chain", "Handmaid of Hooks": "na_hookwright_pilgrim", "One of His Arms": "fb_obj_hand",
+    "A Chain Between Two": "fb_obj_chain", "Handmaid of Hooks": "na_hookwright_pilgrim", "Severed Arm": "fb_obj_hand",
     "The Other Head": "fb_cairne_two_of_him",
-    "The Lift Chain": "fb_obj_chain", "Stolen Hide": "fb_obj_hide", "Hide With Nobody In It": "fb_obj_hide", "A Shape in the Trees": "fb_obj_trophy",
+    "The Lift Chain": "fb_obj_chain", "Stolen Hide": "fb_obj_hide", "Empty Hide": "fb_obj_hide", "A Shape in the Trees": "fb_obj_trophy",
 }
 #: creature pictures cut from Mulgore's props: sprite -> prop
 OBJECTS = {"fb_obj_totem_fire": "na_chained_spirit_totem", "fb_obj_totem_water": "mu_hakan_totem_defiled",

@@ -201,7 +201,7 @@ ROSTER = {
     "Hollow Guardian":       ("elemental_bruiser", 58, 59, None, "dw_violet_armour", EXZ, "", "arcane", []),
     "Swarming Pages":        ("elemental_caster", 58, 59, None, "dw_book_flock", EXZ, "", "arcane", []),
     "Stopped Volunteer":     ("undead_warrior", 59, 60, None, "dw_stopped_soldier", EXZ, "", "arcane", []),
-    "Moment Without End":    ("undead_warrior", 59, 60, None, "dw_many_moments", EXZ, "", "arcane", []),
+    "Endless Moment":    ("undead_warrior", 59, 60, None, "dw_many_moments", EXZ, "", "arcane", []),
     "Aged Volunteer":        ("undead_basic", 59, 60, None, "dw_aged_walker", EXZ, "", "shadow", []),
     "Gristlemaw":            ("elemental_bruiser", 57, 57, 2.5, "fz_boss_gristlemaw", EXZ, "", "physical", []),
     "Broodmother Vexis":     ("vermin_sneaky", 58, 58, 2.5, "fz_boss_vexis", EXZ, "", "nature", []),
@@ -337,7 +337,7 @@ def kits():
     k["Stopped Volunteer"] = trash3(60, "Shovel", lambda t: dmg("Last Swing", int(t * 1.3), cooldown=4),
                                     lambda t: stun_hit("Caught in the Moment", int(t * 0.9), cooldown=6,
                                                        school="arcane"))
-    k["Moment Without End"] = trash3(60, "Strike, Strike, Strike",
+    k["Endless Moment"] = trash3(60, "Strike, Strike, Strike",
                                      lambda t: dmg("All at Once", int(t * 0.72), cooldown=4, school="arcane", is_aoe=True),
                                      lambda t: hit_with("Somewhere Else", int(t * 0.8), {"dodge_rating": 30}, 3,
                                                         on="buff"), school="arcane")

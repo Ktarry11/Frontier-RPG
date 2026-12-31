@@ -20,9 +20,9 @@ FETCH_DROPS = {
     "Blanket Moth": [("lshq_wing", "Blanket Moth's Wing", "It's as big as a tea tray, and it comes off on your fingers.")],
     "Harness-Black Kobold": [("lshq_polish", "Tin of Brown Polish", "It says 'Best' on it. There's a thumb-mark in it.")],
 }
-CALLED = {"Glare Lizard": "lizards", "Noon Vulture": "vultures", "Sunstruck Hyena": "hyenas", "Scorpion on the Line": "scorpions", "Shade-Cutter": "cutters", "One of His Dogs": "dogs", "Big Noon": "Big Noon", "Snip, Who Moves the Line": "Snip", "Cow That Isn't There": "cows", "Bull That Isn't There": "bulls",
+CALLED = {"Glare Lizard": "lizards", "Noon Vulture": "vultures", "Sunstruck Hyena": "hyenas", "Scorpion on the Line": "scorpions", "Shade-Cutter": "cutters", "One of His Dogs": "dogs", "Big Noon": "Big Noon", "Snip the Tailor": "Snip", "Phantom Cow": "cows", "Phantom Bull": "bulls",
           "Horn-Ridge Harpy": "harpies", "Herd-Thief Outrider": "herd-thieves", "Walking Cairn": "cairns", "The Bull With No Brand": "no brand", "Auntie Cutbank": "Auntie", "Harness-Black Kobold": "kobolds", "Kobold With a Tack": "kobolds", "Blanket Moth": "moths", "Rope Adder": "adders", "Bit of Grit": "grit", "Scrap of Shadow": "scraps",
-          "Cobb, Who's Mending the Harness": "Cobb", "The Stone From His Boot": "stone", "The Echo, Which Won't Stop": "echo", "The Long Shadow, Getting Up": "shadow", "Runt of the Pack": "pack", "Grey Follower": "pack", "The Wolf He Never Caught": "wolf", "Bit of an Echo": "echoes", "Straggler": "sheep", "The Bellwether": "bellwether"}
+          "Cobb the Harness-Mender": "Cobb", "The Stone From His Boot": "stone", "The Endless Echo": "echo", "The Rising Shadow": "shadow", "Runt of the Pack": "pack", "Grey Follower": "pack", "The Uncaught Wolf": "wolf", "Bit of an Echo": "echoes", "Straggler": "sheep", "The Bellwether": "bellwether"}
 
 FIGHTS = {
     "lsh_round_them_up": dict(zone="The Old Herd", at=[184, 98], radius=5, level=29, waves=[["Herd-Thief Outrider", "Herd-Thief Outrider"], ["Herd-Thief Outrider", "Herd-Thief Outrider", "Herd-Thief Outrider"], ["Herd-Thief Outrider", "Herd-Thief Outrider", "Herd-Thief Outrider"]], where="the thieves' pens in the East Box",
@@ -104,7 +104,7 @@ QUESTS = [
     Q("lsh_head_count", "Head Count", NODIN, "Head-Counter's", 28, 30,
       "I do it with a lamp. You hold it low, and they come out long, and you go along and you touch each one of them on the nose. Two hundred and eleven, every night, and it's the same two hundred and eleven. They've stopped standing still for it. They can feel him moving. I had the bulls come through camp last night, and there wasn't anything there, and there isn't any camp left on that side. "
       "If they all go at once then they'll go down the canyon and straight over Brim. I need the wild ones turned back. The cows'll follow each other. You'll have to be a good deal ruder to the bulls.",
-      [kill("Cow That Isn't There", 6, zone=U), kill("Bull That Isn't There", 4, zone=U)],
+      [kill("Phantom Cow", 6, zone=U), kill("Phantom Bull", 4, zone=U)],
       "You go for the shadow, not for where you think that the bull is. I've seen a big man make that mistake.",
       "That's turned them. They've gone back to chewing.\n\nTwo hundred and ten. I've done it twice. I've always been one out, and so was my father, and we'd put it down to the light. It says two hundred and eleven on the stick.\n\nChenoa hears a bell. I've told her that it's the wind. I think I'd like you to go and ask her where.",
       U, nxt="lsh_over_the_next_hill"),
@@ -118,21 +118,21 @@ QUESTS = [
     Q("lsh_left_boot", "Where He Slept", NODIN, "Camp-Finder's", 29, 31,
       "Two hundred and eleven! I'm going to have it put on my gravestone. So that's the herd seen to, and that leaves him. His shadow comes out of a cave, up at the top of the canyon. It's where he camped, and it's the last place that he stood, and a shadow's got to be fastened to something. I'd want to know what state it's in, and there are kobolds in there. They've got a boss called Cobb. "
       "My grandfather always said that he'd stopped there to get something out of his boot. If he did, then it's still going to be in there. You look for a stone. It's always a stone.",
-      [boss("Cobb, Who's Mending the Harness", O), boss("The Stone From His Boot", O)],
+      [boss("Cobb the Harness-Mender", O), boss("The Stone From His Boot", O)],
       "Mind the ropes. They aren't all ropes.",
       "It was as big as a house, and he'd walked on that for nine hundred miles?\n\nHe sat down to get it out. That's all that it was. He'd got his boot off, and he had his foot in his hand, and he'd have been swearing. And something made him get up again, and he went off with one boot on.\n\nThere's something that'd know. It'd have heard every word.",
       U, nxt="lsh_the_whole_story"),
     Q("lsh_the_whole_story", "The Whole Story", NODIN, "Long-Listener's", 29, 31,
       "There's an echo in that cave, at the back of it, and it's a very old one. My grandfather went in there with a lamp when he was a young man, and he shouted, and what came back wasn't what he'd shouted. It was a man's voice, and it was talking to somebody. He stayed for two days. He never got to hear the end of it. He used to lie awake. "
       "It's kept all of it. It'll tell you, but you're going to have to be quite sharp with it. It gets louder, and it brings the roof down, and it's got adders all round it that've been sleeping in his ropes.",
-      [boss("The Echo, Which Won't Stop", O), kill("Rope Adder", 5, zone=O)],
+      [boss("The Endless Echo", O), kill("Rope Adder", 5, zone=O)],
       "Don't shout back. It only starts it off again.",
       "He'd got it off, and he was shaking it out. And there was a calf that had gone down to the river, and it was in trouble. He could hear it. So he said to his shadow, 'Wait here, I won't be a minute,' and he went.\n\nSo that's all that it was?\n\nIt'd be a big river, for him to not come back from. I suppose that the calf would have been the size of a town.\n\nI hope that he got it out.",
       U, nxt="lsh_getting_up"),
     Q("lsh_getting_up", "Getting Up", AYASHA, "One-Stitch", 30, 31,
       "Nodin sent word. So he'd only gone back for a calf. Well, you would. I'd have gone. I'm glad that somebody's told me. Now here's the trouble. It's fastened on by one stitch, up at the mouth of that cave, and it's been picking at it. It wants to go and look for him. I don't blame it. But that's two hundred paces of dark with nothing to hold on to, and it's coming off in scraps already, and it'd go over Brim, and the Crossroads, and it'd go right on into the sea. "
       "It can't see us. It can't hear anybody who isn't him. You'll have to make the shadow sit down, and be as gentle as you can, and I know that it won't be very gentle.",
-      [boss("The Long Shadow, Getting Up", O), kill("Scrap of Shadow", 4, zone=O)],
+      [boss("The Rising Shadow", O), kill("Scrap of Shadow", 4, zone=O)],
       "Stand on your own shadow if you can. It'll try to take it with it.",
       "It sat down, did it? Did it put its hand over its face?\n\nI told it. While you were in there I went and I knelt down on the edge of it, and I told it about the calf. I think that it knew. I think it's known for a good long time.\n\nIt's asking what it does now. I didn't think of that. Go and see Tohanu. He's got one idea, and I've got another, and we're too old to shout at each other.",
       T),
@@ -170,7 +170,7 @@ QUESTS = [
     Q("lsh_along_the_dotted_line", "Along the Dotted Line", TOHANU, "Hem-Mender's", 27, 28,
       "I came out one morning, and I found a row of little chalk marks. They went right along his arm, and they were as neat as you like. It said, 'Cut here'. There's a man called Snip who runs it. He was a tailor, and he was a good one. He isn't after a strip off the edge. He's got a buyer who wants the whole hand. "
       "He'll be up on the Long Arm with his tape, and with half a dozen cutters round him. I don't like asking anybody to do this sort of thing. But he's got scissors as long as I am, and I've only got a shovel.",
-      [kill("Snip, Who Moves the Line", 1, zone=T), kill("Shade-Cutter", 4, zone=T)],
+      [kill("Snip the Tailor", 1, zone=T), kill("Shade-Cutter", 4, zone=T)],
       "He'll try to measure you. Don't let him do the inside leg.",
       "So that's done. Did he say who the buyer was?\n\nHe'd written it on his cuff. It's only a name, and it's got a house in Ratchet. He's an old man. He's got a garden, and it's all stone, and it's got no trees. He only wanted somewhere to sit.\n\nI'm going to write to him. There's plenty of room here.",
       T),
@@ -234,7 +234,7 @@ QUESTS = [
     Q("lsh_throws_like_that", "Throws Like That", SARN, "Crook-Finder's", 25, 27,
       "You've seen what he's got in his hand? It's a crook. It's a good one, and it's got a nice bit of a curl to it. My gran told me that he had two, and he threw the old one at a wolf, and he missed. I said, 'How do you know that he missed?' And she took me up to that hill in the north, and she showed me the cave where he used to bring the ewes in. There's a place in the wall where he'd hung it. "
       "She's still in there. She's got a pack of her own now, and they've been coming down at night, and they sit on his arm, and they howl at him. I think that she wants him to throw something. You'd better go and be thrown at. I mean, you'd better go and see to her.",
-      [boss("The Wolf He Never Caught", C), kill("Grey Follower", 4, zone=C), kill("Runt of the Pack", 4, zone=C)],
+      [boss("The Uncaught Wolf", C), kill("Grey Follower", 4, zone=C), kill("Runt of the Pack", 4, zone=C)],
       "She'll be a good age. Don't you go feeling sorry for her until after.",
       "She went down like that? With her tongue out, and her tail going?\n\nI saw it from here. It was just as it got dark. His arm came up, and it went right back, and it threw something. It wasn't anything, it was only the shadow of a stick. And there was the shadow of a wolf, and she went over that hill as if she was a pup.\n\nI haven't told anybody else. They'd only want to come up here and sit in my hand.",
       T),

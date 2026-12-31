@@ -12,11 +12,11 @@ THE BURNED HERD (164x160), the Black Ordu. Ongar set fire to nine thousand horse
 THE TOY SHOP (140x174), Stratholme. The toymaker locked up on the last night, and he forgot to let the spring down. It's a jack-in-the-box, and it's open.
     The Box (1 the Doll Nobody Collected)    The Spring    Jack (2 The Toymaker's Masterpiece)
 THE HAT (164x150), Ambermill Tower. The archmage kept a hat on the top shelf, and he never said why. You're in it.
-    The Brim    The Band (1 the Rabbit)    The Point (2 What Was Reaching Back)
+    The Brim    The Band (1 the Rabbit)    The Point (2 The Reaching Hand)
 THE FIRST SNOWFLAKE (164x166), Vorgrun Hall. It fell before there was anybody to see it, and nobody's ever let it melt.
     six arms; The South Arm (1 the Snowman)    The Middle (2 the First Winter)
 THE BROKEN HEART (164x160), Maraudon. Theradras had one, once. It's got a crack all the way down.
-    The Tip (1 the Flower That Grew Anyway)    The Half That Was His    The Half That Was Hers (2 Grief, Wearing Her Face)
+    The Tip (1 the Flower That Grew Anyway)    The Half That Was His    The Half That Was Hers (2 Grief With Her Face)
 """
 import math
 
@@ -101,7 +101,7 @@ def build(ring, grid, each):
         rooms={"The Broken Gate": room(lobes((24, 142, 11, 9)), "ash", edge=[]), "The Horse Lines": room(poly((18, 74), (66, 66), (72, 104), (22, 112)), "ash", edge=[]), "The Burned Camp": room(lobes((66, 32, 24, 14), (48, 36, 12, 10)), "ember", edge=[]), "The Foaling Pen": room(lobes((112, 128, 17, 11)), "grass", edge=[]), "The Dry River": room(poly((112, 20), (138, 14), (160, 40), (164, 84), (150, 108), (124, 102), (118, 70), (104, 44)), "sand", edge=[]), "_bed": room(poly((124, 28), (136, 26), (148, 52), (150, 86), (138, 92), (132, 62)), "pale", **_bare)},
         links=[([(24, 142), (24, 154)], 11, "ash"), ([(24, 140), (34, 124), (38, 104)], 11, "ash"), ([(52, 74), (54, 54), (60, 40)], 11, "ash"), ([(84, 32), (100, 28), (116, 32)], 11, "sand"), ([(66, 88), (92, 82), (122, 76)], 13, "ash"), ([(62, 100), (80, 118), (100, 126)], 9, "grass"), ([(124, 122), (138, 112), (140, 98)], 9, "grass")],
         pools=[], floors={"ash": (DW + "black_rock", 1.0), "ember": (UF + "molten_crust", .42), "grass": (NA + "mu_red_grass", .62), "sand": (CS + "gold_sand", .5), "pale": (CS + "gold_sand", .7)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("ember", (255, 120, 50), 4.0, .24), ("pale", (230, 220, 200), 2.0, .1)],
-        bosses=[(33, 122, "The Grey Mare, Still Smoking"), (136, 56, "The One They Were All Following")], final="The One They Were All Following",
+        bosses=[(33, 122, "The Smoking Mare"), (136, 56, "The Herd Leader")], final="The Herd Leader",
         dressing=[*each(4, ("bh_burnt_yurt", 52, 30), ("bh_burnt_yurt", 72, 28), ("bh_burnt_yurt", 82, 38), ("dw_horse_skeleton", 30, 82), ("dw_horse_skeleton", 46, 78), ("dw_horse_skeleton", 60, 98), ("dw_horse_skeleton", 146, 40), ("dw_horse_skeleton", 128, 92), ("nb_nine_banners", 62, 42)), *each(3, ("dw_bone_heap", 104, 130), ("dw_bone_heap", 156, 72), ("fe_bone_pile", 34, 100))], bits=[], chests=[(44, 36), (120, 132), (156, 94)],
     )
     # ============================================================================================ THE TOY SHOP
@@ -113,7 +113,7 @@ def build(ring, grid, each):
         links=[([(48, 156), (48, 164)], 13, "wood"), ([(46, 146), (42, 126), (36, 108)], 11, "wood"), ([(34, 100), (36, 82), (58, 80), (76, 82)], 11, "wood"), ([(46, 104), (72, 110), (92, 122)], 9, "wood"), ([(108, 116), (108, 88)], 9, "wood"), ([(94, 76), (92, 50)], 13, "spring")],
         pools=[], floors={"wood": (CS + "inn_planks", .62), "painted": (CS + "glazed_tiles", .55), "red": (CS + "patchwork_rugs", .6), "rug": (CS + "patchwork_rugs", .46), "spring": (SK + "ab_iron_plates", .8)}, walls={"wall": (DW + "rock_wall", .45)},
         glows=[("red", (255, 200, 140), 2.4, .16), ("spring", (190, 210, 255), 1.6, .1)],
-        bosses=[(42, 126, "The Doll Nobody Collected"), (92, 34, "The Toymaker's Masterpiece")], final="The Toymaker's Masterpiece",
+        bosses=[(42, 126, "The Forgotten Doll"), (92, 34, "The Toymaker's Masterpiece")], final="The Toymaker's Masterpiece",
         dressing=[*each(4, ("ip_bookcase", 30, 143), ("ip_bookcase", 66, 143), ("ip_bookcase", 24, 93), ("ip_bookcase", 34, 93), ("ip_bookcase", 44, 93), ("sk_giant_gear", 66, 24), ("sk_giant_gear", 118, 24), ("sk_giant_gear", 118, 48)), *each(3, ("ip_shop_counter", 62, 152), ("ip_desk", 76, 74), ("ip_desk", 92, 74), ("ip_desk", 124, 74), ("vot_training_dummy", 94, 116), ("vot_training_dummy", 116, 116), ("vot_training_dummy", 116, 130)), *each(2, ("ff_toy_bird", 100, 88), ("ip_music_box", 24, 110)), *each(4, ("ip_candelabra", 76, 26))],
         bits=[], chests=[(26, 106), (116, 124), (68, 46)],
     )
@@ -124,7 +124,7 @@ def build(ring, grid, each):
         rooms={"The Landing": room(rect(68, 148, 92, 162, 2), "silk", edge=[]), "The Library": room(rect(48, 92, 112, 126, 3), "silk", edge=[]), "The Bedchamber": room(rect(14, 94, 38, 118, 3), "band", edge=[]), "The Workshop": room(rect(122, 94, 146, 118, 3), "silk", edge=[]), "The Observatory": room(lobes((80, 44, 36, 30)), "star", edge=[]), "_circle": room(lobes((80, 44, 15, 13)), "gold", **_bare), "_hole": room(lobes((80, 44, 7, 6)), "band", **_bare)},
         links=[([(80, 154), (80, 164)], 13, "silk"), ([(80, 152), (80, 118)], 11, "silk"), ([(34, 106), (54, 106)], 9, "silk"), ([(106, 106), (126, 106)], 9, "silk"), ([(80, 100), (80, 62)], 13, "star"), ([(26, 98), (30, 76), (52, 58)], 7, "star"), ([(134, 98), (130, 76), (108, 58)], 7, "star")],
         pools=[], floors={"silk": (CS + "violet_flagstones", .6), "band": (PL + "cathedral_runner", .6), "star": (CS + "star_tiles", .58), "gold": (CS + "star_tiles", .85)}, walls={"wall": (SK + "sk_storm_rock", .35)}, glows=[("star", (170, 170, 255), 2.4, .14), ("gold", (190, 190, 255), 3.0, .2)],
-        bosses=[(80, 137, "The Archmage's Familiar"), (80, 44, "What Was Reaching Back")], final="What Was Reaching Back",
+        bosses=[(80, 137, "The Archmage's Familiar"), (80, 44, "The Reaching Hand")], final="The Reaching Hand",
         dressing=[*grid("ip_bookcase", 4, (54, 64, 96, 106), (97,)), *each(5, ("cs_orrery", 56, 34), ("cs_orrery", 104, 34)), *each(3, ("cs_floating_books", 60, 118), ("cs_floating_books", 100, 118), ("ip_washstand", 20, 98), ("ip_trunk", 33, 98)), *each(4, ("ip_wardrobe", 18, 112), ("ip_desk", 134, 98), ("ip_candelabra", 72, 152), ("ip_candelabra", 88, 152), ("cs_crystal_birdcage", 140, 112)), *each(4, ("ip_candelabra", 62, 58), ("ip_candelabra", 98, 58))],
         bits=[], chests=[(28, 112), (128, 112), (104, 46)],
     )
@@ -153,20 +153,20 @@ def build(ring, grid, each):
         links=[([(24, 146), (24, 158)], 11, "stone"), ([(24, 144), (34, 128), (48, 114)], 11, "stone"), ([(40, 94), (32, 76), (30, 60)], 9, "stone"), ([(36, 36), (58, 30), (84, 42)], 9, "moss"), ([(74, 100), (88, 86), (98, 72)], 13, "moss"), ([(80, 114), (104, 126), (126, 128)], 9, "stone"), ([(142, 116), (146, 98), (138, 82)], 9, "stone")],
         pools=[(28, 42, 5, 7, 0)], water=(DW + "black_pond", .7, DW + "black_pond", .5), solid_pools=0.7,
         floors={"stone": (FE + "marble_moss", .62), "moss": (FE + "moss", .72), "flower": (FE + "dream_flowers", .82)}, walls={"wall": (DW + "rock_wall", .34)}, glows=[("flower", (240, 220, 255), 3.0, .16)],
-        bosses=[(37, 124, "The Flower That Grew Anyway"), (112, 60, "Grief, Wearing Her Face")], final="Grief, Wearing Her Face",
+        bosses=[(37, 124, "The Stubborn Flower"), (112, 60, "Grief With Her Face")], final="Grief With Her Face",
         dressing=[*each(4, ("fe_statue_head", 24, 58), ("cs_root_knot", 140, 52), ("cs_root_knot", 90, 70), ("fe_fallen_column", 132, 124), ("sk_broken_column", 146, 130), ("fe_fallen_column", 78, 104)), *each(5, ("cs_root_arch", 112, 40))], bits=[], chests=[(36, 40), (148, 120), (126, 40)],
     )
     return P
 
 
-SW, OE, OH = "Soldier Who Never Heard", "Standing Orders", "Hound at the Foot of the Bed"
+SW, OE, OH = "Deaf Soldier", "Standing Orders", "Hound at the Foot of the Bed"
 GB, UW_, FG = "Brood of the Widow", "Silk-Bound Suitor", "Veil-Spinner"
 BJ, AS, HRK = "Burst of Flame", "Ember From Below", "Rising Slag"
-HS, HBY, HF = "Horse Made of Smoke", "Herder Who Went Back for Them", "Carrion Fly"
+HS, HBY, HF = "Smoke Horse", "Faithful Herder", "Carrion Fly"
 WS, SB, ST = "Wind-Up Soldier", "Unfinished Bear", "Loose Clockwork"
-DV, CA, GA = "White Dove, Hollow-Eyed", "Torn Page", "Echo of an Apprentice"
+DV, CA, GA = "Hollow-Eyed Dove", "Torn Page", "Echo of an Apprentice"
 KS, DR, IM = "Kharad Frozen at His Post", "Breath of the First Winter", "Splinter of Old Ice"
-SL, LN, VW = "Stone That Was Fond of Him", "Little Light With No Keeper", "Vine That Won't Let Go"
+SL, LN, VW = "Loyal Stone", "Little Light With No Keeper", "Clinging Vine"
 TRASH = {
     FIST: [(120, 162, (SW, SW, OE, SW)), (104, 122, (SW, OE, OH, SW)), (32, 128, (OH, SW, OH, OE)), (86, 126, (SW, SW, OE, OH)), (94, 90, (OE, OE, SW, SW)), (50, 88, (OH, SW, SW, OE)), (46, 54, (SW, OE, SW, OH, SW))],
     WEDDING: [(26, 144, (UW_, GB, GB, FG)), (36, 72, (GB, FG, GB, UW_)), (66, 42, (FG, FG, GB, UW_)), (106, 34, (GB, UW_, GB, FG)), (140, 60, (UW_, FG, GB, GB)), (138, 108, (FG, GB, FG, UW_)), (98, 124, (GB, GB, UW_, FG, FG))],

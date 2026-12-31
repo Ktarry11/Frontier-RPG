@@ -535,14 +535,14 @@ def build():
         "I dug those beds outside the longhouse with my own hands, and I know every worm in them. Lethiel let me look through her arch, and there's my garden on the other side, and it's better than mine. "
         "I was so cross. Then I saw that nobody was looking after it, and it had grown itself some hands, and it was using my trowels. A garden that doesn't know it's got a gardener will do anything. "
         "Go into the Empty Glade and put a stop to Nobody's Garden. Bring back the good trowel if you see it.",
-        [boss("Nobody's Garden", GLADE)],
+        [boss("The Wild Garden", GLADE)],
         "Hold off hitting it when it folds itself up. Everything in that bed's got thorns on it, and I should know, because I planted them.",
         "This is my trowel, all right. It's cleaner than I've ever had it.\n\nI went out and told my own beds good morning, out loud, by name. I'm not taking any chances."))
     A(Q("mg_the_one_who_got_home", "The One Who Got Home", DANNY, 59, 60, "Buffalo",
         "I quit, you know. I stopped trying to sleep my way back to Buffalo, and I finished that carving. But I looked through the arch, and there's a porch in there, and I'm on it. He's got the boys. "
         "He's got my dumb robe on. Some dream I had two years ago got up and kept going without me, and it made it. I watched him make them pancakes for an hour. He's not real, and they're not either, and I can't "
         "leave them in there with nobody to tell them. I can't do it myself. Would you go into the Empty Glade and wake the Man Who Went Back to Sleep?",
-        [boss("The Man Who Went Back to Sleep", GLADE)],
+        [boss("The Heavy Sleeper", GLADE)],
         "He'll ask you to stay for breakfast. He'll mean it, too. I always burned the first one.",
         "Did he say anything? No, don't tell me. Tell me later.\n\nI woke up this morning and I'd had the same old dream, the porch and the boys, and it was only a dream. I could've kissed it. Dreams are supposed "
         "to quit when you get up."))
@@ -566,7 +566,7 @@ def build():
         "The Circle's run a boardwalk out to the island, and there's a stair in the pool, and it's dry. I went down as far as I dared. It opens on an old lock, with black water in it, and I took one step and "
         "something in the water took one step too. It's a fish. It's been down there in the dark so long that it's gone all to ears, and it's listened to me and my mother and her mother talking on that shore all our "
         "lives. It said my name. Go down into the Drowned Moon with your friends and catch me the Fish That Listened, because I can't sit on my own pier any more.",
-        [boss("The Fish That Listened", MOON)],
+        [boss("The Listening Fish", MOON)],
         "Don't call out to each other down there. It'll know what you're about to do, and it'll do it first.",
         "It's quiet on the pier. I sat there all evening, and I didn't say a word, and then I sang for a bit.\n\nThe others have stopped turning toward the island, by the way. They're facing every which way, like "
         "fish ought to."))

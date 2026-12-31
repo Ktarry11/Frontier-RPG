@@ -69,7 +69,7 @@ PLANS[FACE] = dict(
     floor_shapes={"tstairs": ("step", _bars(106, 182, 24, 5, 4.6, .8, 2.2)), "track": ("wheel", _disc(40, 146, 18, 11.5)), "hub": ("dark", _disc(40, 146, 3.4)), **heaps("bags", [("cloth", 184, 136, 8), ("cloth", 160, 158, 7), ("cloth", 184, 156, 6)], 41), **{f"nose{i}": ("line", _bars(106, 112 + i * 9, 13 + i, 1, 3, .5)) for i in range(5)},
                   **{f"{n}w": ("iris", _disc(cx, 90, 14, 0, .84)) for n, cx in (("l", 52), ("r", 160))}, **{f"{n}i": ("dark", _disc(cx, 90, 9, 7.6)) for n, cx in (("l", 52), ("r", 160))}, **{f"{n}p": ("sky", _disc(cx, 90, 5.4)) for n, cx in (("l", 52), ("r", 160))}, **{f"brow{i}": ("line", _bars(106, 22 + i * 8, 44 - i * 3, 1, 3, .55, -5)) for i in range(4)}, "dais": ("step", _disc(106, 40, 12, 10.6)), "dais2": ("iris", _disc(106, 40, 7))},
     glows=[("eye", (200, 226, 250), 6.0, .14)],
-    bosses=[(106, 190, "The Hand on the Doorstep"), (40, 148, "The Wheel That Nobody's Stopped"), (172, 148, "The Foreman, Set in Plaster"), (52, 92, "The King's Own Opinion"), (106, 44, "The First of Her"), (160, 92, "The Chain-Master, As He'd Like to Be Remembered")], final="The First of Her",
+    bosses=[(106, 190, "The Hand on the Doorstep"), (40, 148, "The Unstopped Wheel"), (172, 148, "The Foreman"), (52, 92, "The King's Own Opinion"), (106, 44, "The First Carving of Her"), (160, 92, "The Chain-Master")], final="The First Carving of Her",
     dressing=[("sc_brazier", 78, 184, 6, "core"), ("sc_brazier", 134, 184, 6, "core"), ("sn_scaffold", 156, 138, 9, "core"), ("sc_crates_small", 188, 146, 5, "core"), ("sn_scaffold", 24, 138, 9, "core"), ("th_worn_statue", 70, 34, 11, "core"), ("th_ancestor", 84, 28, 11, "core"), ("th_worn_statue", 128, 28, 11, "core"), ("th_ancestor", 142, 34, 11, "core"), ("th_stone_face", 62, 48, 8, "core"), ("th_stone_face", 150, 48, 8, "core"), ("sc_street_lamp", 92, 56, 6, "core"), ("sc_street_lamp", 120, 56, 6, "core")], bits=[], chests=[(24, 156), (190, 134), (32, 84)],
 )
 PLANS[DUNE] = dict(
@@ -78,7 +78,7 @@ PLANS[DUNE] = dict(
     links=[([(64, 100), (64, 111)], 12, "sand"), ([(76, 90), (98, 76)], 11, "sand"), ([(52, 90), (32, 74)], 11, "sand"), ([(98, 54), (84, 42)], 11, "sand"), ([(32, 50), (44, 42)], 11, "sand")],
     pools=[], water=(FE + "sea_shallow", 1.1, TH + "marble_sand", .9), floors={"sand": (TH + "marble_sand", .86), "smooth": (TH + "marble_sand", 1.06), "swirl": (TH + "block_wall", 1.42), "vein": (TH + "veined_stone", 1.2)}, walls={"wall": (TH + "marble_sand", .52)},
     floor_shapes={"wind": ("swirl", _swirl(64, 35, 22, 6, .9)), "eye": ("vein", _disc(64, 35, 4.6)), "w2": ("swirl", _swirl(102, 66, 11, 4, .7)), "w3": ("swirl", _swirl(26, 62, 11, 4, .7))},
-    glows=[("smooth", (255, 244, 220), 5.0, .10)], bosses=[(64, 40, "What the Wind Was Making")], final="What the Wind Was Making", fixed_spawns=False, dressing=[("th_stone_hand", 52, 92, 5, "core"), ("th_worn_statue", 78, 90, 7, "core")], bits=[], chests=[(110, 72), (18, 66)],
+    glows=[("smooth", (255, 244, 220), 5.0, .10)], bosses=[(64, 40, "The Wind's Carving")], final="The Wind's Carving", fixed_spawns=False, dressing=[("th_stone_hand", 52, 92, 5, "core"), ("th_worn_statue", 78, 90, 7, "core")], bits=[], chests=[(110, 72), (18, 66)],
 )
 PLANS[REJECT] = dict(
     seed=9953,
@@ -86,10 +86,10 @@ PLANS[REJECT] = dict(
     links=[([(22, 90), (22, 103)], 12, "scree"), ([(36, 72), (52, 58)], 11, "scree"), ([(78, 58), (100, 70)], 11, "scree"), ([(80, 38), (98, 30)], 11, "scree"), ([(112, 62), (112, 42)], 11, "clean")],
     pools=[], water=(FE + "sea_shallow", 1.1, TH + "marble_sand", .9), floors={"scree": (TH + "scree", 1.20), "clean": (TH + "block_wall", 1.30), "cross": (TH + "marble_sand", 1.4), "block": (TH + "veined_stone", 1.2)}, walls={"wall": (TH + "scree", .66)},
     floor_shapes={**{f"x{i}{j}": ("cross", (lambda cx, cy, s: lambda x, y: np.minimum(.55 - np.abs((x - cx) + s * (y - cy)) * .7, 3.4 - np.abs(x - cx)))(cx, cy, s)) for i, (cx, cy) in enumerate(((60, 42), (68, 52), (24, 80), (104, 78), (116, 70))) for j, s in enumerate((1, -1))}, **petals("bed", 110, 28, 13, 10, [("block", 1.0), ("clean", .72)], 4, .02)},
-    glows=[("clean", (240, 244, 255), 4.0, .10)], bosses=[(110, 32, "The Block That Didn't Want to Be Anybody")], final="The Block That Didn't Want to Be Anybody", fixed_spawns=False, dressing=[("cs_salvaged_blocks", 30, 74, 8, "core"), ("cs_salvaged_blocks", 74, 38, 9, "core"), ("sc_lift", 14, 78, 10, "core")], bits=[], chests=[(120, 82), (48, 42)],
+    glows=[("clean", (240, 244, 255), 4.0, .10)], bosses=[(110, 32, "The Stubborn Block")], final="The Stubborn Block", fixed_spawns=False, dressing=[("cs_salvaged_blocks", 30, 74, 8, "core"), ("cs_salvaged_blocks", 74, 38, 9, "core"), ("sc_lift", 14, 78, 10, "core")], bits=[], chests=[(120, 82), (48, 42)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-PC, KT, LM, UN = "Plaster Cast", "Passing Thought of the King's", "Mason Who Never Came Out", "One of the Four Hundred"
+PC, KT, LM, UN = "Plaster Cast", "King's Passing Thought", "Lost Mason", "Lost Worker's Shade"
 TRASH = {FACE: [(92, 198, (LM, LM, PC)), (120, 198, (PC, LM, PC)), (84, 180, (PC, PC, LM)), (60, 170, (LM, LM, PC)), (28, 154, (LM, PC, LM)), (52, 136, (LM, LM, LM)), (152, 172, (PC, PC, LM)), (184, 152, (PC, PC, PC)), (160, 136, (PC, LM, PC)), (106, 166, (KT, PC, KT)), (98, 134, (KT, KT, LM)), (116, 124, (KT, PC, KT)), (84, 102, (KT, KT, KT)), (36, 90, (KT, KT, PC, KT)), (62, 80, (KT, UN, KT)),
                 (130, 100, (KT, PC, KT)), (176, 92, (KT, KT, KT, KT)), (106, 78, (UN, KT, UN)), (66, 60, (UN, UN, KT)), (76, 42, (UN, UN, UN)), (136, 42, (UN, UN, UN)), (106, 64, (UN, KT, UN, UN))]}
 

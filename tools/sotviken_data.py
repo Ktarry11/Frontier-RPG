@@ -21,8 +21,8 @@ def _m(template, sprite, shape, school, names, where=LAND, mult=None):
     return (template, 60, 60, mult, sprite, shape, school, names, where)
 
 
-THRUM, HOIST, HAKON, WYRM, EDVARD, PAINTED = "Thrumglass, the Jar That Still Beats", "Old Hoister, the Crane That Walks", "Hakonar, Keeper of the Red Book", "The Milewyrm", "Harborlord Edvard", "Himmelhval, As She Was Painted"
-TOW, EVER = "The Crimson Undertow", "Everbright, the Wick That Won't Go Down"
+THRUM, HOIST, HAKON, WYRM, EDVARD, PAINTED = "Thrumglass", "Old Hoister", "Hakonar, Keeper of the Red Book", "The Milewyrm", "Harborlord Edvard", "Painted Himmelhval"
+TOW, EVER = "The Crimson Undertow", "Everbright"
 ROSTER = {
     "Harvest Gull": _m("beast_fast", "th_sweet_gull", "beast", "physical", ["Red-Beak Rake", "Drops On You From a Mast", "Screams for the Flock"]),
     "Rosehorn Hare": _m("beast_fast", "th_rose_hare", "beast", "nature", ["Thorned Antlers", "Bounding Gore", "Pollen in Your Eyes"]),

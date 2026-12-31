@@ -83,7 +83,7 @@ ROSTER = {
     "Ribcage Gulper":                   ("beast_fast",        None, "abyss_gulper_eel", F_),
     "Gnawmaw the Hagfish Queen":        ("beast_large",       2.5, "seacave_gnawmaw", F_),
     "Morrow, the Last Flenser":         ("humanoid_warrior",  2.3, "seacave_morrow", F_),
-    "What Ate the Whale":               ("beast_large",       2.6, "seacave_what_ate_the_whale", F_),
+    "The Whale Eater":               ("beast_large",       2.6, "seacave_what_ate_the_whale", F_),
 }
 BOSSES = {n for n, r in ROSTER.items() if r[1]}
 
@@ -221,7 +221,7 @@ def kits():
         [stun_hit("Hooked and Hauled", int(b * 1.1), 6),
          dot("Flayed to the Fat", int(b * 0.5), 5, 4, dispel_type="bleed")],
         extra=[heal("Ambergris Salve", int(b * 1.2), 6)])
-    k["What Ate the Whale"] = boss(
+    k["The Whale Eater"] = boss(
         "shadow", "Gulp", "Lash", "Swallow Whole", "The Dark Opens",
         [dmg("Still Hungry", int(b * 1.8), cooldown=4),
          stun_hit("Inside It", int(b * 1.1), 6, school="shadow"),
@@ -289,7 +289,7 @@ POOLS = {
         ("Last Flenser's Apron", "chest", "of the Physician", ("a", "mail"), "spi_healer"),
         ("Ambergris-Stained Gloves", "hands", "of the Archmage", ("a", "cloth"), "int_caster"),
         ("Whaler's Oilskin Hood", "head", "of the Ironfur", ("a", "mail"), "agi_physical")],
-    "What Ate the Whale": [
+    "The Whale Eater": [
         ("Whale-Eater's Jaw", "main_hand", "of the Vanquisher", ("w", "axe_2h"), "str_physical"),
         ("Whale-Rib Greaves", "legs", "of the Warder", ("a", "plate"), "str_physical"),
         ("Spermaceti Candle", "off_hand", "of Netherfire", ("w", "tome"), "int_caster"),

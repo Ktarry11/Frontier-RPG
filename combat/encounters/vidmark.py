@@ -2,20 +2,20 @@
 Vidmark's fights (tools/vidmark_data.py, docs/vidmark_brief.md): the Hollow Reeve (60), Under Her Apron and the Short One's Quarry.
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
-  Grimulf, Who Minds the Boot        Shuts You In the Heel, takes somebody out (break them free); Hobnails, a warned blow. Heroic: Rings for the Night Shift, adds
+  Grimulf        Shuts You In the Heel, takes somebody out (break them free); Hobnails, a warned blow. Heroic: Rings for the Night Shift, adds
   The Draft in His Knee              Kick in the Shin, a row; Got Into Your Collar, slows somebody (dispel); below 50% it's found the crack, and it blows harder. Heroic: Off the Ladder, everybody braces
   Keeper Aldis of the Polish         We Don't Speak of It, a cast (interrupt it); Second Coat, she goes hard and bright (break it); below 50% Up the Ladders, adds. Heroic: Rubs You Out, a doom
-  The Heart They Gave Him            Beats, a row, twice as often below 50%; Skips One, everybody braces; Blood of the Stone, spreads (dispel). Heroic: Can't Get Your Breath, holds somebody
-  What He'd Rather You Didn't Know   Don't Read That, a cast (interrupt it); Turns His Back, the healer's slowed; below 65% the deeds come down off the wall; below 30% he tells you, and it's worse every turn. Heroic: Look at Me Instead, a doom
-  What's Nesting in His Eye          Branch of Lightning, a warned blow; Down the Bridge of His Nose, takes somebody out; Flash of Light, spreads. Heroic all through
-  The Bear That She Let In           Hugs, holds somebody; Where Are They All?, a row. Heroic: Calls the Little Ones, adds
-  The Stroke He Didn't Strike        It's Still Up There, a very big blow that you can see coming for three turns; Finds the Grain, extra damage taken by the tank, stacking. Heroic: Chips Everywhere, spreads
+  The Wooden Heart            Beats, a row, twice as often below 50%; Skips One, everybody braces; Blood of the Stone, spreads (dispel). Heroic: Can't Get Your Breath, holds somebody
+  The Giant\'s Secret   Don't Read That, a cast (interrupt it); Turns His Back, the healer's slowed; below 65% the deeds come down off the wall; below 30% he tells you, and it's worse every turn. Heroic: Look at Me Instead, a doom
+  The Eye Nester          Branch of Lightning, a warned blow; Down the Bridge of His Nose, takes somebody out; Flash of Light, spreads. Heroic all through
+  The Tame Bear           Hugs, holds somebody; Where Are They All?, a row. Heroic: Calls the Little Ones, adds
+  The Missed Stroke        It's Still Up There, a very big blow that you can see coming for three turns; Finds the Grain, extra damage taken by the tank, stacking. Heroic: Chips Everywhere, spreads
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("Grimulf, Who Minds the Boot")
+@boss("Grimulf")
 class GrimulfWhoMindsTheBoot(Patterned):
     KIT = (0.85, 0.95)
     MECHS = [M("remove", "Shuts You In the Heel", every=(8, 6), first=3, turns=(3, 3), free=(0.06, 0.09), dot=(0.12, 0.38)), M("blow", "Hobnails", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4)),
@@ -40,7 +40,7 @@ class KeeperAldisOfThePolish(Patterned):
              M("doom", "Rubs You Out", heroic=True, every=(0, 7), first=5, turns=(0, 3), power=(0, 1.0), spill=(0, 0.5), dispel="magic", school="holy")]
 
 
-@boss("The Heart They Gave Him")
+@boss("The Wooden Heart")
 class TheHeartTheyGaveHim(Patterned):
     KIT = (0.84, 0.94)
     PHASES = (0.5,)
@@ -49,7 +49,7 @@ class TheHeartTheyGaveHim(Patterned):
              M("hold", "Can't Get Your Breath", heroic=True, every=(0, 6), first=5, count=(0, 2), turns=(0, 2), power=(0, 0.3))]
 
 
-@boss("What He'd Rather You Didn't Know")
+@boss("The Giant's Secret")
 class WhatHedRatherYouDidntKnow(Patterned):
     KIT = (0.88, 1.05)
     PHASES = (0.65, 0.3)
@@ -59,7 +59,7 @@ class WhatHedRatherYouDidntKnow(Patterned):
              M("ramp", "Says It Out Loud", phase=3, per=(5, 8), cap=(6, 6)), M("doom", "Look at Me Instead", heroic=True, every=(0, 7), first=5, turns=(0, 3), power=(0, 1.0), spill=(0, 0.5), dispel="magic", school="shadow")]
 
 
-@boss("What's Nesting in His Eye")
+@boss("The Eye Nester")
 class WhatsNestingInHisEye(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
@@ -68,13 +68,13 @@ class WhatsNestingInHisEye(Patterned):
              M("ramp", "Not Near the Chicks", phase=2, per=(4, 5), cap=(5, 5))]
 
 
-@boss("The Bear That She Let In")
+@boss("The Tame Bear")
 class TheBearThatSheLetIn(Patterned):
     KIT = (0.88, 0.98)
-    MECHS = [M("hold", "Hugs", every=(7, 6), first=2, count=(1, 1), turns=(2, 2), power=(0.12, 0.3)), M("row", "Where Are They All?", every=(6, 6), first=4, turns=2, power=(0.42, 1.1)), M("summon", "Calls the Little Ones", heroic=True, every=(0, 7), first=5, creature="Cub That Isn't a Cub", count=(0, 2), hp=(0, 0.05), damage=(0, 0.5))]
+    MECHS = [M("hold", "Hugs", every=(7, 6), first=2, count=(1, 1), turns=(2, 2), power=(0.12, 0.3)), M("row", "Where Are They All?", every=(6, 6), first=4, turns=2, power=(0.42, 1.1)), M("summon", "Calls the Little Ones", heroic=True, every=(0, 7), first=5, creature="False Cub", count=(0, 2), hp=(0, 0.05), damage=(0, 0.5))]
 
 
-@boss("The Stroke He Didn't Strike")
+@boss("The Missed Stroke")
 class TheStrokeHeDidntStrike(Patterned):
     KIT = (0.88, 0.98)
     MECHS = [M("blow", "It's Still Up There", at="tank", every=(8, 7), first=4, turns=3, power=(1.3, 2.4), spill=(0.3, 0.5)), M("vuln", "Finds the Grain", at="tank", every=(3, 2), first=2, per=(0.1, 0.12), cap=(4, 4), power=(0.8, 1.3), spill=(0.3, 0.5)), M("spread", "Chips Everywhere", heroic=True, every=(0, 4), first=3, power=(0, 0.12), dispel="bleed")]

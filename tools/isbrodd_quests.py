@@ -19,12 +19,12 @@ STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
     "Rope-Cutter Crow": [("isbq_end", "End of Somebody's Rope", "It's been cut through very neatly, and it's got a label on it that says 'FRODE, SPARE.'")],
     "View-Keeper": [("isbq_page", "Page Out of a Book", "It's been cut out along the edge with a sharp knife, and it's been folded very small.")],
-    "Alp Badger": [("isbq_comb", "Honeycomb, With Fur On", "It smells of clover, and it smells of badger.")],
-    "Ledge Goat": [("isbq_spike", "Boot Spike, Swallowed", "It's been through a goat. It's come out sharper.")],
-    "Small Avalanche": [("isbq_stake", "Red Stake, Numbered", "It's got a date on it, and a little drawing of a cup of tea.")],
+    "Alp Badger": [("isbq_comb", "Furry Honeycomb", "It smells of clover, and it smells of badger.")],
+    "Ledge Goat": [("isbq_spike", "Swallowed Boot Spike", "It's been through a goat. It's come out sharper.")],
+    "Small Avalanche": [("isbq_stake", "Numbered Red Stake", "It's got a date on it, and a little drawing of a cup of tea.")],
 }
-CALLED = {"Ledge Goat": "goat", "Cornice Cat": "cat", "Alp Badger": "badger", "Rope-Cutter Crow": "crow", "Alp Bee": "bee", "Small Avalanche": "avalanche", "View-Keeper": "warden", "The Goat on the Ledge That Isn't There": "goat", "The Snowman Nobody Built": "snowman", "The Eagle Who Lives Underneath You": "eagle",
-          "The Rope With Something on the Other End": "rope", "The Stove That Won't Be Lit": "stove", "The Guest Who Never Checked Out": "guest", "The Avalanche, Held Up for Now": "avalanche", "Warden Ulfar, Who Says There's Nothing to See": "ulfar", "Icicle With Ideas": "icicle", "The Echo That Said It First": "echo", "Nestling, Still Hungry": "nestling", "The Hen Who Sat on a Hill": "hen"}
+CALLED = {"Ledge Goat": "goat", "Cornice Cat": "cat", "Alp Badger": "badger", "Rope-Cutter Crow": "crow", "Alp Bee": "bee", "Small Avalanche": "avalanche", "View-Keeper": "warden", "The Floating Goat": "goat", "The Unmade Snowman": "snowman", "The Cliffside Eagle": "eagle",
+          "The Baited Rope": "rope", "The Cold Stove": "stove", "The Permanent Guest": "guest", "The Avalanche": "avalanche", "Warden Ulfar": "ulfar", "Icicle With Ideas": "icicle", "The Early Echo": "echo", "Hungry Nestling": "nestling", "The Giant Hen": "hen"}
 
 FIGHTS = {
     "isb_hold_the_rope": dict(zone=TW.NAME, at=AT["knife"], radius=6, level=60, waves=[["Small Avalanche", "Small Avalanche"], ["View-Keeper", "View-Keeper", "Small Avalanche"], ["View-Keeper", "View-Keeper", "View-Keeper", "Cornice Cat"]], where="the Knife, with a rope round your middle, and two people on the end of it",
@@ -81,7 +81,7 @@ QUESTS = [
     Q("isb_nothing_to_see", "There's Nothing to See", HER, "Balcony-Door", 60, 60,
       "He came round the corner, and he held it out to me. He never said a word. It's got my coffee on it. "
       "I don't want to talk about it yet. I'm going to be angry at somebody, first. I had it all so neat! I've had it folded up and put away for eleven years, and I've been carrying it past him forty times a summer, and it was the wrong *man*! It was Ulfar. He brought us a cake. He tucked me up in a blanket! He's been sitting up there with a kettle and a knife, and he's let every one of them go down that mountain thinking that they'd seen a cloud. I'd go in there myself, but if I get hold of him then I'll throw him off it, and I've never lost anybody yet. You do it. You go in there, and get that balcony *open*. And you'll have to shift the big one in the top bunk, he's a guest, he's never paid. He's got the key on a string round his neck. I'll be outside. I'll be with, well, I'll be outside.",
-      [boss("The Guest Who Never Checked Out", D), boss("Warden Ulfar, Who Says There's Nothing to See", D)],
+      [boss("The Permanent Guest", D), boss("Warden Ulfar", D)],
       "Wipe your feet. I don't care what he's done, it's still a hut.",
       "He was *frightened*? That was all it was?\n\n(You tell her. He'd got a chest under the bed. He hadn't thrown them all away. There were four hundred and six of them in it, and he'd put them in order.)\n\nHe could have had somebody on the other end. He was up here all on his own with it.\n\nThat's what comes of it. That's what the *rope's* for.\n\nThe balcony's no good, is it? It'll be cloud on that side. We'd have to go right up, over the Knife. I've not done that in eleven years, either, I always turn them round at the hut. I'd want somebody at the back who I didn't have to look round for.\n\n(She's holding out the empty loop. She isn't holding it out to *you*.)",
       R, nxt="isb_hold_the_rope"),
@@ -103,14 +103,14 @@ QUESTS = [
     Q("isb_still_tight", "It's Still Tight", SHOP, "Spare-End", 60, 60,
       "Do you count them out, and do you count them in? You ought to. I always count them out, and I count them in, and there's one of mine that never came back. "
       "It's a good one, it's ninety feet. They hung it up in the porch, up at the Last Hut, with all the rest. You come in out of the weather, and you untie, and it's all just a lot of rope on the floor. And one night there were nine people, and there were ten ropes. And the tenth one was *tight*. They gave it a pull. It gave them one back! So who's on the end of it? Everybody'd come in, and they'd *counted*! And it's been going on ever since. It's been years. They don't like to be rude to it. They've been handing it round, they take it in turns to hold it. But it's got a bit rough, lately, it had one of the wardens right off his feet, and it's not letting them in at the door. I don't mind what it is. You can't leave a person on the end of a rope. You go and *find out*.",
-      [boss("The Rope With Something on the Other End", D)],
+      [boss("The Baited Rope", D)],
       "It's a figure of eight, it wants to come undone from the inside.",
       "There wasn't anybody?\n\nThere was just the other end of the rope? It'd gone all the way round the hut, and it was tied to *itself*?\n\n(He sits down on a coil. He thinks about it. You can see it going round.)\n\nSo it's been pulling, all this time, and it could feel that somebody was pulling back. And it thought, 'I've got to hold on. There's someone there.'\n\nI'm going to have that one here behind the counter. I'll give it a tug now and again. I shan't tell it.",
       R),
     Q("isb_somebody_should_look", "It's About Time Somebody Looked", INN, "Forty-Winter", 60, 60,
       "How do you like your eggs? I'm only asking. We haven't *got* any. We've got cheese. "
       "There's a hen, though. She's up on the ledge past the Shoulder. She's what they used to send the post by, you'd have her round your chimney, and she'd have the roof off. There's not been one like her since I was a girl. And she's sat! She's been sitting on that egg since before I was married! She's never got off it, she's got snow up to here, and she's as thin as a rail. She hasn't got a mate to spell her. There's a lot of other birds have moved in underneath, great big hungry nestlings, they aren't even *hers*, and she's been feeding them. I've sent her up a cheese when I could. I think that it's about time somebody had a look at that egg. She won't like it, and I wouldn't either. But I had an aunt who kept a place laid at the table for thirty years, and I always wished that somebody'd said something.",
-      [boss("The Hen Who Sat on a Hill", N), kill("Nestling, Still Hungry", 6, zone=N)],
+      [boss("The Giant Hen", N), kill("Hungry Nestling", 6, zone=N)],
       "Take your hat off to her, when you go in. She's earned it.",
       "It was only a *rock*? Oh, the poor thing.\n\nAnd she saw? What did she do?\n\n(You tell her. She'd got up, and she'd looked at it. She'd put her head on one side. She'd turned it over with her beak, very gently, and there'd been a crack in the bottom, as big as a door. And there was a hen in there. It was an ordinary one. It was brown. It'd got in out of the snow, one winter, and it'd had eleven chicks.)\n\nSo there *was* something in there!\n\n(She's got her apron up over her face. She puts it down again.)\n\nEleven? We can have *omelets*.",
       R),
@@ -139,7 +139,7 @@ QUESTS = [
     Q("isb_ledge_that_isnt_there", "There Isn't a Ledge There", KARI, "Bell-Tuner's", 60, 60,
       "Count that lot for me. I make it eleven hundred and four. Now, listen to them. You hear that one that's right up high? It goes 'tink.' I haven't *got* a 'tink.' "
       "It's a goat. She's got one of my bells. She came down here in the night, and she swapped it off Buttercup, and she's gone up there with it. Look, up there. No, up from there. She's standing on nothing! I've had a glass on her. I've looked, and there's no ledge. There's a sheer face, and there's a goat in the middle of it, chewing. She'll look down at you, and she'll take a step *sideways*. I don't know how she does it, and it's driving me up the wall. And she's got all the others at it. They've started to think that it's something you can do, and they walk off things. I've had two through the dairy roof. You get her to come down off there and give it back. And see to a few of the ones who've got no sense.",
-      [boss("The Goat on the Ledge That Isn't There", R), kill("Ledge Goat", 4, zone=R)],
+      [boss("The Floating Goat", R), kill("Ledge Goat", 4, zone=R)],
       "Don't ask her how. I think that if she thought about it, then she'd come off.",
       "That's Buttercup's, that's my G! That's the chord back. You stop there for a minute, and you *listen*.\n\n(It's all of them, from one end of the meadow to the other. It goes on under everything, like something holding you up.)\n\nI said that I'd not ask her. I asked her. I said, 'How'd you do it?' and she looked at me, and she looked at her feet. And she walked off along the wall there, with her nose in the air, about four inches above it.\n\nI don't think that she'd ever *noticed*.",
       R),
@@ -154,7 +154,7 @@ QUESTS = [
     Q("isb_underneath_you", "She Comes Up at You", BJARTE, "Peg-Bag", 60, 60,
       "Look down there. Don't lean on that, it's only a sheet. You see that speck? It's under the cloud. It's going round. "
       "You'd think that an eagle would be up *there*. That's where you'd look. That's what I did, I had one eye on the sky, and I bent down to get a peg, and there was this great gold thing came up over the edge from *underneath*, with the sun behind it! She had the lot. She had two sheets, and she had my good trousers, and she was gone. She's got a nest right under the lip, hanging off the bottom of the world. She's never seen the top of anything. And the crows have worked it out, they'll sit there in a row and wait for her to put me on my back, and then they go through the basket. You'll have to stand right out on the edge to get her to come up. I'd keep your eyes on your feet. And do something about those crows, would you? There's one of them that's wearing a *sock*.",
-      [boss("The Eagle Who Lives Underneath You", R), kill("Rope-Cutter Crow", 4, zone=R)],
+      [boss("The Cliffside Eagle", R), kill("Rope-Cutter Crow", 4, zone=R)],
       "Watch your shadow. When it goes, you've got about as long as it takes to say 'trousers.'",
       "Those are my good ones. She's let them out a bit.\n\nYou got a look at the nest? It's all sheets?\n\n(He thinks about it.)\n\nIt'll be cold for her, under there. She never gets the sun. I'd never thought. It's always *shade*, on that side.\n\nI've left her a blanket. I pegged it on the outside, where she can reach. I put my old trousers in with it, and all.",
       R),
@@ -169,14 +169,14 @@ QUESTS = [
     Q("isb_said_it_first", "Arguing With an Echo", SIGNE, "Second-Speaker's", 60, 60,
       "I've had a falling-out with an echo. I know how that sounds. I *said* that to it, and it said, 'I know how that sounds.' It said it first! "
       "It lives in the Chimney. I used to go up there with my sandwiches. You'd say 'Good morning,' and it'd say 'Good morning,' and it was company. It's got a lovely voice, since it's mine. And a year or so ago it started to get in ahead of me. It'd be only the last word, and then it was the last two. And I went up there on Friday, and I'd not opened my mouth, and it told me all about my *day*. It'd got it right! I don't like it. I went home and I didn't know if I'd thought of what I was having for supper, or if I'd been told. There are icicles in there that've started listening to it as well, and they've got ideas. I want you to go and have a word with it. I don't know what you'd say. It'll tell you.",
-      [boss("The Echo That Said It First", C), kill("Icicle With Ideas", 6, zone=C)],
+      [boss("The Early Echo", C), kill("Icicle With Ideas", 6, zone=C)],
       "Try to think about something else, if you can. It'll work for about a minute.",
       "What did you say to it, in the end?\n\nYou *asked* it something? You asked it what it would like to say, if it could say anything, and it went quiet?\n\n(She laughs, and she puts her hand over her mouth.)\n\nI don't suppose that anybody'd ever asked it.\n\nI went up with my sandwiches. I said, 'Good morning.' There was this long gap. And it said, very shyly, in a voice that I'd never heard before, 'Is that *cheese*?'",
       R),
     Q("isb_a_bit_closer", "He's a Bit Closer", EMBRIK, "Tent-Flap", 60, 60,
       "Don't turn round. Is there a snowman behind you? Is he by the big rock, or is he on *this* side of the big rock? "
       "I didn't build him. There's nobody up here but me. I got up one morning, and he was on the far side of the Shoulder. He'd got a hat on. I thought, 'That's nice, somebody's been by.' And the next day he was next to the cairn. I've never seen him do it. He's always just standing there with his arms out, he's got a very friendly face, and he's a little bit bigger. Last night I heard something breathing on the tent. I said, 'Hello?' I got up at six, and he had his *nose* through the flap. It's a carrot. I've not slept. And there's the cats, as well, they'll come over the ice at you without making a sound, and I keep looking the wrong way. I don't want to be unfriendly. But I'd like to know what he wants. I'd like to know what he wants from a bit farther *off*.",
-      [boss("The Snowman Nobody Built", R), kill("Cornice Cat", 5, zone=R)],
+      [boss("The Unmade Snowman", R), kill("Cornice Cat", 5, zone=R)],
       "Don't blink at him. I know that you've got to. Try to do them one at a time.",
       "He's gone to bits? He's just snow?\n\nThere was a note in the hat. It's in my writing.\n\n(He reads it. He goes red, all the way up.)\n\nIt says, 'We've gone on up without you, and we'll be back soon. Keep the kettle on.' It's from the lads. It's the four of them that I came here with. That was the night I said that I'd just have one more. They'd put it in his hat, so I'd be sure to see it.\n\nHe's been trying to give me that for nineteen years.\n\nThey'll have thought that I was right behind them.",
       R),
@@ -190,14 +190,14 @@ QUESTS = [
     Q("isb_dont_shout", "Don't Shout", OSK, "Little Warden's", 60, 60,
       "You can come in, if you whisper. It's not the rules, it's the *pantry*. "
       "It's the back wall. There isn't one. It's an avalanche. It came down when I was four, and somebody shouted at it, and it stopped, and it's been leaning there ever since with only the shelves to hold it up. And it was all right. We'd got used to it. But it's come through a bit since the autumn, I can see its face. It said, 'Is now all right?' And I said, 'No!' and I said it too *loud*. And I can't get warm. I'm meant to do the stove, and it won't light. It never does. It hates me. I've tried it with paper, and I've tried it with fat. If the stove was going, then the snow'd melt a bit at a time, and we could mop it. That's what I'd do. Nobody's ever asked me. Could you make the stove light? And could you hold the other one while you do it?",
-      [boss("The Stove That Won't Be Lit", D), boss("The Avalanche, Held Up for Now", D)],
+      [boss("The Cold Stove", D), boss("The Avalanche", D)],
       "I'm going to be under the table. It isn't that I'm frightened, it's just that it's a good table.",
       "It's so *warm*. My feet are warm. I didn't know that they did that.\n\nI said thank you to it. It was just what came out. I put a log in, and I said, 'Thank you very much,' and it made a noise like a cat.\n\nAnd the big one's gone out by the back. You showed it where there was a slope? It's been wanting a *slope*? I waved to it. It went down past the window with its arms up, and it was going, 'Wheeeee.'\n\nYou can see right out, now, where the wall was. There's a balcony. There's all this *blue*.\n\nWarden Ulfar always said that there was nothing.",
       R),
 ]
 
 # ==================================================================== the second round (29 Dec 2026): they open up behind the ones above, a few at a time
-FETCH_DROPS["Alp Badger"].append(("isbq_cheese", "Wheel of Cheese, Rolled Uphill", "It's got teeth marks in it, and it's got a good deal of mountain on the outside."))
+FETCH_DROPS["Alp Badger"].append(("isbq_cheese", "Runaway Wheel of Cheese", "It's got teeth marks in it, and it's got a good deal of mountain on the outside."))
 FETCH_DROPS["View-Keeper"].append(("isbq_key", "Key to a Shutter", "It's got a tag on it. 'DO NOT,' it says, and then it's been rubbed out."))
 FETCH_DROPS["Cornice Cat"] = [("isbq_cable", "Yard of Good Cable", "The cat had been sharpening itself on that. It's come up lovely.")]
 FETCH_DROPS["Alp Bee"] = [("isbq_nectar", "Thimble of This Morning", "It's still warm. It tastes of somebody running.")]

@@ -960,7 +960,7 @@ def build_painted_dark():
         [(86, 25, "Yellow Ram", lv + 1), (92, 29, "Miner in Red Ochre", lv + 1)],
         [(107, 56, "Moth in Lamp Blue", lv + 1), (108, 64, "Yellow Ram", lv + 1), (107, 70, "Moth in Lamp Blue", lv + 1)],
     ]
-    bosses = [(PD_LIGHT[0], PD_LIGHT[1], "The Second Light"), (PD_FIRST[0], PD_FIRST[1], "The First Thing She Drew")]
+    bosses = [(PD_LIGHT[0], PD_LIGHT[1], "The Second Light"), (PD_FIRST[0], PD_FIRST[1], "The First Drawing")]
     _close(L, zone, PD_PORTAL, bosses, packs, PD_CHESTS, rooms)
 
     p = L.prop

@@ -6,7 +6,7 @@ from tools.build_underforge_loot import hot, pct
 B, C, HM = "elemental_bruiser", "elemental_caster", "humanoid_warrior"
 (FULLING,) = W.FLOORS
 BOSSES = {
-    "The Fuller, Who Gets Everything Clean": (B, "cc_boss_fuller", None, "physical", ("Mallet in Each Hand", "Wrings You", "Over and Over", "Thumb on the Collar", "Holds You Up to the Light", "Lye", "There's a Spot on You"), True, 2.8),
+    "The Fuller": (B, "cc_boss_fuller", None, "physical", ("Mallet in Each Hand", "Wrings You", "Over and Over", "Thumb on the Collar", "Holds You Up to the Light", "Lye", "There's a Spot on You"), True, 2.8),
     "Plain Linen": (C, "cc_boss_linen", None, "holy", ("White Sleeve", "Goes Over Your Head", "Forty Yards and Not a Mark", "Tucks You In", "Starch", "Folds in Half, and in Half Again", "There Was Somebody Here"), True, 3.2),
 }
 TRASH_ROWS = {
@@ -16,7 +16,7 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Fuller, Who Gets Everything Clean": [("Fuller's Mallet", "main_hand", P, "mace_1h", "mail_caster"), ("Boiled Wool Mitts", "hands", A, "cloth", "high_healer"), ("Tenterhook Girdle", "waist", A, "leather", "rogue_crit"), ("Scoured Pauldrons", "shoulder", A, "plate", "bulwark")],
+    "The Fuller": [("Fuller's Mallet", "main_hand", P, "mace_1h", "mail_caster"), ("Boiled Wool Mitts", "hands", A, "cloth", "high_healer"), ("Tenterhook Girdle", "waist", A, "leather", "rogue_crit"), ("Scoured Pauldrons", "shoulder", A, "plate", "bulwark")],
     "Plain Linen": [("Unmarked Cowl", "head", A, "cloth", "frost"), ("Selvage Stave", "main_hand", P, "staff", "high_healer"), ("Forty-Yard Legwraps", "legs", A, "leather", "rogue_crit"), ("Pressed Hauberk", "chest", A, "mail", "hunter")],
 }
 TRINKETS = {
@@ -25,6 +25,6 @@ TRINKETS = {
 }
 LORE = {FULLING: "Before you can put a color in, you've got to get everything else out. You soak the cloth, and you beat it for a day, and you stretch it on hooks, and then you lay it on the grass and leave it for a month to look at the sky. There were six people who worked in here, and they used to say that theirs was the real job. Anybody could do red."}
 BOSS_LORE = {
-    "The Fuller, Who Gets Everything Clean": "It was built to lift two hammers and drop them again. Isaure had it brought in the first winter, so that there'd always be white cloth ready, and nobody ever told it when a thing was clean enough. It's done the walls. It's done the floor. It did the six people who worked here, and they came up lovely.",
+    "The Fuller": "It was built to lift two hammers and drop them again. Isaure had it brought in the first winter, so that there'd always be white cloth ready, and nobody ever told it when a thing was clean enough. It's done the walls. It's done the floor. It did the six people who worked here, and they came up lovely.",
     "Plain Linen": "Everybody's frightened of the one on the loom. This is what that one was, before. It's never had anything on it at all, and it's seen what happened to the other one, and it's made up its mind that nothing's ever going to. It isn't angry with you. You've only got such a lot of marks.",
 }

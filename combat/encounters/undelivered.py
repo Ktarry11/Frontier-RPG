@@ -2,7 +2,7 @@
 The Undelivered's fights (tools/undelivered_data.py, docs/undelivered_brief.md): the Dead Letter Office (26-30) and the Last Drop in the Inkwell. A boss has two mechanics on
 normal here, and the last one has a phase; heroic keeps them, harder, and adds one.
 
-  Something for You to Sign For   Sign Here (all brace); Wrapped Up (burst them free). Heroic: Fragile, stacks on the tank (cover them)
+  Heavy Delivery   Sign Here (all brace); Wrapped Up (burst them free). Heroic: Fragile, stacks on the tank (cover them)
   The Franking Machine            Postage Paid, a warned blow on the tank (brace); Date Stamp, stacks on the back row (dispel the magic). Heroic: Works to Rule (a race)
   A Strongly Worded Letter        And Another Thing, a cast (interrupt it); Shouted Down, a row (brace). Heroic: I'll Have You Know sends spells back (hold them)
   The Poison Pen                  P.S., jumps from one to the next (cure the poison); Under the Skin slows the healer (cure the poison). Heroic: Nearly True, a doom (curse)
@@ -14,7 +14,7 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("Something for You to Sign For")
+@boss("Heavy Delivery")
 class SignForIt(Patterned):
     MECHS = [M("soak", "Sign Here", every=(6, 5), first=2, turns=2, power=(0.8, 2.3), school="physical"),
              M("remove", "Wrapped Up", every=(7, 6), first=4, turns=(3, 3), free=(0.08, 0.1), dot=(0.2, 0.5), school="physical"),
@@ -49,7 +49,7 @@ class PostmasterGeneral(Patterned):
     PHASE_LINES = ("The hat comes off. There's nothing under it. The coat reaches out, and it feels about on the desk, and it puts the hat back on.",)
     MECHS = [M("blow", "Undeliverable", at="tank", every=(5, 4), first=3, turns=2, power=(0.8, 2.3), spill=(0.2, 0.45)),
              M("steal", "Opens Your Post", every=(7, 5), first=4, turns=(1, 2), punish=(3, 8)),
-             M("summon", "Night Shift", phase=2, every=(7, 6), first=1, creature="Sorting Clerk, Night Shift", count=(2, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("summon", "Night Shift", phase=2, every=(7, 6), first=1, creature="Sorting Clerk", count=(2, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
              M("ramp", "Working Late", phase=2, per=(4, 8), cap=(5, 6)),
              M("absorb", "Struck Out", heroic=True, every=(0, 6), first=4, fill=(0, 0.28), turns=(4, 4), burst=(0, 0.6), school="shadow")]
 

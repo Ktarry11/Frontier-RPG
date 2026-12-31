@@ -66,7 +66,7 @@ PLANS[DEN] = dict(
     bosses=[(98, 30, "Den-Mother Urshka")], final="Den-Mother Urshka", fixed_spawns=False, dressing=[*each(4, ("ash_furbolg_bonfire", 58, 68), ("den_leg_bones", 16, 44))], bits=[], chests=[(18, 54), (116, 84)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-SV, GS, WG, HM, LP = "Servant Who Stayed On", "Guest, Late for Dinner", "Watchman of Ameth'Aran", "Hound of the House", "Lamp-Mist"
+SV, GS, WG, HM, LP = "Loyal Servant", "Late Dinner Guest", "Watchman of Ameth'Aran", "Hound of the House", "Lamp-Mist"
 TRASH = {HOUSE: [(84, 158, 16, (SV, SV, HM)), (72, 138, 16, (GS, SV, GS)), (97, 134, 16, (HM, HM, WG)), (42, 112, 16, (SV, GS, SV)), (125, 134, 17, (GS, GS, LP)), (84, 118, 17, (WG, WG, HM)), (62, 56, 17, (LP, LP, WG)), (106, 58, 17, (LP, WG, LP))]}
 
 

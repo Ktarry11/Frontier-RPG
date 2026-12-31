@@ -70,7 +70,7 @@ PATTERNS = [
      "Forgemaster Ilvane Ostra",
      "Built from her notes, which assume you know what you're doing. The recoil assumes you don't."),
     ("uf_conduit_staff", "woodworking", "Stormoak Conduit Staff", "main_hand", W, "staff", "caster",
-     "Thrundvar, the Engine That Hungers",
+     "Thrundvar",
      "Stormoak bound with a length of the Engine's conduit. It crackles in your hands, and it's glad of you."),
 ]
 

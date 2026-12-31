@@ -161,7 +161,7 @@ CREATURES = {
         A("Gore With the Horn", "damage", 230, 4, is_aoe=True),
         enrage("Wears It Proudly", 22),
     ], {"is_boss": True, "boss_multiplier": 2.2}),
-    "The Never-Finished": ("elemental_bruiser", [61, 61], "na_rare_the_unfinished", [
+    "The Unfinished Golem": ("elemental_bruiser", [61, 61], "na_rare_the_unfinished", [
         A("Every Hand It Has", "damage", 300),
         A("Fall Apart", "damage", 220, 3, is_aoe=True),
         summon("Shed", "Pitborn Spawnling", "vermin_swarm", "na_pitborn_spawnling", 2, cd=5),
@@ -212,7 +212,7 @@ TUNE = {
     "Kennel-Keeper": {"health": 1.6, "damage": 60.96},
     "The Well-Thing": {"health": 1.0, "damage": 10.21},
     "The Horned Hookwright": {"health": 1.0, "damage": 15.57},
-    "The Never-Finished": {"health": 1.0, "damage": 24.54},
+    "The Unfinished Golem": {"health": 1.0, "damage": 24.54},
     "The Pit-Warden": {"health": 1.0, "damage": 23.0},
     # fitted with her quest fight (tools/sim_quest_fight.py mq3_the_midwife_of_hooks, 16 fights a point): an item
     # level 66 party wins 81% at a death, fresh 60s 19% (Hesk's fight, in the same harness: h66 50%, fresh 62%)
@@ -227,7 +227,7 @@ ENCOUNTERS = {
     "Camp Narache": {"Penitent Brave": 4, "Leashed Penitent": 3, "Kennel-Keeper": 2, "Penitent Kodo": 2,
                      "Hookwright": 2, "The Well-Thing": 0},
     "The Spawning Pits": {"Pitborn Wretch": 4, "Pitborn Crawler": 4, "Unfinished Hulk": 2, "Stitched Brute": 1,
-                          "The Never-Finished": 0, "The Pit-Warden": 0},
+                          "The Unfinished Golem": 0, "The Pit-Warden": 0},
     "The Hook Orchard": {"Hookwright": 3, "Hookwright Pilgrim": 2, "Chainwarden": 2, "Iron Confessor": 2,
                          "Choir Cantor": 3, "Choir Wailer": 2, "Choir Lantern-Bearer": 2, "Choirmaster": 1,
                          "The Horned Hookwright": 0},

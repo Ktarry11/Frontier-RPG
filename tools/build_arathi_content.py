@@ -115,7 +115,7 @@ ROSTER = [
     ("Grubbis Tallow", "humanoid_caster", "grubbis_tallow", 37, 38, True),
     ("Overseer Ratch", "humanoid_warrior", "overseer_ratch", 38, 39, True),
     ("The Pick-Mother", "vermin_swarm", "the_pick_mother", 39, 40, True),
-    ("What They Dug Into", "elemental_caster", "what_they_dug_into", 40, 40, True),
+    ("The Buried Flame", "elemental_caster", "what_they_dug_into", 40, 40, True),
 ]
 
 #: zone -> (open-zone table, {subzone key: table}). Subzone keys MUST match the SUBZONES names in
@@ -212,7 +212,7 @@ CAVES = {
                         "Lord Falconcrest": 0, "The Vault-Thing": 0},
     "Drywhisker Deeps": {"Drywhisker Digger": 4, "Drywhisker Tunneler": 4, "Drywhisker Geomancer": 3,
                          "Brine-Choked Digger": 2, "Deep Seep": 2, "Grubbis Tallow": 0,
-                         "Overseer Ratch": 0, "The Pick-Mother": 0, "What They Dug Into": 0},
+                         "Overseer Ratch": 0, "The Pick-Mother": 0, "The Buried Flame": 0},
 }
 
 

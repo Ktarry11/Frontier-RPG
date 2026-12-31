@@ -18334,7 +18334,7 @@ RECRUITS["amadou_legionnaire"] = dict(
         "rq_amadou_high_groves": dict(
             zone="The Wandering Wood", sub="The High Groves", level=13, scales=True,
             waves=[["Hallow Tree-Marker", "Hallow Tree-Marker"],
-                   ["Hallow Tree-Marker", "Owl, Up Too Early", "Hallow Tree-Marker"],
+                   ["Hallow Tree-Marker", "Bleary Owl", "Hallow Tree-Marker"],
                    ["Hallow Tree-Marker", "Hallow Tree-Marker", "Hallow Tree-Marker"]],
             intro=("It's an old beech, wide and gray, and it's standing with one root lifted a little, the way that they all are. There's "
                    "a mound between the roots with a bucket turned upside down on the top of it, and somebody's put fresh leaves "

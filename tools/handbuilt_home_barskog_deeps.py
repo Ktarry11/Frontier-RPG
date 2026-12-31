@@ -2,7 +2,7 @@
 Hand-built: Barskog's dungeon and its two caves (docs/barskog_brief.md, 27 Dec 2026).
 
 THE NIGHT HALL (196x178), level 60 ....... a gate between two trees, and a long hall with a fire down the middle, and there's a place laid for you
-    The Tracks in the Snow   1 The First Hound   2 The Man Who Blows the Horn, on the porch   3 Three Who Came In Together, at the table   4 The Stag They've Never Caught, on the dancing floor   5 The Green Huntsman, in the high seat   Past the Last Lamp (heroic only)
+    The Tracks in the Snow   1 The First Hound   2 The Horn Blower, on the porch   3 The Three Strangers, at the table   4 The Uncaught Stag, on the dancing floor   5 The Green Huntsman, in the high seat   Past the Last Lamp (heroic only)
 INSIDE THE GRANDMOTHER (124x130), 60 ..... nine hundred rings, and one of them's black
 THE WINTER DEN (120x116), 60 ............. everybody who sleeps till spring, in the one bed
 
@@ -68,7 +68,7 @@ PLANS[HALL] = dict(
                   "hearth": ("stone", _box(86, 62, 50, 3.6)), "fire": ("ember", _box(86, 62, 48.6, 2.3)), "clothn": ("cloth", _box(86, 53.4, 44, 1.5)), "cloths": ("cloth", _box(86, 71, 44, 1.5)),
                   **petals("dance", 88, 118, 18, 12, [("leaf", 1.0), ("plank", .86), ("ice", .66), ("plank", .52), ("leaf", .30)], 14, .07), **petals("seat", 162, 120, 17, 14, [("holly", 1.0), ("slab", .78), ("rug", .56), ("holly", .26)], 7, .16), "mat": ("rug", _box(30, 99, 8, 4.6))},
     glows=[("dark", (90, 110, 190), 6.0, .10), ("plank", (255, 170, 84), 5.0, .08)],
-    bosses=[(28, 138, "The First Hound"), (30, 99, "The Man Who Blows the Horn"), (88, 74, "Three Who Came In Together"), (88, 118, "The Stag They've Never Caught"), (162, 120, "The Green Huntsman"), (172, 30, "What Puts the Lamps Out")], final="The Green Huntsman",
+    bosses=[(28, 138, "The First Hound"), (30, 99, "The Horn Blower"), (88, 74, "The Three Strangers"), (88, 118, "The Uncaught Stag"), (162, 120, "The Green Huntsman"), (172, 30, "The Lamp Snuffer")], final="The Green Huntsman",
     dressing=[("ip_lantern_post", 16, 168, 6, "core"), ("ip_lantern_post", 40, 168, 6, "core"), ("th_feast_table", 48, 54, 7, "core"), ("th_feast_table", 70, 51, 7, "core"), ("th_feast_table", 106, 51, 7, "core"), ("th_feast_table", 128, 54, 7, "core"), ("th_fire_pit", 62, 63, 6, "core"), ("th_fire_pit", 110, 63, 6, "core"), ("th_gong", 20, 92, 7, "core"), ("th_war_banner", 148, 104, 8, "core"), ("th_war_banner", 178, 104, 8, "core"), ("th_root_tree", 176, 112, 14, "core"), ("ip_lantern_post", 152, 58, 6, "core")], bits=[], chests=[(78, 18), (98, 18), (182, 134)],
 )
 _RINGS = [("pale", 1.44), ("wood", 1.36), ("pale", 1.26), ("wood", 1.19), ("pale", 1.08), ("wood", 1.03), ("pale", .93), ("wood", .85), ("pale", .76), ("char", .72), ("gold", .63), ("wood", .54), ("gold", .50), ("wood", .37), ("gold", .33), ("wood", .19), ("gold", .14)]
@@ -78,7 +78,7 @@ PLANS[INSIDE] = dict(
     links=[([(62, 116), (62, 128)], 11, "bark"), ([(62, 110), (62, 88)], 12, "bark")], pools=[], water=(TH + "foam_sand", 1.0, TH + "pebble_beach", .7),
     floors={"bark": ("worldtree/ground/wt_root_bark", 1.0), "wood": ("worldtree/ground/wt_carved_bark", 1.02), "pale": ("worldtree/ground/wt_carved_bark", 1.34), "gold": ("worldtree/ground/wt_carved_bark", 1.62), "char": (TH + "ember_ash", .42)}, walls={"wall": ("worldtree/ground/wt_root_bark", .50)},
     floor_shapes={**contours("ring", [(62, 56, 31, 25)], _RINGS, .035, 12), "split": ("char", _line([(64, 54), (76, 44), (92, 34), (104, 26)], .5))},
-    glows=[("wood", (255, 196, 110), 4.0, .07)], bosses=[(62, 54, "The Worm Who's Read Every Ring")], final="The Worm Who's Read Every Ring", fixed_spawns=False, dressing=[("ip_lantern_post", 52, 108, 6, "core")], bits=[], chests=[(24, 56), (100, 60)],
+    glows=[("wood", (255, 196, 110), 4.0, .07)], bosses=[(62, 54, "The Old Ring Worm")], final="The Old Ring Worm", fixed_spawns=False, dressing=[("ip_lantern_post", 52, 108, 6, "core")], bits=[], chests=[(24, 56), (100, 60)],
 )
 PLANS[DEN] = dict(
     seed=6403,
@@ -86,10 +86,10 @@ PLANS[DEN] = dict(
     links=[([(60, 104), (60, 114)], 11, "earth"), ([(60, 96), (60, 78)], 11, "earth"), ([(26, 50), (42, 62)], 9, "earth"), ([(46, 30), (54, 54)], 9, "earth"), ([(74, 30), (66, 54)], 9, "earth"), ([(94, 50), (78, 62)], 9, "earth")], pools=[], water=(TH + "foam_sand", 1.0, TH + "pebble_beach", .7),
     floors={"earth": (TH + "plowed", 1.02), "moss": (TH + "root_moss", .96), "leaf": (TH + "birch_leaves", 1.0), "ice": (TH + "glacier_ice", .95), "bed": (TH + "stubble", 1.05), "deep": (TH + "pine_needles", 1.0)}, walls={"wall": (TH + "frost_soil", .58)},
     floor_shapes={**contours("bed", [(60, 67, 15, 10)], [("bed", 1.30), ("deep", 1.02), ("leaf", .66), ("bed", .34)], .09, 5), **heaps("drip", [("ice", 60, 98, 4), ("ice", 24, 44, 3.4), ("ice", 97, 48, 3)], 3), **{f"nest{i}": ("bed", _box(x, y, 6.5, 5, n=2)) for i, (x, y) in enumerate(((44, 23), (76, 23), (22, 46), (98, 46)))}},
-    glows=[("moss", (255, 190, 120), 4.0, .06)], bosses=[(60, 64, "The She-Bear Who Was Nearly Asleep")], final="The She-Bear Who Was Nearly Asleep", fixed_spawns=False, dressing=[("ip_lantern_post", 50, 102, 5, "core")], bits=[], chests=[(40, 20), (80, 20)],
+    glows=[("moss", (255, 190, 120), 4.0, .06)], bosses=[(60, 64, "The Sleepy She-Bear")], final="The Sleepy She-Bear", fixed_spawns=False, dressing=[("ip_lantern_post", 50, 102, 5, "core")], bits=[], chests=[(40, 20), (80, 20)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-HO, GU, RI, SI = "Hound of the Hunt", "Guest at the Long Table", "Rider Come In From the Dark", "Singer Who's Lost the Words"
+HO, GU, RI, SI = "Hound of the Hunt", "Guest at the Long Table", "Rider Come In From the Dark", "Forgetful Singer"
 TRASH = {HALL: [(28, 158, (HO, HO, HO)), (42, 142, (HO, HO, RI)), (14, 134, (RI, HO, RI)), (30, 120, (HO, RI, HO, RI)), (22, 94, (GU, RI, GU)), (40, 104, (GU, GU, SI)), (32, 78, (GU, RI, GU, SI)), (42, 56, (GU, GU, GU, SI)), (66, 74, (GU, SI, GU)), (112, 74, (GU, GU, SI, GU)), (136, 60, (GU, SI, RI, GU)), (88, 94, (SI, GU, SI)), (70, 122, (SI, RI, SI, RI)), (106, 108, (SI, SI, GU, RI)), (124, 120, (RI, HO, RI, HO)), (150, 110, (RI, RI, HO, SI)), (150, 132, (GU, RI, SI, HO)), (88, 34, (GU, GU, GU))]}
 
 

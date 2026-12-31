@@ -17,9 +17,9 @@ FETCH_DROPS = {
     "Leaf-Pile Spider": [("wwdq_hat", "Somebody's Good Hat", "It's got a web in it, and a name-tag.")],
     "Hallow Sawyer": [("wwdq_blade", "Saw Blade", "You could cut a church in half with it.")],
 }
-CALLED = {"Acorn-Fed Boar": "boars", "Leaf-Pile Spider": "spiders", "Twig That Got Left Behind": "twigs", "Owl, Up Too Early": "owls", "Hallow Tree-Marker": "markers", "The Stag With a Town on His Mind": "stag", "Whitewash Pete": "Pete", "Thin Winter Lynx": "lynx", "Snowdrift With Eyes": "drifts", "Hallow Axeman": "axemen",
+CALLED = {"Acorn-Fed Boar": "boars", "Leaf-Pile Spider": "spiders", "Lost Twig": "twigs", "Bleary Owl": "owls", "Hallow Tree-Marker": "markers", "The Homesick Stag": "stag", "Whitewash Pete": "Pete", "Thin Winter Lynx": "lynx", "Snowdrift With Eyes": "drifts", "Hallow Axeman": "axemen",
           "Hallow Sawyer": "sawyers", "Heron on One Leg": "herons", "Foreman Crosscut Bill": "Crosscut Bill", "The Big Drift": "Big Drift", "Mouse of the House": "mice", "Ivy Indoors": "ivy", "Bit of a Draft": "drafts", "Root in the Floorboards": "roots", "Spider Behind the Dresser": "spiders",
-          "The Draft Under the Door": "draft", "Ivy, Making Itself at Home": "ivy", "The Front Tree, Holding On": "tree", "Weevil, Eating": "weevils", "Fat Beetle Grub": "grubs", "Old Weevil, Who's Nearly Through": "Old Weevil", "Egg-Thief Owl": "owls", "Jackdaw With a Blanket": "jackdaws", "The Heron Who Lost Them": "heron"}
+          "Doorway Draft": "draft", "Creeping Ivy": "ivy", "The Front Tree": "tree", "Feasting Weevil": "weevils", "Fat Beetle Grub": "grubs", "Old Weevil": "Old Weevil", "Egg-Thief Owl": "owls", "Jackdaw With a Blanket": "jackdaws", "The Grieving Heron": "heron"}
 
 FIGHTS = {
     "wwd_dig_her_in": dict(zone="The Winter Ground", at=[104, 46], radius=5, level=15, waves=[["Snowdrift With Eyes", "Snowdrift With Eyes"], ["Thin Winter Lynx", "Thin Winter Lynx", "Thin Winter Lynx"], ["Snowdrift With Eyes", "Snowdrift With Eyes", "Thin Winter Lynx"]], where="the front garden of the House That Stayed",
@@ -60,7 +60,7 @@ QUESTS = [
     Q("wwd_under_the_wheels", "Under the Wheels", ANSEL, "Walkmaster's", 10, 12,
       "We've got to be ready. If he gives the nod then we've got about as long as it takes to say it, and then the floor's going up. So the wheels have got to be clear. There's boars asleep under the whole of the east side. They follow us about for the acorns. They've never had a chance to get this fat before, because they've always had to jog. And there are twigs all over the South Road. "
       "Those are the little ones. They think that they've been left behind, poor things, and they'll scratch the eyes out of anybody who comes past. I need the lot of them shifted.",
-      [kill("Acorn-Fed Boar", 6, zone=T), kill("Twig That Got Left Behind", 4, zone=T)],
+      [kill("Acorn-Fed Boar", 6, zone=T), kill("Lost Twig", 4, zone=T)],
       "If you hear me shout 'Hold on!', then you grab something that's nailed down.",
       "That's the wheels clear, and I've had the rails polished.\n\nI got them all up on their carts, and I put my hand up, and I blew it. It was a good loud one. There was a bit of a rustle.\n\nIt was a pigeon. I don't think that it's us that he's not listening to. I think he can't hear me. I think he's not there.",
       T, nxt="wwd_toes_in"),
@@ -103,14 +103,14 @@ QUESTS = [
     Q("wwd_round_the_front", "Let the Cold In", NAN, "Marrow's", 14, 16,
       "Is that my shawl? He had it all along, didn't he, the little toad? Well, come round here out of the wind. I can't ask you in. I can't get in myself! I came out for the washing, and he's shut the door, and there's all sorts in there now. It's his roots that have let it in. I've got a draft that's as big as a horse in my front room. I've got ivy in the kitchen, and I only offered it a chair. "
       "I'd like my kettle back. Go in by the cellar, and see to those two, and if there's any mice, then you can see to them as well. Wipe your feet.",
-      [boss("The Draft Under the Door", O), boss("Ivy, Making Itself at Home", O), kill("Mouse of the House", 5, zone=O)],
+      [boss("Doorway Draft", O), boss("Creeping Ivy", O), kill("Mouse of the House", 5, zone=O)],
       "The third stair squeaks. I like it to, so don't you go and mend it.",
       "You've let some warm back in! I can see it on the windows.\n\nHe knows that you're in there. Did you feel it, the whole house give a bit of a squeeze? He's not cross, he's frightened. He's five hundred years old, and he's never been frightened before, and he's not got the knack of it.\n\nSomebody's going to have to make him let go. I can't do it. I've tried being sharp with him, and he only cries, and it's leaves everywhere.",
       U, nxt="wwd_let_go"),
     Q("wwd_let_go", "Let Go", NAN, "Front Tree's", 15, 16,
       "He's up in the loft, the most of him. That's where he comes in. I used to lie in bed up there, when I was a girl, and there was a branch that he'd put through the window, and he'd rock me with it. He'll be holding on up there with everything he's got. You can't talk to him, he's not listening, and he's got it into his head that if he lets go then something's going to happen to me. "
       "Something is going to happen to me. It happens to everybody. I don't mind it nearly as much as he does. You go up there and get that tree's arms off my roof, and don't let him hurt you.",
-      [boss("The Front Tree, Holding On", O)],
+      [boss("The Front Tree", O)],
       "Tell him that I'm only outside. Tell him that I've got my shawl on.",
       "I heard that from here! That was him sitting down, that was. That was all of the plates.\n\nHe's put his arms down. You can see the sky over the chimney. I'd forgotten that there was one.\n\nThere, now, you silly old thing. You carried me all of this way. I'm all right. I'm right here.\n\nHe wants to know what to do. So do I, if I'm honest. Would you give me your arm? I'd like to sit on that wall.",
       U, nxt="wwd_what_she_wants"),
@@ -183,7 +183,7 @@ QUESTS = [
     Q("wwd_left_right", "Left, Right, Left, Right", BRAM, "Oakley's", 10, 12,
       "I've lost the class. I haven't mislaid them, they're all here, but they've lost the thread, and they're asleep. It's the owls. They nest in the tops, and when we're on the move they sleep right through it, they like the rocking. Well, there isn't any. They're up all day, and they're in a filthy temper, and they've been in through my window and had the chalk. "
       "I've got a small girl in there who hasn't slept for three nights, because one's been sitting on the end of her bed and staring at her. I'm a peaceful man. I've brought you a stick.",
-      [kill("Owl, Up Too Early", 7, zone=T)],
+      [kill("Bleary Owl", 7, zone=T)],
       "Look bigger than you are. That's what it says in the book. I did it, and I fell off the desk.",
       "There's not a peep. They've all got their heads down on their arms. I've not got the heart to wake them up.\n\nI've been thinking about what I'll do for geography. I'm going to do 'here'. I'm going to ask them to draw me what's out of the window, and when they've all drawn it, I'll say, 'Now what's behind it?'\n\nWe've never been anywhere for long enough to find out.",
       T),
@@ -211,7 +211,7 @@ QUESTS = [
     Q("wwd_something_wonderful", "Something Wonderful", HESTER, "Sapwife's", 10, 12,
       "There's an old one who fell over. It'd be four hundred years ago. He's lying out at the end of the West Grove, and they walk round him, every time, and they go a bit slowly when they do. I go and sit with him. I've had my ear against him for years, and there was never anything to hear. There's something now, and it's munching. It's got a hundred weevils in there with it. "
       "I don't like to grudge anything its dinner. But if he goes, then they'll have nothing to slow down for. There's an Old Weevil who's been at it for longer than any of them. If you stopped him then the rest would lose interest.",
-      [boss("Old Weevil, Who's Nearly Through", L), kill("Weevil, Eating", 5, zone=L)],
+      [boss("Old Weevil", L), kill("Feasting Weevil", 5, zone=L)],
       "It's a good big door. You'll not need to duck. He was a big tree.",
       "I can't hear a thing, and that's the best sound in the world.\n\nHe'd got to within a yard of the end? All of that way, in the dark? What did he think there was?\n\nI went round there, to the end that he was going for. I moved the ivy. It's just the sky, and the lake, and all of our lights coming on. I'd say that he'd have been quite pleased.",
       T),
@@ -232,7 +232,7 @@ QUESTS = [
     Q("wwd_late", "We're Late", SISSY, "Antler-Follower's", 12, 13,
       "There's a stag who comes with us. He's got leaves on his antlers, and he's older than the inn. He goes up and down the line at night, to see that we're all keeping up. I've always felt better for knowing that there were two of us. It's sent him wrong, the stopping. He thinks that it's our fault. He's got all of the lost twigs going along behind him. He's up at the Front of the Wood, and he puts his head down, and he drives people into the water. "
       "He put the whole of the choir in the lake. He's only trying to get us going. But he's as big as a cart, and he'll drown somebody.",
-      [kill("The Stag With a Town on His Mind", 1, zone=T), kill("Twig That Got Left Behind", 4, zone=T)],
+      [kill("The Homesick Stag", 1, zone=T), kill("Lost Twig", 4, zone=T)],
       "I've always said good night to him. I'd like you to say it for me.",
       "Did he lie down, or did he fall down?\n\nI heard him last night. I was sat here with my lamp, and I heard those feet go past, very slow, all the way up the one side and down the other. There wasn't anybody there. There were just some leaves.\n\nI said, 'It's all right, they're all in.' I felt him stop, and I felt him think about it. Then he went off to bed.",
       T),
@@ -255,7 +255,7 @@ QUESTS = [
     Q("wwd_the_right_place", "The Right Place", SILAS, "Tick in the Box", 13, 15,
       "My great-grandfather started this book. Every year there's the day that the herons came, and there's the day that the wood came, and it's never more than a week. It's been six weeks. There's an old hen heron who's got a nest up here, in that great big hollow stump. She lays three, every winter, with four thousand trees standing round her. She's laid them. She's sat there, and she's got her neck in a knot. "
       "She's stopped knowing who's a friend. There are owls after the eggs, and she's going for the owls, and she's going for me. If you can calm that heron down, then I might be able to get a blanket over them.",
-      [boss("The Heron Who Lost Them", N), kill("Egg-Thief Owl", 5, zone=N)],
+      [boss("The Grieving Heron", N), kill("Egg-Thief Owl", 5, zone=N)],
       "Don't look at the eggs. She'd never forgive you.",
       "They're still warm! There's three of them. I put my own coat round them, and she let me. She put her beak down on my shoulder. It weighs a good deal, does a beak.\n\nI told her that it's the right place. I've got it written down. I read it out to her, all the years, back to the beginning. She seemed to like it.\n\nThere's one that's got a crack in it. You can hear tapping.",
       U),

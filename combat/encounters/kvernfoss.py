@@ -3,12 +3,12 @@ Kvernfoss's fights (tools/kvernfoss_data.py, docs/kvernfoss_brief.md): the Ninth
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The Eel in the Wheel-Pit             Round the Wheel, holds somebody; Up Through the Grating, a warned blow; Warm as a Bath, spreads (dispel). Heroic: It Keeps Time, builds every turn
-  The Great Spur Wheel, Off Its Shaft  Rolls Down the Floor, a row; Goes Round Again, a shell that bursts (break it); Teeth in Teeth, stacks on the tank. Heroic: Caught by the Sleeve, holds somebody
-  The Damsel, Who Never Stops Talking  And Another Thing, a cast (interrupt it); Shakes You, extra damage taken by the tank; below 50% she's found somebody to talk to, adds. Heroic: Won't Let You Get a Word In, slows the healer
-  The Dust, Waiting for a Candle       In Your Lungs, spreads (dispel); Whoomp, everybody braces; below 50% it's thicker, and it hits harder every turn. Heroic: A Spark, a doom
+  The Runaway Spur Wheel  Rolls Down the Floor, a row; Goes Round Again, a shell that bursts (break it); Teeth in Teeth, stacks on the tank. Heroic: Caught by the Sleeve, holds somebody
+  The Damsel  And Another Thing, a cast (interrupt it); Shakes You, extra damage taken by the tank; below 50% she's found somebody to talk to, adds. Heroic: Won't Let You Get a Word In, slows the healer
+  The Flour Dust       In Your Lungs, spreads (dispel); Whoomp, everybody braces; below 50% it's thicker, and it hits harder every turn. Heroic: A Spark, a doom
   The Runner                           Rows of Teeth, a warned blow; Nothing Under Him, a shell that bursts; below 60% the red's running, a row; below 30% he keeps its time, everybody braces. Heroic: Drawn In, holds somebody
-  Nobody Said When                     A Bit More, builds every turn; Up to Your Knees, a row; Salt in It, spreads (dispel). Heroic all through
-  Everything That Nobody Heard         All Talking at Once, a cast (interrupt it); Words Get Away, adds. Heroic: Listen to Me, holds somebody
+  Overgrown Flour Sack                     A Bit More, builds every turn; Up to Your Knees, a row; Salt in It, spreads (dispel). Heroic all through
+  The Unheard Shout         All Talking at Once, a cast (interrupt it); Words Get Away, adds. Heroic: Listen to Me, holds somebody
   The Old Dog Otter                    Cracks You on a Stone, a warned blow; Whistles, adds. Heroic: Sits on You, holds somebody
 """
 from combat.encounters import boss
@@ -22,14 +22,14 @@ class TheEelInTheWheelPit(Patterned):
              M("ramp", "It Keeps Time", heroic=True, per=(0, 3), cap=(0, 7))]
 
 
-@boss("The Great Spur Wheel, Off Its Shaft")
+@boss("The Runaway Spur Wheel")
 class TheGreatSpurWheel(Patterned):
     KIT = (0.82, 0.94)
     MECHS = [M("row", "Rolls Down the Floor", every=(5, 5), first=2, turns=2, power=(0.42, 1.1)), M("absorb", "Goes Round Again", every=(10, 7), first=5, fill=(0.12, 0.26), turns=(4, 4), burst=(0.18, 0.42)), M("stack", "Teeth in Teeth", at="tank", every=(3, 3), first=3, cap=(4, 4), lasts=(8, 8), power=(0.08, 0.16), dispel="bleed"),
              M("hold", "Caught by the Sleeve", heroic=True, every=(0, 6), first=5, count=(0, 2), turns=(0, 2), power=(0, 0.3))]
 
 
-@boss("The Damsel, Who Never Stops Talking")
+@boss("The Damsel")
 class TheDamsel(Patterned):
     KIT = (0.88, 1.0)
     PHASES = (0.5,)
@@ -38,7 +38,7 @@ class TheDamsel(Patterned):
              M("slow", "Won't Let You Get a Word In", heroic=True, at="healer", every=(0, 6), first=3, power=(0, 45), turns=(0, 4), dispel="magic", school="nature")]
 
 
-@boss("The Dust, Waiting for a Candle")
+@boss("The Flour Dust")
 class TheDust(Patterned):
     KIT = (0.84, 0.95)
     PHASES = (0.5,)
@@ -57,7 +57,7 @@ class TheRunner(Patterned):
              M("soak", "Keeps Its Time", phase=3, every=(6, 5), first=1, turns=2, power=(0.6, 1.6), school="shadow"), M("hold", "Hypnotic Eye", heroic=True, every=(0, 6), first=4, count=(0, 2), turns=(0, 2), power=(0, 0.3))]
 
 
-@boss("Nobody Said When")
+@boss("Overgrown Flour Sack")
 class NobodySaidWhen(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
@@ -66,10 +66,10 @@ class NobodySaidWhen(Patterned):
              M("soak", "Up to the Rafters", phase=2, every=(7, 6), first=1, turns=2, power=(0.6, 1.5), school="frost")]
 
 
-@boss("Everything That Nobody Heard")
+@boss("The Unheard Shout")
 class EverythingThatNobodyHeard(Patterned):
     KIT = (0.88, 0.98)
-    MECHS = [M("cast", "All Talking at Once", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="arcane", punish=(3, 9)), M("summon", "One of Them Gets Away", every=(8, 7), first=4, creature="Word That Got Away", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
+    MECHS = [M("cast", "All Talking at Once", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="arcane", punish=(3, 9)), M("summon", "One of Them Gets Away", every=(8, 7), first=4, creature="Escaped Word", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
              M("hold", "Listen to Me", heroic=True, every=(0, 6), first=3, count=(0, 2), turns=(0, 2), power=(0, 0.3), school="arcane")]
 
 

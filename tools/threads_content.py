@@ -101,7 +101,7 @@ Q("letter_to_southshore", "A Letter to Southshore", "razorhill_human_defector", 
 Q("the_flat_bell", "The Flat Bell", "ss_tf_chapel_sister", "southshore", 20,
   """You've been kind to me once, so I'm going to be a nuisance. Our bell rings flat. It took a cannonball in the war, and the smith says that he could fill the crack, but ordinary bronze won't take the note. Brother Venn has read about a silver that the old elves cast their bells in. There was a town of them on the
   south coast of Darkshore, Ameth'Aran, and the people there are still walking about, poor souls, still wearing it. It's in the buttons and the buckles. They won't miss it, and I think that they might like to know that it was ringing for somebody. Six pieces would do.""",
-  get("bell_silver", 6, "Highborne Bell Silver", "It's a buckle, and it hums for a long time if you tap it.", "Highborne Shade", "Servant Who Stayed On"),
+  get("bell_silver", 6, "Highborne Bell Silver", "It's a buckle, and it hums for a long time if you tap it.", "Highborne Shade", "Loyal Servant"),
   "Say something over them, if you know anything to say. It needn't be ours.",
   "Oh, listen to that. Tap it again! That's a true note, that is. The fishermen won't know what's hit them. When it's hung, I'm going to ring it once for my nephew and once for whoever wore these, and then I'm going to ring it for dinner.", after="letter_to_southshore")
 Q("same_name", "No Relation", "kw_stoker", "kindlewatch", 32,
@@ -353,7 +353,7 @@ Q("still_burning", "Still Burning", "dwm_light", "where_theramore_was", 40,
 Q("feathers_for_ugak", "One From Every Coast", "crossroads_child", "crossroads", 13,
   """All the caravans are counted, so now I'm doing birds. You can't count them if you haven't got one. That's my rule, it isn't Ma's. There's a vulture, and there's two chickens. Now I want a screecher from the Echo Isles, and that's easy, everybody goes there. Then I want an owl from the wood that walks, over the sea, because the wind rider man says that they've got one that's up all day. And I want a gull from the sky! There's gulls in
   the sky, on the Coffer Ring, and they've got lightning in them. That'd be five sorts, and nobody at the Crossroads has got five.""",
-  [get("isle_feather", 1, "Isle Screecher Feather", "It's green on the one side and very loud.", "Isle Screecher"), get("owl_feather", 1, "Tired Owl's Feather", "It's brown, it's soft, and it's half asleep.", "Owl, Up Too Early"), get("storm_feather", 1, "Stormcrest Feather", "It gives you a little shock whenever you forget about it.", "Stormcrest Gull")],
+  [get("isle_feather", 1, "Isle Screecher Feather", "It's green on the one side and very loud.", "Isle Screecher"), get("owl_feather", 1, "Tired Owl's Feather", "It's brown, it's soft, and it's half asleep.", "Bleary Owl"), get("storm_feather", 1, "Stormcrest Feather", "It gives you a little shock whenever you forget about it.", "Stormcrest Gull")],
   "Don't get a chicken. I've got two chickens.",
   "That one bit me! It bit me, and it's only a feather! This is the best one, this is the best one that anybody's ever had. That makes five. I'm going to put them all in the one hat. Do you know how many caravans it's been since you left? You can guess, but you won't get it.")
 Q("shells_for_edson", "Shells From Other Beaches", "rq_edson_fortes", "echo_isles", 12,
@@ -389,7 +389,7 @@ Q("leaf_book", "Leaves From Somewhere Else", "wwd_leaf", "the_wandering_wood", 1
 Q("the_right_wood", "The Right Wood", "fw_carver", "freewind_post", 29,
   """My father carved these before me, and mine are always the wrong color. He used mulgore oak. There isn't any, and what comes up that ramp is pale stuff that takes a knife like butter and says nothing back to you. It seems to me that if I can't have his wood, then I'll have wood that knows what it is. There's twigs that fall off the trees in the Wandering Wood, across the sea, and they get up and follow the others. Bring me three of those. There's saplings in the
   Gilded Canopy that are gold down to the heart, and I want three of them as well. They're not hard to come by, for you. They're only far. You'll see what they ought to be when I've got them in my hand.""",
-  [get("walking_twig", 3, "Twig That Got Left Behind", "It's stopped wriggling, but it's still pointing north.", "Twig That Got Left Behind"), get("gold_heart", 3, "Gold Heartwood", "It's heavy, and it's warm, and there's no end to the grain.", "Gold Sapling")],
+  [get("walking_twig", 3, "Lost Twig", "It's stopped wriggling, but it's still pointing north.", "Lost Twig"), get("gold_heart", 3, "Gold Heartwood", "It's heavy, and it's warm, and there's no end to the grain.", "Gold Sapling")],
   "Don't let anybody saw it. If it's got to be cut, then I'll be the one who cuts it.",
   "This one's walked further than I have. And this one's never been anywhere, and it's perfectly content. So it's a kodo, then. It's a kodo made of the one, with the other for the horns. My father would've told me that it's the wrong color. He'd have turned it over in his hands for a long time before he said so, though.")
 Q("other_mountains", "Stones From Other Mountains", "sr_tf_lodge_student", "sun_rock_retreat", 26,

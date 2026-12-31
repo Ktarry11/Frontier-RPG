@@ -14,17 +14,17 @@ FORMS = [
          lambda g: proc("parry", 40, 4, f"When you parry, the Vow has a chance to answer: {round(240 * g)} Shadow damage, and a ward absorbs 7% of your maximum health for 3 turns.",
                         ward("black_vow", "The Black Vow", 3, .07), damage_flat=round(240 * g), school="shadow"),
          "He swore he'd stand between her and the door. He didn't say which side."),
-    form("quiet_bolt", "Boltslinger", "Hexenbane, the Quiet Word", "main_hand", "sword_1h", "melee_dps", ("gear_epic_sword_1h_2", .55, .8, 1.0), {"agility": 72, "stamina": 28}, {"crit_chance_physical": 40, "hit_rating": 20},
+    form("quiet_bolt", "Boltslinger", "Hexenbane, the Silent Verdict", "main_hand", "sword_1h", "melee_dps", ("gear_epic_sword_1h_2", .55, .8, 1.0), {"agility": 72, "stamina": 28}, {"crit_chance_physical": 40, "hit_rating": 20},
          lambda g: proc("crit", 22, 4, f"Your critical strikes have a chance to have a bolt behind them: {round(340 * g)} Shadow damage, and the target's armor is lowered by {round(500 * g)} for 3 turns.",
                         curse("quiet_word", "A Quiet Word", 3, armor=-round(500 * g)), damage_flat=round(340 * g), school="shadow"),
          "It's a good idea to have the conversation first. It's quicker the other way, though."),
-    form("good_dog", "Houndmaster", "Hexenbane, and the Dog", "two_hand", "sword_2h", "melee_dps", ("gear_epic_sword_2h_1", .75, .7, .9), {"agility": 152, "stamina": 66}, {"crit_chance_physical": 72, "attack_power": 90},
+    form("good_dog", "Houndmaster", "Hexenbane, the Hunting Hound", "two_hand", "sword_2h", "melee_dps", ("gear_epic_sword_2h_1", .75, .7, .9), {"agility": 152, "stamina": 66}, {"crit_chance_physical": 72, "attack_power": 90},
          lambda g: proc("weapon_swing", 13, 4, f"Your weapon strikes have a chance to bring the dog in: he bites for {round(280 * g)} damage, and the target bleeds over 4 turns for 65% of your attack power.",
                         dot("dog_bite", "Bitten by a Good Dog", 4, "physical", .65, attack=True), damage_flat=round(280 * g), school="physical"),
          "His name's Button. He's been dead since the first king of Stromgarde, and he'd still like a biscuit."),
-    form("right_question", "Inquisition", "Hexenbane, the Right Question", "main_hand", "sword_1h", "melee_dps", ("gear_epic_sword_1h_2", .0, 1.2, 1.0), {"agility": 74, "stamina": 28}, {"crit_chance_physical": 34, "haste": 20},
+    form("right_question", "Inquisition", "Hexenbane, the Interrogator", "main_hand", "sword_1h", "melee_dps", ("gear_epic_sword_1h_2", .0, 1.2, 1.0), {"agility": 74, "stamina": 28}, {"crit_chance_physical": 34, "haste": 20},
          lambda g: proc("weapon_swing", 14, 4, f"Your weapon strikes have a chance to ask the Question: Fire damage over 4 turns equal to 80% of your attack power, and you gain {round(34 * g)} Haste Rating for 4 turns.",
-                        dot("the_question", "The Right Question", 4, "fire", .8, attack=True), buff("warmer", "Getting Warmer", 4, haste=round(34 * g))),
+                        dot("the_question", "Sharp Interrogation", 4, "fire", .8, attack=True), buff("warmer", "Getting Warmer", 4, haste=round(34 * g))),
          "It isn't \"Are you a witch?\" It's \"Who told you to ask?\""),
 ]
 QUESTS = [
@@ -63,17 +63,17 @@ QUESTS = [
          "It frosted over. The whole blade, right up to your elbow, and every one of those girls saw it. And then they looked in the mirror, and there was nobody there. You could've heard a pin drop.\n\nThey're not going to be a chapter anymore. They've taken the sign down. Emeric's reading them my tally, all nine hundred, and he's telling them how to do it. You ask, and then you ask again, and then you say you're sorry to have bothered them.\n\nHe went to see the baker's widow. She threw a bun at him. He's going again on Friday.\n\nYou keep that. It'll stand in a doorway, and it'll have a quiet word, and it'll ask the right question. And there's a dog in it, did you notice? He's been in there the whole time, silly old thing. I had wondered where he'd got to.\n\nIt goes cold when I hold it, and that's all right. That's how I know it's still him."),
 ]
 DROPS = {
-    "High General Abbendis": ("clwq_hexenbane_cold", "Hexenbane, Painted Red", "It's a good deal colder on the side that she stood on.", 1.0, "cb_plank"),
-    "Shadow of Tethys": ("clwq_true_ink", "Ink That Can't Lie", "You try to write that you weren't frightened. It won't come out.", 1.0, "cb_vial_dust"),
+    "High General Abbendis": ("clwq_hexenbane_cold", "Red-Painted Hexenbane", "It's a good deal colder on the side that she stood on.", 1.0, "cb_plank"),
+    "Shadow of Tethys": ("clwq_true_ink", "Honest Ink", "You try to write that you weren't frightened. It won't come out.", 1.0, "cb_vial_dust"),
 }
 CREATURES = {
-    "Mother Ottilie, Nobody's Aunt": ("humanoid_caster", 61, 2.2, "hb_pyre_abbess", "boss", "shadow", ["Boiled Sweet", "Signs Your Papers", "Breathes In a Candle"], "Nobody in the Mirror"),
+    "Mother Ottilie": ("humanoid_caster", 61, 2.2, "hb_pyre_abbess", "boss", "shadow", ["Boiled Sweet", "Signs Your Papers", "Breathes In a Candle"], "Nobody in the Mirror"),
     "Sister on the Watch": ("humanoid_rogue", 60, 1.0, "priest_hooded", "warrior", "physical", ["Holds the Light to Your Face", "Goes for the Rope", "Sharp Elbow"], None),
     "Sister Off the Stairs": ("humanoid_warrior", 60, 1.1, "ad_priestess", "warrior", "holy", ["Still in Her Nightcap", "Swings a Candlestick", "Calls You a Heretic"], None),
 }
-TUNE = {"Mother Ottilie, Nobody's Aunt": (2.6, 2.4)}
+TUNE = {"Mother Ottilie": (2.6, 2.4)}
 FIGHTS = [
-    dict(id="clw_mother_ottilie", zone=LG, at=(144, 134), radius=6, level=60, trial="alarm", where="the Snuffed Flame", tune={"health": 2.5, "damage": 5.0}, waves=[["Mother Ottilie, Nobody's Aunt"]], lookout="Sister on the Watch", guard="Sister Off the Stairs",
+    dict(id="clw_mother_ottilie", zone=LG, at=(144, 134), radius=6, level=60, trial="alarm", where="the Snuffed Flame", tune={"health": 2.5, "damage": 5.0}, waves=[["Mother Ottilie"]], lookout="Sister on the Watch", guard="Sister Off the Stairs",
          intro="She's at her desk with her spectacles on, and she looks up, and she smiles, and she holds out a paper bag. \"Now, which of you's going to tell me who sent you?\" says Mother Ottilie. Behind her there's a mirror with a chair in it.",
          won="The frost runs up the blade, and there's a sound of eighty candles going out. In the doorway there are thirty girls in their nightgowns, and they're not looking at you. They're looking at the mirror.",
          trial_words={"title": "The chapter bell", "marks": ["All asleep", "A door creaks", "Candles lit", "On the stairs", "Everybody up"], "lookout": "A sister comes around the corner with a lantern, and she stops dead. Catch her, before she gets to the rope!", "rung": "The bell goes, and there are bare feet on the stairs!",

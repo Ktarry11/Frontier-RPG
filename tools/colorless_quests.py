@@ -14,24 +14,24 @@ R, V, J, P = "madderfell", "vat_house", "hare_warren", "ochre_pit"
 TAMSIN, YUSUF, ISHBEL, ESKIL, ANNIS = "clr_madder", "clr_weld", "clr_woad", "clr_wood", "clr_downs"
 AT = TW.SPOTS
 
-STARTER_DROPS = {"Drowned Dyer": [("clrq_song", "Song Sheet, Soaked Through", "It's got forty names down the side, and which verse each of them sings.", 0.12)]}
+STARTER_DROPS = {"Drowned Dyer": [("clrq_song", "Soaked Song Sheet", "It's got forty names down the side, and which verse each of them sings.", 0.12)]}
 STARTER_IDS = {"clrq_song": "clr_forty_verses"}
 FETCH_DROPS = {
     "Picker With Red Hands": [("clrq_madder", "Bundle of Madder Root", "It's been pulled up a year too early. It's still red when you snap it.")],
     "Weld Bee": [("clrq_pollen", "Ball of Yellow Pollen", "It's about as big as a pea, and it's the brightest thing in your bag.")],
-    "Runoff, Unmixed": [("clrq_runoff", "Jar of Runoff", "There are three colors in it. You shake it, and they go round each other, and they won't mix.")],
-    "Digger, All Clay": [("clrq_ochre", "Lump of Old Red", "It's warm, and it comes off on everything.")],
+    "Dye Runoff": [("clrq_runoff", "Jar of Runoff", "There are three colors in it. You shake it, and they go round each other, and they won't mix.")],
+    "Clay Digger": [("clrq_ochre", "Lump of Old Red", "It's warm, and it comes off on everything.")],
 }
-CALLED = {"Paled Stag": "stag", "Washed-Out Wolf": "wolves", "Owl Gone White": "owls", "Boxing Hare": "hares", "Flint-Back": "flint", "Madder Root, Dug Up": "madder", "Picker With Red Hands": "pickers", "Weld Bee": "bees", "Straw Man, Still Yellow": "straw", "Woad-Painted Raider": "lads", "Heron, Bluer Than It Was": "herons",
-          "Runoff, Unmixed": "runoff", "Drowned Dyer": "dyers", "Nobody in Particular": "nobody", "The Hart With the Banners On": "hart", "Grandmother Dust": "moth", "The Rook Who Stole Purple": "rook", "What Settled in the Red Vat": "vat", "The Mordant": "mordant", "Blue-Handed Orrin": "Orrin", "Isaure Vell, Master Dyer": "Isaure",
-          "The Cloth of Every Color": "cloth", "Old Jack, Who's Always Been White": "Jack", "What They Dug Past": "hill", "Warren Hare": "hares"}
+CALLED = {"Paled Stag": "stag", "Washed-Out Wolf": "wolves", "Owl Gone White": "owls", "Boxing Hare": "hares", "Flint-Back": "flint", "Uprooted Madder": "madder", "Picker With Red Hands": "pickers", "Weld Bee": "bees", "Yellow Straw Man": "straw", "Woad-Painted Raider": "lads", "Dyed Blue Heron": "herons",
+          "Dye Runoff": "runoff", "Drowned Dyer": "dyers", "Nameless Corpse": "nobody", "The Hart With the Banners On": "hart", "Grandmother Dust": "moth", "The Purple Rook": "rook", "The Red Vat Sludge": "vat", "The Mordant": "mordant", "Blue-Handed Orrin": "Orrin", "Isaure Vell, Master Dyer": "Isaure",
+          "The Cloth of Every Color": "cloth", "Old Jack": "Jack", "The Buried Clay": "hill", "Warren Hare": "hares"}
 
 FIGHTS = {
-    "clr_hold_the_gap": dict(zone="Madderfell", at=AT["blue_gap"], radius=5, level=46, waves=[["Woad-Painted Raider", "Woad-Painted Raider"], ["Heron, Bluer Than It Was", "Woad-Painted Raider", "Woad-Painted Raider"], ["Woad-Painted Raider", "Runoff, Unmixed", "Woad-Painted Raider", "Runoff, Unmixed"]], where="the gap in the Woad Ring",
+    "clr_hold_the_gap": dict(zone="Madderfell", at=AT["blue_gap"], radius=5, level=46, waves=[["Woad-Painted Raider", "Woad-Painted Raider"], ["Dyed Blue Heron", "Woad-Painted Raider", "Woad-Painted Raider"], ["Woad-Painted Raider", "Dye Runoff", "Woad-Painted Raider", "Dye Runoff"]], where="the gap in the Woad Ring",
                              intro="There's a gap between two of the stones, on the downhill side, and the blue's going out through it like water under a door. Ishbel's got a cartload of rocks and a bucket of clay. \"Give me as long as it takes to sing a psalm,\" she says. \"A long one.\" Somebody's come up out of the reeds, and he's blue to the eyes.",
                              between=["\"You're keeping it all for yourself!\" one of them shouts. Ishbel doesn't look up. \"I'm keeping it for *you*, Domnhall, you daft lump,\" she says, and she slaps on another handful.", "It's got thinner. It was as wide as a road, and it's as wide as a rope. Something down the hill has noticed. The stream's stopped running away from you, and it's started to come back up."],
                              won="She puts the last stone in, and she leans on it with her whole back. The blue comes up against it, and it stops, and it starts to go round.\n\n\"It won't hold forever,\" says Ishbel. \"It'll hold until the spring.\""),
-    "clr_first_back": dict(zone="Madderfell", at=AT["pool"], radius=6, level=46, waves=[["Picker With Red Hands", "Picker With Red Hands"], ["Runoff, Unmixed", "Picker With Red Hands", "Runoff, Unmixed"], ["Drowned Dyer", "Runoff, Unmixed", "Drowned Dyer", "Picker With Red Hands"]], where="the pool at the bottom of the Run",
+    "clr_first_back": dict(zone="Madderfell", at=AT["pool"], radius=6, level=46, waves=[["Picker With Red Hands", "Picker With Red Hands"], ["Dye Runoff", "Picker With Red Hands", "Dye Runoff"], ["Drowned Dyer", "Dye Runoff", "Drowned Dyer", "Picker With Red Hands"]], where="the pool at the bottom of the Run",
                            intro="The pool's moving. It's started to turn, very slowly, the other way about, and there's a thread of red coming up out of the middle of it. The whole town's walked down to look. Nobody's said anything. Then somebody at the back says, \"There's hundreds of pounds' worth there,\" and there's the sound of a sack being shaken out.",
                            between=["The red's got as far as the bank. It goes up through the grass one blade at a time. It's so quiet that you can hear the grass. A mother's got her little boy up on her shoulders so that he can see it come.", "They've come up out of the water, the ones in the aprons. They don't want to hurt anybody. They only want to know if it's time to start work."],
                            won="It goes past you. It goes up the hill, red in front and yellow after it, and the blue comes last, and it's taking its time. A woman in an apron stands and looks at her two hands. They're brown, and they've got freckles on. She laughs, and there's nobody there.\n\nFrom somewhere behind you a small voice says, \"What's *that* one called?\""),
@@ -86,14 +86,14 @@ QUESTS = [
     Q("clr_forty_verses", "Forty Verses", BERTIL, "Second Tenor's", 44, 46,
       "Where did you get that? No, give it here, it's soaking, you'll tear it. "
       "It's the song. It was one verse each. You'd sing yours, and then you'd throw the shuttle, and the next one would come in, and it went all the way down the room and back. If somebody was off sick then we'd leave a gap for them. Here's Orrin, he was the bass, down in the blue room. You could feel it through your shoes. This one's Isaure's, it was always the last. This is me. I've got a terrible voice. I'm going to sit by the pool tonight, and I'm going to sing the whole of it. There's a good deal of that runoff about down there, and it gets on everything. Would you keep it off me? I'd like to get to the end.",
-      [kill("Runoff, Unmixed", 8, zone=R)],
+      [kill("Dye Runoff", 8, zone=R)],
       "I shan't leave any gaps. I'll do them all.",
       "I got to thirty-nine. I was as hoarse as a crow.\n\nThen I stopped, because the last one isn't mine. I sat there in the dark, and I left the gap. And it came up from inside the Vat House, ever so small, over the noise of the loom. She sang it. She'd been *counting*.",
       R),
     Q("clr_holding_on", "Three Years in the Ground", TAMSIN, "Root-Digger's", 44, 45,
       "Madder's a patient sort of plant. It's nothing to look at on top, and all of the red's down in the root, and you've got to leave it for three years. This lot was planted by my husband. He'd be cross with me. They ought to have been dug last autumn. "
       "I put the fork in, and it pulled *back*. I know how that sounds. They don't want to come up. They've felt it all going past them down the hill, and they've taken hold of what they've got. Some of them have got so full of it that they've pulled themselves up and gone for a walk. They're red to the elbow, and they'll drag you under if they catch hold of your foot. I can't have them loose in the rows. They'll set off the others.",
-      [kill("Madder Root, Dug Up", 8, zone=R)],
+      [kill("Uprooted Madder", 8, zone=R)],
       "Snap one, when you've done, and have a look inside. I still like to.",
       "It's quieter up here now, and they've all settled down.\n\nI got down on my knees last night, and I talked to the first row. I told them that nobody was going to take it off them. I said that they could have another year if they wanted it. I could've sworn that they let go a bit. My husband used to do that with the hens.",
       R, nxt="clr_share_nothing"),
@@ -114,7 +114,7 @@ QUESTS = [
     Q("clr_what_the_straw_wants", "Scarecrows in the Wrong Field", YUSUF, "Hill-Watcher's", 44, 45,
       "I stood those up. I did them when I first came, for the company. There were six of them, and I put my old coats on them, and I used to say good morning. I'd got names for them all. "
       "It's got into the straw. It *is* straw, so I suppose that it would. They've been going about the hill at night, picking up every bit of yellow that they can find, and stuffing it down their fronts. I followed them. I think that they're trying to be a field again. I'd let them get on with it, only they've been pulling it up by the roots, and there's a sickle, and one of them took a swing at a child. There are a great many more than six.",
-      [kill("Straw Man, Still Yellow", 8, zone=R)],
+      [kill("Yellow Straw Man", 8, zone=R)],
       "If one of them's wearing a brown coat with a patch on the arm, that's Mustafa. He was always the nicest.",
       "I found Mustafa's coat. I've spread out what was in him, over on the bare patch at the top.\n\nIt's come up. I went to look before breakfast. It isn't much, it's about as big as a tablecloth, but it's wheat, and it's standing up. So he did it. The rest of them were going about it the wrong way.",
       R, nxt="clr_extremely_cheerful"),
@@ -128,7 +128,7 @@ QUESTS = [
     Q("clr_the_last_ones_left", "The Last Ones Left", ISHBEL, "Woad-Wife's", 45, 46,
       "There've been MacAras picking woad in the Blue Hollow for four generations, mother and daughter, and we'd never had a stick of trouble. Those lads down in the reeds were the ones who used to carry my baskets. "
       "They got hold of an idea. It was Domnhall's, he's always been the one for ideas. He said that it was all going, and that whoever had the most of it on him at the end would be the last man left with any. So they've painted themselves with it, every inch, and they've been drinking it. They've stopped knowing who I am. They go for anybody who comes near the ring. The herons have done the same, and I can't even be cross with a heron. Knock them down, and knock some sense into them, and don't let them get up again until they're sorry.",
-      [kill("Woad-Painted Raider", 7, zone=R), kill("Heron, Bluer Than It Was", 4, zone=R)],
+      [kill("Woad-Painted Raider", 7, zone=R), kill("Dyed Blue Heron", 4, zone=R)],
       "Domnhall's got a scar on his chin. I gave him that. He was six, it was with a spoon.",
       "I had three of them up at the house, last night, in blankets, with their teeth chattering. They'd been scrubbing at it. It doesn't come off, you know, not for a month, they've all got blue ears.\n\nI gave them their soup. I said, 'And what was the last man left going to *do*, tell me, with nobody to look at him?' They'd none of them thought of that.",
       R, nxt="clr_the_downhill_side"),
@@ -163,14 +163,14 @@ QUESTS = [
     Q("clr_old_jack", "He Hadn't Moved", ANNIS, "Warren-Runner's", 45, 45,
       "There's a story that we tell up here. When the grey came, it came up out of the bowl like the tide, and everybody ran. It got as far as the edge of the chalk. Old Jack was sitting there. He's a hare, he's as big as a calf, and he's got a torn ear. It came up as far as his front feet, and he looked at it, and it stopped. "
       "My father says that it's because we were white already, and there was nothing to take. I know which one I'd sooner believe. The dyers would leave a cabbage out for him every year, and nobody has since. He's got it into his head that the whole hill's against him. He's had the front door off my lambing shed. He's down in the warren, and he's got all the other hares stamping. I've got a cabbage, but I'm not going in there with it until somebody's had a word.",
-      [boss("Old Jack, Who's Always Been White", J), kill("Warren Hare", 5, zone=J)],
+      [boss("Old Jack", J), kill("Warren Hare", 5, zone=J)],
       "Mind your legs. He's one for the shins.",
       "I took it down to him. I put it on the big stone, and I sat a good way off, and I looked the other way. That's manners, with a hare.\n\nIt took him an hour. I could hear him chewing. When I got up to go he was sitting in the doorway, with the leaf hanging out of his mouth, looking down the hill at all that grey. He looked as if he was only waiting for it to try again.",
       R),
     Q("clr_how_hot_it_is", "How Hot It Is", HROLF, "Fire-Reader's", 45, 46,
       "I told you that it's the fire I miss. I'll tell you why, and it isn't sentiment. A fire talks. It's a dull red, and then it's a cherry, and then it's orange, and there's a straw color, and that's the one you want, and if it's white then you've burned it, lad, start again. My master hit me with a hammer until I could tell them apart. Now it's grey, and it's light grey. I've ruined nineteen blades this year. "
       "But there's a hole in the hill, out past the Madder Ring, where they used to dig red earth. It's never faded down there. I want a few lumps of it. I'm going to set them in a row along the hearth, from the yellow to the darkest, and then I'll have something to hold up next to it. The diggers dug through into something, and they've turned to clay themselves. You'll have to talk to whatever's at the bottom.",
-      [fetch("clrq_ochre", 6), boss("What They Dug Past", P)],
+      [fetch("clrq_ochre", 6), boss("The Buried Clay", P)],
       "Bring me a good dark one. I've always been able to find a yellow.",
       "Put them down there. No, that's cherry, it goes next to the orange.\n\nCome and look at this. It's still grey, it looks like nothing. But I hold up the third one, like that, and I squint, and it's the same grey. It's the *same grey*! That's as sweet a straw color as I ever saw in my life.\n\nPass me the tongs.",
       R),
@@ -184,21 +184,21 @@ QUESTS = [
     Q("clr_three_in_a_jar", "They Won't Mix", ZAL, "Dye-Pot Stirrer's", 45, 46,
       "You seen dat runoff down by de pool? It get up an' it walk around. It got all de red in it, an' de yellow an' de blue, all goin' round, an' dey don' never touch. You put red an' blue in *my* pot, you get purple before you can say your own name. "
       "So I been t'inkin'. It ain't dat dey can't mix. Dey don' *want* to. Dey know which field dey come from! You bring me some, in de jar, an' I sit down wit' it, an' I ask it nice, an' maybe I can get de red to come out by itself. If one jar can go home, mon, den all of it can go home. Dat's what I want to know. Mind your boots.",
-      [fetch("clrq_runoff", 6), kill("Runoff, Unmixed", 4, zone=R)],
+      [fetch("clrq_runoff", 6), kill("Dye Runoff", 4, zone=R)],
       "Don' you shake it. It get upset.",
       "You come look at dis! I put de jar in de window, on de side dat face de Madder Ring. I don' do not'in'. I went to bed.\n\nAn' dis mornin' de red's all on de one side. It's got its nose up against de glass! De yellow gone over dere, an' de blue dere. Dey all lookin' out of a different window.\n\nIt want to go *home*. You go tell Odalys. No, you wait, I'm goin' to tell her.",
       R),
-    Q("clr_nobody", "Nobody in Particular", ALASDAIR, "Unremarkable", 45, 46,
+    Q("clr_nobody", "Nameless Corpse", ALASDAIR, "Unremarkable", 45, 46,
       "I'm going to be honest with you, since you've got an honest sort of face. I walked up to the Blank last month. That's where it went first. There isn't any grass there, it's just white, and there's an arch, and there's nothing behind it. I'd thought that I might stay. "
       "You can see how it'd appeal. I've been a dead man for a good while now, and people scream. Up there nobody's anybody. I sat down, and it was very peaceful, and I'd got as far as not being sure what my name was. And one of them came and sat down next to me. It hadn't got a face. It put its hand on my arm, it was ever so friendly. I ran the whole way back. I've been thinking about it ever since. They were people. Would you go up there, and see if there's anybody left who knows who they were? And if there isn't, then I'd rather that they didn't have any more company.",
-      [steps([(*AT["blank"], "It's white in every direction. There's an arch, and you walk through it, and you're on the other side of it. You go to say your own name out loud, only to hear it, and there's quite a long pause first.")], "Go through the arch in the middle of the Blank", R), kill("Nobody in Particular", 7, zone=R)],
+      [steps([(*AT["blank"], "It's white in every direction. There's an arch, and you walk through it, and you're on the other side of it. You go to say your own name out loud, only to hear it, and there's quite a long pause first.")], "Go through the arch in the middle of the Blank", R), kill("Nameless Corpse", 7, zone=R)],
       "Say your name as you go. I'd write it on your hand.",
       "There wasn't anybody, was there? I thought not.\n\nI've had a card made. It says, 'Alasdair Mould,' and it says, 'Deceased.' I gave one to that lady, the one who took my arm. She read it, and she looked at me, properly. I waited for it. She said, 'Well, Mr. Mould, are you going up the hill again on Sunday?'",
       R),
-    Q("clr_purple", "The Rook Who Stole Purple", NADIA, "Purple-Finder's", 46, 46,
+    Q("clr_purple", "The Purple Rook", NADIA, "Purple-Finder's", 46, 46,
       "It's for my little boy. He's four, and he's asleep, so keep your voice down. He was born the winter after, and he knows grey, and he knows light grey, and he knows the one on Zal'amari's jar. She told him that there's one called *purple*. She said that it's what you get if red and blue have a baby. He said, 'Can I see it?' and I had to say that there wasn't any. "
       "There was a bit. It was on a lady's hat, and a bird took it. It's a great big rook. It's got it all over itself, and it walks up and down on the roof of the Vat House, and it won't let anybody look for longer than a minute. I've told a lot of lies to that boy to keep him cheerful. I'd like to be able to tell him one thing and then *show* him.",
-      [boss("The Rook Who Stole Purple", R)],
+      [boss("The Purple Rook", R)],
       "It doesn't have to be a big piece.",
       "I held it up in front of the window, and he didn't say anything at all. He always says something.\n\nThen he said, 'It's when it's nearly bedtime, and it's not dark yet, and you can still hear everybody talking downstairs.'\n\nI've been trying to think of a better way to put it ever since. I used to teach art.",
       R),
@@ -219,7 +219,7 @@ QUESTS = [
     Q("clr_the_water_gate", "By the Water Gate", BERTIL, "Vat-Breaker's", 46, 47,
       "She told me. She walked right up to my loom, and she said, 'Bertil, how do I get in?' I haven't heard her raise her voice in four years. I've known that child since she was as high as a shuttle. "
       "It's a ring, that house. Nobody can go straight to the loom, it was so that the steam wouldn't get to the cloth. You go in at the drying hall, and you go round, and it's red, and yellow, and then blue. It was always that way. There's a vat in each of them, and they've been left on the boil for four years with nobody to skim them. The mordant's in the yellow one. That's the stuff that makes the color stay, and it'll take the skin off you. And Orrin's in the blue room. He went back for her, at the end, he was the only one of us who did. I don't think that he'll know you. Go round, and put the fires out. Then somebody can get to her.",
-      [boss("What Settled in the Red Vat", V), boss("The Mordant", V), boss("Blue-Handed Orrin", V)],
+      [boss("The Red Vat Sludge", V), boss("The Mordant", V), boss("Blue-Handed Orrin", V)],
       "Don't breathe in, in the yellow room. We used to hold our noses and run.",
       "The fires are out. I can see it from here, there isn't any steam.\n\nHe was the best of us, was Orrin. He taught me to tie a weaver's knot. I'd got nine thumbs, and he sat with me until eight o'clock at night, and he said, 'It only has to hold, son. It doesn't have to be pretty.'\n\nShe'll be on her own now, with that thing. You'd better go quickly.",
       R, nxt="clr_the_last_row"),

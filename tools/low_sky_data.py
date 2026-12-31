@@ -34,7 +34,7 @@ ROSTER = {
     "Wick-Snatcher": _m("humanoid_rogue", 44, 46, "bandit_human_4", "warrior", "physical", ["Hooked Pole", "Hand Over the Light", "Out Goes Yours"]),
     "Dripstone Walker": _m("elemental_bruiser", 44, 46, "golem_stone_2", "bruiser", "physical", ["Slow Fist", "Ten Thousand Years of Drips", "Points Down"]),
     "Roof-Dropper": _m("beast_large", 44, 46, "cs_underhang_crawler", "beast", "nature", ["Lets Go", "On Your Head", "Climbs Back Up You"]),
-    "The Bird They Named It After": _m("beast_large", 45, 45, "bog_heron_stalker", "rare", "physical", ["One Quick Stab", "Stands on One Leg", "Swallows It Whole", "Never Blinks"], mult=1.7),
+    "The Namesake Bird": _m("beast_large", 45, 45, "bog_heron_stalker", "rare", "physical", ["One Quick Stab", "Stands on One Leg", "Swallows It Whole", "Never Blinks"], mult=1.7),
     "Old Light-in-the-Mouth": _m("beast_large", 46, 46, "cs_boss_lanternjaw", "rare", "nature", ["Come and See", "Shuts", "Swallows the Lamp", "Sits on the Causeway"], mult=1.7),
     # ---------------------------------------------------------------- the Dark Quarter
     "Bailiff of the Count": _m("humanoid_warrior", 45, 47, "sc_judicator", "warrior", "physical", ["Long Net", "By Order", "One Under Each Arm"], QUARTER),
@@ -44,7 +44,7 @@ ROSTER = {
     "Dry-Lake Digger": _m("beast_large", 46, 48, "dw_cave_burrower", "bruiser", "physical", ["Up Through the Mud", "Shovel Claws", "Down Again"], QUARTER),
     "Patch of Dark": _m("elemental_caster", 46, 48, "cs_hollow_shade", "caster", "shadow", ["Cold Hand", "Puts It Out", "Wasn't There Before"], QUARTER),
     "The Last Fish": _m("beast_large", 47, 47, "md_blind_eel", "rare", "nature", ["Thrashes", "Gasps", "Drags You Into What's Left", "It Remembers the Lake"], QUARTER, 1.7),
-    "Bailiff Morrow, With the Big Net": _m("humanoid_warrior", 48, 48, "sc_tp_champion", "rare", "physical", ["The Big Net", "Knee in the Back", "Come Quietly", "It's for Your Own Good"], QUARTER, 1.7),
+    "Bailiff Morrow": _m("humanoid_warrior", 48, 48, "sc_tp_champion", "rare", "physical", ["The Big Net", "Knee in the Back", "Come Quietly", "It's for Your Own Good"], QUARTER, 1.7),
     # ---------------------------------------------------------------- the Cabinet of Stars
     "Under-Porter": _m("humanoid_warrior", 47, 48, "cv_steward", "warrior", "physical", ["Coat Hook", "Shows You Out", "Feet Off the Case"], CABINET),
     "Case Moth": _m("beast_fast", 47, 48, "cs_wither_moth", "beast", "arcane", ["Bumps the Glass", "Dust Off Its Wings", "In a Circle"], CABINET),
@@ -53,29 +53,29 @@ ROSTER = {
     "Pinned Thing": _m("beast_large", 48, 49, "cs_sealed_specimen", "bruiser", "nature", ["Pulls at the Pin", "Got One Leg Loose", "Shakes the Case"], CABINET),
     "Glass-Case Guard": _m("elemental_bruiser", 48, 49, "cs_loose_lens", "bruiser", "holy", ["Glare", "Bright Side", "Looks Straight at You"], CABINET),
     "The Night Porter": _m("humanoid_warrior", 48, 48, "dm_lamplighter", "boss", "physical", ["Lamp on a Pole", "Boot", "We're Shut"], CABINET, 2.4),
-    "Miss Pinn, Who Does the Labels": _m("humanoid_caster", 48, 48, "cv_schoolmistress", "boss", "arcane", ["Long Pin", "Beautiful Handwriting", "In Alphabetical Order"], CABINET, 2.4),
-    "The Jar That Was Left Open": _m("elemental_caster", 49, 49, "fw_toxic_ooze", "boss", "nature", ["Fumes", "Something Sweet", "Lid"], CABINET, 2.5),
+    "Miss Pinn": _m("humanoid_caster", 48, 48, "cv_schoolmistress", "boss", "arcane", ["Long Pin", "Beautiful Handwriting", "In Alphabetical Order"], CABINET, 2.4),
+    "The Open Jar": _m("elemental_caster", 49, 49, "fw_toxic_ooze", "boss", "nature", ["Fumes", "Something Sweet", "Lid"], CABINET, 2.5),
     "The Moth That Wouldn't Keep Still": _m("beast_large", 49, 49, "cs_lantern_moth", "boss", "physical", ["Wing Edge", "Batters", "Pulls the Pin Out"], CABINET, 2.6),
-    "The Astronomer Royal, Still Counting": _m("humanoid_caster", 50, 50, "dm_boss_ilthalas", "boss", "arcane", ["Brass Dividers", "Forty Thousand and Eleven", "Don't Talk to Him"], CABINET, 2.7),
+    "The Astronomer Royal": _m("humanoid_caster", 50, 50, "dm_boss_ilthalas", "boss", "arcane", ["Brass Dividers", "Forty Thousand and Eleven", "Don't Talk to Him"], CABINET, 2.7),
     "The First Star": _m("elemental_bruiser", 50, 50, "cs_star_wisp", "boss", "arcane", ["Very Old Light", "Swings Low", "It Was Here Before the Roof"], CABINET, 2.6),
     # ---------------------------------------------------------------- the caves
     "Soot Bat": _m("beast_fast", 44, 45, "rd_link_bat", "beast", "physical", ["Flaps in Your Face", "Coughs", "Gets in Your Hood"], FLUE),
     "Chimney Crawler": _m("beast_large", 44, 46, "crawler_shell_3", "beast", "nature", ["Scrapes Down", "Hard Shell", "Fills the Gap"], FLUE),
-    "Whoever Put the Cork In": _m("humanoid_warrior", 46, 46, "dark_iron_warlord", "boss", "physical", ["Bung Hammer", "Mallet for the Bung", "It's Drafty"], FLUE, 2.4),
+    "The Corker": _m("humanoid_warrior", 46, 46, "dark_iron_warlord", "boss", "physical", ["Bung Hammer", "Mallet for the Bung", "It's Drafty"], FLUE, 2.4),
     "Nursery Grub": _m("beast_fast", 46, 47, "maggot", "beast", "nature", ["Mumbles On You", "Rolls Over", "Spits Silk"], SPIN),
-    "Something Half Done": _m("beast_large", 46, 48, "cs_glass_skinned_specimen", "bruiser", "nature", ["Too Many Elbows", "Hasn't Got the Hang of It", "Leans on You"], SPIN),
-    "Auntie, Who's Nearly Done": _m("beast_large", 48, 48, "cs_blight_grub", "boss", "nature", ["Big Soft Shove", "Round You Twice", "Busy, Dear"], SPIN, 2.5),
+    "Half-Stuffed Beast": _m("beast_large", 46, 48, "cs_glass_skinned_specimen", "bruiser", "nature", ["Too Many Elbows", "Hasn't Got the Hang of It", "Leans on You"], SPIN),
+    "Auntie": _m("beast_large", 48, 48, "cs_blight_grub", "boss", "nature", ["Big Soft Shove", "Round You Twice", "Busy, Dear"], SPIN, 2.5),
 }
-HEAVY = {"The Night Porter": "Out", "Miss Pinn, Who Does the Labels": "Mounts You", "The Jar That Was Left Open": "Deep Breath", "The Moth That Wouldn't Keep Still": "Up Against the Glass", "The Astronomer Royal, Still Counting": "And Begins Again", "The First Star": "All of It at Once",
-         "Whoever Put the Cork In": "Hammers It Home", "Auntie, Who's Nearly Done": "Tucks You In Tight"}
+HEAVY = {"The Night Porter": "Out", "Miss Pinn": "Mounts You", "The Open Jar": "Deep Breath", "The Moth That Wouldn't Keep Still": "Up Against the Glass", "The Astronomer Royal": "And Begins Again", "The First Star": "All of It at Once",
+         "The Corker": "Hammers It Home", "Auntie": "Tucks You In Tight"}
 HEROIC_ONLY = ("The First Star",)
 TABLES = {
     SKY: {"open_zone": {"Lamp Eel": 4, "Causeway Owl": 3, "Blackwater Clinger": 3}, "subzones": {
         "Lampblack": None, "The Landing": {"Causeway Owl": 5, "Blackwater Clinger": 3}, "The Good Spoon": {"Blackwater Clinger": 5, "Lamp Eel": 3}, "The Kettle": {"Roof-Dropper": 5, "Causeway Owl": 3}, "Old Nan": {"Causeway Owl": 5, "Lamp Eel": 3},
-        "The Plough": {"Dripstone Walker": 5, "Lamp Eel": 3, "The Bird They Named It After": 0}, "The Hook": {"Wick-Snatcher": 6, "Dripstone Walker": 2}, "The Far Light": {"Wick-Snatcher": 5, "Roof-Dropper": 3}, "The Two Boots": {"Lamp Eel": 5, "Blackwater Clinger": 3, "Old Light-in-the-Mouth": 0}}},
+        "The Plough": {"Dripstone Walker": 5, "Lamp Eel": 3, "The Namesake Bird": 0}, "The Hook": {"Wick-Snatcher": 6, "Dripstone Walker": 2}, "The Far Light": {"Wick-Snatcher": 5, "Roof-Dropper": 3}, "The Two Boots": {"Lamp Eel": 5, "Blackwater Clinger": 3, "Old Light-in-the-Mouth": 0}}},
     QUARTER: {"open_zone": {"Dust Moth": 4, "Dry-Lake Digger": 3, "Silk-Mite": 3}, "subzones": {
         "Counting House Yard": {"Bailiff of the Count": 5, "Star-Taker": 4}, "The Nursery": {"Silk-Mite": 5, "Star-Taker": 3, "Bailiff of the Count": 2}, "The Last Water": {"Dry-Lake Digger": 5, "Patch of Dark": 3, "The Last Fish": 0}, "The Drifts": {"Silk-Mite": 5, "Dust Moth": 4},
-        "The First Shore": {"Dust Moth": 5, "Dry-Lake Digger": 3}, "The Far Rim": {"Patch of Dark": 5, "Dust Moth": 3}, "The Low Shelf": {"Bailiff of the Count": 4, "Patch of Dark": 3, "Bailiff Morrow, With the Big Net": 0}}},
+        "The First Shore": {"Dust Moth": 5, "Dry-Lake Digger": 3}, "The Far Rim": {"Patch of Dark": 5, "Dust Moth": 3}, "The Low Shelf": {"Bailiff of the Count": 4, "Patch of Dark": 3, "Bailiff Morrow": 0}}},
 }
 _N = {"herb_khadgar": 3, "herb_purple_lotus": 3, "herb_fadeleaf": 3, "ore_mithril": 4, "ore_truesilver": 2, "ore_gold": 1, "ore_coal": 2}
 _FISH = {"slots": 8, "active_percent": 0.6, "table": {"fish_stonescale_eel": 4, "fish_mithril_head_trout": 3, "fish_nightfin_snapper": 2}}
@@ -92,31 +92,31 @@ def _w(k):
 
 
 POOLS = {
-    "The Bird They Named It After": [("Beak-Tipped Spear", "two_hand", "of the Tiger", _w("polearm"), A), ("Heron Stance Boots", "feet", "of the Monkey", _a("leather"), A), ("Grey Plumed Hat", "head", "of the Prophet", _a("cloth"), H), ("Dropped Fish Necklace", "neck", "of the Champion", None, S)],
+    "The Namesake Bird": [("Beak-Tipped Spear", "two_hand", "of the Tiger", _w("polearm"), A), ("Heron Stance Boots", "feet", "of the Monkey", _a("leather"), A), ("Grey Plumed Hat", "head", "of the Prophet", _a("cloth"), H), ("Dropped Fish Necklace", "neck", "of the Champion", None, S)],
     "Old Light-in-the-Mouth": [("Lantern Stalk Lure", "off_hand", "of the Sorcerer", None, I), ("Wide-Jawed Pauldrons", "shoulder", "of the Defender", _a("plate"), S), ("Toadback Hauberk", "chest", "of the Hunt", _a("mail"), A), ("Swallowed Lamp Pendant", "neck", "of the Restorer", None, H)],
     "The Last Fish": [("Dry-Scale Gauntlets", "hands", "of the Eagle", _a("mail"), Y), ("Belt of the Receding Shore", "waist", "of the Prophet", _a("leather"), H), ("Saw-Spine Sword", "main_hand", "of the Champion", _w("sword_1h"), S), ("Fish Belly Ring", "ring", "of the Owl", None, I)],
-    "Bailiff Morrow, With the Big Net": [("Morrow's Big Net", "back", "of the Hunt", _a("cloth"), A), ("Bailiff's Tall Boots", "feet", "of the Champion", _a("plate"), S), ("Writ of Removal", "off_hand", "of the Invoker", _w("tome"), I), ("Knee-Worn Leggings", "legs", "of the Monkey", _a("leather"), A)],
+    "Bailiff Morrow": [("Morrow's Big Net", "back", "of the Hunt", _a("cloth"), A), ("Bailiff's Tall Boots", "feet", "of the Champion", _a("plate"), S), ("Writ of Removal", "off_hand", "of the Invoker", _w("tome"), I), ("Knee-Worn Leggings", "legs", "of the Monkey", _a("leather"), A)],
     "The Night Porter": [("Porter's Pole-Lamp", "two_hand", "of the Physician", _w("staff"), H), ("Locksmith's Coat", "chest", "of the Tiger", _a("leather"), A), ("Doorstep Sabatons", "feet", "of the Defender", _a("plate"), S), ("Shop Sign Shield", "off_hand", "of the Defender", _w("shield"), S)],
-    "Miss Pinn, Who Does the Labels": [("Miss Pinn's Longest Pin", "main_hand", "of the Sorcerer", _w("dagger"), I), ("Spotless Cuffs", "wrist", "of the Invoker", _a("cloth"), I), ("Reading Chain", "neck", "of the Prophet", None, H), ("Moth Handler's Gloves", "hands", "of the Restorer", _a("cloth"), H)],
-    "The Jar That Was Left Open": [("Bottle Stopper Ring", "ring", "of the Defender", None, S), ("Fume-Eaten Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Glass-Lidded Buckler", "off_hand", "of the Eagle", _w("shield"), X), ("Mask Tied Behind", "head", "of the Monkey", _a("leather"), A)],
+    "Miss Pinn": [("Miss Pinn's Longest Pin", "main_hand", "of the Sorcerer", _w("dagger"), I), ("Spotless Cuffs", "wrist", "of the Invoker", _a("cloth"), I), ("Reading Chain", "neck", "of the Prophet", None, H), ("Moth Handler's Gloves", "hands", "of the Restorer", _a("cloth"), H)],
+    "The Open Jar": [("Bottle Stopper Ring", "ring", "of the Defender", None, S), ("Fume-Eaten Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Glass-Lidded Buckler", "off_hand", "of the Eagle", _w("shield"), X), ("Mask Tied Behind", "head", "of the Monkey", _a("leather"), A)],
     "The Moth That Wouldn't Keep Still": [("Specimen Pin Greatsword", "two_hand", "of the Champion", _w("sword_2h"), S), ("Wing-Dust Drape", "back", "of the Restorer", _a("cloth"), H), ("Battered Eyespot Helm", "head", "of the Eagle", _a("mail"), Y), ("Flutter Bow", "ranged", "of the Hunt", _w("bow"), A)],
-    "The Astronomer Royal, Still Counting": [("Old Sky Robe", "chest", "of the Invoker", _a("cloth"), I), ("Royal Dividers", "main_hand", "of the Champion", _w("sword_1h"), S), ("Running Tally Ring", "ring", "of the Prophet", None, H), ("Star-Counter's Greaves", "legs", "of the Eagle", _a("plate"), X)],
+    "The Astronomer Royal": [("Old Sky Robe", "chest", "of the Invoker", _a("cloth"), I), ("Royal Dividers", "main_hand", "of the Champion", _w("sword_1h"), S), ("Running Tally Ring", "ring", "of the Prophet", None, H), ("Star-Counter's Greaves", "legs", "of the Eagle", _a("plate"), X)],
     "The First Star": [("Ancient Starlight Wand", "ranged", "of the Invoker", _w("wand"), I), ("Crown of the First Night", "head", "of the Defender", _a("plate"), S), ("Star-Hung Leggings", "legs", "of the Hunt", _a("mail"), A), ("Caged Cinder Pendant", "neck", "of the Restorer", None, H)],
-    "Whoever Put the Cork In": [("Bung Hammer of the Flue", "two_hand", "of the Champion", _w("mace_2h"), S), ("Draft-Proof Jerkin", "chest", "of the Tiger", _a("leather"), A), ("Eleven-Foot Muffler", "neck", "of the Prophet", None, H), ("Corker's Gauntlets", "hands", "of the Defender", _a("plate"), S)],
-    "Auntie, Who's Nearly Done": [("Auntie's Wool Skein Belt", "waist", "of the Prophet", _a("cloth"), H), ("Sheer Silk Leggings", "legs", "of the Sorcerer", _a("cloth"), I), ("Spinneret Hook", "main_hand", "of the Monkey", _w("dagger"), A), ("Doublewrap Bracers", "wrist", "of the Hunt", _a("mail"), A)],
+    "The Corker": [("Bung Hammer of the Flue", "two_hand", "of the Champion", _w("mace_2h"), S), ("Draft-Proof Jerkin", "chest", "of the Tiger", _a("leather"), A), ("Eleven-Foot Muffler", "neck", "of the Prophet", None, H), ("Corker's Gauntlets", "hands", "of the Defender", _a("plate"), S)],
+    "Auntie": [("Auntie's Wool Skein Belt", "waist", "of the Prophet", _a("cloth"), H), ("Sheer Silk Leggings", "legs", "of the Sorcerer", _a("cloth"), I), ("Spinneret Hook", "main_hand", "of the Monkey", _w("dagger"), A), ("Doublewrap Bracers", "wrist", "of the Hunt", _a("mail"), A)],
 }
 LORE = {
     CABINET: "The Astronomer Royal used to count them from down here with a glass. When they started to go he had a dome built, so that he'd have somewhere to keep the ones he could reach. Every case has a number and a name and a date, and the date's always the same day that he saved it.",
     FLUE: "It's the only hole between the Low Sky and the high one. It used to have a wind in it. Somebody put a cork in it about a hundred years ago, for the draft, and nobody's had a breath of fresh air in Lampblack since.",
     SPIN: "It hangs off the roof by one thread. The bailiffs know that it's here, and they've drawn up a list of who's to go in. Nobody's put their name on it.",
     "The Night Porter": "He's let nobody in after hours for three hundred years. It's always after hours. He's got a lamp and a very loud pair of boots, and he polishes both.",
-    "Miss Pinn, Who Does the Labels": "She's got lovely writing. She does the name first, and then the number, and then the pin. She'll tell you that they don't feel it. She's never asked one.",
-    "The Jar That Was Left Open": "You put them in the jar, and there's something at the bottom of it that smells of almonds, and they go to sleep. Then somebody forgot to put the lid back. It's been getting out and about.",
+    "Miss Pinn": "She's got lovely writing. She does the name first, and then the number, and then the pin. She'll tell you that they don't feel it. She's never asked one.",
+    "The Open Jar": "You put them in the jar, and there's something at the bottom of it that smells of almonds, and they go to sleep. Then somebody forgot to put the lid back. It's been getting out and about.",
     "The Moth That Wouldn't Keep Still": "They took it for a big one. It was dark, and it was warm, and they got it into the case, and then it hatched. It's got a pin through it as long as a spear, and it's still trying to fly.",
-    "The Astronomer Royal, Still Counting": "He counted the real ones, once, for a queen. Then the world broke in half, and when he looked up they'd moved. He couldn't forgive them. He walked down into the ground until he found some that stayed where they were put, and he's counted them every night since. He gets one less each time, and he starts again.",
+    "The Astronomer Royal": "He counted the real ones, once, for a queen. Then the world broke in half, and when he looked up they'd moved. He couldn't forgive them. He walked down into the ground until he found some that stayed where they were put, and he's counted them every night since. He gets one less each time, and he starts again.",
     "The First Star": "It was the first one on the roof, and the rest of them came from it. It ought to have spun ten thousand years ago. It thought that somebody should stay and keep a light on for the little ones. He put it in the top drawer.",
-    "Whoever Put the Cork In": "He doesn't say what he's called. He was cold, and there was a draft, and he had a hammer. He's sat under it ever since to see that nobody lets it out again.",
-    "Auntie, Who's Nearly Done": "She's looked after all of the small ones, and she's shown them how to do the first stitch. Now it's her turn. She's got about a day to go, and she'll thank you not to joggle her.",
+    "The Corker": "He doesn't say what he's called. He was cold, and there was a draft, and he had a hammer. He's sat under it ever since to see that nobody lets it out again.",
+    "Auntie": "She's looked after all of the small ones, and she's shown them how to do the first stitch. Now it's her turn. She's got about a day to go, and she'll thank you not to joggle her.",
 }
 TOWN = dict(
     map=TW, inn="lsk_innkeeper", trainers={"lsk_cook": ["cooking", "fishing"], "lsk_moss": ["herbalism", "alchemy"], "lsk_glass": ["enchanting", "jewelcrafting"], "lsk_bones": ["mining"]},

@@ -54,7 +54,7 @@ ABYSSAL_CREATURES = {
     "Axleback": C("beast_large", 45, 45, "axleback", True, 1.7),
     "The Wide Sink Mother": C("beast_large", 46, 46, "the_wide_sink_mother", True, 1.8),
     "Glasswall Warden": C("elemental_bruiser", 46, 46, "glasswall_warden", True, 1.8),
-    "The Thing in the Throat": C("aquatic_basic", 46, 46, "the_thing_in_the_throat", True, 1.9),
+    "Throat Leech": C("aquatic_basic", 46, 46, "the_thing_in_the_throat", True, 1.9),
     "Longcollapse": C("beast_large", 47, 47, "longcollapse", True, 1.9),
     "Underlight": C("elemental_caster", 47, 47, "underlight", True, 2.0),
 }
@@ -89,7 +89,7 @@ ABYSSAL_ZONE = {
         "The Throats": {
             "name": "The Throats",
             "creatures": {"Deepwater Horror": 4, "Sinkhole Lurker": 4, "Hollowing Ooze": 3,
-                          "Saltbone Revenant": 3, "The Thing in the Throat": 0},
+                          "Saltbone Revenant": 3, "Throat Leech": 0},
         },
         "The Long Collapse": {
             "name": "The Long Collapse",
@@ -173,7 +173,7 @@ def pools():
             mk("Annealing Band", "wrist", "of the Archmage", 50,
                "Warm, hours after sundown, in a desert that goes cold.", armor_type="cloth"),
         ],
-        "The Thing in the Throat": [
+        "Throat Leech": [
             mk("Throat-Cold Rod", "main_hand", "of the Archmage", 50,
                "Cold in a hole that has never held water in living memory.", weapon_type="mace_1h"),
             mk("Remembered-Water Mantle", "shoulder", "of the Physician", 50,

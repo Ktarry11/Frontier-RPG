@@ -3,7 +3,7 @@ from tools.class_weapon_chains import boss_down, buff, curse, dot, fetch, fight,
 
 ID, CLASS, TITLE = "ranger", "Ranger", "The Last Letter West"
 HW, AW, WN, MA, DWE = "Hinterlands West", "Arathi West", "Wetlands North", "Madderfell", "Deadwind East"
-START = {"item_id": "clwq_undelivered_letter", "name": "Letter, Very Late", "icon": "cb_soil_page",
+START = {"item_id": "clwq_undelivered_letter", "name": "Very Late Letter", "icon": "cb_soil_page",
          "description": "It's been carried a long way by somebody who kept it dry. The address has worn off, all but the word \"West.\""}
 PEOPLE = [
     who("arrowood", "Postmistress Ilse Arrowood", HW, 34, 128, "human", "female", "human/female/earth_w11", "We've been closed for thirty years. What've you got?"),
@@ -18,7 +18,7 @@ FORMS = [
          lambda g: proc("weapon_swing", 13, 4, f"Your shots have a chance to go off at a gallop: you shoot again at once, and gain {round(32 * g)} Haste Rating for 4 turns.",
                         buff("long_ride", "The Long Ride", 4, haste=round(32 * g)), extra_attack=True),
          "The mail goes at dawn. It goes whether or not you've finished your breakfast."),
-    form("short_way", "Brigand", "Sylvarris, the Short Way Home", "main_hand", "dagger", "melee_dps", ("gear_epic_dagger_1", .4, 1.0, 1.0), {"agility": 72, "stamina": 28}, {"crit_chance_physical": 40, "attack_power": 40},
+    form("short_way", "Brigand", "Sylvarris, the Homeward Arrow", "main_hand", "dagger", "melee_dps", ("gear_epic_dagger_1", .4, 1.0, 1.0), {"agility": 72, "stamina": 28}, {"crit_chance_physical": 40, "attack_power": 40},
          lambda g: proc("crit", 22, 4, f"Your critical strikes have a chance to cut a purse and a tendon: the target bleeds over 4 turns for 85% of your attack power, and loses 24 Haste Rating.",
                         dot("purse_and_tendon", "Cut Tendon", 4, "physical", .85, attack=True), curse("limping", "Limping", 4, haste=-24)),
          "It was for opening letters. She'd open other things with it, if they stopped the horse."),

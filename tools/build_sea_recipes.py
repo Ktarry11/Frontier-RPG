@@ -211,7 +211,7 @@ SEA_ENCHANT_FOUND = {
     "enchant_ring_pearl_patience": "Gaspgill, Keeper of the Bladders", "enchant_shield_coralback": "Mother Swell",
     "enchant_off_hand_darklight_focus": "The Glowing Count", "enchant_chest_deep_current": "The Bleached Matron",
     "enchant_2h_leviathans_wake": "Gnawmaw the Hagfish Queen", "enchant_shield_pearlwall": "Morrow, the Last Flenser",
-    "enchant_weapon_riptide": "What Ate the Whale", "enchant_weapon_lure_light": "The Pallid Heart",
+    "enchant_weapon_riptide": "The Whale Eater", "enchant_weapon_lure_light": "The Pallid Heart",
     "enchant_weapon_swell_of_the_tide": "The Sleeping Note", "enchant_weapon_undertow": "The Listener in the Stem",
 }
 

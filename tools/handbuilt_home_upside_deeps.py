@@ -2,8 +2,8 @@
 Hand-built: Underbough's dungeon and its two caves (docs/upside_down_brief.md, 26 Dec 2026).
 
 THE CROWN (184x188), level 33-34 ... you go down the inside of the Old Well to get to the top of the tree: bark, then boughs, then green leaves, then gold ones, and then it's all in flower
-    The Bole  1 Old Hollow    The First Fork    The Owl's Bough  2 The Owl Who Sleeps Standing Up    The Rain Trap  3 Puddle That Fell In    The Gold Leaves  4 The Star-Moss
-    The Blossom  5 What's Eating the Blossom    The Forgotten Store (heroic only)  The Squirrel Who Remembers Where
+    The Bole  1 Old Hollow    The First Fork    The Owl's Bough  2 The Dozing Owl    The Rain Trap  3 Fallen Puddle    The Gold Leaves  4 The Star-Moss
+    The Blossom  5 The Blossom Eater    The Forgotten Store (heroic only)  The Hoarding Squirrel
 THE LARDER (124x112), level 31-32 ...... round rooms, and every one of them's full of nuts, and somebody's counting
 UNDER THE POND (120x104), level 32-33 .. it's the inside of a pool that's hanging in the air. You can see your own boots going by overhead
 
@@ -55,7 +55,7 @@ PLANS[CROWN] = dict(
     pools=[(134, 104, 5, 3, 0), (158, 118, 5, 3, 0), (150, 100, 4, 2, 0)], water=(MG + "lake_mid", 1.0, MG + "lake_mid", .8), solid_pools=0.7,
     floors={"bark": (WT + "root_moss", .85), "heart": (WT + "dappled_bark", 1.0), "mossy": (WT + "bark_moss", 1.0), "leaf": (FE + "fern_floor", 1.05), "soft": (FE + "sorrel_moss", 1.05), "gold": (AZ + "leaf_gold", 1.0), "pink": ("upside/ground/ud_petal", .74)}, walls={"wall": (WT + "bark_moss", .42)},
     glows=[("bark", (255, 200, 130), 4.0, .12), ("mossy", (200, 255, 150), 4.0, .14), ("leaf", (170, 255, 140), 5.0, .2), ("gold", (255, 220, 110), 5.0, .26), ("pink", (255, 170, 215), 6.0, .16), ("soft", (190, 255, 160), 4.0, .14)],
-    bosses=[(92, 160, "Old Hollow"), (46, 114, "The Owl Who Sleeps Standing Up"), (146, 113, "Puddle That Fell In"), (146, 68, "The Star-Moss"), (92, 38, "What's Eating the Blossom"), (24, 62, "The Squirrel Who Remembers Where")], final="What's Eating the Blossom",
+    bosses=[(92, 160, "Old Hollow"), (46, 114, "The Dozing Owl"), (146, 113, "Fallen Puddle"), (146, 68, "The Star-Moss"), (92, 38, "The Blossom Eater"), (24, 62, "The Hoarding Squirrel")], final="The Blossom Eater",
     dressing=[*each(6, ("cs_branch_lantern", 80, 176), ("cs_branch_lantern", 104, 176)), *each(8, ("cs_root_arch", 94, 146)), *each(5, ("ud_pool_small", 140, 122), ("ud_pool_small", 156, 106)), *each(6, ("cs_leaf_chimes", 34, 104)), *ring("mg_blossom_tree", 7, 92, 36, 36, 20, (25, 75, 105, 155, 205, 335))], bits=[], chests=[(20, 54), (166, 104), (62, 20)],
 )
 _NUTS = [("wt_seed_pod", 3), ("fe_egg_cluster", 3), ("cs_trunk_stack", 4), ("wt_seed_pod", 4)]
@@ -64,7 +64,7 @@ PLANS[LARDER] = dict(
     rooms={"The Round Door": room(lobes((104, 92, 12, 11)), "loam", edge=_NUTS), "Acorns": room(lobes((70, 82, 17, 14)), "loam", edge=_NUTS), "Hazels": room(lobes((36, 92, 12, 11)), "loam", edge=_NUTS), "Not Sure": room(lobes((92, 48, 12, 11)), "loam", edge=_NUTS), "The Best Ones": room(lobes((44, 36, 26, 20)), "litter", edge=_NUTS), "_pile": room(lobes((44, 36, 14, 10)), "gold", **_bare)},
     links=[([(98, 90), (80, 84)], 10, "loam"), ([(58, 86), (44, 90)], 9, "loam"), ([(78, 72), (88, 56)], 9, "loam"), ([(62, 72), (52, 52)], 11, "loam"), ([(82, 46), (64, 40)], 8, "loam")],
     pools=[(74, 90, 4, 2, 0)], water=(MG + "lake_mid", .8, MG + "lake_mid", .6), solid_pools=0.6, floors={"loam": (FE + "loam_roots", 1.1), "litter": (FE + "leaf_litter", 1.05), "gold": (AZ + "leaf_gold", 1.0)}, walls={"wall": (WT + "root_moss", .45)}, glows=[("loam", (255, 200, 130), 4.0, .14), ("gold", (255, 220, 120), 5.0, .22)],
-    bosses=[(44, 38, "The One Who's Been Counting")], final="The One Who's Been Counting", fixed_spawns=False, dressing=[*each(4, ("cs_signpost", 82, 76), ("cs_signpost", 44, 84), ("cs_signpost", 60, 44))], bits=[], chests=[(30, 98), (98, 42)],
+    bosses=[(44, 38, "The Counting Beast")], final="The Counting Beast", fixed_spawns=False, dressing=[*each(4, ("cs_signpost", 82, 76), ("cs_signpost", 44, 84), ("cs_signpost", 60, 44))], bits=[], chests=[(30, 98), (98, 42)],
 )
 _WET = [("mg_lily_cluster", 3), ("mg_reed_bed", 4), ("mg_shore_boulders", 3), ("mg_moon_lilies", 3)]
 PLANS[POND] = dict(
@@ -75,7 +75,7 @@ PLANS[POND] = dict(
     bosses=[(61, 28, "The Newt on the Ceiling")], final="The Newt on the Ceiling", fixed_spawns=False, dressing=[*each(3, ("mg_lily_cluster", 48, 20), ("mg_lily_cluster", 76, 22))], bits=[], chests=[(16, 56), (104, 56)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-BB, LM, SP, PS, CG = "Borer in the Bole", "Leaf Mite, Well Fed", "Sprite Who's Allergic", "Loose Petal", "Bough With a Grudge"
+BB, LM, SP, PS, CG = "Borer in the Bole", "Fat Leaf Mite", "Sneezing Sprite", "Loose Petal", "Bough With a Grudge"
 TRASH = {CROWN: [(78, 156, 33, (BB, BB, CG, BB)), (106, 168, 33, (BB, CG, BB, BB)), (94, 128, 33, (CG, BB, BB, CG)), (74, 124, 33, (LM, BB, LM, BB)), (34, 118, 33, (CG, LM, CG, LM)), (120, 122, 33, (LM, LM, SP, LM)), (138, 100, 33, (SP, LM, SP, LM)), (158, 110, 33, (LM, SP, LM, CG)), (148, 90, 34, (SP, SP, LM, SP)), (132, 72, 34, (SP, LM, SP, CG)), (160, 70, 34, (LM, LM, LM, SP)),
                  (114, 56, 34, (PS, SP, PS, SP)), (66, 44, 34, (PS, PS, LM, PS)), (116, 26, 34, (PS, LM, PS, PS)), (34, 84, 33, (BB, BB, CG, BB))]}
 

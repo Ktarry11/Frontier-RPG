@@ -3,12 +3,12 @@ Arrebol's fights (tools/arrebol_data.py, docs/arrebol_brief.md): the Long Evenin
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   Gangmaster Ulick Sorrell    Bottom Gang, Up Here, adds; Knocks the Prop Out, a row. Heroic: Marked in Chalk, extra damage taken
-  The Afternoon, Let Out      Won't Go Down, spreads (dispel the magic); High Sun, everybody braces. Heroic: Too Hot to Move, slows the healer
+  The Lost Afternoon      Won't Go Down, spreads (dispel the magic); High Sun, everybody braces. Heroic: Too Hot to Move, slows the healer
   The Riddling Engine         Tips the Hopper, a warned blow; Through the Sieve, takes somebody out (break them free). Heroic: Shakes Loose, stacks on the tank
   Lady Honoria Ashlar         Going, Going, a doom (dispel the magic); Lifts the Lid, a cast (interrupt it); below 50% she's broken one open and she's quicker. Heroic: Reserve Price, a healing absorb
   The Night Underneath        Fills the Hole Up, everybody braces; Feels About for You, a row; below 65% dark comes up off the seam; below 30% it's nearly at the top. Heroic: Pitch Dark, takes somebody out
   The Very First Evening      Wide Sweep, a row; Comes Down Right Here, a warned blow; below 50% it's got the hang of it. Wild Experiment, a cast (interrupt it)
-  The Guest Who Stayed On     One More With Me, holds somebody; Strikes Up the Band, a cast (interrupt it). Heroic: Dizzy, slows the healer
+  The Overstaying Guest     One More With Me, holds somebody; Strikes Up the Band, a cast (interrupt it). Heroic: Dizzy, slows the healer
   Old Wednesday               Bites the Lamp Out, a warned blow; Ankle Deep, spreads (dispel the curse). Heroic: End of the Shift, a doom
 """
 from combat.encounters import boss
@@ -22,7 +22,7 @@ class GangmasterUlickSorrell(Patterned):
              M("vuln", "Marked in Chalk", heroic=True, at="tank", every=(0, 2), first=3, per=(0, 0.12), cap=(4, 4), power=(0, 1.4), spill=(0, 0.4))]
 
 
-@boss("The Afternoon, Let Out")
+@boss("The Lost Afternoon")
 class TheAfternoonLetOut(Patterned):
     KIT = (0.84, 0.94)
     MECHS = [M("spread", "Won't Go Down", every=(5, 4), first=2, power=(0.05, 0.12), dispel="magic", school="fire"), M("soak", "High Sun", every=(7, 6), first=4, turns=2, power=(0.6, 1.6), school="fire"),
@@ -63,7 +63,7 @@ class TheVeryFirstEvening(Patterned):
              M("cast", "Wild Experiment", every=(7, 6), first=4, window=2, power=(0.34, 0.9), school="fire", punish=(3, 9)), M("ramp", "Getting the Hang of It", phase=2, per=(4, 5), cap=(5, 5))]
 
 
-@boss("The Guest Who Stayed On")
+@boss("The Overstaying Guest")
 class TheGuestWhoStayedOn(Patterned):
     KIT = (0.88, 0.98)
     MECHS = [M("hold", "One More With Me", every=(7, 6), first=3, count=(1, 1), turns=(2, 2), power=(0.12, 0.3), school="arcane"), M("cast", "Strikes Up the Band", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="arcane", punish=(3, 9)), M("slow", "Dizzy", heroic=True, at="healer", every=(0, 6), first=4, power=(0, 45), turns=(0, 4), dispel="magic", school="arcane")]

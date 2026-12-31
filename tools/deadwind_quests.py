@@ -90,7 +90,7 @@ FETCH_DROPS = {
                                "painted with an ogre's handprint, small, like a child's.")],
     "Funnel Widow": [("dw_q_widow_silk", "Clean Widow Silk", "A hank of silk from the inside of the funnel, where "
                       "the glow never reached. It's as soft as anything you've ever touched.")],
-    "Book Flock": [("dw_q_archivist_page", "A Page in Nine Hands", "A page from Karazhan's library, written by one "
+    "Book Flock": [("dw_q_archivist_page", "A Page in Nine Handwritings", "A page from Karazhan's library, written by one "
                     "hand at nine different ages. The ink is fresh on all nine.")],
     "Gorge Slagcrawler": [("dw_q_slag_ore", "Slag Ore", "A heavy lump of the slag that crusts the gorge, black "
                            "and green, dense as lead.")],

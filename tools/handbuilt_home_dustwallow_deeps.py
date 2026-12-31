@@ -3,12 +3,12 @@ Hand-built: Dustwallow Marsh's dungeon, on three floors, and its two caves (docs
 
 THE FOUNDATIONS, level 41-45. The city went, and what was under it stayed. Four hundred people were down there that morning, and nobody up above has ever thought to look, because it's a hole.
     THE CELLARS (164x136) ..... one long street of wine vaults, and along the north side they've been cut clean through, so the back wall of every one's the sky
-        The Stair Foot (south)     The Cooperage (west)  1 Cooper Hask, Who Drinks With His Work     The Long Rack (the middle)
-        The Speaker's Vault (east) 2 Madam Speaker, Who Has the Floor                                 Open to the Sky (north)       the trapdoor (north-west)
+        The Stair Foot (south)     The Cooperage (west)  1 Cooper Hask     The Long Rack (the middle)
+        The Speaker's Vault (east) 2 Madam Speaker                                 Open to the Sky (north)       the trapdoor (north-west)
     THE LOCK-UP (152x152) ..... a wheel. The turnkey sat in the middle, and he could see down all four spokes
         The Turnkey's Ring (the middle)   The Kennels (west)  3 Good Dog       The Yard (east)  4 Prisoner Eleven       The Soft Cells (south, the way in)      The Water Gate (north)
     THE DEEP MOORINGS (176x140) ... a harbour with a roof on: a black dock down the middle, a quay on each side of it, and a ship that was never finished
-        The Near Quay (south)    The Slip (the middle)  5 What Came Up the Chain     The Far Quay (north)     The Harbor Office (east)  6 The Harbormaster, Still Signing Them In
+        The Near Quay (south)    The Slip (the middle)  5 The Chain Climber     The Far Quay (north)     The Harbor Office (east)  6 The Drowned Harbormaster
         The Sailors' Chapel (west, heroic only)  The Bell Under the Harbor
 THE HAG'S LARDER (116x112), level 38-40 ... a mangrove's roots from the inside, with shelves
 THE EMBERDEN (124x116), level 42-44 ....... three round nests, and the fire's under the floor
@@ -57,7 +57,7 @@ PLANS[CELLARS] = dict(
     pools=[], more_doors=[(24, 14)],
     floors={"flags": (CS + "cellar_flags", .66), "planks": (CS + "inn_planks", .75), "rugs": (CS + "patchwork_rugs", .46), "loam": (FT + "cavern_loam", .95), "sky": ("sky/ground/sk_cloud_sun", .74)}, solid_floors=("sky",),
     walls={"wall": (DW + "rock_wall", .55)}, glows=[("sky", (200, 218, 255), 8.0, .13)],
-    bosses=[(30, 108, "Cooper Hask, Who Drinks With His Work"), (134, 108, "Madam Speaker, Who Has the Floor")], final="Madam Speaker, Who Has the Floor",
+    bosses=[(30, 108, "Cooper Hask"), (134, 108, "Madam Speaker")], final="Madam Speaker",
     dressing=[*each(5, ("gs_lantern_post", 40, 72), ("gs_lantern_post", 66, 72), ("gs_lantern_post", 98, 72), ("gs_lantern_post", 124, 72)), *each(4, ("ip_barrel_stack", 52, 66), ("dh_barrels", 56, 81), ("ip_barrel_stack", 110, 66), ("dh_barrels", 112, 81), ("cv_court_desk", 134, 98), ("na_clothes_nest", 60, 44), ("na_clothes_nest", 92, 44)),
               *each(3, ("ip_bench", 124, 114), ("ip_bench", 144, 114), ("ip_table_round", 70, 34), ("ip_table_round", 88, 36), ("ip_chair", 66, 36), ("ip_rocking_chair", 94, 34), ("ip_bench", 20, 40), ("ip_bench", 28, 40))],
     bits=[], chests=[(18, 116), (146, 34), (102, 46)],
@@ -87,7 +87,7 @@ PLANS[MOORINGS] = dict(
     links=[([(89, 104), (89, 88)], 11, "boards"), ([(89, 52), (89, 32)], 11, "boards"), ([(26, 106), (26, 74)], 9, "quay"), ([(36, 50), (40, 30)], 9, "quay"), ([(128, 26), (146, 26), (146, 42)], 9, "quay"), ([(152, 70), (152, 110)], 9, "boards"), ([(150, 40), (150, 2)], 6, "planks")],
     pools=[], more_doors=[FAST], solid_floors=("black",),
     floors={"quay": (PL + "mossy_flag", .72), "boards": ("moonglade/ground/mg_boardwalk", .75), "planks": (CS + "inn_planks", .72), "wet": (PL + "mossy_flag", .5), "black": (FE + "river_deep", .5)}, walls={"wall": (DW + "rock_wall", .34)}, glows=[("black", (70, 120, 140), 3.0, .16)],
-    bosses=[(89, 70, "What Came Up the Chain"), (152, 52, "The Harbormaster, Still Signing Them In")], heroic_bosses=[(26, 60, "The Bell Under the Harbor")], final="The Harbormaster, Still Signing Them In",
+    bosses=[(89, 70, "The Chain Climber"), (152, 52, "The Drowned Harbormaster")], heroic_bosses=[(26, 60, "The Bell Under the Harbor")], final="The Drowned Harbormaster",
     dressing=[("ab_ship_ribs", 89, 60, 12, "core"), *each(4, ("cv_court_desk", 152, 44), ("stv_anchor", 60, 112), ("stv_dock_crane", 116, 114), ("stv_dock_crane", 60, 24), ("stv_anchor", 104, 24)), *each(5, ("stv_dock_lantern", 40, 104), ("stv_dock_lantern", 76, 104), ("stv_dock_lantern", 104, 104), ("stv_dock_lantern", 136, 104), ("stv_dock_lantern", 74, 34), ("stv_dock_lantern", 104, 34)),
               *each(3, ("ip_bench", 18, 68), ("ip_bench", 34, 68), ("stv_buoy", 48, 110), ("stv_rope_coil", 124, 108))],
     bits=[], chests=[(154, 122), (20, 122), (36, 20), (160, 90)],

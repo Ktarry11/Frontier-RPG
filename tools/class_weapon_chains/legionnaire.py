@@ -3,7 +3,7 @@ from tools.class_weapon_chains import boss_down, buff, curse, dot, fetch, fight,
 
 ID, CLASS, TITLE = "legionnaire", "Legionnaire", "The Ninth Column"
 AS, SF, SE, SR = "The Abyssal Sands", "The Shimmering Flats", "Stonetalon East", "The Salt Road"
-START = {"item_id": "clwq_pay_chit", "name": "Pay Chit, Ninth Column", "icon": "cb_soil_page",
+START = {"item_id": "clwq_pay_chit", "name": "Ninth Column Pay Chit", "icon": "cb_soil_page",
          "description": "It's for six coppers and a pair of boots. It's dated last month. The Ninth Column marched out eighty years ago."}
 PEOPLE = [
     who("tessaly", "Paymaster Tessaly Orm", AS, 69, 19, "human", "female", "human/female/earth_w6", "If you want paying, it's the left-hand queue. If you want an argument, that's the left-hand queue too."),
@@ -61,7 +61,7 @@ QUESTS = [
 ]
 DROPS = {
     "Archivist Nine": ("clwq_ferrumar_iron", "Box 4417", "It rattles, and it says \"One (1) implement, assorted.\"", 1.0, "cb_brass_fitting"),
-    "The Foundry Sentinel": ("clwq_sentinel_bolt", "The Bolt That Isn't Shiny", "You've had it in your hand for an hour, and it hasn't got any warmer.", 1.0, "cb_plank"),
+    "The Foundry Sentinel": ("clwq_sentinel_bolt", "The Dull Bolt", "You've had it in your hand for an hour, and it hasn't got any warmer.", 1.0, "cb_plank"),
 }
 CREATURES = {
     "General Vastarr": ("humanoid_warrior", 61, 2.4, "cs_boss_gilded_commander", "boss", "physical", ["Swagger Stick", "Finds a Loose Button", "Kit Inspection"], "Has the Hide Off Everybody"),

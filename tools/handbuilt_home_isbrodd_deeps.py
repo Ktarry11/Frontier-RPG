@@ -75,7 +75,7 @@ PLANS[HUT] = dict(
     floor_shapes={"rug": ("rug", _slab(90, 40, 118, 60)), "rugi": ("rug2", lambda x, y: np.minimum(_slab(91.4, 41.4, 116.6, 58.6)(x, y), .7 - np.minimum(np.minimum(x - 91.4, 116.6 - x), np.minimum(y - 41.4, 58.6 - y)))), "bunks": ("bunk", _many(*[_slab(150 + 8 * k, 142, 155 + 8 * k, 151) for k in range(5)], *[_slab(150 + 8 * k, 163, 155 + 8 * k, 172) for k in range(5)])), "straws": ("straw", _many(*[_slab(150.8 + 8 * k, 142.8, 154.2 + 8 * k, 150.2) for k in range(5)], *[_slab(150.8 + 8 * k, 163.8, 154.2 + 8 * k, 171.2) for k in range(5)])),
                   "hearth": ("ash", _slab(28, 150, 46, 160)), "mat": ("rug2", _slab(94, 198, 114, 206)), "burst": ("wallb", _slab(52, 74, 54, 96)), "rope": ("rope", _rope([(116, 204), (108, 194), (100, 184), (104, 168), (98, 150), (110, 132), (100, 112), (106, 92), (102, 74), (106, 58)])), **contours("av", [(30, 84, 16, 13)], [("track", 1.0), ("snow", .84), ("track", .60), ("snow", .46)], .16, 6), **heaps("dr", [("snow", 60, 104, 7), ("snow", 72, 60, 6)], 91), "sky": ("sky", _slab(184, 72, 197, 98))},
     glows=[("board", (255, 196, 120), 4.0, .06)],
-    bosses=[(104, 192, "The Rope With Something on the Other End"), (37, 164, "The Stove That Won't Be Lit"), (170, 157, "The Guest Who Never Checked Out"), (34, 90, "The Avalanche, Held Up for Now"), (104, 50, "Warden Ulfar, Who Says There's Nothing to See"), (174, 88, "The View")], final="Warden Ulfar, Who Says There's Nothing to See",
+    bosses=[(104, 192, "The Baited Rope"), (37, 164, "The Cold Stove"), (170, 157, "The Permanent Guest"), (34, 90, "The Avalanche"), (104, 50, "Warden Ulfar"), (174, 88, "The View")], final="Warden Ulfar",
     dressing=[("sc_long_table", 90, 126, 5, "core"), ("sc_long_table", 116, 126, 5, "core"), ("sc_long_table", 90, 140, 5, "core"), ("sc_hearth", 37, 148, 8, "core"), ("th_shield_rack", 20, 146, 5, "core"), ("sc_street_lamp", 96, 152, 6, "core"), ("sc_street_lamp", 112, 152, 6, "core"), ("sc_royal_bench", 104, 34, 7, "core"), ("sc_loom", 130, 36, 5, "core"), ("sc_brazier", 78, 34, 6, "core"), ("sc_brazier", 128, 58, 6, "core"), ("sn_rope_coil", 88, 192, 3, "core"), ("sn_rope_coil", 120, 200, 3, "core")], bits=[], chests=[(20, 170), (188, 156), (164, 76)],
 )
 PLANS[CHIMNEY] = dict(
@@ -84,7 +84,7 @@ PLANS[CHIMNEY] = dict(
     links=[([(62, 102), (62, 115)], 12, "ice"), ([(52, 90), (38, 74)], 11, "ice"), ([(72, 90), (86, 78)], 11, "ice"), ([(34, 52), (44, 42)], 11, "blue"), ([(90, 56), (80, 42)], 11, "blue")],
     pools=[(62, 24, 7, 4, 0)], water=(TH + "glacier_ice", 1.2, TH + "glacier_ice", 1.0), floors={"ice": (TH + "glacier_ice", .82), "blue": (TH + "glacier_ice", 1.0), "ring": (TH + "packed_snow", 1.2), "snow": (TH + "packed_snow", .98)}, walls={"wall": (TH + "glacier_ice", .46)},
     floor_shapes={"rings": ("ring", lambda x, y: np.max([.45 - np.abs(np.hypot(x - 62, (y - 32) / .8) - r) for r in (6, 10.5, 15, 19.5)], axis=0)), **heaps("dr", [("snow", 70, 100, 7), ("snow", 24, 70, 6), ("snow", 102, 72, 6)], 92)},
-    glows=[("blue", (120, 210, 255), 4.0, .10)], bosses=[(62, 40, "The Echo That Said It First")], final="The Echo That Said It First", fixed_spawns=False, dressing=[("sn_rope_coil", 54, 100, 3, "core")], bits=[], chests=[(20, 60), (104, 60)],
+    glows=[("blue", (120, 210, 255), 4.0, .10)], bosses=[(62, 40, "The Early Echo")], final="The Early Echo", fixed_spawns=False, dressing=[("sn_rope_coil", 54, 100, 3, "core")], bits=[], chests=[(20, 60), (104, 60)],
 )
 PLANS[NEST] = dict(
     seed=16353,
@@ -92,10 +92,10 @@ PLANS[NEST] = dict(
     links=[([(64, 94), (64, 107)], 12, "rock"), ([(54, 82), (36, 68)], 11, "twig"), ([(74, 82), (92, 68)], 11, "twig"), ([(32, 46), (42, 40)], 11, "twig"), ([(96, 46), (86, 40)], 11, "twig")],
     pools=[], water=(TH + "glacier_ice", 1.0, TH + "glacier_ice", .8), floors={"rock": (TH + "scree", .92), "twig": (TH + "stubble", .88), "log": (TH + "tarred_planks", 1.3), "down": (TH + "packed_snow", 1.1), "straw": (TH + "stubble", 1.22), "egg": (TH + "marble_sand", 1.45), "eggs": (TH + "marble_sand", 1.12)}, walls={"wall": (TH + "tarred_planks", .52)},
     floor_shapes={"weave": ("log", _weave(64, 32, 15, 28, 5)), "down": ("down", lambda x, y: 14 - np.hypot(x - 64, (y - 30) / .8)), "w2": ("log", _weave(26, 58, 7, 14, 4)), "w3": ("log", _weave(102, 58, 7, 14, 4)), "egg": ("egg", lambda x, y: 7 - np.hypot(x - 64, (y - 24) / .72)), "eggs": ("eggs", lambda x, y: np.minimum(7 - np.hypot(x - 64, (y - 24) / .72), np.hypot(x - 62, (y - 22.6) / .72) - 5.4))},
-    glows=[("twig", (255, 224, 170), 4.0, .08)], bosses=[(64, 40, "The Hen Who Sat on a Hill")], final="The Hen Who Sat on a Hill", fixed_spawns=False, dressing=[("sn_hide_tent", 24, 52, 6, "core")], bits=[], chests=[(18, 64), (110, 64)],
+    glows=[("twig", (255, 224, 170), 4.0, .08)], bosses=[(64, 40, "The Giant Hen")], final="The Giant Hen", fixed_spawns=False, dressing=[("sn_hide_tent", 24, 52, 6, "core")], bits=[], chests=[(18, 64), (110, 64)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-VK, GU, SM, RO = "View-Keeper in Slippers", "Guest Who Signed In Twice", "Smoke From No Fire", "Rope That's Been Let Go"
+VK, GU, SM, RO = "View-Keeper in Slippers", "Double Guest", "Smoke From No Fire", "Loose Rope"
 TRASH = {HUT: [(92, 202, (VK, RO, VK)), (118, 194, (RO, RO, VK)), (72, 180, (VK, VK, RO)), (136, 180, (VK, GU, VK)), (22, 170, (SM, SM, VK)), (52, 168, (VK, SM, VK)), (20, 146, (SM, SM, SM)), (54, 144, (SM, VK, SM)), (152, 158, (GU, GU, VK)), (188, 168, (GU, VK, GU)), (188, 146, (GU, GU, GU)), (104, 166, (RO, VK, RO)), (84, 134, (VK, VK, GU)), (124, 134, (GU, VK, GU, VK)), (104, 114, (VK, GU, VK)), (62, 104, (RO, SM, RO)), (24, 76, (SM, RO, SM)), (46, 78, (RO, SM, RO)), (148, 104, (VK, VK, VK)), (166, 78, (VK, GU, VK)), (104, 84, (VK, RO, VK, VK)), (58, 60, (SM, VK, SM)), (76, 44, (VK, GU, VK)), (132, 46, (VK, GU, VK))]}
 
 

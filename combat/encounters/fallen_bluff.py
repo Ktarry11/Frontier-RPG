@@ -323,7 +323,7 @@ class Skorrag(BluffBoss):
         self.say(f"Skorrag does the last button up. {o.name}'s hide is his now.")
 
 
-@boss("Nahari, the Huntress Who Rises")
+@boss("Nahari")
 class Nahari(BluffBoss):
     """She dies three times. Each time she gets up she's hiding among her trophies, and only one of the three shapes is
     alive."""
@@ -567,7 +567,7 @@ class HideLadenKodo(BluffTrash):
     MECHS = [M("row", "Rolling Charge", every=4, first=2, turns=2, power=0.4, row="front")]
 
     def last_words(self):
-        for m in self.summon("Hide With Nobody In It", 2, role="hide", hp=0.3, damage=0.7, row="front"):
+        for m in self.summon("Empty Hide", 2, role="hide", hp=0.3, damage=0.7, row="front"):
             self.effect_on(m, "fb_empty", "Nobody In It", 99, kind="buff")
         self.say("The kodo goes over, the straps go, and two of the hides stand up on their own.")
 
@@ -979,7 +979,7 @@ class MourningMother(Tracker):
         self.inside, self.blows = random.choice(pool or self.others(healer=True)), 0
         self._strip(self.inside, "fb_held")
         self.put(self.inside, "cloak")
-        for m in self.summon("The One She Held Longest", 1, role="short", hp=5.0, damage=0.0, row="front"):
+        for m in self.summon("Her Oldest Prisoner", 1, role="short", hp=5.0, damage=0.0, row="front"):
             self.put(m, "cloak")
         self.say(f"{self.inside.name} goes into the dark of the cloak, and there's somebody in there already.")
 
@@ -1020,7 +1020,7 @@ class MourningMother(Tracker):
             self.say("Hands come up out of the ground and take hold: Reaching Hands.")
             return True
         if self.every(8, 6):
-            self.summon("One of the Kept", 2, role="kept", hp=self.KEPT, damage=0.6, row="front")
+            self.summon("Kept Prisoner", 2, role="kept", hp=self.KEPT, damage=0.6, row="front")
             self.say("The cloak opens, and two of The Kept come out to see who it is.")
             return True
         return False
@@ -1857,7 +1857,7 @@ class Cairne(Tracker):
         if self.SHORT is self.TUG:
             self.mark_t = random.choice(self.others())
             self.effect_on(self.mark_t, "fb_tug", "Tug of War", 99)
-            self.arms = self.summon("One of His Arms", 2, role="short", hp=self.ARM, damage=0.0, row="front")
+            self.arms = self.summon("Severed Arm", 2, role="short", hp=self.ARM, damage=0.0, row="front")
             self.say(f"Two of his arms have got {self.mark_t.name}, one end each, and neither of them's going to let go first. "
                      "Tug of War.")
         else:

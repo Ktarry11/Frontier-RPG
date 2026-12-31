@@ -22,7 +22,7 @@ def _m(template, sprite, shape, school, names, where=LAND, mult=None):
     return (template, 60, 60, mult, sprite, shape, school, names, where)
 
 
-OSTIAR, PETITION, REGENT, NIMBARA, AUDRIC, DRAGON, SHELL, NOCT = "Ostiar of the Hundred Keys", "Every Petition Ever Sent", "The Regent on Her Strings", "Nimbara, Keeper of the Coats", "Prince Audric, Next in Line", "Astravane, Who Came to the Light", "Hollowshell, Who Wears a Crown", "Noctiluca, the Night That Swims"
+OSTIAR, PETITION, REGENT, NIMBARA, AUDRIC, DRAGON, SHELL, NOCT = "Ostiar of the Hundred Keys", "Every Petition Ever Sent", "The Puppet Regent", "Nimbara, Keeper of the Coats", "Prince Audric", "Astravane", "Hollowshell", "Noctiluca"
 ROSTER = {
     "Hollow Sentry": _m("humanoid_warrior", "th_hollow_sentry", "warrior", "physical", ["Long Gold Halberd", "About-Face", "Nobody Behind the Visor"]),
     "Court Herald": _m("humanoid_caster", "th_court_herald", "caster", "arcane", ["Brazen Fanfare", "Reads It Out at You", "Points to the Rules"]),

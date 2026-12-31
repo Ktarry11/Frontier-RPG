@@ -3,22 +3,22 @@ Hand-built: the eight wings that only open on a mythic run (docs/mythic_design.m
 Each map is the shape of what it is:
 
 THE DRAINED LAKE (150x140), Ragefire Chasm. Somebody's let the lava out, like a bath. You walk down the marks it left to a hole in the middle.
-    The Old Shore, south    The Lake Bed, the middle    The Overflow, west (1 Old Scald, Who Kept It Warm)    The Deep End, north-east (2)
+    The Old Shore, south    The Lake Bed, the middle    The Overflow, west (1 Old Scald)    The Deep End, north-east (2)
 THE WAKING SIDE (164x146), Wailing Caverns. An eye, open. Everybody who ever fell asleep upstairs is down here having the day that they dreamt.
-    The Lower Lid    The Meadow    The Tear, east (1 The Stag Naralex Dreamed)    The Brow, north (2 The Dream With Nobody In It)
+    The Lower Lid    The Meadow    The Tear, east (1 The Stag Naralex Dreamed)    The Brow, north (2 The Empty Dream)
 THE HOWLING CELLAR (156x132), Shadowfang Keep. A bottle on its side. There's a howl in every bottle on the racks, and a table laid for thirteen.
-    The Cork    The Neck (1 The Cellarman, Who Only Sniffs)    The Label (2 The Thirteenth Guest)    The Dregs, east
+    The Cork    The Neck (1 The Cellarman)    The Label (2 The Thirteenth Guest)    The Dregs, east
 THE DRY SIDE (160x140), Blackfathom Deeps. A fan of five aisles that meet at one well. The sea's gone out of it, and something's holding it out.
     The Arcade, north    The Hinge (1 The Last of the Tide)    The Well Court, south (2 The One Holding Its Breath)
 LATE RETURNS (160x122), the Meridian Athenaeum. An open book: two pages with a desk down in the fold. It's where the overdue books go, and so do the
 people who had them.
     The Left-Hand Page    The Fold (1 Miss Ondine Fell, the Late Desk)    The Right-Hand Page (2 The Longest Overdue)
 THE CONFESSIONAL (130x152), the Scarlet Cathedral. A keyhole. Everything that was ever confessed upstairs came down a pipe, and it's still here.
-    The Booths, south    The Listening Hole (1 The Father Who Heard It All)    The Round of It, north (2 Everything You Ever Said in There)
+    The Booths, south    The Listening Hole (1 The Weary Confessor)    The Round of It, north (2 The Confessional Voice)
 THE EMPTY CELL (164x164), Uldaman. A ring of guards round one cell, and every light and every face in it is turned inwards. The cell's empty.
-    The Ring    The Warden's Box, north (1 The Warden of an Empty Room)    The Cell, the middle (2 The Escapee, Back for Its Blanket)
+    The Ring    The Warden's Box, north (1 The Warden of an Empty Room)    The Cell, the middle (2 The Escapee)
 THE UPSIDE FLOOR (164x144), the Gravity Foundry. Whatever the foundry's ever dropped fell up, and it's landed here in pieces. So have you.
-    The Hatch    Dropped Stock    The Big Plate (1 The Hauler That Let Go)    The Last Landing (2 Inspector Vauss, Still Falling)
+    The Hatch    Dropped Stock    The Big Plate (1 The Runaway Hauler)    The Last Landing (2 Inspector Vauss)
 
 THE BUILDING is tools/cave_kit.py. Bake: PYTHONPATH=. python3 tools/cave_kit.py bake tools.handbuilt_mythic_wings
 HARD CONTRACTS (world/portal_manager.py): OUTSIDE (the door in the old dungeon), DOOR and START below.
@@ -126,7 +126,7 @@ PLANS[LAKE] = dict(
     floors={"shore": (UF + "hearth_ash", .85), "crust": (UF + "soot_stone", .85), "warm": (UF + "hot_iron", .62), "hot": (UF + "molten_crust", .85), "ash": (DW + "ash_floor", .75), "glow": (SK + "ab_slag_stone", .75)},
     walls={"wall": (DW + "black_rock", .62)},
     glows=[("hot", (255, 120, 40), 6.0, .55), ("pool", (255, 110, 40), 5.0, .4), ("glow", (255, 120, 60), 1.8, .1)],
-    bosses=[(22, 38, "Old Scald, Who Kept It Warm"), (110, 32, "What Was Asleep on the Bottom")], final="What Was Asleep on the Bottom",
+    bosses=[(22, 38, "Old Scald"), (110, 32, "The Bottom Sleeper")], final="The Bottom Sleeper",
     dressing=[*ring(("rf_lava_fissure", "rf_ore_cart", "rf_lava_fissure", "rf_golem_husk"), 3, 75, 80, 34, 20, (20, 75, 150, 215, 290, 335)),
               *each(5, ("rf_basalt_bridge", 104, 98), ("rf_brazier", 64, 110), ("rf_brazier", 86, 110)), *each(4, ("rf_tool_rack", 50, 120), ("rf_ore_cart", 96, 122), ("rf_ore_cart", 40, 84), ("rf_steam_vent", 60, 60), ("rf_steam_vent", 116, 74)),
               *each(4, ("rf_lava_pool", 14, 28), ("rf_steam_vent", 32, 30), ("rf_lava_pool", 134, 32), ("rf_obsidian_throne", 112, 14))],
@@ -149,7 +149,7 @@ PLANS[WAKING] = dict(
     floors={"litter": (MG + "dew_litter", .9), "meadow": (MG + "dream_grass", 1.0), "flowers": (MG + "dream_flowers", 1.0), "dew": (MG + "clover", .95), "petals": (MG + "petal_carpet", 1.0)},
     walls={"wall": (MG + "root_floor", .5)},
     glows=[("flowers", (170, 220, 255), 3.0, .18), ("pool", (190, 230, 255), 4.0, .35), ("petals", (255, 200, 240), 1.8, .1)],
-    bosses=[(78, 114, "The Stag Naralex Dreamed"), (84, 32, "The Dream With Nobody In It")], final="The Dream With Nobody In It",
+    bosses=[(78, 114, "The Stag Naralex Dreamed"), (84, 32, "The Empty Dream")], final="The Empty Dream",
     dressing=[*each(4, ("md_bed_askew", 34, 84), ("md_bed_left", 62, 80), ("md_bed_askew", 78, 104), ("md_bed_left", 46, 102)), *each(5, ("mg_ancient_oak", 58, 96), ("mg_ancient_oak", 98, 92)),
               *each(3, ("mg_white_rabbits", 70, 86), ("mg_white_rabbits", 40, 74)), *each(4, ("mg_owl_stump", 104, 24), ("mg_owl_stump", 60, 24)), *each(5, ("md_bed_door", 84, 20), ("mg_silver_birch", 118, 26), ("mg_silver_birch", 38, 34))],
     bits=[("mg_star_flowers", 1), ("mg_gold_flowers", 1)], chests=[(30, 74), (148, 100), (122, 40)],
@@ -172,7 +172,7 @@ PLANS[CELLAR] = dict(
     floors={"boards": (PL + "monastery_floor", .7), "flags": (CS + "cellar_flags", .72), "damp": (DW + "broken_cobble", .7), "carpet": ("caverns/ground/cv_g2_33", .9), "check": (DM + "checker_r", .72)},
     walls={"wall": (CS + "wall_cellar", .6)},
     glows=[("check", (255, 190, 120), 2.4, .16), ("pool", (255, 60, 70), 2.0, .2)],
-    bosses=[(44, 66, "The Cellarman, Who Only Sniffs"), (101, 66, "The Thirteenth Guest")], final="The Thirteenth Guest",
+    bosses=[(44, 66, "The Cellarman"), (101, 66, "The Thirteenth Guest")], final="The Thirteenth Guest",
     dressing=[*grid("banquet_table", 4, (90, 101, 112), (55, 78)), *grid("dm_chair", 3, (87, 94, 98, 105, 109, 115), (51, 82)), ("dm_throne", 116, 66, 4, "core"), *grid(("ip_keg_rack", "ip_keg_rack", "ip_barrel_stack"), 3, (78, 88, 98, 108, 118), (34, 100)), *each(4, ("bbc_candelabra", 84, 66), ("bbc_candelabra", 118, 66), ("candelabra", 101, 46), ("candelabra", 101, 86)),
               *each(4, ("worgen_gargoyle", 72, 54), ("worgen_gargoyle", 72, 78), ("worgen_gargoyle", 128, 48), ("worgen_gargoyle", 128, 84)), *each(3, ("ip_tap", 30, 58), ("ip_tap", 52, 58), ("ip_keg_rack", 30, 32), ("ip_strongbox", 38, 32), ("ip_keg_rack", 34, 102), ("ip_trunk", 144, 56)),
               *each(4, ("uc_coffin_stack", 144, 78), ("ip_wardrobe", 16, 58))],
@@ -237,7 +237,7 @@ PLANS[CONFESS] = dict(
     floors={"flag": (PL + "scarlet_flag", .8), "red": (PL + "monastery_floor", .62), "runner": (PL + "cathedral_runner", .9), "mess": (DW + "stain_rings", .75)},
     walls={"wall": (DM + "wall_r", .5)},
     glows=[("mess", (180, 90, 255), 2.6, .2), ("pool", (150, 90, 230), 2.4, .25), ("runner", (255, 170, 110), 1.6, .08)],
-    bosses=[(65, 92, "The Father Who Heard It All"), (65, 40, "Everything You Ever Said in There")], final="Everything You Ever Said in There",
+    bosses=[(65, 92, "The Weary Confessor"), (65, 40, "The Confessional Voice")], final="The Confessional Voice",
     dressing=[*grid("ip_wardrobe", 4, (34, 44, 86, 96), (120, 134)), *ring("ip_candelabra", 3, 65, 40, 34, 24, (30, 90, 150, 210, 270, 330)), *each(5, ("uc_sewer_outlet", 65, 12), ("sm_stone_column", 52, 66), ("sm_stone_column", 78, 66)),
               *each(3, ("ip_bench", 52, 126), ("ip_bench", 78, 126), ("ip_bench", 52, 134), ("ip_bench", 78, 134)), *each(4, ("ip_statue", 54, 84), ("ip_statue", 76, 84))],
     bits=[], chests=[(12, 124), (118, 78), (100, 28)],
@@ -266,7 +266,7 @@ PLANS[CELL] = dict(
     floors={"slab": (SK + "sk_ancient_slabs", .75), "bronze": (SK + "sk_ancient_bronze", .8), "white": (SK + "kh_white_marble_clean", .8), "rune": (SK + "sk_ancient_inlay", .9), "rug": (CS + "patchwork_rugs", 1.0)},
     walls={"wall": (SK + "sk_ancient_wall", .55)},
     glows=[("rune", (130, 190, 255), 3.0, .24), ("bronze", (255, 210, 130), 1.6, .08)],
-    bosses=[(82, 22, "The Warden of an Empty Room"), (82, 80, "The Escapee, Back for Its Blanket")], final="The Escapee, Back for Its Blanket",
+    bosses=[(82, 22, "The Warden of an Empty Room"), (82, 80, "The Escapee")], final="The Escapee",
     dressing=[*[("sk_lantern_pillar", *_on(41, d), 5, "core") for d in (0, 45, 90, 135, 180)], *[("ab_knight_statue", *_on(65, d), 5, "core") for d in (15, 65, 115, 165, 195, 225, 315, 345)],
               *each(4, ("ip_cot", 82, 72), ("ip_washstand", 72, 74), ("ip_stool", 92, 74)), *each(4, ("ab_war_table", 82, 13), ("ab_officer_chair", 70, 16)), *each(5, ("sk_giant_gear", 12, 128), ("sk_dormant_golem", 152, 128))],
     bits=[], chests=[(12, 135), (152, 135), (96, 16)],
@@ -290,7 +290,7 @@ PLANS[UPSIDE] = dict(
     floors={"plate": (SK + "ab_iron_plates", .8), "grate": (SK + "ab_forge_grate", .85), "hazard": (SK + "ab_hazard_bronze", .85), "glass": (SK + "ab_sky_glass", .8), "hot": (SK + "ab_molten_cracks", 1.0)},
     walls={"wall": (SK + "ff_void", .75)},
     glows=[("hot", (255, 140, 60), 4.0, .4), ("glass", (120, 180, 255), 2.0, .14), ("hazard", (255, 200, 90), 1.4, .06)],
-    bosses=[(56, 42, "The Hauler That Let Go"), (132, 60, "Inspector Vauss, Still Falling")], final="Inspector Vauss, Still Falling",
+    bosses=[(56, 42, "The Runaway Hauler"), (132, 60, "Inspector Vauss")], final="Inspector Vauss",
     dressing=[*each(4, ("ab_crucible", 24, 104), ("ab_furnace", 40, 92), ("ab_workbench", 48, 100), ("ab_conveyor", 30, 112), ("ab_limb_rack", 84, 114), ("ab_test_core", 24, 32), ("ab_casting_mould", 52, 30), ("ab_quench_tank", 60, 56)),
               *each(5, ("ab_ship_ribs", 92, 22), ("ab_shield_dome", 144, 44), ("ab_ship_ribs", 146, 78)), *each(3, ("ab_armour_rack", 118, 70), ("ab_training_dummy", 122, 80), ("ab_rivet_bin", 84, 76), ("ab_ore_cart", 138, 114))],
     bits=[("ab_chain_coil", 1)], chests=[(136, 117), (84, 80), (150, 60)],
@@ -299,13 +299,13 @@ PLANS[UPSIDE] = dict(
 # ------------------------------------------------------------------------------------------------ who's in them
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 CW, CI, TB = "Crust-Walker", "Bathwater Cinder", "Trogg With a Bucket"
-SW, SG, PM, CS_ = "Sleepwalker, Long Lost", "Doe With No Shadow", "Drowse-Moth", "Ram That Isn't Real"
+SW, SG, PM, CS_ = "Lost Sleepwalker", "Doe With No Shadow", "Drowse-Moth", "Dream Ram"
 DG, UT, WP, SV = "Dinner Guest, Seated", "Worg From Under the Table", "Shade With the Good Bottle", "Spilled Vintage"
-NS, SS, PC, LW = "Stranded Naga", "Sentinel Who Didn't Notice", "Puddle Crab", "Leftover Water"
+NS, SS, PC, LW = "Stranded Naga", "Sleeping Sentinel", "Puddle Crab", "Leftover Water"
 UV, FC, RL, QP = "Unreturned Volumes", "Fine Collector", "Reader at the Back of the Queue", "Shushing Sentinel"
 PL_, SL, LL, CC = "Penitent With a Lamp", "Small Lie", "Large Lie", "The Father's Clerk"
-WF, SKY, LI, HD = "Sentinel Facing In", "Keeper of the Spare Key", "Lamp That Looks Inward", "Headcount Drone"
-DW_, DC, FS, CG = "Drone, Wrong Way Up", "Dropped Construct", "Falling Stock", "Loose Gear"
+WF, SKY, LI, HD = "Sentinel Facing In", "Keeper of the Spare Key", "Inward Lamp", "Headcount Drone"
+DW_, DC, FS, CG = "Upturned Drone", "Dropped Construct", "Falling Stock", "Loose Gear"
 TRASH = {
     LAKE: [(75, 108, (TB, CI, TB, TB)), (50, 84, (CW, CI, CW, CI)), (100, 78, (CW, CW, TB, CI)), (46, 66, (CI, CI, CW, TB, CI)), (54, 16, (CW, CI, CW, CW)), (92, 24, (CI, CW, CI, CW, CI))],
     WAKING: [(82, 136, (SW, PM, SW, PM)), (70, 100, (SG, PM, SG, CS_)), (42, 82, (SW, SW, CS_, PM)), (122, 108, (CS_, CS_, SG, PM)), (138, 70, (PM, SG, PM, SW)), (44, 54, (SG, SW, PM, SG)), (106, 40, (SW, SG, SW, PM, CS_))],

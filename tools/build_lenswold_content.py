@@ -12,7 +12,7 @@ docs/lenswold_brief.md. Kyle, 28 Nov 2026, on what you fight: all four, "Runaway
       The Orrery Gardens       the constructs tending the gardens four hundred years out of date: clockwork owls,
                                orrery arms, topiary sentinels, overgrown topiary     rare: Head Gardener Unit Seven
       The Specimen Steps       the escaped experiments: homunculi, botched experiments, feral familiars, glass-skinned
-                               specimens, loose lab hounds                          rare: The Thing in Case Twelve
+                               specimens, loose lab hounds                          rare: Exhibit Twelve
       The Drift Platforms      the Gnawers, closer: underclimbers, hollowers, acid-spitters, plumb-line wisps
                                                                                      rare: The Underside Mother
       The Warden Line          the Ascendancy's cordon: legionaries, lancers, inquisitors, crate-haulers, gravity
@@ -112,7 +112,7 @@ ROSTER = {
     "Head Gardener Unit Seven": ("elemental_bruiser", 17, 17, 1.8, "cs_rare_unit_seven", "cs_orrery_construct",
                                  "rare", "physical", ["Great Shears", "Prune the Garden", "Held for Trimming",
                                                       "Four Centuries of Upkeep"]),
-    "The Thing in Case Twelve": ("elemental_bruiser", 18, 18, 1.8, "cs_rare_case_twelve", "cs_failed_experiment",
+    "Exhibit Twelve": ("elemental_bruiser", 18, 18, 1.8, "cs_rare_case_twelve", "cs_failed_experiment",
                                  "rare", "nature", ["Too Many Arms", "Splitting Seam", "Held in Something Wet",
                                                     "Out of the Case"]),
     "The Underside Mother":  ("beast_large", 19, 19, 1.8, "cs_rare_underside_mother", "cs_mite_mother", "rare",
@@ -214,7 +214,7 @@ TABLES = {
                                    "Overgrown Topiary": 3, "Head Gardener Unit Seven": 0},
             "The Specimen Steps": {"Escaped Homunculus": 5, "Botched Experiment": 3, "Feral Familiar": 4,
                                    "Glass-Skinned Specimen": 3, "Loose Lab Hound": 3,
-                                   "The Thing in Case Twelve": 0},
+                                   "Exhibit Twelve": 0},
             "The Drift Platforms": {"Gnawer Underclimber": 5, "Gnawer Hollower": 3, "Gnawer Acid-Spitter": 3,
                                     "Plumb-Line Wisp": 3, "The Underside Mother": 0},
             "The Warden Line": {"Warden Line Legionary": 5, "Warden Line Lancer": 3, "Warden Line Inquisitor": 3,
@@ -233,7 +233,7 @@ POOLS = {
         ("Gardener's Brass Gauntlets", "hands", "of the Bear", ("a", "plate"), "str_physical"),
         ("Topiary-Trimmed Mantle", "shoulder", "of the Owl", ("a", "cloth"), "spi_healer"),
         ("Clockwork Seed Pouch", "trinket", "of Intellect", None, "int_caster")],
-    "The Thing in Case Twelve": [
+    "Exhibit Twelve": [
         ("Specimen Jar Lid", "off_hand", "of the Owl", ("w", "shield"), "str_int_hybrid"),
         ("Specimen Label Pendant", "neck", "of Intellect", None, "int_caster"),
         ("Brine-Soaked Wraps", "wrist", "of the Monkey", ("a", "leather"), "agi_physical"),

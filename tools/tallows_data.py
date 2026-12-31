@@ -33,7 +33,7 @@ ROSTER = {
     "Soot Curl": _m("elemental_caster", 38, 39, "kw_soot_curl", "caster", "shadow", ["Curls Around You", "In Your Mouth", "More"]),
     "Runoff": _m("elemental_bruiser", 38, 39, "kw_wax_brute", "bruiser", "fire", ["Slops", "Scalds", "Walks Downhill"]),
     "Old Drizzle": _m("beast_large", 39, 39, "kw_old_drizzle", "rare", "fire", ["Leans on You", "Sixty Flames", "Older Than the Inn", "Goes Over"], mult=1.7),
-    "The Bee Who's in Charge": _m("beast_fast", 39, 39, "kw_bee_in_charge", "rare", "nature", ["Very Calm Sting", "Tells You What to Do", "The Cold Note", "Everybody, Now"], mult=1.7),
+    "The Head Bee": _m("beast_fast", 39, 39, "kw_bee_in_charge", "rare", "nature", ["Very Calm Sting", "Tells You What to Do", "The Cold Note", "Everybody, Now"], mult=1.7),
     # ---------------------------------------------------------------- the Long Gutter
     "King's Snuffer": _m("humanoid_rogue", 39, 41, "kw_snuffer", "warrior", "physical", ["Long Pole", "Pinches You Out", "Hooks Your Hat"], GUTTER),
     "Draft-Soot": _m("elemental_caster", 39, 41, "kw_draft_soot", "caster", "frost", ["Blows Through You", "Cold in Your Mouth", "Still Wants More"], GUTTER),
@@ -45,23 +45,23 @@ ROSTER = {
     "Poured Guard": _m("elemental_bruiser", 39, 41, "kw_poured_guard", "warrior", "fire", ["Same Swing", "Same Swing Again", "Stands Where He's Put"], HOUSE),
     "Vat Hand": _m("humanoid_warrior", 39, 41, "kobold_1", "warrior", "fire", ["Ladle", "Hot Ladle", "Tips the Vat"], HOUSE),
     "Batch-Wax": _m("elemental_caster", 40, 41, "kw_batch_wax", "caster", "fire", ["Splashes", "Sets on You", "Finds Your Sleeve"], HOUSE),
-    "Sir Sconce, Who Has the Door": _m("humanoid_warrior", 39, 39, "kw_wax_knight", "boss", "physical", ["Candelabrum", "Your Name, Please", "Holds the Door"], HOUSE, 2.3),
-    "The Batch That Went Wrong": _m("elemental_bruiser", 40, 40, "kw_bad_batch", "boss", "fire", ["Forty at Once", "All in One Go", "Won't Come Off the Rack"], HOUSE, 2.3),
+    "Sir Sconce": _m("humanoid_warrior", 39, 39, "kw_wax_knight", "boss", "physical", ["Candelabrum", "Your Name, Please", "Holds the Door"], HOUSE, 2.3),
+    "The Bad Batch": _m("elemental_bruiser", 40, 40, "kw_bad_batch", "boss", "fire", ["Forty at Once", "All in One Go", "Won't Come Off the Rack"], HOUSE, 2.3),
     "Her Dusty Majesty": _m("beast_large", 40, 40, "kw_moth_queen", "boss", "nature", ["Wing-Dust", "Comes for the Light", "Eats the Curtains"], HOUSE, 2.4),
-    "Mother Dip, Who Makes Them All": _m("humanoid_caster", 41, 41, "kw_dipping_mother", "boss", "fire", ["Dips You", "Ten at a Time", "Twists the Wick"], HOUSE, 2.4),
+    "Mother Dip": _m("humanoid_caster", 41, 41, "kw_dipping_mother", "boss", "fire", ["Dips You", "Ten at a Time", "Twists the Wick"], HOUSE, 2.4),
     "King Guttering the Twentieth": _m("humanoid_caster", 41, 41, "kw_candle_king", "boss", "fire", ["Lights It Off Yours", "Somebody Else's Candle", "Leans Forward to See You"], HOUSE, 2.5),
     "The Last Inch": _m("elemental_caster", 41, 41, "kw_last_inch", "boss", "shadow", ["What's Left", "Won't Go Out", "Asks for One More"], HOUSE, 2.5),
     # ---------------------------------------------------------------- the Cold Stubs
     "Cold Stub": _m("undead_warrior", 38, 40, "kw_cold_stub", "warrior", "frost", ["Bumps Into You", "Cold Wax", "Looks for Its Saucer"], STUBS),
     "Smoulder": _m("elemental_caster", 38, 40, "kw_smoulder", "caster", "shadow", ["Smokes", "Catches Again", "Gets in Your Eyes"], STUBS),
-    "The Smoke That Stayed": _m("elemental_caster", 40, 40, "kw_smoke_stayed", "boss", "shadow", ["Breathes You In", "Lies on the Shelf", "Settles"], STUBS, 2.3),
+    "The Lingering Smoke": _m("elemental_caster", 40, 40, "kw_smoke_stayed", "boss", "shadow", ["Breathes You In", "Lies on the Shelf", "Settles"], STUBS, 2.3),
 }
-HEAVY = {"Sir Sconce, Who Has the Door": "Shown Out", "The Batch That Went Wrong": "The Whole Rack", "Her Dusty Majesty": "Lands on You", "Mother Dip, Who Makes Them All": "All Eight Hands", "King Guttering the Twentieth": "All Twenty", "The Last Inch": "One More Inch", "The Smoke That Stayed": "Every Breath"}
+HEAVY = {"Sir Sconce": "Shown Out", "The Bad Batch": "The Whole Rack", "Her Dusty Majesty": "Lands on You", "Mother Dip": "All Eight Hands", "King Guttering the Twentieth": "All Twenty", "The Last Inch": "One More Inch", "The Lingering Smoke": "Every Breath"}
 HEROIC_ONLY = ("The Last Inch",)
 TABLES = {
     WAX: {"open_zone": {"Tallow Slug": 4, "Singed Moth": 3, "Runoff": 2}, "subzones": {
         "Wick End": None, "The Dark Door": {"Tallow Slug": 7}, "The Wickwood": {"Singed Moth": 5, "Soot Curl": 4}, "The First Flame": {"Runoff": 5, "Tallow Slug": 3}, "The Slow Fall": {"Runoff": 7}, "The Saucers": {"Crusted Digger": 6, "Tallow Slug": 2, "Old Drizzle": 0},
-        "The Honey Hill": {"Amber Drone": 8, "The Bee Who's in Charge": 0}, "Saucer Lane": {"Crusted Digger": 4, "Singed Moth": 3}}},
+        "The Honey Hill": {"Amber Drone": 8, "The Head Bee": 0}, "Saucer Lane": {"Crusted Digger": 4, "Singed Moth": 3}}},
     GUTTER: {"open_zone": {"King's Snuffer": 3, "Draft-Soot": 3, "Cold Runoff": 2}, "subzones": {
         "The Counting Gate": {"King's Snuffer": 8, "Captain Pinch": 0}, "The Unlit Rows": {"Gone-Out": 9}, "The Snuffed Flame": {"Gone-Out": 3, "Draft-Soot": 4}, "The Bend": {"King's Snuffer": 3, "Draft-Soot": 3, "Forty Winks": 0}, "The Dipping Yard": {"King's Snuffer": 5, "Cold Runoff": 3}, "The Draft": {"Draft-Soot": 8}}},
 }
@@ -81,27 +81,27 @@ def _w(k):
 
 POOLS = {
     "Old Drizzle": [("Drizzle's Candle Wand", "ranged", "of the Sorcerer", _w("wand"), I), ("Slow-Going Sabatons", "feet", "of the Defender", _a("plate"), S), ("Trail-Slick Leggings", "legs", "of the Monkey", _a("leather"), A), ("Rolling Ring", "ring", "of the Prophet", None, H)],
-    "The Bee Who's in Charge": [("Sting of Authority", "main_hand", "of the Tiger", _w("dagger"), A), ("Uniform Sash", "waist", "of the Restorer", _a("cloth"), H), ("Amber-Hinged Shoulders", "shoulder", "of the Eagle", _a("mail"), Y), ("Bottled Cold Note", "neck", "of the Invoker", None, I)],
+    "The Head Bee": [("Sting of Authority", "main_hand", "of the Tiger", _w("dagger"), A), ("Uniform Sash", "waist", "of the Restorer", _a("cloth"), H), ("Amber-Hinged Shoulders", "shoulder", "of the Eagle", _a("mail"), Y), ("Bottled Cold Note", "neck", "of the Invoker", None, I)],
     "Captain Pinch": [("Pinch's Two-Finger Gloves", "hands", "of the Tiger", _a("leather"), A), ("Pinch's Own Long Pole", "two_hand", "of the Hunt", _w("polearm"), A), ("Captain's Measuring Belt", "waist", "of the Champion", _a("plate"), S), ("Reading-Light Circlet", "head", "of the Sorcerer", _a("cloth"), I)],
     "Forty Winks": [("Kindly Blanket", "back", "of the Defender", _a("cloth"), S), ("Barn-Door Shield", "off_hand", "of the Champion", _w("shield"), S), ("Bad-Dream Grips", "hands", "of the Hunt", _a("mail"), A), ("Nap-Time Slippers", "feet", "of the Restorer", _a("cloth"), H)],
-    "Sir Sconce, Who Has the Door": [("Sconce's Good Candelabrum", "main_hand", "of the Defender", _w("mace_1h"), S), ("Doorman's Poured Breastplate", "chest", "of the Champion", _a("plate"), S), ("Coat Closet Bow", "ranged", "of the Hunt", _w("bow"), A), ("Doorman's White Gloves", "hands", "of the Restorer", _a("cloth"), H)],
-    "The Batch That Went Wrong": [("Candle Rack Taper", "off_hand", "of the Sorcerer", None, I), ("Rooted Greaves", "legs", "of the Defender", _a("plate"), S), ("Wax-Coated Hauberk", "chest", "of the Eagle", _a("mail"), Y), ("Candle Rack Iron", "two_hand", "of the Champion", _w("axe_2h"), S)],
+    "Sir Sconce": [("Sconce's Good Candelabrum", "main_hand", "of the Defender", _w("mace_1h"), S), ("Doorman's Poured Breastplate", "chest", "of the Champion", _a("plate"), S), ("Coat Closet Bow", "ranged", "of the Hunt", _w("bow"), A), ("Doorman's White Gloves", "hands", "of the Restorer", _a("cloth"), H)],
+    "The Bad Batch": [("Candle Rack Taper", "off_hand", "of the Sorcerer", None, I), ("Rooted Greaves", "legs", "of the Defender", _a("plate"), S), ("Wax-Coated Hauberk", "chest", "of the Eagle", _a("mail"), Y), ("Candle Rack Iron", "two_hand", "of the Champion", _w("axe_2h"), S)],
     "Her Dusty Majesty": [("Mantle of False Flames", "shoulder", "of the Invoker", _a("cloth"), I), ("Majesty's Moth-Silk Hood", "head", "of the Monkey", _a("leather"), A), ("Rafter-Dust Cloak", "back", "of the Prophet", _a("cloth"), H), ("Feeler-Blade", "main_hand", "of the Hunt", _w("sword_1h"), A)],
-    "Mother Dip, Who Makes Them All": [("Dipper's Wire Bracers", "wrist", "of the Tiger", _a("leather"), A), ("Mother's Waxed Apron", "chest", "of the Restorer", _a("cloth"), H), ("Ladle of the Long Room", "main_hand", "of the Eagle", _w("mace_1h"), X), ("Ninth Hand's Ring", "ring", "of the Sorcerer", None, I)],
+    "Mother Dip": [("Dipper's Wire Bracers", "wrist", "of the Tiger", _a("leather"), A), ("Mother's Waxed Apron", "chest", "of the Restorer", _a("cloth"), H), ("Ladle of the Long Room", "main_hand", "of the Eagle", _w("mace_1h"), X), ("Ninth Hand's Ring", "ring", "of the Sorcerer", None, I)],
     "King Guttering the Twentieth": [("One-Candle Crown", "head", "of the Prophet", _a("mail"), H), ("Staff of the King's Share", "two_hand", "of the Sorcerer", _w("staff"), I), ("Wax-Blind Helm", "head", "of the Champion", _a("plate"), S), ("Twentieth Breeches", "legs", "of the Hunt", _a("leather"), A)],
     "The Last Inch": [("Fading Light Pendant", "neck", "of the Restorer", None, H), ("Inch-Long Dagger", "main_hand", "of the Invoker", _w("dagger"), I), ("Smoke-Edged Greatsword", "two_hand", "of the Champion", _w("sword_2h"), S), ("Bracers of One More Night", "wrist", "of the Hunt", _a("mail"), A)],
-    "The Smoke That Stayed": [("Oldest Shelf Shroud", "back", "of the Invoker", _a("cloth"), I), ("Saucer-Bottom Buckler", "off_hand", "of the Eagle", _w("shield"), X), ("Scentless Boots", "feet", "of the Monkey", _a("leather"), A), ("Breathless Band", "ring", "of the Defender", None, S)],
+    "The Lingering Smoke": [("Oldest Shelf Shroud", "back", "of the Invoker", _a("cloth"), I), ("Saucer-Bottom Buckler", "off_hand", "of the Eagle", _w("shield"), X), ("Scentless Boots", "feet", "of the Monkey", _a("leather"), A), ("Breathless Band", "ring", "of the Defender", None, S)],
 }
 LORE = {
     HOUSE: "Every kobold in the Tallows was thought of in this house, once, by somebody with wax up to their elbows. You'd get word that there was a baby coming, and you'd dip a candle for it. Nobody's dipped one in two years. The vats are still hot, though.",
     STUBS: "When somebody's candle burns right down, they bring what's left of it here, and they put it in a saucer. There are three thousand years of saucers. Everybody used to come on a Sunday with a cloth.",
-    "Sir Sconce, Who Has the Door": "He's had the door for sixty years. He used to hold your umbrella. When the King told him that nobody was to come in, he said, 'Very good, sir,' and he's been unhappy about it ever since.",
-    "The Batch That Went Wrong": "You're supposed to think of something kind while you're dipping. The woman who dipped this one had just had some bad news.",
+    "Sir Sconce": "He's had the door for sixty years. He used to hold your umbrella. When the King told him that nobody was to come in, he said, 'Very good, sir,' and he's been unhappy about it ever since.",
+    "The Bad Batch": "You're supposed to think of something kind while you're dipping. The woman who dipped this one had just had some bad news.",
     "Her Dusty Majesty": "She came in at a window, when she was no bigger than your paw, because there was a light on. There's always a light on. She's never had a reason to leave.",
-    "Mother Dip, Who Makes Them All": "She could dip ten at a time, and think of something different for every one. Her hands went, so she made some more. She's got eight of those now, and she doesn't have to think of anything.",
+    "Mother Dip": "She could dip ten at a time, and think of something different for every one. Her hands went, so she made some more. She's got eight of those now, and she doesn't have to think of anything.",
     "King Guttering the Twentieth": "He was nine when they crowned him. He found out what a king was for on the night that his own candle got low, and there was another one on the table, and nobody was looking.",
     "The Last Inch": "He put his own one away in a box, years ago, so that it'd last. It's been burning in there all by itself. It isn't his anymore.",
-    "The Smoke That Stayed": "It's what's left when three thousand years of people have gone out. Most of it goes up. This went along the shelf.",
+    "The Lingering Smoke": "It's what's left when three thousand years of people have gone out. Most of it goes up. This went along the shelf.",
 }
 TOWN = dict(
     map=TW, inn="tal_innkeeper", trainers={"tal_cook": ["cooking", "fishing"], "tal_herbs": ["herbalism", "alchemy"], "tal_smith": ["blacksmithing", "mining"], "tal_hide": ["leatherworking", "skinning"]},

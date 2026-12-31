@@ -203,7 +203,7 @@
       "zone": "haugland",
       "level_min": 60,
       "level_max": 60,
-      "description": "There's a ring of stones round the foot of every mound. It's what holds the hill up. You'll see them all over the downs now, and they're not round anything. They're out for a *walk*. Somebody's called them up. He'll have told them that they could have a say, if they'd only come and stand where he put them. I can't blame them, poor things, they've been holding up other people for a thousand years. But you can't have a vote if you haven't had a life, it isn't sense. Every Kerbstone That Moved has got a turning stone on it somewhere, tucked in where its elbow would be. Yrsa wants them back. She'll not have a vote off any of them until she's got eight. And I'll tell you what you'll find while you're looking. It'll be thanes. Those are people who *have* got a grave, and they've been told to get out of it and stand about. If there's one in your way then put him down as gently as he'll let you. He'll be somebody's.",
+      "description": "There's a ring of stones round the foot of every mound. It's what holds the hill up. You'll see them all over the downs now, and they're not round anything. They're out for a *walk*. Somebody's called them up. He'll have told them that they could have a say, if they'd only come and stand where he put them. I can't blame them, poor things, they've been holding up other people for a thousand years. But you can't have a vote if you haven't had a life, it isn't sense. Every Walking Kerbstone has got a turning stone on it somewhere, tucked in where its elbow would be. Yrsa wants them back. She'll not have a vote off any of them until she's got eight. And I'll tell you what you'll find while you're looking. It'll be thanes. Those are people who *have* got a grave, and they've been told to get out of it and stand about. If there's one in your way then put him down as gently as he'll let you. He'll be somebody's.",
       "objectives": [
         {
           "type": "fetch",
@@ -517,17 +517,17 @@
       "zone": "haugland",
       "level_min": 60,
       "level_max": 60,
-      "description": "I'm the gravedigger. I know I'm young for it. My gran did it, and her back went. I've got the key to the Long Barrow, only I'm not supposed to use it, so I'm going to put it down here and look at that bird. It's a passage, with rooms off to both sides. They all are. There's a doorkeeper. He'll want your name, and don't give it to him, he'll write it on something. Then there are Two Kings in the One Bed. They were brothers. They both died on the same day, and there was only the one mound dug, and nobody could agree whose it was. So they were put in together, and they've been having it out ever since. Skuli's got both of their votes, he's told each one that the other's voting against. And there's a room where he does his counting. I went in there once to sweep, and I put my light down on something, and it moved over to make room. You'd better see to all three.",
+      "description": "I'm the gravedigger. I know I'm young for it. My gran did it, and her back went. I've got the key to the Long Barrow, only I'm not supposed to use it, so I'm going to put it down here and look at that bird. It's a passage, with rooms off to both sides. They all are. There's a doorkeeper. He'll want your name, and don't give it to him, he'll write it on something. Then there are The Two Buried Kings. They were brothers. They both died on the same day, and there was only the one mound dug, and nobody could agree whose it was. So they were put in together, and they've been having it out ever since. Skuli's got both of their votes, he's told each one that the other's voting against. And there's a room where he does his counting. I went in there once to sweep, and I put my light down on something, and it moved over to make room. You'd better see to all three.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Doorkeeper, Who Wants Your Name",
+          "target": "The Doorkeeper",
           "count": 1,
           "zone": "long_barrow"
         },
         {
           "type": "kill_boss",
-          "target": "Two Kings in the One Bed",
+          "target": "The Two Buried Kings",
           "count": 1,
           "zone": "long_barrow"
         },
@@ -631,7 +631,7 @@
         },
         {
           "type": "kill_boss",
-          "target": "King Skuli, Who's Got the Votes",
+          "target": "King Skuli",
           "count": 1,
           "zone": "long_barrow:_the_house_of_kings"
         }
@@ -821,7 +821,7 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "What's Been at the Ropes",
+          "target": "The Rope Gnawer",
           "count": 1,
           "zone": "hanging_graves"
         },
@@ -1582,7 +1582,7 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Ram That Nobody's Shorn",
+          "target": "The Unshorn Ram",
           "count": 1,
           "zone": "haugland"
         }
@@ -1890,7 +1890,7 @@
         },
         {
           "type": "kill",
-          "target": "Kerbstone That Moved",
+          "target": "Walking Kerbstone",
           "count": 5,
           "zone": "haugland"
         }
@@ -1981,7 +1981,7 @@
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Horse He Was Buried With",
+          "target": "The Burial Horse",
           "count": 1,
           "zone": "haugland"
         }

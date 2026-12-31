@@ -215,10 +215,10 @@ def build():
     A(Q("lzx_case_twelve", "Case Twelve", DEAN, 17, 18, "Case-Twelve",
         "The Athenaeum's specimen register survives in the college library, and I've read it. Case Twelve was marked "
         "for destruction the winter the doors shut, and the entry's never closed. The keeper on the steps says Case "
-        "Twelve is empty and the glass is broken outward. The Thing in Case Twelve is out on the Specimen Steps, and the "
+        "Twelve is empty and the glass is broken outward. Exhibit Twelve is out on the Specimen Steps, and the "
         "register doesn't say what it is, only that it should've been burned. Find it and finish what the scholars "
         "meant to do.",
-        [k("The Thing in Case Twelve", 1)],
+        [k("Exhibit Twelve", 1)],
         "It hides in the empty cases. Look in the ones nobody's counted.",
         "Then the entry can be closed, four hundred years late.\n\nThe Provost will say we've destroyed a specimen "
         "that could've taught us something. I'll say the people who caught it knew it better than we do, and they "

@@ -3,8 +3,8 @@ Hand-built: the Long Shadow's dungeon and its two caves (docs/long_shadow_brief.
 
 THE DROVER'S BOOT (184x172), level 29-31. He was a giant, and this was his camp. It's a sandstone overhang, black with his smoke. He sat down here to get a stone out of his boot, and
 that's the last that anybody knows.
-    The Mouth (the way in)     The Harness Store  1 Cobb, Who's Mending the Harness     The Sitting Stone  2 The Stone From His Boot     The Echo Gallery  3 The Echo, Which Won't Stop
-    The Overhang, with the ring of his fire  4 The Long Shadow, Getting Up     The Road Out (heroic only)  The Road, Which Goes On
+    The Mouth (the way in)     The Harness Store  1 Cobb the Harness-Mender     The Sitting Stone  2 The Stone From His Boot     The Echo Gallery  3 The Endless Echo
+    The Overhang, with the ring of his fire  4 The Rising Shadow     The Road Out (heroic only)  The Endless Road
 THE DROPPED CROOK (120x132), level 25-27 ..... his other crook, the one he lost: a long way up, and round
 THE COWBELL (124x124), level 28-30 ........... a bell on its strap, with the clapper hanging in it
 
@@ -47,7 +47,7 @@ PLANS[BOOT] = dict(
     links=[([(130, 150), (130, 166)], 13, "sand"), ([(130, 148), (122, 128), (114, 110)], 13, "sand"), ([(98, 108), (78, 118), (58, 116)], 13, "rock"), ([(38, 104), (32, 86), (38, 66)], 13, "rock"), ([(56, 46), (72, 34), (92, 34)], 13, "rock"), ([(114, 96), (116, 70), (116, 50)], 11, "rock"), ([(134, 100), (150, 92), (164, 86)], 9, "road")], more_doors=[FAST],
     pools=[], floors={"sand": (SN + "sn_packed_path", .86), "straw": (MU + "mu_den_straw", .86), "rock": (SN + "sn_polished_shelf", .74), "ash": ("deadwind/ground/dw_black_rock", 1.0), "road": (SN + "sn_packed_path", 1.05)},
     walls={"wall": (SN + "sn_layered_stone", .36)}, glows=[("road", (255, 220, 160), 5.0, .2), ("ash", (255, 160, 90), 3.0, .16)],
-    bosses=[(42, 116, "Cobb, Who's Mending the Harness"), (110, 102, "The Stone From His Boot"), (42, 48, "The Echo, Which Won't Stop"), (122, 36, "The Long Shadow, Getting Up")], heroic_bosses=[(168, 80, "The Road, Which Goes On")], final="The Long Shadow, Getting Up",
+    bosses=[(42, 116, "Cobb the Harness-Mender"), (110, 102, "The Stone From His Boot"), (42, 48, "The Endless Echo"), (122, 36, "The Rising Shadow")], heroic_bosses=[(168, 80, "The Endless Road")], final="The Rising Shadow",
     dressing=[*each(3, ("ip_crates", 22, 112), ("ip_barrel_stack", 60, 104), ("sn_plank_stack", 26, 130), ("sn_rope_coil", 56, 130)), *each(4, ("sn_cook_fire", 34, 102), ("sn_hide_frame", 48, 132)), *each(5, ("sn_anchor_post", 92, 24), ("sn_anchor_post", 148, 26), ("sn_anchor_post", 96, 44)), *each(4, ("sn_kodo_skull", 34, 36), ("sn_toppled_column", 130, 112))], bits=[], chests=[(18, 116), (134, 98), (30, 66)],
 )
 PLANS[CROOK] = dict(
@@ -56,7 +56,7 @@ PLANS[CROOK] = dict(
            "The Drip": room(lobes((98, 26, 13, 11)), "rock", edge=[("sn_boulder_red", 3)])},
     links=[([(76, 116), (76, 126)], 13, "rock"), ([(76, 110), (74, 90)], 13, "rock"), ([(56, 70), (44, 56), (40, 44)], 11, "rock"), ([(92, 64), (98, 46), (98, 34)], 9, "rock"), ([(88, 24), (64, 26)], 9, "rock")], pools=[(99, 22, 6, 4, 0)], water=("feralas/ground/fe_river_shallow", .9, "feralas/ground/fe_river_deep", .9), solid_pools=0.8,
     floors={"rock": (SN + "sn_polished_shelf", .74), "den": (MU + "mu_den_straw", .86)}, walls={"wall": (SN + "sn_layered_stone", .36)}, glows=[("den", (255, 200, 140), 3.0, .12)],
-    bosses=[(36, 32, "The Wolf He Never Caught")], final="The Wolf He Never Caught", fixed_spawns=False, dressing=[*each(5, ("sn_rib_bones", 26, 24), ("ds_kodo_ribcage", 48, 22)), *each(4, ("sn_water_trough", 60, 72), ("sn_hide_frame", 84, 70))], bits=[], chests=[(24, 40), (104, 32)],
+    bosses=[(36, 32, "The Uncaught Wolf")], final="The Uncaught Wolf", fixed_spawns=False, dressing=[*each(5, ("sn_rib_bones", 26, 24), ("ds_kodo_ribcage", 48, 22)), *each(4, ("sn_water_trough", 60, 72), ("sn_hide_frame", 84, 70))], bits=[], chests=[(24, 40), (104, 32)],
 )
 PLANS[BELL] = dict(
     seed=3503,

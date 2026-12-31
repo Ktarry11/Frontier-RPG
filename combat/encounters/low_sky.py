@@ -9,7 +9,7 @@ and heroic keeps them, harder, and adds one.
   The Astronomer Royal    One, Two, Three, a cast (interrupt); You Don't Count, a doom (curse); Fixed Point, a warned blow on the tank (brace); below 45% he starts again: assistants (kill them) and faster. Heroic: Royal
                           Correction, a healing absorb
   The First Star (heroic) Very Bright, all brace; Afterimage, stacks on the back row (dispel the magic); The Light Goes Out, a doom (dispel the magic)
-  Whoever Put the Cork In Bung, a warned blow (brace); Shuts the Door, slows the healer (curse). Heroic: Hammers, a cast
+  The Corker Bung, a warned blow (brace); Shuts the Door, slows the healer (curse). Heroic: Hammers, a cast
   Auntie                  Round and Round, holds somebody (burst them free); Sticky, stacks (dispel the magic); below 40% the little ones come to help (kill them)
 """
 from combat.encounters import boss
@@ -24,7 +24,7 @@ class NightPorter(Patterned):
              M("wall", "No Admittance", heroic=True, every=(0, 6), first=4, power=(0, -0.6), turns=2, thorns=(0, 0.25))]
 
 
-@boss("Miss Pinn, Who Does the Labels")
+@boss("Miss Pinn")
 class MissPinn(Patterned):
     KIT = (0.7, 0.82)                       # magic goes through a tank's armour
     MECHS = [M("remove", "Pinned", every=(8, 7), first=3, turns=(3, 3), free=(0.06, 0.08), dot=(0.2, 0.42), school="arcane"),
@@ -33,7 +33,7 @@ class MissPinn(Patterned):
              M("reflect", "Filed Under You", heroic=True, every=(0, 6), first=4, turns=2, power=(0, 0.4))]
 
 
-@boss("The Jar That Was Left Open")
+@boss("The Open Jar")
 class OpenJar(Patterned):
     KIT = (0.72, 0.78)
     PHASES = (0.4,)
@@ -44,7 +44,7 @@ class OpenJar(Patterned):
              M("absorb", "Lid On", heroic=True, every=(0, 6), first=5, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.55), school="nature")]
 
 
-@boss("The One That Wouldn't Keep Still")
+@boss("The Restless Specimen")
 class WouldntKeepStill(Patterned):
     PHASES = (0.4,)
     PHASE_LINES = ("He gets hold of the pin, and he pulls it out, and he hits you with it.",)
@@ -54,7 +54,7 @@ class WouldntKeepStill(Patterned):
              M("steal", "Straight Through You", heroic=True, every=(0, 6), first=4, turns=(0, 2), punish=(0, 8))]
 
 
-@boss("The Astronomer Royal, Still Counting")
+@boss("The Astronomer Royal")
 class AstronomerRoyal(Patterned):
     KIT = (0.72, 0.84)
     PHASES = (0.45,)
@@ -75,14 +75,14 @@ class FirstStar(Patterned):
              M("doom", "The Light Goes Out", every=(7, 6), first=5, turns=(3, 3), power=(0.6, 1.0), spill=(0.3, 0.5), dispel="magic", school="arcane")]
 
 
-@boss("Whoever Put the Cork In")
+@boss("The Corker")
 class Corker(Patterned):
     MECHS = [M("blow", "Bangs It In", at="tank", every=(5, 4), first=2, turns=2, power=(0.95, 2.1), spill=(0.2, 0.4)),
              M("slow", "Shuts the Door on You", at="healer", every=(6, 5), first=4, power=(35, 50), turns=(3, 4), dispel="curse", school="shadow"),
              M("cast", "Feels a Draft", heroic=True, every=(0, 5), first=3, window=2, power=(0, 0.9), school="frost", punish=(0, 10))]
 
 
-@boss("Auntie, Who's Nearly Done")
+@boss("Auntie")
 class Auntie(Patterned):
     KIT = (0.85, 0.74)
     PHASES = (0.4,)

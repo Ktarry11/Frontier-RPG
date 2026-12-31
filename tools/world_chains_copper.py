@@ -33,7 +33,7 @@ def add_copper(CHAINS, T):
                 "eleven different stories about how he lost it."),
         },
         creatures={
-            "The Shark That Got Bigger": dict(template="beast_large", level=(47, 47), kit="reef_predator",
+            "The Growing Shark": dict(template="beast_large", level=(47, 47), kit="reef_predator",
                                               sprite="coral_reef_shark", zones=["Southern Stranglethorn"],
                                               subs=["The Drowned Coast"], chance=0.4, boss=True, mult=1.8),
         },
@@ -198,7 +198,7 @@ def add_copper(CHAINS, T):
                      "that he'll be tickled to hear it was all true. There's just one thing that troubles her. The shark she "
                      "gutted had both its eyes, and Silas has always sworn that he got one of them back. So there's another. "
                      "The divers won't go near the Drowned Coast."),
-               objectives=[{"type": "kill_boss", "target": "The Shark That Got Bigger", "count": 1, "zone": "Southern Stranglethorn",
+               objectives=[{"type": "kill_boss", "target": "The Growing Shark", "count": 1, "zone": "Southern Stranglethorn",
                             "label": "Hunt the Shark That Got Bigger off the Drowned Coast"},
                            carry("wc_co_copper", "Take the copper to One-Eyed Silas")],
                accept=("If there's a ring in it, that's mine. If there's a foot in it, you can have that."),

@@ -33,11 +33,11 @@ ROSTER = {
     "Loose Afternoon": _m("elemental_caster", 22, 23, "ar_loose", "caster", "fire", ["Glare Off the Stone", "Straight in Your Eyes", "Wanders Into You"]),
     "Last Week's Dust": _m("elemental_bruiser", 22, 23, "ar_dust", "warrior", "nature", ["Grit in Your Teeth", "Goes Round and Round", "In Your Tea"]),
     "Early Owl": _m("beast_fast", 23, 24, "ar_owl", "beast", "physical", ["Eight Soft Claws", "Sees You First", "Up Too Soon"]),
-    "Dark That Came Early": _m("elemental_caster", 23, 24, "ar_dark", "caster", "shadow", ["Cold Fingers on Your Neck", "Puts Your Lamp Out", "No Farther Than Your Hand"]),
+    "Early Dark": _m("elemental_caster", 23, 24, "ar_dark", "caster", "shadow", ["Cold Fingers on Your Neck", "Puts Your Lamp Out", "No Farther Than Your Hand"]),
     "Ashlar Carter": _m("humanoid_warrior", 23, 24, "ar_cutter", "warrior", "physical", ["Haft of a Pick", "Elbow in the Ribs", "Says the Lady's Paid For It"]),
     "Hundred-Stripe": _m("beast_large", 23, 23, "ar_rare_ram", "rare", "physical", ["Great Curled Horns", "Stamps the Hill", "Down the Whole Hill", "Won't Give Up the Path"], mult=1.7),
     "Last to Land": _m("beast_fast", 23, 23, "ar_rare_vulture", "rare", "physical", ["Long Bald Beak", "Wing Like a Door", "Out of the Low Sun", "Waits Until You're Tired"], mult=1.7),
-    "Somebody's Tuesday": _m("elemental_caster", 24, 24, "ar_rare_dust", "rare", "arcane", ["Washing Day", "Bit of Rain", "Soup Again", "Nothing Much Happened"], mult=1.8),
+    "Lost Tuesday": _m("elemental_caster", 24, 24, "ar_rare_dust", "rare", "arcane", ["Washing Day", "Bit of Rain", "Soup Again", "Nothing Much Happened"], mult=1.8),
     # ---------------------------------------------------------------- the Long Evening
     "Ashlar Cutter": _m("humanoid_warrior", 23, 24, "ar_cutter", "warrior", "physical", ["Quarry Pick", "Chalk in Your Eyes", "Swings From the Hip"], QUARRY),
     "Ashlar Sifter": _m("elemental_bruiser", 23, 24, "ar_sifter", "warrior", "physical", ["Shakes You Out", "Heavy Tray", "Rattles the Fillings Out"], QUARRY),
@@ -45,7 +45,7 @@ ROSTER = {
     "Bit of an Afternoon": _m("elemental_caster", 23, 24, "ar_loose", "caster", "fire", ["White Glare", "Hot as a Griddle", "Won't Go Back in the Jar"], QUARRY),
     "Dark Off the Seam": _m("elemental_caster", 23, 24, "ar_dark", "caster", "shadow", ["Cold Fingers on Your Neck", "No Edges to It", "Right Behind You"], QUARRY),
     "Gangmaster Ulick Sorrell": _m("humanoid_warrior", 24, 24, "ar_boss_gang", "boss", "physical", ["Haft of a Pick", "Hobnail Boot", "Shouts Down the Hole"], QUARRY, 2.5),
-    "The Afternoon, Let Out": _m("elemental_caster", 24, 24, "ar_boss_noon", "boss", "fire", ["Broad Daylight", "Back of Your Neck", "Goes On and On"], QUARRY, 2.5),
+    "The Lost Afternoon": _m("elemental_caster", 24, 24, "ar_boss_noon", "boss", "fire", ["Broad Daylight", "Back of Your Neck", "Goes On and On"], QUARRY, 2.5),
     "The Riddling Engine": _m("elemental_bruiser", 24, 24, "ar_boss_sieve", "boss", "physical", ["Shakes the Floor", "Drops the Tray", "Fine Mesh"], QUARRY, 2.6),
     "Lady Honoria Ashlar": _m("humanoid_caster", 24, 24, "ar_boss_lady", "boss", "arcane", ["Looks at You Through a Jar", "Small Silver Hammer", "Outbids You"], QUARRY, 2.6),
     "The Night Underneath": _m("elemental_caster", 24, 24, "ar_boss_night", "boss", "shadow", ["Comes Up Over Your Boots", "Leans on the Lamp", "Older Than You"], QUARRY, 2.8),
@@ -53,19 +53,19 @@ ROSTER = {
     # ---------------------------------------------------------------- the caves
     "Bit of a Reel": _m("elemental_caster", 22, 23, "ar_loose", "caster", "fire", ["Spins You Round", "On Your Good Shoes", "Once More From the Top"], CUT),
     "Bride's Side Goat": _m("beast_large", 22, 23, "ar_goat", "beast", "physical", ["Head Down, Uninvited", "Ribbon in Its Teeth", "Ate the Flowers"], CUT),
-    "The Guest Who Stayed On": _m("elemental_caster", 23, 23, "ar_boss_guest", "boss", "arcane", ["Won't Hear of You Leaving", "One More Glass", "Takes Both Your Hands"], CUT, 2.4),
+    "The Overstaying Guest": _m("elemental_caster", 23, 23, "ar_boss_guest", "boss", "arcane", ["Won't Hear of You Leaving", "One More Glass", "Takes Both Your Hands"], CUT, 2.4),
     "Past the Third Prop": _m("elemental_caster", 23, 24, "ar_dark", "caster", "shadow", ["Cold Fingers on Your Neck", "Doesn't Answer", "Nearer Than It Was"], SHIFT),
     "Owl Down the Hole": _m("beast_fast", 23, 24, "ar_owl", "beast", "physical", ["Eight Soft Claws", "Hits the Roof", "Straight at Your Lamp"], SHIFT),
     "Old Wednesday": _m("beast_large", 24, 24, "ar_boss_wolf", "boss", "shadow", ["Bites the Light", "Walks All Round You", "Never Did Clock Off"], SHIFT, 2.4),
 }
-HEAVY = {"Gangmaster Ulick Sorrell": "Brings the Face Down", "The Afternoon, Let Out": "Three Hours of It", "The Riddling Engine": "Whole Hopper", "Lady Honoria Ashlar": "Sold", "The Night Underneath": "All the Way Up", "The Very First Evening": "Takes Your Breath Away",
-         "The Guest Who Stayed On": "Everybody Up", "Old Wednesday": "Pulls You Off the Path"}
+HEAVY = {"Gangmaster Ulick Sorrell": "Brings the Face Down", "The Lost Afternoon": "Three Hours of It", "The Riddling Engine": "Whole Hopper", "Lady Honoria Ashlar": "Sold", "The Night Underneath": "All the Way Up", "The Very First Evening": "Takes Your Breath Away",
+         "The Overstaying Guest": "Everybody Up", "Old Wednesday": "Pulls You Off the Path"}
 HEROIC_ONLY = ("The Very First Evening",)
 TABLES = {
     LAND: {"open_zone": {"Sundown Hare": 3, "Ochre Fox": 4, "Highband Goat": 3, "Stripeback Lizard": 3, "Evening Condor": 1}, "subzones": {
         "Ocaso": None, "The Doorstep": {"Sundown Hare": 4, "Ochre Fox": 4}, "The Blue Week": {"Band Viper": 5, "Highband Goat": 3, "Last to Land": 0}, "The Undated": {"Evening Condor": 5, "Highband Goat": 4, "Hundred-Stripe": 0},
-        "The Early Dark": {"Dark That Came Early": 6, "Early Owl": 5}, "Cutter's Row": {"Ashlar Carter": 6, "Last Week's Dust": 2}, "The Long Year": {"Stripeback Lizard": 5, "Band Viper": 2, "Sundown Hare": 2},
-        "The Sieves": {"Loose Afternoon": 5, "Last Week's Dust": 5, "Somebody's Tuesday": 0}}},
+        "The Early Dark": {"Early Dark": 6, "Early Owl": 5}, "Cutter's Row": {"Ashlar Carter": 6, "Last Week's Dust": 2}, "The Long Year": {"Stripeback Lizard": 5, "Band Viper": 2, "Sundown Hare": 2},
+        "The Sieves": {"Loose Afternoon": 5, "Last Week's Dust": 5, "Lost Tuesday": 0}}},
 }
 _N = {"herb_bruiseweed": 3, "herb_wild_steelbloom": 3, "herb_kingsblood": 2, "ore_tin": 3, "ore_iron": 4, "ore_silver": 2}
 NODES = {"arrebol": {"slots": 24, "active_percent": 0.42, "table": _N}}
@@ -83,14 +83,14 @@ def _w(k):
 POOLS = {
     "Hundred-Stripe": [("Ring Collector's Crown", "head", "of the Defender", _a("plate"), S), ("Ram's Horn Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Rainbow Fleece", "back", "of the Prophet", _a("cloth"), H), ("Hill-Path Hoofboots", "feet", "of the Monkey", _a("leather"), A)],
     "Last to Land": [("Sunset Quill", "ranged", "of the Invoker", _w("wand"), I), ("Condor-Shadow Spaulders", "shoulder", "of the Tiger", _a("leather"), A), ("Bracers of the Long Glide", "wrist", "of the Eagle", _a("mail"), Y), ("Ring Off Its Leg", "ring", "of the Hunt", None, A)],
-    "Somebody's Tuesday": [("Weekday Charm's Apron", "chest", "of the Restorer", _a("cloth"), H), ("Good Plain Ladle", "main_hand", "of the Champion", _w("mace_1h"), S), ("Stewpot Lid Shield", "off_hand", "of the Defender", _w("shield"), S), ("Peg-Bag Belt", "waist", "of the Sorcerer", _a("cloth"), I)],
+    "Lost Tuesday": [("Weekday Charm's Apron", "chest", "of the Restorer", _a("cloth"), H), ("Good Plain Ladle", "main_hand", "of the Champion", _w("mace_1h"), S), ("Stewpot Lid Shield", "off_hand", "of the Defender", _w("shield"), S), ("Peg-Bag Belt", "waist", "of the Sorcerer", _a("cloth"), I)],
     "Gangmaster Ulick Sorrell": [("Sorrell's Second-Best Pick", "two_hand", "of the Champion", _w("axe_2h"), S), ("Chalk-Line Girdle", "waist", "of the Eagle", _a("mail"), Y), ("Gangmaster's Legguards", "legs", "of the Tiger", _a("leather"), A), ("Foreman's Whistle", "neck", "of the Defender", None, S)],
-    "The Afternoon, Let Out": [("Staff of the Small Hours", "two_hand", "of the Invoker", _w("staff"), I), ("Sun-Bleached Straw Hat", "head", "of the Prophet", _a("cloth"), H), ("Hot-Stone Gauntlets", "hands", "of the Champion", _a("plate"), S), ("Bee-in-Amber Ring", "ring", "of the Eagle", None, X)],
+    "The Lost Afternoon": [("Staff of the Small Hours", "two_hand", "of the Invoker", _w("staff"), I), ("Sun-Bleached Straw Hat", "head", "of the Prophet", _a("cloth"), H), ("Hot-Stone Gauntlets", "hands", "of the Champion", _a("plate"), S), ("Bee-in-Amber Ring", "ring", "of the Eagle", None, X)],
     "The Riddling Engine": [("Prospector's Sieve Shield", "off_hand", "of the Defender", _w("shield"), S), ("Rattle-Pan Hauberk", "chest", "of the Eagle", _a("mail"), Y), ("Panner's Mace", "main_hand", "of the Champion", _w("mace_1h"), S), ("Panner's Lucky Nugget", "neck", "of the Sorcerer", None, I)],
     "Lady Honoria Ashlar": [("Silver Tapping Hammer", "main_hand", "of the Prophet", _w("mace_1h"), H), ("Ashlar's Viewing Gloves", "hands", "of the Sorcerer", _a("cloth"), I), ("Violet Hour Skirt", "legs", "of the Restorer", _a("cloth"), H), ("Auctioneer's Paperknife", "main_hand", "of the Tiger", _w("dagger"), A)],
     "The Night Underneath": [("Edge of the Black Seam", "main_hand", "of the Tiger", _w("sword_1h"), A), ("Plain Sunset Cloak", "back", "of the Monkey", _a("cloth"), A), ("Deepmine Breastplate", "chest", "of the Defender", _a("plate"), S), ("Night Walker's Hood", "head", "of the Sorcerer", _a("cloth"), I)],
     "The Very First Evening": [("Bow Bent Like the Sky", "ranged", "of the Hunt", _w("bow"), A), ("Slippers of the Low Sun", "feet", "of the Prophet", _a("cloth"), H), ("First Gold Pauldrons", "shoulder", "of the Champion", _a("plate"), S), ("Strange Amber Band", "ring", "of the Invoker", None, I)],
-    "The Guest Who Stayed On": [("Worn Dancing Shoes", "feet", "of the Monkey", _a("leather"), A), ("Orange-Blossom Circlet", "head", "of the Restorer", _a("cloth"), H), ("Cake Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Banquet Sash", "waist", "of the Champion", _a("plate"), S)],
+    "The Overstaying Guest": [("Worn Dancing Shoes", "feet", "of the Monkey", _a("leather"), A), ("Orange-Blossom Circlet", "head", "of the Restorer", _a("cloth"), H), ("Cake Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Banquet Sash", "waist", "of the Champion", _a("plate"), S)],
     "Old Wednesday": [("Lampbiter Axe", "main_hand", "of the Champion", _w("axe_1h"), S), ("Clock-Off Cape", "back", "of the Invoker", _a("cloth"), I), ("Pelt of the Dark Shift", "chest", "of the Tiger", _a("leather"), A), ("Lamp-Peg Rod", "two_hand", "of the Prophet", _w("staff"), H)],
 }
 LORE = {
@@ -98,12 +98,12 @@ LORE = {
     CUT: "Two people got married here, forty years ago, in the last week of a good summer. It was one of the finest evenings that there's ever been. It lay in the hill with the rest of them, and it did nobody any harm. Then somebody put a pick through it, looking for something to sell, and the music started up again where it had left off.",
     SHIFT: "The company's first shaft went in from the east side. It was no good, there was too much gray in it, and they'd have shut it on the Thursday. The Wednesday shift went down at six with eleven lamps. The dark was only ankle deep then. They all came home, and they'd every one of them left the lamp behind, and none of them would say why.",
     "Gangmaster Ulick Sorrell": "He can look at a hill and tell you to the inch where the money is. He hasn't been wrong about a gold yet. He was born in Ocaso, up behind the north tower, and there's a stripe that's his by rights. He dug it out himself, in the second year. He says that he got a fair price for it.",
-    "The Afternoon, Let Out": "It isn't an evening at all, and that was the trouble with it. It got in by mistake. There'd been a day when the sun simply wouldn't go down, and everybody was too hot to complain, and some of the afternoon settled along with the rest. It's been shut up in the dark for two hundred years, and it's got a great deal of afternoon left to do.",
+    "The Lost Afternoon": "It isn't an evening at all, and that was the trouble with it. It got in by mistake. There'd been a day when the sun simply wouldn't go down, and everybody was too hot to complain, and some of the afternoon settled along with the rest. It's been shut up in the dark for two hundred years, and it's got a great deal of afternoon left to do.",
     "The Riddling Engine": "You put a ton of hillside in at the top. It shakes it, and it goes on shaking it, and what comes through the last sieve would fit in a teacup, and it's worth more than the engine. Nobody's told it what counts as hillside. It had the foreman's lunch, and his chair, and after that they put a rail up.",
     "Lady Honoria Ashlar": "She's got two hundred and six of them, in a long room with the shutters closed. She'll open one after dinner. Her guests say how lovely, and they go home. She's never told any of them that she can't see color. She was born without it. She buys what other people cry at, and she sits there in the dark with the lid off, and she waits.",
     "The Night Underneath": "Before there was ever an evening, there was this. It wasn't waiting for anything. Then something bright went down behind a hill for the very first time, and it landed on top, and that was the end of having the place to itself. It isn't wicked, and it doesn't hate you. It's only that nobody's ever asked it in.",
     "The Very First Evening": "Nobody'd seen one. There wasn't anybody to see it, there was only a hill, and some grass, and the light going over sideways. It didn't know what color it ought to be, so it tried all of them. Every one that's come since has been a bit more sensible.",
-    "The Guest Who Stayed On": "Nobody could say whose side she was on. The bride's people thought that she was with the groom, and the groom's lot thought that she'd come with the band. She danced every dance. At the end of it the lamps were going out, and they were stacking the chairs, and she said, 'Oh, not yet.' And it wasn't.",
+    "The Overstaying Guest": "Nobody could say whose side she was on. The bride's people thought that she was with the groom, and the groom's lot thought that she'd come with the band. She danced every dance. At the end of it the lamps were going out, and they were stacking the chairs, and she said, 'Oh, not yet.' And it wasn't.",
     "Old Wednesday": "It was only a dark place at the back of the shaft, about as big as a dog. The men used to throw it a bit of their bread. It's had nobody to talk to since the Wednesday, and it's put on some size, and it still gets up when it hears boots. It thinks that you've come on shift.",
 }
 TOWN = dict(

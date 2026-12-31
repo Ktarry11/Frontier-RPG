@@ -18,16 +18,16 @@ AT = TW.SPOTS
 STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
     "Bleached Jackal": [("stmq_nose", "Somebody's Nose", "It's a big straight one. It's been carried about in something's mouth.")],
-    "Statue Without a Name": [("stmq_plate", "Name-Plate, Worn Smooth", "There was something on it. If you tip it to the light you can see that there was an H.")],
-    "Marble Scorpion": [("stmq_ear", "Ear, Pierced", "It's for the left side. There's a hole in it, for a ring.")],
+    "Statue Without a Name": [("stmq_plate", "Worn Name-Plate", "There was something on it. If you tip it to the light you can see that there was an H.")],
+    "Marble Scorpion": [("stmq_ear", "Pierced Ear", "It's for the left side. There's a hole in it, for a ring.")],
     "Whirl of Chips": [("stmq_chips", "Bag of Chips", "It's fingertips, mostly. They're very clean.")],
     "Chalk Vulture": [("stmq_beak", "Vulture's Pick of the Avenue", "It's got good taste. This is a chin.")],
 }
-CALLED = {"Marble Scorpion": "scorpion", "Bleached Jackal": "jackal", "Chalk Vulture": "vulture", "Whirl of Chips": "whirl", "Stray Camel": "camel", "Statue Without a Name": "statue", "One That He Didn't Finish": "finish", "The Stag That Nobody Carved": "stag", "The Worm in the Plinth": "worm", "The Hound at Somebody's Feet": "hound",
-          "The Hand on the Doorstep": "hand", "The Wheel That Nobody's Stopped": "wheel", "The Foreman, Set in Plaster": "foreman", "The King's Own Opinion": "opinion", "The First of Her": "first", "Husk the Wind Made": "husk", "What the Wind Was Making": "wind", "Chip With a Cross on It": "chip", "The Block That Didn't Want to Be Anybody": "block"}
+CALLED = {"Marble Scorpion": "scorpion", "Bleached Jackal": "jackal", "Chalk Vulture": "vulture", "Whirl of Chips": "whirl", "Stray Camel": "camel", "Statue Without a Name": "statue", "Unfinished Statue": "finish", "The Uncarved Stag": "stag", "The Worm in the Plinth": "worm", "The Marble Hound": "hound",
+          "The Hand on the Doorstep": "hand", "The Unstopped Wheel": "wheel", "The Foreman": "foreman", "The King's Own Opinion": "opinion", "The First Carving of Her": "first", "Windblown Husk": "husk", "The Wind's Carving": "wind", "Marked Chip": "chip", "The Stubborn Block": "block"}
 
 FIGHTS = {
-    "stm_eyes_shut": dict(zone=TW.NAME, at=AT["bench"], radius=6, level=60, waves=[["One That He Didn't Finish", "One That He Didn't Finish"], ["One That He Didn't Finish", "One That He Didn't Finish", "Statue Without a Name"], ["One That He Didn't Finish", "One That He Didn't Finish", "One That He Didn't Finish"]], where="Eilif's bench, at the end of the day",
+    "stm_eyes_shut": dict(zone=TW.NAME, at=AT["bench"], radius=6, level=60, waves=[["Unfinished Statue", "Unfinished Statue"], ["Unfinished Statue", "Unfinished Statue", "Statue Without a Name"], ["Unfinished Statue", "Unfinished Statue", "Unfinished Statue"]], where="Eilif's bench, at the end of the day",
                           intro="They've put his bench out in the square, where there's the last of the light. He's got his eyes shut. Dalla's told him that it's a game.\n\nThe whole town's come. They're all standing round in a ring, with their hats off, in the dust.\n\n\"She'd got a gap in her teeth,\" says Asgrid from the bakery. \"Just there, at the front. She could whistle through it.\"\n\nThe chisel moves.\n\nThere's somebody else at the back. She's a good deal taller than the houses. She's got her hands up over her face, and there are more of them behind her.",
                           between=["\"One eyebrow was higher than the other,\" says Torbrand. \"She always looked as if you'd said something stupid.\" \"I generally had,\" says Eilif, and he's smiling, and his eyes are still shut. The chisel hasn't stopped.", "They're leaning right in over the roofs. They're trying to see. You've got to shove one of them back off the bench with your shoulder. \"She burned everything,\" somebody's saying. \"She'd sing, and she'd forget, and she'd burn it.\""],
                           won="It's gone so quiet that you can hear the last chip hit the ground.\n\nEilif puts his thumb on her cheek. He runs it along, and down, and he stops at the corner of her mouth, and he takes off about as much as you'd get on a fingernail.\n\n\"There,\" he says.\n\nThey've taken their hands down, all of them, all the way back out into the dark. They're looking at her. You never saw anybody look so hard.\n\nThen there's a sort of a sigh, like when you pour out a sack. When you look up there's nobody there, and there's a little wind, and it's perfectly white all down the street."),
@@ -76,7 +76,7 @@ QUESTS = [
     Q("stm_twenty_four", "There Were Twenty-Four", GEST, "Row-Keeper's", 60, 60,
       "Have you counted them? You count them. I don't want to tell you, I want to see if you get the same. "
       "It's six to a row, and it's four rows. It's twenty-four, and it's been twenty-four since I took over from my uncle. And there's thirty-one. I'll come out at first light, and there's more of them. They're at the back, they get in between the others, and they stand still. You wouldn't notice. They've all got their hands up like that, so you can't see that there's nothing there. They're not ours. Ours are only roughed out, they're any old body. These are *somebody*. You'd know her again. It's the same woman, every one, down to how she's got her weight on the one hip. I spoke to her. I said, 'Are you all right, love?' And she leaned down to look at me. She put her hand under my chin. I've got a beard, thank goodness. You see if you can't get them to move along. They're ones that he didn't finish. Anybody can see that.",
-      [kill("One That He Didn't Finish", 8, zone=R)],
+      [kill("Unfinished Statue", 8, zone=R)],
       "Keep your chin down, and don't let her get hold of it.",
       "They just go to sand. They don't make a fuss.\n\nThere's a bit of one here. It's a hand, and look at that. That's the best hand that I ever saw. There's a scar on the thumb, where she'll have caught it on something. There's the mark where she wore a ring.\n\nThere's only one man alive who can do that. He's got a bench in the square. He said good morning to me yesterday, and he told me that he was going to do his wife.\n\nHe tells me that every day. We all just say, 'That'll be nice, Eilif.'\n\nYou talk to the girl. You talk to Dalla. And don't let him hear you.",
       R, nxt="stm_sweeps_up"),
@@ -97,7 +97,7 @@ QUESTS = [
     Q("stm_shelves", "She's Been Putting Up Shelves", SIGVOR, "Lip-Climber's", 60, 60,
       "You're from the town? I've been wanting to tell somebody, and I didn't want to be told that it was the sun. There's a light on in the King. "
       "I went up on his lip to have a look. I could see right the way back. There are *shelves* in there. There are shelves all up the inside of his head, and there's faces on them, dozens, and they've every one got a cloth under it. And there was a woman up there, the first of the lot, I'd say, a great big white one, with her back to me. She'd got Asta's face in her hands, and she was holding it up to the light, like you would with a dress. Then she put it on. And she stood there. And then she took it off, and she wiped it, and she put it back on the shelf, and she got down the next. It was the way that she did it. She was so *careful*. I came down, and I sat on his chin, and I had a good cry. You've got to go up through his left eye to get to her, and he's in there, or his opinion is, and it won't let you by without an argument.",
-      [boss("The King's Own Opinion", D), boss("The First of Her", D)],
+      [boss("The King's Own Opinion", D), boss("The First Carving of Her", D)],
       "Go in over the bottom lip. The top one's slippery.",
       "You've got them all? You've got them in a *sledge*? Mind that bump.\n\nWhat did she do, at the end? Did she say anything?\n\n'Was I nice?'\n\n(Sigvor looks up at the King for a while. There's no light in there now. He's looking at the sky, the way that he was supposed to.)\n\nI hope that you said yes.",
       R, nxt="stm_eyes_shut"),
@@ -141,7 +141,7 @@ QUESTS = [
     Q("stm_bit_of_a_noise", "The Last Man Left It Running", SIGVOR, "Night Shift's", 60, 60,
       "While you're in there, there's a noise. It isn't the humming, that's something else. It's more of a *whine*. It's been going on since before I was born. "
       "They hollowed him out, to save on the weight, and there were eighty masons lived in his cheeks. And they were paid by the year. There's a story that they never came out. I thought that it was only a story, until I put my ear on his jaw. There's a wheel in there. Somebody left it running, and it's been sharpening nothing at all for two hundred years, and it's worn right through the floor. I can feel it in my fillings. And there's a man *shouting*. He's in the right cheek, and it's ever so muffled. I think he's telling somebody to be careful. I'd like to be able to sit on his Majesty's chin with a sandwich, and not hear any of that. If the wheel's stopped, and somebody's told the foreman that it's dry now, I'd be ever so grateful.",
-      [boss("The Wheel That Nobody's Stopped", D), boss("The Foreman, Set in Plaster", D)],
+      [boss("The Unstopped Wheel", D), boss("The Foreman", D)],
       "Don't lean on anything that looks wet.",
       "Listen to that.\n\n(You both listen. There's nothing to hear, only a bird, somewhere up by his eyebrow.)\n\nThat's the first time in two hundred years that he's had any peace. I'll swear he's smiling. He was never carved to be smiling.\n\nWhat did you say to the foreman? You said, 'You can let go of it now'?\n\nI expect that he only wanted somebody to say it.",
       R),
@@ -169,28 +169,28 @@ QUESTS = [
     Q("stm_shoulders_are_good", "The Shoulders Are Very Good", FINNVARD, "Wind-Listener's", 60, 60,
       "You've got younger ears than I have. Put your head down there, on the sand. Can you hear it hum? "
       "It's under the big dune, off to the west. I used to sit out there with a girl, when I was courting. We'd hear it, and she said that it was the wind practicing. She was right! It got in underneath, a couple of hundred years back, and it's hollowed it all out, and I think that it's sorry. I think that it had a look at what it'd done. There's things that come up out of there at night, and they've got an arm, and they've got most of a coat, and they fall over. It's trying to make somebody. It's only ever known how to take off. It's got a big one down there now that it's been at for years, and it stood up on Thursday. It hasn't got a face, and it hasn't got any manners. You'll have to stop it. I don't like to ask it of you, when it's *trying*. And there's a husk or two for every night that it's been at it, so mind those.",
-      [boss("What the Wind Was Making", C), kill("Husk the Wind Made", 6, zone=C)],
+      [boss("The Wind's Carving", C), kill("Windblown Husk", 6, zone=C)],
       "Tell it that it did well. I know that it's only a wind.",
       "The shoulders were good? I thought that they would be. She always said that you ought to start with the shoulders.\n\nI had a listen, after. It's still humming. It's gone a bit higher.\n\nI think that it's starting on a smaller one.\n\nThat's how you've got to do it, you know. You don't begin with a person. I'd have told it, if I'd thought. You want to start with something that you can finish. You want to do a duck.",
       R),
     Q("stm_nobody_carved_it", "Naebody Carved It", ORLA, "Fairstone's", 60, 60,
       "Sit down, and dinnae speak. I've got tae get it down on paper before I lose it. "
       "I've been carving since I was nine. I've done kings. And I came up here, and I saw what these folk can do, and I put my hammers in the bag, and I've no' had them out. What's the use? And then this morning I was up behind the big face, having a wee sulk, and I saw it. It's a stag. It's as white as milk. It was standing up on the top of the dune, and I thought, 'Now *that's* the best thing here.' I went up tae see whose mark was on it. And it turned its head, for it's *alive*! There's naebody made it. It's just a beast. It's never been told that it's supposed tae be stone. I want tae do it, and I cannae get near. It's got antlers like a tree, and it came at me. And there's jackals sniffing after it, and I'll no' have that. If ye could see them off, and tire it out a bit, just so that it'll stand, I'd only need the ten minutes.",
-      [boss("The Stag That Nobody Carved", R), kill("Bleached Jackal", 5, zone=R)],
+      [boss("The Uncarved Stag", R), kill("Bleached Jackal", 5, zone=R)],
       "Dinnae hurt it more than ye must. I'll be needing the ears.",
       "Ye did it. It stood there on the ridge, blowing, wi' the sun coming through its lugs. It let me look for the whole ten minutes, and I'd have done it for five.\n\nI've got my hammers out. I've made a start.\n\n(It's about as big as your hand. It's only the head, and the neck, and the one ear that's turned toward you.)\n\nIt's no' as good as theirs. I dinnae care. I was that busy looking at it, I forgot tae mind.",
       R),
     Q("stm_eleven_chisels", "Eleven Chisels", ORLA, "Square-Block", 60, 60,
       "Would ye hold up that lamp? Now hit it. Use the wee hammer. (It goes *ting*, and it goes on doing it for some time.) D'ye hear that? "
       "That's the best block in the country. That's the best block that I've ever heard, and it's in the *Reject Pile*. They were going tae make a queen of it. They've broken eleven chisels on it, and there's a mason who's still got a limp. They put a cross on it, and they shoved it in the back. I went in tae see it. I just put my hand on it, and it *moved*. It sat down on my bag. It doesnae want tae be a queen! It doesnae want tae be anybody. I can understand that. But it's got the rest of them stirred up, all the wee chips wi' a cross on, and they've started rolling out intae the road. There was a cart. Somebody'll have tae go in there and have it out with it. If ye can knock it flat, then I'll see tae the rest.",
-      [boss("The Block That Didn't Want to Be Anybody", N), kill("Chip With a Cross on It", 6, zone=N)],
+      [boss("The Stubborn Block", N), kill("Marked Chip", 6, zone=N)],
       "Dinnae try and make it intae anything. That's what started it.",
       "It's lying down? It's lying *flat*? Then it's happy.\n\nI went and I had a word wi' the masons. I said, 'It's a block. It's the best there is. What's wrong wi' that?' They looked at me as if I'd two heads.\n\nIt's going in the square, by the well. It's just as it came out of the ground. It's the right height for sitting on, d'ye see, and the sun gets round tae it about four.\n\nThere were three old wives on it yesterday wi' their knitting. I put my hand on it, on the way past. It was *warm*.",
       R),
     Q("stm_good_dog", "He Hasn't Been Told to Stop", ASH, "Nobody's-Master's", 60, 60,
       "I wonder if you'd advise me. You look like somebody who's good with dogs. I was, once. They don't care for me now. It's the smell. "
       "There's a statue at the end of the Avenue, or there was. It was a lady. She's gone, there are only her shoes. But she'd been carved with a hound at her feet. He's still there. He's in very good condition. I think that he didn't need anybody to say his name, he knew it already. And he's guarding the *shoes*. He'll not let anyone past. He had the seat out of a mason's trousers. I went and I sat with him. I sat a good way off. He looked at me, and I looked at him, and I said, 'I know, old man. I went back as well.' He's been told to stay, you see. It's just that there's nobody left to tell him that he can stop. I'm afraid that you'd have to be quite firm. I can't do it. I haven't got the lips to whistle.",
-      [boss("The Hound at Somebody's Feet", R)],
+      [boss("The Marble Hound", R)],
       "I believe that the word's 'Free.' I had a terrier, once.",
       "I saw it all. I was behind a leg.\n\nYou said it, and he looked at the shoes, and he looked at you. And his *tail* went. It's granite, it took a piece out of the plinth.\n\nHe's followed me home. I can't think why. He's lying across the door of my room, and he weighs about four tons, and I can't get out.\n\nI haven't had anybody lie across my door since I died.\n\nI've been trying to think of what to call him, and I went and I asked at the wall. She thinks that it was 'Stay.'",
       R),
@@ -219,7 +219,7 @@ QUESTS = [
 
 # ==================================================================== the second round (29 Dec 2026): they open up behind the ones above, a few at a time
 FETCH_DROPS["Stray Camel"] = [("stmq_hair", "Handful of Soft Camel Hair", "He'd been hoping that somebody'd scratch him just there.")]
-FETCH_DROPS["Husk the Wind Made"] = [("stmq_soft", "Lump of Soft White Stone", "You can mark it with your thumbnail. It doesn't seem to mind.")]
+FETCH_DROPS["Windblown Husk"] = [("stmq_soft", "Lump of Soft White Stone", "You can mark it with your thumbnail. It doesn't seem to mind.")]
 FETCH_DROPS["Marble Scorpion"].append(("stmq_rose", "Desert Rose", "It's sand, that's all, and it's grown into petals. The scorpion had been wearing it."))
 FETCH_DROPS["Chalk Vulture"].append(("stmq_twig", "Beakful of Nest", "There's a chisel in it, and half a hat, and somebody's eyebrow."))
 TOPICS["stm_four_thousand_and_seven"] = {
@@ -252,7 +252,7 @@ QUESTS += [
     Q("stm_you_want_to_do_a_duck", "My First Carving", DALLA, "First-Timer's", 60, 60,
       "I've got to tell somebody. He's given me a *chisel*. He was going through his drawer, and he said, 'You've got good hands, whoever you are. What are you doing with a broom?' I'm twenty-four, and I've been here for eight years! "
       "I thought that I'd do a king. I'd got it all drawn out. And I went up to see old Finnvard, to do his windows, and he said, 'You want to start with something that you can finish. You want to do a duck.' I could have hit him. But I went home, and I looked at my king, and I couldn't even do his *ear*. So it's a duck. And I can't do it in marble, it'd take me until I was ninety. I want something soft. There's that stuff that the wind's been practicing with, in under the big dune. It makes up a husk of somebody every night, and it's like cutting cheese. They're not very pleased about being cut. If you could get me half a dozen good lumps, then I can spoil five.",
-      [kill("Husk the Wind Made", 7, zone=C), fetch("stmq_soft", 6)],
+      [kill("Windblown Husk", 7, zone=C), fetch("stmq_soft", 6)],
       "It doesn't matter if they're lumpy. I'm told that's how you know where the duck is.",
       "That's one gone. It was the neck. That's two gone, and that was me sneezing.\n\n(It's getting dark. There are four heaps of white dust, and there's a lamp. She's got her tongue out of the corner of her mouth. Eilif's come and sat down on the end of the bench, and he's watching her hands.)\n\n\"Leave the eye,\" he says after a while. \"Don't you go looking for the eye. You do the rest of him, and he'll open it himself.\"\n\n(She turns the thing round. She takes off one more curl, and she blows on it. She holds it up to the lamp.)\n\nIt's a *duck*.\n\nIt's a bit fat. It's got a look on it as if it'd just thought of something. But it's all there! I didn't stop! I got to the end, and there it was.\n\nHe's asked if he can hold it.",
       R, nxt="stm_the_soft_stuff", requires_quests=["stm_whos_that", "stm_shoulders_are_good"]),

@@ -2,20 +2,20 @@
 Madderfell's fights (tools/colorless_data.py, docs/colorless_country_brief.md): the Vat House (45-47), the Hare Warren (45) and the Ochre Pit (46).
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
-  What Settled in the Red Vat   Scalding Madder, a warned row (brace); Doesn't Come Out, stacks on the tank (dispel the magic). Heroic: Fast Dye, a healing absorb
+  The Red Vat Sludge   Scalding Madder, a warned row (brace); Doesn't Come Out, stacks on the tank (dispel the magic). Heroic: Fast Dye, a healing absorb
   The Mordant                   Bites In, a warned blow on the tank (brace); Fixes You Where You Are, holds somebody (dispel the magic); Heroic: Stings the Eyes, slows the healer
   Blue-Handed Orrin             Everybody Under, the whole party braces; Hold Your Breath, takes somebody out (break them free); Heroic: Another Dip, faster each time
   Isaure Vell, Master Dyer      Pulls the Thread, a cast (interrupt it); Pinned to the Pattern, a doom (dispel the curse); below 50% she calls the hands (kill them). Heroic: Measure Twice, sends spells back
   The Cloth of Every Color      Wrung Out, everybody braces; Runs, spreads from one to another (dispel the magic); below 65% it takes the color out of somebody (break them free); below 30% it's drinking. Heroic: a cast (interrupt it)
   The Moth (heroic)             Dust Off Its Wings, a row; Holes, stacks on the back row; Lays Its Eggs in Your Coat, a doom; below 50% it can't stop eating
   Old Jack                      Both Back Feet, a warned blow; Down Another Hole, takes somebody's turn. Heroic: Thumps, everybody braces
-  What They Dug Past            Buries You, holds somebody (break them free); Falls In, a row. Heroic: Baked Hard, a wall (stop hitting it)
+  The Buried Clay            Buries You, holds somebody (break them free); Falls In, a row. Heroic: Baked Hard, a wall (stop hitting it)
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("What Settled in the Red Vat")
+@boss("The Red Vat Sludge")
 class RedVat(Patterned):
     KIT = (0.8, 0.95)
     MECHS = [M("row", "Scalding Madder", every=(5, 4), first=3, turns=2, power=(0.4, 1.1), school="fire"),
@@ -46,7 +46,7 @@ class IsaureVell(Patterned):
     PHASE_LINES = ("\"I'm nearly at the end of the row,\" says Isaure Vell, and she hasn't once looked round. \"Will somebody please see to them?\"",)
     MECHS = [M("cast", "Pulls the Thread", every=(6, 5), first=2, window=2, power=(0.32, 0.88), school="shadow", punish=(3, 9)),
              M("doom", "Pinned to the Pattern", every=(8, 7), first=4, turns=(3, 3), power=(0.6, 1.0), spill=(0.3, 0.5), dispel="curse", school="shadow"),
-             M("summon", "Will Somebody See to Them", phase=2, every=(8, 7), first=1, creature="Vat Hand, Bleached Through", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
+             M("summon", "Will Somebody See to Them", phase=2, every=(8, 7), first=1, creature="Bleached Vat Hand", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
              M("reflect", "Measure Twice", heroic=True, every=(0, 7), first=5, turns=2, power=(0, 0.3))]
 
 
@@ -63,7 +63,7 @@ class ClothOfEveryColor(Patterned):
              M("cast", "Every Color at Once", heroic=True, every=(0, 6), first=3, window=2, power=(0, 0.9), school="arcane", punish=(0, 9))]
 
 
-@boss("The Moth That Found It")
+@boss("The Cloth Moth")
 class TheMoth(Patterned):
     KIT = (0.78, 0.8)
     PHASES = (0.5,)
@@ -74,7 +74,7 @@ class TheMoth(Patterned):
              M("ramp", "Can't Stop Eating", phase=2, per=(4, 5), cap=(5, 5))]
 
 
-@boss("Old Jack, Who's Always Been White")
+@boss("Old Jack")
 class OldJack(Patterned):
     KIT = (0.82, 0.95)
     MECHS = [M("blow", "Both Back Feet", at="tank", every=(5, 5), first=3, turns=2, power=(0.85, 1.9), spill=(0.2, 0.4)),
@@ -82,7 +82,7 @@ class OldJack(Patterned):
              M("soak", "Thumps", heroic=True, every=(0, 7), first=5, turns=2, power=(0, 1.6), school="nature")]
 
 
-@boss("What They Dug Past")
+@boss("The Buried Clay")
 class WhatTheyDugPast(Patterned):
     KIT = (0.88, 1.0)
     MECHS = [M("remove", "Buries You", every=(7, 6), first=4, turns=(3, 3), free=(0.06, 0.09), dot=(0.12, 0.38), school="nature"),

@@ -30,30 +30,30 @@ ROSTER = {
     "Dry-Throated Gull": _m("beast_fast", 42, 43, "cs_stormcrest_gull", "beast", "physical", ["Pecks for a Drink", "Screeches", "Goes for Your Flask"]),
     "Beached Ray": _m("beast_large", 42, 44, "sk_sky_ray", "beast", "nature", ["Slaps the Sand", "Barb", "Lies on You"]),
     "Tide-Line Scavenger": _m("humanoid_rogue", 42, 44, "cs_salvage_bandit", "warrior", "physical", ["Hooked Stick", "I Saw It First", "Sand in Your Face"]),
-    "Cloud Sheep, Shrinking": _m("beast_large", 43, 44, "sk_cloud_sheep", "beast", "physical", ["Soft Butt", "Harder Butt", "Evaporates a Bit"]),
+    "Shrinking Cloud Sheep": _m("beast_large", 43, 44, "sk_cloud_sheep", "beast", "physical", ["Soft Butt", "Harder Butt", "Evaporates a Bit"]),
     "Walking Topsoil": _m("elemental_caster", 43, 44, "elemental_air_3", "caster", "nature", ["Grit", "Up Your Trouser Leg", "Round and Round"]),
     "Old Barnacle-Back": _m("beast_large", 44, 44, "sun_wreck_crab", "rare", "physical", ["Big Claw, Slowly", "Sits on the Anchor", "Won't Be Told", "Buries the Boat"], mult=1.7),
-    "The Fish That Stayed Out": _m("beast_large", 44, 44, "sk_sky_eel", "rare", "nature", ["Flops", "Flops at You", "Swims Through the Air, Nearly", "It's Only a Bit Further"], mult=1.7),
+    "The Stranded Fish": _m("beast_large", 44, 44, "sk_sky_eel", "rare", "nature", ["Flops", "Flops at You", "Swims Through the Air, Nearly", "It's Only a Bit Further"], mult=1.7),
     # ---------------------------------------------------------------- the Thunderhead
     "Unfiled Squall": _m("elemental_caster", 44, 45, "elemental_air_1", "caster", "frost", ["Sudden", "Sideways Rain", "Inside Out Goes Your Umbrella"], HEAD),
     "Rumble": _m("elemental_bruiser", 44, 46, "sk_storm_elemental", "bruiser", "nature", ["Low One", "Lower One", "You Feel It in Your Teeth"], HEAD),
     "Billow Wolf": _m("beast_fast", 44, 45, "sk_cloud_wolf", "beast", "frost", ["Cold Nose", "Colder Teeth", "Isn't Quite There"], HEAD),
-    "Fork, Looking for a Tree": _m("elemental_caster", 45, 46, "sk_lightning_elemental", "caster", "nature", ["Shortest Way Down", "Twice in the Same Place", "Crackle"], HEAD),
+    "Forked Lightning": _m("elemental_caster", 45, 46, "sk_lightning_elemental", "caster", "nature", ["Shortest Way Down", "Twice in the Same Place", "Crackle"], HEAD),
     "Fair-Weather Warden": _m("humanoid_warrior", 44, 46, "ae_warden", "warrior", "physical", ["Parasol", "Please Enjoy the Sunshine", "Escorts You to a Deckchair"], HEAD),
-    "Hail, by the Sack": _m("elemental_bruiser", 45, 46, "sk_crystal_elemental", "bruiser", "frost", ["Pea-Sized", "Egg-Sized", "As Big as Your Fist"], HEAD),
-    "The Drizzle That Never Got Its Chance": _m("elemental_caster", 46, 46, "md_moonwater", "rare", "frost", ["Spits a Bit", "Works Itself Up", "Really Comes Down", "Sorry, Sorry"], HEAD, 1.7),
+    "Sack of Hail": _m("elemental_bruiser", 45, 46, "sk_crystal_elemental", "bruiser", "frost", ["Pea-Sized", "Egg-Sized", "As Big as Your Fist"], HEAD),
+    "The Disappointed Drizzle": _m("elemental_caster", 46, 46, "md_moonwater", "rare", "frost", ["Spits a Bit", "Works Itself Up", "Really Comes Down", "Sorry, Sorry"], HEAD, 1.7),
     "Warden-Captain Solace Bright": _m("humanoid_warrior", 46, 46, "ae_officer", "rare", "holy", ["Very Shiny Boots", "Nothing to See Here", "Blinding Smile", "Move Along Into the Shade"], HEAD, 1.7),
     # ---------------------------------------------------------------- the Office
     "Clerk With Good News": _m("humanoid_caster", 44, 45, "ae_scholar", "caster", "holy", ["Good Morning", "And Isn't It Lovely", "Stamps Your Hand"], OFFICE),
     "Bit of Drizzle": _m("elemental_caster", 44, 45, "cs_water_wisp", "caster", "frost", ["Spot of Wet", "Down Your Neck", "Sets In for the Day"], OFFICE),
     "Gust in a Hurry": _m("elemental_caster", 44, 45, "cs_wind_sprite", "caster", "nature", ["There Go Your Papers", "Slams the Door", "Late for a Kite"], OFFICE),
-    "Thunder, Filed": _m("elemental_bruiser", 45, 46, "sk_hollow_storm", "bruiser", "nature", ["Muffled Boom", "Rattles the Drawer", "Under 'T'"], OFFICE),
-    "Sunbeam, On Duty": _m("elemental_caster", 45, 46, "cs_fallen_starlight", "caster", "fire", ["Right in Your Eyes", "Catches Your Neck", "Double Shift"], OFFICE),
+    "Filed Thunder": _m("elemental_bruiser", 45, 46, "sk_hollow_storm", "bruiser", "nature", ["Muffled Boom", "Rattles the Drawer", "Under 'T'"], OFFICE),
+    "Working Sunbeam": _m("elemental_caster", 45, 46, "cs_fallen_starlight", "caster", "fire", ["Right in Your Eyes", "Catches Your Neck", "Double Shift"], OFFICE),
     "Apology Slip": _m("beast_fast", 44, 46, "cs_quillwing", "beast", "physical", ["Paper Edge", "We Regret", "Flutters in Your Face"], OFFICE),
     "Scattered Showers": _m("elemental_caster", 44, 44, "cs_water_wisp", "boss", "frost", ["Here", "And Over There", "Not Where You Were Looking"], OFFICE, 2.4),
     "The Cold Front": _m("humanoid_warrior", 45, 45, "rl_rime_king", "boss", "physical", ["Shoulder, Very Cold", "Moves In From the West", "Doesn't Take His Coat Off"], OFFICE, 2.5),
-    "The Forecaster, Who's Never Wrong": _m("humanoid_caster", 45, 45, "ae_sage", "boss", "holy", ["Pointer", "As You Can See Here", "Taps the Map"], OFFICE, 2.5),
-    "Director Fayre, Who Only Does Fine": _m("humanoid_caster", 46, 46, "cs_ring_matron", "boss", "holy", ["Lovely Warm Hand", "Now, Now", "Let's Look on the Bright Side"], OFFICE, 2.7),
+    "The Forecaster": _m("humanoid_caster", 45, 45, "ae_sage", "boss", "holy", ["Pointer", "As You Can See Here", "Taps the Map"], OFFICE, 2.5),
+    "Director Fayre": _m("humanoid_caster", 46, 46, "cs_ring_matron", "boss", "holy", ["Lovely Warm Hand", "Now, Now", "Let's Look on the Bright Side"], OFFICE, 2.7),
     "Red Sky in the Morning": _m("elemental_bruiser", 46, 46, "di_firesworn_guard", "boss", "fire", ["First Light", "Red All Over", "All the Way Across"], OFFICE, 2.6),
     # ---------------------------------------------------------------- the caves
     "Puddle-Jumper": _m("beast_fast", 42, 43, "cs_glow_toad", "beast", "nature", ["Splash", "Lands on Your Foot", "Splash Again"], PUDDLE),
@@ -63,16 +63,16 @@ ROSTER = {
     "Outer Wind": _m("elemental_bruiser", 44, 46, "elemental_air_2", "bruiser", "nature", ["Whole Roof Tile", "Leans on You", "Never Lets Up"], STILL),
     "Perfectly Calm": _m("elemental_caster", 46, 46, "cv_last_wind", "boss", "nature", ["Breathes Out", "Not a Leaf Stirs", "Tidies Your Hair"], STILL, 2.5),
 }
-HEAVY = {"Scattered Showers": "Heavy at Times", "The Cold Front": "Sits Down on the Whole Valley", "The Forecaster, Who's Never Wrong": "Turns Over the Chart", "Director Fayre, Who Only Does Fine": "Not Another Word About It", "Red Sky in the Morning": "Sets Light to the Horizon",
+HEAVY = {"Scattered Showers": "Heavy at Times", "The Cold Front": "Sits Down on the Whole Valley", "The Forecaster": "Turns Over the Chart", "Director Fayre": "Not Another Word About It", "Red Sky in the Morning": "Sets Light to the Horizon",
          "The Last Bit of the Tide": "Comes In All at Once", "Perfectly Calm": "And Then It Isn't"}
 HEROIC_ONLY = ("Red Sky in the Morning",)
 TABLES = {
     TIDE: {"open_zone": {"Stranded Sky Crab": 4, "Dry-Throated Gull": 4, "Beached Ray": 2}, "subzones": {
-        "Slackwater": None, "The West Point": {"Stranded Sky Crab": 5, "Dry-Throated Gull": 3}, "The Boat Meadow": {"Cloud Sheep, Shrinking": 6, "Dry-Throated Gull": 2}, "The Puddle Field": {"Dry-Throated Gull": 5, "Cloud Sheep, Shrinking": 3}, "Rainless": {"Walking Topsoil": 6, "Dry-Throated Gull": 2},
-        "The Bell Sands": {"Tide-Line Scavenger": 6, "Beached Ray": 3, "Old Barnacle-Back": 0}, "The Long Hem": {"Beached Ray": 5, "Stranded Sky Crab": 4}, "The Skerries": {"Tide-Line Scavenger": 5, "Beached Ray": 4, "The Fish That Stayed Out": 0}}},
+        "Slackwater": None, "The West Point": {"Stranded Sky Crab": 5, "Dry-Throated Gull": 3}, "The Boat Meadow": {"Shrinking Cloud Sheep": 6, "Dry-Throated Gull": 2}, "The Puddle Field": {"Dry-Throated Gull": 5, "Shrinking Cloud Sheep": 3}, "Rainless": {"Walking Topsoil": 6, "Dry-Throated Gull": 2},
+        "The Bell Sands": {"Tide-Line Scavenger": 6, "Beached Ray": 3, "Old Barnacle-Back": 0}, "The Long Hem": {"Beached Ray": 5, "Stranded Sky Crab": 4}, "The Skerries": {"Tide-Line Scavenger": 5, "Beached Ray": 4, "The Stranded Fish": 0}}},
     HEAD: {"open_zone": {"Unfiled Squall": 4, "Billow Wolf": 3, "Rumble": 3}, "subzones": {
-        "The Low Billows": {"Unfiled Squall": 5, "Billow Wolf": 4}, "The Filing": {"Rumble": 5, "Hail, by the Sack": 4}, "The Sulk": {"Fork, Looking for a Tree": 5, "Rumble": 4, "The Drizzle That Never Got Its Chance": 0}, "The Updraft": {"Unfiled Squall": 5, "Fork, Looking for a Tree": 3},
-        "The Long Shelf": {"Billow Wolf": 6, "Hail, by the Sack": 3}, "The Forecourt": {"Fair-Weather Warden": 7}, "The Leading Edge": {"Fair-Weather Warden": 5, "Billow Wolf": 3, "Warden-Captain Solace Bright": 0}}},
+        "The Low Billows": {"Unfiled Squall": 5, "Billow Wolf": 4}, "The Filing": {"Rumble": 5, "Sack of Hail": 4}, "The Sulk": {"Forked Lightning": 5, "Rumble": 4, "The Disappointed Drizzle": 0}, "The Updraft": {"Unfiled Squall": 5, "Forked Lightning": 3},
+        "The Long Shelf": {"Billow Wolf": 6, "Sack of Hail": 3}, "The Forecourt": {"Fair-Weather Warden": 7}, "The Leading Edge": {"Fair-Weather Warden": 5, "Billow Wolf": 3, "Warden-Captain Solace Bright": 0}}},
 }
 _N = {"herb_khadgar": 3, "herb_purple_lotus": 3, "herb_fadeleaf": 3, "ore_mithril": 4, "ore_truesilver": 2, "ore_gold": 1, "ore_coal": 1}
 NODES = {"slack_tide": {"slots": 22, "active_percent": 0.42, "table": _N}, "thunderhead": {"slots": 24, "active_percent": 0.42, "table": {**_N, "ore_truesilver": 3}}}
@@ -89,13 +89,13 @@ def _w(k):
 
 POOLS = {
     "Old Barnacle-Back": [("Barnacle-Lodged Shield", "off_hand", "of the Defender", _w("shield"), S), ("Anchor-Chain Belt", "waist", "of the Champion", _a("plate"), S), ("Tide-Line Ring", "ring", "of the Prophet", None, H), ("Crab-Walker Boots", "feet", "of the Monkey", _a("leather"), A)],
-    "The Fish That Stayed Out": [("Cloudfin Wrap", "back", "of the Restorer", _a("cloth"), H), ("Slick Eelskin Leggings", "legs", "of the Tiger", _a("leather"), A), ("Spat-Out Hook", "main_hand", "of the Hunt", _w("dagger"), A), ("Dry Side Scale", "neck", "of the Invoker", None, I)],
-    "The Drizzle That Never Got Its Chance": [("Damp Beach Robe", "chest", "of the Prophet", _a("cloth"), H), ("Rain Stick", "two_hand", "of the Sorcerer", _w("staff"), I), ("Dripping Pauldrons", "shoulder", "of the Eagle", _a("mail"), Y), ("Apologetic Little Bell", "off_hand", "of the Restorer", None, H)],
+    "The Stranded Fish": [("Cloudfin Wrap", "back", "of the Restorer", _a("cloth"), H), ("Slick Eelskin Leggings", "legs", "of the Tiger", _a("leather"), A), ("Spat-Out Hook", "main_hand", "of the Hunt", _w("dagger"), A), ("Dry Side Scale", "neck", "of the Invoker", None, I)],
+    "The Disappointed Drizzle": [("Damp Beach Robe", "chest", "of the Prophet", _a("cloth"), H), ("Rain Stick", "two_hand", "of the Sorcerer", _w("staff"), I), ("Dripping Pauldrons", "shoulder", "of the Eagle", _a("mail"), Y), ("Apologetic Little Bell", "off_hand", "of the Restorer", None, H)],
     "Warden-Captain Solace Bright": [("Solace's Shining Breastplate", "chest", "of the Champion", _a("plate"), S), ("Regulation Parasol", "two_hand", "of the Tiger", _w("polearm"), A), ("Dress White Trousers", "legs", "of the Defender", _a("plate"), S), ("Tinted Eyeglass", "neck", "of the Monkey", None, A)],
     "Scattered Showers": [("Umbrella Stand Shield", "off_hand", "of the Eagle", _w("shield"), X), ("Squelching Slippers", "feet", "of the Invoker", _a("cloth"), I), ("Drip-Catcher's Gloves", "hands", "of the Hunt", _a("mail"), A), ("Puddle Ring", "ring", "of the Restorer", None, H)],
     "The Cold Front": [("North Side Icicle", "main_hand", "of the Champion", _w("sword_1h"), S), ("First Frost Greatcoat", "back", "of the Defender", _a("cloth"), S), ("Cold-Shoulder Plates", "shoulder", "of the Champion", _a("plate"), S), ("Mittens of the West Wind", "hands", "of the Monkey", _a("leather"), A)],
-    "The Forecaster, Who's Never Wrong": [("Tour Guide's Pointer", "ranged", "of the Sorcerer", _w("wand"), I), ("Sunny Island Map", "off_hand", "of the Invoker", _w("tome"), I), ("Holiday Sun Hat", "head", "of the Prophet", _a("cloth"), H), ("Wet Trousers of the Expert", "legs", "of the Hunt", _a("mail"), A)],
-    "Director Fayre, Who Only Does Fine": [("Fayre's Sunday Gown", "chest", "of the Sorcerer", _a("cloth"), I), ("Lovely Day Mace", "main_hand", "of the Restorer", _w("mace_1h"), H), ("Fixed Smile Mask", "head", "of the Tiger", _a("leather"), A), ("Director's Gilt Greaves", "legs", "of the Eagle", _a("plate"), X)],
+    "The Forecaster": [("Tour Guide's Pointer", "ranged", "of the Sorcerer", _w("wand"), I), ("Sunny Island Map", "off_hand", "of the Invoker", _w("tome"), I), ("Holiday Sun Hat", "head", "of the Prophet", _a("cloth"), H), ("Wet Trousers of the Expert", "legs", "of the Hunt", _a("mail"), A)],
+    "Director Fayre": [("Fayre's Sunday Gown", "chest", "of the Sorcerer", _a("cloth"), I), ("Lovely Day Mace", "main_hand", "of the Restorer", _w("mace_1h"), H), ("Fixed Smile Mask", "head", "of the Tiger", _a("leather"), A), ("Director's Gilt Greaves", "legs", "of the Eagle", _a("plate"), X)],
     "Red Sky in the Morning": [("Red Sky Greataxe", "two_hand", "of the Champion", _w("axe_2h"), S), ("Folded Horizon Cloak", "back", "of the Invoker", _a("cloth"), I), ("Dawn-Struck Hauberk", "chest", "of the Hunt", _a("mail"), A), ("Early Shift Ember", "neck", "of the Prophet", None, H)],
     "The Last Bit of the Tide": [("Cloud Robe", "chest", "of the Restorer", _a("cloth"), H), ("Beach Find Ring", "ring", "of the Champion", None, S), ("Wading Boots of the Ebb", "feet", "of the Defender", _a("plate"), S), ("Longshore Bow", "ranged", "of the Tiger", _w("bow"), A)],
     "Perfectly Calm": [("Quiet Blade", "main_hand", "of the Monkey", _w("sword_1h"), A), ("Unruffled Cowl", "head", "of the Sorcerer", _a("cloth"), I), ("Folded Deckchair", "off_hand", "of the Defender", _w("shield"), S), ("Immaculate Bracers", "wrist", "of the Eagle", _a("mail"), Y)],
@@ -106,8 +106,8 @@ LORE = {
     STILL: "A storm's got to have a middle, and nothing's allowed to happen in it. The rest of the wind goes round and round the outside and never gets a rest. They've put a chair in. Nobody's ever been brave enough to sit down.",
     "Scattered Showers": "They aren't one thing. They're about nine things, and none of them can agree where to be. They were told to wait in this room until they were wanted. They've been over every inch of it, one corner at a time.",
     "The Cold Front": "He was due on the Tuesday, and he'd packed. He's sat out here in his coat with his bag on his knees for nine days, and every morning a nice young woman comes and tells him that it won't be today. He's started to take it personally.",
-    "The Forecaster, Who's Never Wrong": "He's never been wrong. He used to be wrong about a third of the time, and he was good at it, and people brought him cakes. Now whatever he says is what happens. He's got no idea any more what the weather would've done if he'd left it alone.",
-    "Director Fayre, Who Only Does Fine": "On her first day she opened the letters. There was one from a girl whose wedding got rained on. She cried for an hour, and then she got out her pen, and she promised herself that nobody would ever have to write a letter like that again.",
+    "The Forecaster": "He's never been wrong. He used to be wrong about a third of the time, and he was good at it, and people brought him cakes. Now whatever he says is what happens. He's got no idea any more what the weather would've done if he'd left it alone.",
+    "Director Fayre": "On her first day she opened the letters. There was one from a girl whose wedding got rained on. She cried for an hour, and then she got out her pen, and she promised herself that nobody would ever have to write a letter like that again.",
     "Red Sky in the Morning": "There's one card that they keep in a glass box, and it only ever says the one thing. It's to go up when it's already too late. It's been trying to get somebody's attention for a week.",
     "The Last Bit of the Tide": "It's got a boot, and two oars, and a bell, and a very small shoe. It was going to put them all on the beach, the way that it always does. Then the rest of it went away. It's kept hold of them. It doesn't know what else to do.",
     "Perfectly Calm": "She's very nice. She'll ask you to sit down. She's got the whole storm going round her on the end of a string, and she's never raised her voice, and you don't want to be there on the day that she does.",

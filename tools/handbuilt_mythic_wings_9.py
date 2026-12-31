@@ -71,7 +71,7 @@ def build(ring, grid, each):
         pools=[(144, 110, 7, 6, 0)], water=(FE + "river_shallow", .8, FE + "river_deep", .8), solid_pools=0.8,
         floors={"wet": (FE + "river_gravel", .7), "stone": (CS + "marble_grid", .44), "deep": (FE + "sea_deep", .7)}, walls={"wall": (FE + "sea_deep", .26)}, glows=[("deep", (120, 210, 220), 4.0, .2)],
         dressing=[*each(11, ("ash_elf_statue_head", 128, 40)), *each(6, ("dc_sythara_statue", 115, 49)), *each(6, ("dc_sythara_statue", 121, 38)), *each(6, ("az_giant_clam", 139, 48)), *each(6, ("fe_coral_brazier", 120, 55)), *each(6, ("dc_sythara_statue", 137, 38)), *each(6, ("fe_coral_brazier", 116, 42)), *each(4, ("fe_coral_totem", 31, 134)), *each(4, ("stv_anchor", 49, 134)), *each(4, ("stv_anchor", 30, 142)), *each(4, ("fe_coral_totem", 50, 142)), *each(5, *[("sm_stone_column", x, y) for x, y in ((40, 82), (54, 78), (68, 76), (82, 74), (96, 73), (108, 75))]), *each(4, ("stv_anchor", 78, 118), ("stv_rowboat", 98, 130), ("fe_coral_totem", 150, 34))], chests=[(20, 142), (150, 114), (152, 50)],
-        bosses=[(40, 138, "Sesska, Who Reads the Tide"), (128, 44, "What the Shrine Was Facing")], final="What the Shrine Was Facing", bits=[],
+        bosses=[(40, 138, "Sesska"), (128, 44, "The Shrine Beast")], final="The Shrine Beast", bits=[],
     )
     # ============================================================================================ THE GRANARY OF VEYL
     P[GRANARY] = dict(
@@ -81,7 +81,7 @@ def build(ring, grid, each):
         links=[([(150, 132), (150, 144)], 13, "wood"), ([(150, 130), (148, 116)], 13, "wood"), ([(132, 98), (124, 84)], 13, "wood"), ([(102, 42), (102, 62)], 11, "wood"), ([(102, 108), (102, 84)], 11, "wood")],
         pools=[], floors={"wood": (CS + "platform_planks", .56), "stone": (CS + "marble_grid", .46), "straw": (CS + "roost_straw", .62), "corn": (CS + "gold_sand", .7)}, walls={"wall": (SK + "sk_storm_rock", .3)}, glows=[("corn", (255, 220, 150), 2.4, .1)],
         dressing=[*each(12, ("gz_shaft_winch", 34, 56)), *each(4, ("cs_crystal_lantern", 23, 66)), *each(4, ("ip_grain_sacks", 42, 52)), *each(4, ("ip_grain_sacks", 23, 55)), *each(4, ("ip_grain_sacks", 27, 70)), *each(4, ("ip_barrel_stack", 21, 60)), *each(4, ("ip_barrel_stack", 46, 57)), *each(4, ("cs_crystal_lantern", 42, 71)), *each(4, ("ip_barrel_stack", 43, 67)), *each(5, ("bs_ships_bell", 137, 108)), *each(5, ("ip_grain_sacks", 155, 108)), *each(5, ("ip_grain_sacks", 136, 116)), *each(5, ("bs_ships_bell", 156, 116)), *each(5, *[("sm_stone_column", x, y) for x in (76, 92, 108, 124) for y in (62, 84)]), *each(4, ("ip_barrel_stack", 154, 98), ("ip_crates", 90, 128), ("ip_desk", 90, 26), ("ip_crates_sacks", 112, 128))], chests=[(114, 110), (114, 40), (18, 104)],
-        bosses=[(146, 112, "Alderman Pell, Who Barred the Door"), (34, 60, "The Four Hundred")], final="The Four Hundred", bits=[],
+        bosses=[(146, 112, "Alderman Pell"), (34, 60, "The Four Hundred")], final="The Four Hundred", bits=[],
     )
     # ============================================================================================ THE EMPTY CHAIR
     P[KITCHEN] = dict(
@@ -91,7 +91,7 @@ def build(ring, grid, each):
         links=[([(34, 144), (34, 154)], 13, "stone"), ([(34, 142), (36, 110)], 11, "stone"), ([(64, 106), (84, 116), (102, 122)], 9, "stone"), ([(32, 92), (32, 60)], 9, "wood"), ([(42, 50), (64, 48), (90, 50)], 9, "wood"), ([(114, 114), (116, 92), (116, 68)], 13, "wood")],
         pools=[], floors={"stone": (DW + "black_rock", 1.05), "tile": (CS + "glazed_tiles", .5), "wood": (CS + "library_wood", .52), "rug": (PL + "cathedral_runner", .56)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("rug", (255, 210, 150), 3.0, .14), ("tile", (255, 190, 120), 2.0, .1)],
         dressing=[*each(9, ("cv_court_throne", 116, 44)), *each(4, ("ip_chair", 106, 41)), *each(4, ("ip_chair", 105, 55)), *each(4, ("ip_statue", 127, 55)), *each(4, ("ip_candelabra", 110, 57)), *each(4, ("ip_chair", 130, 45)), *each(4, ("ip_candelabra", 123, 42)), *each(4, ("ip_candelabra", 123, 58)), *each(4, ("ip_statue", 106, 48)), *each(5, ("ip_orcish_hearth", 27, 100)), *each(5, ("ip_barrel_stack", 45, 100)), *each(5, ("ip_barrel_stack", 26, 108)), *each(5, ("ip_orcish_hearth", 46, 108)), *each(4, ("ip_map_table", 40, 100), ("ip_map_table", 56, 100), ("ip_drawers", 24, 94), ("ip_wardrobe", 24, 44), ("ip_wardrobe", 34, 44)), *each(3, ("ip_chair", 100, 44), ("ip_chair", 100, 56), ("ip_chair", 132, 44), ("ip_chair", 132, 56), ("ip_chair", 108, 36), ("ip_chair", 124, 36), ("ip_chair", 108, 64), ("ip_chair", 124, 64))], chests=[(22, 110), (124, 130), (140, 34)],
-        bosses=[(36, 104, "Mistress Aluneth, Dinner for Nine"), (116, 48, "The Guest in the Ninth Chair")], final="The Guest in the Ninth Chair", bits=[],
+        bosses=[(36, 104, "Mistress Aluneth"), (116, 48, "The Guest in the Ninth Chair")], final="The Guest in the Ninth Chair", bits=[],
     )
     # ============================================================================================ THE BOTTOM OF THE DIG
     P[DIG] = dict(
@@ -101,7 +101,7 @@ def build(ring, grid, each):
         links=[([(82, 154), (82, 166)], 13, "resin"), ([(78, 150), (62, 134), (48, 124)], 11, "resin"), ([(86, 150), (104, 134), (120, 124)], 11, "resin"), ([(42, 114), (50, 100), (60, 96)], 11, "rock"), ([(126, 110), (118, 100), (106, 96)], 11, "rock"), ([(83, 82), (83, 46)], 13, "rock")],
         pools=[], floors={"resin": (CS + "gold_sand", .52), "rock": (DW + "black_rock", .85), "glass": (DW + "black_glass", .5)}, walls={"wall": (DW + "rock_wall", .26)}, glows=[("glass", (170, 130, 255), 4.0, .2)],
         dressing=[*each(13, ("si_shut_gate", 83, 26)), *each(5, ("resin_pillar", 74, 36)), *each(5, ("sn_split_stone", 76, 40)), *each(5, ("sn_split_stone", 92, 34)), *each(5, ("resin_pillar", 94, 25)), *each(5, ("sf_egg_cluster", 92, 38)), *each(5, ("sf_egg_cluster", 97, 29)), *each(5, ("sn_split_stone", 75, 22)), *each(5, ("resin_pillar", 74, 88)), *each(5, ("sn_stone_pile", 92, 88)), *each(5, ("sn_stone_pile", 73, 96)), *each(5, ("resin_pillar", 93, 96)), *each(4, ("sn_stone_pile", 58, 84), ("sn_stone_pile", 108, 84), ("sn_stone_pile", 28, 130), ("sf_egg_cluster", 138, 126)), *each(5, ("sn_split_stone", 46, 44), ("sn_split_stone", 120, 44))], chests=[(26, 122), (142, 114), (52, 42)],
-        bosses=[(83, 92, "The Digger That Got There"), (83, 30, "What Knocked From the Other Side")], final="What Knocked From the Other Side", bits=[],
+        bosses=[(83, 92, "The Deepest Digger"), (83, 30, "The Knocker Below")], final="The Knocker Below", bits=[],
     )
     # ============================================================================================ THE ASKING ROOM
     P[ASKING] = dict(
@@ -111,7 +111,7 @@ def build(ring, grid, each):
         links=[([(78, 148), (78, 158)], 13, "stone"), ([(78, 146), (78, 118)], 11, "stone"), ([(62, 92), (48, 84), (36, 82)], 9, "stone"), ([(94, 92), (108, 84), (122, 80)], 9, "stone"), ([(30, 62), (36, 46), (50, 40)], 9, "dirt"), ([(128, 66), (120, 50), (106, 42)], 9, "wood"), ([(78, 90), (78, 54)], 13, "stone")],
         pools=[], floors={"stone": (CS + "marble_grid", .4), "dirt": (PL + "sorrow_gravel", .55), "wood": (CS + "library_wood", .44), "moon": (MG + "lake_moonstone", .95)}, walls={"wall": (DW + "rock_wall", .24)}, glows=[("moon", (200, 220, 255), 5.0, .3)],
         dressing=[*each(11, ("moonwell_altar", 78, 34)), *each(6, ("bbc_candelabra", 86, 46)), *each(6, ("mg_moonstone", 87, 33)), *each(6, ("ash_elune_statue", 70, 49)), *each(6, ("ash_elune_statue", 89, 35)), *each(6, ("mg_moonstone", 64, 35)), *each(6, ("bbc_candelabra", 67, 45)), *each(6, ("bbc_candelabra", 71, 33)), *each(4, ("ip_chair", 69, 118)), *each(4, ("bbc_candelabra", 87, 118)), *each(4, ("bbc_candelabra", 68, 126)), *each(4, ("ip_chair", 88, 126)), *each(3, *[("ip_chair", x, y) for x, y in ((56, 98), (56, 110), (64, 118), (92, 118), (100, 110), (100, 98), (92, 90), (64, 90))]), *each(4, ("ip_desk", 78, 96), ("ip_desk", 128, 70), ("ab_chain_coil", 24, 64), ("ab_chain_coil", 34, 78), ("bbc_candelabra", 52, 24), ("bbc_candelabra", 104, 24))], chests=[(22, 86), (134, 82), (104, 54)],
-        bosses=[(78, 122, "The Clerk of the Thirteenth Seat"), (78, 38, "What the Circle Asked For")], final="What the Circle Asked For", bits=[],
+        bosses=[(78, 122, "The Clerk of the Thirteenth Seat"), (78, 38, "The Circle's Demon")], final="The Circle's Demon", bits=[],
     )
     # ============================================================================================ THE VOLUNTEERS' WARD
     P[WARD] = dict(
@@ -121,7 +121,7 @@ def build(ring, grid, each):
         links=[([(30, 142), (30, 154)], 13, "tile"), ([(30, 140), (32, 110)], 11, "tile"), ([(34, 96), (34, 60)], 9, "wood"), ([(122, 104), (138, 96), (148, 84)], 9, "tile"), ([(46, 52), (58, 46), (72, 44)], 9, "wood"), ([(98, 96), (98, 56)], 13, "tile"), ([(150, 66), (142, 50), (122, 42)], 9, "tile")],
         pools=[], floors={"tile": (CS + "marble_grid", .5), "wood": (CS + "library_wood", .46), "sick": (PL + "sorrow_gravel", .7)}, walls={"wall": (DW + "rock_wall", .32)}, glows=[("sick", (170, 230, 120), 3.0, .16)],
         dressing=[*each(9, ("md_bed_pile", 98, 34)), *each(5, ("cv_red_statue", 87, 36)), *each(5, ("md_bed_left", 108, 45)), *each(5, ("cv_red_statue", 87, 30)), *each(5, ("cv_red_statue", 102, 46)), *each(5, ("ip_drawers", 112, 38)), *each(5, ("md_bed_left", 91, 46)), *each(4, ("md_bed_left", 27, 100)), *each(4, ("ip_drawers", 45, 100)), *each(4, ("ip_drawers", 26, 108)), *each(4, ("md_bed_left", 46, 108)), *each(4, *[("md_bed_left", x, 96) for x in (46, 58, 70, 82, 112)], *[("md_bed_left", x, 113) for x in (46, 58, 70, 82, 94, 106)]), *each(4, ("ip_desk", 24, 138), ("ip_wardrobe", 144, 66), ("md_bed_left", 98, 24), ("ip_drawers", 76, 26), ("ip_drawers", 118, 26))], chests=[(24, 60), (156, 84), (72, 54)],
-        bosses=[(36, 104, "Matron Vail, on Her Rounds"), (98, 38, "The Volunteer in Bed Forty")], final="The Volunteer in Bed Forty", bits=[],
+        bosses=[(36, 104, "Matron Vail"), (98, 38, "The Volunteer in Bed Forty")], final="The Volunteer in Bed Forty", bits=[],
     )
     # ============================================================================================ THE KINGS' ROW
     P[BARROW] = dict(
@@ -132,7 +132,7 @@ def build(ring, grid, each):
         links=[([(166, 112), (166, 126)], 13, "snow"), ([(164, 110), (152, 98)], 13, "snow"), ([(136, 68), (124, 68)], 15, "stone"), ([(110, 60), (110, 32)], 9, "stone"), ([(56, 26), (40, 34), (32, 44)], 9, "snow"), ([(56, 70), (42, 64)], 13, "snow")],
         pools=[], floors={"stone": (CS + "marble_grid", .46), "snow": (CL + "snow_wind", .74), "ice": (CL + "river_ice", .72)}, walls={"wall": (CL + "river_ice", .22)}, glows=[("ice", (190, 225, 255), 4.0, .2)],
         dressing=[*each(11, ("ae_golden_throne", 28, 52)), *each(6, ("ud_ice_stalagmites", 40, 54)), *each(6, ("ud_ice_stalagmites", 14, 54)), *each(6, ("ud_ice_stalagmites", 19, 49)), *each(6, ("orc_brazier", 37, 64)), *each(6, ("ab_knight_statue", 18, 63)), *each(6, ("ab_knight_statue", 38, 49)), *each(6, ("orc_brazier", 22, 66)), *each(6, ("ab_knight_statue", 141, 86)), *each(6, ("ip_weapon_mount", 159, 86)), *each(6, ("ip_weapon_mount", 140, 94)), *each(6, ("ab_knight_statue", 160, 94)), *each(6, *[("ab_knight_statue", x, 94) for x in (66, 84, 102, 120)]), *each(5, *[("sm_stone_column", x, 60) for x in (62, 80, 98, 124)]), *each(4, ("uc_bench", 70, 20), ("uc_bench", 88, 20), ("uc_bench", 106, 20), ("uc_bench", 122, 20), ("ab_chain_coil", 18, 40))], chests=[(126, 34), (120, 88), (20, 74)],
-        bosses=[(150, 90, "Ingrith, Who Held the Row"), (28, 56, "King Halvard, Who Stopped the Song")], final="King Halvard, Who Stopped the Song", bits=[],
+        bosses=[(150, 90, "Ingrith"), (28, 56, "King Halvard")], final="King Halvard", bits=[],
     )
     # ============================================================================================ THE ROOM IT GOT RIGHT
     P[READER] = dict(
@@ -142,17 +142,17 @@ def build(ring, grid, each):
         links=[([(75, 146), (75, 158)], 13, "moss"), ([(75, 144), (75, 116)], 13, "moss"), ([(48, 106), (38, 96), (28, 90)], 9, "wood"), ([(102, 106), (112, 98), (122, 92)], 9, "wood"), ([(75, 102), (75, 60)], 13, "wood"), ([(24, 78), (30, 62), (44, 50)], 9, "wood"), ([(126, 76), (120, 60), (106, 48)], 9, "wood")],
         pools=[], floors={"moss": (FE + "moss", .6), "wood": (CS + "library_wood", .56), "mosaic": (CS + "library_mosaic", .7), "rug": (PL + "cathedral_runner", .6)}, walls={"wall": (FE + "moss_stones", .3)}, glows=[("rug", (255, 220, 160), 3.0, .16), ("moss", (170, 220, 150), 1.8, .08)],
         dressing=[*each(13, ("cs_great_tree", 75, 42)), *each(5, ("fe_giant_mushrooms", 66, 50)), *each(5, ("cs_orrery", 86, 45)), *each(5, ("ip_bookcase", 85, 41)), *each(5, ("fe_giant_mushrooms", 88, 52)), *each(5, ("cs_orrery", 62, 45)), *each(5, ("fe_giant_mushrooms", 81, 55)), *each(5, ("ip_bookcase", 66, 106)), *each(5, ("fe_giant_mushrooms", 84, 106)), *each(5, ("fe_giant_mushrooms", 65, 114)), *each(5, ("ip_bookcase", 85, 114)), *grid("ip_bookcase", 4, (52, 62, 88, 98), (104, 116)), *each(4, ("dm_reading_desk", 75, 40), ("ip_candelabra", 52, 30), ("ip_candelabra", 98, 30), ("ab_lectern", 60, 58)), *each(3, ("ip_chair", 66, 42), ("ip_chair", 84, 42))], chests=[(18, 96), (132, 98), (104, 60)],
-        bosses=[(75, 110, "The Under-Librarian It Grew"), (75, 46, "Somebody It Remembered")], final="Somebody It Remembered", bits=[],
+        bosses=[(75, 110, "The Grown Librarian"), (75, 46, "Remembered Reader")], final="Remembered Reader", bits=[],
     )
     return P
 
 
 T0A, T0B, T0C = "Stair-Bound Myrmidon", "Barnacle Pilgrim", "Cold Off the Bottom Step"
-T1A, T1B, T1C = "Miller's Boy, Still Holding On", "Neighbor From Four Doors Down", "Weevil Swarm"
-T2A, T2B, T2C = "Kitchen Maid, Run Off Her Feet", "Footman With Nine Plates", "Bell That Won't Leave Off"
-T3A, T3B, T3C = "Sapper of the Last Turn", "Brush-Footed Scourer", "Hum From Behind the Door"
-T4A, T4B, T4C = "Circle Member, Second Seat", "Hound From the Kennel", "Moonlight, Coming Down the Stair"
-T5A, T5B, T5C = "Orderly Who Doesn't Blink", "Volunteer, Bed Eleven", "Sister With the Tray"
+T1A, T1B, T1C = "Miller's Boy", "Neighbor From Four Doors Down", "Weevil Swarm"
+T2A, T2B, T2C = "Kitchen Maid", "Footman With Nine Plates", "Clanging Bell"
+T3A, T3B, T3C = "Sapper of the Last Turn", "Brush-Footed Scourer", "Humming Door"
+T4A, T4B, T4C = "Circle Member", "Hound From the Kennel", "Moonlight on the Stair"
+T5A, T5B, T5C = "Unblinking Orderly", "Bedridden Volunteer", "Sister With the Tray"
 T6A, T6B, T6C = "Shield-Brother of the Row", "Kharad Youth in a Dead Man's Mail", "Last Breath of a King"
 T7A, T7B, T7C = "Borrowed Face", "Spore-Grown Page", "Shelf With Roots"
 TRASH = {

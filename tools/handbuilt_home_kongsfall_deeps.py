@@ -62,7 +62,7 @@ PLANS[AUD] = dict(
     floor_shapes={"b1": ("gold", _ring(60, 180, 30, 1.3)), "b2": ("gold", _ring(60, 180, 14, .9)), "b3": ("gold", _rays(60, 180, 15, 29, 16, .5)), "pp": ("ink", lambda x, y: np.minimum(.35 - np.abs(((y - 154) % 5) - 2.5), _box(115, 155, 153, 195)(x, y))), "st": ("gold", lambda x, y: np.minimum(.4 - np.abs(((x - 184) % 8) - 4), _box(184, 154, 220, 192)(x, y))),
                   "d1": ("gold", _ring(280, 176, 18, 1.2)), "d2": ("star", _ring(280, 176, 9, .8)), "c1": ("gold", _ring(60, 80, 18, 1.0)), "c2": ("gold", _rays(60, 80, 2, 17, 10, .5)), "s1": ("sunb", _rays(150, 76, 7, 22, 18, .9)), "s2": ("sunb", _ring(150, 76, 4, 3.4)), "k1": ("star", _ring(250, 76, 17, .5)), "k2": ("star", _rays(250, 76, 3, 16, 7, .35))},
     glows=[("night", (120, 130, 255), 4.0, .07), ("marble", (255, 226, 160), 5.0, .08), ("sunset", (255, 170, 90), 6.0, .18), ("sky", (130, 150, 255), 5.0, .14), ("paper", (255, 236, 200), 4.0, .06)],
-    bosses=[(60, 172, "Ostiar of the Hundred Keys"), (134, 172, "Every Petition Ever Sent"), (202, 170, "The Regent on Her Strings"), (60, 76, "Nimbara, Keeper of the Coats"), (150, 72, "Prince Audric, Next in Line"), (250, 72, "Astravane, Who Came to the Light")], final="Prince Audric, Next in Line",
+    bosses=[(60, 172, "Ostiar of the Hundred Keys"), (134, 172, "Every Petition Ever Sent"), (202, 170, "The Puppet Regent"), (60, 76, "Nimbara, Keeper of the Coats"), (150, 72, "Prince Audric"), (250, 72, "Astravane")], final="Prince Audric",
     dressing=[("ae_golden_throne", 202, 158, 9, "core"), ("ae_great_ring_gate", 280, 164, 13, "core"), ("ae_winged_guardian", 262, 176, 9, "core"), ("ae_winged_guardian", 298, 176, 9, "core"), ("ae_council_table", 60, 194, 5, "core"), ("ae_archive", 120, 160, 9, "core"), ("ae_archive", 148, 160, 9, "core")], bits=[], chests=[(116, 192), (218, 190), (36, 86)],
 )
 PLANS[GOLD] = dict(
@@ -71,7 +71,7 @@ PLANS[GOLD] = dict(
     links=[([(75, 120), (75, 139)], 12, "gold"), ([(60, 104), (42, 82)], 11, "gold"), ([(90, 104), (108, 82)], 11, "gold"), ([(38, 58), (56, 42)], 11, "honey"), ([(112, 58), (94, 42)], 11, "honey")],
     pools=[(75, 22, 9, 4.6, 0)], water=(TH + "gold_grass", 1.5, TH + "gold_grass", 1.8), solid_pools=True, floors={"gold": (GOLDS, 1.0), "honey": ("sky/ground/sk_gold_moss", 1.0), "coin": (GOLDS, 1.42), "claw": (TH + "red_clay", .62)}, walls={"wall": ("sky/ground/sk_gold_cliff", .52)},
     floor_shapes={**{f"o{i}": ("coin", _ring(x, y, r, 1.0, .74)) for i, (x, y, r) in enumerate(((75, 112, 17), (75, 112, 8), (32, 70, 15), (32, 70, 7), (118, 70, 15), (118, 70, 7)))}, **{f"c{i}": ("claw", (lambda a, b: lambda x, y: np.minimum(.32 - np.abs((x - a) - (y - b) * .5), 4 - np.abs(y - b)))(a, b)) for i, (a, b) in enumerate(((60, 34), (62, 34), (64, 34), (90, 36), (92, 36), (94, 36)))}},
-    glows=[("gold", (255, 214, 120), 5.0, .10), ("honey", (255, 206, 110), 5.0, .14)], bosses=[(75, 38, "Hollowshell, Who Wears a Crown")], final="Hollowshell, Who Wears a Crown", fixed_spawns=False, dressing=[("ae_gold_orchard", 50, 24, 7, "core"), ("ae_gold_orchard", 100, 24, 7, "core")], bits=[], chests=[(22, 74), (128, 74)],
+    glows=[("gold", (255, 214, 120), 5.0, .10), ("honey", (255, 206, 110), 5.0, .14)], bosses=[(75, 38, "Hollowshell")], final="Hollowshell", fixed_spawns=False, dressing=[("ae_gold_orchard", 50, 24, 7, "core"), ("ae_gold_orchard", 100, 24, 7, "core")], bits=[], chests=[(22, 74), (128, 74)],
 )
 PLANS[SKY] = dict(
     seed=18453, cfg=dict(ao=.10, depth=.5, deep_dark=.2),
@@ -79,7 +79,7 @@ PLANS[SKY] = dict(
     links=[([(30, 130), (30, 149)], 10, "light"), ([(34, 116), (62, 84)], 7, "beam"), ([(62, 84), (34, 44)], 7, "beam"), ([(62, 84), (104, 104)], 7, "beam"), ([(104, 104), (124, 56)], 7, "beam"), ([(34, 44), (104, 38)], 7, "beam")],
     pools=[], water=(NIGHT, .5, NIGHT, .4), floors={"light": (TH + "glacier_ice", 1.16), "beam": (TH + "cloud_floor", .92), "star": (TH + "marble_sand", 1.16), "deep": ("frontier_town/interiors/floor_starfield", 1.4)}, walls={"wall": (NIGHT, .86)},
     floor_shapes={"n1": ("deep", _ring(128, 42, 15, 7.0)), "n2": ("star", _rays(128, 42, 0, 21, 8, .8)), **{f"t{i}": ("star", _rays(x, y, 0, 7, 5, .5)) for i, (x, y) in enumerate(((30, 122), (62, 84), (34, 44), (104, 104)))}},
-    glows=[("light", (150, 200, 255), 6.0, .24), ("beam", (190, 210, 255), 5.0, .20)], bosses=[(128, 46, "Noctiluca, the Night That Swims")], final="Noctiluca, the Night That Swims", fixed_spawns=False, dressing=[], bits=[], chests=[(28, 40), (108, 110)],
+    glows=[("light", (150, 200, 255), 6.0, .24), ("beam", (190, 210, 255), 5.0, .20)], bosses=[(128, 46, "Noctiluca")], final="Noctiluca", fixed_spawns=False, dressing=[], bits=[], chests=[(28, 40), (108, 110)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 UN, HA, PE, CA, HU = "Under-Usher", "Gilded Halberd", "Loose Petition", "Candle on the Stairs", "Hung-Up Hailstorm"

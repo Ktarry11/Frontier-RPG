@@ -2,13 +2,13 @@
 Hand-built: the mythic wings of Thunvald's sea road and farm road (docs/mythic_design.md, 28 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE CROW'S NEST (176x190), The Upturned Keel. She's hanging upside down, so the crow's nest's at the bottom. You climb down the mast to it, and there's sky on both sides of you.
-    The Masthead    The Main Yard, right across (1 The Lookout, Who's Still Shouting)    The Port Yardarm    The Starboard Yardarm    The Crow's Nest (2 What He Was Shouting About)
+    The Masthead    The Main Yard, right across (1 The Lookout)    The Port Yardarm    The Starboard Yardarm    The Crow's Nest (2 The Sighted Leviathan)
 THE RIGHT-HAND POCKET (172x170), The Hollow Reeve. He was a thorough man, the mason. He carved the pocket, and then he thought about what'd be in it.
-    The Flap    The Lint (1 The Lint, Three Hundred Years of It)    The Loose Change    The Corner With the Crumbs    The Bottom of the Pocket (2 The Letter He Was Meant to Carry)
+    The Flap    The Lint (1 The Ancient Lint)    The Loose Change    The Corner With the Crumbs    The Bottom of the Pocket (2 The Undelivered Letter)
 THE TENTH PART (200x176), The Tithe Barn. One in ten of everything. There are ten bays, and there are nine things in nine of them, and then there's the tenth.
-    The Weigh-In    The Aisle (1 The Tithe-Man, One in Ten)    nine bays    The Tenth Bay (2 Everybody's Tenth)
+    The Weigh-In    The Aisle (1 The Tithe-Man)    nine bays    The Tenth Bay (2 Everybody's Tenth)
 THE OLD PAIR (180x184), The Ninth Mill. The first two stones that were ever cut there. They were too big to move, so they built the mill on top, and nobody's thought to stop them.
-    The Mason's Step    The Bed Stone (1 The Dresser, Who Can't Get It Flat)    The Bran Room    The Sharpening Bench    The Runner Stone (2 The Old Pair, Still Grinding)
+    The Mason's Step    The Bed Stone (1 The Dresser)    The Bran Room    The Sharpening Bench    The Runner Stone (2 The Old Millstones)
 """
 import numpy as np
 
@@ -72,7 +72,7 @@ def build(ring, grid, each):
                       "crease": ("rope", _within(lambda x, y: .5 - np.abs(y - 82), _box(88, 82, 17, 6)))},
         glows=[("mast", (150, 200, 255), 5.0, .10), ("basket", (255, 226, 180), 4.0, .06)],
         dressing=[*each(6, ("th_crystal_torch", 78, 22), ("th_crystal_torch", 98, 22), ("th_crystal_torch", 72, 78), ("th_crystal_torch", 104, 78), ("stv_ships_bell", 60, 138), ("th_crystal_torch", 116, 134), ("th_crystal_torch", 64, 158), ("th_crystal_torch", 112, 160)), *each(9, ("th_great_anchor", 22, 80)), *each(8, ("th_war_banner", 156, 80))],
-        chests=[(30, 88), (146, 88), (114, 150)], bosses=[(88, 82, "The Lookout, Who's Still Shouting"), (88, 146, "What He Was Shouting About")], final="What He Was Shouting About", bits=[],
+        chests=[(30, 88), (146, 88), (114, 150)], bosses=[(88, 82, "The Lookout"), (88, 146, "The Sighted Leviathan")], final="The Sighted Leviathan", bits=[],
         effects=dict(particles={"sprites": ["p_mote"], "count": 22, "size": 0.2, "fall": -5, "wind": 16, "sway": 8, "spin": 0}),
     )
     # ============================================================================================ THE RIGHT-HAND POCKET
@@ -91,7 +91,7 @@ def build(ring, grid, each):
                       **petals("seal", 86, 123, 7.6, 5.6, [("wax", 1.0), ("ink", .56), ("wax", .48)], 9, .07)},
         glows=[("deep", (255, 240, 210), 6.0, .10), ("lint", (220, 226, 255), 4.0, .08)],
         dressing=[*each(6, ("th_crystal_torch", 62, 20), ("th_crystal_torch", 110, 20), ("th_crystal_torch", 52, 112), ("th_crystal_torch", 120, 112), ("th_crystal_torch", 60, 146), ("th_crystal_torch", 112, 146)), *each(8, ("th_runestone", 38, 64), ("th_barrel_and_mug", 154, 66))],
-        chests=[(18, 84), (150, 86), (86, 149)], bosses=[(86, 68, "The Lint, Three Hundred Years of It"), (86, 122, "The Letter He Was Meant to Carry")], final="The Letter He Was Meant to Carry", bits=[],
+        chests=[(18, 84), (150, 86), (86, 149)], bosses=[(86, 68, "The Ancient Lint"), (86, 122, "The Undelivered Letter")], final="The Undelivered Letter", bits=[],
     )
     # ============================================================================================ THE TENTH PART
     _of = {1: ("grain", "grain"), 2: ("snow", "snow"), 3: ("red", "red"), 4: ("wool", "wool"), 5: ("sea", "sea"), 6: ("leaf", "leaf"), 7: ("night", "night"), 8: ("quilt", "quilt"), 9: ("ash", "ash")}
@@ -107,7 +107,7 @@ def build(ring, grid, each):
                       **petals("all", 174, 89, 17, 24, [(k, f) for k, f in zip(("grain", "snow", "red", "wool", "sea", "leaf", "night", "quilt", "ash"), (1.0, .90, .80, .70, .60, .50, .40, .30, .19))], 10, .10, .1)},
         glows=[("snow", (200, 224, 255), 4.0, .10), ("grain", (255, 214, 120), 4.0, .10), ("red", (255, 110, 80), 3.0, .10), ("sea", (140, 200, 255), 4.0, .10)],
         dressing=[*each(6, ("th_crystal_torch", 20, 146), ("th_crystal_torch", 44, 146), ("th_crystal_torch", 160, 60), ("th_crystal_torch", 188, 60), ("th_crystal_torch", 160, 120), ("th_crystal_torch", 188, 120)), *each(8, ("th_barley_sheaf", 20, 50), ("th_red_jars", 47, 50), ("th_longship", 74, 50), ("th_stone_ring", 101, 50), ("th_fire_pit", 128, 50), ("th_wind_pine", 20, 116), ("th_beehive", 74, 116)), *each(6, ("cs_washing_line", 101, 116))],
-        chests=[(44, 166), (47, 58), (128, 58)], bosses=[(134, 90, "The Tithe-Man, One in Ten"), (174, 88, "Everybody's Tenth")], final="Everybody's Tenth", bits=[],
+        chests=[(44, 166), (47, 58), (128, 58)], bosses=[(134, 90, "The Tithe-Man"), (174, 88, "The Collected Tithe")], final="The Collected Tithe", bits=[],
     )
     # ============================================================================================ THE OLD PAIR
     P[PAIR] = dict(
@@ -122,15 +122,15 @@ def build(ring, grid, each):
                       **heaps("spill", [("flour", 116, 60, 7), ("flour", 62, 28, 6), ("flour", 112, 132, 6), ("bran", 66, 100, 5), ("gold", 18, 112, 7), ("gold", 26, 124, 5)], 13), "axle": ("rim", _box(90, 81, .7, 13))},
         glows=[("stone", (255, 238, 206), 5.0, .07), ("bran", (255, 210, 130), 4.0, .08)],
         dressing=[*each(6, ("th_crystal_torch", 76, 164), ("th_crystal_torch", 104, 164), ("th_crystal_torch", 72, 80), ("th_crystal_torch", 108, 80)), *each(8, ("th_red_jars", 28, 108), ("th_giant_cart", 164, 112)), *each(7, ("cv_great_chisel", 154, 126))],
-        chests=[(14, 126), (166, 124), (122, 34)], bosses=[(90, 100, "The Dresser, Who Can't Get It Flat"), (90, 44, "The Old Pair, Still Grinding")], final="The Old Pair, Still Grinding", bits=[],
+        chests=[(14, 126), (166, 124), (122, 34)], bosses=[(90, 100, "The Dresser"), (90, 44, "The Old Millstones")], final="The Old Millstones", bits=[],
     )
     return P
 
 
-T0A, T0B, T0C = "Topsail Hand", "Sail That's Full of Wind", "Gull the Right Way Up"
-T1A, T1B, T1C = "Coin That's Got Legs", "Moth in the Lining", "Crumb From His Last Dinner"
+T0A, T0B, T0C = "Topsail Hand", "Billowing Sail", "Gull the Right Way Up"
+T1A, T1B, T1C = "Walking Coin", "Moth in the Lining", "Crumb From His Last Dinner"
 T2A, T2B, T2C = "Every Tenth Man", "Tenth Sheep", "Tenth of the Weather"
-T3A, T3B, T3C = "Mill-Pick", "Grit That Got in the Bread", "Crab in the Works"
+T3A, T3B, T3C = "Mill-Pick", "Millstone Grit", "Crab in the Works"
 TRASH = {
     NEST: [(88, 26, (T0A, T0C, T0A)), (88, 52, (T0C, T0A, T0B, T0C)), (30, 82, (T0B, T0A, T0B)), (146, 82, (T0A, T0C, T0A, T0B)), (88, 108, (T0B, T0B, T0C, T0A)), (62, 146, (T0A, T0A, T0B, T0C))],
     POCKET: [(86, 24, (T1B, T1A, T1B)), (86, 46, (T1C, T1B, T1C, T1A)), (32, 78, (T1A, T1A, T1B, T1A)), (144, 76, (T1C, T1C, T1C, T1B)), (62, 120, (T1B, T1A, T1C, T1B)), (112, 124, (T1A, T1C, T1B, T1A))],

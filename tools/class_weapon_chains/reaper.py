@@ -60,15 +60,15 @@ QUESTS = [
 ]
 DROPS = {
     "Maleki the Pallid": ("clwq_ansels_handle", "Ansel Rook's Handle", "It's ash wood. There's a small heart carved into the end, and it's been scratched out, and carved again.", 1.0, "cb_plank"),
-    "The Drowning Hand": ("clwq_kept_tears", "Tears, Finished With", "There's a thimbleful of them, and they don't weigh anything at all.", 1.0, "cb_vial_dust"),
+    "The Drowning Hand": ("clwq_kept_tears", "Dried Tears", "There's a thimbleful of them, and they don't weigh anything at all.", 1.0, "cb_vial_dust"),
 }
 CREATURES = {
-    "Lettice Farrow, Who Kept Them": ("demon_caster", 61, 2.3, "dh_grieving_lady", "boss", "shadow", ["Not Yet, Dear", "Smooths Your Hair Back", "The Black Scythe"], "Holds On to Everybody"),
-    "One She Couldn't Lose": ("humanoid_warrior", 60, 1.2, "pl_darrowshire_ghost", "warrior", "shadow", ["Tired Hands", "Asks You to Stop It", "Leans on Your Arm"], None),
+    "Lettice Farrow": ("demon_caster", 61, 2.3, "dh_grieving_lady", "boss", "shadow", ["Not Yet, Dear", "Smooths Your Hair Back", "The Black Scythe"], "Holds On to Everybody"),
+    "Her Missing Child": ("humanoid_warrior", 60, 1.2, "pl_darrowshire_ghost", "warrior", "shadow", ["Tired Hands", "Asks You to Stop It", "Leans on Your Arm"], None),
 }
-TUNE = {"Lettice Farrow, Who Kept Them": (2.4, 2.4)}
+TUNE = {"Lettice Farrow": (2.4, 2.4)}
 FIGHTS = [
-    dict(id="clw_lettice", zone=DWW, at=(142, 128), radius=6, level=60, trial="wards", where="Morgan's Plot", tune={"health": 2.2, "damage": 4.6}, waves=[["Lettice Farrow, Who Kept Them"]], keepers=["One She Couldn't Lose"] * 3,
+    dict(id="clw_lettice", zone=DWW, at=(142, 128), radius=6, level=60, trial="wards", where="Morgan's Plot", tune={"health": 2.2, "damage": 4.6}, waves=[["Lettice Farrow"]], keepers=["Her Missing Child"] * 3,
          intro="She's a small old woman with her hair in a bun, and the thing in her arms is as black as a well. \"Oh, no,\" says Lettice Farrow. \"You're all so young. Come here to me, and nothing's ever going to happen to you.\"",
          won="She's got nobody left to hold. She looks down at the scythe, and she looks up, and there's a dead man coming between the graves in a crooked tie.",
          trial_words={"title": "Those she's holding on to", "ward_name": "Won't Let Go", "open_name": "Empty Arms", "open_title": "Lettice", "back": "She puts her hand on {who}, and {who} opens tired eyes and gets up again.", "open": "She's let go of all three of them, and there's nobody left to hold her up!",

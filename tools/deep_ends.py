@@ -21,7 +21,7 @@ QUESTS = [
     q("understudies", "The Matinee", "qk_king", "quiet_kingdom", 15, 2,
       "I'd got as far as the baker. I'm going down the whole line, you know, I say good morning and I ask them who they are. I'd just got to the baker, and I heard the bells, and I thought, that's odd, that sounds like mine.\n\n"
       "They've put it on again. It's the same funeral. It was very popular, they tell me. The poor man's back in my chair, and he didn't want to be, because he told me so himself, he'd got a job painting fences. There's a herald announcing nobody, and the committee's sold *tickets*. I can't have it. I've got four hundred people still to meet, and I can't be hearing my own bells all day.",
-      bosses("kings_second_funeral", "The Herald of Nobody in Particular", "The Stand-In"),
+      bosses("kings_second_funeral", "The Nameless Herald", "The Stand-In"),
       "Go easy on the actor. Tell him that it closed, and that he was very good.",
       "He's come out with his coat on. He walked right down the line until he got to me, and I said good morning, and I asked him who he was.\n\nHe had to think about it! He's going to come back tomorrow and tell me.", None, POOL="matinee"),
     q("return_to_sender", "It Went to Work Without Him", "un_doorman", "long_address", 28, 3,
@@ -33,19 +33,19 @@ QUESTS = [
     q("lie_down", "The Long Shadow", "lsh_noon", "long_shadow", 31, 2,
       "I told it about the calf. It sat down, and it was very good about it, and we've had some nice evenings, the two of us. I bring my sewing.\n\n"
       "It's getting up again. I don't think that it means any harm. I think that it's like my husband was, at the end. He'd *know*, and then he'd wake up in the night and he wouldn't know, and he'd be looking for his boots, because he'd left somebody out in the snow. I'd have to tell him all over again. They say that the first time's the worst. I'd say that it's the tenth, because you're the only one who's tired. I can't do it by myself tonight. That stone's come out of the boot again too, and it's rolling about in there.",
-      bosses("drovers_rest", "The Stone From His Boot", "The Long Shadow, Getting Up"),
+      bosses("drovers_rest", "The Stone From His Boot", "The Rising Shadow"),
       "Once it's sat down, hold still for a bit. It likes to know that somebody's there.",
       "It's lying down. I told it about the calf, and it put its hand over its face, just as it did before, and I said, I know, I know.\n\nI've moved my chair in there. It isn't so dark, once you've got your eye in. If it's going to keep on getting up, then it ought to be able to see me from where it's lying.", None, POOL="calf"),
     q("eighty_percent", "The Forecaster's Final Forecast", "slk_porter", "thunderhead", 46, 3,
       "He'd had such a nice time being wrong. He came down here every night for a month and told me what it was going to do tomorrow, and it never did, and we laughed until we had to hold on to the table.\n\n"
       "Then she sent for him. Director Fayre, who only does Fine. She said that the public had complained. They want to know where they are, she said, and he's soft, he can't bear to let people down. So he's gone back up to that Chart Room and he's picked up the pointer, and it's been bright and dry with a light breeze for *nineteen days*. The barley's dying. He's up there knowing it, and he can't put the thing down.",
-      bosses("weather_house", "Director Fayre, Who Only Does Fine", "The Forecaster, Who's Never Wrong"),
+      bosses("weather_house", "Director Fayre", "The Forecaster"),
       "Leave the window open behind you. That's what did it, the last time.",
       "Do you hear that? That's on the *roof*, that is. That's coming down in rods.\n\nHe's given me the pointer to keep. I've got it holding up my beans. He said that there'd be a fine spell by Thursday, and then he licked his finger and he put it up in the air, and he said, 'Or there won't.'", None, POOL="rods"),
     q("one_more_count", "The Last Line in the Book", "lsk_count", "low_sky", 49, 5,
       "I wrote it in the book, what you said that you'd have told him. It's on the last line, where the number goes. I look at it when I can't get off to sleep.\n\n"
       "He's started again. I knew before anybody told me. I was lying there with the window open, and I found that I was counting along. He's back at the glass, and he's gone right back to one, because somebody left the lid off a jar, and it's put his figures out. I resigned from that place. I've got a letter that says so. But I keep on thinking of him up there, and nobody to hold the lamp. I'll come as far as the door with you. I don't think I can do the stairs.",
-      bosses("cabinet_of_stars", "The Jar That Was Left Open", "The Astronomer Royal, Still Counting"),
+      bosses("cabinet_of_stars", "The Open Jar", "The Astronomer Royal"),
       "If he gets to a round number, he'll look pleased. Wait until after that.",
       "I did do the stairs, in the end. You were ahead of me, so you'll not have seen.\n\nI held the lamp for him. He didn't know me, but he said, 'Thank you, Slate,' like you'd say it to a chair that's always been there. Then he let me do one. I pointed at it, and I said, 'That one,' and he wrote it down.", None, POOL="lamp"),
     q("read_the_names", "The Guards Who Weren't on Trial", "au_tf_council_clerk", "aurelion", 56, 5,

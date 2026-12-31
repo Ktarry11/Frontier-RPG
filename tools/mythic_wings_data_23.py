@@ -6,7 +6,7 @@ from tools.build_underforge_loot import pct
 B, EC, BL = "elemental_bruiser", "elemental_caster", "beast_large"
 (SHELVES,) = W.FLOORS
 BOSSES = {
-    "The Week Nobody Went Out": (EC, "ar_wing_week", None, "nature", ("Drizzle", "Drip in the Hall", "Wet Socks", "Seven Gray Mornings", "Cards Again", "Rattles the Shutters", "Sheets of It"), True, 2.8),
+    "The Snowed-In Week": (EC, "ar_wing_week", None, "nature", ("Drizzle", "Drip in the Hall", "Wet Socks", "Seven Gray Mornings", "Cards Again", "Rattles the Shutters", "Sheets of It"), True, 2.8),
     "The Two Hundred and Six": (B, "ar_wing_all", None, "fire", ("Two Hundred and Six Good Nights", "Somebody's Birthday", "Somebody's Last", "Red Over Gold Over Green", "First Star", "Dinner's Ready", "Everybody Look"), True, 3.2),
 }
 TRASH_ROWS = {
@@ -16,7 +16,7 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Week Nobody Went Out": [("Umbrella Handle", "main_hand", P, "mace_1h", "high_healer"), ("Galoshes of the Seventh Day", "feet", A, "mail", "hunter"), ("Rain-Gray Shoulders", "shoulder", A, "cloth", "arcane_crit"), ("Shutter-Holder's Bracers", "wrist", A, "plate", "bulwark")],
+    "The Snowed-In Week": [("Umbrella Handle", "main_hand", P, "mace_1h", "high_healer"), ("Galoshes of the Seventh Day", "feet", A, "mail", "hunter"), ("Rain-Gray Shoulders", "shoulder", A, "cloth", "arcane_crit"), ("Shutter-Holder's Bracers", "wrist", A, "plate", "bulwark")],
     "The Two Hundred and Six": [("Sunset Greatsword", "two_hand", P, "sword_2h", "strength_crit"), ("Coat of Many Colors", "back", A, None, "high_healer"), ("Sun-Tipped Hat", "head", A, "leather", "rogue_crit"), ("Girdle of the Whole Collection", "waist", A, "plate", "strength_crit")],
 }
 TRINKETS = {
@@ -25,6 +25,6 @@ TRINKETS = {
 }
 LORE = {SHELVES: "She only put the good ones in the long room. There were others that came up with them, gray ones, and brown ones, and one with a dog being sick in it. She'd paid for the digging, so she wouldn't throw them out. She had them put down here, and she locked the door. They'd been somebody's too. Now the seals have gone, and none of them ever got to finish."}
 BOSS_LORE = {
-    "The Week Nobody Went Out": "It rained on the Monday. By the Thursday they'd played every game in the cupboard, and somebody'd thrown the board at somebody else. There were nine of them in the one house, and they've told the story every winter since, and they cry with laughing. She'd had it valued. It came to nothing.",
+    "The Snowed-In Week": "It rained on the Monday. By the Thursday they'd played every game in the cupboard, and somebody'd thrown the board at somebody else. There were nine of them in the one house, and they've told the story every winter since, and they cry with laughing. She'd had it valued. It came to nothing.",
     "The Two Hundred and Six": "You're only meant to have the one. It comes, and it's lovely, and it goes, and you have your dinner. Nobody was ever meant to stand in front of two hundred and six. They've all run together, and they've stood up, and every one of them's trying to be looked at before it's too late.",
 }

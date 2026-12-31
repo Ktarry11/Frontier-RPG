@@ -24,11 +24,11 @@ class SharkAtTheFront(Patterned):
              M("remove", "Goes for the Smallest", heroic=True, every=(0, 7), first=5, turns=(3, 3), free=(0.0, 0.09), dot=(0.0, 0.4), school="physical")]
 
 
-@boss("Captain Tull, One Arm Up")
+@boss("Captain Tull")
 class CaptainTull(Patterned):
     KIT = (0.68, 0.8)
     MECHS = [M("cast", "Hold Fast", every=(6, 5), first=2, window=2, power=(0.32, 0.85), school="shadow", punish=(3, 9)),
-             M("summon", "Man the Pumps", every=(9, 8), first=4, creature="Sailor, Still Bailing", count=(1, 1), hp=(0.05, 0.05), damage=(0.35, 0.5)),
+             M("summon", "Man the Pumps", every=(9, 8), first=4, creature="Bailing Sailor", count=(1, 1), hp=(0.05, 0.05), damage=(0.35, 0.5)),
              M("blow", "Brings It Down", at="tank", every=(6, 5), first=5, turns=2, power=(0.95, 2.1), spill=(0.15, 0.4)),
              M("doom", "Nobody Leaves", heroic=True, every=(0, 6), first=4, turns=(3, 3), power=(0, 1.0), spill=(0, 0.5), dispel="curse", school="shadow")]
 
@@ -42,7 +42,7 @@ class Undertow(Patterned):
              M("absorb", "Out of Breath", heroic=True, every=(0, 6), first=4, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.45), school="frost")]
 
 
-@boss("The Big One, Listening")
+@boss("The Big One")
 class BigOne(Patterned):
     KIT = (0.66, 0.7)
     PHASES = (0.45,)
@@ -50,7 +50,7 @@ class BigOne(Patterned):
     MECHS = [M("soak", "Leans Right In", every=(6, 5), first=3, turns=2, power=(0.8, 1.7), school="frost"),
              M("cast", "Somebody Was Talking", every=(7, 5), first=2, window=2, power=(0.32, 0.85), school="frost", punish=(3, 9)),
              M("stack", "Soaked to the Skin", at="back", every=(5, 4), first=4, cap=(3, 3), lasts=(8, 8), power=(0.08, 0.15), dispel="magic", school="frost", answer="dispel it (magic)"),
-             M("summon", "Sing the Next Bit", phase=2, every=(8, 7), first=1, creature="Siren Who's Forgotten Hers", count=(1, 1), hp=(0.06, 0.06), damage=(0.35, 0.5)),
+             M("summon", "Sing the Next Bit", phase=2, every=(8, 7), first=1, creature="Songless Siren", count=(1, 1), hp=(0.06, 0.06), damage=(0.35, 0.5)),
              M("ramp", "Leans In Further", phase=2, per=(3, 5), cap=(4, 5)),
              M("reflect", "Holds Its Breath", heroic=True, every=(0, 7), first=5, turns=2, power=(0, 0.4))]
 
@@ -63,7 +63,7 @@ class SeventhWave(Patterned):
              M("doom", "Swept Off", every=(7, 6), first=5, turns=(3, 3), power=(0.6, 1.0), spill=(0.3, 0.5), dispel="magic", school="frost")]
 
 
-@boss("Old Thump, Who Keeps Time")
+@boss("Old Thump")
 class OldThump(Patterned):
     KIT = (0.82, 0.88)
     MECHS = [M("blow", "The Loud Bit Again", at="tank", every=(6, 5), first=3, turns=2, power=(0.9, 2.1), spill=(0.1, 0.4)),
@@ -72,7 +72,7 @@ class OldThump(Patterned):
              M("slow", "Boom in Your Ears", heroic=True, at="healer", every=(0, 5), first=2, power=(0, 50), turns=(0, 4), dispel="magic", school="nature")]
 
 
-@boss("The Eel With a Tune in Him")
+@boss("The Humming Eel")
 class EelWithATune(Patterned):
     KIT = (0.8, 0.85)
     MECHS = [M("cast", "One Long Chord", every=(6, 5), first=2, window=2, power=(0.32, 0.85), school="nature", punish=(3, 9)),

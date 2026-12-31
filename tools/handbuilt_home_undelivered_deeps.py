@@ -3,7 +3,7 @@ Hand-built: the Undelivered's dungeon and its cave (docs/undelivered_brief.md, 2
 
 THE DEAD LETTER OFFICE (156x196), level 26-30. It's a rack of pigeonholes, and every hole's as big as a barn. There's a hall up the middle and four holes down each side, and
 somebody's sorted every letter that ever went astray by what it says inside.
-    The Counter ............. south      Parcels ......... south-east   1 Something for You to Sign For
+    The Counter ............. south      Parcels ......... south-east   1 Heavy Delivery
     Bills ................... south-west 2 The Franking Machine         Complaints ...... east    3 A Strongly Worded Letter
     Love .................... west       4 The Poison Pen               Bad News ........ north-east (locked, and he keeps it clean)
     Children's .............. north-west                               The Big Desk .... north   5 The Postmaster General
@@ -57,7 +57,7 @@ PLANS[OFFICE] = dict(
     floors={"boards": (CS + "library_wood", .9), "runner": (PL + "cathedral_runner", .8), "planks": (CS + "inn_planks", .8), "tile": (CS + "star_marble", .8), "red": (CS + "carpet_silver", .6), "rose": (CS + "rose_sand", .85), "slate": (CS + "blue_slate", .72),
             "patch": (CS + "patchwork_rugs", .85), "paper": (CS + "loft_chalk", .92), "stain": (CS + "blue_slate", .5), "wax": ("mulgore/ground/mu_red_mud", .78), "seal": ("mulgore/ground/mu_red_mud", 1.05)},
     walls={"wall": (CS + "wall_study_blue", .4)}, glows=[("seal", (255, 150, 120), 3.0, .18)],
-    bosses=[(128, 161, "Something for You to Sign For"), (28, 161, "The Franking Machine"), (128, 119, "A Strongly Worded Letter"), (28, 119, "The Poison Pen"), (78, 32, "The Postmaster General")],
+    bosses=[(128, 161, "Heavy Delivery"), (28, 161, "The Franking Machine"), (128, 119, "A Strongly Worded Letter"), (28, 119, "The Poison Pen"), (78, 32, "The Postmaster General")],
     heroic_bosses=[(128, 35, "The Chain Letter")], final="The Postmaster General",
     dressing=[*each(4, ("ip_inn_desk", 66, 172), ("ip_inn_desk", 90, 172), ("cv_court_desk", 78, 22), ("ab_lectern", 62, 30), ("ab_lectern", 94, 30)), *each(5, ("gs_lantern_post", 70, 138), ("gs_lantern_post", 86, 138), ("gs_lantern_post", 70, 96), ("gs_lantern_post", 86, 96)),
               *each(4, ("parcel_cart", 64, 118), ("parcel_cart", 92, 84), ("nb_cart", 66, 74), ("parcel_cart", 118, 150), ("cs_trunk_stack", 142, 152)), *each(3, ("ip_desk", 20, 152), ("ip_desk", 36, 152), ("ip_desk", 118, 128), ("mail_sacks", 92, 128), ("mail_sacks", 64, 100), ("ip_rocking_chair", 28, 72))],
@@ -74,7 +74,7 @@ PLANS[INKWELL] = dict(
     bits=[], chests=[(16, 104), (102, 40), (24, 72)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-SC, FB, CC, PP, RM = "Sorting Clerk, Night Shift", "Flock of Final Reminders", "Second-Class Porter", "Paper Cut", "Red-Ink Man"
+SC, FB, CC, PP, RM = "Sorting Clerk", "Flock of Final Reminders", "Second-Class Porter", "Paper Cut", "Red-Ink Man"
 TRASH = {OFFICE: [(78, 174, 26, (SC, CC, SC, PP)), (68, 152, 26, (CC, CC, PP, SC)), (112, 154, 27, (CC, CC, CC, PP)), (140, 168, 27, (CC, SC, CC, PP)), (16, 152, 27, (RM, FB, FB, RM)), (40, 170, 27, (FB, FB, RM, SC)), (78, 128, 27, (SC, PP, FB, CC)), (112, 112, 28, (FB, PP, PP, RM)),
                   (142, 126, 28, (PP, RM, PP, FB)), (16, 112, 28, (PP, PP, SC, PP)), (42, 128, 28, (SC, PP, FB, PP)), (78, 98, 28, (RM, SC, SC, FB)), (30, 82, 28, (CC, SC, CC, SC)), (126, 74, 29, (RM, RM, SC, FB)), (78, 70, 29, (SC, RM, CC, FB, PP)), (62, 44, 29, (RM, SC, FB, SC))]}
 

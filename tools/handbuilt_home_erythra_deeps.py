@@ -3,7 +3,7 @@ Hand-built: Erythra's dungeon and its two caves (docs/erythra_brief.md, 27 Dec 2
 
 THE WARMWORKS (200x184), level 29-30 ... it's cut into the side of the snow, and everything in it is on its way to the press
     The Loading Dock    The Tally Room  1 Foreman Nix Brisk    The Face  2 The Big Shovel    The Drying Floor (off to the side)
-    The Block Store  3 The White That Got In    Her Office  4 Madam Merrick    The Press  5 What They Pressed    The Top of the Shaft (heroic only)  The Knock
+    The Block Store  3 The Indoor Blizzard    Her Office  4 Madam Merrick    The Press  5 The Pressed Ice    The Top of the Shaft (heroic only)  The Knock
 THE LONG FLUE (96x156), level 27-28 ...... a chimney for a whole village, lying on its side
 THE COLD CELLAR (120x112), level 28-29 ... somebody's winter store, and it's still got winter in it
 
@@ -56,7 +56,7 @@ PLANS[WORKS] = dict(
     pools=[(167, 82, 9, 5, 0)], water=(EY + "deep", 1.0, EY + "deep", .7), solid_pools=1.0,
     floors={"packed": (EY + "soft", .74), "cut": (EY + "snow", .74), "snow": (EY + "snow", .9), "soft": (EY + "soft", .95), "deep": (EY + "deep", .9), "frost": (EY + "frost", .9), "white": (EY + "white", .82), "iron": (EY + "iron", 1.1), "boards": ("round_road/ground/rr_floorboards", .92), "rug": (EY + "deep", .8), "brick": (_DARK, 1.15), "grate": (_FIRE + "forge_grate", .6)}, walls={"wall": (EY + "wall", .62)},
     glows=[("grate", (255, 120, 60), 6.0, .2), ("pool", (255, 90, 80), 6.0, .4), ("soft", (255, 170, 150), 6.0, .1), ("white", (170, 210, 255), 5.0, .1), ("boards", (255, 190, 110), 4.0, .16), ("packed", (255, 130, 110), 4.0, .12)],
-    bosses=[(38, 148, "Foreman Nix Brisk, Paid by the Ton"), (46, 89, "The Big Shovel"), (44, 30, "The White That Got In"), (117, 28, "Madam Merrick, Who Owns the Warm"), (167, 100, "What They Pressed"), (164, 154, "The Knock")], final="What They Pressed",
+    bosses=[(38, 148, "Foreman Nix Brisk"), (46, 89, "The Big Shovel"), (44, 30, "The Indoor Blizzard"), (117, 28, "Madam Merrick"), (167, 100, "The Pressed Ice"), (164, 154, "The Knock")], final="The Pressed Ice",
     dressing=[("cv_court_desk", 117, 18, 5, "core"), ("cv_court_desk", 30, 138, 5, "core"), *each(8, ("uf_hammer_press", 152, 86), ("uf_hammer_press", 182, 86)), *each(5, ("gob_ore_cart", 90, 160), ("gob_ore_cart", 110, 160), ("ps_ice_boulder_frozen", 34, 22))], bits=[], chests=[(114, 98), (22, 158), (180, 148)],
 )
 PLANS[FLUE] = dict(
@@ -67,7 +67,7 @@ PLANS[FLUE] = dict(
            "The Pot": room(lobes((38, 22, 26, 15)), "soot", edge=[("ey_chimney_stone", 6), ("ey_drift", 5)]), "_pot": room(lobes((38, 22, 17, 10)), "ash", **_bare), "_light": room(lobes((38, 21, 8, 5)), "soft", **_bare)},
     links=[([(46, 144), (46, 154)], 11, "brick"), ([(36, 130), (28, 108)], 10, "soot"), ([(58, 132), (70, 110)], 9, "brick"), ([(74, 96), (72, 72)], 9, "brick"), ([(42, 94), (56, 72)], 10, "soot"), ([(54, 52), (44, 34)], 10, "soot")],
     pools=[], water=(EY + "deep", 1.0, EY + "deep", .7), floors={"brick": ("round_road/ground/rr_floorboards", .45), "soot": (_DARK, .95), "ash": (_FIRE + "hearth_ash", .9), "snow": (EY + "snow", .9), "soft": (EY + "soft", .85)}, walls={"wall": (_DARK, .5)},
-    glows=[("soft", (255, 170, 150), 8.0, .22), ("snow", (255, 130, 120), 6.0, .12), ("ash", (255, 120, 60), 4.0, .16), ("brick", (255, 140, 70), 4.0, .14)], bosses=[(38, 22, "Soot That Won't Settle")], final="Soot That Won't Settle", fixed_spawns=False, dressing=[], bits=[], chests=[(80, 106), (14, 98)],
+    glows=[("soft", (255, 170, 150), 8.0, .22), ("snow", (255, 130, 120), 6.0, .12), ("ash", (255, 120, 60), 4.0, .16), ("brick", (255, 140, 70), 4.0, .14)], bosses=[(38, 22, "Drifting Soot")], final="Drifting Soot", fixed_spawns=False, dressing=[], bits=[], chests=[(80, 106), (14, 98)],
 )
 PLANS[CELLAR] = dict(
     seed=2703,

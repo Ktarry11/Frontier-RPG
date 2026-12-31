@@ -246,7 +246,7 @@ RARES = {
         ("Hook-Hung Shoulderplates", "shoulder", "of the Defender", ("a", "plate"), "There's a hook on each."),
         ("Orchard-Hide Leggings", "legs", "of the Owl", ("a", "leather"), "Taken from the Orchard's racks."),
         ("Hookwright's Iron Charm", "neck", "of the Monkey", None, "A small hook, worn round the neck.")],
-    "The Never-Finished": [
+    "The Unfinished Golem": [
         ("Never-Finished Hand-Axe", "main_hand", "of the Champion", ("w", "axe_1h"), "It grew out of something."),
         ("Unfinished Flesh-Weave Robe", "chest", "of the Sorcerer", ("a", "cloth"), "Some threads aren't thread."),
         ("Pit-Grown Grips", "hands", "of the Monkey", ("a", "leather"), "There are too many fingers' worth."),

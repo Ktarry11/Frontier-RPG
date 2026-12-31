@@ -107,9 +107,9 @@ def build(Q, k, explore, fetch, deliver, carry):
         "I'd rather that somebody took it away.",
         SEA))
     A(Q("cv_the_last_wind", "The Last Wind", ZULMARA, "Listener's",
-        "Everyt'ing stop, mon, all but her. She been goin' round dis bit of water since before I come here. You see de track she wore? I t'ink she lonely. But dere's little ones come off her when she turn, de cold bits, de bits wit' nothin' in dem, and dey just mean. I can't hear her for de noise dey make. Put de Gusts down for me, every Gust Left Over dat you can catch. Den "
+        "Everyt'ing stop, mon, all but her. She been goin' round dis bit of water since before I come here. You see de track she wore? I t'ink she lonely. But dere's little ones come off her when she turn, de cold bits, de bits wit' nothin' in dem, and dey just mean. I can't hear her for de noise dey make. Put de Gusts down for me, every Leftover Gust dat you can catch. Den "
         "you go and stand in de track, in t'ree places, and you let her go by. She say a name. I want to know if you hear de same one I do.",
-        [k("Gust Left Over", 8, SEA), explore(100, 116, "Stand in the wind's track, in the north", SEA), explore(133, 145, "Stand in the wind's track, in the east", SEA), explore(68, 148, "Stand in the wind's track, in the west", SEA)],
+        [k("Leftover Gust", 8, SEA), explore(100, 116, "Stand in the wind's track, in the north", SEA), explore(133, 145, "Stand in the wind's track, in the east", SEA), explore(68, 148, "Stand in the wind's track, in the west", SEA)],
         "Take your hat off when she come by. It ain't for manners, she'll have it off you.",
         "What she say? No, dat ain't de one dat I got. I got a man's name. You got a woman's.\n\nOh, I see it now! She ain't lookin' for somebody. She lookin' for everybody. She got de name of every soul dere ever was, and she sayin' dem, one each time round, so dat dey been said. You know how long dat gonna take? That's right, girl, you take your "
         "time.",
@@ -127,8 +127,8 @@ def build(Q, k, explore, fetch, deliver, carry):
     # ================================================================================= THE LONG BURNING
     A(Q("cv_look_bored", "Look Bored", KORRIN, "Vael's",
         "The first thing that you want to know is that they aren't frightening. They used to be. I met one last week who'd been at the Sundering, and he told me about his knees. They won everything there was, and there was nothing left to do, so they started writing it down. But they've still got the axes. There's a class of constable on this road who's got a quota, and if he's short by the end of the day "
-        "then he goes into the Old Quarter and makes it up. I'd like the day to end with him short. It's Street Constable, Second Class, that you're after. The first class have all got desks.",
-        [k("Street Constable, Second Class", 10, BURN)],
+        "then he goes into the Old Quarter and makes it up. I'd like the day to end with him short. It's the Junior Street Constable, that you're after. The first class have all got desks.",
+        [k("Junior Street Constable", 10, BURN)],
         "If one of them asks for your papers, say that they're being processed. That buys you about a minute.",
         "There's a door open in the Old Quarter. Do you see it? Somebody's put a chair out on the step.\n\nI've been in the Hunt for a good while, and I've seen some ages that I couldn't stand to look at. This one isn't the worst. They get up, and they do each other's hair, and they've got a joke about the Governor that takes "
         "ten minutes to tell. I think it's the bravest place that I've ever been.",

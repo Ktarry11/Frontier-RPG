@@ -15,15 +15,15 @@ FETCH_DROPS = {
     "Hush-Boy Wrecker": [("wavq_plug", "Pair of Nibs's Earplugs", "They've got a little gold 'N' stamped on the ends.")],
     "Hush-Boy Diver": [("wavq_wire", "Pair of Wire Cutters", "They're far too small for wire. They're about right for a string.")],
     "Tide-Hound Off the Lead": [("wavq_collar", "Gold Collar With a Wave on It", "It's got a ring on it for a lead, and the ring's been bitten through.")],
-    "Sailor With His Foot on the Rail": [("wavq_button", "Brass Button, Still Shiny", "It hasn't had the time to go green.")],
+    "Sailor With His Foot on the Rail": [("wavq_button", "Shiny Brass Button", "It hasn't had the time to go green.")],
 }
-CALLED = {"Crab in Three-Four Time": "crabs", "Gull Who Can't Stand the Tune": "gulls", "Drip Off the Wave": "drips", "Hush-Boy Wrecker": "wreckers", "Tide-Hound Off the Lead": "hounds", "Quiet Jack Tarry": "Quiet Jack", "The Ray Who Came to Listen": "ray",
-          "Shark, Turning Left": "sharks", "Jelly Going Nowhere": "jellies", "Sailor With His Foot on the Rail": "sailors", "Hush-Boy Diver": "divers", "Eel in the Deep Part": "eels", "The Hammerhead Who Was Nearly Out": "hammerhead", "The Lookout Who Said It Was a Swell": "lookout",
-          "Sailor, Still Bailing": "bailing", "Lantern-Fish That Got Lost": "lantern-fish", "Pocket of Cold Water": "cold water", "Siren Who's Forgotten Hers": "sirens", "Crab in the Captain's Hat": "crabs", "The Shark at the Very Front": "shark", "Captain Tull, One Arm Up": "Captain Tull",
-          "The Undertow": "Undertow", "The Big One, Listening": "Big One", "Crab on the Off-Beat": "crabs", "Boom That Came Back": "booms", "Old Thump, Who Keeps Time": "Old Thump", "Jelly With a Wheeze": "jellies", "Small Flat Note": "notes", "The Eel With a Tune in Him": "eel"}
+CALLED = {"Crab in Three-Four Time": "crabs", "Irritated Gull": "gulls", "Drip Off the Wave": "drips", "Hush-Boy Wrecker": "wreckers", "Tide-Hound Off the Lead": "hounds", "Quiet Jack Tarry": "Quiet Jack", "The Listening Ray": "ray",
+          "Circling Shark": "sharks", "Jelly Going Nowhere": "jellies", "Sailor With His Foot on the Rail": "sailors", "Hush-Boy Diver": "divers", "Eel in the Deep Part": "eels", "The Trapped Hammerhead": "hammerhead", "The Mistaken Lookout": "lookout",
+          "Bailing Sailor": "bailing", "Lost Lantern-Fish": "lantern-fish", "Pocket of Cold Water": "cold water", "Songless Siren": "sirens", "Crab in the Captain's Hat": "crabs", "The Shark at the Very Front": "shark", "Captain Tull": "Captain Tull",
+          "The Undertow": "Undertow", "The Big One": "Big One", "Crab on the Off-Beat": "crabs", "Swinging Boom": "booms", "Old Thump": "Old Thump", "Jelly With a Wheeze": "jellies", "Small Flat Note": "notes", "The Humming Eel": "eel"}
 
 FIGHTS = {
-    "wav_the_end": dict(zone="Under the Wave", at=[110, 78], radius=5, level=37, waves=[["Hush-Boy Wrecker", "Hush-Boy Wrecker", "Hush-Boy Wrecker"], ["Gull Who Can't Stand the Tune", "Gull Who Can't Stand the Tune", "Hush-Boy Wrecker"], ["Hush-Boy Wrecker", "Hush-Boy Wrecker", "Tide-Hound Off the Lead", "Tide-Hound Off the Lead"]], where="the High Green, right underneath it",
+    "wav_the_end": dict(zone="Under the Wave", at=[110, 78], radius=5, level=37, waves=[["Hush-Boy Wrecker", "Hush-Boy Wrecker", "Hush-Boy Wrecker"], ["Irritated Gull", "Irritated Gull", "Hush-Boy Wrecker"], ["Hush-Boy Wrecker", "Hush-Boy Wrecker", "Tide-Hound Off the Lead", "Tide-Hound Off the Lead"]], where="the High Green, right underneath it",
                         intro="She's walked up here by herself, and she's put her chin down on the fiddle. The whole of Friday's standing behind her, and they're holding hands. There are men coming up the beach with wax in their ears, and they're running.", between=["She's gone round it for the last time. You can hear where it usually turns back. It doesn't turn back.", "It's a bit that you've never heard, and nobody else has, either. It goes up, and it goes on going up, and the whole sea's leaning down to hear it."],
                         won="It's only one note. It's quite a small one, and she holds it, and she holds it, and she takes her bow away.\n\nThe whole beach holds its breath. Then all that water lets go of its own breath. It comes down like somebody sitting on the end of your bed. It goes round your ankles, and it's warm, and it goes back out, and it's a flat sea with the sun on it."),
 }
@@ -61,7 +61,7 @@ QUESTS = [
     Q("wav_ninety_minutes", "Ninety Minutes", ELSPETH, "Shift-Worker's", 34, 36,
       "We each do ninety minutes, and then the next one comes in on the turn, and you'd not hear the join. We've done that since I was nineteen. I'm seventy-nine now. I'm not complaining, I've got lovely arms. But you've got to be able to hear it, up at that end, and it's getting so that you can't. It's the gulls. They hate it. It's the only tune they've ever heard, and they've gone peculiar, and they scream all the way through the slow bit. "
       "And there's crabs on the beach that clap along, and they clap it in three. It's in four! I'd be very grateful if you'd thin them out.",
-      [kill("Gull Who Can't Stand the Tune", 6, zone=T), kill("Crab in Three-Four Time", 4, zone=T)],
+      [kill("Irritated Gull", 6, zone=T), kill("Crab in Three-Four Time", 4, zone=T)],
       "If you catch yourself humming it then don't worry. You'll do that for the rest of your life.",
       "Oh, that's lovely. I could hear the back row.\n\nCome here, and don't look up. Look at my feet. There's a drip.\n\nThere's never been a drip. It landed right there on the Tuesday, and there was another one on the Wednesday. I've kept my foot on it. Would you ask Ignatz to go and measure it? Don't let the Mayor hear you.",
       T, nxt="wav_an_inch"),
@@ -90,7 +90,7 @@ QUESTS = [
     Q("wav_washing_line", "Somewhere to Hang the Washing", BRITTA, "Dry Dock", 36, 38,
       "I'd better tell you how it works. The outside's hard, and the inside's not. The deeper you go, the more it's like water. There were sharks in the shallow part who'd been turning left for as long as I'd known them. You could walk round them. You could pat them. They finished turning, on Wednesday. They came up through the floor, and they're in a filthy mood, and I don't blame them. "
       "There's jellies, too, and they're drifting about at the height of your face. I've got six men up here, and they're frightened to go out for firewood. I want the swell cleared, as far as the first bend.",
-      [kill("Shark, Turning Left", 6, zone=U), kill("Jelly Going Nowhere", 4, zone=U)],
+      [kill("Circling Shark", 6, zone=U), kill("Jelly Going Nowhere", 4, zone=U)],
       "Stay on their right. They're not used to it.",
       "Good, that's good. I've got my line back up. I've had to use an anchor.\n\nThere's something that I didn't tell you, because you'd only just got here. We aren't the only people on this wave. There's another lot, and they came up from the other side, and they've all got wax in their ears.\n\nI couldn't think why you'd want wax in your ears. Then I could.",
       U, nxt="wav_wire_cutters"),
@@ -104,14 +104,14 @@ QUESTS = [
     Q("wav_one_arm_up", "One Arm Up", OAKUM, "First Step", 37, 39,
       "I got as far as the step. I'm a ship's carpenter, and I don't frighten easily, but there's a man in there in a hat, and he's got one arm up. It's Captain Tull. My grandad sailed with him. He'd seen it coming, and he put up his arm, and he shouted 'Hold fast!' And they have. They've held fast for sixty years, the lot of them, and he's never been able to put it down. There's men in there who are still bailing. "
       "They've come unstuck, and they don't know it's over. There's a great big shark who's in ahead of them all, as well. Go in and give the man an order, would you? He'll not take it from me.",
-      [boss("The Shark at the Very Front", B), boss("Captain Tull, One Arm Up", B), kill("Sailor, Still Bailing", 5, zone=B)],
+      [boss("The Shark at the Very Front", B), boss("Captain Tull", B), kill("Bailing Sailor", 5, zone=B)],
       "He'll fight you for it. You'd want to, wouldn't you, after all that?",
       "He put it down? You saw it come down?\n\nMy grandad was on deck with him. He'd gone below for a biscuit, and he'd got one foot in a lifeboat, and he's the only one who was ever washed up. He could never bear to see anybody put their hand up. Not in a school, not anywhere.\n\nI'll make him a box. I'll make it wide, so that he can have his elbows out.",
       U, nxt="wav_right_inside"),
     Q("wav_right_inside", "Look It in the Eye", BRITTA, "Deep-Looker's", 37, 39,
       "I've been drawing it, while you were in there. I walked all round the outside, and I marked where it's hollow. It goes in, and there's a deck, and there's a long bend that goes right up and over, and it comes down again in the middle. There's no sound in the middle. I put my hand flat on the outside of it, and I could feel it paying attention. I think that if you stood in there and whispered, then you'd be heard. "
       "There's an Undertow. It's the bit that only wants to pull you under. All seas have got one, and you'll have to get past it. And then there's the Big One, right in the middle, and I don't know what you do about that. Get its attention, I suppose.",
-      [boss("The Undertow", B), boss("The Big One, Listening", B)],
+      [boss("The Undertow", B), boss("The Big One", B)],
       "Don't shout in there. I mean it. I'd hate to think what it'd be like if you shouted.",
       "It stopped the moment you did? It just hung there and waited?\n\nIt could've drowned you. It's got the whole sea in it. That was only a flap of the hand, like you'd do if somebody was talking through the good bit.\n\nIt's been listening. I'll say it now. It's not been waiting to fall on us at all, it's been *listening*. I think that somebody had better go and tell that old woman who she's been playing to.",
       U, nxt="wav_what_it_wants"),
@@ -198,14 +198,14 @@ QUESTS = [
     Q("wav_old_thump", "In Four", TIKK, "Drumskin", 34, 36,
       "There's somebody else on the drums. I'm not being funny. There's a cave over in the west of the Low Green, and the sea gets in under the floor of it and goes 'boom', and there's a big old crab in there who's called Old Thump. He was a good lad. He kept time for us. I'd be flagging, about four in the morning, and I'd hear him, 'boom, boom', under the floor, and I'd pick it up again. He's gone wrong. It'll be all the leaning. "
       "He's got faster, and he's got louder, and he's got a whole gang of crabs on the off-beat, and the band's all over the place. If he's got it going at that speed then somebody's going to drop a note.",
-      [boss("Old Thump, Who Keeps Time", D), kill("Crab on the Off-Beat", 5, zone=D)],
+      [boss("Old Thump", D), kill("Crab on the Off-Beat", 5, zone=D)],
       "Go in on the beat, and I'm being serious. He'll get you if you come in between.",
       "Can you hear that? It's lovely and slow. We're all back together. Barnaby's got his eyes shut.\n\nYou found what? You found two sticks, and they're as long as a boat, and they're lying across the floor of it? He never used those. He couldn't have picked them up.\n\nThen whose are they?\n\nI wish that you hadn't told me that. I was going to have a nap.",
       T),
     Q("wav_front_row", "The Front Row", KIT, "Diver's", 35, 37,
       "I go under for clams, off the Low Green. It's all nice and shallow. There's an old ray who comes in. He's gold, and he's as big as a mainsail, and he's come in every evening for as long as I've been diving. He lies down on the bottom, right by the pier, and he puts his wings flat, and he listens. He's got the best seat in the house. I've gone and lain down next to him, before now. But he's felt the big one move. "
       "He's trying to keep us all out from under it, I think. He's taken the bottom out of four boats, and he's got the crabs worked up. I had to swim for it. I've known him for thirty years.",
-      [kill("The Ray Who Came to Listen", 1, zone=T), kill("Crab in Three-Four Time", 5, zone=T)],
+      [kill("The Listening Ray", 1, zone=T), kill("Crab in Three-Four Time", 5, zone=T)],
       "Watch his tail. I'm sorry to ask you. I'd rather that it was quick.",
       "He's gone, then. I'll take him out to the deep part myself.\n\nThere's a place on the bottom there where the sand's all smooth. It's the shape of him. It's thirty years deep.\n\nI had a word with the band. They're going to do the slow bit twice tonight. That was the bit where he'd put his wings down.",
       T),
@@ -249,7 +249,7 @@ QUESTS = [
     Q("wav_got_a_tune_in_him", "Got a Tune in Him", OAKUM, "Bellows-Mender's", 36, 38,
       "There was a ship's band on the *Merry Widow*. I've found the drum, and I've found the trumpet. I've not found the squeezebox. I know where it is, because I can hear it. There's a cave on the Back of It, and there's an eel in there, and he's swallowed it. He can't breathe in without it playing. The poor devil's been doing one long chord since Wednesday, and he's gone off his head with it, and I don't wonder. "
       "There's a lot of jellies in there who've picked it up from him, and they're all wheezing. Barnaby's been on the same box for forty years, and it's more patch than box. He'd give his teeth for that one.",
-      [boss("The Eel With a Tune in Him", X), kill("Jelly With a Wheeze", 5, zone=X)],
+      [boss("The Humming Eel", X), kill("Jelly With a Wheeze", 5, zone=X)],
       "If he goes quiet then he's breathing in. That'd be the time to duck.",
       "It isn't even scratched. It's got mother of pearl on the buttons. You can still get a tune out of it, only you've got to not mind the smell.\n\nIt's got a strap with a name on, and it says 'Tull'. The Captain must have played it himself.\n\nThat's a thing to know about a man, isn't it? I've only ever thought about him with his arm up. I'd never thought about what he did with it on a Sunday.",
       U),
@@ -264,14 +264,14 @@ QUESTS = [
     Q("wav_nearly_out", "Nearly Out", MORAG, "Sill's", 38, 39,
       "I'm over from the Arathi side. I was told that there was a sea here with nine hundred herring in it, and none of them could swim off. I thought, 'Well, that's the job for me.' They don't bite! Of course they don't bite. I've been sat here for a week, with a worm on a string. There's a hammerhead, just there. He'd got his nose right out of the front of it when it stopped. It was one more flick and he'd have been away. "
       "He's had sixty years to think about that. He's out now, and he's got a grudge, and he's got all of the sharks behind him. He had my stool. I was on it.",
-      [kill("The Hammerhead Who Was Nearly Out", 1, zone=U), kill("Shark, Turning Left", 4, zone=U)],
+      [kill("The Trapped Hammerhead", 1, zone=U), kill("Circling Shark", 4, zone=U)],
       "He's got a hook in him already, and it isn't one of mine. I wouldn't bother with a rod.",
       "He's a fine big lad. I'll not eat him. It doesn't seem right, when he was so close.\n\nI took him along to the edge, with a rope. It's a long way down, and there's proper sea at the bottom of it. I gave him a shove. I thought, 'There you go, that's the last flick.'\n\nI've had a bite, by the way! It was a herring. I threw him back. Then I felt daft, because he only bounced.",
       U),
     Q("wav_only_a_swell", "It's Only a Swell", OAKUM, "Crow's Nest", 37, 39,
       "I've got a list of the men who were on those ships, and I'm trying to get them all home. The sailors have come loose. They've got one foot up on the rail, ready to jump, and the rail's gone, and they'll take a swing at anybody who tries to help. I need their buttons, there's a different one for each ship. And there's one man that I want in particular. He was the lookout. He was up the mast of the *Merry Widow* with a glass. "
       "They called up to him, 'What's that?' and he said, 'It's only a swell.' He's been saying it ever since. You can hear him, up round the Back of It. He's very angry with anybody who looks behind him.",
-      [kill("The Lookout Who Said It Was a Swell", 1, zone=U), kill("Sailor With His Foot on the Rail", 6, zone=U), fetch("wavq_button", 4)],
+      [kill("The Mistaken Lookout", 1, zone=U), kill("Sailor With His Foot on the Rail", 6, zone=U), fetch("wavq_button", 4)],
       "You'll want to tell him that it wasn't his fault. He won't have it. I'd still say it.",
       "That's four ships that I can cross off. I'll send the buttons on. Somebody will know them, there'll be a granddaughter somewhere with one in a box.\n\nI've been thinking about that lookout. I'd have said the same. You see something like that, and you say, 'It's only a swell,' because the other thing's too big to fit in your mouth.\n\nI've put him down as 'Lost at Sea'. I nearly put 'Asleep on Watch'. I'm glad that I thought about it.",
       U),

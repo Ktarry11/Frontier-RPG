@@ -57,7 +57,7 @@ ROWS = {
     AURVALD: ("humanoid_warrior", [dmg("Hot Brass", 440), dmg("Swings the Whole String of Them", 250, 5)], False, "lit"),
     VARDULF: ("humanoid_warrior", [dmg("Fist and a Yard of Chain", 460), dmg("Head Down, and Pushes", 260, 5)], False, "lit"),
     "Emberhand Smith": ("elemental_bruiser", [dmg("Anvil, Lifted", 370), dmg("Sparks in Your Beard", 14, 5, "fire", is_aoe=True)], True, "lit"),
-    "Lamp That Won't Go Out": ("elemental_caster", [dmg("Spits Hot Oil", 28, 0, "fire"), debuff("Spots Before Your Eyes", 6, {"hit_rating": -40}, 3)], False, "lit"),
+    "Undying Lamp": ("elemental_caster", [dmg("Spits Hot Oil", 28, 0, "fire"), debuff("Spots Before Your Eyes", 6, {"hit_rating": -40}, 3)], False, "lit"),
     "Wax Chamberlain": ("humanoid_warrior", [dmg("Candlestick in the Hall", 325), dot("Wax Down the Collar", 9, 4, "fire", 3)], False, "lit"),
     "Loose Length of Chain": ("elemental_bruiser", [dmg("Swings Round Again", 325), dmg("Clinks, and Then Hits You", 215, 5)], False, "lit"),
     "Hauler of the Fourth Chain": ("humanoid_warrior", [dmg("Hard Hands", 335), buff("Heave, and Again", 6, {"attack_power": 90}, 3)], False, "lit"),
@@ -65,7 +65,7 @@ ROWS = {
     NOBODY: ("elemental_bruiser", [dmg("One of the Two Hands", 455), dmg("And the Left One", 260, 5)], False, "last"),
     OATH: ("elemental_bruiser", [dmg("Bound to Hit You", 465), dmg("Edge of a Hard Promise", 265, 5)], False, "last"),
     "Guard in a Coat of Stars": ("humanoid_warrior", [dmg("Small Hard Star", 370), dmg("Shield With the Moon On", 235, 5)], True, "last"),
-    "Promise With Nobody In It": ("elemental_caster", [dmg("Cross My Heart", 30, 0, "arcane"), dmg("Hope to Die", 300, 4)], False, "last"),
+    "Empty Promise": ("elemental_caster", [dmg("Cross My Heart", 30, 0, "arcane"), dmg("Hope to Die", 300, 4)], False, "last"),
     "One of Eighteen Voices": ("elemental_caster", [dmg("Loud in One Ear", 30, 0, "arcane"), dmg("Word That Won't Bend", 305, 4)], False, "last"),
     "Splinter of the Crown": ("elemental_bruiser", [dmg("Gold Edge", 330), dmg("The Other Edge", 215, 5)], False, "last"),
     "Weigher of Oaths": ("elemental_bruiser", [dmg("Brass Weight, Dropped", 340), dmg("Thumb on the Scales", 225, 5)], False, "last"),
@@ -79,8 +79,8 @@ SPRITE = {
     HALDAN: "th_boss_king_forge", AURVALD: "th_boss_king_lantern", VARDULF: "th_boss_king_chain", NOBODY: "th_boss_king_nobody", OATH: "th_boss_eighteen", "The Oath, Breaking": "th_boss_eighteen_breaking",
     "Footman of the Eighteen": "et_footman", "Marble Courtier": "et_courtier", "Tapestry Lion": "et_lion", "Lady of the Long Wait": "et_lady", "Halberdier of the Long Hall": "et_halberdier", "Drowned Harbormaster": "et_harbormaster", "Rain-Sodden Mourner": "et_mourner",
     "Bog Candle": "et_bog_candle", "Mire Ox": "et_ox", "Straw Reaper": "et_reaper", "Huntress of the Red Wood": "et_huntress", "Stag of Four Seasons": "et_stag", "Stormcrown Lancer": "et_lancer", "Straggler From the Ring": "et_straggler",
-    "White Owl of the Watch": "et_owl", "Emberhand Smith": "et_smith", "Lamp That Won't Go Out": "et_lamp_imp", "Wax Chamberlain": "et_wax", "Loose Length of Chain": "et_loose_chain", "Hauler of the Fourth Chain": "et_hauler", "Guard in a Coat of Stars": "et_star_guard",
-    "Promise With Nobody In It": "et_promise", "One of Eighteen Voices": "et_voice", "Splinter of the Crown": "et_splinter", "Weigher of Oaths": "et_weigher", **{n: s for n, (_w, s) in {**ADDS, **CALLED}.items()},
+    "White Owl of the Watch": "et_owl", "Emberhand Smith": "et_smith", "Undying Lamp": "et_lamp_imp", "Wax Chamberlain": "et_wax", "Loose Length of Chain": "et_loose_chain", "Hauler of the Fourth Chain": "et_hauler", "Guard in a Coat of Stars": "et_star_guard",
+    "Empty Promise": "et_promise", "One of Eighteen Voices": "et_voice", "Splinter of the Crown": "et_splinter", "Weigher of Oaths": "et_weigher", **{n: s for n, (_w, s) in {**ADDS, **CALLED}.items()},
 }
 _WINGS = [SIGVAT, SVERKER, ARNBJORN, ROALD, EIRVIND, HRODGAR, THORKEL, HALDAN, AURVALD, VARDULF]
 _SHUT = "The doors on this side don't have a handle. \"One moment,\" says somebody behind you, in a voice like a millstone. He'd like to know who you are first."

@@ -49,15 +49,15 @@ ROWS = {
     "Lamp-Sitter": ("elemental_bruiser", [dmg("Lean on It", 310), dmg("Out Like That", 28, 5, "shadow")], False, "two"),
     "Neighbor With the Lamp Out": ("humanoid_warrior", [dmg("Kitchen Poker", 300), debuff("Hold Onto Your Sleeve", 5, {"haste": -20}, 3)], False, "two"),
     "Cloud Whelp": ("beast_fast", [dmg("Mouthful of Gutter", 300)], False, "two"),
-    "Thing From Under the Stairs": ("elemental_bruiser", [dmg("Hand Out of the Cupboard", 340), dmg("All the Coats at Once", 230, 5, is_aoe=True)], True, "two"),
+    "Stairwell Thing": ("elemental_bruiser", [dmg("Hand Out of the Cupboard", 340), dmg("All the Coats at Once", 230, 5, is_aoe=True)], True, "two"),
     # ------------------------------------------------------------------ the third night: she got loose
     VIGMAR: ("humanoid_warrior", [dmg("Old Soldier's Cut", 440), dmg("Boot, Then Knee", 250, 5)], False, "three"),
     HER: ("elemental_bruiser", [dmg("Side of Her", 440), dmg("Links Coming Down", 250, 5)], False, "three"),
     "Giant With Nowhere to Stand": ("humanoid_warrior", [dmg("Doorpost", 350), dmg("Lean on You", 240, 5)], True, "three"),
-    "Lightning Off Her Back": ("elemental_caster", [dmg("Little White Fork", 34, 0, "nature"), dmg("All the Hair Up", 14, 5, "nature", is_aoe=True)], False, "three"),
-    "Harpooner Who Can't Stop": ("humanoid_ranged", [dmg("Another Harpoon", 310), dmg("And Another", 230, 5)], False, "three"),
+    "Whaleback Lightning": ("elemental_caster", [dmg("Little White Fork", 34, 0, "nature"), dmg("All the Hair Up", 14, 5, "nature", is_aoe=True)], False, "three"),
+    "Frenzied Harpooner": ("humanoid_ranged", [dmg("Another Harpoon", 310), dmg("And Another", 230, 5)], False, "three"),
     "Echo of the Song": ("elemental_caster", [dmg("Half a Bar", 34, 0, "nature")], False, "three"),
-    "Rubble That Used to Be a Town": ("elemental_bruiser", [dmg("Kitchen Wall", 320), dmg("Chimney Pot", 230, 5)], False, "three"),
+    "Town Rubble": ("elemental_bruiser", [dmg("Kitchen Wall", 320), dmg("Chimney Pot", 230, 5)], False, "three"),
 }
 for _n, _w in (("Great Bellows", "one"), ("Swallowed House", "two"), ("King's Lamp", "two"), ("Shape in the Dark", "two")):
     ROWS[_n] = ("elemental_bruiser", STILL, False, _w)
@@ -68,8 +68,8 @@ SPRITE = {
     EYSTEIN: "t2_boss_high_king", NIDGRIM: "t2_boss_house_eater", AURVALD: "t2_boss_dark_lantern", MORKVIND: "t2_boss_night_lord", VIGMAR: "t2_boss_last_giant", "Vigmar, Both Hands": "tn_vigmar_two",
     "Vigmar, Nothing but Fists": "tn_vigmar_three", HER: "t2_boss_himmelhval_raging", "Himmelhval, First Night": "t2_boss_himmelhval_raging", "Himmelhval, Second Night": "tn_her_second", "Himmelhval, Third Night": "tn_her_third",
     "Prentice of the First Link": "tn_prentice", "Oath-Night Hauler": "tn_hauler", "Guest at the Wrong Feast": "tn_guest", "Second to the Champions": "tn_second", "Kingsguard of the Feast": "tn_kingsguard",
-    "Gloom Hound": "tn_hound", "Lamp-Sitter": "tn_sitter", "Neighbor With the Lamp Out": "tn_neighbor", "Cloud Whelp": "tn_whelp", "Thing From Under the Stairs": "tn_stairs",
-    "Giant With Nowhere to Stand": "tn_nowhere", "Lightning Off Her Back": "tn_lightning", "Harpooner Who Can't Stop": "tn_harpooner", "Echo of the Song": "tn_echo", "Rubble That Used to Be a Town": "tn_rubble",
+    "Gloom Hound": "tn_hound", "Lamp-Sitter": "tn_sitter", "Neighbor With the Lamp Out": "tn_neighbor", "Cloud Whelp": "tn_whelp", "Stairwell Thing": "tn_stairs",
+    "Giant With Nowhere to Stand": "tn_nowhere", "Whaleback Lightning": "tn_lightning", "Frenzied Harpooner": "tn_harpooner", "Echo of the Song": "tn_echo", "Town Rubble": "tn_rubble",
     "Great Bellows": "tn_bellows", "Swallowed House": "tn_house", "King's Lamp": "tn_lamp", "Shape in the Dark": "tn_shape",
 }
 RAID = {

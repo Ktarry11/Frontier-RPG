@@ -70,7 +70,7 @@ def build(ring, grid, each):
         links=[([(98, 164), (98, 176)], 13, "wood"), ([(98, 162), (98, 138)], 11, "wood"), ([(32, 126), (32, 102)], 9, "wood"), ([(96, 126), (96, 102)], 9, "wood"), ([(32, 92), (32, 70)], 9, "wood"), ([(96, 92), (96, 70)], 9, "wood"), ([(64, 68), (64, 44)], 13, "stone")],
         pools=[], floors={"stone": (CS + "marble_grid", .5), "wood": (CS + "platform_planks", .52), "paper": (CS + "library_wood", .8)}, walls={"wall": (SK + "sk_storm_rock", .32)}, glows=[("stone", (255, 236, 190), 3.0, .14)],
         dressing=[*each(10, ("cs_broken_lens", 64, 30)), *each(4, ("ip_desk", 74, 38)), *each(4, ("ae_orb_lantern", 53, 29)), *each(4, ("ae_orb_lantern", 55, 43)), *each(4, ("ip_desk", 52, 41)), *each(4, ("ip_desk", 71, 43)), *each(4, ("ip_bookcase", 71, 26)), *each(6, ("ae_great_telescope", 85, 128)), *each(6, ("ae_orb_lantern", 103, 128)), *each(6, ("ae_orb_lantern", 84, 136)), *each(6, ("ae_great_telescope", 104, 136)), *each(4, ("cs_lens_telescope", 24, 128), ("ae_orb_lantern", 52, 126), ("ae_orb_lantern", 78, 126), ("md_bed_left", 84, 92), ("md_bed_left", 104, 92), ("md_bed_left", 84, 104), ("ip_desk", 34, 20), ("ip_desk", 94, 20)), *each(3, ("ip_trunk", 22, 92), ("ip_crates", 44, 92))], chests=[(22, 104), (106, 104), (98, 46)],
-        bosses=[(94, 132, "Signalman Peder Lunt"), (64, 34, "Every Answer They Never Got")], final="Every Answer They Never Got", bits=[],
+        bosses=[(94, 132, "Signalman Peder Lunt"), (64, 34, "The Unanswered")], final="The Unanswered", bits=[],
     )
     # ============================================================================================ THE NINTH PIER
     P[SHIFT] = dict(
@@ -80,7 +80,7 @@ def build(ring, grid, each):
         links=[([(30, 134), (30, 144)], 13, "rubble"), ([(30, 130), (32, 114)], 11, "stone"), ([(54, 104), (68, 98), (74, 86)], 13, "rubble"), ([(40, 46), (56, 48)], 11, "stone"), ([(134, 110), (134, 88)], 11, "rubble")],
         pools=[], floors={"rubble": (DW + "black_rock", 1.0), "stone": (CS + "marble_grid", .44), "pier": (SK + "sk_ancient_slabs", .66)}, walls={"wall": (SK + "sk_storm_rock", .28)}, glows=[("pier", (200, 220, 255), 3.0, .14)],
         dressing=[*each(17, ("ae_first_colossus", 126, 40)), *each(6, ("sm_stone_column", 136, 42)), *each(6, ("sm_stone_column", 118, 36)), *each(6, ("sm_stone_column", 121, 54)), *each(6, ("sn_plank_stack", 136, 38)), *each(6, ("sn_plank_stack", 138, 48)), *each(6, ("sn_plank_stack", 115, 49)), *each(6, ("cs_crystal_lantern", 131, 52)), *each(6, ("cs_crystal_lantern", 113, 41)), *each(4, ("sn_plank_stack", 25, 104)), *each(4, ("cs_crystal_lantern", 43, 104)), *each(4, ("cs_crystal_lantern", 24, 112)), *each(4, ("sn_plank_stack", 44, 112)), *each(4, ("ip_map_table", 40, 102), ("ip_bench", 24, 114), ("ip_bench", 50, 114), ("ip_barrel_stack", 126, 112), ("sn_plank_stack", 22, 38)), *each(7, *[("sm_stone_column", x, y) for x, y in ((66, 38), (66, 78), (88, 38), (88, 60), (88, 80), (110, 80), (134, 80), (152, 64), (112, 34), (140, 34))]), *each(3, ("cs_crystal_lantern", 78, 100), ("cs_crystal_lantern", 100, 50))], chests=[(22, 102), (144, 124), (152, 34)],
-        bosses=[(34, 108, "Foreman Idris Cole, Nine Short"), (126, 44, "The Weight of the Wall")], final="The Weight of the Wall", bits=[],
+        bosses=[(34, 108, "Foreman Idris Cole"), (126, 44, "The Weight of the Wall")], final="The Weight of the Wall", bits=[],
     )
     # ============================================================================================ THE TENTH HULL
     P[TENTH] = dict(
@@ -90,7 +90,7 @@ def build(ring, grid, each):
         links=[([(84, 144), (84, 154)], 13, "deck"), ([(84, 142), (84, 114)], 13, "deep"), ([(50, 102), (38, 94), (28, 86)], 9, "deck"), ([(118, 102), (132, 94), (142, 86)], 9, "deck"), ([(26, 68), (36, 50), (58, 42)], 9, "deck"), ([(144, 66), (134, 50), (112, 42)], 9, "deck"), ([(84, 98), (84, 56)], 11, "deep")],
         pools=[], floors={"deck": (WT + "wt_heartwood_floor", .4), "deep": (FE + "sea_deep", .66)}, walls={"wall": (FE + "sea_deep", .22)}, glows=[("deep", (110, 190, 220), 3.0, .14)],
         dressing=[*each(9, ("dc_giant_clam", 85, 34)), *each(4, ("stv_barrel_stack", 92, 33)), *each(4, ("ip_trunk", 91, 46)), *each(4, ("stv_barrel_stack", 79, 32)), *each(4, ("stv_anchor", 75, 36)), *each(4, ("ip_trunk", 79, 49)), *each(4, ("stv_anchor", 76, 44)), *each(4, ("stv_barrel_stack", 98, 35)), *each(4, ("ip_trunk", 98, 44)), *each(6, ("bs_ships_bell", 75, 104)), *each(6, ("stv_cargo_net", 93, 104)), *each(6, ("stv_cargo_net", 74, 112)), *each(6, ("bs_ships_bell", 94, 112)), *each(4, ("stv_anchor", 60, 112), ("stv_ships_bell", 106, 100), ("md_bed_left", 136, 68), ("md_bed_left", 148, 68), ("md_bed_left", 136, 84), ("ip_map_table", 86, 26), ("ip_chair", 100, 28)), *each(3, ("stv_buoy", 72, 146), ("sn_rope_coil", 96, 146), ("stv_cargo_net", 22, 70))], chests=[(20, 86), (150, 86), (62, 54)],
-        bosses=[(84, 108, "The Diver They Didn't Pull Up"), (85, 38, "Tomas Rake, Cut Loose")], final="Tomas Rake, Cut Loose", bits=[],
+        bosses=[(84, 108, "The Abandoned Diver"), (85, 38, "Tomas Rake")], final="Tomas Rake", bits=[],
     )
     # ============================================================================================ THE KEEL BAY
     P[KEEL] = dict(
@@ -100,7 +100,7 @@ def build(ring, grid, each):
         links=[([(24, 130), (24, 140)], 13, "iron"), ([(24, 128), (28, 110)], 11, "iron"), ([(56, 98), (62, 78)], 13, "iron"), ([(66, 28), (68, 50)], 11, "wood"), ([(136, 106), (134, 80)], 13, "iron")],
         pools=[], floors={"iron": (SK + "ab_iron_plates", .6), "wood": (CS + "platform_planks", .56), "limb": (WT + "wt_heartwood_floor", .9)}, walls={"wall": (SK + "ab_iron_plates", .24)}, glows=[("limb", (190, 240, 160), 4.0, .2)],
         dressing=[*each(15, ("large_canopy_tree", 142, 62)), *each(4, ("ab_chain_coil", 151, 70)), *each(4, ("cv_giant_fern", 149, 75)), *each(4, ("ab_chain_coil", 134, 58)), *each(4, ("mg_flower_hedge", 129, 63)), *each(4, ("ab_chain_coil", 152, 65)), *each(4, ("mg_flower_hedge", 152, 58)), *each(4, ("cv_giant_fern", 135, 77)), *each(4, ("cv_giant_fern", 132, 72)), *each(4, ("ip_carpenter_bench", 21, 100)), *each(4, ("sn_plank_stack", 39, 100)), *each(4, ("sn_plank_stack", 20, 108)), *each(4, ("ip_carpenter_bench", 40, 108)), *each(4, ("ip_carpenter_bench", 24, 98), ("ip_carpenter_bench", 48, 98), ("cs_valve_wheel", 122, 106), ("ip_desk", 54, 20), *[("ab_chain_coil", x, y) for x in (76, 100, 124, 148) for y in (50, 78)]), *each(5, ("sk_giant_gear", 148, 114))], chests=[(62, 110), (152, 106), (166, 72)],
-        bosses=[(30, 104, "Master Shipwright Tobias Anvil"), (142, 66, "The Limb They Laid Her On")], final="The Limb They Laid Her On", bits=[],
+        bosses=[(30, 104, "Master Shipwright Tobias Anvil"), (142, 66, "The Mourning Bough")], final="The Mourning Bough", bits=[],
     )
     # ============================================================================================ THE BITTER SPRING
     P[WELLHEAD] = dict(
@@ -111,7 +111,7 @@ def build(ring, grid, each):
         pools=[(40, 32, 8, 6, 0)], water=(FE + "river_shallow", 1.0, FE + "river_deep", .8), solid_pools=0.8,
         floors={"gravel": (FE + "river_gravel", .62), "bone": (PL + "bone_dirt", .7), "wet": (CS + "violet_flagstones", .6)}, walls={"wall": (DW + "rock_wall", .28)}, glows=[("wet", (210, 150, 255), 4.0, .22)],
         dressing=[*each(12, ("void_crystal_formation", 40, 36)), *each(6, ("ud_crystal_violet", 50, 44)), *each(6, ("gz_lattice_obelisk", 34, 48)), *each(6, ("dw_bone_heap", 29, 46)), *each(6, ("ud_crystal_violet", 48, 48)), *each(6, ("ud_crystal_violet", 51, 39)), *each(6, ("gz_lattice_obelisk", 27, 39)), *each(4, ("sn_kodo_skull", 131, 118)), *each(4, ("sn_water_trough", 149, 118)), *each(4, ("sn_water_trough", 130, 126)), *each(4, ("sn_kodo_skull", 150, 126)), *each(4, ("sn_water_trough", 128, 112), ("sn_kodo_skull", 146, 126), ("sn_cairn", 64, 116), ("sn_cairn", 80, 126)), *each(6, ("ashx_demon_ribcage", 118, 68))], chests=[(148, 112), (62, 126), (24, 54)],
-        bosses=[(140, 122, "Khur, Who Carried the Water"), (40, 40, "What Fell In the Spring")], final="What Fell In the Spring", bits=[],
+        bosses=[(140, 122, "Khur"), (40, 40, "The Spring Polluter")], final="The Spring Polluter", bits=[],
     )
     # ============================================================================================ THE PRISONERS' DECK
     P[BRIG] = dict(
@@ -121,7 +121,7 @@ def build(ring, grid, each):
         links=[([(170, 92), (170, 106)], 13, "deck"), ([(168, 88), (162, 66)], 11, "deck"), ([(142, 56), (128, 56)], 13, "deck"), ([(162, 94), (142, 98)], 9, "deck"), ([(64, 56), (48, 56)], 9, "deck")],
         pools=[], floors={"deck": (CS + "platform_planks", .42), "rug": (PL + "cathedral_runner", .5)}, walls={"wall": (DW + "rock_wall", .26)}, glows=[("rug", (255, 210, 150), 2.4, .12)],
         dressing=[*each(9, ("ae_bridge_window", 32, 50)), *each(4, ("ip_candelabra", 21, 58)), *each(4, ("ip_trunk", 37, 63)), *each(4, ("ip_trunk", 18, 51)), *each(4, ("ip_bookcase", 27, 64)), *each(4, ("ip_candelabra", 42, 49)), *each(4, ("ip_bookcase", 41, 60)), *each(4, ("ip_candelabra", 23, 47)), *each(5, ("stv_dock_lantern", 134, 53)), *each(5, ("ip_wardrobe", 152, 53)), *each(5, ("ip_wardrobe", 133, 61)), *each(5, ("stv_dock_lantern", 153, 61)), *each(4, ("ip_map_table", 162, 50), ("ip_wardrobe", 144, 48), ("stv_dock_lantern", 154, 48), ("ip_chair", 32, 40), ("ip_desk", 46, 38), ("md_bed_left", 20, 40), *[("ab_chain_coil", x, 78) for x in (70, 88, 106, 124)]), *each(3, ("stv_barrel_stack", 170, 48), ("ip_bench", 104, 96), ("ip_bench", 118, 96), ("ip_bench", 132, 96))], chests=[(70, 82), (100, 102), (20, 72)],
-        bosses=[(143, 57, "Doctor Emmeline Voight, Below"), (32, 54, "Captain Matthias Oram, Nineteen Years")], final="Captain Matthias Oram, Nineteen Years", bits=[],
+        bosses=[(143, 57, "Doctor Emmeline Voight"), (32, 54, "Captain Matthias Oram")], final="Captain Matthias Oram", bits=[],
     )
     # ============================================================================================ THE FAR LANDING
     P[FERRY] = dict(
@@ -132,7 +132,7 @@ def build(ring, grid, each):
         pools=[(84, 86, 32, 27, 0)], water=(UF + "molten_crust", 1.0, UF + "hot_iron", .9), solid_pools=True,
         floors={"rock": (DW + "black_rock", 1.05), "ash": (DW + "black_rock", .7), "hot": (UF + "molten_crust", .5)}, walls={"wall": (DW + "rock_wall", .28)}, glows=[("hot", (255, 130, 60), 6.0, .32), ("pool", (255, 130, 60), 6.0, .3)],
         dressing=[*each(17, ("sg_blackrock_gate", 144, 42)), *each(6, ("orc_brazier", 132, 53)), *each(6, ("rf_obsidian_spikes", 152, 56)), *each(6, ("rf_obsidian_spikes", 154, 45)), *each(6, ("cv_burn_statue", 132, 44)), *each(6, ("cv_burn_statue", 134, 41)), *each(6, ("cv_burn_statue", 155, 52)), *each(6, ("orc_brazier", 152, 41)), *each(7, ("stv_wreck_hull", 21, 118)), *each(7, ("ip_bench", 39, 118)), *each(7, ("ip_bench", 20, 126)), *each(7, ("stv_wreck_hull", 40, 126)), *each(4, ("ip_map_table", 34, 112), ("ip_bench", 22, 126), ("stv_ships_bell", 36, 142), ("stv_anchor", 118, 36), ("orc_brazier", 158, 30), ("orc_brazier", 122, 64)), *each(4, *[("ip_statue", x, 128) for x in (88, 98, 108, 118)])], chests=[(46, 126), (112, 138), (46, 34)],
-        bosses=[(30, 122, "The Ferryman of the Lake"), (144, 46, "Who the Boat Was For")], final="Who the Boat Was For", bits=[],
+        bosses=[(30, 122, "The Ferryman of the Lake"), (144, 46, "The Boat's Owner")], final="The Boat's Owner", bits=[],
     )
     # ============================================================================================ THE CLEAN DEN
     P[DENS] = dict(
@@ -142,19 +142,19 @@ def build(ring, grid, each):
         links=[([(84, 150), (84, 162)], 11, "loam"), ([(84, 146), (84, 106)], 11, "loam"), ([(66, 100), (46, 112)], 9, "loam"), ([(102, 100), (124, 112)], 9, "loam"), ([(62, 84), (38, 72)], 9, "loam"), ([(106, 84), (130, 74)], 9, "loam"), ([(84, 74), (84, 46)], 11, "loam")],
         pools=[], floors={"loam": (FE + "loam_roots", .74), "straw": (NA + "mu_den_straw", .9), "root": (WT + "wt_root_bark", 1.0)}, walls={"wall": (WT + "wt_root_bark", .3)}, glows=[("root", (255, 230, 160), 4.0, .22)],
         dressing=[*each(15, ("st_redwood_hollow", 84, 30)), *each(5, ("cv_giant_flower", 73, 38)), *each(5, ("mg_flower_hedge", 72, 33)), *each(5, ("ip_barrel_stack", 93, 40)), *each(5, ("mg_flower_hedge", 77, 28)), *each(5, ("mg_flower_hedge", 96, 31)), *each(5, ("ip_barrel_stack", 92, 44)), *each(6, ("dh_camp_hearth", 75, 96)), *each(6, ("sn_drying_rack", 93, 96)), *each(6, ("sn_drying_rack", 74, 104)), *each(6, ("dh_camp_hearth", 94, 104)), *each(4, ("sn_cook_fire", 84, 88), ("sn_drying_rack", 68, 82), ("ip_barrel_stack", 28, 116), ("mg_owl_stump", 100, 82)), *each(5, ("fe_nurse_log", 60, 28), ("fe_nurse_log", 110, 26)), *each(3, ("mg_flower_hedge", 142, 60), ("mg_flower_hedge", 136, 126))], chests=[(26, 126), (150, 74), (56, 38)],
-        bosses=[(84, 100, "Den-Mother Ursha, Sweeping Up"), (84, 34, "The Root That Was Kind to Her")], final="The Root That Was Kind to Her", bits=[],
+        bosses=[(84, 100, "Den-Mother Ursha"), (84, 34, "The Kindly Root")], final="The Kindly Root", bits=[],
     )
     return P
 
 
-T0A, T0B, T0C = "Night Watch, Off the Roster", "Runner With Nowhere to Run", "Paper Gull"
-T1A, T1B, T1C = "Sapper Who Put Down His Pick", "Creak in the Roof", "Dust That Won't Settle"
+T0A, T0B, T0C = "Forgotten Night Watch", "Runner With Nowhere to Run", "Paper Gull"
+T1A, T1B, T1C = "Weary Sapper", "Creak in the Roof", "Restless Dust"
 T2A, T2B, T2C = "Tenth Hull Deckhand", "Mudfish in a Coat", "Drowned Topman"
 T3A, T3B, T3C = "Keel-Gang Shipwright", "Green Shoot Through the Plates", "Bolt-Tightener"
-T4A, T4B, T4C = "Thirst-Mad Centaur", "Clear Water, Walking", "Vulture That Won't Land"
-T5A, T5B, T5C = "Pressed Hand, Chained", "Surgeon's Mate", "Ship's Rat, Well Fed"
-T6A, T6B, T6C = "Passenger, All Ash", "Wave Off the Lake", "Dark Iron Toll-Man"
-T7A, T7B, T7C = "Furbolg Who Doesn't Want to Leave", "Honeybee, Wrong Color", "Nice Clean Root"
+T4A, T4B, T4C = "Thirst-Mad Centaur", "Walking Water", "Circling Vulture"
+T5A, T5B, T5C = "Chained Deckhand", "Surgeon's Mate", "Fat Ship's Rat"
+T6A, T6B, T6C = "Ashen Passenger", "Wave Off the Lake", "Dark Iron Toll-Man"
+T7A, T7B, T7C = "Stubborn Furbolg", "Discolored Honeybee", "Nice Clean Root"
 TRASH = {
     LOFT: [(98, 164, (T0A, T0B, T0A, T0C)), (40, 134, (T0B, T0A, T0C, T0B)), (28, 98, (T0C, T0A, T0B, T0A)), (98, 96, (T0B, T0B, T0A, T0C)), (64, 69, (T0A, T0C, T0B, T0C)), (88, 69, (T0C, T0B, T0C, T0A)), (48, 40, (T0A, T0B, T0C, T0A, T0B))],
     SHIFT: [(30, 134, (T1A, T1B, T1A, T1C)), (52, 102, (T1B, T1A, T1C, T1B)), (80, 84, (T1C, T1A, T1B, T1A)), (34, 44, (T1B, T1B, T1A, T1C)), (66, 64, (T1A, T1C, T1B, T1C)), (104, 84, (T1C, T1B, T1C, T1A)), (146, 72, (T1A, T1B, T1C, T1A, T1B))],

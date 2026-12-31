@@ -10,15 +10,15 @@ PEOPLE = [
     who("roko", "Roko the Mask-Cutter", SS, 36, 16, "troll", "male", "troll/troll_m8", "I'll do you a tiger for six silver. I don't do small ones. Nobody buys the small ones."),
 ]
 FORMS = [
-    form("good_soup", "Brewing", "Jin'thala, Who Made the Soup", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_3", .28, 1.1, 1.05), {"intellect": 40, "spirit": 28, "stamina": 18}, {"healing_power": 138},
+    form("good_soup", "Brewing", "Jin'thala, the Mending Hand", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_3", .28, 1.1, 1.05), {"intellect": 40, "spirit": 28, "stamina": 18}, {"healing_power": 138},
          lambda g: proc("heal_cast", 16, 4, "Your heals have a chance to pass the soup around: up to 3 other allies are healed for 30% as much, and the first is healed over 4 turns for 85% of your healing power.",
                         hot("good_soup", "A Bowl of Soup", 4, .85), splash_heal={"pct": .3, "max_targets": 3}),
          "She'll ask you if you've had enough, and there isn't a right answer."),
-    form("quick_shadow", "Shadowhunting", "Jin'thala, Who Went Ahead", "main_hand", "mace_1h", "ranged_dps", ("gear_epic_mace_1h_3", .74, 1.0, 1.0), {"agility": 46, "intellect": 26, "stamina": 20}, {"crit_chance_physical": 28, "attack_power": 44},
+    form("quick_shadow", "Shadowhunting", "Jin'thala, the Spirit Guide", "main_hand", "mace_1h", "ranged_dps", ("gear_epic_mace_1h_3", .74, 1.0, 1.0), {"agility": 46, "intellect": 26, "stamina": 20}, {"crit_chance_physical": 28, "attack_power": 44},
          lambda g: proc("crit", 22, 4, f"Your critical strikes have a chance to send your shadow in first: {round(320 * g)} Shadow damage, and the target takes 5% more damage from everybody for 3 turns.",
-                        curse("shadow_first", "Your Shadow Got There First", 3, damage_taken_pct=.05), damage_flat=round(320 * g), school="shadow"),
+                        curse("shadow_first", "Shadow Strikes First", 3, damage_taken_pct=.05), damage_flat=round(320 * g), school="shadow"),
          "She's small enough to go through a keyhole. She has, and she'll tell you what they were saying."),
-    form("pins", "Voodoo", "Jin'thala, Who Kept the Pins", "main_hand", "mace_1h", "ranged_dps", ("gear_epic_mace_1h_3", .86, 1.0, 1.0), {"agility": 26, "intellect": 46, "stamina": 20}, {"crit_chance_spell": 24, "spell_power": 78},
+    form("pins", "Voodoo", "Jin'thala, the Pin-Keeper", "main_hand", "mace_1h", "ranged_dps", ("gear_epic_mace_1h_3", .86, 1.0, 1.0), {"agility": 26, "intellect": 46, "stamina": 20}, {"crit_chance_spell": 24, "spell_power": 78},
          lambda g: proc("damage_cast", 16, 5, "Your damaging spells have a chance to use a pin: Shadow damage over 5 turns equal to 125% of your spell power, and the target deals 6% less damage while it's in.",
                         dot("a_pin", "One of Her Pins", 5, "shadow", 1.25), curse("stitch", "A Stitch in the Side", 5, damage_dealt_pct=-6)),
          "She only ever does it to people who deserve it. She keeps a list, and there's a ribbon in it."),
@@ -60,15 +60,15 @@ QUESTS = [
 ]
 DROPS = {
     "Marduk Blackpool": ("clwq_peach_rattle", "Peach-Stone Rattle", "There are nine seeds in it, and they all sound pleased to see you.", 1.0, "cb_bone_charm"),
-    "The Totem of Mouths": ("clwq_shut_mouth", "The Mouth That Wouldn't", "It's got its lips pressed together. You think that it might be smiling.", 1.0, "cb_plank"),
+    "The Totem of Mouths": ("clwq_shut_mouth", "The Smiling Stone Mouth", "It's got its lips pressed together. You think that it might be smiling.", 1.0, "cb_plank"),
 }
 CREATURES = {
-    "Vol'zerak, Wearing Everybody": ("humanoid_caster", 61, 2.3, "troll_witchdoctor", "boss", "shadow", ["A Thousand Little Voices", "Look at Nothing Else", "Swallows a Prayer"], "Puts On Another Face"),
-    "Small Loa, Face On Wrong": ("elemental_caster", 60, 1.1, "cs_star_wisp", "caster", "shadow", ["Smell of Burned Rain", "Loses Your Needle", "Hums It Backward"], None),
+    "Vol'zerak": ("humanoid_caster", 61, 2.3, "troll_witchdoctor", "boss", "shadow", ["A Thousand Little Voices", "Look at Nothing Else", "Swallows a Prayer"], "Puts On Another Face"),
+    "Crooked Loa": ("elemental_caster", 60, 1.1, "cs_star_wisp", "caster", "shadow", ["Smell of Burned Rain", "Loses Your Needle", "Hums It Backward"], None),
 }
-TUNE = {"Vol'zerak, Wearing Everybody": (2.4, 2.4)}
+TUNE = {"Vol'zerak": (2.4, 2.4)}
 FIGHTS = [
-    dict(id="clw_volzerak", zone=BD, at=(106, 78), radius=6, level=60, trial="wards", where="Angor Fortress", tune={"health": 2.2, "damage": 4.6}, waves=[["Vol'zerak, Wearing Everybody"]], keepers=["Small Loa, Face On Wrong"] * 3,
+    dict(id="clw_volzerak", zone=BD, at=(106, 78), radius=6, level=60, trial="wards", where="Angor Fortress", tune={"health": 2.2, "damage": 4.6}, waves=[["Vol'zerak"]], keepers=["Crooked Loa"] * 3,
          intro="The mask's as big as a door, and it's very hard to look at anything else. \"There's one left,\" it says, in about a thousand voices. The rattle in your hand sits up straight. \"I know every one of those,\" says Jin'thala. \"That's Omi, on the end.\"",
          won="The mask comes down on its face with a bang. Behind it there's a man in his socks. And then the air's full of warm small somethings, all of them talking, and one of them goes past your ear smelling of rain.",
          trial_words={"title": "Faces on wrong", "ward_name": "Prayer Coat", "open_name": "Just a Man", "open_title": "Vol'zerak", "back": "He jams the mask back down on {who}!", "open": "All of the masks are off, and there's only a man in there! Now, while he's cold!",

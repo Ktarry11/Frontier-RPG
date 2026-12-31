@@ -72,7 +72,7 @@ PLANS[UNLIT] = dict(
     floors={"ice": (TH + "glacier_ice", .62), "deep": (TH + "glacier_ice", .40), "glim": (TH + "glacier_ice", .78), "snow": (TH + "packed_snow", .74), "black": (TH + "open_sky", .10), "foot": (TH + "packed_snow", 1.10), "wax": (TH + "marble_sand", 1.0), "seat": (TH + "basalt", .52)}, walls={"wall": (TH + "glacier_ice", .24)},
     floor_shapes={"feet": ("foot", _trail([(106, 212), (106, 194), (88, 186), (54, 168), (36, 158)])), "feet2": ("foot", _trail([(106, 178), (106, 122), (104, 62)])), "candles": ("wax", _rings(172, 154, (8, 14), .7)), **contours("sit", [(106, 42, 32, 18)], [("black", 1.0), ("deep", .86), ("black", .66), ("seat", .40)], .14, 6), **heaps("dr", [("snow", 120, 196, 8), ("snow", 40, 172, 7), ("snow", 28, 146, 7), ("snow", 128, 112, 8), ("snow", 84, 130, 7), ("snow", 40, 102, 7), ("snow", 160, 164, 7)], 81), **contours("gl", [(178, 86, 15, 11)], [("snow", 1.0), ("glim", .82), ("snow", .50), ("glim", .38)], .12, 5)},
     glows=[("glim", (90, 255, 170), 4.0, .20), ("ice", (90, 200, 220), 4.0, .06)],
-    bosses=[(106, 188, "The Footprints With Nobody in Them"), (38, 156, "What Comes In Under the Door"), (172, 160, "The Moth That Ate the Lamps"), (38, 92, "The Wolf at the Back of the Line"), (106, 48, "The Long Night, Who's Only Sat Down"), (178, 94, "What the Dark's Afraid Of")], final="The Long Night, Who's Only Sat Down",
+    bosses=[(106, 188, "The Walking Footprints"), (38, 156, "The Creeping Cold"), (172, 160, "The Lamp-Eating Moth"), (38, 92, "The Straggler Wolf"), (106, 48, "The Long Night"), (178, 94, "The Terror of the Dark")], final="The Long Night",
     dressing=[("nor_dead_lamp", 96, 202, 6, "core"), ("nor_dead_lamp", 116, 176, 6, "core"), ("nor_dead_lamp", 72, 180, 6, "core"), ("nor_dead_lamp", 140, 178, 6, "core"), ("nor_dead_lamp", 98, 150, 6, "core"), ("nor_dead_lamp", 114, 84, 6, "core"), ("nor_dead_lamp", 160, 142, 6, "core"), ("nor_dead_lamp", 184, 142, 6, "core"), ("nor_dead_lamp", 160, 166, 6, "core"), ("nor_dead_lamp", 186, 166, 6, "core"), ("nor_stone_elk", 122, 132, 7, "core"), ("nor_stone_elk", 90, 112, 7, "core"), ("sc_freight_sledge", 128, 186, 6, "core")], bits=[], chests=[(20, 172), (194, 158), (194, 92)],
 )
 PLANS[DRUM] = dict(
@@ -81,7 +81,7 @@ PLANS[DRUM] = dict(
     links=[([(64, 98), (64, 111)], 12, "skin"), ([(54, 86), (36, 72)], 11, "skin"), ([(74, 86), (92, 72)], 11, "skin"), ([(32, 50), (44, 42)], 11, "skin"), ([(96, 50), (84, 42)], 11, "skin")],
     pools=[], water=(TH + "glacier_ice", .7, TH + "glacier_ice", .5), floors={"skin": (TH + "carved_sand", .84), "worn": (TH + "carved_sand", 1.20), "lace": (TH + "log_wall", 1.1), "ring": (TH + "carved_sand", .62)}, walls={"wall": (TH + "log_wall", .52)},
     floor_shapes={"rings": ("ring", _rings(64, 34, (7, 12, 17, 22), .5)), "worn": ("worn", lambda x, y: 6 - np.hypot(x - 64, (y - 34) / .82)), "lace": ("lace", _lace(64, 34, 27, 22)), "l2": ("lace", _lace(26, 62, 13, 12)), "l3": ("lace", _lace(102, 62, 13, 12))},
-    glows=[("skin", (255, 190, 120), 4.0, .08)], bosses=[(64, 38, "The Beat That Lost Its Place")], final="The Beat That Lost Its Place", fixed_spawns=False, dressing=[("sn_hide_banner", 48, 88, 6, "core"), ("sn_hide_banner", 80, 88, 6, "core")], bits=[], chests=[(18, 68), (110, 68)],
+    glows=[("skin", (255, 190, 120), 4.0, .08)], bosses=[(64, 38, "The Lost Beat")], final="The Lost Beat", fixed_spawns=False, dressing=[("sn_hide_banner", 48, 88, 6, "core"), ("sn_hide_banner", 80, 88, 6, "core")], bits=[], chests=[(18, 68), (110, 68)],
 )
 PLANS[SLEEP] = dict(
     seed=15353,
@@ -89,10 +89,10 @@ PLANS[SLEEP] = dict(
     links=[([(24, 94), (24, 107)], 12, "leaf"), ([(26, 78), (32, 62)], 11, "leaf"), ([(36, 88), (76, 84)], 11, "leaf"), ([(52, 42), (68, 36)], 11, "fur"), ([(92, 68), (90, 50)], 11, "fur")],
     pools=[(104, 84, 5, 3, 0)], water=(TH + "red_clay", .6, TH + "red_clay", .5), floors={"leaf": (TH + "birch_leaves", .70), "fur": (TH + "silver_grass", 1.02), "tuft": (TH + "silver_grass", 1.36), "berry": (TH + "red_clay", .80)}, walls={"wall": (FE + "loam_roots", .54)},
     floor_shapes={"paws": ("tuft", lambda x, y: np.max([4.6 - np.hypot(x - 78, (y - 44) / .8), 4.6 - np.hypot(x - 102, (y - 44) / .8)], axis=0)), **heaps("bb", [("berry", 86, 82, 6), ("berry", 98, 76, 5)], 82), **contours("curl", [(90, 28, 19, 12)], [("tuft", 1.0), ("fur", .82), ("tuft", .56), ("fur", .42)], .10, 3)},
-    glows=[("fur", (190, 210, 255), 4.0, .07)], bosses=[(90, 38, "Old Hibbe, Who's Been Woken Up")], final="Old Hibbe, Who's Been Woken Up", fixed_spawns=False, dressing=[("sc_street_lamp", 34, 96, 5, "core")], bits=[], chests=[(44, 40), (80, 86)],
+    glows=[("fur", (190, 210, 255), 4.0, .07)], bosses=[(90, 38, "Old Hibbe")], final="Old Hibbe", fixed_spawns=False, dressing=[("sc_street_lamp", 34, 96, 5, "core")], bits=[], chests=[(44, 40), (80, 86)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-UN, HO, DR, LA = "Lump of the Long Night", "Hound Without a Light", "Draft in the Tunnel", "Lamp That's Out"
+UN, HO, DR, LA = "Long Night Lump", "Hound Without a Light", "Draft in the Tunnel", "Dead Lamp"
 TRASH = {UNLIT: [(94, 204, (UN, LA, UN)), (120, 200, (LA, LA, UN)), (72, 178, (DR, UN, DR)), (138, 176, (LA, UN, LA)), (24, 172, (DR, DR, UN)), (52, 166, (DR, UN, DR)), (28, 144, (DR, HO, DR)), (156, 158, (LA, LA, UN, LA)), (188, 164, (LA, UN, LA)), (174, 140, (LA, LA, LA, LA)), (106, 162, (UN, HO, UN)), (86, 130, (HO, HO, UN)), (126, 128, (UN, HO, UN, HO)), (106, 110, (HO, UN, HO)), (70, 106, (HO, HO, UN)), (24, 84, (HO, HO, HO)), (52, 88, (HO, UN, HO)), (148, 100, (LA, UN, LA)), (166, 80, (LA, LA, LA, LA)), (106, 84, (HO, UN, UN, HO)), (54, 66, (UN, HO, UN)), (76, 48, (UN, DR, UN)), (136, 48, (UN, DR, UN))]}
 
 

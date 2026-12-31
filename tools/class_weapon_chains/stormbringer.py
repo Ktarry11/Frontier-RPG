@@ -3,14 +3,14 @@ from tools.class_weapon_chains import boss_down, buff, curse, dot, fetch, fight,
 
 ID, CLASS, TITLE = "stormbringer", "Stormbringer", "The Storm at the Back Door"
 ST, TH, UB, DWE, EH = "The Stormbelt", "The Thunderhead", "The Upper Boughs", "Deadwind East", "Eastern Hillsbrad"
-START = {"item_id": "clwq_storm_collar", "name": "Collar, Slightly Singed", "icon": "cb_hide_russet",
+START = {"item_id": "clwq_storm_collar", "name": "Singed Collar", "icon": "cb_hide_russet",
          "description": "There's a bell on it, and a brass tag that says PUDDLE. It gives you a shock when you read it."}
 PEOPLE = [
     who("mrs_abernathy", "Winifred Abernathy", EH, 104, 108, "human", "female", "human/female/earth_w14", "Wipe your feet, dear. Have you seen a cat? He's gray, and about four miles across."),
     who("corrin_vale", "Stormwarden Corrin Hale", ST, 74, 88, "aetherian", "male", "aetherian/aetherian_m4", "Hold on to the rail. No, the other rail. That one's gone."),
 ]
 FORMS = [
-    form("eye_of_it", "Wind", "Voltharion, the Eye of It", "main_hand", "staff", "caster", ("gear_epic_staff_2", .5, 1.0, 1.15), {"intellect": 100, "stamina": 44}, {"spell_power": 246, "crit_chance_spell": 36, "haste": 34},
+    form("eye_of_it", "Wind", "Voltharion, the Storm's Eye", "main_hand", "staff", "caster", ("gear_epic_staff_2", .5, 1.0, 1.15), {"intellect": 100, "stamina": 44}, {"spell_power": 246, "crit_chance_spell": 36, "haste": 34},
          lambda g: proc("damage_cast", 15, 5, f"Your damaging spells have a chance to pull you into the eye: you gain {round(44 * g)} Haste Rating for 4 turns, and the target loses 24 Haste Rating.",
                         buff("eye_of_it", "Storm's Eye", 4, haste=round(44 * g)), curse("headwind", "Headwind", 4, haste=-24)),
          "It's very quiet in there. You could hear a pin drop, if it wasn't going past at ninety miles an hour."),
@@ -18,9 +18,9 @@ FORMS = [
          lambda g: proc("damage_cast", 24, 4, f"Your spell crits have a chance to fork: {round(340 * g)} Nature damage to your target, and up to 3 other enemies take 45% of the spell's damage.",
                         crit_only=True, damage_flat=round(340 * g), school="nature", splash_damage={"pct": .45, "school": "nature", "max_targets": 3}),
          "It hardly ever strikes twice in the same place. It's never been told that it can't."),
-    form("bad_weather", "Maelstrom", "Voltharion, a Week of Bad Weather", "main_hand", "staff", "caster", ("gear_epic_staff_2", .66, .8, .95), {"intellect": 102, "stamina": 44}, {"spell_power": 252, "crit_chance_spell": 34, "hit_rating": 22},
+    form("bad_weather", "Maelstrom", "Voltharion, the Endless Storm", "main_hand", "staff", "caster", ("gear_epic_staff_2", .66, .8, .95), {"intellect": 102, "stamina": 44}, {"spell_power": 252, "crit_chance_spell": 34, "hit_rating": 22},
          lambda g: proc("damage_cast", 15, 5, "Your damaging spells have a chance to set in for the week: Frost damage over 6 turns equal to 145% of your spell power, and the target takes 4% more damage from everybody while it lasts.",
-                        dot("bad_weather", "Set In for the Week", 6, "frost", 1.45), curse("soaked", "Soaked Through", 6, damage_taken_pct=.04)),
+                        dot("bad_weather", "Settled Storm", 6, "frost", 1.45), curse("soaked", "Soaked Through", 6, damage_taken_pct=.04)),
          "The washing's been out since Monday. There isn't any washing now."),
 ]
 QUESTS = [
@@ -59,8 +59,8 @@ QUESTS = [
          "Shh, you'll wake him.\n\nHe's on the range. No, he's not big at all, he's about the same as he was that first night. He came down the sky with his tail between his legs, and he got smaller and smaller, and he put his head right into my hand, and he was shaking. He hasn't stopped purring since. All my plates have come off the shelf.\n\nThe gentleman let the rest of them go, off those rods. There are four hundred of them. I said that they couldn't all come here. But there's a barn.\n\nPuddle wants to go out with you, sometimes, in the staff. He likes you. He'll fetch the wind, or the lightning, or he'll just rain on somebody for a week. But you bring him home before it gets dark, and there'll be a saucer for him, and a cup of tea for you."),
 ]
 DROPS = {
-    "Exarch Lucan Thessaly": ("clwq_blue_saucer", "Blue Saucer, With a Chip", "There's a label tied to it that says EXHIBIT NINE.", 1.0, "cb_highborne_silver"),
-    "The Hinge": ("clwq_still_pin", "The Pin That Doesn't Turn", "Everything else does, a little, when you're holding it.", 1.0, "cb_brass_fitting"),
+    "Exarch Lucan Thessaly": ("clwq_blue_saucer", "Chipped Blue Saucer", "There's a label tied to it that says EXHIBIT NINE.", 1.0, "cb_highborne_silver"),
+    "The Hinge": ("clwq_still_pin", "The Fixed Pin", "Everything else does, a little, when you're holding it.", 1.0, "cb_brass_fitting"),
 }
 CREATURES = {
     "Inspector-General Morvath": ("humanoid_caster", 61, 2.3, "ae_storm_caller", "boss", "nature", ["Soon Have That Out of You", "The New Leash", "Excellent Progress"], "Makes Him Do It"),

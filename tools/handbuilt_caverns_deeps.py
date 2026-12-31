@@ -5,43 +5,43 @@ THE MAKERS' YARD (220x200), in the Unfinished Hills. Whoever made the animals ha
 wrist, a palm and five fingers, and every fingertip is a bench where somebody was trying something. There are two ways round at the tips.
     The Wrist ............... south, the way in              1 The Offcut
     The Bench of Legs ....... the little finger, west        2 Legs, Assorted
-    The Half-Pond ........... the ring finger                3 The Horse That Was Meant to Be a Fish
-    The Colour Room ......... the middle finger, north       4 The Colour That Got Out
-    The Kiln ................ the first finger               5 The Kiln, Still Hot
+    The Half-Pond ........... the ring finger                3 The Fish-Horse
+    The Colour Room ......... the middle finger, north       4 The Escaped Color
+    The Kiln ................ the first finger               5 The Hot Kiln
     The Palm ................ the middle                     6 The Wheel
     The Shelf at the End .... the thumb, east                7 The First Attempt
 THE HOUR THAT STUCK, in the Stopped Sea, three floors of a lighthouse. It's the same room three times with the clock a bit further on: on the first floor
 the supper's on the table, on the second the sea's come in, and on the last there's no glass in the windows. The lamp shaft's down the middle of all three.
-    Ten Past ................ the ground floor               1 The Kettle, Just Boiling    2 Wren Adley, Who's Only Just Started
-    Half Past ............... the next one up                3 The Boat Coming In          4 Wren Adley, Half an Hour Later
+    Ten Past ................ the ground floor               1 The Boiling Kettle    2 Wren Adley, New Hire
+    Half Past ............... the next one up                3 The Boat Coming In          4 Wren Adley, Worn Out
     One Minute To ........... the lamp room                  5 The Gull, the Window, the Glass    6 The Last Stroke    7 The Keeper of the Stuck Hour
 THE FESTIVAL HOUSE (216x190), off the Moon Road. A nobleman's house on a party night, and every guest thinks that one of the others is ill.
     The Carriage Court ...... south, the way in
-    The Receiving Hall ...... south                          1 The Doorman, Who Looked at Your Tongue
-    The Supper Room ......... west                           2 The Cook Who Tasted Everything
-    The Card Room ........... east                           3 The Lady With All the Red Cards
-    The Long Gallery ........ north-west                     4 Doctor Maerel, Quite Well, Thank You
-    The Glasshouse .......... north-east                     5 The Rose That Was Fed
+    The Receiving Hall ...... south                          1 The Doorman
+    The Supper Room ......... west                           2 The Greedy Cook
+    The Card Room ........... east                           3 The Lady of Red Cards
+    The Long Gallery ........ north-west                     4 Doctor Maerel
+    The Glasshouse .......... north-east                     5 The Overfed Rose
     The Ballroom ............ the middle                     6 The Ninth Dance
-    The Red Bedroom ......... north                          7 The Guest Who Brought It
+    The Red Bedroom ......... north                          7 The Sick Guest
 THE NINTH GENERATION (210x196), in the Long Burning. A Legion academy: a yard with six rooms round it like the points of a star, and it's the week
 of the exams.
-    The Register ............ south, the way in              1 Sergeant Ruk, Who Takes the Register
-    The Kitchens ............ south-west                     2 Mistress Vhal, School Dinners
+    The Register ............ south, the way in              1 Sergeant Ruk, Drill Teacher
+    The Kitchens ............ south-west                     2 Mistress Vhal
     The Specimen Room ....... north-west                     3 The Skeleton From the Biology Cupboard
-    The Games Field ......... south-east                     4 Mister Gort, Games
-    The Reading Room ........ north-east                     5 Professor Nix, Dead Languages
+    The Games Field ......... south-east                     4 Mister Gort
+    The Reading Room ........ north-east                     5 Professor Nix
     The Yard ................ the middle                     6 The Headmistress
     The Great Hall .......... north                          7 The Valedictorian
 THE OLD DRAG, under Old Orgrimmar, two floors, each older than the last. The first floor is the street, still going up the hill with nobody on it, and
 its shops are down the sides. The second is what was here before the street.
     The Buried Gate ......... south, the way in              1 The Street-Sweeper
-    The Auction House ....... west                           2 The Auctioneer, Going Twice
-    The Bank ................ the middle                     3 Whatever's in Box Eleven
-    The Gladiators' Hall .... east                           4 The Champion Nobody Told
+    The Auction House ....... west                           2 The Auctioneer
+    The Bank ................ the middle                     3 Box Eleven
+    The Gladiators' Hall .... east                           4 The Forgotten Champion
     The First Camp .......... the floor below, south         5 The First Smith
     The First Grave ......... west                           6 The First One They Buried
-    The Ravine .............. north                          7 What the City Sat On
+    The Ravine .............. north                          7 The Beast Under the City
 
 THE BUILDING is tools/cave_kit.py. Bake: PYTHONPATH=. python3 tools/cave_kit.py bake tools.handbuilt_caverns_deeps
 HARD CONTRACTS (world/portal_manager.py): DOOR and START below, and STAIRS between the floors.
@@ -129,7 +129,7 @@ PLANS[YARD] = dict(
             "red": (AZ + "crimson_brush", 1.0), "blue": (CS + "sapphire_dust", 1.0), "gold": (SK + "sk_gold_flowers", 1.0), "embers": (UF + "molten_crust", .95)},
     walls={"wall": (AZ + "dig_earth", .62)},
     glows=[("embers", (255, 130, 50), 6.0, .5), ("blue", (90, 150, 255), 2.4, .2), ("gold", (255, 220, 110), 2.4, .2), ("red", (255, 100, 90), 2.4, .16), ("slip", (255, 220, 170), 2.0, .07)],
-    bosses=[(110, 172, "The Offcut"), (24, 88, "Legs, Assorted"), (68, 32, "The Horse That Was Meant to Be a Fish"), (110, 30, "The Colour That Got Out"), (156, 50, "The Kiln, Still Hot"),
+    bosses=[(110, 172, "The Offcut"), (24, 88, "Heap of Legs"), (68, 32, "The Fish-Horse"), (110, 30, "The Escaped Color"), (156, 50, "The Hot Kiln"),
             (108, 124, "The Wheel"), (196, 112, "The First Attempt")], final="The First Attempt",
     dressing=[*ring(("cv_great_hammer", "cv_spare_boulders"), 5, 108, 124, 33, 20, (30, 150, 212, 328)), *each(8, ("cv_great_chisel", 86, 112), ("ab_crane", 134, 140), ("ab_crane", 80, 138)),
               *each(4, ("sk_dais", 14, 84), ("cv_clay_shelf", 24, 76), ("sk_dais", 36, 82), ("cv_clay_animals", 26, 100)), *each(5, ("sk_rock_pillar", 58, 100), ("cv_spare_peak", 122, 184)),
@@ -182,14 +182,14 @@ def _home(dx=0, dy=0, without=()):
 PLANS[HOUR] = _tower(1611, "boards", "stone", (SK + "sk_cabin_wall", .7), {"_c1": room(lobes((128, 142, 6, 6)), "stone", **_bare)}, [], [],
                      [*_TABLE, *_home(), ("bs_captains_bunk", 20, 78, 4, "core"), *_hands(-30), *ring("sk_sky_chain", 5, 86, 86, 19, 18, (45, 135, 225, 315)), *each(4, ("stv_ships_bell", 70, 148), ("stv_rowboat", 100, 158), ("sw_harbour_lamp", 76, 122), ("sw_harbour_lamp", 96, 122)),
                       *each(4, ("sw_harbour_lamp", 74, 24), ("sw_harbour_lamp", 98, 24), ("pw_drying_net", 54, 66), ("stv_cargo_net", 118, 108))],
-                     [(152, 90, "The Kettle, Just Boiling"), (86, 34, "Wren Adley, Who's Only Just Started")], "Wren Adley, Who's Only Just Started",
+                     [(152, 90, "The Boiling Kettle"), (86, 34, "Wren Adley, New Hire")], "Wren Adley, New Hire",
                      chests=[(128, 142), (22, 90)])
 PLANS[HOUR]["links"].append(([(112, 124), (127, 140)], 5, "stone"))
 PLANS[HALF] = _tower(1612, "wet", "drowned", (SK + "sk_cabin_wall", .52), {"_c1": room(lobes((44, 30, 6, 6)), "drowned", **_bare), "_wash": room(lobes((86, 150, 15, 9), (86, 128, 11, 14)), "foam", **_bare)},
                      [(108, 112, 10, 7, 0), (58, 66, 8, 6, 0), (150, 94, 8, 5, 0), (20, 92, 7, 5, 0), (94, 152, 5, 4, 0), (112, 66, 7, 5, 0)], [("pool", (120, 200, 220), 2.0, .16)],
                      [*[(p, x + 3, y + (3 if i % 2 else -2), h, how) for i, (p, x, y, h, how) in enumerate(_TABLE)], *_home(3, 2, ("fish_crates_traps",)), *_hands(90, 6), *ring("sk_sky_chain", 5, 86, 86, 19, 18, (45, 135, 225, 315)),
                       *each(6, ("az_wreck_prow", 74, 152)), *each(4, ("stv_rowboat", 60, 110), ("stv_buoy", 104, 116), ("stv_driftwood", 126, 74), ("stv_fish_bones", 46, 92))],
-                     [(88, 152, "The Boat Coming In"), (152, 86, "Wren Adley, Half an Hour Later")], "Wren Adley, Half an Hour Later", chests=[(44, 30), (162, 80)])
+                     [(88, 152, "The Boat Coming In"), (152, 86, "Wren Adley, Worn Out")], "Wren Adley, Worn Out", chests=[(44, 30), (162, 80)])
 PLANS[HALF]["links"].append(([(60, 48), (45, 32)], 5, "drowned"))
 PLANS[MINUTE] = _tower(1613, "bare", "sill", (SK + "sk_cloud_gold", .95), {"_sun": room(lobes((86, 86, 24, 22)), "gold", **_bare), "_shaft2": room(lobes((86, 86, 13, 12)), "shaft", **_bare)}, [], [("gold", (255, 224, 150), 3.0, .08)],
                        [*_home(5, 4, ("bs_mess_table", "bs_armchair", "bs_loot_crate", "fish_crates_traps")), *_hands(150, 6), *ring("sk_sky_chain", 6, 86, 86, 30, 28, (20, 70, 110, 160, 200, 250, 290, 340)),
@@ -221,8 +221,8 @@ PLANS[HOUSE] = dict(
             "checker": (DM + "checker_w", .8), "star": (CS + "star_marble", .6), "red": (DM + "marble_r", .62), "blood": ("caverns/ground/cv_g2_33", 1.0)},
     walls={"wall": (DM + "wall_w", .62)},
     glows=[("star", (200, 215, 255), 3.0, .2), ("blood", (255, 70, 80), 4.0, .28), ("soil", (150, 230, 190), 1.6, .08)],
-    bosses=[(108, 136, "The Doorman, Who Looked at Your Tongue"), (38, 112, "The Cook Who Tasted Everything"), (178, 114, "The Lady With All the Red Cards"), (26, 42, "Doctor Maerel, Quite Well, Thank You"),
-            (180, 54, "The Rose That Was Fed"), (108, 86, "The Ninth Dance"), (108, 28, "The Guest Who Brought It")], final="The Guest Who Brought It",
+    bosses=[(108, 136, "The Doorman"), (38, 112, "The Greedy Cook"), (178, 114, "The Lady of Red Cards"), (26, 42, "Doctor Maerel"),
+            (180, 54, "The Overfed Rose"), (108, 86, "The Ninth Dance"), (108, 28, "The Sick Guest")], final="The Sick Guest",
     dressing=[*each(5, ("dm_banquet_w", 26, 122), ("dm_banquet_w", 50, 122), ("dm_banquet_w", 26, 106), ("dm_banquet_w", 50, 106)), *each(4, ("dm_banquet_w", 168, 106), ("dm_banquet_w", 190, 106), ("dm_banquet_w", 168, 124), ("dm_banquet_w", 190, 124)),
               *each(4, ("dm_harp", 80, 72), ("dm_orrery", 136, 72)), *each(5, ("dm_fountain_w", 88, 170), ("dm_fountain_w", 128, 170)), *ring("ash_moon_lantern", 4, 108, 86, 30, 21, (35, 145, 215, 325)),
               *grid(("mg_garden_beds", None), 4, (164, 196), (46, 58, 68)), *each(7, ("dm_glasshouse_w", 180, 38)), *each(5, ("ash_elune_statue", 18, 30), ("ash_elune_statue", 34, 60), ("ash_elune_statue", 18, 74)),
@@ -265,8 +265,8 @@ PLANS[NINTH] = dict(
             "hall": (DM + "marble_r", .58), "slag": (DW + "glow_ash", .95), "carpet": ("caverns/ground/cv_g2_33", 1.0)},
     walls={"wall": (SK + "ab_wall_black_stone", .8)},
     glows=[("slag", (150, 255, 90), 3.0, .26), ("runes", (150, 110, 255), 1.6, .1), ("pool", (150, 255, 90), 3.0, .35)],
-    bosses=[(105, 170, "Sergeant Ruk, Who Takes the Register"), (46, 146, "Mistress Vhal, School Dinners"), (32, 80, "The Skeleton From the Biology Cupboard"), (166, 150, "Mister Gort, Games"),
-            (178, 78, "Professor Nix, Dead Languages"), (105, 106, "The Headmistress"), (105, 28, "The Valedictorian")], final="The Valedictorian",
+    bosses=[(105, 170, "Sergeant Ruk, Drill Teacher"), (46, 146, "Mistress Vhal"), (32, 80, "The Skeleton From the Biology Cupboard"), (166, 150, "Mister Gort"),
+            (178, 78, "Professor Nix"), (105, 106, "The Headmistress"), (105, 28, "The Valedictorian")], final="The Valedictorian",
     dressing=[*grid("cv_burn_desks", 4, (86, 124), (38, 48)), *each(6, ("cv_burn_counter", 105, 18)), *each(5, ("cv_burn_blackboard", 86, 20), ("cv_burn_blackboard", 124, 20)),
               *grid(("dm_bench_w", None), 3, (166, 176, 186), (72, 88)), *each(5, ("ashx_demon_ribcage", 20, 70), ("ashx_demon_skull_altar", 46, 90), ("ashx_demon_ribcage", 46, 68)),
               *each(4, ("moj_forge", 34, 142), ("moj_forge", 62, 142), ("dm_banquet_w", 60, 158), ("stv_cookfire_orc", 36, 156)), *each(6, ("cv_burn_sentry_box", 146, 136), ("cv_burn_sentry_box", 186, 164)),
@@ -301,7 +301,7 @@ PLANS[DRAG] = dict(
     floors={"street": (OG + "clay_a", .58), "planks": (WT + "market_planks", .8), "flags": (PL + "mossy_flag", .85), "vault": (UF + "forge_plates", .8), "sand": (OG + "gravel", .95), "blood": (WT + "red_clay", .6), "clay": (OG + "hardpan", .7)},
     walls={"wall": (OG + "rock_dark", .55)}, more_doors=[(84, 14)],
     glows=[("vault", (255, 200, 110), 2.4, .2), ("blood", (255, 140, 80), 2.0, .12)],
-    bosses=[(98, 170, "The Street-Sweeper"), (28, 140, "The Auctioneer, Going Twice"), (138, 146, "Whatever's in Box Eleven"), (172, 58, "The Champion Nobody Told")], final="The Champion Nobody Told",
+    bosses=[(98, 170, "The Street-Sweeper"), (28, 140, "The Auctioneer"), (138, 146, "Box Eleven"), (172, 58, "The Forgotten Champion")], final="The Forgotten Champion",
     dressing=[*each(7, ("orc_house_small", 88, 102), ("orc_townhouse", 46, 124), ("orc_house_small", 116, 38), ("orc_trading_post", 40, 72)),
               *each(3, ("cv_rain_drum", 26, 134), ("goods_table", 36, 134), ("dm_chair", 24, 146), ("dm_chair", 32, 146), ("dm_chair", 40, 146), ("gs_crates", 18, 140), ("crate_stack", 42, 154), ("bs_loot_crate", 130, 142), ("bs_loot_crate", 146, 150),
                     ("rf_supply_crates", 118, 134), ("rf_supply_crates", 156, 154), ("gs_crates", 60, 86), ("goods_table", 30, 88), ("crate_stack", 110, 118), ("goods_table", 140, 108)), *each(6, ("cv_shop_counter", 44, 128), ("orc_market_stalls", 20, 128), ("orc_market_stalls", 20, 152)),
@@ -327,7 +327,7 @@ PLANS[CAMP] = dict(
     floors={"earth": (OG + "clay_a", .52), "moss": (FE + "moss", .75), "gravel": (OG + "gravel", .8), "rock": (OG + "cliff_b", .55), "scale": (WT + "scorched_bark", 1.0), "ash": (UF + "hearth_ash", .9)},
     walls={"wall": (OG + "rock_dark", .42)},
     glows=[("ash", (255, 150, 70), 6.0, .5), ("scale", (255, 120, 60), 3.0, .16)],
-    bosses=[(92, 140, "The First Smith"), (36, 92, "The First One They Buried"), (92, 40, "What the City Sat On")], final="What the City Sat On",
+    bosses=[(92, 140, "The First Smith"), (36, 92, "The First One They Buried"), (92, 40, "The Beast Under the City")], final="The Beast Under the City",
     dressing=[*each(6, ("br_tauren_tipi", 70, 158), ("tl_war_tent", 116, 158), ("br_tauren_tipi", 74, 140), ("mu_split_tent", 112, 140)), *each(3, ("stv_cookfire_orc", 92, 150), ("stv_cookfire_orc", 146, 98)), *each(4, ("moj_forge", 100, 132), ("ff_cold_forge", 82, 130), ("goods_table", 106, 146), ("crate_stack", 78, 152)),
               *ring("wt_stone_cairn", 3, 36, 92, 15, 11, (0, 45, 90, 135, 180, 225, 270, 315)), *each(5, ("stv_war_banner", 134, 90), ("stv_war_banner", 158, 108), ("orc_wyvern_roost", 160, 88)),
               *ring("sk_rock_pillar", 6, 92, 38, 45, 20, (15, 60, 120, 165, 200, 235, 305, 340))],
@@ -337,7 +337,7 @@ PLANS[CAMP] = dict(
 # ------------------------------------------------------------------------------------------------ who's in them
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 PP, HD, EY, WG, GL = "Pinch-Pot Beast", "Wet Clay Hand", "Eyeless Try", "Loose Pair of Wings", "Runaway Glaze"
-SMK, OIL, MH, SG, WS, FT = "Lamp-Smoke", "Oilskin With Nobody In It", "Minute Hand", "Salt-Blown Gull", "Water on the Stairs", "Somebody's Footsteps"
+SMK, OIL, MH, SG, WS, FT = "Lamp-Smoke", "Empty Oilskin", "Minute Hand", "Salt-Blown Gull", "Water on the Stairs", "Ghostly Footsteps"
 MSK, TR, WZ, TH, RM, HG = "Masked Guest", "Tray-Bearer", "Waltzing Pair", "Conservatory Thorn", "Red Lamp-Moth", "Aelthas House Guard"
 FC, MON, CH, DF, KR, ST = "Final-Year Cadet", "Hall Monitor", "Chalk Imp", "Detention Flame", "Kennel Retriever", "Supply Teacher"
 RT, SH, GR, OZ, FS, RR, WY, SM = ("Shutter Rat", "Stall-Keeper's Shade", "Rust-Eaten Grunt", "Gutter Ooze", "First-Camp Shade", "Root of the Rock", "Cave-Blind Wyvern", "Old Campfire Smoke")

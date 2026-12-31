@@ -2,8 +2,8 @@
 Hand-built: Wendway's dungeon and its two caves (docs/round_road_brief.md, 26 Dec 2026).
 
 THE EIGHTY-EIGHTH (184x200), level 24-26 ... the last temple, up in the cloud. A gate with somebody on each side of it, a court with a bell, a long store where everybody put things down, and the hall where you leave your staff.
-    The Gate  1 The One Who Says Ah  2 The One Who Says Um    The Bell Court  3 The Bell Nobody's Rung    The Store  4 Everything They Were Carrying    The Staff Hall  5 Everybody's Staff
-    The Guest Rooms (heroic only)  The Landlady, Who'd Rather You Stayed
+    The Gate  1 The Temple Guard Agyo  2 The Temple Guard Ungyo    The Bell Court  3 The Unrung Bell    The Store  4 The Walking Baggage    The Staff Hall  5 Everybody's Staff
+    The Guest Rooms (heroic only)  The Landlady
 THE WHIRL (128x120), level 23-24 .......... behind the falling water at the Cape: a pool, a shelf and the falls that the carp's trying to get up
 THE KITCHEN ON THE PASS (112x104), level 24-25 ... four rooms, and one that you're not to look in
 
@@ -46,7 +46,7 @@ PLANS[LAST] = dict(
     links=[([(92, 170), (92, 142)], 13, "paving"), ([(62, 124), (40, 114), (36, 98)], 12, "boards"), ([(122, 122), (140, 108), (146, 86)], 12, "boards"), ([(54, 80), (70, 68), (84, 52)], 13, "boards"), ([(126, 80), (114, 68), (106, 52)], 13, "boards"), ([(122, 38), (146, 40)], 8, "matting")],
     pools=[(128, 124, 5, 3, 0), (56, 122, 4, 3, 0)], water=(RR + "rr_river", .8, RR + "rr_river", .6), solid_pools=0.7, floors={"moss": (RR + "rr_moss", .95), "dark": (RR + "rr_floorboards", .5), "paving": (RR + "rr_temple_paving", .9), "gravel": (RR + "rr_raked_gravel", .85), "boards": (RR + "rr_floorboards", .85), "matting": (RR + "rr_matting", .62)}, walls={"wall": (RR + "rr_floorboards", .3)},
     glows=[("boards", (255, 190, 110), 4.0, .2), ("matting", (255, 205, 140), 5.0, .26), ("gravel", (190, 205, 235), 4.0, .1)],
-    bosses=[(78, 176, "The One Who Says Ah"), (106, 176, "The One Who Says Um"), (92, 128, "The Bell Nobody's Rung"), (34, 86, "Everything They Were Carrying"), (94, 32, "Everybody's Staff"), (158, 38, "The Landlady, Who'd Rather You Stayed")], final="Everybody's Staff",
+    bosses=[(78, 176, "The Temple Guard Agyo"), (106, 176, "The Temple Guard Ungyo"), (92, 128, "The Unrung Bell"), (34, 86, "The Walking Baggage"), (94, 32, "The Pile of Staves"), (158, 38, "The Landlady")], final="The Pile of Staves",
     dressing=[*each(8, ("rr_staff_heap", 74, 22), ("rr_staff_heap", 114, 22)), *each(7, ("rr_bell_shelter", 92, 122)), *each(8, ("rr_maple_red", 66, 130), ("rr_maple_gold", 118, 136)), *each(7, ("rr_maple_red", 124, 138)), *each(6, ("rr_wayside_shrine", 94, 20)), *each(5, ("rr_stone_lantern", 72, 48), ("rr_stone_lantern", 116, 48), ("rr_stone_lantern", 60, 130), ("rr_stone_lantern", 126, 130)), *each(4, ("rr_water_basin", 108, 138), ("rr_steps", 92, 160))], bits=[], chests=[(16, 98), (166, 80), (124, 20)],
 )
 PLANS[WHIRL] = dict(
@@ -55,7 +55,7 @@ PLANS[WHIRL] = dict(
     links=[([(24, 106), (38, 84)], 11, "stones"), ([(76, 84), (98, 88)], 9, "stones"), ([(58, 74), (64, 46)], 11, "wet")],
     pools=[(52, 82, 10, 5, 12), (70, 24, 15, 7, 0), (108, 90, 4, 3, 0), (40, 38, 4, 3, 20)], water=(RR + "rr_river", .7, RR + "rr_sea", .7), solid_pools=0.7,
     floors={"moss": (RR + "rr_moss", .85), "stones": (RR + "rr_river_stones", .8), "wet": (RR + "rr_cliff", .8)}, walls={"wall": (RR + "rr_cliff", .4)}, glows=[("wet", (150, 215, 235), 4.0, .16)],
-    bosses=[(68, 42, "The Carp That Got Up the Falls")], final="The Carp That Got Up the Falls", fixed_spawns=False, dressing=[*each(7, ("fe_small_falls", 66, 14))], bits=[], chests=[(114, 82), (30, 88)],
+    bosses=[(68, 42, "The Waterfall Carp")], final="The Waterfall Carp", fixed_spawns=False, dressing=[*each(7, ("fe_small_falls", 66, 14))], bits=[], chests=[(114, 82), (30, 88)],
 )
 PLANS[KITCHEN] = dict(
     seed=5603,
@@ -65,7 +65,7 @@ PLANS[KITCHEN] = dict(
     bosses=[(60, 26, "The Old Woman With the Good Knife")], final="The Old Woman With the Good Knife", fixed_spawns=False, dressing=[*each(3, ("tau_cook_fire", 56, 62))], bits=[], chests=[(82, 20), (14, 50)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-WK, LA, BU, HO = "Walker Who Nearly Got There", "Temple Lantern", "Bundle That Nobody Wanted", "Hornet in the Rafters"
+WK, LA, BU, HO = "Exhausted Pilgrim", "Temple Lantern", "Unwanted Bundle", "Hornet in the Rafters"
 TRASH = {LAST: [(92, 156, 24, (WK, WK, LA)), (66, 140, 24, (LA, LA, WK)), (118, 140, 24, (WK, LA, WK)), (48, 118, 25, (WK, HO, WK)), (52, 96, 25, (BU, BU, BU)), (18, 82, 25, (BU, HO, BU)), (138, 110, 25, (WK, WK, HO)), (156, 82, 25, (LA, WK, LA, WK)), (132, 82, 25, (HO, HO, HO)), (70, 66, 25, (WK, BU, WK, BU)), (112, 66, 25, (WK, WK, LA, WK)), (72, 34, 25, (WK, WK, WK)), (118, 34, 25, (LA, WK, WK))]}
 
 

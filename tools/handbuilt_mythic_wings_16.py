@@ -35,10 +35,10 @@ def build(ring, grid, each):
         glows=[("linen", (240, 245, 255), 5.0, .16), ("suds", (220, 235, 255), 4.0, .22), ("dust", (225, 232, 245), 3.0, .12), ("every", (255, 190, 120), 3.0, .18)],
         dressing=[*each(5, ("cc_washing_line", 74, 82), ("cc_washing_line", 88, 80), ("cc_washing_line", 102, 82), ("cc_washing_line", 76, 94), ("cc_washing_line", 92, 96)), *each(7, ("cc_tiered_fountain", 93, 139)), *each(5, ("cc_empty_basin", 62, 139), ("cc_empty_basin", 124, 141), ("cc_empty_basin", 22, 150)),
                   *ring("cs_cutters_rack", 4, 150, 102, 20, 14, (25, 80, 135, 205, 250, 315)), *each(4, ("cs_trunk_stack", 32, 118), ("cs_tarp_crates", 48, 114)), *each(8, ("cc_blossom_tree", 82, 14), ("cc_blossom_tree", 100, 14)), *each(3, ("cc_lupins", 30, 38), ("cc_lupins", 150, 38), ("cc_lupins", 62, 54), ("cc_lupins", 118, 54))],
-        chests=[(30, 124), (164, 94), (148, 32)], bosses=[(138, 100, "The Fuller, Who Gets Everything Clean"), (90, 38, "Plain Linen")], final="Plain Linen", bits=[],
+        chests=[(30, 124), (164, 94), (148, 32)], bosses=[(138, 100, "The Fuller"), (90, 38, "Plain Linen")], final="Plain Linen", bits=[],
     )}
 
 
-FH, BR, SU = "Fuller's Hand", "Batten, Coming Down", "Soap That Got Up"
+FH, BR, SU = "Fuller's Hand", "Falling Batten", "Walking Soap"
 TRASH = {FULLING: [(72, 139, (FH, SU, FH, SU)), (106, 139, (SU, FH, SU, BR)), (136, 124, (FH, BR, FH, FH)), (110, 88, (BR, FH, SU, BR)), (78, 88, (FH, FH, SU, SU)), (40, 118, (SU, SU, BR)), (90, 64, (BR, FH, BR, FH, SU))]}
 SHADES = {FULLING: 0.04}

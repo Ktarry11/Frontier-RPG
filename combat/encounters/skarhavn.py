@@ -4,11 +4,11 @@ Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   Skarde Hook-Hand                   Hooks You In, takes somebody out (break them free); The Sorting Table, extra damage taken by the tank, stacking. Heroic: Whistles Up the Yard, adds
   The Hand on the Rope               Slams Down Flat, a warned blow; Rings the Bell, a cast (interrupt it); below 50% it's ringing faster. Heroic: Holds On, holds somebody
-  The Bench That Kept Rowing         Catch, a row; Drive, everybody braces: they come one after the other, in time; below 60% another bench joins in, adds. Heroic: Can't Break the Stroke, slows the healer
+  The Rowing Bench         Catch, a row; Drive, everybody braces: they come one after the other, in time; below 60% another bench joins in, adds. Heroic: Can't Break the Stroke, slows the healer
   The Eel in the Mast-Step           Down the Whole Length, takes somebody out (break them free); Bilge in Your Eyes, spreads (dispel the disease). Heroic: Lights Out, a doom
-  Hraudung, Who Wouldn't Turn Back   Steady as She Goes, a row; I Gave an Order, a cast (interrupt it); below 65% his crew get up; below 30% he can see the edge. Heroic: Down With Her, everybody braces
+  Hraudung   Steady as She Goes, a row; I Gave an Order, a cast (interrupt it); below 65% his crew get up; below 30% he can see the edge. Heroic: Down With Her, everybody braces
   The Ebb                            Everything Outward, everybody braces; Bare Rock, a warned blow; below 50% it's nearly all gone out. Takes Your Feet, holds somebody
-  The Cook Who Went for a Barrel     Seasoned to Taste, stacks on the tank; Lid Comes Down, a warned blow. Heroic: Tell Me What It Needs, a doom
+  The Missing Cook     Seasoned to Taste, stacks on the tank; Lid Comes Down, a warned blow. Heroic: Tell Me What It Needs, a doom
   Mother of the Holt                 Rolls You Under, holds somebody; Pups Off the Bank, adds. Heroic: Cold Right Through, spreads
 """
 from combat.encounters import boss
@@ -31,7 +31,7 @@ class TheHandOnTheRope(Patterned):
              M("hold", "Holds On", heroic=True, every=(0, 6), first=5, count=(0, 2), turns=(0, 2), power=(0, 0.3), school="frost")]
 
 
-@boss("The Bench That Kept Rowing")
+@boss("The Rowing Bench")
 class TheBenchThatKeptRowing(Patterned):
     KIT = (0.84, 0.94)
     PHASES = (0.6,)
@@ -47,7 +47,7 @@ class TheEelInTheMastStep(Patterned):
              M("doom", "Lights Out", heroic=True, every=(0, 7), first=5, turns=(0, 3), power=(0, 1.0), spill=(0, 0.5), dispel="magic", school="shadow")]
 
 
-@boss("Hraudung, Who Wouldn't Turn Back")
+@boss("Hraudung")
 class Hraudung(Patterned):
     KIT = (0.88, 1.05)
     PHASES = (0.65, 0.3)
@@ -66,7 +66,7 @@ class TheEbb(Patterned):
              M("ramp", "Nearly All Gone Out", phase=2, per=(4, 5), cap=(5, 5))]
 
 
-@boss("The Cook Who Went for a Barrel")
+@boss("The Missing Cook")
 class TheCookWhoWentForABarrel(Patterned):
     KIT = (0.88, 0.98)
     MECHS = [M("stack", "Seasoned to Taste", at="tank", every=(3, 3), first=2, cap=(4, 4), lasts=(8, 8), power=(0.08, 0.16), dispel="bleed"), M("blow", "Lid Comes Down", at="tank", every=(5, 5), first=3, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4)), M("doom", "Tell Me What It Needs", heroic=True, every=(0, 7), first=5, turns=(0, 3), power=(0, 1.0), spill=(0, 0.5), dispel="magic", school="nature")]

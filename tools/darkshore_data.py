@@ -46,8 +46,8 @@ ROSTER = {
     "The Lady With the Lamp": _m("undead_caster", 18, 18, "scholo_boss_ghost_lady", "rare", "shadow", ["Holds Up the Lamp", "Follow Me", "Cold Hands", "Leads You Off the Path"], SOUTH, 1.7),
     "Longtooth of the Spit": _m("beast_large", 18, 18, "saber_cat", "rare", "physical", ["Both Teeth", "Sand in Your Eyes", "Drags You Down the Beach", "King of Very Little"], SOUTH, 1.7),
     # ---------------------------------------------------------------- the Lamplit House
-    "Servant Who Stayed On": _m("undead_caster", 16, 17, "scholo_ghost_servant", "caster", "shadow", ["Takes Your Coat", "Shows You Out", "Dusts Herself Down"], HOUSE),
-    "Guest, Late for Dinner": _m("undead_warrior", 16, 18, "dw_dancing_ghost", "warrior", "physical", ["Sweeps Past You", "Treads on Your Foot", "Fashionably Late"], HOUSE),
+    "Loyal Servant": _m("undead_caster", 16, 17, "scholo_ghost_servant", "caster", "shadow", ["Takes Your Coat", "Shows You Out", "Dusts Herself Down"], HOUSE),
+    "Late Dinner Guest": _m("undead_warrior", 16, 18, "dw_dancing_ghost", "warrior", "physical", ["Sweeps Past You", "Treads on Your Foot", "Fashionably Late"], HOUSE),
     "Watchman of Ameth'Aran": _m("undead_warrior", 16, 18, "az_ghost_guard", "warrior", "physical", ["Glaive", "Who Goes There", "Holds the Door"], HOUSE),
     "Hound of the House": _m("beast_fast", 16, 17, "az_ghost_hound", "beast", "frost", ["Bite", "Good Nose", "Howls Down the Hall"], HOUSE),
     "Lamp-Mist": _m("elemental_caster", 17, 18, "ps_mere_wisp", "caster", "frost", ["Flickers", "Chill", "Burns Up Bright"], HOUSE),

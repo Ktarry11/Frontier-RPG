@@ -7,9 +7,9 @@ Nobody in Isbrodd writes down what's to be seen from the top, and nobody in Dypn
 from tools.callboard_content import ZONES
 from tools.callboard_zones_n import _ODD, page
 
-_ODD.update({"Slag That Got Away": "runs of Slag That Got Away", "Apple Fox": "Apple Foxes", "Works-Gate Guard": "Works-Gate Guards", "Glim Elk": "Glim Elk", "Line Wolf": "Line Wolves", "Dark That Got Out": "bits of Dark That Got Out",
+_ODD.update({"Runaway Slag": "runs of Runaway Slag", "Apple Fox": "Apple Foxes", "Works-Gate Guard": "Works-Gate Guards", "Glim Elk": "Glim Elk", "Line Wolf": "Line Wolves", "Escaped Dark": "bits of Escaped Dark",
              "Wind With Somewhere to Be": "Winds With Somewhere to Be", "Small Avalanche": "Small Avalanches", "Goat on the Ceiling": "Goats on the Ceiling", "Wind From Underneath": "Winds From Underneath",
-             "Slag on Its Way Down": "runs of Slag on Its Way Down", "Sand That Missed": "drifts of Sand That Missed"})
+             "Falling Slag": "runs of Falling Slag", "Spilled Sand": "drifts of Spilled Sand"})
 
 # =====================================================================================================================
 # GLODMARK
@@ -17,13 +17,13 @@ _ODD.update({"Slag That Got Away": "runs of Slag That Got Away", "Apple Fox": "A
 kills, run, gather, wanted = page("cb_glo_", "Glodmark")
 ZONES["glodmark"] = dict(name="Glodmark", sets=[
     [
-        wanted("coal_goat", "Wanted: The Goat Who Ate the Coals",
+        wanted("coal_goat", "Wanted: The Coal-Eating Goat",
                "There's a hole burned in it, and the hole's in the shape of a mouth: I'm on watch, on the mountain. It's a very important job. I saw him come up, and I saw him look in, and he put his head down and he *ate* some. It was red-hot. He looked at me, and there was smoke coming out of his ears, and he belched. Signed, Orm Looks-at-It, the Two Chimneys.",
-               "The Goat Who Ate the Coals", "at the Two Chimneys", "Bring a group, and a bucket. The bucket's for you.",
+               "The Coal-Eating Goat", "at the Two Chimneys", "Bring a group, and a bucket. The bucket's for you.",
                "There's been nothing at all to report, and I've reported it. I was very proud. There's a large pouch under the board, and it's not too hot to hold."),
         kills("clinker", "I'm Always the Last Cart",
               "It's gray, and if you shake it then it's a different gray: they keep on tipping while I'm still going up. Then the goats come and stand on the new bit, and it slides. I've had a salamander under the axle, having a sleep, and I'd thought that I'd got a hot bearing. I only want to get home for one dinner while it's a dinner. Signed, Audun Last-Cart, the Clinker Road.",
-              [("Coal Goat", 6, "on the Clinker Road"), ("Hearth Salamander", 4, "on the Clinker Road"), ("Slag That Got Away", 4, "on the Tip"), ("Black-Glass Beetle", 2, "on the Black Glass")],
+              [("Coal Goat", 6, "on the Clinker Road"), ("Hearth Salamander", 4, "on the Clinker Road"), ("Runaway Slag", 4, "on the Tip"), ("Black-Glass Beetle", 2, "on the Black Glass")],
               "Walk where the wheel marks are. If they're glowing then wait a minute.", "I was *second*! I've not been second in my life. She'd only just put the spoons out. Marks are under the board."),
         kills("orchard", "They've Had Patience and They've Started on the Twins",
               "There's a pressed leaf on it, and somebody's written the leaf's name underneath: they're all planted by hand, and every one of them had to be talked into it. There are wasps in them as big as a cat. There's a fox that sits up in the branches like a lady at a play, and he takes one bite from each. It's the *one bite* that I mind. Signed, Yrsa Names-the-Trees, the Ash Orchard.",
@@ -39,17 +39,17 @@ ZONES["glodmark"] = dict(name="Glodmark", sets=[
             "If they say 'I'm fine' with one hand on the wall then I'll want to know about it.", "He'd got one hand on the wall? I'd like to know which hand. Never mind, I'll get the hot stones on. Marks are under the board, love."),
     ],
     [
-        wanted("gold_fox", "Wanted: The Fox With the Gold One",
+        wanted("gold_fox", "Wanted: The Gold-Toothed Fox",
                "There's a bite out of the top right corner, just the one: there's an apple that comes about once in ten years. It's gold all the way through. I'd been watching it. I'd told *nobody*. I turned round to get the basket, and there he was with it in his mouth, and he didn't even eat it. He's been carrying it about. Signed, Tove Two-Baskets, the Ash Orchard.",
-               "The Fox With the Gold One", "in the Ash Orchard", "Go together, and get in between him and the trees.",
+               "The Gold-Toothed Fox", "in the Ash Orchard", "Go together, and get in between him and the trees.",
                "I asked it if it minded, and I planted it. I'll be an old woman. I'll sit under it, though, you'll see. There's a large pouch under the board."),
         kills("works_gate", "They Won't Let Me Bring Him His Dinner",
               "It's ever such a neat hand, and the pen's gone through on the word 'husband': I run the town, and he runs the Works. I took a plate up. There were two great lads on the gate, and they said, 'Nobody comes in.' I said, 'I'm the *mayor*.' They said that he'd said that I'd say that. The pie had gone cold, too. Signed, Gunnvor Nine-Years, Smidjeby.",
-              [("Works-Gate Guard", 7, "at the Linkyard and the Long Pour"), ("Slag That Got Away", 4, "in the Linkyard"), ("Coal Goat", 3, "on the Clinker Road"), ("Hearth Salamander", 2, "on the Warm Steps")],
+              [("Works-Gate Guard", 7, "at the Linkyard and the Long Pour"), ("Runaway Slag", 4, "in the Linkyard"), ("Coal Goat", 3, "on the Clinker Road"), ("Hearth Salamander", 2, "on the Warm Steps")],
               "You can tell them who sent you. I'd like it if you told them who sent you.", "I walked right in, and I put it down on his desk, and I walked right out. He'd got his mouth open. Marks are under the board."),
         kills("river_walks", "It's Getting Out of the River",
               "It's been written by somebody with very striped boots on, going by the drips: I can read the whole river, if it'll stay in its bed. You can see last year, and the year before that, and the year of the bad coal. But bits of it have been climbing out to have a look at *me*. They leave a line right across the lot. Signed, Tora Striped-Boots, the Red River.",
-              [("Slag That Got Away", 7, "along the Red River"), ("Hearth Salamander", 5, "along the Red River"), ("Black-Glass Beetle", 3, "on the Black Glass"), ("Coal Goat", 1, "in the way")],
+              [("Runaway Slag", 7, "along the Red River"), ("Hearth Salamander", 5, "along the Red River"), ("Black-Glass Beetle", 3, "on the Black Glass"), ("Coal Goat", 1, "in the way")],
               "Let them cool a bit, if you can keep out of reach. They go slowly when they're going gray.", "I've got down to four hundred years ago, and there was a *very* good Tuesday. Marks are under the board."),
         gather("wasp_cider", "It's Cider, or It's Cider",
                "There's a ring on this, and another ring, and they overlap a good deal: I've got a cellar full. Then I've got a wasp that's been at the same apples for a month, and she's got a drop in her that'd take the roof off. You only want a spoon to the barrel. You'll know that it's right if it's trying to get out of the jar. Signed, Thora Ash-on-Everything, Smidjeby.",
@@ -61,17 +61,17 @@ ZONES["glodmark"] = dict(name="Glodmark", sets=[
             "If ye say 'red' then I'll be wantin' tae know which red.", "'Like the inside of a plum.' Och, that's grand. I'll say that I thought of it. Marks are under the board, an' there's a pint wi' yer name on it."),
     ],
     [
-        wanted("wont_go_out", "Wanted: The Star That Didn't Go Out",
+        wanted("wont_go_out", "Wanted: The Undying Star",
                "The writing's careful, and there's a dustpan drawn in the corner: it all goes over the edge, and then I sweep up. There's a bit that didn't go. It's sat there on the Tip for four nights, and it's as bright as when it was poured. I went at it with a shovel. It got up, and it took hold of the *shovel*. Signed, Liv Pours-It-Out, the Long Pour.",
-               "The Star That Didn't Go Out", "on the Tip", "Take a good few of you, and don't look right at it.",
+               "The Undying Star", "on the Tip", "Take a good few of you, and don't look right at it.",
                "It's dark up there now, and I've swept. I thought I'd be glad, and I was, and then I stood there for a while. There's a large pouch under the board."),
         kills("steps_and_custard", "Something's Been on the Custard Step",
               "It's in two hands, and the second one's only put 'and the BREAD': you put it on the step and you go in and wash. That's how it's done. I came out, and there was a salamander sitting in it. It'd *set*, with him in it. The goats have been at the loaves, and there's a run of slag come down on the south side that's done for the scones. Signed, Ulla Never-Needs-an-Oven, the Warm Steps.",
-              [("Hearth Salamander", 6, "on the Warm Steps"), ("Coal Goat", 5, "on the Warm Steps"), ("Slag That Got Away", 3, "along the Red River"), ("Cider Wasp", 2, "after the jam")],
+              [("Hearth Salamander", 6, "on the Warm Steps"), ("Coal Goat", 5, "on the Warm Steps"), ("Runaway Slag", 3, "along the Red River"), ("Cider Wasp", 2, "after the jam")],
               "Mind the north step. It's still a custard, underneath.", "I had a wash, and I had a sit down, and I came out, and it was *perfect*. There's a slice by the marks, under the board."),
         kills("glass_crossing", "Thank You to the Beetles, but No",
               "There's a very clean footprint on it, and all five toes are smiling: it's all right if you go slowly. You put your heel down, and you feel for the edge. But a beetle doesn't say thank you to it, he just goes across, and it leaves a splinter. I had my first cut in thirty years. The slag's been landing on it as well, and that takes the shine off. Signed, Odd Barefoot, the Black Glass.",
-              [("Black-Glass Beetle", 7, "on the Black Glass"), ("Coal Goat", 4, "on the Black Glass"), ("Slag That Got Away", 3, "on the Tip"), ("Hearth Salamander", 2, "along the Red River")],
+              [("Black-Glass Beetle", 7, "on the Black Glass"), ("Coal Goat", 4, "on the Black Glass"), ("Runaway Slag", 3, "on the Tip"), ("Hearth Salamander", 2, "along the Red River")],
               "Keep your boots on. I'll not think any the less of you.", "I went right across, and I shut my eyes for the middle bit. Thank you. I said it to the glass, as well. Marks are under the board."),
         gather("warm_embers", "For Somebody Who's Always Cold",
                "It's a good firm hand, and it's got a scorch on it like a flatiron: we get folk come up from down there, and they're blue. I tell them to stand on the baby's bit. But they've got to go home again, and it's no use telling them to take a mountain with them. There's a coal that a goat keeps in his beard, and it doesn't go out. Signed, Granny Clinker, Smidjeby.",
@@ -90,9 +90,9 @@ ZONES["glodmark"] = dict(name="Glodmark", sets=[
 kills, run, gather, wanted = page("cb_nor_", "Nordglim")
 ZONES["nordglim"] = dict(name="Nordglim", sets=[
     [
-        wanted("forgot_one", "Wanted: The Mammoth Who Forgot One Thing",
+        wanted("forgot_one", "Wanted: The Forgetful Mammoth",
                "It's got a big round dent in it, as if somebody'd stood on the board: they never forget. That's what everybody says. Well, there's one of them up in the hills who's forgotten one thing. You can see that he knows. He walks round and round, and he stops, and he nearly gets it. Then he goes and hits something. Signed, Kauko Stands-on-Drums, the Drum Hills.",
-               "The Mammoth Who Forgot One Thing", "in the Drum Hills", "Take a group. If anybody's got a guess then shout it out, he might be glad of it.",
+               "The Forgetful Mammoth", "in the Drum Hills", "Take a group. If anybody's got a guess then shout it out, he might be glad of it.",
                "I went and I stood on the big drum for him, just the once. I still don't know what it was. There's a large pouch under the board."),
         kills("herd_wolves", "They're Sitting Ducks, and They're Elk",
               "There's a tally of mittens down the side, and it says that there are four without a partner: the herd's standing still. I've walked at the back of it for sixty-six years, and I've never seen their *faces* before. The wolves can't believe their luck. They've stopped running. They're just walking up and having a look, like people at a market. Signed, Old Nils Goes-Last, the Standing Herd.",
@@ -112,9 +112,9 @@ ZONES["nordglim"] = dict(name="Nordglim", sets=[
             "If it goes out then don't light it again in there. Come back, and light it here.", "I saw all three. I'd forgotten what a line of them looks like. It's lovely, isn't it? Marks are under the board."),
     ],
     [
-        wanted("light_owl", "Wanted: The Owl That's Only There When It's Light",
+        wanted("light_owl", "Wanted: The Daylight Owl",
                "It's written on two bits of paper, and you've got to hold one over the other: I was lying on the ice, and it went green, and she was sat right next to me. It faded, and she'd gone. It went green again, and she'd got my *dinner*. She isn't hiding. I think that there's only an owl when there's something to see it by. Signed, Marja Lies-on-the-Ice, the Great Window.",
-               "The Owl That's Only There When It's Light", "at the Great Window", "Bring friends, and bring every lamp that you can carry.",
+               "The Daylight Owl", "at the Great Window", "Bring friends, and bring every lamp that you can carry.",
                "There was a feather, and I've got it in a jar with a candle. If I blow the candle out then it's an empty jar. There's a large pouch under the board."),
         kills("window_newts", "They Leave a Smear",
               "There's a round clean patch in the middle, where somebody's breathed on it and wiped it: you've got to lie on your front to see it properly. It's the best window that there is. Then there's a newt walks across the underneath, and he's got *sticky feet*. The moths bang on it from the top. I spend the whole of my time with a cloth. Signed, Halvard Slides, the Great Window.",
@@ -122,7 +122,7 @@ ZONES["nordglim"] = dict(name="Nordglim", sets=[
               "Don't run on it. If you've got to run on it then sit down.", "I slid the whole way over, and I could see right down, and I forgot to stop. It's all right, there was a tent. Marks are under the board."),
         kills("dark_got_out", "It's Bigger Than It Was on Sunday",
               "It's all in capitals, as if it'd been written without being able to see: it's got an edge. I put a peg in at the edge on Sunday. I can't find the peg. There are bits of it that have come loose, and they walk about, and they've got no faces, and they're very interested in where you're warm. My *dogs* won't pull that way. Signed, Inka Nine-Dogs, Farandby.",
-              [("Dark That Got Out", 7, "at the Dark Patch"), ("Line Wolf", 4, "at the Dark Patch"), ("Glim Moth", 3, "in the Shed Wood"), ("Wind With Somewhere to Be", 2, "on the Long Track")],
+              [("Escaped Dark", 7, "at the Dark Patch"), ("Line Wolf", 4, "at the Dark Patch"), ("Glim Moth", 3, "in the Shed Wood"), ("Wind With Somewhere to Be", 2, "on the Long Track")],
               "Go in twos, and keep a hand on each other's belts.", "I found the peg! It's a yard out from where the dark is now, and that's a yard on the *right* side. Marks are under the board."),
         gather("moth_dust", "Nobody Knows What It Is, but It's Long",
                "It's written on a bit of weaving, and the weaving goes off the board and round the corner: I've been on this for nineteen days. It wants a green. I've got moss, and it's not that green. It's the one that comes up under the ice, that goes away again when you've just got used to it. It comes off on your fingers, if you catch a moth. Signed, Lovisa Leaves-the-Loom-Up, Farandby.",
@@ -163,9 +163,9 @@ ZONES["nordglim"] = dict(name="Nordglim", sets=[
 kills, run, gather, wanted = page("cb_isb_", "Isbrodd")
 ZONES["isbrodd"] = dict(name="Isbrodd", sets=[
     [
-        wanted("ledge_that_isnt", "Wanted: The Goat on the Ledge That Isn't There",
+        wanted("ledge_that_isnt", "Wanted: The Floating Goat",
                "It's been tied to the board, and the board's been tied to the wall: I know that wall. I've climbed it, and I've fallen off it, and there's no ledge on it. There's a goat, though, stood halfway up, chewing. I shouted, 'What are you standing on?' and she looked down. I wish that I hadn't asked. She got off it, and she came to show me. Signed, Magnar Falls-In, the Flower Alp.",
-               "The Goat on the Ledge That Isn't There", "at the Flower Alp", "Take some friends, and don't follow her up.",
+               "The Floating Goat", "at the Flower Alp", "Take some friends, and don't follow her up.",
                "I went and had another look, and it's just wall. I'm nearly sure that it's just wall. There's a large pouch under the board."),
         kills("switchback", "Eleven Bends, and There's Something on Each of Them",
               "It goes from left to right, and then it goes from right to left, and it climbs: there's a goat on the first, and he won't move over. There's a crow on the second, and she's looking at your knots. By the fifth you've got a bit of snow following you, and it's getting bigger. I take a party up at dawn, and one of them's got *sandals* on. Signed, Ragnheid Never-Let-Go, the Switchbacks.",
@@ -185,9 +185,9 @@ ZONES["isbrodd"] = dict(name="Isbrodd", sets=[
             "Take them a roll each. They'll be stale when you get there, but it's how they like them.", "They *both* did? And he's nearly got his boots on? Well, I never! Marks are under the board, and there's a warm one for you."),
     ],
     [
-        wanted("nobody_built", "Wanted: The Snowman Nobody Built",
+        wanted("nobody_built", "Wanted: The Unmade Snowman",
                "It's got a carrot drawn on it, and the carrot's been crossed out: we've all been asked. I've been down the whole of the rope, and there's nobody will own up to it. He was up by the ice on Tuesday. He'd got to the big rock by Thursday, and he's got a *hat* on, and it's Aksel's. Aksel's not taken his hat off since he was nine. Signed, Frode All-the-Knots, Taubo.",
-               "The Snowman Nobody Built", "on the Cold Shoulder", "Take a group, and don't all of you blink at once.",
+               "The Unmade Snowman", "on the Cold Shoulder", "Take a group, and don't all of you blink at once.",
                "There's only a wet patch, and a hat. Aksel says that he'd rather that we burned it. There's a large pouch under the board."),
         kills("blue_fall_stakes", "I've Got Four Years to Go",
               "The ink's frozen, and thawed, and frozen: I put a stake in the ice when I was twenty. I want to be there when it gets to the bottom. Now I've a cat that sharpens her claws on it, and there's snow comes down and knocks it crooked, and I don't know if I've got to start again. I'm sixty-one this year. I'd rather not start again. Signed, Signe Waits-for-the-Ice, the Blue Fall.",
@@ -207,9 +207,9 @@ ZONES["isbrodd"] = dict(name="Isbrodd", sets=[
             "Lie on your front to do it. I don't care how steady you are.", "There was nobody? That's the word that I like best. Marks are under the board, and there's a cup of something hot."),
     ],
     [
-        wanted("underneath_eagle", "Wanted: The Eagle Who Lives Underneath You",
+        wanted("underneath_eagle", "Wanted: The Cliffside Eagle",
                "It's all been written upside down, and then somebody's turned the paper round: you look up, for an eagle. I've been looking up for forty years. This one's nest is *below*, and she comes at you from between your feet, with the sun behind her, and I didn't know that the sun could do that. She had four shirts and a sheet. Signed, Bjarte Hangs-the-Washing, the Pin.",
-               "The Eagle Who Lives Underneath You", "at the Pin", "Bring some people, and have one of you looking down the whole time.",
+               "The Cliffside Eagle", "at the Pin", "Bring some people, and have one of you looking down the whole time.",
                "I've got it all out, end to end, and it's snapping like flags. I did find a shirt down there. It isn't one of mine. There's a large pouch under the board."),
         kills("halfway_stone", "Let Them Sit Down for a Minute",
               "It's not at all steady, but it's a kind hand: it's a good place to stop. I tell everybody so. You can turn round here, and there's nobody will say a word. But there's a cat, now, on the rock just over it, and the crows come down as soon as you've loosened your belt. It's hard enough to turn round without being *chased*. Signed, Sturla, the Halfway Stone.",
@@ -236,9 +236,9 @@ ZONES["isbrodd"] = dict(name="Isbrodd", sets=[
 kills, run, gather, wanted = page("cb_dyp_", "Dypnatt")
 ZONES["dypnatt"] = dict(name="Dypnatt", sets=[
     [
-        wanted("dropped_stone", "Wanted: The Stone That You Dropped",
+        wanted("dropped_stone", "Wanted: The Dropped Stone",
                "There's a ticket on it, with a date, and the date's from when you were about six: everybody's done it. You come to a deep hole, and you drop a stone in, and you listen. Well, it's here. It's been getting bigger, the whole way, and it's been thinking about it. It's got a good deal to say to whoever it was. I told it that I'd ask. Signed, Gjurd Keeps-It-in-Case, the Found Shelf.",
-               "The Stone That You Dropped", "on the Found Shelf", "Bring a few of you. It might not have been *you*, and then it'll want to see the others.",
+               "The Dropped Stone", "on the Found Shelf", "Bring a few of you. It might not have been *you*, and then it'll want to see the others.",
                "It's on the shelf, under 'Stones.' I've put your name on the ticket, and I hope that you don't mind. There's a large pouch under the board."),
         kills("moths_in_the_net", "They're Eating the Floor",
               "It's got a hole in it, and that's been darned, and there's a hole in the darn: it's all string. The town is, I mean. The town's *string*, and there are moths. I do forty yards a day, and they do fifty. Then you get the spiders, putting some in where there's none wanted, and it's a good tight stitch, I'll give them that, but it isn't a net. Signed, Tordis Darns-It, Dypnatt.",
@@ -246,7 +246,7 @@ ZONES["dypnatt"] = dict(name="Dypnatt", sets=[
               "Don't jump about while you're at it. There are people eating.", "I did my forty yards, and nobody'd undone any of it. I sat on it, to be sure. Marks are under the board, and hold on to something."),
         kills("lid_weather", "There's One Coming",
               "It's got four burn marks on it, and he's used them for the full stops: it's every night, at about dusk. It comes down red-hot, and I've got a lid, and I stand under it. Most of it goes by. But there's some that's got caught in the yard, and it's *stopped* there, and it's looking for something to set fire to. We live on string. Signed, Snorre Under-the-Lid, the Umbrella Yard.",
-              [("Slag on Its Way Down", 8, "in the Umbrella Yard"), ("Net Moth", 4, "flying round the hot bits, off the Found Shelf"), ("Ceiling Bat", 3, "by the Coffin Loft"), ("Wind From Underneath", 2, "fanning it")],
+              [("Falling Slag", 8, "in the Umbrella Yard"), ("Net Moth", 4, "flying round the hot bits, off the Found Shelf"), ("Ceiling Bat", 3, "by the Coffin Loft"), ("Wind From Underneath", 2, "fanning it")],
               "Stay under a lid. There's a spare on the hook, and it's only got the one hole in.", "It clanged, and it hissed, and it went by. I did a potato. Marks are under the board, and mind, the pin's hot."),
         gather("bat_wool", "It's the Only Thing That Hangs Right",
                "This has been hung from the bottom of the board, so you've got to duck: I give everybody a blanket. They've just fallen out of the sky, and it's the least that you can do. But an ordinary one slides off, down here, there's always a bit of a swing. There's a fur on those bats that *holds on*. You put it round them and it stops there. Signed, Audny Hands-You-a-Blanket, Fangnett.",
@@ -258,9 +258,9 @@ ZONES["dypnatt"] = dict(name="Dypnatt", sets=[
             "Tell them that it's sunny. They've got no window.", "I'm sure that I heard one of them swing a bit. That's how they laugh. Marks are under the board."),
     ],
     [
-        wanted("moon_moth", "Wanted: The Moth They Took for the Moon",
+        wanted("moon_moth", "Wanted: The Moon Moth",
                "It's a love letter, very nearly, up to the last line: we don't get a moon, you see, we're underneath. So when there was one we all went out to look at it. It was round, and it was white, and I'd got hold of somebody's *hand*. It was the best night that I've ever had. Then it opened its other wing, and it ate a lamp post. Signed, Leidulf Holds-the-Rope, the Down-Growing Wood.",
-               "The Moth They Took for the Moon", "in the Down-Growing Wood", "Take some friends. Take somebody that you like.",
+               "The Moon Moth", "in the Down-Growing Wood", "Take some friends. Take somebody that you like.",
                "It's dark again. We've hung a plate up, and it's not the same, but she says that it'll do. There's a large pouch under the board."),
         kills("trunk_climb", "Look for a Branch Below You",
               "You've got to read this from the bottom: and that's how you get to the top. I go down there every day for the nuts. It's hard enough, when you're hanging by your knees, without there being a goat stood next to you on the ceiling as if it was *you* who'd got it wrong. The spiders have it all strung up, too. I had to be cut out of it. Signed, Ingeborg Climbs-Down, the Down-Growing Wood.",
@@ -268,7 +268,7 @@ ZONES["dypnatt"] = dict(name="Dypnatt", sets=[
               "Tie yourself on before you look at one. It's the way they stare.", "I got right down to the top of it! There's a leaf there that nobody's ever stood under. Marks are under the board, or above it. I've come over dizzy."),
         kills("sand_curtain", "It Would Keep on Getting Up",
               "It's fine white dust, and somebody's written this in it with a finger: I sit by the sand. It goes past, and it goes on down, and it's very restful. Only there's some of it lately that's *missed*. It's piled up on the beach, and it's got a sort of a head on it, and it goes round looking into people's faces. I've been a sweeper all my life. I can't sweep that. Signed, Fredrik Sweeps-the-Beach, the White Curtain.",
-              [("Sand That Missed", 8, "at the White Curtain"), ("Root Spider", 4, "on the Found Shelf"), ("Net Moth", 3, "on the Found Shelf"), ("Wind From Underneath", 2, "blowing it about")],
+              [("Spilled Sand", 8, "at the White Curtain"), ("Root Spider", 4, "on the Found Shelf"), ("Net Moth", 3, "on the Found Shelf"), ("Wind From Underneath", 2, "blowing it about")],
               "Knock it over the edge. It only wants to be going somewhere.", "It's going by like a curtain, and there isn't a sound. I found an ear in it. I've sent it back up. Marks are under the board."),
         gather("spider_line", "It's Never Been Cut, and It Won't Be",
                "It's got nine different knots down the side of it, and they're all labeled: I tie. I did that whole corner, it was four thousand knots, and it came undone. I'm not going to talk about that. I want something that doesn't slip. A spider only ever ties the one knot in her life, and she's never had to go back and do it again. Signed, Runolf Ties-the-Knots, the Dropped Stitch.",
@@ -280,9 +280,9 @@ ZONES["dypnatt"] = dict(name="Dypnatt", sets=[
             "Hold it the right way up, and then hold it the other way up. One of them'll fill.", "It's only here, then. Somebody up there must be asking very hard. Marks are under the board, and turn your collar down."),
     ],
     [
-        wanted("ornament", "Wanted: The Ornament That Nobody Owned Up To",
+        wanted("ornament", "Wanted: The Broken Ornament",
                "It's got a picture on it, and I'd rather that you didn't look at it while you're eating: it was a wedding present. It's got a cherub, and it's got a clock in its *stomach*. It's come down here nine times. I send it back up on the hoist with a note, and within the month it's gone off the edge again. It's started taking it personally. Signed, Gjurd Keeps-It-in-Case, the Found Shelf.",
-               "The Ornament That Nobody Owned Up To", "Where the Rain Starts", "Bring a good strong group, and don't tell it that it's nice, because it knows.",
+               "The Broken Ornament", "Where the Rain Starts", "Bring a good strong group, and don't tell it that it's nice, because it knows.",
                "It's in eleven pieces, and I've lost the twelfth on purpose. There's a large pouch under the board."),
         kills("up_drafts", "It Got Up My Nightshirt",
               "The page keeps lifting, so they've put a brick on the end of it: it comes from underneath. There's a whole lot of nothing down there, and it's got a wind in it, and it's *nosy*. It's had the washing. It got under Young Halvdan, and he went up like a kite, and he said that it was the best day of his life. His mother doesn't see it like that. Signed, Oline Fills-the-Kettle, Fangnett.",
@@ -290,7 +290,7 @@ ZONES["dypnatt"] = dict(name="Dypnatt", sets=[
               "Put a stone in each pocket, and do your buttons up.", "I had the kettle on, and the steam stayed *in* it. Come by, there's a cup. Marks are under the board, and under the brick."),
         kills("loft_moths", "Not on Her Majesty, Please",
               "It's all been done in best handwriting, on her best paper: they've been hung there for eight hundred years, and I've kept them as neat as I can. There's a moth got into the lining. I can hear it *chewing*. The bats have moved in between the third one and the fourth, and I needn't tell you what bats do. They were kings, you know. Signed, Sigrun Oils-the-Chains, the Coffin Loft.",
-              [("Net Moth", 6, "in the Coffin Loft"), ("Ceiling Bat", 6, "in the Coffin Loft"), ("Root Spider", 3, "at the Hollow Root"), ("Slag on Its Way Down", 1, "too near the Loft")],
+              [("Net Moth", 6, "in the Coffin Loft"), ("Ceiling Bat", 6, "in the Coffin Loft"), ("Root Spider", 3, "at the Hollow Root"), ("Falling Slag", 1, "too near the Loft")],
               "If you bump into one of them then say, 'Good evening, Your Majesty.' It doesn't matter which.", "I've been down the row with a cloth and a drop of oil, and there isn't a squeak. Marks are under the board, and wipe your hands."),
         gather("ceiling_cheese", "It Runs the Other Way",
                "There's a cup drawn on it, and the cup's got the lid at the bottom: people come in, and they've had a shock, and they want milk in it. I'd a cow come down in the spring, but somebody wrote in for her. So it's goats. They're on the ceiling, and they've *ever* such good milk, but you've got to hold the pail over your head. Signed, Oline Fills-the-Kettle, Fangnett.",

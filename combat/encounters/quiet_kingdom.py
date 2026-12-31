@@ -2,8 +2,8 @@
 The Quiet Kingdom's fights (tools/quiet_kingdom_data.py, docs/quiet_kingdom_brief.md): the King's Second Funeral (14-17) and the Landlord in the Paupers' Vault. Under 20 a boss
 has one mechanic on normal and no phases; the last one gets a small late twist. Heroic keeps it, harder, and adds a new one.
 
-  The Herald of Nobody in Particular  Sit Down: somebody has to (dispel the magic). Heroic: Pray Silence, a cast (interrupt it)
-  Mother Suet, Who Does the Ham       It's Turned: the ham gets up (kill it). Heroic: Food Poisoning, stacks on the tank (cure the poison)
+  The Nameless Herald  Sit Down: somebody has to (dispel the magic). Heroic: Pray Silence, a cast (interrupt it)
+  Mother Suet       It's Turned: the ham gets up (kill it). Heroic: Food Poisoning, stacks on the tank (cure the poison)
   Old Bell-Rope                       One for Every Year: a row (brace). Heroic: Deafened slows the healer (curse)
   The Weeping Committee               Chain Reaction: jumps from one to the next (dispel the magic). Heroic: Good Cry, a healing absorb (heal them free)
   The Stand-In                      The Real Sword: a warned blow on the tank (brace). Below 35%, he forgets his lines. Heroic: Front Row (kill them), That's My Line sends spells back (hold them)
@@ -14,13 +14,13 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("The Herald of Nobody in Particular")
+@boss("The Nameless Herald")
 class HeraldOfNobody(Patterned):
     MECHS = [M("hold", "Sit Down", every=(6, 4), first=3, count=(1, 1), turns=(1, 1)),
              M("cast", "Pray Silence", heroic=True, every=(0, 5), first=4, window=2, power=(0.0, 1.0), school="arcane")]
 
 
-@boss("Mother Suet, Who Does the Ham")
+@boss("Mother Suet")
 class MotherSuet(Patterned):
     MECHS = [M("summon", "It's Turned", every=(6, 5), first=2, creature="Cold Cut", count=(2, 3), hp=(0.06, 0.05), damage=(0.4, 0.5)),
              M("stack", "Food Poisoning", heroic=True, at="tank", every=(0, 2), first=2, cap=(0, 5), lasts=(8, 8), power=(0.0, 0.22), dispel="poison", school="nature", answer="cure the poison")]

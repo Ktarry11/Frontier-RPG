@@ -10,7 +10,7 @@ PEOPLE = [
     who("perrin", "Perrin Vause", FF, 100, 196, "aetherian", "male", "aetherian/aetherian_m17", "I'm only the lamplighter. I've only ever been the lamplighter."),
 ]
 FORMS = [
-    form("sand_and_roar", "Gladiator", "Bastivar, the Sand and the Roar", "two_hand", "mace_2h", "melee_dps", ("gear_epic_mace_2h_1", .1, 1.2, 1.1), {"strength": 152, "stamina": 68}, {"crit_chance_physical": 76, "hit_rating": 40},
+    form("sand_and_roar", "Gladiator", "Bastivar, the Arena's Roar", "two_hand", "mace_2h", "melee_dps", ("gear_epic_mace_2h_1", .1, 1.2, 1.1), {"strength": 152, "stamina": 68}, {"crit_chance_physical": 76, "hit_rating": 40},
          lambda g: proc("crit", 20, 4, f"Your critical strikes have a chance to bring the crowd to its feet: you attack again at once, and gain {round(100 * g)} attack power and {round(26 * g)} Haste Rating for 3 turns.",
                         buff("sand_and_roar", "The Roar", 3, attack_power=round(100 * g), haste=round(26 * g)), extra_attack=True),
          "They came to see a fight. It'd be rude to disappoint them."),
@@ -20,7 +20,7 @@ FORMS = [
          "You can see it from the very back. That's the point of it."),
     form("eleventh_shield", "Vanguard", "Bastivar, the Eleventh Shield", "main_hand", "mace_1h", "tank", ("gear_epic_mace_1h_2", .6, .9, 1.1), {"strength": 34, "stamina": 62}, {"defense_rating": 40, "block_value": 60},
          lambda g: proc("block", 36, 5, f"When you block, ten more shields have a chance to come up beside yours: you gain {round(1000 * g)} armor and a ward that absorbs 8% of your maximum health for 3 turns.",
-                        buff("ten_more", "Ten More Beside You", 3, armor=round(1000 * g)), ward("eleven", "Eleven Shields", 3, .08)),
+                        buff("ten_more", "Reinforcements Beside You", 3, armor=round(1000 * g)), ward("eleven", "Eleven Shields", 3, .08)),
          "One's a shield, and two's a gap. Eleven's a wall."),
 ]
 QUESTS = [

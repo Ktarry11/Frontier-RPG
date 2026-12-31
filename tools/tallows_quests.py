@@ -15,11 +15,11 @@ FETCH_DROPS = {
     "Singed Moth": [("talq_wick", "Half-Eaten Wick", "There's a good two inches left on it, once you've cut off the chewed end.")],
     "King's Snuffer": [("talq_taken", "Taken Candle", "It isn't lit. There's a bit of ribbon around it that somebody tied on purpose.")],
     "Amber Drone": [("talq_comb", "Wedge of Dark Comb", "It's so thick that it hasn't noticed it's been cut.")],
-    "Crusted Digger": [("talq_plate", "Wax Plate, Shed", "It's as hard as a saucer, and it's got a digger's whisker stuck in it.")],
+    "Crusted Digger": [("talq_plate", "Shed Wax Plate", "It's as hard as a saucer, and it's got a digger's whisker stuck in it.")],
 }
-CALLED = {"Tallow Slug": "slugs", "Singed Moth": "moths", "Amber Drone": "drones", "Crusted Digger": "diggers", "Soot Curl": "soot", "Runoff": "runoffs", "King's Snuffer": "snuffers", "Gone-Out": "Gone-Outs", "Old Drizzle": "Drizzle", "The Bee Who's in Charge": "charge", "Captain Pinch": "Pinch", "Forty Winks": "Winks", "Draft-Soot": "soot", "Cold Runoff": "runoffs",
-          "Poured Guard": "guards", "Vat Hand": "hands", "Batch-Wax": "wax", "Sir Sconce, Who Has the Door": "Sconce", "The Batch That Went Wrong": "batch", "Her Dusty Majesty": "Majesty", "Mother Dip, Who Makes Them All": "Mother", "King Guttering the Twentieth": "King", "The Last Inch": "inch",
-          "Cold Stub": "stubs", "Smoulder": "smoulders", "The Smoke That Stayed": "smoke"}
+CALLED = {"Tallow Slug": "slugs", "Singed Moth": "moths", "Amber Drone": "drones", "Crusted Digger": "diggers", "Soot Curl": "soot", "Runoff": "runoffs", "King's Snuffer": "snuffers", "Gone-Out": "Gone-Outs", "Old Drizzle": "Drizzle", "The Head Bee": "charge", "Captain Pinch": "Pinch", "Forty Winks": "Winks", "Draft-Soot": "soot", "Cold Runoff": "runoffs",
+          "Poured Guard": "guards", "Vat Hand": "hands", "Batch-Wax": "wax", "Sir Sconce": "Sconce", "The Bad Batch": "batch", "Her Dusty Majesty": "Majesty", "Mother Dip": "Mother", "King Guttering the Twentieth": "King", "The Last Inch": "inch",
+          "Cold Stub": "stubs", "Smoulder": "smoulders", "The Lingering Smoke": "smoke"}
 
 FIGHTS = {
     "tal_tell_them": dict(zone="The Tallows", at=[108, 84], radius=5, level=41, waves=[["King's Snuffer", "King's Snuffer", "Soot Curl"], ["King's Snuffer", "Runoff", "Soot Curl"], ["King's Snuffer", "King's Snuffer", "King's Snuffer", "Runoff"]], where="the foot of the First Flame",
@@ -97,14 +97,14 @@ QUESTS = [
     Q("tal_the_door_of_the_dipping_house", "Sir Sconce", CRIMP, "Dipper's", 39, 41,
       "I worked there. I was forty years in the Dipping House, and my mother before me. Every candle that's ever been on anybody's head came out of those vats. You'd get a message that there was a baby coming, and you'd dip one, and you'd think about it while you did it. You'd think of something kind. That's all that goes into it, really. It's tallow, and a bit of string, and that. "
       "He stopped us making them. There hasn't been a baby's candle dipped in two years. He's got them all pouring guards now. There's Sir Sconce on the door, and he used to be such a gentleman, he held my umbrella. And on the floor of the first room there's something that I'm ashamed of. It's a batch that went wrong. I was on shift. Would you see to them both? I'd like to go back in there, and I can't get past.",
-      [boss("Sir Sconce, Who Has the Door", D), boss("The Batch That Went Wrong", D)],
+      [boss("Sir Sconce", D), boss("The Bad Batch", D)],
       "If the batch gets hold of you, then get your friends to pull you out before it's set.",
       "You got through! Is the big vat still standing? Is the blue one?\n\nI'll tell you what I did. I was dipping, and they came in and they told me about my husband. I didn't stop. I ought to have stopped, and I'd got forty on the rack, and I just went on. You mustn't ever dip when you feel like that. It got up off the rack, and it was all of them, all in one.\n\nSo that's gone. I can stop thinking about it.\n\nIt's Mother Dip that you'll have to watch for. She's in the long room. She taught me everything that I know.",
       T, nxt="tal_eight_more_arms"),
     Q("tal_eight_more_arms", "Eight More Arms", CRIMP, "Wick-Twister's", 39, 41,
       "She was the best there's ever been. She could dip ten at a time, and think of something different for every one. She got old, and her hands went, so she made herself some more hands. She made them out of wire and wick. It was two of them, and then it was four. And the King said that he wanted guards, and she'd got all of those arms, and she'd stopped thinking of anything at all. "
       "There's something up in the rafters over her, as well. It came for the light, and it's got fat on wicks, and all of her moths call it Majesty. You can't get to the Mother without it coming down on your head. I don't want her hurt. I don't suppose that there's a way to do it without. Would you just make her put them down?",
-      [boss("Her Dusty Majesty", D), boss("Mother Dip, Who Makes Them All", D)],
+      [boss("Her Dusty Majesty", D), boss("Mother Dip", D)],
       "She'll have one on the go when you get there. She's always got one on the go. Don't let her finish it.",
       "Did she put all eight of them down?\n\nAnd then what did she do?\n\nShe looked at her own two. Oh, my poor Mother.\n\nHere, she'd got this in her apron, had she? That's a baby's candle. It's a lovely one. It hasn't got a name on it yet. She'd been making it on the quiet, under the bench, with her real hands.\n\nI'm going to go in there tonight and light the vats.",
       T, nxt="tal_the_twentieth"),
@@ -170,7 +170,7 @@ QUESTS = [
     Q("tal_whos_in_charge", "Who's in Charge", HUM, "Queenless", 38, 39,
       "She isn't the queen. That's what's bothering me. I know the queen, I've known her for years, and she's a very retiring sort of person. This one's just turned up. She's sat down in the middle, and she's told everybody that she's in charge, and they've believed her! It happens with people as well. "
       "I went up last night, and I listened. She's got them all humming the same note, and it's a cold one, it's got no middle in it. It isn't one of ours. I think she's heard it through that gap, from whoever's on the other side, and she's learned it off them. You'll have to have it out with her. I can't, I'd only try to see her side of it.",
-      [kill("The Bee Who's in Charge", 1, zone=T)],
+      [kill("The Head Bee", 1, zone=T)],
       "Go for her, and not for the rest of them. They'll stop when they've got nobody to ask.",
       "They've gone quiet. That's just the ordinary quiet.\n\nI had a look at them, and they were all sat about, looking at each other. It was a bit embarrassing for everybody. So I hummed, and one of the old ones hummed back.\n\nI've been trying to get that other note out of my head. It goes down at the end. It isn't angry. It's more like somebody calling a sheep in.\n\nHere, have a jar. It's off the good hill.",
       T),
@@ -188,10 +188,10 @@ QUESTS = [
       "Shut your mouth when it comes at you. It'll go for the inside.",
       "They came in this morning with clean faces. I nearly didn't know them.\n\nI asked them what the soot was. It was for a composition. I thought that they'd say it was a monster.\n\nOne of them put, 'It's people's candles that didn't get to finish.' She's only six.\n\nI've given her a star. I went and stood in the cupboard for a bit, afterward.",
       T, nxt="tal_the_smoke_that_stayed"),
-    Q("tal_the_smoke_that_stayed", "The Smoke That Stayed", PEG, "Cold-Stub's", 38, 40,
+    Q("tal_the_smoke_that_stayed", "The Lingering Smoke", PEG, "Cold-Stub's", 38, 40,
       "There's a cave on the south side called the Cold Stubs. It's a graveyard. When you've gone out, properly gone, when you were old and it was time, they take what's left of your candle there, and they put it in a saucer, and it's got a little shelf. I've got my mother there, and I've got both of my gran's. There are thousands. You can go in and say good morning. "
       "You can't now, though. There's something in there that's come up off the oldest ones. It's smoke, and it stayed. It's lying on the shelves like a cat, and it's breathing all of them in. Some of the stubs have got up, and they're walking about, and they're bumping into the walls. That's somebody's gran! I can't take the children in there to see that. Would you put the stubs back to sleep, and clear the air?",
-      [kill("Cold Stub", 5, zone=C), boss("The Smoke That Stayed", C)],
+      [kill("Cold Stub", 5, zone=C), boss("The Lingering Smoke", C)],
       "Say good morning when you go in. It's only manners, and it can't do any harm.",
       "I took them this afternoon, two by two. They'd all brought a cloth. We did the first four shelves.\n\nThe little one, the one with the star, she found one with no name on it. She asked me whose it was, and I didn't know. So she's put her own name on it. She says that they can share.\n\nI don't know what I'm supposed to be teaching these children. I've only got long division.",
       T),

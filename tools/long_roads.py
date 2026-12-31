@@ -31,14 +31,14 @@ LETTERS, NPCS = [], []
 
 ITEMS = {
     "barrel_hoop": ("Barrel Hoop", "It rolls uphill if you let go of it.", ["Barrel Rustler", "Uphill Eel"]),
-    "tin_bath": ("Tin Bath Plug", "There's a chain on it, and half of a duck.", ["Deckhand Who Stayed On", "Haulage Ganger"]),
+    "tin_bath": ("Tin Bath Plug", "There's a chain on it, and half of a duck.", ["Loyal Deckhand", "Haulage Ganger"]),
     "spore_letter": ("Folded Cap", "It opens when you breathe on it, and there's a pattern inside.", ["Myconid Tender", "Mycelial Husk"]),
     "gator_tooth": ("Gator Tooth With a Notch", "Somebody's been keeping count of something.", ["Bayou Alligator", "Alligator Snapper"]),
     "chain_link": ("Link of a Dragon's Chain", "It's been filed nearly through, from the inside.", ["Dragonmaw Chain-Handler", "Dragonmaw Grunt"]),
     "salt_glass": ("Pane of Salt", "You can see somebody through it who isn't there.", ["Mirrorback Basilisk", "Mirror Wisp"]),
     "tap_spile": ("Bloodsail Tap", "It's still dripping, and it's gold, and it smells like the whole summer.", ["Bloodsail Sap-Tapper", "Bloodsail Cutthroat"]),
     "storm_feather": ("Thunderhawk's Primary", "Hold it up, and all the hair on your arm points the same way.", ["Thunderhawk", "Cloudtop Wyvern"]),
-    "dream_bark": ("Bark With a Face Asleep in It", "It mumbles if you hold it too tight.", ["Dream-Touched Treant", "Dream Bough Darter"]),
+    "dream_bark": ("Sleeping-Face Bark", "It mumbles if you hold it too tight.", ["Dream-Touched Treant", "Dream Bough Darter"]),
     "tumbled_glass": ("Badge Off a Coat", "It's gone black. That's how you know that it was working.", ["Spectral Servant", "Three-Age Wolf"]),
     "stone_drum": ("Vilebranch Drumskin", "It's still going, very faintly, a bit behind the beat.", ["Vilebranch Soul-Drummer", "Vilebranch Headhunter"]),
     "warm_ore": ("Lump of Quiet Ore", "All the rest of it hums. This one's holding its breath.", ["Crag Earth Elemental", "Ashplain Basilisk"]),
@@ -61,7 +61,7 @@ QUESTS = [
     q("holding_on", "Hold On!", "wwd_walker", "wandering_wood", 12, 1,
       "I shout 'Hold on!' and the trees lift, and everybody grabs a rail. That's the job. I stood here for a whole winter with my mouth open, ready, and it never came. Then you went and had a word with that front tree, and off we went, and I shouted it so loud that I lost my voice until March.\n\nHere's my trouble. They've started to walk at night. It's only a few steps, they're practicing, because they're *excited*. I wake up, and we're in a different field, and there's a cow in the bath. "
       "It's bringing things up out of the ground. The twigs that got left behind all want to come along now, and they're hanging on to the roots, and the young trees are tripping over them. I can't have a town fall over in the dark. I'd never live it down.",
-      [kill("Twig That Got Left Behind", 7, "wandering_wood"), kill("Leaf-Pile Spider", 5, "wandering_wood")],
+      [kill("Lost Twig", 7, "wandering_wood"), kill("Leaf-Pile Spider", 5, "wandering_wood")],
       "If you feel it go, don't be brave. Just get hold of something.",
       "We did nine miles last night, and nobody spilled a drop. I stood at the front with a lamp and I *whispered* it.\n\nThe Tail-Watcher counted us in this morning. There's one more tree than there was. It's only small. It's run to catch up.", None, POOL="wood"),
     # ------------------------------------------------------------------------------------------------ under the ground

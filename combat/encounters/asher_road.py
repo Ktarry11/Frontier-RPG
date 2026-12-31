@@ -13,7 +13,7 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("Gorrakh, Who Was Promised")
+@boss("Gorrakh")
 class Gorrakh(Patterned):
     KIT = (0.9, 0.9)
     MECHS = [M("blow", "Blood Price", at="tank", every=(4, 4), first=2, turns=2, power=(0.7, 1.2))]
@@ -38,7 +38,7 @@ class CaptainFrey(Patterned):
     MECHS = [M("row", "Clears the Road", every=(6, 5), first=4, turns=2, power=(0.7, 1.2), school="physical")]
 
 
-@boss("Zanjali, Who Holds the Bowl")
+@boss("Zanjali")
 class Zanjali(Patterned):
     KIT = (0.78, 0.78)
     MECHS = [M("remove", "Carried Up", every=(9, 7), first=3, turns=(3, 3), free=(0.05, 0.08), dot=(0.1, 0.25), school="physical"),

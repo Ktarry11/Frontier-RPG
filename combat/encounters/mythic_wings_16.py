@@ -8,7 +8,7 @@ from combat.encounters.moonglade_deeps import _blow, _remove, _slow, _soak, _spr
 from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
-@boss("The Fuller, Who Gets Everything Clean")
+@boss("The Fuller")
 class TheFuller(WingBoss):
     MECHS = [_blow("Both Mallets", first=3), _stack("Scrubbed Raw", school="physical", first=2), _row("Down the Whole Trough", first=4), _slow("Soap in Your Eyes", school="nature", first=5)]
 

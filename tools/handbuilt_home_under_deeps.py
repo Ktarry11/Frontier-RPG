@@ -2,8 +2,8 @@
 Hand-built: Nadir's dungeon and its two caves (docs/world_below_brief.md, 27 Dec 2026).
 
 THE WELL OF EMBERS (200x184), level 39-40 ... it's a great round shaft with a floor every so often, and a fire that somebody stole on every floor
-    The Mouth    The First Fire  1 The Hand Over the Fire    The Old Watch  2 Sergeant Ruk, Still at His Post    The Drop  3 The Two Who Fell Together
-    The Lamp Room  4 What Eats the Lamps    The Khan's Ring  5 The Khan Underfoot    Lower Down (heroic only)  The First Dark
+    The Mouth    The First Fire  1 The Hand Over the Fire    The Old Watch  2 Sergeant Ruk's Ghost    The Drop  3 The Fallen Pair
+    The Lamp Room  4 The Lamp Eater    The Khan's Ring  5 The Khan Underfoot    Lower Down (heroic only)  The First Dark
 THE DEEPEST WELL (116x112), level 37-38 ... it's got a bottom, and there's a crocolisk asleep on it
 THE KODO ROAD (128x108), level 38-39 ...... where they go
 
@@ -57,7 +57,7 @@ PLANS[EMBERS] = dict(
     pools=[(114, 170, 4, 2, 0), (24, 56, 4, 3, 0)], water=("moonglade/ground/mg_lake_mid", .6, "moonglade/ground/mg_lake_mid", .5), solid_pools=0.7,
     floors={"glass": (UN + "glass", 1.7), "stars": (UN + "blaze", 1.7), "road": (UN + "road", 2.2), "grass": (UN + "grass", .7), "cold": (UN + "cold", 1.4), "void": (UN + "void", 1.0)}, walls={"wall": (UN + "wall", .4)},
     glows=[("stars", (255, 150, 60), 6.0, .34), ("road", (255, 180, 80), 5.0, .42), ("glass", (90, 120, 230), 4.0, .16), ("grass", (90, 130, 255), 4.0, .14), ("void", (60, 60, 160), 4.0, .1)],
-    bosses=[(103, 126, "The Hand Over the Fire"), (41, 114, "Sergeant Ruk, Still at His Post"), (43, 50, "The Two Who Fell Together"), (118, 31, "What Eats the Lamps"), (167, 92, "The Khan Underfoot"), (162, 154, "The First Dark")], final="The Khan Underfoot",
+    bosses=[(103, 126, "The Hand Over the Fire"), (41, 114, "Sergeant Ruk's Ghost"), (43, 50, "The Fallen Pair"), (118, 31, "The Lamp Eater"), (167, 92, "The Khan Underfoot"), (162, 154, "The First Dark")], final="The Khan Underfoot",
     dressing=[*each(3, ("cs_camp_kettle", 96, 120), ("cs_camp_kettle", 36, 108)), *each(6, ("un_tauren_tipi", 86, 112), ("un_tauren_tipi", 120, 138))], bits=[], chests=[(26, 102), (54, 36), (178, 150)],
 )
 PLANS[DEEP] = dict(
@@ -77,7 +77,7 @@ PLANS[HERD] = dict(
     glows=[("ash", (100, 120, 220), 4.0, .14), ("stars", (255, 190, 110), 5.0, .3), ("grass", (80, 120, 255), 4.0, .16)], bosses=[(98, 24, "The One at the Back")], final="The One at the Back", fixed_spawns=False, dressing=[], bits=[], chests=[(52, 94), (120, 20)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-SN, LG, WK, OU, HY = "One Who Puts Them Out", "Soldier, Let Go", "Kolkar, Let Go", "Fire-Carrier", "Hyena at the Embers"
+SN, LG, WK, OU, HY = "Lamp Snuffer", "Freed Soldier", "Freed Kolkar", "Fire-Carrier", "Hyena at the Embers"
 TRASH = {EMBERS: [(90, 168, 39, (HY, HY, LG, HY)), (112, 152, 39, (LG, SN, LG, HY)), (86, 128, 39, (OU, LG, LG, SN)), (120, 122, 39, (OU, OU, LG, HY)), (70, 116, 39, (LG, LG, SN, LG)), (28, 116, 39, (LG, LG, LG, SN)), (50, 104, 39, (LG, OU, LG, LG)), (40, 82, 39, (HY, SN, HY, SN)), (30, 40, 39, (SN, SN, LG, SN)), (56, 60, 39, (LG, HY, LG, HY)),
                   (82, 36, 40, (OU, SN, OU, SN)), (100, 16, 40, (OU, OU, SN, OU)), (136, 34, 40, (SN, OU, SN, OU)), (152, 58, 40, (WK, SN, WK, OU)), (152, 104, 40, (WK, WK, OU, WK)), (184, 100, 40, (WK, WK, SN, WK, OU)), (178, 74, 40, (WK, SN, WK, SN))]}
 

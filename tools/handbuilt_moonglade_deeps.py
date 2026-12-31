@@ -21,8 +21,8 @@ full of stars. The lake's up above you. It's a ring, so there's always another w
     The Moved Path .......... south-west                    1 The Long Way Round
     The Other Nighthaven .... west                          2 Ysolde, Warden of Nobody
     Nobody's Garden ......... north-west                    3 Nobody's Garden
-    The Lake's Place ........ the island in the middle      4 The Lake, Overhead
-    The Quiet Longhouse ..... east                          5 The Man Who Went Back to Sleep
+    The Lake's Place ........ the island in the middle      4 The Upside-Down Lake
+    The Quiet Longhouse ..... east                          5 The Heavy Sleeper
     The Sleeping Grove ...... north-east                    6 Keeper Remulos, Asleep
     The Moon's Pillow ....... north                         7 The Moon's Dream of Itself
 THE DROWNED MOON (60 only), down the island's stair, two floors. The elves built the first floor to the shape of the thing they were locking up:
@@ -30,7 +30,7 @@ each hall's a phase of the moon, filling as you go down.
     The New Moon ............ south-west, the way in        1 The Stair-Keeper
     The Crescent ............ north-west                    2 High Priestess Ilsaveth
     The Half ................ north                         3 The Mirror-Wright
-    The Fish Lock ........... the middle                    4 The Fish That Listened
+    The Fish Lock ........... the middle                    4 The Listening Fish
     The Gibbous Hall ........ north-east                    5 The Tide Engine
     The Way to Full ......... south-east, and the way down
 THE DROWNED MOON: THE FULL. One round floor, and it's the moon's own face.
@@ -164,7 +164,7 @@ PLANS[GLADE] = dict(
         "The Wrong Shore": room(lobes((100, 160, 27, 15), (120, 152, 14, 10)), "grass", edge=_WOOD),
         "The Moved Path": room(lobes((46, 144, 27, 16), (62, 152, 14, 9)), "grass", edge=_WOOD),
         "The Other Nighthaven": room(lobes((27, 98, 21, 31)), "clover", edge=[("mg_flower_hedge", 3), ("ash_moon_lantern", 4), ("mg_rain_barrel", 3), ("mg_lupins", 2)]),
-        "Nobody's Garden": room(lobes((46, 44, 28, 19), (30, 36, 13, 11)), "flowers", edge=[("mg_garden_beds", 4), ("mg_flower_hedge", 3), ("fe_dream_flowers", 2), ("mg_blossom_tree", 7)]),
+        "The Wild Garden": room(lobes((46, 44, 28, 19), (30, 36, 13, 11)), "flowers", edge=[("mg_garden_beds", 4), ("mg_flower_hedge", 3), ("fe_dream_flowers", 2), ("mg_blossom_tree", 7)]),
         "The Quiet Longhouse": room(lobes((173, 98, 21, 31)), "clover", edge=[("mg_flower_hedge", 3), ("mg_bench_shelter", 4), ("mg_woodpile", 3), ("mg_lupins", 2)]),
         "The Shore Nobody Walks": room(lobes((154, 144, 27, 16)), "grass", edge=_GRNS),
         "The Sleeping Grove": room(lobes((154, 44, 28, 19), (170, 36, 13, 11)), "grass", edge=_GRNS),
@@ -186,8 +186,8 @@ PLANS[GLADE] = dict(
             "bed": (MG + "lake_moonstone", 1.0), "path": (MG + "footpath", 1.05), "moon": (MG + "silver_meadow", 1.25)},
     walls={"wall": (MG + "deep_shade", .8)},
     glows=[("moon", (225, 235, 255), 5.0, .44), ("bed", (140, 210, 255), 2.4, .20), ("sky", (110, 130, 230), 2.0, .07)],
-    bosses=[(48, 145, "The Long Way Round"), (28, 98, "Ysolde, Warden of Nobody"), (46, 46, "Nobody's Garden"), (100, 93, "The Lake, Overhead"),
-            (172, 98, "The Man Who Went Back to Sleep"), (154, 46, "Keeper Remulos, Asleep"), (100, 27, "The Moon's Dream of Itself")],
+    bosses=[(48, 145, "The Long Way Round"), (28, 98, "Ysolde, Warden of Nobody"), (46, 46, "The Wild Garden"), (100, 93, "The Upside-Down Lake"),
+            (172, 98, "The Heavy Sleeper"), (154, 46, "Keeper Remulos, Asleep"), (100, 27, "The Moon's Dream of Itself")],
     final="The Moon's Dream of Itself",
     dressing=[("mg_elf_house", 16, 86, 9, "core"), ("mg_elf_cottage", 38, 82, 8, "core"), ("mg_elf_inn", 14, 112, 9, "core"), ("mg_elf_house", 40, 116, 8, "core"),
               ("mg_wakened_longhouse", 182, 84, 10, "core"), ("mg_cabin", 162, 82, 7, "core"), ("mg_memory_wall", 184, 112, 5, "core"), ("mg_infirmary", 162, 118, 7, "core"),
@@ -226,7 +226,7 @@ PLANS[MOON] = dict(
     floors={"dark": (MG + "moon_flags", .52), "pale": (MG + "pale_stone", 1.0), "marble": (CS + "silver_marble", .74), "mosaic": (AZ + "moon_mosaic", .74)},
     walls={"wall": (MG + "lake_deep", .5)}, more_doors=[STAIR],
     glows=[("pale", (200, 220, 255), 3.0, .22), ("marble", (200, 220, 255), 2.4, .16), ("pool", (120, 180, 255), 2.4, .3)],
-    bosses=[(34, 144, "The Stair-Keeper"), (24, 82, "High Priestess Ilsaveth"), (100, 48, "The Mirror-Wright"), (108, 134, "The Fish That Listened"), (168, 62, "The Tide Engine")],
+    bosses=[(34, 144, "The Stair-Keeper"), (24, 82, "High Priestess Ilsaveth"), (100, 48, "The Mirror-Wright"), (108, 134, "The Listening Fish"), (168, 62, "The Tide Engine")],
     final="The Tide Engine",
     dressing=[*[(p, round(x), round(y), 5, "core") for p, (x, y) in zip(("dm_column_w", "ash_elune_statue") * 4, arc(_CX, _CY, 30.5, 120, 296, 25))],
               *[("dm_lamp_w", round(x), round(y), 4, "core") for (x, y) in arc(_CX, _CY, 30.5, 132, 290, 50)],

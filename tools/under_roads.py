@@ -31,13 +31,13 @@ QUESTS = [
     q("second_opinion_cub", "He Won't Eat", "oc_nurse", "open_cage", 15, 1,
       "I've hatched ducks, and I've hatched geese, and I've had a word with myself about what's in the Clutch. You went down there for me and you put a stop to it, and I said, 'That's that, Hesper.'\n\nWell, there's always another egg, isn't there? It's what a nest's for. There's something in there again that's got itself under her shells, and it's fat, and it's loud, and the *real* one's gone off its food. It sits up on the Feather and it listens to somebody else being fed. You can see it thinking that it must have done something wrong. "
       "I won't have that. I'll not have that in any nest of mine.",
-      bosses("clutch", "The Cuckoo, Who's Been Fed", "Somebody Else's Egg"),
+      bosses("clutch", "The Cuckoo", "Strange Egg"),
       "Don't you be sorry for it. It's got a perfectly good mother of its own somewhere, and she left it here on purpose.",
       "It's had four sacks of husk, and it's had half of the Mayor's hedge. It's making that horrible noise, and it's *wonderful*.\n\nThere was one tiny one at the back that you'd missed. It's no trouble. I've got it in my hat.", None, POOL="egg"),
     q("draught_again", "He Only Wanted to Come In", "wwd_nan", "winter_ground", 14, 2,
       "Nine thousand daffodils. I've counted them twice! I sat on that wall in my coat, and I counted them, and I wept like a tap.\n\nIt's gone cold again, and I went and shut the door, like you do. I'd not thought. There was something out there that had been living in my house all that time, before you turned it out, and it's been sat on the step ever since. It's a draft. It doesn't know how to be anywhere else. It got in under the door last night, and the ivy's let it in the rest of the way, and they're upstairs, and I can hear them going through my drawers. "
       "I'd let them stop, if they'd ask. But they blew out the fire, and nobody blows out my fire.",
-      bosses("house_that_stayed", "The Draft Under the Door", "Ivy, Making Itself at Home"),
+      bosses("house_that_stayed", "Doorway Draft", "Creeping Ivy"),
       "I'll be on the wall. If you see my other gloves up there then I'd like them.",
       "It's warm right to the corners. You've left a bit of the ivy, round the window. No, I like it, it can stay if it keeps its hands to itself.\n\nHe's come to look at the daffodils as well. He's stood behind me, ever so quiet, with his branches folded. He thinks that I can't tell."),
     q("the_yard_again", "Listening for the Chopping", "sp_sfk_nightwatch", "silverpine_south", 24, 1,

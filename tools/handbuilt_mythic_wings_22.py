@@ -2,7 +2,7 @@
 Hand-built: the Warmworks' mythic wing (docs/mythic_design.md, 27 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE HOLD (200x176). There's an iron stair up the back of the works, and it comes out on top, in the middle of a Hold. The snow's stopped where it was. You can walk about in between it.
-    The Iron Stair    The Roof of the Works    What Hasn't Landed (1 The Flake That Didn't Land)    Somebody's Washing (off to the side)    Between Two Beats (2 The Quiet Before the Knock)
+    The Iron Stair    The Roof of the Works    What Hasn't Landed (1 The Hovering Snowflake)    Somebody's Washing (off to the side)    Between Two Beats (2 The Quiet Before the Knock)
 """
 import math
 
@@ -53,11 +53,11 @@ def build(ring, grid, each):
         floors={"iron": (EY + "iron", 1.5), "packed": (EY + "soft", .66), "deep": (EY + "deep", .72), "rose": (EY + "soft", .98), "soft": (EY + "soft", .8), "white": (EY + "white", .82), "frost": (EY + "frost", .8), "pale": (EY + "white", .86), "red": (EY + "deep", 1.0)}, walls={"wall": (EY + "deep", .28)},
         glows=[("rose", (255, 180, 170), 4.0, .22), ("pale", (190, 220, 255), 6.0, .06), ("red", (255, 90, 90), 4.0, .3), ("soft", (255, 170, 150), 5.0, .12)],
         dressing=[*each(6, ("ey_cabin", 142, 62)), *each(5, ("ey_chimney", 116, 116), ("ey_chimney", 146, 116), ("ey_chimney_stone", 176, 126))],
-        chests=[(170, 64), (124, 134), (28, 116)], bosses=[(52, 106, "The Flake That Didn't Land"), (64, 42, "The Quiet Before the Knock")], final="The Quiet Before the Knock", bits=[],
+        chests=[(170, 64), (124, 134), (28, 116)], bosses=[(52, 106, "The Hovering Snowflake"), (64, 42, "The Quiet Before the Knock")], final="The Quiet Before the Knock", bits=[],
         effects=dict(particles={"sprites": ["p_snow_red", "p_snow_rose"], "count": 70, "size": 0.34, "fall": 0, "wind": 0, "sway": 1.5, "spin": 0}),
     )}
 
 
-GU, NU, WH = "Breath Somebody Held", "Number Nobody Said", "White, Coming Over the Roof"
+GU, NU, WH = "Held Breath", "Missing Number", "Rooftop Avalanche"
 TRASH = {HOLD: [(168, 140, (WH, GU, WH, GU)), (150, 122, (GU, GU, NU, GU)), (126, 126, (NU, GU, NU, WH)), (156, 72, (GU, NU, GU)), (92, 124, (WH, WH, GU, WH)), (54, 90, (NU, WH, NU, GU)), (96, 56, (WH, NU, WH, NU)), (36, 62, (WH, NU, WH, GU, NU))]}
 SHADES = {HOLD: 0.04}

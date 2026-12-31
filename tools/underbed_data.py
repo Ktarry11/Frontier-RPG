@@ -39,7 +39,7 @@ ROSTER = {
     # ---------------------------------------------------------------- rares
     "The One That Got Away": _m("beast_large", 11, 11, "kelp_silt_eel", "rare", "nature", ["Bites Back", "Off the Hook", "Tail Across the Head", "It Was This Big"], mult=1.7),
     "Old Flat-Bottom": _m("beast_large", 11, 11, "turtle_snapping", "rare", "physical", ["Slow Snap", "Sits Down", "Under the Shell", "There's Moss on Him"], mult=1.7),
-    "Purser Glint, Still Collecting": _m("undead_caster", 12, 12, "pl_darrowshire_ghost", "rare", "shadow", ["Exact Change", "Fares, Please", "No Return Tickets", "He Went Back for the Cash Box"], mult=1.7),
+    "Purser Glint": _m("undead_caster", 12, 12, "pl_darrowshire_ghost", "rare", "shadow", ["Exact Change", "Fares, Please", "No Return Tickets", "He Went Back for the Cash Box"], mult=1.7),
     "Overseer Tinny Vox": _m("humanoid_warrior", 14, 14, "st_venture_foreman", "rare", "physical", ["Clipboard", "Docked a Day's Pay", "Written Up", "She's Behind on Her Quota"], mult=1.7),
     # ---------------------------------------------------------------- the Pumphouse
     "Pump Hand": _m("humanoid_warrior", 11, 14, "st_venture_rigger", "warrior", "physical", ["Spanner", "Long-Handled Spanner", "Grease Up"], PUMPS),
@@ -49,20 +49,20 @@ ROSTER = {
     "Shift-Boss Nettie Clamp": _m("humanoid_warrior", 11, 11, "st_venture_sawyer", "boss", "physical", ["Clipped Round the Ear", "Sawn Short", "Triple Shift"], PUMPS, 2.4),
     "Number Four": _m("elemental_bruiser", 12, 12, "sb_pump_construct", "boss", "nature", ["Piston Arm", "Leaking Seal", "Redlining"], PUMPS, 2.4),
     "The Blockage": _m("elemental_bruiser", 12, 12, "dw_mud_horror", "boss", "nature", ["Armful of Sludge", "Something Sharp in It", "Backed Right Up"], PUMPS, 2.4),
-    "Fizwick Drams, Who Tastes It": _m("humanoid_caster", 13, 13, "goblin_sapper_2", "boss", "fire", ["Broken Bottle", "Hint of Lamp Oil", "The Good Stuff"], PUMPS, 2.4),
+    "Fizwick Drams": _m("humanoid_caster", 13, 13, "goblin_sapper_2", "boss", "fire", ["Broken Bottle", "Hint of Lamp Oil", "The Good Stuff"], PUMPS, 2.4),
     "Chief Engineer Grix Fullbore": _m("humanoid_warrior", 14, 14, "st_venture_shredder", "boss", "physical", ["Spinning Saw", "Hot Rivets", "Full Bore"], PUMPS, 2.7),
-    "What's in the Tank": _m("elemental_bruiser", 14, 14, "ug_tar_lurker", "boss", "shadow", ["Long Black Arm", "Pulled In", "Lid's Come Off"], PUMPS, 2.5),
+    "The Tank Ooze": _m("elemental_bruiser", 14, 14, "ug_tar_lurker", "boss", "shadow", ["Long Black Arm", "Pulled In", "Lid's Come Off"], PUMPS, 2.5),
     # ---------------------------------------------------------------- the Long Drop
     "Hoarding Crayfish": _m("beast_large", 10, 12, "md_pale_crayfish", "bruiser", "physical", ["Claw", "That's Mine", "Pinned"], DROP),
     "Blind Drop-Eel": _m("beast_fast", 10, 12, "md_blind_eel", "beast", "nature", ["Feels You Out", "Quick Bite", "Slimed"], DROP),
     "Grandfather Whisker": _m("beast_large", 12, 12, "md_boss_fish", "boss", "nature", ["Gulp", "Stirs Up the Mud", "He Was Asleep"], DROP, 2.3),
 }
-HEAVY = {"Shift-Boss Nettie Clamp": "Back to Work", "Number Four": "Downstroke", "The Blockage": "Fell Out All at Once", "Fizwick Drams, Who Tastes It": "Bottle Over the Head",
-         "Chief Engineer Grix Fullbore": "Measure Once", "What's in the Tank": "Everything It's Swallowed", "Grandfather Whisker": "Tail Like a Barn Door"}
-HEROIC_ONLY = ("What's in the Tank",)
+HEAVY = {"Shift-Boss Nettie Clamp": "Back to Work", "Number Four": "Downstroke", "The Blockage": "Fell Out All at Once", "Fizwick Drams": "Bottle Over the Head",
+         "Chief Engineer Grix Fullbore": "Measure Once", "The Tank Ooze": "Everything It's Swallowed", "Grandfather Whisker": "Tail Like a Barn Door"}
+HEROIC_ONLY = ("The Tank Ooze",)
 TABLES = {BED: {"open_zone": {"Dry-Dock Crab": 4, "Bedwater Snapper": 3, "Stranded Eel": 3}, "subzones": {
     "The Near Bank": {"Dry-Dock Crab": 5, "Stranded Eel": 3}, "The Sandbars": {"Dry-Dock Crab": 4, "Bedwater Snapper": 4, "Stranded Eel": 3, "Old Flat-Bottom": 0},
-    "The Narrows": {"Mud-Lark Leech": 4, "Bedwater Snapper": 3, "Purser Glint, Still Collecting": 0}, "Keel-Up": None,
+    "The Narrows": {"Mud-Lark Leech": 4, "Bedwater Snapper": 3, "Purser Glint": 0}, "Keel-Up": None,
     "The Hanging Reeds": {"Reed Lurker": 5, "Mud-Lark Leech": 3}, "The Drip": {"Runaway Puddle": 5, "Reed Lurker": 3, "The One That Got Away": 0},
     "The Far Bank": {"Razormane Dowser": 4, "Razormane Bed-Runner": 4}, "The Pumps": {"Bedminer": 5, "Works Guard": 4, "Overseer Tinny Vox": 0},
     "The Oxbow": {"Bedminer": 4, "Runaway Puddle": 3}}}}
@@ -84,7 +84,7 @@ POOLS = {
                               ("Waders of the Patient Angler", "feet", "of the Restorer", _a("cloth"), H), ("Ring Out of an Eel", "ring", "of the Owl", None, I)],
     "Old Flat-Bottom": [("Moss-Backed Shield", "off_hand", "of the Defender", _w("shield"), S), ("Snapper-Beak Cudgel", "main_hand", "of the Champion", _w("mace_1h"), S),
                         ("Barnacled Girdle", "waist", "of the Eagle", _a("mail"), X), ("Snail Shell Pendant", "neck", "of the Restorer", None, H)],
-    "Purser Glint, Still Collecting": [("Glint's Ticket Punch", "main_hand", "of the Monkey", _w("dagger"), A), ("Drowned Purser's Coat", "chest", "of the Sorcerer", _a("cloth"), I),
+    "Purser Glint": [("Glint's Ticket Punch", "main_hand", "of the Monkey", _w("dagger"), A), ("Drowned Purser's Coat", "chest", "of the Sorcerer", _a("cloth"), I),
                                        ("Cash-Box Key", "neck", "of the Owl", None, I), ("Ferryman's Cuffs", "wrist", "of the Prophet", _a("cloth"), H)],
     "Overseer Tinny Vox": [("Tinny's Megaphone", "off_hand", "of the Invoker", None, I), ("Quota-Beater", "two_hand", "of the Champion", _w("mace_2h"), S),
                            ("Steel-Capped Boots", "feet", "of the Defender", _a("plate"), S), ("Overseer's Good Gloves", "hands", "of the Hunt", _a("mail"), A)],
@@ -94,11 +94,11 @@ POOLS = {
                     ("Gasket Bracers", "wrist", "of the Eagle", _a("mail"), X), ("Valve-Wheel Band", "ring", "of the Restorer", None, H)],
     "The Blockage": [("Plunger of Last Resort", "two_hand", "of the Restorer", _w("staff"), H), ("Leftover Boots", "feet", "of the Tiger", _a("leather"), A),
                      ("Unidentified Cowl", "head", "of the Sorcerer", _a("cloth"), I), ("Polished Brass Buckle", "waist", "of the Champion", _a("plate"), S)],
-    "Fizwick Drams, Who Tastes It": [("Corkscrew Wand", "ranged", "of the Invoker", _w("wand"), I), ("Taster's Apron", "chest", "of the Prophet", _a("cloth"), H),
+    "Fizwick Drams": [("Corkscrew Wand", "ranged", "of the Invoker", _w("wand"), I), ("Taster's Apron", "chest", "of the Prophet", _a("cloth"), H),
                                      ("Bottle-Glass Shoulders", "shoulder", "of the Hunt", _a("mail"), A), ("Fizwick's Second-Best Flask", "off_hand", "of the Restorer", None, H)],
     "Chief Engineer Grix Fullbore": [("Fullbore Rifle", "ranged", "of the Hunt", _w("gun"), A), ("Grix's Riveting Hammer", "main_hand", "of the Physician", _w("mace_1h"), H),
                                      ("Shredder-Plate Breastplate", "chest", "of the Defender", _a("plate"), S), ("Chief Engineer's Goggles", "head", "of the Owl", _a("leather"), Y)],
-    "What's in the Tank": [("Tank Arm Staff", "two_hand", "of the Invoker", _w("staff"), I), ("Tank-Black Cloak", "back", "of the Tiger", _a("cloth"), A),
+    "The Tank Ooze": [("Tank Arm Staff", "two_hand", "of the Invoker", _w("staff"), I), ("Tank-Black Cloak", "back", "of the Tiger", _a("cloth"), A),
                            ("Drowned Rigger's Hauberk", "chest", "of the Hunt", _a("mail"), A), ("Lid-Iron Pauldrons", "shoulder", "of the Champion", _a("plate"), S)],
     "Grandfather Whisker": [("Giant Rat's Whisker", "two_hand", "of the Tiger", _w("polearm"), A), ("Swallowed Wedding Ring", "ring", "of the Prophet", None, H),
                             ("Pond-King's Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Hundred-Hook Hauberk", "chest", "of the Eagle", _a("mail"), X)],
@@ -109,9 +109,9 @@ LORE = {
     "Shift-Boss Nettie Clamp": "Nettie hasn't been above ground since the job started, and neither has anybody who works for her. When she blows her whistle everyone comes running, and they come running at you.",
     "Number Four": "There are nine pumps. Number Four's the one that kept breaking down, so they gave it arms and told it to fix itself. It lets off steam when it's upset, and it's always upset.",
     "The Blockage": "It's mud, and weed, and boots, and most of a cart. It got stuck in the main intake last month, and by the time they'd fetched a long pole it had learnt to hold on.",
-    "Fizwick Drams, Who Tastes It": "Fizwick checks every batch himself. The trouble is that he checks it for everything they put in the river as well, and he hasn't been able to feel his face since the summer.",
+    "Fizwick Drams": "Fizwick checks every batch himself. The trouble is that he checks it for everything they put in the river as well, and he hasn't been able to feel his face since the summer.",
     "Chief Engineer Grix Fullbore": "Grix worked out how to drain a river, and nobody asked him what happens to the people who drink from it, so he never brought it up. He built the machine that he's sitting in, and he built it for tunnels.",
-    "What's in the Tank": "Tank Nine was full before they'd finished connecting it. Nobody's got a plan of the works with anything in Tank Nine, and nobody's been sent to look since the last person who was.",
+    "The Tank Ooze": "Tank Nine was full before they'd finished connecting it. Nobody's got a plan of the works with anything in Tank Nine, and nobody's been sent to look since the last person who was.",
     "Grandfather Whisker": "He was a small fish when the Southfury was a small river. He came down with the bed and landed in the deepest part of it, and he's got everything that you ever lost.",
 }
 TOWN = dict(

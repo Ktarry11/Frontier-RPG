@@ -767,7 +767,7 @@ def _raid_achievements(out):
             ("raid_boss_champion", "She Expected More", "Beat Morrigan's Champion.", "Morrigan's Champion",
              "Morrigan's Disappointment"),
             ("raid_boss_thrundvar", "Full at Last", "Beat Thrundvar in the Underforge of the First House.",
-             "Thrundvar, the Engine That Hungers", None),
+             "Thrundvar", None),
             ("raid_boss_tethys", "Only a Shadow", "Beat the Shadow of Tethys in the Sunless Call.", "Shadow of Tethys",
              None),
             ("raid_boss_hinge", "Left the Door Open", "Beat the Hinge in Gallery Zero.", "The Hinge", None)):

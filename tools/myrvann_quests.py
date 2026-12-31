@@ -18,13 +18,13 @@ AT = TW.SPOTS
 STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
     "Peat Hog": [("myrq_iron", "Lump of Bog Iron", "It's been rooted up, and it's got a tooth-mark in it.")],
-    "Cloud of Midges": [("myrq_hat", "Hat That Went On Ahead", "It's got a name in it, and the name's been inked out.")],
-    "Mud That Sat Up": [("myrq_peg", "Survey Peg, Number Smudged", "It's painted red at the top, and it was never put in here.")],
+    "Cloud of Midges": [("myrq_hat", "Runaway Hat", "It's got a name in it, and the name's been inked out.")],
+    "Bog Mud": [("myrq_peg", "Smudged Survey Peg", "It's painted red at the top, and it was never put in here.")],
     "Long-Leg Heron": [("myrq_cress", "Bunch of Black Watercress", "The heron was standing on it, as if it'd paid for it.")],
     "Recall-Man": [("myrq_notice", "Notice of Recall", "It's printed. There's a gap left for the name, and somebody's filled it in very neatly.")],
 }
-CALLED = {"Peat Hog": "hog", "Long-Leg Heron": "heron", "Lamp-Eyed Owl": "owl", "Cloud of Midges": "midge", "Mud That Sat Up": "mud", "Light That's Lying": "light", "Recall-Man": "recall-m", "The Cow That Went In in Autumn": "cow", "The Owl Who Won't Say": "owl", "The Eel That's Nearly a Road": "eel",
-          "The Signpost That Got In First": "signpost", "The Butter That Nobody Came Back For": "butter", "Sergeant Hauk, Still Calling the Roll": "sergeant", "The Nail That Kept On Growing": "nail", "The Recruiter, Very Well Preserved": "recruiter", "Crust That Walked": "crust", "What Comes Back by Morning": "morning", "Blind Newt": "newt", "The Eel Who Knows Where Everybody Went": "eel"}
+CALLED = {"Peat Hog": "hog", "Long-Leg Heron": "heron", "Lamp-Eyed Owl": "owl", "Cloud of Midges": "midge", "Bog Mud": "mud", "False Light": "light", "Recall-Man": "recall-m", "The Bog Cow": "cow", "The Secretive Owl": "owl", "The Great Bog Eel": "eel",
+          "The Sunken Signpost": "signpost", "The Bog Butter": "butter", "Sergeant Hauk": "sergeant", "The Overgrown Nail": "nail", "The Recruiter": "recruiter", "Walking Crust": "crust", "The Returning Dead Weight": "morning", "Blind Newt": "newt", "The Drowning Eel": "eel"}
 
 FIGHTS = {
     "myr_we_live_here": dict(zone=TW.NAME, at=AT["town"], radius=6, level=60, waves=[["Recall-Man", "Recall-Man"], ["Recall-Man", "Recall-Man", "Recall-Man"], ["Recall-Man", "Recall-Man", "Recall-Man", "Recall-Man"]], where="Vakaby, with all of the lamps lit",
@@ -86,7 +86,7 @@ QUESTS = [
     Q("myr_asked_the_way", "They Asked the Way", NANNA, "Roll-Call", 60, 60,
       "Sverri's in a state. He thinks that it's never happened before. It's happened before, dear. It's how we got started. "
       "There was a girl, three hundred years ago, and she was the first who ever said no. She just put it down, and she walked out, and she walked until there wasn't any road. And the man who'd picked her got up a muster, two hundred and four of them, and he marched them in here after her. They had a hall with them, they carried it on their backs. And they stopped to ask the way. It was an old boy cutting peat, and he told them left. He didn't mean anything *by* it. He only thought that they'd get wet. They're all still down there. Nothing goes bad in Myrvann, so they've not even had the peace of that, and he's still got his sergeant calling out the roll, and he'll not let them go till she answers. I can hear it, when it's still. I should think that those men up on the road can hear it as well, and I don't want them listening to that recruiter. He's very good. You go down and tell him that she's not coming.",
-      [boss("Sergeant Hauk, Still Calling the Roll", D), boss("The Recruiter, Very Well Preserved", D)],
+      [boss("Sergeant Hauk", D), boss("The Recruiter", D)],
       "He'll look at your hands. Everybody does it, but don't you let him *hold* them.",
       "It's stopped, all of it. I thought that I'd gone deaf.\n\nI'll tell you what I've never told Sverri. That old boy with the peat, he was my gran's gran's father. He lived to be a hundred and ten, and he never got over it. He sat out there every night with a lamp, in case any of them came up. That's what the lamps were *for*, to begin with. The rest of us only joined in.\n\nWe've been saying sorry for three hundred years, and we've been telling people left. I don't think that you can do both.\n\nI'm going to go and have a word with Sverri.",
       R, nxt="myr_we_live_here"),
@@ -115,14 +115,14 @@ QUESTS = [
     Q("myr_wasnt_road", "That Bit Wasn't Road", KETIL, "Plank-Counter's", 60, 60,
       "How many planks is it from here to the bend? I'll tell you, it's two hundred and twelve. I know, because I laid them. I counted them this morning, and it was two hundred and sixty. "
       "I thought, 'That's nice, somebody's been helping.' So I walked on a bit, and it was good solid stuff, it was a bit slippy, and there was a sort of a *give* in it. And I got to the end, and it looked round. I've never run like it. It's an eel, it's as wide as the road, and it's laid itself down in the gap where the hogs broke it. It was keeping very still. I think that it's been there all week! I've had people come across it. I've been *saluting* it. It's not that it means any harm, I don't suppose, but we've got the soup cart coming over tonight, and it's four wheels, and it's hot. And there's midges all over it, there always are when there's something dead or something clever. You'll know which bit it is. It's the bit with no nails in.",
-      [boss("The Eel That's Nearly a Road", R), kill("Cloud of Midges", 5, zone=R)],
+      [boss("The Great Bog Eel", R), kill("Cloud of Midges", 5, zone=R)],
       "If it's warm underfoot then get off it.",
       "It went off down the ditch, and it was still going past me when I'd finished my sandwich.\n\nI've put the proper ones in. It's two hundred and twelve again. But I'll tell you something funny, I went over it just now, and I'd got quite used to that bit in the middle. It didn't squeak. It took the bend *lovely*.\n\nI might go and see if it wants a job.",
       R),
     Q("myr_grandfathers_best", "It Was Grandfather's Best", KETIL, "Other-Left", 60, 60,
       "You'll have heard about the muster. Everybody says that it was the old peat-cutter who told them left. It wasn't only him. There was a signpost. "
       "It's in my family, I don't talk about it. It was the very first one that we ever did. My granddad's granddad's father carved it. He'd got an eye for a tree, and he found one that'd never grown straight in its life, and he painted 'STENHALD' on it, and he pointed it at the deepest hole in the fen. And he was so pleased with it! He said, 'That'd fool anybody.' And it did. It fooled the lot of them, two hundred and four, and then it got down off its bank and it went in after them. I think that it wanted to see if it'd worked. It's stood in the doorway down there with its arms out ever since. It's still doing it. I've heard that it'll point you round, and round, till you drop. I'd like it to stop, now. Somebody ought to tell it that they *got* there.",
-      [boss("The Signpost That Got In First", D)],
+      [boss("The Sunken Signpost", D)],
       "Whatever it tells you, it's the other one.",
       "Was it angry? No, I don't suppose that it would be. It only ever knew the one thing.\n\nYou've brought me a bit of it. There's the 'S.' He did a good 'S.' Look at the tail on it.\n\nI'm going to put this up over my door. I'm not going to point it at anything.",
       R),
@@ -130,14 +130,14 @@ QUESTS = [
     Q("myr_moving_my_pegs", "Somebody's Been Moving My Pegs", WINN, "Royal Surveyor's", 60, 60,
       "You're not from here, so I'm going to assume you're sane. There are a thousand and one pools in this fen. I've numbered them. I've put a peg in every single one, with paint on. And number forty's now next to number six hundred! "
       "I thought that I'd got it wrong. I went back to my tent and I had a little cry, and then I did it all again, with string. They *move*, or else the pegs do. I sat up all night in a bush to find out, and I'd got a flask, and at about a quarter past dusk there was a lump of mud by number eleven, and it sat up. It looked at my peg, and it pulled it out, and it carried it off over the hill, very carefully, in both hands. And it put it in somewhere else! It patted it down! I don't know if somebody's told it to do that or if it's a hobby. I've got a paper to give in the spring, and it's called 'On the Pools of Myrvann,' and I've not got past the word 'the.' You go and flatten some of that mud, and get me my pegs.",
-      [kill("Mud That Sat Up", 7, zone=R), fetch("myrq_peg", 6)],
+      [kill("Bog Mud", 7, zone=R), fetch("myrq_peg", 6)],
       "Try to remember where you got each one. That's a joke. I've given up on that.",
       "Three hundred and four, and ninety, and seven, and there's one here that's not even *mine*. It says 'Gudrun' on it.\n\nI've worked it out. I went and shouted at that Sverri, and he got so apologetic that I knew he'd done it. He's been leaving biscuits out for that mud. He doesn't want there to be a map.\n\nI've been a surveyor for twenty-six years. I've never been anywhere that would rather that I didn't.\n\nI don't know that I like it. I've been thinking about it, and I don't know that I'd have to publish.",
       R),
     Q("myr_wont_say", "It Saw the Whole Thing", WINN, "Bush-Sitter's", 60, 60,
       "I've got a witness! I was in the bush again last night, and there was an owl on the next branch, and it saw the whole thing. It looked at the mud, and it looked at me, and it *shut its beak*. "
       "You'll tell me that they're all like that, and they're not. I know owls. They've all got something to say for themselves, you can't get to sleep for it, it's 'who' this and 'who' that. There's plenty of the ordinary sort round the west side, with the big yellow eyes on them, and they'll go for your face if you so much as unfold a map. But this one's brown, and it's as big as a cupboard. It follows me about, and it knows where everything is. It goes and sits by the one pool that I've never been able to find twice, and it waits until I've seen it, and it goes off. It's *laughing* at me. I'm a member of a learned society! Get those others off my charts, and see if you can't get that big one to let something slip.",
-      [boss("The Owl Who Won't Say", R), kill("Lamp-Eyed Owl", 5, zone=R)],
+      [boss("The Secretive Owl", R), kill("Lamp-Eyed Owl", 5, zone=R)],
       "It's got a tell. It looks at whatever it doesn't want you to look at.",
       "It didn't say a word? It let you do all that, and it *never* said anything?\n\nWell, I respect it. I've got colleagues who couldn't keep quiet about a sandwich.\n\nI've been putting it all together, since you went off. It's the hands, and it's the lamps, and it's that nice woman at the forge who won't make a knife. It took me nine months. I can do you the height of a mountain with a stick and a shadow, but I'm not very good at people.\n\nI told it. I told the owl, I mean. I said, 'I see. I won't say, either.' And it shut one eye.",
       R),
@@ -151,21 +151,21 @@ QUESTS = [
     Q("myr_under_the_bank", "Which Way He Went By", SHOP, "Don't-Ask", 60, 60,
       "You'll not want to buy anything. Nobody ever does, they've only come in for the oil. (He goes and has a look out of the door, and then he comes back.) I had a brother. "
       "We were on the carts together. I was on the front, and he was on the back. He was always the one with the jokes. And we said that we'd go, the pair of us, on the same night, only you can't go together, they look for two. So he went on the Tuesday, and I went on the Thursday. And when I got here I said to them, 'Is he in?' and they'd never seen him. That's sixteen years. He might have been caught, or he might have gone in a pool, or he might have thought better of it. I've never asked. It's on the *sign*. But there's a tunnel under the willows, and there's an eel in it that's older than the town. They say that she's seen everybody who ever came by, and she keeps something off each of them. I can't go. I got as far as the hole, and there were newts, and I'm not good with newts. Would you ask her for me?",
-      [boss("The Eel Who Knows Where Everybody Went", N), kill("Blind Newt", 6, zone=N)],
+      [boss("The Drowning Eel", N), kill("Blind Newt", 6, zone=N)],
       "He'd got a green coat. I'd sewn the buttons on for him, he was useless.",
       "(You put it down on the counter. It's a button. It's a bit green, and it's been sewn on with fishing line.)\n\nThat's my knot.\n\nSo he got this far. He came right by here. Which side was it on? Was it on the way in, or was it on the way *out*? It was past the town, going east? He went on by?\n\n(He's got his hand over his mouth, and his shoulders are going. It takes you a moment to see that he's laughing.)\n\nHe'd have asked somebody the way! He'd have asked Sverri! He'll have gone *left*!\n\nHe could be anywhere. He could be selling hats. I never thought of that. I'd never let myself think that he might be all right.",
       R),
     Q("myr_down_there_to_keep", "Put Down There to Keep", INN, "Larder", 60, 60,
       "Do you like butter? I'm not being funny. I've got two hundred people to give breakfast to, and what I've got is turnips. "
       "You know that you can put it in the bog? It'll keep for as long as you like. My gran used to do it, you'd put it down at the wedding and you'd have it up for the christening. Well, the muster had half a ton with them, and they'd put it down in the larder to keep it cool, and then the whole place went under. It's still there! Olver put a rod down through the roof, and it came up *yellow*. I had a bit on a cracker. I had to sit down. But he says that it shifted, and it took the rod off him. It's been in the dark by itself for three hundred years waiting for some bread. And you'll have to go by the armory to get to it, and there's a nail in there that somebody dropped, and it's got iron on its iron, and it's as tall as you are, and it won't let anybody hang up a coat. I know that it's a lot to go through. You've not had it on a cracker.",
-      [boss("The Butter That Nobody Came Back For", D), boss("The Nail That Kept On Growing", D)],
+      [boss("The Bog Butter", D), boss("The Overgrown Nail", D)],
       "Take a clean cloth with you. I'm not having it brought up in a boot.",
       "Oh, look at the *color* of it. Put it there. No, put it there, by the window.\n\nIt had been cut with a mark on it. Did you see? It's a little hat. That'll be somebody's mam who did that, so that he'd know which was his.\n\nI don't know how I feel about it, now. I was all ready to have it on toast.\n\nI think that we'll have it on toast, and we'll all say thank you. I should think that she'd want it eaten.",
       R),
     Q("myr_mondays", "The Iron Keeps Coming Back", SMITH, "Bog-Iron", 60, 60,
       "Do you want to see something stupid? This is Monday's iron. It's four barrows. This is Tuesday's iron, and it's off the *same bit of wall*. "
       "It's always grown back. It's bog iron, it comes out of the water, it's how my family's been digging out of the one hole for eight hundred years. It takes about a month. But since the summer it's been doing it by morning. I scraped it down to the rock, and I went home, and I went back in there with my tea still in my hand, and it was up to my knees. And there's bits of it that have started to get up off the floor and walk about, great flakes of crust, they go off down the cutting as if they were late for work. There's one at the back that I broke up on Wednesday. It had one arm. I broke it up on Thursday, and it'd got both. It isn't nasty! It said good morning to me! But I've got nowhere to *put* it all. I only wanted some hinges. Get in there and knock it back for me, before it gets round to having legs.",
-      [boss("What Comes Back by Morning", C), kill("Crust That Walked", 6, zone=C)],
+      [boss("The Returning Dead Weight", C), kill("Walking Crust", 6, zone=C)],
       "Don't leave any on your boots. I left a bit on my boots, and I had to get new boots.",
       "That's the first time that I've seen the back wall since June.\n\nIt'll be there again tomorrow. I know that it will. I used to hate that about it. You do all of that work, and there's nothing to show.\n\nI made hooks for fourteen years, and every one of them's still up there, being used. I'd give anything for one of those to have been gone in the morning.\n\nI think that I'd sooner have the hinges. You can have this one. It *opens* things.",
       R),
@@ -180,14 +180,14 @@ QUESTS = [
     Q("myr_went_in_in_autumn", "Have You Seen My Cow?", OLVER, "Peat-Cutter's", 60, 60,
       "Have you seen a cow? She's a brown one. I ought to say that she wasn't brown when she went in. "
       "She was called Dagmar, and she was white, with a black ear. She was the best cow that I ever had. She'd come when you whistled. And she went to get a bit of grass off the edge there, it was last autumn, and it was the wrong bit of edge, and she went in up to the ears, and she gave me such a *look*. I had a rope, and I wasn't quick enough. And I thought that was the end of it. I said a few words. And then it got to be milking time, and I could hear her bell. It was coming from under the bank! She's still going about down there. She comes up for a breather, and she's got a tree growing on her, and she goes for people. She's got all of that mud following her round as if she was going to feed it. I can't have it. She was such a clean animal. Break up some of that mud, and see if you can get her to come up and stay *up*.",
-      [boss("The Cow That Went In in Autumn", R), kill("Mud That Sat Up", 4, zone=R)],
+      [boss("The Bog Cow", R), kill("Bog Mud", 4, zone=R)],
       "She likes to be told what you're going to do before you do it.",
       "Hello, old girl. Look at the *state* of you.\n\n(She's standing in the cutting with her head down, and she's dripping. She has a sniff at his sleeve. Then she puts the whole of her head under his arm, and she leaves it there.)\n\nI tried to get the tree off her, and she didn't care for it. So she's keeping it. There's a wren in it.\n\nShe's still in milk! It comes out sort of a pale tan. I had some in my tea. It tastes like *toast*.",
       R),
     Q("myr_ones_that_move", "Watch for the Ones That Move", BODIL, "Mast-Sitter's", 60, 60,
       "Can you see that one? It's over by the reeds. Now you watch it. It's not going round. It isn't coming, either. It's just *there*, and it's bobbing up and down, and it looks so friendly. "
       "That isn't one of ours. If it's somebody then it'll go along, and it'll stop for another one, and it goes up a bit when they put their hand up. You get so that you can tell who it is. That's Old Asmund, he always drifts to the left. But there's some that are only lights. There's nobody holding them! They came down off the wreck, or they came up out of the pools, I don't know. They'll sit there in the worst bit of the whole fen looking like somebody's kitchen window. That's what did for this ship. She'd two hundred people on her, and she was coming down, and she saw a light and she thought that it was somebody. I'm not having that. We've got new ones out there who don't know the difference yet. You go and put out some of the lights that are lying, and I'll shout if you go for a real one.",
-      [kill("Light That's Lying", 8, zone=R)],
+      [kill("False Light", 8, zone=R)],
       "Put your hand up at it. If it's a person, then they'll put theirs up.",
       "That's better, that's only us now. There's forty-one of them out tonight. No, that's forty-two.\n\nThere'd been one that I couldn't make out. It was going round and round in the same place, and it kept on stopping. I'd nearly sent you after it. It's that new girl. She's just *awful* at it.\n\nI put my lamp up on the mast. I never thought to do that before. She looked up, and she stood there for ages. And then she waved at me with the pole, and she fell in.",
       R),
@@ -210,8 +210,8 @@ QUESTS = [
 # ==================================================================== the second round (29 Dec 2026): they open up behind the ones above, a few at a time
 FETCH_DROPS["Long-Leg Heron"].append(("myrq_down", "Handful of Heron Down", "It's the soft stuff from underneath. The heron was sitting on it, and he'd only just got comfortable."))
 FETCH_DROPS["Lamp-Eyed Owl"] = [("myrq_page", "Page of a Very Good Map", "It's got a hundred and six pools on it, all numbered. The owl's drawn a line through one.")]
-FETCH_DROPS["Recall-Man"].append(("myrq_hook2", "Hook, Handed Over", "It's got a number on it. It's as bright as the day that it was given to him."))
-FETCH_DROPS["Blind Newt"] = [("myrq_left", "Thing That Was Left Behind", "It's been kept dry. There's a bit of weed tied round it, in a bow.")]
+FETCH_DROPS["Recall-Man"].append(("myrq_hook2", "Surrendered Hook", "It's got a number on it. It's as bright as the day that it was given to him."))
+FETCH_DROPS["Blind Newt"] = [("myrq_left", "Forgotten Belongings", "It's been kept dry. There's a bit of weed tied round it, in a bow.")]
 TOPICS["myr_she_tied_it_there"] = {
     "arnbjorn": ("\"Who was King Arnbjorn?\"", "My gran used to say, 'You've got a face like Arnbjorn's gate.' She'd say it if you were looking pleased with yourself. I never knew what it was. I thought it was a cow.\n\nIt'll be that he'd had the *hinges* off. I've heard there was a hall here, before it all went soft, and it'd got a great big gateway to it, and nothing in it. You could walk in. You could walk out again. He'd not so much as look up from his dinner.\n\nThey laughed at him for it. They said, 'You'll never keep anybody.' And he said, 'No.'"),
     "girl": ("\"Do you think that she knew what it said?\"", "The first one? I've been thinking about that since you came in at the door.\n\nShe walked until there wasn't any road, dear. She'd have been up to her waist. It'd be black dark, and there were two hundred and four men behind her with lamps. And she put out her hand, and there was a stone, and there were letters on it. She'd have had to do it with her fingers.\n\nI always wondered why it was *here* that she stopped.\n\nShe'd only have to have got as far as 'may go.'"),

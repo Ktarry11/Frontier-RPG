@@ -146,7 +146,7 @@
             "describe": "Your weapon strikes have a 15% chance to land again tomorrow: 4 turns of Physical damage. Can't happen again for 4 turns.",
             "apply_effect": {
               "effect_id": "lh_borrowed_day",
-              "name": "Borrowed From Tomorrow",
+              "name": "Borrowed Time",
               "effect_type": "dot",
               "duration": 4,
               "potency": 0,
@@ -646,7 +646,7 @@
             "describe": "Your heals have a 14% chance to shield the ally, absorbing 5% of their maximum health for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
               "effect_id": "set_kept_vigil",
-              "name": "Kept Vigil",
+              "name": "The Long Vigil",
               "effect_type": "buff",
               "duration": 3,
               "stat_mods": {},
@@ -1771,7 +1771,7 @@
       }
     },
     "ds_dm_seat": {
-      "name": "A Seat at the Prince's Table",
+      "name": "The Prince's Dinner Guest",
       "pieces": {
         "hands": "Spotless White Gloves",
         "waist": "Dinner Guest's Napkin",
@@ -1869,7 +1869,7 @@
       }
     },
     "ds_md_wellshod": {
-      "name": "Somebody Else's Things",
+      "name": "Borrowed Clothes",
       "pieces": {
         "feet": "Borrowed Boots",
         "hands": "Slipwater Gloves",
@@ -1903,7 +1903,7 @@
       }
     },
     "ds_md_priestess": {
-      "name": "What the Priestess Wore",
+      "name": "The Priestess's Vestments",
       "pieces": {
         "chest": "Drowned Priestess's Vestment",
         "waist": "Water-Worn Cord"
@@ -1927,7 +1927,7 @@
       }
     },
     "ds_md_nobody": {
-      "name": "Nobody's Armour",
+      "name": "The Nameless Armor",
       "pieces": {
         "wrist": "Lone Warden's Bracers",
         "chest": "Backwards Breastplate",
@@ -2098,7 +2098,7 @@
             "describe": "Your critical strikes have a 16% chance to give you 6% more damage for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
               "effect_id": "set_nearly_right",
-              "name": "Nearly Right",
+              "name": "Near Miss",
               "effect_type": "buff",
               "duration": 3,
               "stat_mods": {
@@ -2202,7 +2202,7 @@
       }
     },
     "ds_cv_cards": {
-      "name": "All the Red Cards",
+      "name": "The Red Cards",
       "pieces": {
         "wrist": "Cardsharp's Cuffs",
         "feet": "Dancing Slippers of the Ninth",
@@ -2309,7 +2309,7 @@
             "describe": "When you're struck you have a 14% chance to make the enemy deal 9% less damage for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
               "effect_id": "set_very_disappointed_in_you",
-              "name": "Very Disappointed In You",
+              "name": "The Headmistress's Disapproval",
               "effect_type": "debuff",
               "duration": 3,
               "stat_mods": {
@@ -2400,7 +2400,7 @@
             "describe": "When you're struck you have a 12% chance to absorb damage equal to 8% of your maximum health for 3 turns. Can't happen again for 6 turns.",
             "apply_effect": {
               "effect_id": "set_one_for_the_back_row",
-              "name": "One for the Back Row",
+              "name": "The Performer's Outfit",
               "effect_type": "buff",
               "duration": 3,
               "stat_mods": {},
@@ -2412,7 +2412,7 @@
       }
     },
     "ds_cv_street": {
-      "name": "Everybody's Gone Home",
+      "name": "Last One Out",
       "pieces": {
         "head": "Empty Arena Laurel",
         "legs": "Ancient Hide Leggings",
@@ -2432,7 +2432,7 @@
             "describe": "Your critical strikes have a 16% chance to give you 5% more haste and 4% more damage for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
               "effect_id": "set_going_twice",
-              "name": "Going Twice",
+              "name": "The Auctioneer's Finery",
               "effect_type": "buff",
               "duration": 3,
               "stat_mods": {
@@ -2466,7 +2466,7 @@
             "describe": "Your heals have a 14% chance to shield the ally, absorbing 7% of their maximum health for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
               "effect_id": "set_kept_company",
-              "name": "Kept Company",
+              "name": "Good Company",
               "effect_type": "buff",
               "duration": 3,
               "stat_mods": {},
@@ -2976,7 +2976,7 @@
             "describe": "Your damaging spells have a 12% chance to give you 6% more damage for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
               "effect_id": "set_ink_still_wet",
-              "name": "Ink Still Wet",
+              "name": "Wet Ink",
               "effect_type": "buff",
               "duration": 3,
               "stat_mods": {
@@ -3741,7 +3741,7 @@
       }
     },
     "rs_palemoon": {
-      "name": "Two Halves of the Pale Moon",
+      "name": "The Pale Moon's Halves",
       "road": true,
       "pieces": {
         "main_hand": "Pale Moon Crescent",
@@ -3822,7 +3822,7 @@
             "describe": "Your critical strikes have a 16% chance to give you 5% more damage for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
               "effect_id": "set_again__again_",
-              "name": "Again! Again!",
+              "name": "Encore",
               "effect_type": "buff",
               "duration": 3,
               "stat_mods": {

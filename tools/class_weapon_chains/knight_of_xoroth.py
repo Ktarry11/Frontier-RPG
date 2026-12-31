@@ -60,7 +60,7 @@ QUESTS = [
 ]
 DROPS = {
     "Arslan the Black Bow": ("clwq_xorgrath", "Cold Xorgrath", "There's no fire in it. There are teeth marks on the hilt, from something that wanted to carry it home.", 1.0, "cb_plank"),
-    "Lancer Prime Kaedris": ("clwq_unserving_flame", "Flame That Won't Kneel", "It's white, and it's in a filthy mood.", 1.0, "cb_ember_tin"),
+    "Lancer Prime Kaedris": ("clwq_unserving_flame", "Defiant Flame", "It's white, and it's in a filthy mood.", 1.0, "cb_ember_tin"),
 }
 CREATURES = {
     "The Unhorsed King": ("humanoid_warrior", 61, 2.4, "dc_boss_shrouded_khan", "boss", "shadow", ["Longer Than a Lance", "Trailing Chain", "Never Gets Down"], "Straight Through the Lot of You"),

@@ -77,15 +77,15 @@ BOSSES_ROSTER = {
     "The Door": (B, 60, 60, 2.8, "md_boss_door", "boss", "shadow", ["Slams on Your Fingers"], D),
     "The Long Way Round": (BL, 59, 59, 2.5, "md_boss_long_way", "boss", "nature", ["Hairpin Bend"], G),
     "Ysolde, Warden of Nobody": (W, 59, 59, 2.5, "md_boss_ysolde", "boss", "physical", ["Halberd, Half Asleep"], G),
-    "Nobody's Garden": (B, 60, 60, 2.5, "md_boss_garden", "boss", "nature", ["Trowel"], G),
-    "The Lake, Overhead": (B, 60, 60, 2.5, "md_boss_lake", "boss", "frost", ["Slap of Cold Water"], G),
-    "The Man Who Went Back to Sleep": (HR, 60, 60, 2.5, "md_boss_went_back", "boss", "nature", ["Kicks in His Sleep"], G),
+    "The Wild Garden": (B, 60, 60, 2.5, "md_boss_garden", "boss", "nature", ["Trowel"], G),
+    "The Upside-Down Lake": (B, 60, 60, 2.5, "md_boss_lake", "boss", "frost", ["Slap of Cold Water"], G),
+    "The Heavy Sleeper": (HR, 60, 60, 2.5, "md_boss_went_back", "boss", "nature", ["Kicks in His Sleep"], G),
     "Keeper Remulos, Asleep": (W, 60, 60, 2.5, "md_boss_remulos", "boss", "nature", ["Hand Like a Branch"], G),
     "The Moon's Dream of Itself": (C, 60, 60, 2.8, "md_boss_moondream", "boss", "arcane", ["Moonbeam"], G),
     "The Stair-Keeper": (B, 60, 60, 2.5, "md_boss_stair_keeper", "boss", "physical", ["Fist of Wet Stone"], (MOON,)),
     "High Priestess Ilsaveth": (C, 60, 60, 2.5, "md_boss_ilsaveth", "boss", "arcane", ["Silver Key"], (MOON,)),
     "The Mirror-Wright": (C, 60, 60, 2.5, "md_boss_mirror", "boss", "arcane", ["Sliver"], (MOON,)),
-    "The Fish That Listened": (BL, 60, 60, 2.5, "md_boss_fish", "boss", "nature", ["Bite in the Dark"], (MOON,)),
+    "The Listening Fish": (BL, 60, 60, 2.5, "md_boss_fish", "boss", "nature", ["Bite in the Dark"], (MOON,)),
     "The Tide Engine": (B, 60, 60, 2.5, "md_boss_tide_engine", "boss", "frost", ["Wheel"], (MOON,)),
     "The Moon's Guest": (BL, 60, 60, 2.5, "md_boss_guest", "boss", "shadow", ["Jewelled Arm"], (FULL,)),
     "The Other Moon": (B, 60, 60, 2.8, "md_boss_other_moon", "boss", "arcane", ["Loose Chain"], (FULL,)),
@@ -122,16 +122,16 @@ def boss_kit(name):
                      last_stand("All the Way Open", 1.5, "arcane")],
         "The Long Way Round": [hit("Barrow Stone", 1.5, 4), hit("Gravel", .6, 5, None, True), debuff("Footsore", 6, 2, {"haste": -15}, school="nature")],
         "Ysolde, Warden of Nobody": [hit("Sleepy Thrust", 1.6, 4), hit("Breath of the Green", .6, 5, "nature", True), buff("Lily-Pad Shield", 7, 2, {"armor": 22 * lvl})],
-        "Nobody's Garden": [hit("Rake to the Shin", 1.5, 4), dot("Nettled", int(b * .3), 4, 3, dispel_type="poison", school="nature"), heal("Waters Itself", int(b * 1.1), cooldown=8, school="nature")],
-        "The Lake, Overhead": [hit("One Cold Drop", 1.5, 4, "frost"), hit("Rain, Upward", .6, 5, "frost", True), debuff("Soaked to the Skin", 6, 2, {"spirit": -2 * lvl}, school="frost")],
-        "The Man Who Went Back to Sleep": [hit("Rolls Off the Bed", 1.6, 4), hit("Porch Light", .6, 5, "holy", True), enrage("Don't Wake Me", int(b * .25))],
+        "The Wild Garden": [hit("Rake to the Shin", 1.5, 4), dot("Nettled", int(b * .3), 4, 3, dispel_type="poison", school="nature"), heal("Waters Itself", int(b * 1.1), cooldown=8, school="nature")],
+        "The Upside-Down Lake": [hit("One Cold Drop", 1.5, 4, "frost"), hit("Rain, Upward", .6, 5, "frost", True), debuff("Soaked to the Skin", 6, 2, {"spirit": -2 * lvl}, school="frost")],
+        "The Heavy Sleeper": [hit("Rolls Off the Bed", 1.6, 4), hit("Porch Light", .6, 5, "holy", True), enrage("Don't Wake Me", int(b * .25))],
         "Keeper Remulos, Asleep": [hit("Wrath, Half Said", 1.6, 4, "nature"), hit("Roots Where He Treads", .6, 5, "nature", True), heal("Old Moonlight", int(b * 1.1), cooldown=8, school="nature")],
         "The Moon's Dream of Itself": [hit("Looks Straight at You", 1.6, 4, "arcane"), hit("Reflected", .65, 5, "arcane", True), stun("Can't Look Away", int(b * .6), cooldown=6),
                                        last_stand("Nobody Else to Look At", 1.5, "arcane")],
         "The Stair-Keeper": [hit("Stone Elbow", 1.6, 4), hit("Water Off the Shoulders", .6, 5, "frost", True), buff("Set in Place", 7, 2, {"armor": 22 * lvl})],
         "High Priestess Ilsaveth": [hit("Elune's Cold Shoulder", 1.6, 4, "arcane"), hit("Silver Rain", .6, 5, "arcane", True), heal("Forgives Herself", int(b * 1.1), cooldown=8, school="holy")],
         "The Mirror-Wright": [hit("Cut on the Glass", 1.6, 4), bleed("Slivers"), hit("Dropped Pane", .6, 5, "arcane", True)],
-        "The Fish That Listened": [hit("Swallows the Sound", 1.6, 4), bleed("Rows of Teeth"), debuff("Heard Your Heart", 6, 2, {"attack_power": -2 * lvl}, school="shadow")],
+        "The Listening Fish": [hit("Swallows the Sound", 1.6, 4), bleed("Rows of Teeth"), debuff("Heard Your Heart", 6, 2, {"attack_power": -2 * lvl}, school="shadow")],
         "The Tide Engine": [hit("Paddle", 1.6, 4), hit("Spray", .6, 5, "frost", True), enrage("Off Its Bearings", int(b * .25))],
         "The Moon's Guest": [hit("Many Arms", 1.6, 4), hit("Ink", .6, 5, "shadow", True), debuff("Watched While You Sleep", 6, 2, {"intellect": -2 * lvl}, school="shadow")],
         "The Other Moon": [hit("The Weight of It", 1.6, 4, "arcane"), hit("White Light", .65, 5, "arcane", True), stun("Tide in the Blood", int(b * .6), cooldown=6),
@@ -173,13 +173,13 @@ POOLS = {
     "Ysolde, Warden of Nobody": [
         ("Ysolde's Lily Shield", "off_hand", "of the Ramparts", w("shield"), S), ("Ysolde's Drowsy Halberd", "two_hand", "of the Executioner", w("polearm"), S),
         ("Green Scale Coif", "head", "of the Marksman", a("mail"), A), ("Lone Warden's Bracers", "wrist", "of the Sentinel", a("plate"), S)],
-    "Nobody's Garden": [
+    "The Wild Garden": [
         ("Trowel of the Empty Bed", "main_hand", "of the Viper", w("dagger"), A), ("Oversized Gardening Gloves", "hands", "of the Restorer", a("leather"), H),
         ("Unplanted Seed", "trinket", "of the Prophet", None, H), ("Trellis Shoulderguards", "shoulder", "of the Thunderhead", a("mail"), AI)],
-    "The Lake, Overhead": [
+    "The Upside-Down Lake": [
         ("Rising Raindrop Pendant", "neck", "of the Tidecaller", None, I), ("Lakebed Greaves", "feet", "of the Crusade", a("plate"), SI),
         ("Reed-Woven Sash", "waist", "of the Spring Tide", a("cloth"), H), ("Upside-Down Lake Totem", "ranged", "of the Wellspring", w("totem"), H)],
-    "The Man Who Went Back to Sleep": [
+    "The Heavy Sleeper": [
         ("Warm Plaid Robe", "chest", "of the Physician", a("cloth"), H), ("Porch-Step Mace", "main_hand", "of the Reaver", w("mace_1h"), S),
         ("Broken Alarm Clock", "trinket", "of the Skirmisher", None, A), ("Buffalo Wool Cloak", "back", "of the Bulwark", None, S)],
     "Keeper Remulos, Asleep": [
@@ -198,7 +198,7 @@ POOLS = {
     "The Mirror-Wright": [
         ("Glasscutter's Knife", "off_hand", "of the Nightstalker", w("dagger"), A), ("Cuffs Full of Slivers", "wrist", "of the Breach", a("cloth"), I),
         ("Moonglass Lens", "trinket", "of the Invoker", None, I), ("Backwards Breastplate", "chest", "of the Reaver", a("plate"), S)],
-    "The Fish That Listened": [
+    "The Listening Fish": [
         ("Listening Fish Pendant", "neck", "of the Falcon", None, AI), ("Pale-Scale Legguards", "legs", "of the Sharpshooter", a("mail"), A),
         ("Fin-Spine Skinner", "main_hand", "of Rending", w("dagger"), A), ("Slipwater Gloves", "hands", "of the Skirmisher", a("leather"), A)],
     "The Tide Engine": [
@@ -242,11 +242,11 @@ LORE_TEXT = {
                           "habit. It'll take you anywhere you like, so long as you come back past here first.",
     "Ysolde, Warden of Nobody": "The green dragons sent her to keep people out of this part of the Dream, and there weren't any. She's done four thousand years of "
                                 "it. She's so pleased to have somebody to stop that she's nearly awake.",
-    "Nobody's Garden": "Somebody in the real Moonglade put these beds in and weeds them every morning. The moon's seen the garden and it's never noticed the gardener. "
+    "The Wild Garden": "Somebody in the real Moonglade put these beds in and weeds them every morning. The moon's seen the garden and it's never noticed the gardener. "
                        "So the garden's had to learn to do it by itself, and it keeps its own tools.",
-    "The Lake, Overhead": "The moon only ever sees the top of the lake, so that's the side that's hanging over you. It's all still up there, with the fish in. It's "
+    "The Upside-Down Lake": "The moon only ever sees the top of the lake, so that's the side that's hanging over you. It's all still up there, with the fish in. It's "
                           "been waiting for somebody to look up and wonder what's holding it.",
-    "The Man Who Went Back to Sleep": "Danny Kowalczyk stopped trying to dream his way home. The dream didn't stop. There's a porch in it, and two boys, and a man who got "
+    "The Heavy Sleeper": "Danny Kowalczyk stopped trying to dream his way home. The dream didn't stop. There's a porch in it, and two boys, and a man who got "
                                       "back to them, and he's worked out what happens to him if anybody wakes up.",
     "Keeper Remulos, Asleep": "The Keeper told you not to wake him, whatever the druids said. He went in to look, and this time it didn't turn aside. He's walking in his "
                               "sleep, on four hooves, with his arms out in front of him. Bring him round as gently as you can manage.",
@@ -258,7 +258,7 @@ LORE_TEXT = {
                                "could've left any time. She wanted to be sure.",
     "The Mirror-Wright": "You can't put a chain on a reflection, so they needed somebody who could turn it into a thing. He poured the glass for it, and it was the best "
                          "work he ever did. He's been in front of it ever since, and there's more glass in him now than man.",
-    "The Fish That Listened": "There's no light down here and nothing to look at, so the fish in the lock gave up on eyes. It grew ears. It's heard every "
+    "The Listening Fish": "There's no light down here and nothing to look at, so the fish in the lock gave up on eyes. It grew ears. It's heard every "
                               "word that's been said on the lake shore for a thousand years, and it knows your step from the stair.",
     "The Tide Engine": "The moon pulls at the water, and there's a second moon down here pulling back. The elves built the Engine to hold the two of them level. It's never been "
                        "oiled, and it's never been late, and it's started to run fast.",

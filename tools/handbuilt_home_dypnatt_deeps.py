@@ -64,7 +64,7 @@ PLANS[STITCH] = dict(
     floors={"web": (FE + "loam_roots", .56), "far": (TH + "open_sky", .36), "thread": (TH + "marble_sand", 1.35), "thread2": (TH + "marble_sand", .98), "soft": (TH + "packed_snow", 1.0), "silk": (TH + "marble_sand", 1.10), "gold": (TH + "gold_grass", 1.05)}, walls={"wall": (FE + "loam_roots", .30)},
     floor_shapes={"w1": ("thread", _web(106, 190, 25, 14, 3.4)), "w2": ("thread", _web(34, 156, 23, 13, 3.4, ph=.3)), "w3": ("thread", _web(176, 154, 24, 13, 3.4, ph=.5)), "w4": ("thread", _web(106, 122, 30, 16, 3.6, ph=.2)), "w5": ("thread2", _web(34, 86, 23, 12, 3.4, ph=.7)), "w6": ("thread2", _web(180, 88, 20, 11, 3.6, ph=.4)), "w7": ("thread", _web(106, 44, 41, 20, 3.8, ph=.1)), **heaps("so", [("soft", 26, 82, 8), ("soft", 42, 92, 8), ("soft", 34, 74, 7)], 95), "work": ("gold", lambda x, y: np.minimum(6.4 - np.hypot(x - 106, (y - 40) / .82), 9))},
     glows=[("web", (200, 214, 255), 4.0, .07), ("far", (120, 160, 255), 4.0, .10)],
-    bosses=[(106, 186, "The Anchor That Let Go"), (36, 160, "The Cow Who Rather Liked It"), (174, 160, "The Bell That Hasn't Landed Yet"), (34, 90, "The Cloud They Caught by Mistake"), (106, 48, "The Unpicker"), (178, 96, "How Far Down It Goes")], final="The Unpicker",
+    bosses=[(106, 186, "The Slipped Anchor"), (36, 160, "The Contented Cow"), (174, 160, "The Falling Bell"), (34, 90, "The Netted Cloud"), (106, 48, "The Unpicker"), (178, 96, "The Endless Drop")], final="The Unpicker",
     dressing=[("sc_loom", 92, 36, 6, "core"), ("sc_loom", 120, 36, 6, "core"), ("sc_supply_cart", 122, 116, 5, "core"), ("th_giant_cart", 92, 126, 7, "core"), ("th_worn_statue", 112, 110, 8, "core"), ("sc_street_lamp", 98, 172, 6, "core"), ("sc_street_lamp", 114, 88, 6, "core"), ("dh_barrels", 162, 142, 5, "core"), ("sc_box_houses", 188, 146, 7, "core")], bits=[], chests=[(20, 148), (192, 164), (168, 78)],
 )
 PLANS[LOFT] = dict(
@@ -73,7 +73,7 @@ PLANS[LOFT] = dict(
     links=[([(64, 98), (64, 111)], 12, "flag"), ([(54, 86), (36, 70)], 11, "flag"), ([(74, 86), (92, 70)], 11, "flag"), ([(28, 50), (40, 40)], 11, "flag"), ([(100, 50), (88, 40)], 11, "flag")],
     pools=[(64, 24, 8, 4, 0)], water=(TH + "open_sky", .8, TH + "open_sky", .7), solid_pools=True, floors={"flag": (TH + "block_wall", .72), "rug": (TH + "red_clay", .80), "chalk": (TH + "marble_sand", 1.6), "gold": (TH + "gold_grass", 1.0), "earth": (FE + "loam_roots", .8)}, walls={"wall": (FE + "loam_roots", .48)},
     floor_shapes={"rug": ("rug", _slab(52, 32, 76, 46)), "rugi": ("gold", lambda x, y: np.minimum(_slab(53, 33, 75, 45)(x, y), .6 - np.minimum(np.minimum(x - 53, 75 - x), np.minimum(y - 33, 45 - y)))), "chalk": ("chalk", _slab(26.6, 47, 27.4, 73)), **heaps("e", [("earth", 100, 66, 6), ("earth", 54, 96, 5)], 96)},
-    glows=[("flag", (255, 220, 150), 4.0, .06)], bosses=[(64, 40, "The King Who Fell Out of Bed")], final="The King Who Fell Out of Bed", fixed_spawns=False, dressing=[("sc_royal_bench", 48, 28, 6, "core"), ("sc_brazier", 84, 28, 5, "core")], bits=[], chests=[(16, 68), (112, 68)],
+    glows=[("flag", (255, 220, 150), 4.0, .06)], bosses=[(64, 40, "The Fallen King")], final="The Fallen King", fixed_spawns=False, dressing=[("sc_royal_bench", 48, 28, 6, "core"), ("sc_brazier", 84, 28, 5, "core")], bits=[], chests=[(16, 68), (112, 68)],
 )
 PLANS[ROOT] = dict(
     seed=17353,
@@ -81,10 +81,10 @@ PLANS[ROOT] = dict(
     links=[([(24, 94), (24, 107)], 12, "wood"), ([(26, 78), (30, 62)], 11, "wood"), ([(36, 88), (76, 84)], 11, "wood"), ([(50, 42), (68, 36)], 11, "wood"), ([(92, 70), (90, 50)], 11, "wood")],
     pools=[], water=(TH + "open_sky", .8, TH + "open_sky", .7), floors={"wood": (TH + "root_moss", .74), "grain": (TH + "log_wall", 1.0), "pale": (TH + "tarred_planks", 1.5)}, walls={"wall": (TH + "log_wall", .60)},
     floor_shapes={**contours("rings", [(90, 32, 22, 15)], [("grain", 1.0), ("wood", .86), ("grain", .70), ("wood", .56), ("pale", .40), ("grain", .28)], .06, 5), **contours("rings2", [(34, 48, 14, 12)], [("grain", 1.0), ("wood", .80), ("grain", .56), ("wood", .36)], .06, 6)},
-    glows=[("wood", (150, 220, 210), 4.0, .08)], bosses=[(90, 38, "The Bat Who Says That You're Upside Down")], final="The Bat Who Says That You're Upside Down", fixed_spawns=False, dressing=[("sc_street_lamp", 34, 96, 5, "core")], bits=[], chests=[(42, 40), (102, 88)],
+    glows=[("wood", (150, 220, 210), 4.0, .08)], bosses=[(90, 38, "The Argumentative Bat")], final="The Argumentative Bat", fixed_spawns=False, dressing=[("sc_street_lamp", 34, 96, 5, "core")], bits=[], chests=[(42, 40), (102, 88)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-TH_, KI, UN, DR = "Thread With an End to It", "One of the Unpicker's", "Thing That's Been Unclaimed", "Draft From Below"
+TH_, KI, UN, DR = "Frayed Thread", "One of the Unpicker's", "Unclaimed Baggage", "Draft From Below"
 TRASH = {STITCH: [(94, 200, (KI, TH_, KI)), (120, 198, (TH_, TH_, KI)), (70, 178, (UN, KI, UN)), (140, 176, (KI, UN, KI)), (22, 168, (UN, UN, KI)), (50, 164, (KI, UN, KI)), (24, 144, (UN, UN, UN)), (160, 164, (UN, KI, UN, UN)), (192, 158, (UN, UN, KI)), (180, 140, (KI, TH_, KI)), (106, 160, (KI, KI, TH_)), (84, 128, (KI, UN, KI)), (128, 130, (KI, KI, TH_, UN)), (106, 108, (TH_, KI, TH_)), (66, 104, (DR, TH_, DR)), (22, 78, (DR, DR, TH_)), (48, 78, (DR, TH_, DR)), (150, 104, (DR, DR, KI)), (168, 82, (DR, DR, DR, DR)), (106, 84, (KI, KI, TH_, KI)), (58, 62, (KI, DR, KI)), (78, 50, (KI, TH_, KI)), (134, 50, (KI, TH_, KI))]}
 
 

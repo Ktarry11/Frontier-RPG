@@ -2,7 +2,7 @@
 Hand-built: the Long Evening's mythic wing (docs/mythic_design.md, 27 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE COLD SHELVES (196x172). It's where she kept the ones that nobody'd bid for. It's all shelves, and every jar on them has come open, and there's a pool of somebody's evening round each one.
-    The Receiving Room    The Long Aisle    Wet Weather (1 The Week Nobody Went Out)    The Odd Lots (off to the side)    The Whole Collection (2 The Two Hundred and Six)
+    The Receiving Room    The Long Aisle    Wet Weather (1 The Snowed-In Week)    The Odd Lots (off to the side)    The Whole Collection (2 The Two Hundred and Six)
 """
 from tools.cave_kit import contours, heaps, lobes, petals, poly, rect, room
 
@@ -36,11 +36,11 @@ def build(ring, grid, each):
         },
         glows=[("bright", (255, 214, 120), 8.0, .13), ("gold", (255, 200, 110), 4.0, .09), ("rose", (255, 150, 150), 4.0, .09), ("teal", (150, 230, 210), 4.0, .06), ("cream", (255, 226, 190), 4.0, .04)],
         dressing=[*each(5, ("bs_bookshelf", 70, 116), ("bs_bookshelf", 96, 116), ("bs_bookshelf", 128, 116)), *each(3, ("ar_jars", 82, 122), ("ar_jars", 112, 130), ("ar_jars", 130, 117)), *each(7, ("ar_hoodoo", 40, 34), ("ar_hoodoo", 106, 26), ("ar_spire", 74, 16), ("ar_hoodoo", 62, 52), ("ar_hoodoo", 174, 90)), *each(4, ("bs_bookshelf", 28, 90), ("ar_boulder", 90, 54))],
-        chests=[(24, 80), (144, 130), (112, 28)], bosses=[(150, 82, "The Week Nobody Went Out"), (74, 34, "The Two Hundred and Six")], final="The Two Hundred and Six", bits=[],
+        chests=[(24, 80), (144, 130), (112, 28)], bosses=[(150, 82, "The Snowed-In Week"), (74, 34, "The Two Hundred and Six")], final="The Two Hundred and Six", bits=[],
         effects=dict(particles={"sprites": ["p_ember"], "count": 26, "size": 0.26, "fall": 6, "wind": 1, "sway": 14, "spin": 0}),
     )}
 
 
-JAR, LOT, PROWL = "Evening With the Lid Off", "Unsold Lot", "What Keeps the Shelves"
+JAR, LOT, PROWL = "Evening With the Lid Off", "Unsold Lot", "The Shelf Keeper"
 TRASH = {SHELVES: [(28, 148, (JAR, LOT, JAR)), (64, 124, (JAR, PROWL, JAR, LOT)), (92, 122, (LOT, JAR, LOT, JAR)), (124, 122, (PROWL, JAR, PROWL, LOT)), (38, 88, (LOT, LOT, PROWL, JAR)), (150, 108, (JAR, PROWL, LOT, JAR)), (128, 58, (PROWL, LOT, PROWL, JAR)), (104, 38, (JAR, LOT, JAR, PROWL, LOT))]}
 SHADES = {SHELVES: 0.16}

@@ -209,7 +209,7 @@ FETCH_DROPS = {
 }
 
 STARTER_DROPS = {
-    "Terrace Basilisk": [("gv_bench_marker", "Survey Marker, Bent",
+    "Terrace Basilisk": [("gv_bench_marker", "Bent Survey Marker",
                           "Driven into the second terrace by somebody methodical, and chewed.",
                           0.22)],
     "Cistern Lurker": [("gv_drowned_ledger", "Waterlogged Ledger",

@@ -9,21 +9,21 @@ T, U, DN, BK, CK = "sunken_queen", "falling_star", "unanswered", "frogs_well", "
 JEM, ADA, NUMIS, LINUS, MABEL = "wsh_rope", "wsh_nose", "wsh_date", "wsh_crown", "wsh_letters"
 LULL, HARRIET, DOMINIC, KWABENA, ENID = "wsh_keeper", "wsh_nurse", "wsh_sorry", "wsh_astro", "wsh_cake"
 
-STARTER_DROPS = {"Wants His Penny Back": [("wshq_iou", "Very Old Penny, With a Hole in It", "Somebody's made the hole with a nail. There's a bit of blue wool still through it.", 0.25)]}
+STARTER_DROPS = {"Penny Thief": [("wshq_iou", "Old Penny With a Hole in It", "Somebody's made the hole with a nail. There's a bit of blue wool still through it.", 0.25)]}
 STARTER_IDS = {"wshq_iou": "wsh_blue_wool"}
 FETCH_DROPS = {
-    "Wants His Penny Back": [("wshq_sack", "Sack of Other People's Pennies", "They've all been wished on. You can feel them, all pulling in different directions.")],
-    "Nearly a Pony": [("wshq_ribbon", "Ribbon Meant for a Pony", "It's pink, and it's been tied in the best bow that anybody could manage.")],
-    "Hired to Fetch It Back": [("wshq_bill", "Bill for One Wish, Returned", "It's got a stamp on it, and the stamp says 'UNSATISFACTORY'.")],
-    "Said It in Anger": [("wshq_word", "Word That Somebody Didn't Mean", "It's still hot. You'd better not read it out.")],
+    "Penny Thief": [("wshq_sack", "Sack of Other People's Pennies", "They've all been wished on. You can feel them, all pulling in different directions.")],
+    "Half-Wished Pony": [("wshq_ribbon", "Ribbon Meant for a Pony", "It's pink, and it's been tied in the best bow that anybody could manage.")],
+    "Hired Wish-Diver": [("wshq_bill", "Returned Wish Bill", "It's got a stamp on it, and the stamp says 'UNSATISFACTORY'.")],
+    "Angry Wish": [("wshq_word", "Careless Word", "It's still hot. You'd better not read it out.")],
 }
-CALLED = {"Nearly a Pony": "ponies", "Wish That It'd Stop Raining": "rain", "Wish to Be a Bit Taller": "tall ones", "Wants His Penny Back": "take-backs", "Green on the Copper": "green", "The Wish for a Million Gold": "Million", "Longshanks Grubb": "Grubb",
-          "Said It in Anger": "angry ones", "Wish That Nobody Heard": "quiet ones", "Spark Off the Tail": "sparks", "Moth, Following a Star": "moths", "Hired to Fetch It Back": "fetchers", "The Wish That Everybody'd Be Quiet": "Quiet", "The First Star Tonight": "First Star",
-          "Lamp-Moth": "moths", "Dust of an Old Wish": "dust", "Half a Wish": "half", "Second Thought": "second thoughts", "Wish That Wants to Go": "wishes", "The Pony That Got Too Big": "pony", "The Small Print": "Small Print", "The Wish to Be Left Alone": "Left Alone",
-          "The Wish With No Penny": "no penny", "Tadpole With Prospects": "tadpoles", "Rust on the Hoop": "rust", "The Frog, Not a Prince": "frog", "Crumb, Getting Ideas": "crumbs", "Candle, Sulking": "candles", "The Candle That Won't Go Out": "candle"}
+CALLED = {"Half-Wished Pony": "ponies", "Rainy Day Wish": "rain", "Tall Wish": "tall ones", "Penny Thief": "take-backs", "Green on the Copper": "green", "The Wish for a Million Gold": "Million", "Longshanks Grubb": "Grubb",
+          "Angry Wish": "angry ones", "Unheard Wish": "quiet ones", "Spark Off the Tail": "sparks", "Stargazing Moth": "moths", "Hired Wish-Diver": "fetchers", "The Wish for Quiet": "Quiet", "The First Star Tonight": "First Star",
+          "Lamp-Moth": "moths", "Dust of an Old Wish": "dust", "Half a Wish": "half", "Second Thought": "second thoughts", "Restless Wish": "wishes", "The Oversized Pony": "pony", "The Small Print": "Small Print", "The Wish to Be Left Alone": "Left Alone",
+          "The Wish With No Penny": "no penny", "Tadpole With Prospects": "tadpoles", "Rust on the Hoop": "rust", "The Wishing Frog": "frog", "Ambitious Crumb": "crumbs", "Sulking Candle": "candles", "The Stubborn Candle": "candle"}
 
 FIGHTS = {
-    "wsh_a_turn_each": dict(zone="The Sunken Queen", at=[120, 112], radius=5, level=24, waves=[["Wants His Penny Back", "Wants His Penny Back"], ["Wants His Penny Back", "Wish to Be a Bit Taller", "Wish to Be a Bit Taller"], ["Wants His Penny Back", "Wants His Penny Back", "Longshanks Grubb"]], where="the middle of Ha'penny",
+    "wsh_a_turn_each": dict(zone="The Sunken Queen", at=[120, 112], radius=5, level=24, waves=[["Penny Thief", "Penny Thief"], ["Penny Thief", "Tall Wish", "Tall Wish"], ["Penny Thief", "Penny Thief", "Longshanks Grubb"]], where="the middle of Ha'penny",
                             intro="They've made a line. It goes twice round the well. They're all holding a penny, and most of them have never held one that was theirs. There are ladders coming down out of the dark behind them.", between=["Philippa's gone first, because nobody else would. She shuts her eyes. There's a plink. \"Who's next, then?\" she says, and her voice goes.", "It's Bertram, and he's got it written down. He looks at it, and he folds it up, and he says something else. There's a man coming over the rim with a sack."],
                             won="The last one in the line's Auntie No. She stands there for so long that somebody goes to get her a chair. She holds the penny up to her mouth, and she whispers something to it, and she lets go.\n\nThere's a plink. She looks at all of them. \"Well,\" she says. \"I've said yes.\""),
 }
@@ -58,10 +58,10 @@ QUESTS = [
       "Don't read them on the way. It isn't rude, it's only that it's very hard to stop.",
       "It's another basket. Put it with the others. That's yesterday's, that you're standing on.\n\nWe aren't granting, because we can't. You go through it all, just the same as always, and you say the words, and nothing comes out at the end. It's like turning a tap. It's the same for the big ones and the little ones. There's a man in Tirisfal who only wanted a dry sock.\n\nWe've never been stopped before. There's been a well for as long as there's been anybody to be thirsty.",
       T, turn_in_npc_id=PHILIPPA, nxt="wsh_nearly_a_pony", grant_items=carry("wshq_basket", "Basket of This Morning's Wishes", "They rustle. One of them giggles.")),
-    Q("wsh_nearly_a_pony", "Nearly a Pony", PHILIPPA, "Pony-Catcher's", 21, 23,
+    Q("wsh_nearly_a_pony", "Half-Wished Pony", PHILIPPA, "Pony-Catcher's", 21, 23,
       "It's mostly ponies. I don't know what we'd do without them, it's six in ten. We make it up out of what we've got, and it goes back up the rope, and somebody finds it in the garden. Well, they're half made, and they're stuck here. We were a bit short of legs. They've got out, and they're all over the good grass, and they peck. And there's a cloud for every person who ever wanted the rain to stop. "
       "It's got to go somewhere, you see, and it's come here. I can't hear myself think. If you'd clear the ponies and some of that rain, then we can get to the door, and we can see what's wrong.",
-      [kill("Nearly a Pony", 6, zone=T), kill("Wish That It'd Stop Raining", 4, zone=T)],
+      [kill("Half-Wished Pony", 6, zone=T), kill("Rainy Day Wish", 4, zone=T)],
       "Don't say that they aren't ponies. They've been told that they are, and they're trying very hard.",
       "That's much better. I've found the floor.\n\nI've had a look in the pipes. It isn't blocked with rubbish. It's a wish. It's come down in the night, and it's gone straight past us, and it's lodged itself up on the star, and it's bigger than all of the others put together.\n\nHere's the thing, though. I've been through every penny that's come in since the spring, and I've matched them up. There isn't one for it.",
       T, nxt="wsh_no_penny"),
@@ -90,21 +90,21 @@ QUESTS = [
     Q("wsh_said_in_anger", "Said in Anger", LULL, "Story-Reader's", 22, 24,
       "They're not bad, any of them. You've got to know that, before you go hitting them. They're only what somebody wanted. But there's a kind that's said with the teeth shut. 'I wish you'd never been born.' 'I wish that you'd choke on it.' They never meant it, and they'd have it back if they could, and we'd never do one. They all came here, the angry ones, and I kept them in the high end, with a fence round. "
       "The big one's frightened them. They've come over the fence, and they're setting light to the quiet ones. I don't have it in me. I pick up the stick, and I end up asking them what's wrong.",
-      [kill("Said It in Anger", 6, zone=U), fetch("wshq_word", 4)],
+      [kill("Angry Wish", 6, zone=U), fetch("wshq_word", 4)],
       "If one of them says something to you, it isn't about you. You've got to try and remember that.",
       "They've gone out. They go out like a match, don't they? It's always so quick, and then there's only the smell.\n\nThese are the words? I'll put them in the tin. I bury them, when there's a few. I say, 'He didn't mean it, love.' I don't know who I'm saying it to.\n\nThe others are coming back out. Look, there's one behind your leg.",
       U, nxt="wsh_fetchers"),
     Q("wsh_fetchers", "Unsatisfactory", LULL, "Fence-Mender's", 22, 25,
       "There's men here. I've been hoping that if I didn't look then they'd go away. They came down on ladders, from the top of a well in Booty Bay. There's a company, and it sends its fetchers. If you've made a wish, and you didn't care for how it came out, then you can pay these people and they'll fetch it back. Only they aren't fussy whose they fetch. They've got sacks. "
       "They go along the Low Tail, and they put the quiet ones in, and there's a machine up at the top that turns them back into pennies. They cry when you shake the sack. I can hear it from here.",
-      [kill("Hired to Fetch It Back", 7, zone=U), fetch("wshq_bill", 4)],
+      [kill("Hired Wish-Diver", 7, zone=U), fetch("wshq_bill", 4)],
       "You can hit those as hard as you like. I've had a think about it, and I don't mind at all.",
       "You've let them out. They've all come back, and they've got under my coat, the lot of them. Feel how warm that is!\n\nThey're saying something. They've been up there, by the big one, before they were taken. They say that it's got into the Unanswered. It's sat down right in the middle of it, and it's pulled all of the lamps in round itself.\n\nIt isn't a monster. It's only hiding. It thinks that it's done something wrong.",
       U, nxt="wsh_blown"),
     Q("wsh_blown", "The Unanswered", LULL, "Lamp-Reader's", 23, 25,
       "It's up on the north side of the crater. It's where we put the ones that can't be granted. It's a big stone hall, and there's a lamp for every one of them, and I used to go up and read them out. I can't get in now. There's things got loose since the big one did. There's a pony that we sent to somebody, and that was a mistake, and we've still got him. "
       "And there's the Small Print. That's a nasty piece of work. It got into a wish for a long life, and it's never been got out of it. There's one more, and it only wants to be Left Alone. It's put itself across the way up. I'd be obliged if you could manage all three.",
-      [boss("The Pony That Got Too Big", DN), boss("The Small Print", DN), boss("The Wish to Be Left Alone", DN)],
+      [boss("The Oversized Pony", DN), boss("The Small Print", DN), boss("The Wish to Be Left Alone", DN)],
       "You'll have to go carefully with the pony. He's got no idea how big he is.",
       "You got him to lie down? I've been trying to do that since I was a young man. There's a bow on him still. She'd have been so pleased, if he'd fitted in the garden.\n\nIt's quiet over there. I think that it knows you're coming. I think it's holding its breath.\n\nI can't tell you to be kind to it. I don't know if it'll let you. But I'd like it if you were the one who went, and not somebody with a sack.",
       U, nxt="wsh_the_middle"),
@@ -133,7 +133,7 @@ QUESTS = [
     Q("wsh_for_somebody_else", "For Somebody Else", POSY, "Penny-Passer's", 23, 25,
       "I've been thinking about it all night. We could have a turn each, and it'd be lovely, and it'd be the once. And then we'd put the sign back up, and there'd be another of these in a hundred years. It isn't that we never get one. It's that nobody up there knows there's anybody down here! So I want to tell them. I want to put it on the top of every well. 'If you've got one to spare, then wish for somebody else.' "
       "I only need a few of them to do it. There'd be one for us now and then, and there'd be one for everybody. I'll need good hard stone to cut it on, there's silver in the rim that'd do it. And those quiet ones on the star, there's some that have gone wild. If they're calmed, they'll carry the words up for me.",
-      [gather("ore_silver", 4), kill("Wish That Nobody Heard", 6, zone=U)],
+      [gather("ore_silver", 4), kill("Unheard Wish", 6, zone=U)],
       "I know what Philippa wants, and I'd love it too. We can't do them both. You'll have to be sure.",
       "It's gone up! They took it, all of the quiet ones, and they went up past the bucket like a lot of bubbles.\n\nWe all waited. Dot had her ear on the shore, and nobody even swallowed. And there was a plink.\n\nIt was a little girl. She's in a place called Brill. She said, 'I wish that whoever does the wishes could have a nice day.'\n\nPhilippa had to go and sit on the stairs. We've had eleven more since then. I'm going to need a bigger basket.",
       T, requires_quests=["wsh_whose_turn"], excludes_quests=["wsh_a_turn_each_quest"], nxt="wsh_ships"),
@@ -155,7 +155,7 @@ QUESTS = [
     Q("wsh_bit_taller", "A Bit Taller", WILMOT, "Sorter's", 20, 22,
       "I sort them. There's a drawer for each. I've got 'Taller', and I've got 'Thinner', and I've got 'As Tall as My Brother', that's a deep one. I can't reach it. I can't reach any of them now! The Tall ones got loose when it all stopped, and they've stood in front of the drawers, and they won't bend down. They've never got any manners about it. They were short for years, and it's gone to their heads. "
       "I've been putting everything in 'Miscellaneous'. It's on the floor. It *is* the floor. They're all over by Her Good Name, I expect they like the view. I want them taken down a peg.",
-      [kill("Wish to Be a Bit Taller", 7, zone=T)],
+      [kill("Tall Wish", 7, zone=T)],
       "Go for the knees. It's what I'd do. It's all that I can do.",
       "I can see the top drawer! It's still got my sandwich in it.\n\nI've wondered about that, you know. I get a hundred a week who want to be taller, and I've never had one who wanted to be shorter. I could tell them a thing or two. You never bang your head, and you always get a seat. People tell you things, because they've forgotten that you're there.\n\nI'll write that on the back of the next one. They won't read it.",
       T),
@@ -176,7 +176,7 @@ QUESTS = [
     Q("wsh_ribbons", "Pink, With a Bow", CRUMB, "Pony-Minder's", 20, 22,
       "I'm in charge of Ponies. I do the ribbon, and I do the brushing, and I send them up, and I never see their faces. I'd made a lovely batch before it all went wrong. They hadn't got their legs on. They'd got *some* legs on. They've run off with my ribbons, and that's the last of the pink, and I can't get any more, it's all got to be wished for. "
       "There's a little girl in Razor Hill who's been waiting for three weeks. She's got a bucket of oats by the back door. She puts fresh ones in every morning, in case. If you can catch a few of the ponies then I can start again, and I'll do it properly.",
-      [kill("Nearly a Pony", 5, zone=T), fetch("wshq_ribbon", 4)],
+      [kill("Half-Wished Pony", 5, zone=T), fetch("wshq_ribbon", 4)],
       "They'll go for your eyes, but it's affection. It's mostly affection.",
       "They've been trodden on, but they'll iron.\n\nI've used what I had. I did the four legs first, this time. He's a bit small, and his ears don't match, and I've given him a star on his nose. I did it by hand.\n\nI went and I stood by the rope when he went up. I put my ear on it. You can't hear a thing, as a rule. I heard a bucket go over, and then I heard somebody run.",
       T),
@@ -190,21 +190,21 @@ QUESTS = [
     Q("wsh_half_price", "Slightly Used", HAGGLE, "Tenpence", 21, 23,
       "I'm the shop. You'd think that a town full of pennies would be good for a shop. It isn't at all! They won't spend them! They say, 'That's not ours, Haggle.' I've been here for twelve years, and I've sold a hat. So I was very pleased to see all of these customers come down the ladders. They're called take-backs. They want their pennies back. I said, 'Which one was yours?' They said, 'We'll have them all.' They've been round the back of my shop with sacks. "
       "It's one thing to have pennies that nobody'll spend. It's another to have none. I've got my principles! I'd have charged them.",
-      [kill("Wants His Penny Back", 6, zone=T), fetch("wshq_sack", 4)],
+      [kill("Penny Thief", 6, zone=T), fetch("wshq_sack", 4)],
       "If they offer to split it with you, then you come and tell me how much. I'd only be curious.",
       "That's four sacks! That's near enough nine thousand wishes. You can feel them wriggle.\n\nI had one out. I had a listen to it. It's an old fellow, and he says, 'I wish I'd bought her that hat.'\n\nI've only ever sold the one hat. He came all of the way down the rope for it. He'd got no shoes. I gave him change.\n\nI've been standing here for an hour. Do you want a hat? You can have it for nothing. Don't tell anybody.",
       T, nxt="wsh_longshanks"),
     Q("wsh_longshanks", "A Very Long Ladder", JEM, "Ladder-Kicker's", 22, 23,
       "I know who's bringing them. He's called Longshanks Grubb. He's got the longest ladder in the world, he's had it made. He goes round the wells, up top, and he waits until somebody's wished, and they've gone off home feeling a bit better. Then he goes down after it. He's had whole villages. You wouldn't notice. You'd only think, 'Oh well, it was silly of me to hope.' That's him, that is. "
       "That's what that feeling is. I've had four hundred people a day come through my hands, hoping, and I'll not have it. He's in the south-west, by the Date, with a few of his take-backs.",
-      [kill("Longshanks Grubb", 1, zone=T), kill("Wants His Penny Back", 3, zone=T)],
+      [kill("Longshanks Grubb", 1, zone=T), kill("Penny Thief", 3, zone=T)],
       "He'll go up it if he can. You want to get between him and the bottom rung.",
       "You got the ladder as well? That's four hundred feet of good ash!\n\nI've put it to use. I've tied it on to the side of the rope, all of the way up. There's always been the one way down here, and that's to fall. I thought that it'd be nice if there was a way to pop in.\n\nWe had somebody within the hour. She was an old dear from Camp Taurajo. She said that she didn't want anything. She'd only come to say 'Thanks for the rain.'",
       T),
     Q("wsh_kiss_it", "Nobody's Kissing It", ADA, "Frog-Handler's", 20, 22,
       "I polish the nose, because it's lucky. They all come and rub it, and then I've got to do it again. I had a good look at the bucket this morning, because it had stopped coming up straight, and there's a frog in it. He's as big as a cow. He says that he's a prince. He says that somebody's wished him into a frog, and that one of us has got to kiss him. I've been here for thirty years, and I know every prince who ever came down that rope. "
       "He's a frog. He wished himself in to being a prince, and we said no, and he's been sulking. He's got a gang of tadpoles, and he's promised them all a dukedom. He's got to come out of there.",
-      [boss("The Frog, Not a Prince", BK), kill("Tadpole With Prospects", 5, zone=BK)],
+      [boss("The Wishing Frog", BK), kill("Tadpole With Prospects", 5, zone=BK)],
       "Don't let him get you talking. He's very charming. Two of the girls have had to have a sit down.",
       "Did anybody kiss it? You can tell me. I won't say anything.\n\nHe's gone off in a huff? He'll be all right. He's gone to the pond at the back of the inn. He's told them that he's traveling incognito.\n\nI went and had a word. I said, 'What do you want to be a prince for? You've got a lovely voice.' He'd never thought of it. He's doing two songs on Saturday.",
       T),
@@ -226,7 +226,7 @@ QUESTS = [
     Q("wsh_letter_by_letter", "Read the Plinth", MABEL, "Letter-Cutter's", 21, 23,
       "There's writing all round the plinth. It'll be her name, and what she's queen of, and something in a dead language about how it's by the grace of somebody. I cut letters. I've been going round it with a chisel, very gently, and I'm freshening them up. I can't read a word, but I know an 'S' when I see one. It's been peaceful work. Only the rain ones have come over here, a whole crowd of them, and it's getting into the cuts. "
       "It freezes at night, and it lifts the letters clean off. I've lost a 'Q'. You can't get those. If you'd see off that rain, I could get the last few done before the frost.",
-      [kill("Wish That It'd Stop Raining", 7, zone=T)],
+      [kill("Rainy Day Wish", 7, zone=T)],
       "I know that you can't stop rain by hitting it. You try it, though. I've had some luck.",
       "It's dry as a bone! I got the last one done. It was an 'E'.\n\nPhilippa came by, and she'd brought the old professor. He walked the whole way round with a lamp, and he went white, and then he laughed. It isn't her name. It doesn't say anything about a queen.\n\nIt says, 'MIND THE EDGE. MAKE IT A GOOD ONE.' It just says that, and then it goes round again.",
       T),
@@ -234,7 +234,7 @@ QUESTS = [
     Q("wsh_poorly", "A Bit Poorly", HARRIET, "Wish-Nurse's", 22, 24,
       "I'm the nurse. You wouldn't think they'd need one. But they get chilly, if nobody's thinking about them. They're the quiet ones, the sort that nobody heard. Somebody was too shy, and they said it with their mouth shut, or they said it into a pillow. They came down here, and they never even got a 'no'. They've gone thin. I sit up with them, and I say it out loud for them, whatever it is, and they pick up wonderfully. "
       "It's the ones that I haven't got to. They've been at it so long that they've gone sour. They'll take the warmth right out of you. There's seven or so out on the tail, and I can't have them near the little ones.",
-      [kill("Wish That Nobody Heard", 7, zone=U)],
+      [kill("Unheard Wish", 7, zone=U)],
       "When you've done it, then listen. They usually say it, right at the end. Somebody should hear.",
       "Did you listen? What did they say?\n\n'I wish he'd look up.' 'I wish that I'd gone with them.' 'I wish somebody would sit here.'\n\nWell, that's them heard. That's all that they needed. I've got a book, and I'll put them down, and I'll put your name next to it.\n\nThere's room at the end of that bench, if you want it. I'm not saying anything. I'm only saying that there's room.",
       U),
@@ -263,14 +263,14 @@ QUESTS = [
     Q("wsh_still_lit", "Four Out of Five", ENID, "Cake-Watcher's", 22, 24,
       "It's a birthday. It came down whole. Somebody'd put five candles on, and the birthday boy took a great big breath, and he got four. You know what that means. You don't get it, if you leave one. So it's never been granted, and it's never been finished, and that last candle's been burning in there for a hundred years. It thinks that it's won. It's got above itself. "
       "It's lit the crumbs, and it's lit the others again, and they're all in a temper. I only want to blow it out. I've been in twice, and I've not got the puff. He'd have been six. He'd have been a hundred and five.",
-      [boss("The Candle That Won't Go Out", CK), kill("Crumb, Getting Ideas", 5, zone=CK)],
+      [boss("The Stubborn Candle", CK), kill("Ambitious Crumb", 5, zone=CK)],
       "Have a slice, if you like, once it's out. It's kept very well. It's only that it's kept a bit warm.",
       "Is it out? I saw it go! It went all dark, and then there was a sort of a cheer. Did you hear a cheer?\n\nSo that's five, and it counts. It's got to be granted now. I've got it here. I've kept it in my apron. He'd wished that he could stay up late.\n\nWell, he'll have done that by now. He'll have done it for years.\n\nI've sent it on anyhow. There'll be an old man somewhere, tonight, and he'll look at the clock, and he'll think, 'Oh, go on, then.'",
       U),
     Q("wsh_everybody_quiet", "If Everybody Would Just Be Quiet", HARRIET, "Shush", 24, 25,
       "There's one here that isn't sour, and isn't sad. It's just enormous. I'd say that it was a mother. I'd say that there were about four children, and it was the end of a wet week. She said, 'I wish that everybody'd just be quiet.' She must've really leaned on it. It's got a hood, and it's got big iron gloves, and it goes about putting them over people's mouths. We've got wishes down here that only want to be heard, that's the whole of what they are. "
       "It's done forty of them. It's up where the tails cross. You've got to stop that Quiet, and there's angry ones with it, they like the company.",
-      [kill("The Wish That Everybody'd Be Quiet", 1, zone=U), kill("Said It in Anger", 4, zone=U)],
+      [kill("The Wish for Quiet", 1, zone=U), kill("Angry Wish", 4, zone=U)],
       "You'll not hear it coming. That'll be how you know.",
       "Listen to them! They're all talking at once. I can't make out a word of it. It's the loveliest noise.\n\nI've been thinking about her. She'd have had it quiet, by and by. They'd have gone to bed. She'd have sat down, and she'd have listened, and I'll bet you that she went up and looked in on them.\n\nI don't think that she'd have wanted it for more than ten minutes. I've written 'ten minutes' on it. I think we could do that one.",
       U),

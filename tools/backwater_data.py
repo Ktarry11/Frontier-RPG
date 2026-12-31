@@ -33,17 +33,17 @@ ROSTER = {
     "Mudflat Murloc": _m("humanoid_warrior", 19, 21, "murloc_2", "warrior", "physical", ["Mud in Your Eye", "Bent Spear", "Gurgles at You"]),
     "Salted Scarecrow": _m("elemental_bruiser", 19, 21, "scarecrow_golem", "bruiser", "nature", ["Crusty Swing", "Straw in Your Mouth", "Flaps Its Arms"]),
     "Cider-Drunk Boar": _m("beast_large", 18, 20, "boar_3", "beast", "physical", ["Misses, Then Doesn't", "Leans on You Heavily", "Hiccup"]),
-    "The Gull That Owns the Bridge": _m("beast_fast", 20, 20, "cs_stormcrest_gull", "rare", "physical", ["Takes Your Lunch", "Screams About It", "Peck in the Hat", "Stands on the Rail"], mult=1.7),
-    "Old Rowan, Still Rowing": _m("humanoid_warrior", 21, 21, "drowned_sailor_2", "rare", "shadow", ["Oar", "Nearly There Now", "Cold Hands", "Splashes You on Purpose"], mult=1.7),
+    "The Bridge Gull": _m("beast_fast", 20, 20, "cs_stormcrest_gull", "rare", "physical", ["Takes Your Lunch", "Screams About It", "Peck in the Hat", "Stands on the Rail"], mult=1.7),
+    "Old Rowan": _m("humanoid_warrior", 21, 21, "drowned_sailor_2", "rare", "shadow", ["Oar", "Nearly There Now", "Cold Hands", "Splashes You on Purpose"], mult=1.7),
     # ---------------------------------------------------------------- the Headwaters
     "Wayward Wave": _m("elemental_caster", 20, 22, "elemental_water", "caster", "frost", ["Slap", "Wrong Way Up", "Down Your Collar"], HEAD),
     "Crag Ram": _m("beast_large", 20, 22, "ram", "beast", "physical", ["Head Down", "Downhill Run", "Chews Your Strap"], HEAD),
     "Haulage Toll-Man": _m("humanoid_rogue", 20, 22, "goblin_sapper_1", "warrior", "fire", ["Itemized", "Late Fee", "Small Explosion"], HEAD),
     "Haulage Ganger": _m("humanoid_warrior", 21, 23, "goblin_overseer", "warrior", "physical", ["Whip Crack", "Lift With Your Knees", "Docks Your Pay"], HEAD),
     "Bank-Side Stone": _m("elemental_bruiser", 21, 23, "cs_moss_golem", "bruiser", "nature", ["Mossy Fist", "Hasn't Moved in Years", "Falls on You"], HEAD),
-    "Deckhand Who Stayed On": _m("humanoid_warrior", 21, 23, "drowned_sailor_3", "warrior", "shadow", ["Rusty Hook", "All Hands", "Swabs You"], HEAD),
+    "Loyal Deckhand": _m("humanoid_warrior", 21, 23, "drowned_sailor_3", "warrior", "shadow", ["Rusty Hook", "All Hands", "Swabs You"], HEAD),
     "The Ram at the Top": _m("beast_large", 23, 23, "er_wreck_ram", "rare", "physical", ["Looks Down on You", "Off the Edge", "Won't Share the Path", "Stamps Twice"], HEAD, 1.7),
-    "Ganger Brakk, Paid by the Ton": _m("humanoid_warrior", 23, 23, "goblin_sapper_2", "rare", "fire", ["Overtime", "Puts His Back Into It", "Cuts the Rope", "Mind Your Heads"], HEAD, 1.7),
+    "Ganger Brakk": _m("humanoid_warrior", 23, 23, "goblin_sapper_2", "rare", "fire", ["Overtime", "Puts His Back Into It", "Cuts the Rope", "Mind Your Heads"], HEAD, 1.7),
     # ---------------------------------------------------------------- the First Cup
     "Hill Herring": _m("beast_fast", 22, 23, "sun_glassfin_shoal", "beast", "frost", ["Forty Small Bites", "All Turn at Once", "Flash of Silver"], CUP),
     "Homeward Drop": _m("elemental_caster", 22, 23, "cs_water_wisp", "caster", "frost", ["Plop", "Runs Up Your Leg", "Joins Another One"], CUP),
@@ -51,10 +51,10 @@ ROSTER = {
     "Wall-Climbing Crayfish": _m("beast_large", 22, 24, "cs_pool_crayfish", "bruiser", "physical", ["Big Claw", "Little Claw", "Drops In"], CUP),
     "Captain's Man": _m("humanoid_warrior", 23, 24, "drowned_sailor_1", "warrior", "shadow", ["Cutlass Drill", "Aye Aye", "Goes Down With You"], CUP),
     "Font Maiden": _m("humanoid_caster", 23, 24, "dm_noble_lady", "caster", "frost", ["Pours", "Cold Marble Hand", "Steps Off the Wall"], CUP),
-    "Mags Rustbucket, in the Big Suit": _m("humanoid_warrior", 22, 22, "abyss_the_hollow_diver", "boss", "physical", ["Lead Boot", "Diver's Knife", "Knocks on the Glass"], CUP, 2.4),
-    "The Shoal, All Together": _m("beast_large", 23, 23, "sun_glassfin_shoal", "boss", "frost", ["Silver Side", "Ten Thousand Tails", "Swims Through You"], CUP, 2.5),
-    "Captain Oakes, Still Going Down": _m("humanoid_warrior", 23, 23, "sea_rare_captain_abernathy_cole", "boss", "shadow", ["Captain's Cutlass", "Salute", "Steady as She Goes"], CUP, 2.5),
-    "Old Mother Tarn, Who Wants It Back": _m("humanoid_caster", 24, 24, "um_mother_undertow", "boss", "frost", ["Cold Slap", "Wrings Out Her Hair", "Looks at the Cup"], CUP, 2.7),
+    "Mags Rustbucket": _m("humanoid_warrior", 22, 22, "abyss_the_hollow_diver", "boss", "physical", ["Lead Boot", "Diver's Knife", "Knocks on the Glass"], CUP, 2.4),
+    "The Great Shoal": _m("beast_large", 23, 23, "sun_glassfin_shoal", "boss", "frost", ["Silver Side", "Ten Thousand Tails", "Swims Through You"], CUP, 2.5),
+    "Captain Oakes": _m("humanoid_warrior", 23, 23, "sea_rare_captain_abernathy_cole", "boss", "shadow", ["Captain's Cutlass", "Salute", "Steady as She Goes"], CUP, 2.5),
+    "Old Mother Tarn": _m("humanoid_caster", 24, 24, "um_mother_undertow", "boss", "frost", ["Cold Slap", "Wrings Out Her Hair", "Looks at the Cup"], CUP, 2.7),
     "The First Drop": _m("elemental_bruiser", 24, 24, "md_moonwater", "boss", "frost", ["Nine Thousand Years Old", "Very Cold Shoulder", "Splash"], CUP, 2.6),
     # ---------------------------------------------------------------- the caves
     "Pump Fitter": _m("humanoid_rogue", 21, 22, "goblin_sapper_2", "warrior", "fire", ["Wrench", "Blowlamp", "That's Not My Department"], PUMP),
@@ -64,16 +64,16 @@ ROSTER = {
     "Pool Shrimp": _m("beast_fast", 18, 19, "md_pale_crayfish", "beast", "nature", ["Tail Flick", "Whiskers", "Backwards, Quickly"], MOUTH),
     "The Landlord of the Low Tide": _m("beast_large", 20, 20, "dh_old_barnacle", "boss", "physical", ["Rent Day", "Notice to Quit", "Knocks With the Big Claw"], MOUTH, 2.4),
 }
-HEAVY = {"Mags Rustbucket, in the Big Suit": "Falls Over on You", "The Shoal, All Together": "All of Them", "Captain Oakes, Still Going Down": "Runs You Through", "Old Mother Tarn, Who Wants It Back": "Pulls You Under", "The First Drop": "Lands on You",
+HEAVY = {"Mags Rustbucket": "Falls Over on You", "The Great Shoal": "All of Them", "Captain Oakes": "Runs You Through", "Old Mother Tarn": "Pulls You Under", "The First Drop": "Lands on You",
          "The Convenience": "Both Pistons", "The Landlord of the Low Tide": "Puts You Out in the Street"}
 HEROIC_ONLY = ("The First Drop",)
 TABLES = {
     VALLEY: {"open_zone": {"Homesick Crab": 4, "Uphill Eel": 3, "Barrel Rustler": 3}, "subzones": {
-        "Millward": None, "The Wrong Bank": {"Homesick Crab": 5, "Uphill Eel": 4}, "The Up-Falls": {"Barrel Rustler": 6, "Uphill Eel": 3}, "Cider Neck": {"Cider-Drunk Boar": 7, "Homesick Crab": 2, "The Gull That Owns the Bridge": 0},
-        "The Salt Meadow": {"Salted Scarecrow": 6, "Homesick Crab": 3}, "Low Harbor": {"Mudflat Murloc": 6, "Homesick Crab": 3}, "The Dry Strand": {"Mudflat Murloc": 5, "Homesick Crab": 4, "Old Rowan, Still Rowing": 0}, "The Head of the Road": {"Barrel Rustler": 6, "Uphill Eel": 2}}},
+        "Millward": None, "The Wrong Bank": {"Homesick Crab": 5, "Uphill Eel": 4}, "The Up-Falls": {"Barrel Rustler": 6, "Uphill Eel": 3}, "Cider Neck": {"Cider-Drunk Boar": 7, "Homesick Crab": 2, "The Bridge Gull": 0},
+        "The Salt Meadow": {"Salted Scarecrow": 6, "Homesick Crab": 3}, "Low Harbor": {"Mudflat Murloc": 6, "Homesick Crab": 3}, "The Dry Strand": {"Mudflat Murloc": 5, "Homesick Crab": 4, "Old Rowan": 0}, "The Head of the Road": {"Barrel Rustler": 6, "Uphill Eel": 2}}},
     HEAD: {"open_zone": {"Crag Ram": 4, "Wayward Wave": 4, "Bank-Side Stone": 2}, "subzones": {
-        "The Fork": {"Wayward Wave": 5, "Crag Ram": 3}, "Cold Spring": {"Wayward Wave": 5, "Bank-Side Stone": 4}, "Lamb's Spring": {"Crag Ram": 6, "Wayward Wave": 3, "The Ram at the Top": 0}, "Old Pump Hill": {"Haulage Ganger": 5, "Haulage Toll-Man": 4, "Ganger Brakk, Paid by the Ton": 0},
-        "Tarn's Head": {"Wayward Wave": 5, "Bank-Side Stone": 4}, "Bridie's Spring": {"Crag Ram": 4, "Bank-Side Stone": 4}, "The Ship": {"Deckhand Who Stayed On": 7, "Wayward Wave": 2}, "The Gap": {"Haulage Toll-Man": 6, "Crag Ram": 3}, "Sheepfold": {"Crag Ram": 7}}},
+        "The Fork": {"Wayward Wave": 5, "Crag Ram": 3}, "Cold Spring": {"Wayward Wave": 5, "Bank-Side Stone": 4}, "Lamb's Spring": {"Crag Ram": 6, "Wayward Wave": 3, "The Ram at the Top": 0}, "Old Pump Hill": {"Haulage Ganger": 5, "Haulage Toll-Man": 4, "Ganger Brakk": 0},
+        "Tarn's Head": {"Wayward Wave": 5, "Bank-Side Stone": 4}, "Bridie's Spring": {"Crag Ram": 4, "Bank-Side Stone": 4}, "The Ship": {"Loyal Deckhand": 7, "Wayward Wave": 2}, "The Gap": {"Haulage Toll-Man": 6, "Crag Ram": 3}, "Sheepfold": {"Crag Ram": 7}}},
 }
 _N = {"ore_tin": 4, "ore_silver": 1, "ore_iron": 2, "herb_mageroyal": 3, "herb_briarthorn": 3, "herb_bruiseweed": 3, "wood_ashwood": 2}
 _FISH = {"slots": 8, "active_percent": 0.6, "table": {"fish_loch_frenzy": 3, "fish_sagefish": 4}}
@@ -90,14 +90,14 @@ def _w(k):
 
 
 POOLS = {
-    "The Gull That Owns the Bridge": [("Ferryman's Fish Charm", "neck", "of the Monkey", None, A), ("Gull-Feather Drape", "back", "of the Invoker", _a("cloth"), I), ("Dented Lunch Pail", "off_hand", "of the Restorer", None, H), ("Rail-Perch Boots", "feet", "of the Tiger", _a("leather"), A)],
-    "Old Rowan, Still Rowing": [("Rowan's Better Oar", "two_hand", "of the Champion", _w("polearm"), S), ("Rowlock Ring", "ring", "of the Prophet", None, H), ("Blistered Gloves", "hands", "of the Hunt", _a("mail"), A), ("Drenched Coat", "chest", "of the Sorcerer", _a("cloth"), I)],
+    "The Bridge Gull": [("Ferryman's Fish Charm", "neck", "of the Monkey", None, A), ("Gull-Feather Drape", "back", "of the Invoker", _a("cloth"), I), ("Dented Lunch Pail", "off_hand", "of the Restorer", None, H), ("Rail-Perch Boots", "feet", "of the Tiger", _a("leather"), A)],
+    "Old Rowan": [("Rowan's Better Oar", "two_hand", "of the Champion", _w("polearm"), S), ("Rowlock Ring", "ring", "of the Prophet", None, H), ("Blistered Gloves", "hands", "of the Hunt", _a("mail"), A), ("Drenched Coat", "chest", "of the Sorcerer", _a("cloth"), I)],
     "The Ram at the Top": [("Summit Horn Helm", "head", "of the Defender", _a("plate"), S), ("Frostwool Fleece", "back", "of the Prophet", _a("cloth"), H), ("Bell-Wether's Collar", "neck", "of the Champion", None, S), ("Cliff-Edge Treads", "feet", "of the Monkey", _a("leather"), A)],
-    "Ganger Brakk, Paid by the Ton": [("Brakk's Piece-Work Hammer", "main_hand", "of the Champion", _w("mace_1h"), S), ("Hauler's Harness", "chest", "of the Hunt", _a("mail"), A), ("Rope-Burned Cuffs", "wrist", "of the Tiger", _a("leather"), A), ("Tonnage Ledger", "off_hand", "of the Invoker", _w("tome"), I)],
-    "Mags Rustbucket, in the Big Suit": [("Diving Helmet", "head", "of the Defender", _a("plate"), S), ("Lead-Soled Boots", "feet", "of the Champion", _a("plate"), S), ("Diver's Long Knife", "main_hand", "of the Monkey", _w("dagger"), A), ("Air Hose Belt", "waist", "of the Restorer", _a("cloth"), H)],
-    "The Shoal, All Together": [("Ten Thousand Scale Vest", "chest", "of the Hunt", _a("mail"), A), ("Silver-Flash Bow", "ranged", "of the Tiger", _w("bow"), A), ("Herringbone Leggings", "legs", "of the Invoker", _a("cloth"), I), ("Shoal Ring", "ring", "of the Owl", None, Y)],
-    "Captain Oakes, Still Going Down": [("Oakes's Dress Cutlass", "main_hand", "of the Champion", _w("sword_1h"), S), ("Ship's Wheel Shield", "off_hand", "of the Defender", _w("shield"), S), ("Captain's Barnacled Cloak", "back", "of the Champion", _a("cloth"), S), ("Waterlogged Spyglass", "ranged", "of the Sorcerer", _w("wand"), I)],
-    "Old Mother Tarn, Who Wants It Back": [("Robe of the Long Pour", "chest", "of the Prophet", _a("cloth"), H), ("Tarnwater Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Shoulders of the High Spring", "shoulder", "of the Eagle", _a("mail"), X), ("Lover's Cup Pendant", "neck", "of the Restorer", None, H)],
+    "Ganger Brakk": [("Brakk's Piece-Work Hammer", "main_hand", "of the Champion", _w("mace_1h"), S), ("Hauler's Harness", "chest", "of the Hunt", _a("mail"), A), ("Rope-Burned Cuffs", "wrist", "of the Tiger", _a("leather"), A), ("Tonnage Ledger", "off_hand", "of the Invoker", _w("tome"), I)],
+    "Mags Rustbucket": [("Diving Helmet", "head", "of the Defender", _a("plate"), S), ("Lead-Soled Boots", "feet", "of the Champion", _a("plate"), S), ("Diver's Long Knife", "main_hand", "of the Monkey", _w("dagger"), A), ("Air Hose Belt", "waist", "of the Restorer", _a("cloth"), H)],
+    "The Great Shoal": [("Ten Thousand Scale Vest", "chest", "of the Hunt", _a("mail"), A), ("Silver-Flash Bow", "ranged", "of the Tiger", _w("bow"), A), ("Herringbone Leggings", "legs", "of the Invoker", _a("cloth"), I), ("Shoal Ring", "ring", "of the Owl", None, Y)],
+    "Captain Oakes": [("Oakes's Dress Cutlass", "main_hand", "of the Champion", _w("sword_1h"), S), ("Ship's Wheel Shield", "off_hand", "of the Defender", _w("shield"), S), ("Captain's Barnacled Cloak", "back", "of the Champion", _a("cloth"), S), ("Waterlogged Spyglass", "ranged", "of the Sorcerer", _w("wand"), I)],
+    "Old Mother Tarn": [("Robe of the Long Pour", "chest", "of the Prophet", _a("cloth"), H), ("Tarnwater Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Shoulders of the High Spring", "shoulder", "of the Eagle", _a("mail"), X), ("Lover's Cup Pendant", "neck", "of the Restorer", None, H)],
     "The First Drop": [("Cold Clear Ring", "ring", "of the Invoker", None, I), ("Nine-Thousand-Year Mantle", "shoulder", "of the Prophet", _a("cloth"), H), ("Drip-Worn Shield", "off_hand", "of the Defender", _w("shield"), S), ("Spring-Tempered Blade", "two_hand", "of the Tiger", _w("sword_2h"), S)],
     "The Convenience": [("Brass Piston Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Valve-Wheel Buckler", "off_hand", "of the Eagle", _w("shield"), X), ("Boiler-Lagging Jerkin", "chest", "of the Monkey", _a("leather"), A), ("Pressure Gauge Pendant", "neck", "of the Sorcerer", None, I)],
     "The Landlord of the Low Tide": [("Landlord's Knocking Claw", "main_hand", "of the Champion", _w("fist_weapon"), A), ("Rent-Book", "off_hand", "of the Restorer", _w("tome"), H), ("Barnacled Pauldrons", "shoulder", "of the Defender", _a("plate"), S), ("Sideways Slippers", "feet", "of the Invoker", _a("cloth"), I)],
@@ -106,10 +106,10 @@ LORE = {
     CUP: "There's a spring at the top of the hill, and somebody built a temple round it, a very long time ago. People would climb up on the first day of the year with a cup of water, and they'd pour it back in and say thank you. The river came out under the door for nine thousand years. It's going back in.",
     PUMP: "It was put in by public subscription, so that nobody in Millward would have to walk up to the spring any more. There was a band. It's never broken down in sixty years, and nobody's ever been back up here to look at it.",
     MOUTH: "This used to be under the sea at high water. The sea went off up the valley last year, and it left the door open. There's one crab in here who's bought up all of the pools.",
-    "Mags Rustbucket, in the Big Suit": "She was hired to find out why the river was running backwards. She found a room that everything in the sea washes up in, sooner or later, for nothing. She sent back a report that said, 'Still looking.'",
-    "The Shoal, All Together": "They're only herring, and they followed the water because it's what you do. They're six hundred feet up a mountain now, and it's fresh water, and they don't feel well, and they've noticed that nothing bothers them if they all stay close.",
-    "Captain Oakes, Still Going Down": "He swore that he'd go down with his ship. He stood on the deck of the Maiden's Patience, and he saluted, and he shut his eyes. It went up. He hasn't opened them. Nobody's had the heart to say.",
-    "Old Mother Tarn, Who Wants It Back": "She's the spring. She gave it all away, every drop, to anybody who came, and she never asked. But they used to bring her a cup of it back, on the first day of the year, and she'd drink it with them. She's waited sixty years for somebody to come up the path. Then she got thirsty.",
+    "Mags Rustbucket": "She was hired to find out why the river was running backwards. She found a room that everything in the sea washes up in, sooner or later, for nothing. She sent back a report that said, 'Still looking.'",
+    "The Great Shoal": "They're only herring, and they followed the water because it's what you do. They're six hundred feet up a mountain now, and it's fresh water, and they don't feel well, and they've noticed that nothing bothers them if they all stay close.",
+    "Captain Oakes": "He swore that he'd go down with his ship. He stood on the deck of the Maiden's Patience, and he saluted, and he shut his eyes. It went up. He hasn't opened them. Nobody's had the heart to say.",
+    "Old Mother Tarn": "She's the spring. She gave it all away, every drop, to anybody who came, and she never asked. But they used to bring her a cup of it back, on the first day of the year, and she'd drink it with them. She's waited sixty years for somebody to come up the path. Then she got thirsty.",
     "The First Drop": "It was the very first one out, and it went all the way down to the sea, and it's been round the world a few times. It got home before the others did. It's got opinions.",
     "The Convenience": "It goes clunk, and then it goes clunk again. It'd been drawing the water down for sixty years, and then one day the water pulled back. It isn't a clever machine. It only thinks that it's got to pull harder.",
     "The Landlord of the Low Tide": "There are eleven rock pools left with any sea in them, and he's got all of them. He lets them by the week. There's a little notice next to each one, and he can't write, so they've only got a claw on them.",

@@ -2,8 +2,8 @@
 Hand-built: Ossara's dungeon and its two caves (docs/bone_country_brief.md, 26 Dec 2026).
 
 THE LONG BONE (204x176), level 49-50 ... in at the Break and along the inside of the thigh. It's one long bone, so it's one long shape: dry struts by the door, red the further you go, and white and wet and new at the end
-    The Way In    The Dry End  1 Splint Number Nine    The Red Reach  2 The Red, Coming Back    The Loom  3 What Knits at Night    The Theater  4 Doctor Achterberg, Who Set the Leg
-    The Growing End  5 What's Making Him Better    The Cold Spot (heroic only)  The Ache
+    The Way In    The Dry End  1 Splint Number Nine    The Red Reach  2 The Returning Red    The Loom  3 The Night Knitter    The Theater  4 Doctor Achterberg
+    The Growing End  5 The Mending Marrow    The Cold Spot (heroic only)  The Ache
 THE EAR (124x112), level 47-48 ...... the drum, three small bones, and a round room with a ring in it
 THE KNUCKLE (116x104), level 48-49 .. where two bones meet, and it's as smooth as a plate
 
@@ -44,7 +44,7 @@ PLANS[MARROW] = dict(
     pools=[(16, 116, 4, 3, 0), (48, 60, 4, 3, 0)], water=("moonglade/ground/mg_lake_mid", 1.0, "moonglade/ground/mg_lake_mid", .8), solid_pools=0.7,
     floors={"bone": (BN + "bone", .95), "sponge": (BN + "sponge", 1.0), "red": (BN + "sponge_red", .95), "deep": (BN + "sponge_red", .7), "gold": (BN + "sponge_gold", .9), "flags": (BN + "flags", .85), "salt": (BN + "salt", .8), "teal": (BN + "canal", .95), "new": (BN + "bone_new", .85)}, walls={"wall": (BN + "wall", .5), "wall_red": (BN + "wall_red", .8)},
     glows=[("red", (255, 70, 60), 4.0, .22), ("deep", (255, 60, 50), 6.0, .3), ("gold", (255, 200, 90), 5.0, .24), ("new", (255, 170, 160), 5.0, .18), ("sponge", (255, 220, 180), 3.0, .1), ("salt", (120, 230, 255), 4.0, .2), ("teal", (90, 230, 255), 5.0, .26), ("bone", (255, 236, 200), 3.0, .1), ("flags", (255, 215, 150), 4.0, .14)],
-    bosses=[(35, 111, "Splint Number Nine"), (33, 54, "The Red, Coming Back"), (103, 32, "What Knits at Night"), (113, 95, "Doctor Achterberg, Who Set the Leg"), (175, 56, "What's Making Him Better"), (108, 150, "The Ache")], final="What's Making Him Better",
+    bosses=[(35, 111, "Splint Number Nine"), (33, 54, "The Returning Red"), (103, 32, "The Night Knitter"), (113, 95, "Doctor Achterberg"), (175, 56, "The Mending Marrow"), (108, 150, "The Ache")], final="The Mending Marrow",
     dressing=[*each(9, ("na_scaffold_tower", 20, 100), ("na_scaffold_tower", 52, 126)), *each(4, ("ip_candelabra", 101, 88), ("ip_candelabra", 125, 88), ("ip_candelabra", 101, 106), ("ip_candelabra", 125, 106)), *each(5, ("cs_camp_kettle", 36, 154)), *each(8, ("bn_spine", 162, 46), ("bn_spine", 188, 70))], bits=[], chests=[(52, 98), (122, 20), (120, 156)],
 )
 PLANS[EAR] = dict(
@@ -53,17 +53,17 @@ PLANS[EAR] = dict(
            "The Round Window": room(lobes((62, 24, 27, 15)), "old", edge=[("bn_crystals", 4), ("bn_rack", 5)]), "_r1": room(lobes((62, 24, 19, 11)), "bone", **_bare), "_r2": room(lobes((62, 24, 12, 7)), "teal", **_bare), "_r3": room(lobes((62, 24, 6, 3.6)), "bone", **_bare)},
     links=[([(62, 92), (62, 72)], 10, "old"), ([(44, 62), (28, 50)], 10, "bone"), ([(80, 62), (96, 50)], 10, "bone"), ([(26, 38), (42, 28)], 10, "bone"), ([(98, 38), (82, 28)], 10, "bone")],
     pools=[(20, 46, 4, 3, 0), (104, 46, 5, 3, 0)], water=("moonglade/ground/mg_lake_mid", 1.0, "moonglade/ground/mg_lake_mid", .8), solid_pools=0.6, floors={"bone": (BN + "bone", .9), "old": (BN + "bone_old", .9), "flags": (BN + "flags", .85), "teal": (BN + "canal", .9)}, walls={"wall": (BN + "wall", .45)},
-    glows=[("bone", (255, 236, 200), 3.0, .12), ("teal", (100, 240, 230), 5.0, .26), ("flags", (255, 224, 170), 4.0, .16), ("old", (240, 210, 170), 3.0, .1)], bosses=[(62, 24, "The Earwig, Fully Grown")], final="The Earwig, Fully Grown", fixed_spawns=False, dressing=[], bits=[], chests=[(16, 38), (108, 38)],
+    glows=[("bone", (255, 236, 200), 3.0, .12), ("teal", (100, 240, 230), 5.0, .26), ("flags", (255, 224, 170), 4.0, .16), ("old", (240, 210, 170), 3.0, .1)], bosses=[(62, 24, "The Giant Earwig")], final="The Giant Earwig", fixed_spawns=False, dressing=[], bits=[], chests=[(16, 38), (108, 38)],
 )
 PLANS[KNUCKLE] = dict(
     seed=7003,
     rooms={"The Gap": room(rect(42, 78, 74, 100, 6), "old", edge=[("bn_rack", 4)]), "The Cup": room(poly((16, 58), (30, 46), (86, 46), (100, 58), (92, 74), (24, 74)), "bone", edge=[("bn_arch", 7), ("bn_heap", 4)]), "_wear": room(rect(28, 57, 88, 62, 1), "new", **_bare), "The Ball": room(lobes((58, 24, 34, 15)), "bone", edge=[("bn_arch", 7), ("bn_crystals", 4)]), "_ball": room(lobes((58, 24, 22, 9)), "flags", **_bare), "_mid": room(lobes((58, 24, 10, 5)), "salt", **_bare)},
     links=[([(58, 86), (58, 68)], 10, "old"), ([(34, 52), (34, 34)], 9, "bone"), ([(82, 52), (82, 34)], 9, "bone")],
     pools=[(26, 68, 4, 2, 0), (92, 64, 4, 3, 0)], water=("moonglade/ground/mg_lake_mid", 1.0, "moonglade/ground/mg_lake_mid", .8), solid_pools=0.6, floors={"bone": (BN + "bone", .9), "old": (BN + "bone_old", .9), "new": (BN + "bone_new", .8), "flags": (BN + "flags", .85), "salt": (BN + "salt", .8)}, walls={"wall": (BN + "wall", .45)},
-    glows=[("bone", (255, 236, 200), 3.0, .12), ("new", (255, 190, 180), 4.0, .14), ("salt", (190, 250, 240), 5.0, .22), ("flags", (255, 224, 170), 4.0, .16)], bosses=[(58, 24, "What Cracks the Knuckles")], final="What Cracks the Knuckles", fixed_spawns=False, dressing=[], bits=[], chests=[(24, 54), (94, 72)],
+    glows=[("bone", (255, 236, 200), 3.0, .12), ("new", (255, 190, 180), 4.0, .14), ("salt", (190, 250, 240), 5.0, .22), ("flags", (255, 224, 170), 4.0, .16)], bosses=[(58, 24, "The Knuckle Cracker")], final="The Knuckle Cracker", fixed_spawns=False, dressing=[], bits=[], chests=[(24, 54), (94, 72)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-OR, SP, MO, KN, BE = "Orderly in a Red Apron", "Splint That's Had Enough", "Red Coming Up Through the Floor", "Knitter in the Struts", "Beetle That Got Into the Warm"
+OR, SP, MO, KN, BE = "Orderly in a Red Apron", "Snapping Splint", "Rising Marrow", "Knitter in the Struts", "Marrow Beetle"
 TRASH = {MARROW: [(34, 158, 49, (BE, BE, OR, BE)), (34, 138, 49, (OR, SP, OR, BE)), (18, 110, 49, (SP, OR, OR, SP)), (52, 108, 49, (OR, OR, SP, BE)), (32, 82, 49, (BE, MO, BE, MO)), (18, 58, 49, (MO, MO, OR, MO)), (48, 46, 49, (MO, BE, MO, MO)), (68, 36, 49, (KN, MO, KN, BE)), (90, 38, 49, (KN, KN, BE, KN)), (118, 26, 49, (KN, KN, MO, KN)),
                   (110, 62, 50, (OR, KN, OR, SP)), (92, 98, 50, (OR, OR, SP, OR)), (134, 92, 50, (SP, OR, SP, OR)), (112, 128, 50, (BE, MO, BE, KN)), (150, 82, 50, (OR, MO, SP, MO)), (162, 66, 50, (MO, KN, MO, OR)), (186, 80, 50, (MO, MO, KN, MO, KN))]}
 

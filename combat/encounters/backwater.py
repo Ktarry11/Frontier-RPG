@@ -14,14 +14,14 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("Mags Rustbucket, in the Big Suit")
+@boss("Mags Rustbucket")
 class BigSuit(Patterned):
     MECHS = [M("blow", "Lead Boot Coming Down", at="tank", every=(5, 4), first=3, turns=2, power=(0.8, 2.3), spill=(0.2, 0.45)),
              M("remove", "Bagged", every=(7, 6), first=4, turns=(3, 3), free=(0.08, 0.1), dot=(0.16, 0.45), school="physical"),
              M("steal", "Finders, Keepers", heroic=True, every=(0, 6), first=5, turns=(0, 2), punish=(0, 8))]
 
 
-@boss("The Shoal, All Together")
+@boss("The Great Shoal")
 class Shoal(Patterned):
     KIT = (0.62, 0.72)                      # magic goes through a tank's armour
     MECHS = [M("row", "Turns All at Once", every=(5, 4), first=2, turns=2, power=(0.32, 1.0), school="frost"),
@@ -29,7 +29,7 @@ class Shoal(Patterned):
              M("summon", "More of Them", heroic=True, every=(0, 7), first=4, creature="Hill Herring", count=(0, 2), hp=(0, 0.05), damage=(0, 0.55))]
 
 
-@boss("Captain Oakes, Still Going Down")
+@boss("Captain Oakes")
 class CaptainOakes(Patterned):
     KIT = (0.78, 0.95)
     MECHS = [M("soak", "Abandon Ship", every=(6, 5), first=3, turns=2, power=(0.7, 2.1), school="shadow"),
@@ -37,7 +37,7 @@ class CaptainOakes(Patterned):
              M("wall", "No Quarter", heroic=True, every=(0, 6), first=5, power=(0, -0.6), turns=2, thorns=(0, 0.25))]
 
 
-@boss("Old Mother Tarn, Who Wants It Back")
+@boss("Old Mother Tarn")
 class OldMotherTarn(Patterned):
     KIT = (0.68, 0.84)                      # magic goes through a tank's armour
     PHASES = (0.4,)

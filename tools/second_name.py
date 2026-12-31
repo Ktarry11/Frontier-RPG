@@ -224,11 +224,11 @@ FIGHTS = {
     "the_gunner": dict(zone="Northern Tanaris", door="Steamwheedle Port", level=43, waves=[["Drownbell Deckhand", "Drownbell Powdermonkey", "Drownbell Deckhand"], ["Marl Oxley, Gunner of the Drownbell"]], where="the beach where the guns are drying",
                        intro="He's telling it again. He holds his arms out for the range, and he shuts one eye, and he does the noise, and somebody laughs. Then he sees who they're not laughing at.",
                        between=["\"You're dead,\" says Oxley. He's backed up against the gun. \"I put you down myself. I saw the light go out.\""], won="The gun goes over on its side in the sand, and the next wave comes up and fills it."),
-    "the_wall": dict(zone="Eastern Plaguelands East", door="Light's Hope Chapel", level=55, waves=[["Darrowshire Ghoul", "Darrowshire Ghoul", "Scar Bone Construct"], ["Scar Bone Construct", "Darrowshire Ghoul", "Darrowshire Ghoul", "Darrowshire Ghoul"], ["Old Hungry, Who Walks in the Middle"]], where="the low place in the wall",
+    "the_wall": dict(zone="Eastern Plaguelands East", door="Light's Hope Chapel", level=55, waves=[["Darrowshire Ghoul", "Darrowshire Ghoul", "Scar Bone Construct"], ["Scar Bone Construct", "Darrowshire Ghoul", "Darrowshire Ghoul", "Darrowshire Ghoul"], ["Old Hungry"]], where="the low place in the wall",
                      intro="They come up the bank without any noise. The girl looks along the line, and she counts. \"Ten,\" she says, as if that settles it.",
                      between=["Somebody asks if that was all of them, and the tauren says that it wasn't.", "The rest of them have stopped, and they're moving apart to let it through. The old man from the well opens his eyes. \"Oh, that's ugly,\" he says, quite cheerfully."],
                      won="There's nothing left coming up the bank. All along the low place people are looking to the left and the right of them, and counting."),
-    "the_toll": dict(zone="Eastern Plaguelands East", door="Light's Hope Chapel", level=60, waves=[["Tyr's Hand Marksman", "Tyr's Hand Houndmaster", "Tyr's Hand Crusader"], ["Tyr's Hand Crusader", "Tyr's Hand Marksman", "Tyr's Hand Crusader", "Tyr's Hand Houndmaster"], ["Garrick Sloane, Who Wasn't"]], where="the chain across the south road",
+    "the_toll": dict(zone="Eastern Plaguelands East", door="Light's Hope Chapel", level=60, waves=[["Tyr's Hand Marksman", "Tyr's Hand Houndmaster", "Tyr's Hand Crusader"], ["Tyr's Hand Crusader", "Tyr's Hand Marksman", "Tyr's Hand Crusader", "Tyr's Hand Houndmaster"], ["Garrick Sloane"]], where="the chain across the south road",
                      intro="\"There's a toll,\" says the man at the chain, and he points up at the board. Then he reads it, and he looks at you, and he looks at the two hundred people on the hill behind you.",
                      between=["\"It's only a name!\" Sloane shouts, from the back of them. \"Anybody can have it!\" \"Yes,\" says Marisol. \"That's what it's for.\"", "He's run out of people to stand behind. He takes his coat off, and he folds it, and he picks up a very large sword."],
                      won="He sits down in the road. The first of them's coming down the hill, and she stops in front of him, and she tells him who she is."),
@@ -237,8 +237,8 @@ BOSSES = {
     "Haddo the Collector": ("humanoid_rogue", 14, 1.7, "bandit_human_3", "boss", "physical", ["Silver-Topped Stick", "Adds It Up", "Calls In a Favor"], "Final Notice"),
     "Captain Rhosk": ("humanoid_warrior", 30, 1.9, "syndicate_rogue_2", "boss", "physical", ["Farm-Burner's Axe", "Boot to the Gate", "End of the Week"], "Clears the Yard"),
     "Marl Oxley, Gunner of the Drownbell": ("humanoid_ranged", 43, 2.0, "pirate_bosun", "boss", "fire", ["Swivel Shot", "Powder in the Eyes", "Lights the Short Fuse"], "Best Shooting He's Ever Done"),
-    "Old Hungry, Who Walks in the Middle": ("undead_beast", 55, 2.2, "dw_fused_abomination", "boss", "shadow", ["Hook and Drag", "Breathes Out", "Wants the Middle One"], "Falls On You"),
-    "Garrick Sloane, Who Wasn't": ("humanoid_warrior", 60, 2.4, "bandit_human_6", "boss", "physical", ["Borrowed Sword", "Says It's Yours", "Takes the Toll"], "Everything You're Owed"),
+    "Old Hungry": ("undead_beast", 55, 2.2, "dw_fused_abomination", "boss", "shadow", ["Hook and Drag", "Breathes Out", "Wants the Middle One"], "Falls On You"),
+    "Garrick Sloane": ("humanoid_warrior", 60, 2.4, "bandit_human_6", "boss", "physical", ["Borrowed Sword", "Says It's Yours", "Takes the Toll"], "Everything You're Owed"),
 }
 
 

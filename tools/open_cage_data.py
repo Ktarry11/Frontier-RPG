@@ -30,17 +30,17 @@ ROSTER = {
     "Husk Weevil": _m("beast_fast", 14, 16, "tf_grain_weevil", "beast", "physical", ["Bores In", "Rolls Over You", "Holed"]),
     "Sparrow the Size of a Pony": _m("beast_fast", 14, 16, "vulture_2", "beast", "physical", ["Hops", "Pecks at Your Buttons", "Dust Bath"]),
     "Moult-Wisp": _m("elemental_caster", 14, 16, "elemental_air_3", "caster", "arcane", ["Up Your Nose", "Tickles", "Sneezed On"]),
-    "Red Mite, Full": _m("beast_fast", 14, 16, "mar_rot_beetle", "beast", "nature", ["Little Bite", "Goes Down Your Collar", "Itch"]),
+    "Fat Red Mite": _m("beast_fast", 14, 16, "mar_rot_beetle", "beast", "nature", ["Little Bite", "Goes Down Your Collar", "Itch"]),
     "Water-Dish Newt": _m("beast_large", 14, 16, "crocolisk_2", "bruiser", "physical", ["Snap", "Rolls You in the Shallow End", "Waterlogged"]),
-    "Cat That Got In": _m("beast_large", 16, 18, "panther_4", "bruiser", "physical", ["Pat", "Plays With You", "Clawed"]),
+    "Stray Cat": _m("beast_large", 16, 18, "panther_4", "bruiser", "physical", ["Pat", "Plays With You", "Clawed"]),
     "Nest-Robber": _m("humanoid_rogue", 15, 17, "harpy_2", "warrior", "physical", ["Grab", "Finders", "Raked"]),
     "Bird in the Mirror": _m("elemental_caster", 15, 17, "st_windshear_witch", "caster", "shadow", ["Does What You Do", "Does It Harder", "Bad Luck"]),
     "Bell-Gull": _m("beast_fast", 15, 17, "sdb_wind_shrike", "beast", "nature", ["Shrieks", "Straight for Your Sandwich", "Ears Ringing"]),
-    "Draught Under the Door": _m("elemental_bruiser", 14, 16, "wt_gust_elemental", "bruiser", "frost", ["Cold Ankles", "Slams Something", "Chilled"]),
+    "Chilly Draught": _m("elemental_bruiser", 14, 16, "wt_gust_elemental", "bruiser", "frost", ["Cold Ankles", "Slams Something", "Chilled"]),
     # ---------------------------------------------------------------- rares
-    "Marmalade, Who's Been Watching": _m("beast_large", 18, 18, "ps_boss_cave_lion", "rare", "physical", ["Bats You About", "Lets You Go for a Bit", "Sat On", "She's Not Even Hungry"], mult=1.7),
+    "Marmalade": _m("beast_large", 18, 18, "ps_boss_cave_lion", "rare", "physical", ["Bats You About", "Lets You Go for a Bit", "Sat On", "She's Not Even Hungry"], mult=1.7),
     "Grandmother Mite": _m("beast_fast", 16, 16, "st_beetle_mother", "rare", "nature", ["Big Bite", "All of Her Children", "Bitten Everywhere", "She's Gone Purple"], mult=1.7),
-    "The Budgie Who Stayed": _m("beast_fast", 17, 17, "wt_thunderhawk", "rare", "nature", ["Who's a Pretty Boy", "Rings His Own Bell", "Pecked", "He Was Here First"], mult=1.7),
+    "The Loyal Budgie": _m("beast_fast", 17, 17, "wt_thunderhawk", "rare", "nature", ["Who's a Pretty Boy", "Rings His Own Bell", "Pecked", "He Was Here First"], mult=1.7),
     "The Other You": _m("undead_caster", 17, 17, "rd_hollow_echo", "rare", "shadow", ["Looks Better in That Than You", "Stands Where You're Standing", "Seven Years of It", "Won't Look Away"], mult=1.7),
     # ---------------------------------------------------------------- the Clutch
     "Fledgling With a Big Mouth": _m("beast_fast", 15, 18, "pl_carrion_vulture", "beast", "physical", ["Gape", "MORE", "Swallowed Your Hand"], CLUTCH),
@@ -48,25 +48,25 @@ ROSTER = {
     "Egg-Tipper": _m("beast_fast", 15, 18, "vulture_3", "warrior", "physical", ["Shoulder", "Over You Go", "Tipped"], CLUTCH),
     "Dribble of Yolk": _m("elemental_caster", 16, 18, "ooze_acid_1", "caster", "nature", ["Sticky", "Warm and Horrible", "Set Hard"], CLUTCH),
     "Magpie on Commission": _m("beast_fast", 15, 18, "cs_wrack_roc", "warrior", "physical", ["Takes Your Buckle", "Takes the Other One", "Ten Per Cent"], CLUTCH),
-    "The Weaver, Who Never Finishes": _m("beast_fast", 15, 15, "cv_owl_doctor", "boss", "physical", ["Pulls It Tight", "Unpicks That Bit", "Starts Again"], CLUTCH, 2.4),
+    "The Weaver": _m("beast_fast", 15, 15, "cv_owl_doctor", "boss", "physical", ["Pulls It Tight", "Unpicks That Bit", "Starts Again"], CLUTCH, 2.4),
     "Auntie Magpie": _m("beast_fast", 16, 16, "dw_many_eyed_crow", "boss", "physical", ["Pecks You Over", "What's That You've Got", "Knows What It's Worth"], CLUTCH, 2.4),
-    "Somebody Else's Egg": _m("elemental_bruiser", 16, 16, "golem_stone_2", "boss", "physical", ["Rocks at You", "Comes Back Round", "Gathers Speed"], CLUTCH, 2.4),
-    "What Was Going to Be a Bird": _m("elemental_caster", 17, 17, "st_sap_ooze", "boss", "nature", ["Yellow Hand", "Hasn't Set", "Remembers a Wing"], CLUTCH, 2.4),
-    "The Cuckoo, Who's Been Fed": _m("beast_large", 18, 18, "az_cliff_hippogryph", "boss", "physical", ["Great Big Beak", "Shoves You to the Edge", "Wants Its Dinner"], CLUTCH, 2.7),
-    "The One That Jumped": _m("beast_fast", 18, 18, "sk_thunderbird", "boss", "nature", ["Down It Comes", "Wind Under Both Wings", "Gone Again"], CLUTCH, 2.5),
+    "Strange Egg": _m("elemental_bruiser", 16, 16, "golem_stone_2", "boss", "physical", ["Rocks at You", "Comes Back Round", "Gathers Speed"], CLUTCH, 2.4),
+    "Half-Made Bird": _m("elemental_caster", 17, 17, "st_sap_ooze", "boss", "nature", ["Yellow Hand", "Hasn't Set", "Remembers a Wing"], CLUTCH, 2.4),
+    "The Cuckoo": _m("beast_large", 18, 18, "az_cliff_hippogryph", "boss", "physical", ["Great Big Beak", "Shoves You to the Edge", "Wants Its Dinner"], CLUTCH, 2.7),
+    "The Jumper": _m("beast_fast", 18, 18, "sk_thunderbird", "boss", "nature", ["Down It Comes", "Wind Under Both Wings", "Gone Again"], CLUTCH, 2.5),
     # ---------------------------------------------------------------- inside the Bell
     "Leftover Note": _m("elemental_caster", 14, 16, "wisp_1", "caster", "arcane", ["Hums at You", "A Bit Flat", "Stuck in Your Head"], BELL),
     "Bell-Moth": _m("beast_fast", 14, 16, "wt_leafwing_moth", "beast", "nature", ["Dusty Wings", "Ate the Rope", "Green Dust"], BELL),
     "The Clapper": _m("elemental_bruiser", 17, 17, "um_tolling_bell", "boss", "physical", ["Swings", "Swings Back", "Won't Let It Ring"], BELL, 2.4),
 }
-HEAVY = {"The Weaver, Who Never Finishes": "Needle the Size of You", "Auntie Magpie": "Sharp Word", "Somebody Else's Egg": "Right Over You", "What Was Going to Be a Bird": "Slaps Down", "The Cuckoo, Who's Been Fed": "Open Wide",
-         "The One That Jumped": "Both Feet", "The Clapper": "Quarter To"}
-HEROIC_ONLY = ("The One That Jumped",)
-TABLES = {LAND: {"open_zone": {"Sparrow the Size of a Pony": 4, "Red Mite, Full": 3, "Moult-Wisp": 2}, "subzones": {
-    "The Hook": {"Cat That Got In": 3, "Draught Under the Door": 3}, "The Swing": {"Nest-Robber": 5, "Moult-Wisp": 3}, "The Mirror": {"Bird in the Mirror": 5, "Moult-Wisp": 2, "The Other You": 0},
-    "The Bell": {"Bell-Gull": 5, "Moult-Wisp": 2, "The Budgie Who Stayed": 0}, "The Seed Dish": {"Husk Weevil": 5, "Sparrow the Size of a Pony": 4}, "The Water Dish": {"Water-Dish Newt": 5, "Bell-Gull": 2},
-    "The Perch": {"Cat That Got In": 4, "Sparrow the Size of a Pony": 3, "Marmalade, Who's Been Watching": 0}, "The Open Door": {"Draught Under the Door": 5}, "Husk": None,
-    "The Feather": {"Red Mite, Full": 5, "Moult-Wisp": 4, "Grandmother Mite": 0}, "The Cuttlebone": {"Husk Weevil": 4, "Red Mite, Full": 4}}},
+HEAVY = {"The Weaver": "Needle the Size of You", "Auntie Magpie": "Sharp Word", "Strange Egg": "Right Over You", "Half-Made Bird": "Slaps Down", "The Cuckoo": "Open Wide",
+         "The Jumper": "Both Feet", "The Clapper": "Quarter To"}
+HEROIC_ONLY = ("The Jumper",)
+TABLES = {LAND: {"open_zone": {"Sparrow the Size of a Pony": 4, "Fat Red Mite": 3, "Moult-Wisp": 2}, "subzones": {
+    "The Hook": {"Stray Cat": 3, "Chilly Draught": 3}, "The Swing": {"Nest-Robber": 5, "Moult-Wisp": 3}, "The Mirror": {"Bird in the Mirror": 5, "Moult-Wisp": 2, "The Other You": 0},
+    "The Bell": {"Bell-Gull": 5, "Moult-Wisp": 2, "The Loyal Budgie": 0}, "The Seed Dish": {"Husk Weevil": 5, "Sparrow the Size of a Pony": 4}, "The Water Dish": {"Water-Dish Newt": 5, "Bell-Gull": 2},
+    "The Perch": {"Stray Cat": 4, "Sparrow the Size of a Pony": 3, "Marmalade": 0}, "The Open Door": {"Chilly Draught": 5}, "Husk": None,
+    "The Feather": {"Fat Red Mite": 5, "Moult-Wisp": 4, "Grandmother Mite": 0}, "The Cuttlebone": {"Husk Weevil": 4, "Fat Red Mite": 4}}},
     BELL: {"open_zone": {"Leftover Note": 5, "Bell-Moth": 4}, "subzones": {}}}
 NODES = {"open_cage": {"slots": 18, "active_percent": 0.45, "table": {"ore_tin": 4, "ore_rough_iron": 2, "ore_silver": 1, "herb_mageroyal": 3, "herb_briarthorn": 3, "herb_bruiseweed": 2, "wood_ashwood": 2},
                        "fishing": {"slots": 2, "active_percent": 0.7, "table": {"fish_loch_frenzy": 3, "fish_sagefish": 3}}}}
@@ -82,28 +82,28 @@ def _w(k):
 
 
 POOLS = {
-    "Marmalade, Who's Been Watching": [("Blank Pet Collar", "neck", "of the Tiger", None, A), ("Sharpened Whisker", "main_hand", "of the Monkey", _w("dagger"), A), ("Marmalade's Shed Fur", "back", "of the Champion", _a("cloth"), S),
+    "Marmalade": [("Blank Pet Collar", "neck", "of the Tiger", None, A), ("Sharpened Whisker", "main_hand", "of the Monkey", _w("dagger"), A), ("Marmalade's Shed Fur", "back", "of the Champion", _a("cloth"), S),
                                        ("Cat-Clawed Greaves", "legs", "of the Defender", _a("plate"), S)],
     "Grandmother Mite": [("Shell of a Purple Mite", "off_hand", "of the Defender", _w("shield"), S), ("Itching Mitts", "hands", "of the Hunt", _a("mail"), A), ("Mite-Silk Slippers", "feet", "of the Invoker", _a("cloth"), I), ("Swollen Garnet Ring", "ring", "of the Restorer", None, H)],
-    "The Budgie Who Stayed": [("Budgie's Bell", "off_hand", "of the Prophet", None, H), ("Little Mirror Necklace", "neck", "of the Sorcerer", None, I), ("Bright Blue Hood", "head", "of the Owl", _a("leather"), Y), ("Bow of the Pretty Boy", "ranged", "of the Hunt", _w("bow"), A)],
+    "The Loyal Budgie": [("Budgie's Bell", "off_hand", "of the Prophet", None, H), ("Little Mirror Necklace", "neck", "of the Sorcerer", None, I), ("Bright Blue Hood", "head", "of the Owl", _a("leather"), Y), ("Bow of the Pretty Boy", "ranged", "of the Hunt", _w("bow"), A)],
     "The Other You": [("Your Other Gloves", "hands", "of the Sorcerer", _a("cloth"), I), ("Back-to-Front Breastplate", "chest", "of the Eagle", _a("plate"), X), ("Wand of the Wrong Hand", "ranged", "of the Invoker", _w("wand"), I), ("Long-Lost Ring", "ring", "of the Champion", None, S)],
-    "The Weaver, Who Never Finishes": [("Unfinished Waistcoat", "chest", "of the Monkey", _a("leather"), A), ("Weaver's Long Needle", "main_hand", "of the Owl", _w("dagger"), I), ("One-Ended Sash", "waist", "of the Prophet", _a("cloth"), H), ("Twig-Bound Spaulders", "shoulder", "of the Hunt", _a("mail"), A)],
+    "The Weaver": [("Unfinished Waistcoat", "chest", "of the Monkey", _a("leather"), A), ("Weaver's Long Needle", "main_hand", "of the Owl", _w("dagger"), I), ("One-Ended Sash", "waist", "of the Prophet", _a("cloth"), H), ("Twig-Bound Spaulders", "shoulder", "of the Hunt", _a("mail"), A)],
     "Auntie Magpie": [("Auntie's Everyday Pearls", "neck", "of the Restorer", None, H), ("Unclaimed Family Signet", "ring", "of the Tiger", None, A), ("Silver Fish Slice", "main_hand", "of the Champion", _w("sword_1h"), S), ("Buckle Collection", "waist", "of the Defender", _a("plate"), S)],
-    "Somebody Else's Egg": [("Half a Shell", "off_hand", "of the Defender", _w("shield"), S), ("Heavy Rolling Pin", "two_hand", "of the Champion", _w("mace_2h"), S), ("Eggshell Epaulets", "shoulder", "of the Invoker", _a("cloth"), I), ("Tumbled Boots", "feet", "of the Monkey", _a("leather"), A)],
-    "What Was Going to Be a Bird": [("Wet Plaster Wrap", "wrist", "of the Restorer", _a("cloth"), H), ("Golden Ladle", "main_hand", "of the Physician", _w("mace_1h"), H), ("Yolk-Stained Leggings", "legs", "of the Eagle", _a("mail"), X), ("Half-Winged Robe", "chest", "of the Sorcerer", _a("cloth"), I)],
-    "The Cuckoo, Who's Been Fed": [("Beak-Hafted Greataxe", "two_hand", "of the Champion", _w("axe_2h"), S), ("Eggknocker Staff", "two_hand", "of the Owl", _w("staff"), I), ("Cuckoo-Down Mantle", "shoulder", "of the Restorer", _a("leather"), H), ("Well-Fed Hauberk", "chest", "of the Hunt", _a("mail"), A)],
-    "The One That Jumped": [("First Baby Feather", "off_hand", "of the Invoker", None, I), ("Landing Talons", "feet", "of the Tiger", _a("leather"), A), ("Long Drop Glaive", "two_hand", "of the Hunt", _w("polearm"), A), ("Headfirst Helm", "head", "of the Defender", _a("plate"), S)],
+    "Strange Egg": [("Half a Shell", "off_hand", "of the Defender", _w("shield"), S), ("Heavy Rolling Pin", "two_hand", "of the Champion", _w("mace_2h"), S), ("Eggshell Epaulets", "shoulder", "of the Invoker", _a("cloth"), I), ("Tumbled Boots", "feet", "of the Monkey", _a("leather"), A)],
+    "Half-Made Bird": [("Wet Plaster Wrap", "wrist", "of the Restorer", _a("cloth"), H), ("Golden Ladle", "main_hand", "of the Physician", _w("mace_1h"), H), ("Yolk-Stained Leggings", "legs", "of the Eagle", _a("mail"), X), ("Half-Winged Robe", "chest", "of the Sorcerer", _a("cloth"), I)],
+    "The Cuckoo": [("Beak-Hafted Greataxe", "two_hand", "of the Champion", _w("axe_2h"), S), ("Eggknocker Staff", "two_hand", "of the Owl", _w("staff"), I), ("Cuckoo-Down Mantle", "shoulder", "of the Restorer", _a("leather"), H), ("Well-Fed Hauberk", "chest", "of the Hunt", _a("mail"), A)],
+    "The Jumper": [("First Baby Feather", "off_hand", "of the Invoker", None, I), ("Landing Talons", "feet", "of the Tiger", _a("leather"), A), ("Long Drop Glaive", "two_hand", "of the Hunt", _w("polearm"), A), ("Headfirst Helm", "head", "of the Defender", _a("plate"), S)],
     "The Clapper": [("Jonas's Other Hammer", "two_hand", "of the Champion", _w("mace_2h"), S), ("Slide-Worn Mitts", "hands", "of the Monkey", _a("leather"), A), ("Little Handbell", "off_hand", "of the Restorer", None, H), ("Bronze-Green Bracers", "wrist", "of the Eagle", _a("mail"), X)],
 }
 LORE = {
     CLUTCH: "She laid six, and there's one left that's warm. The nest was only as big as a cart when she went. They've kept on building it, because the thing in the middle of it keeps on growing, and it never stops being hungry, and everybody in Husk thinks that it's hers.",
     BELL: "It's only a little bell, for a bird to play with. It'd hold a church. It's meant to ring when she comes home, and somebody ought to go up and find out why it hasn't.",
-    "The Weaver, Who Never Finishes": "He's been building that nest since the day that she left, and he's got it nearly right a hundred times. If you're standing in a line then he'll take it for a loose thread.",
+    "The Weaver": "He's been building that nest since the day that she left, and he's got it nearly right a hundred times. If you're standing in a line then he'll take it for a loose thread.",
     "Auntie Magpie": "She minds the eggs, and she minds your watch as well, and your spoons. She'll have the next thing that you were going to do, too, if you leave it lying about.",
-    "Somebody Else's Egg": "It isn't hers, and it isn't the cuckoo's. Nobody's come for it, and it's very round, and the floor slopes.",
-    "What Was Going to Be a Bird": "It got as far as a wing, and then the shell cracked and let the cold in. It doesn't mean you any harm. It only wants to hold on to something.",
-    "The Cuckoo, Who's Been Fed": "It opens its mouth, and you want to put something in it. You can't help it. That's all that a cuckoo is, when you get down to it. It's had a town's dinner every day for eleven years, and it's got its eye on the town.",
-    "The One That Jumped": "It pushed five eggs over the side, and one of them hatched on the way down. It's been back every winter since to have a look at the nest, and this time there's somebody in the way.",
+    "Strange Egg": "It isn't hers, and it isn't the cuckoo's. Nobody's come for it, and it's very round, and the floor slopes.",
+    "Half-Made Bird": "It got as far as a wing, and then the shell cracked and let the cold in. It doesn't mean you any harm. It only wants to hold on to something.",
+    "The Cuckoo": "It opens its mouth, and you want to put something in it. You can't help it. That's all that a cuckoo is, when you get down to it. It's had a town's dinner every day for eleven years, and it's got its eye on the town.",
+    "The Jumper": "It pushed five eggs over the side, and one of them hatched on the way down. It's been back every winter since to have a look at the nest, and this time there's somebody in the way.",
     "The Clapper": "It's hung there for so long that it's forgotten what it's for. It's got hold of the bell from the inside, and it's sworn that nobody's ever going to make it do that again.",
 }
 TOWN = dict(
@@ -163,10 +163,10 @@ FIGHTS = {
     "oc_dinner_guard": dict(zone=LAND, at=[60, 118], radius=5, level=15, waves=[["Sparrow the Size of a Pony", "Sparrow the Size of a Pony"], ["Sparrow the Size of a Pony", "Husk Weevil", "Sparrow the Size of a Pony"]], where="the west half of the Perch",
                             intro="You put the basket down for a moment. That's all it takes. There's a thump behind you, and another thump, and something says 'Cheep' in a very deep voice.", between=["You've got a loaf in each hand. Here come the ones who heard about it from the others."],
                             won="There's a lot of fluff about. You've still got three hundred and ninety-one loaves, and that'll have to do."),
-    "oc_something_on_the_perch": dict(zone=LAND, at=[134, 118], radius=5, level=17, waves=[["Cat That Got In"], ["Cat That Got In", "Cat That Got In"]], where="the east half of the Perch",
+    "oc_something_on_the_perch": dict(zone=LAND, at=[134, 118], radius=5, level=17, waves=[["Stray Cat"], ["Stray Cat", "Stray Cat"]], where="the east half of the Perch",
                                       intro="Rufus holds up the lamp. There are two green lights at the end of the perch, and they're a yard apart, and then they blink.", between=["That was the quiet one."],
                                       won="The last one washes a paw, as if it was going anyway. Rufus hasn't breathed for some time."),
-    "oc_warm_side": dict(zone=LAND, at=[118, 186], radius=5, level=17, waves=[["Draught Under the Door", "Draught Under the Door"], ["Nest-Robber", "Nest-Robber"], ["Draught Under the Door", "Nest-Robber", "Draught Under the Door"]], where="Mother Hesper's yard, in the south of Husk",
+    "oc_warm_side": dict(zone=LAND, at=[118, 186], radius=5, level=17, waves=[["Chilly Draught", "Chilly Draught"], ["Nest-Robber", "Nest-Robber"], ["Chilly Draught", "Nest-Robber", "Chilly Draught"]], where="Mother Hesper's yard, in the south of Husk",
                          intro="The lamps all lean over at once. Something cold has got in under the door, and it goes straight for the egg.", between=["You can hear wings. Word's got round that there's an egg out, and nobody sitting on it.", "They've stopped taking turns."],
                          won="The lamps stand up straight again. You put both hands on the shell. It's warm, and there's a knock from the inside, and then a long think, and then another one."),
 }
@@ -275,9 +275,9 @@ QUESTS = [
       "Listen to that. It's still going round. You can feel it in your feet.\n\nWe can't ring it yet, though, can we? If she comes home now then she'll find that great thing sat in her nest with five of her eggs on its conscience. I'd not want to be stood near it. I'd not want her to see. You'd better go and tell Ondry, and then you'd better do something about it.",
       B_, nxt="oc_the_cuckoo"),
     Q("oc_the_cuckoo", "The Cuckoo", MAYOR, "Husk-Defender's", 16, 18,
-      "You needn't say it, Lettice came down and told me. I didn't believe her, and then I went up there without a basket, for the first time in eleven years, and I saw how it looked at me. My wife's name was Annis. She gave up her dinners for it, the winter before last. She said that it was only a baby. I'd like you to go into The Clutch, with as many friends as you can find, and I'd like you to put The Cuckoo, Who's Been Fed out of that nest. "
-      "There's something else in there, by the yolk, and we've always called it What Was Going to Be a Bird. Be quick with that one, and don't be rough.",
-      [boss("What Was Going to Be a Bird", C_), boss("The Cuckoo, Who's Been Fed", C_)],
+      "You needn't say it, Lettice came down and told me. I didn't believe her, and then I went up there without a basket, for the first time in eleven years, and I saw how it looked at me. My wife's name was Annis. She gave up her dinners for it, the winter before last. She said that it was only a baby. I'd like you to go into The Clutch, with as many friends as you can find, and I'd like you to put The Cuckoo out of that nest. "
+      "There's something else in there, by the yolk, and we've always called it the Half-Made Bird. Be quick with that one, and don't be rough.",
+      [boss("Half-Made Bird", C_), boss("The Cuckoo", C_)],
       "It'll open its mouth at you. You've got to remember that you don't owe it anything.",
       "You mean that it's gone, and it isn't coming back?\n\nThere's four hundred loaves on that table, and it's dinnertime. I don't know what to do with my hands. Bettony, get the benches out, get all of them out! We're having our dinner!",
       U, elite=True, nxt="oc_one_it_couldnt_lift"),
@@ -395,8 +395,8 @@ QUESTS = [
       C_),
     Q("oc_nobodys_egg", "Nobody's Egg", HESPER, "Hen-Wife's", 16, 18,
       "I get asked about eggs, and I had a good look at the ones in that nest, back when it was new. There's one that I couldn't place. It isn't hers, and I don't think it's the cuckoo's. It's as round as a ball, and it's grey, and it rocks. I put my ear on it, and it was saying a word. I'm not going to tell you what the word was. It's been rolling round that side room for eleven years now, and it's flattened two of my nieces' husbands. "
-      "I don't want it hatched, dear. Go in and see to Somebody Else's Egg before it does it by itself.",
-      [boss("Somebody Else's Egg", C_)],
+      "I don't want it hatched, dear. Go in and see to the Strange Egg before it does it by itself.",
+      [boss("Strange Egg", C_)],
       "If it starts to crack, sing. I don't know why it helps.",
       "It was solid? All the way through?\n\nThen I don't know what laid it, and I don't know what it thought it was. I'll put a bit of it on my windowsill. If it ever says that word again then I'm moving.",
       C_),
@@ -423,7 +423,7 @@ also("oc_how_big", [kill("Sparrow the Size of a Pony", 4, zone=U)], "You'll have
 also("oc_tolliver_net", [kill("Bell-Gull", 5, zone=U)], "And do something about the Bell-Gulls while you're up there. One of them had my lunch, and then it came back for the bag.")
 also("oc_the_last_word", [gather("herb_bruiseweed", 4)], "I'm a bit short of ink, too, now that I think of it. You can boil it up from Bruiseweed, and there's some that grows in the straw.")
 also("oc_nobodys_egg", [kill("Egg-Tipper", 5, zone=C_)], "There are Egg-Tippers in there as well, who learned it off the cuckoo. They've got nothing left to push, so they push each other. I'd see to a few of those.")
-also("oc_the_squeak", [kill("Draught Under the Door", 4, zone=U)], "And you'll want to clear out a Draught Under the Door or two, or they'll blow the oil straight back at you.")
+also("oc_the_squeak", [kill("Chilly Draught", 4, zone=U)], "And you'll want to clear out a Chilly Draught or two, or they'll blow the oil straight back at you.")
 QUESTS += [
     Q("oc_weevil_season", "Weevil Season", LOAM, "Sweeper's", 14, 16,
       "I leave a line of chalk round the seed at night. In the morning there's chalk on their feet, and it goes in one side of the heap, and it comes out of the other. They're having a party in there. They don't even eat most of it! They bore a hole in it, and they sit in the hole, and then they get bored and go and make another one. I've counted, and at this rate we'll be out of seed by the spring and very well off for weevils. "
@@ -434,8 +434,8 @@ QUESTS += [
       U),
     Q("oc_shoo", "Shoo", RUFUS, "Cat-Chaser's", 16, 18,
       "The Mayor had another meeting. I said 'cats', and this time they wrote it down. They've given me a budget. It's a ball of wool. I've thought about it, and what I think is that cats don't mind being shouted at, but they do mind being looked at by somebody who's bigger than they are, and I'm not. You've got a sword, or whatever that is, and you've got a way of standing. "
-      "Would you go along the Perch, and up round the Hook, and see off every Cat That Got In that you come across?",
-      [kill("Cat That Got In", 5, zone=U)],
+      "Would you go along the Perch, and up round the Hook, and see off every Stray Cat that you come across?",
+      [kill("Stray Cat", 5, zone=U)],
       "Take the wool. I don't know what you'd do with it, but I had to sign for it.",
       "That's five fewer. I've put it in the book, under 'Cats, gone'.\n\nThe ginger one came and sat next to me while I was writing it. She put one paw on the page. I didn't write anything else until she'd left.",
       U, requires_quests=["oc_something_on_the_perch"]),
@@ -447,9 +447,9 @@ QUESTS += [
       "It's had all three, and it's gone to sleep with its head on the wrong way round.\n\nI've called it Admiral. It looked at me when I said it. I've had four husbands who never did that.",
       U),
     Q("oc_bitten", "Bitten", BRAM, "Bitten", 14, 16,
-      "Don't sit on that one. I've had to take back nine quilts this week, and it's the same every time. They get into bed, and it's lovely, and then they start to itch, and it's mites. They came in with her feathers, and they've been living on what's left, and they're big enough to have opinions. A hungry one's no trouble. It's when you meet a Red Mite, Full, that you want to worry. They go round, and they go shiny, and they lie in wait. "
+      "Don't sit on that one. I've had to take back nine quilts this week, and it's the same every time. They get into bed, and it's lovely, and then they start to itch, and it's mites. They came in with her feathers, and they've been living on what's left, and they're big enough to have opinions. A hungry one's no trouble. It's when you meet a Fat Red Mite, that you want to worry. They go round, and they go shiny, and they lie in wait. "
       "Have a go at the ones by the big feather, before I run out of people who'll speak to me.",
-      [kill("Red Mite, Full", 7, zone=U)],
+      [kill("Fat Red Mite", 7, zone=U)],
       "Tuck your trousers into your socks. It looks daft, and I don't care.",
       "I slept right through! I didn't scratch once, and I dreamt about a field.\n\nI've beaten all of the quilts, and I've put lavender in, and I've been round to everybody and said that I'm sorry. Old Nan said that she'd liked the company.",
       U),

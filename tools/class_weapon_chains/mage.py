@@ -72,7 +72,7 @@ QUESTS = [
 ]
 DROPS = {
     "Prince Tortheldrin": ("clwq_staff_of_aethrys", "Empty Staff of Aethrys", "There's a curtain ring still on it.", 1.0, "cb_brass_tube"),
-    "The Hinge": ("clwq_undescribed_light", "Something in a Bag", "It's probably best not to say.", 1.0, "cb_lantern_cap"),
+    "The Hinge": ("clwq_undescribed_light", "Mystery Bag", "It's probably best not to say.", 1.0, "cb_lantern_cap"),
 }
 CREATURES = {
     "Vaelithas, the Last Reader": ("humanoid_caster", 61, 2.4, "dm_boss_kalendris", "boss", "arcane", ["Marginal Note", "Struck From the Page", "Can't Put It Down"], "Licks His Thumb"),

@@ -231,8 +231,8 @@ KINDS["unmapped"] = {
                                      "of somebody's cottage as a shield. The Gilded Golem wants more walls."),
                 ("The Weathervane", "A great iron rooster on a twisted post creaks toward you, the wind turning round "
                                     "it. The Weathervane points at you and stops."),
-                ("The First Who Followed", "A tired traveller with a walking stick comes up the path. Behind him his "
-                                           "shadow stands up off the ground on its own. The First Who Followed has "
+                ("The First Follower", "A tired traveller with a walking stick comes up the path. Behind him his "
+                                           "shadow stands up off the ground on its own. The First Follower has "
                                            "finally caught up with you.")],
     "news": "Something has come through from the Unmapped and gathered at the edge of town. Lights are drifting "
             "over the grass, and nobody's sure where they came from.",

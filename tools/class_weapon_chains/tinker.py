@@ -20,7 +20,7 @@ FORMS = [
          "It ticks, and after a while so do they, and after a while you stop hearing it."),
     form("long_spanner", "Mechanics", "Brasswyrm, the Long Spanner", "two_hand", "polearm", "melee_dps", ("gear_epic_polearm_1", .1, 1.2, 1.1), {"agility": 152, "stamina": 66}, {"crit_chance_physical": 70, "haste": 30},
          lambda g: proc("weapon_swing", 13, 4, f"Your weapon strikes have a chance to undo a bolt that mattered: the target loses {round(700 * g)} armor for 4 turns, and you gain {round(40 * g)} Haste Rating for 4 turns.",
-                        curse("loose_bolt", "Something's Come Loose", 4, armor=-round(700 * g)), buff("well_oiled", "Well Oiled", 4, haste=round(40 * g))),
+                        curse("loose_bolt", "Loose Parts", 4, armor=-round(700 * g)), buff("well_oiled", "Well Oiled", 4, haste=round(40 * g))),
          "Righty tighty, lefty not your problem anymore."),
 ]
 QUESTS = [

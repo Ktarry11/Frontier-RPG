@@ -484,7 +484,7 @@ class ForgemasterIlvane(ForgeBoss):
         unwarn(self.engine, "uf_reforge")
 
 
-@boss("Thrundvar, the Engine That Hungers")
+@boss("Thrundvar")
 class Thrundvar(ForgeBoss):
     """The Hunger drains whoever has the most to give. From two thirds its conduits feed it every turn they stand; from
     a third it overloads, and the clock runs. Once, at the very end, it won't stop."""

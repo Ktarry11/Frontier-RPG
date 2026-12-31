@@ -30,14 +30,14 @@ LETTERS, NPCS = [], []
 
 ITEMS = {
     "wreck_nail": ("Copper Nail", "It's bent, and it's green, and it's good for another hundred years.", ["Hush-Boy Diver", "Jelly Going Nowhere"]),
-    "late_card": ("Birthday Card, Late", "'Now you are six.' She'll be nineteen.", ["Loose Leaf", "Postman's Dog"]),
-    "soot_story": ("Bit of Soot With Something to Say", "It's trying to spell a name on the inside of your hand.", ["Soot Curl", "Runoff"]),
+    "late_card": ("Late Birthday Card", "'Now you are six.' She'll be nineteen.", ["Loose Leaf", "Postman's Dog"]),
+    "soot_story": ("Whispering Soot", "It's trying to spell a name on the inside of your hand.", ["Soot Curl", "Runoff"]),
     "dropped_fare": ("Four Coppers in a Twist of Paper", "It says 'for the ferry' on it.", ["Bedwater Snapper", "Mud-Lark Leech"]),
-    "photo_plate": ("Glass Plate, Scratched", "There's somebody on it, waving. You can't make out who.", ["Reflection, Loose", "Salt-Cutter"]),
+    "photo_plate": ("Scratched Glass Plate", "There's somebody on it, waving. You can't make out who.", ["Loose Reflection", "Salt-Cutter"]),
     "good_wool": ("Wool Off a Strayed Ram", "It's got burrs in it, and a bell, and half a sandwich.", ["Strayed Ram", "Pale Mole"]),
     "napkin": ("Stolen Napkin", "It's embroidered, 'A PRESENT FROM TOLLA'.", ["Bluefen Fisher", "Bluefen Tide-Talker"]),
     "star_case": ("Empty Star Case", "The lock's been broken from the inside.", ["Star-Taker", "Bailiff of the Count"]),
-    "whisker": ("Baby Feather", "It's as long as you are, and it's extremely soft.", ["Nest-Robber", "Cat That Got In"]),
+    "whisker": ("Baby Feather", "It's as long as you are, and it's extremely soft.", ["Nest-Robber", "Stray Cat"]),
     "kettle_lid": ("Kettle Lid", "It fits nothing that you've ever owned.", ["Blackwood Warrior", "Reef Crawler"]),
 }
 
@@ -64,7 +64,7 @@ QUESTS = [
     q("nobodys_dogs", "The Dog and the Postman", "un_gate_e", "undelivered", 26, 2,
       "You got the Postmaster out of his chair, and you got the doors open, and I've been on the round ever since, and it's grand. I've done eleven miles before breakfast, and I'm as brown as a boot.\n\nIt's the dogs. They've been waiting for years. They'd got nobody to bark at. You could see it in them, they'd gone all flat. And now there's forty of us going up and down, and they can't *believe* it. It's the best thing that's ever happened to them. They've eaten four pairs of trousers since Monday. "
       "I don't blame them, and I don't want any of them hurt that can be helped. But there's a pack out by the inkwells that's gone past barking, and there's the one that's had nine of us. He wants to be told.",
-      [kill("Postman's Dog", 7, "undelivered"), boss("Rex, Who's Had Nine Postmen", "undelivered")],
+      [kill("Postman's Dog", 7, "undelivered"), boss("Rex", "undelivered")],
       "Take a sausage. It won't help, but it's kind.",
       "You can hear the difference. That's a proper bark, that. That's 'I know who you are, and I'm going to tell everybody.'\n\nI had one follow me the whole way round this morning. He carried a parcel. He got to the end, and he gave it to the wrong house, and he looked so pleased that I've left it."),
     # ------------------------------------------------------------------------------------------------ the shadow and the herd
@@ -84,13 +84,13 @@ QUESTS = [
     q("wave_back", "Somebody, Waving", "oll_photo", "salt_mirror", 34, 1,
       "I've got four thousand plates now. I take one of anybody who asks me, and I've never charged for it. They're all in the cold room, in rows, and I had a woman come in last month who'd walked from the Barrens, because she'd heard that I had her brother. And I did! He was wearing a silly hat. She stayed for three hours.\n\nThe Loose Ones got in on Sunday. They don't mean anything, they're only reflections that've come unstuck. They saw all those faces, and I suppose that they thought it was a sort of a party. They took about two dozen, and they've been going round out there wearing them. "
       "They're the ones that I hadn't put a name on yet. I don't know who they are. That's why I want them.",
-      [fetch("photo_plate", 8), kill("Salt Crust, Walking", 5, "salt_mirror")],
+      [fetch("photo_plate", 8), kill("Walking Salt Crust", 5, "salt_mirror")],
       "Hold them by the edges, please. If they wave at you, it's all right to wave back.",
       "That's twenty-three, and there's one that isn't mine at all. I never took this. That one's *me*. I'm out on the salt with the tripod, from behind.\n\nSo somebody out there's got a camera, then. It's really very good. They've waited for the light.", None, POOL="salt"),
     q("float_her", "Nails for Forty Ships", "wav_carpenter", "standing_sea", 36, 1,
       "There's forty ships in here. I always said that I could float the lot of them, if somebody'd only give me something to float them on. I said it to everybody. It was my joke.\n\nIt's not a joke now. The thing's moved. You'll have felt it, as you came in, there's a bit of a lean on the floor. That wave's thinking about it. It might be this year, and it might be a hundred, but it's going to come down one day, nice and slow, and there's going to be sea here, and I've got forty ships with holes in them, and there's a family living in every one. "
       "I've done nine. It's nails that I'm short of. It wants to be copper, or it'll go off like a biscuit. Those Hush Boys have got sacks of it that they've pulled out of our own hulls.",
-      [fetch("wreck_nail", 8), kill("Shark, Turning Left", 5, "standing_sea")],
+      [fetch("wreck_nail", 8), kill("Circling Shark", 5, "standing_sea")],
       "I'll straighten them. I've got a rock, and I've got a lot of evenings.",
       "That's Britta's done, and that's number ten. I gave her a knock, and she sounded like a drum.\n\nI've told them all to keep a bag packed. And Kaleo's been round. He's asked if I could do him a board. I said, 'It's eleven hundred feet high, son.' He said, 'I know.' I've never seen anybody so happy.", None, POOL="wave"),
     q("after_you", "Forty Napkins", "dwm_nurse", "brackenwall_village", 37, 1,

@@ -28,39 +28,39 @@ ROSTER = {
     "Sky Ray": _m("beast_large", "th_sky_ray", "beast", "arcane", ["Wing Tip", "Long Thin Tail", "Comes Up From Under"]),
     "Rack Raven": _m("beast_fast", "th_ragged_raven", "beast", "physical", ["Goes for the Shiny Bits", "Heavy Black Beak", "Calls the Rest of Them"]),
     "Fell Ram": _m("beast_large", "th_thunder_ram", "beast", "nature", ["Crack of the Horns", "Static in the Wool", "Clears the Path"]),
-    "Rower Who Got Up": _m("humanoid_warrior", "drowned_sailor_2", "warrior", "frost", ["Oar Handle", "Cold Grip", "Keeps the Stroke"]),
-    "Bailer Who Got Up": _m("humanoid_caster", "drowned_sailor_3", "caster", "frost", ["Bucket of the Deep", "Weed Round Your Ankles", "Still Bailing"]),
+    "Risen Rower": _m("humanoid_warrior", "drowned_sailor_2", "warrior", "frost", ["Oar Handle", "Cold Grip", "Keeps the Stroke"]),
+    "Risen Bailer": _m("humanoid_caster", "drowned_sailor_3", "caster", "frost", ["Bucket of the Deep", "Weed Round Your Ankles", "Still Bailing"]),
     "Hookman of Skarde's": _m("humanoid_warrior", "th_berserker", "warrior", "physical", ["Gaff Hook", "Big Wet Boot", "Holds You Up by the Belt"]),
     "Gutter of Skarde's": _m("humanoid_warrior", "th_flenser", "warrior", "physical", ["Gutting Knife", "Throws a Fish at You", "Slippery Hands"]),
-    "The One He Told Them About": _m("beast_large", "th_rare_ray", "rare", "arcane", ["Old Hook Still In", "Shadow the Size of the Harbor", "Knows About Bait", "Dives and Takes You With It"], mult=1.9),
+    "The Beast From His Stories": _m("beast_large", "th_rare_ray", "rare", "arcane", ["Old Hook Still In", "Shadow the Size of the Harbor", "Knows About Bait", "Dives and Takes You With It"], mult=1.9),
     "Old Thunderhoof": _m("beast_large", "th_rare_ram", "rare", "nature", ["Rolls Down the Fell", "Horn Full of Weather", "Stamps Twice", "Doesn't Care for Company"], mult=1.9),
     "Grandfather Herring-Thief": _m("beast_fast", "th_rare_eagle", "rare", "physical", ["Took a Man's Hat Once", "Beak Like a Plow", "Drops You to See if You'll Crack", "Won't Share"], mult=1.9),
     # ---------------------------------------------------------------- the Upturned Keel
     "Oarsman of the Keel": _m("humanoid_warrior", "drowned_sailor_1", "warrior", "frost", ["Swings the Oar", "Salt in the Wound", "In Time With the Rest"], KEEL),
     "Lookout of the Keel": _m("humanoid_caster", "drowned_sailor_3", "caster", "frost", ["Sees You Coming", "Lantern Full of Water", "Points at You"], KEEL),
-    "What Lives in the Bilge": _m("beast_large", "abyss_trench_hagfish", "beast", "nature", ["Round Mouth", "Slime", "Ties Itself Round You"], KEEL),
+    "The Bilge Beast": _m("beast_large", "abyss_trench_hagfish", "beast", "nature", ["Round Mouth", "Slime", "Ties Itself Round You"], KEEL),
     "Keel-Wight": _m("elemental_caster", "abyss_drowned_deepcaller", "caster", "shadow", ["Cold Off the Bottom", "Speaks Your Name Wrong", "No Air in Here"], KEEL),
     "Skarde Hook-Hand": _m("humanoid_warrior", "th_captain", "boss", "physical", ["The Hook", "The Other Hand", "Weighs You Up"], KEEL, 2.6),
     "The Hand on the Rope": _m("elemental_bruiser", "th_spare_drowning_hand", "boss", "frost", ["Closes", "Rings the Bell", "Drags It Tight"], KEEL, 2.6),
-    "The Bench That Kept Rowing": _m("elemental_caster", "th_spare_elders", "boss", "frost", ["Pull", "And Pull", "And Pull Again"], KEEL, 2.7),
+    "The Rowing Bench": _m("elemental_caster", "th_spare_elders", "boss", "frost", ["Pull", "And Pull", "And Pull Again"], KEEL, 2.7),
     "The Eel in the Mast-Step": _m("beast_large", "abyss_gulper_eel", "boss", "nature", ["Swallows the Lamp", "Whole Length of It", "Thrashes"], KEEL, 2.6),
-    "Hraudung, Who Wouldn't Turn Back": _m("humanoid_caster", "th_spare_tethys", "boss", "frost", ["Order of the Day", "Weight of the Water", "Goes Down With You"], KEEL, 2.9),
+    "Hraudung": _m("humanoid_caster", "th_spare_tethys", "boss", "frost", ["Order of the Day", "Weight of the Water", "Goes Down With You"], KEEL, 2.9),
     "The Ebb": _m("elemental_caster", "abyss_smoker_elemental", "boss", "arcane", ["Takes the Floor Away", "Long Pull Outward", "Nothing Under You"], KEEL, 2.8),
     # ---------------------------------------------------------------- the caves
     "Crusted Thing": _m("elemental_bruiser", "th_sand_statue", "warrior", "nature", ["Salt Fist", "Flakes", "Shuts Its Arms"], CELLAR),
     "Cellar Raven": _m("beast_fast", "th_ragged_raven", "beast", "shadow", ["Had the Eyes Out of the Cod", "Flaps in Your Face", "Knows Where the Door Is"], CELLAR),
-    "The Cook Who Went for a Barrel": _m("humanoid_warrior", "th_cook", "boss", "nature", ["Ladle", "Pinch of Salt", "Nobody Leaves Hungry"], CELLAR, 2.4),
+    "The Missing Cook": _m("humanoid_warrior", "th_cook", "boss", "nature", ["Ladle", "Pinch of Salt", "Nobody Leaves Hungry"], CELLAR, 2.4),
     "Pool Otter": _m("beast_fast", "th_silver_otter", "beast", "physical", ["Two at Once", "Slaps the Water", "Took Your Boot"], BELL),
     "Ringing in the Water": _m("elemental_caster", "abyss_whisper_wisp", "caster", "arcane", ["Low Note", "Goes Through Your Teeth", "And the Echo of It"], BELL),
     "Mother of the Holt": _m("beast_large", "th_rare_otter", "boss", "physical", ["Cracks You Like a Mussel", "Rolls Over and Over", "Behind You, Under You"], BELL, 2.4),
 }
-HEAVY = {"Skarde Hook-Hand": "Throws You Back", "The Hand on the Rope": "Makes a Fist", "The Bench That Kept Rowing": "All Nine Together", "The Eel in the Mast-Step": "Down in One", "Hraudung, Who Wouldn't Turn Back": "Hold Your Course", "The Ebb": "All the Way Out",
-         "The Cook Who Went for a Barrel": "Drops the Lid on You", "Mother of the Holt": "Takes You to the Bottom"}
+HEAVY = {"Skarde Hook-Hand": "Throws You Back", "The Hand on the Rope": "Makes a Fist", "The Rowing Bench": "All Nine Together", "The Eel in the Mast-Step": "Down in One", "Hraudung": "Hold Your Course", "The Ebb": "All the Way Out",
+         "The Missing Cook": "Drops the Lid on You", "Mother of the Holt": "Takes You to the Bottom"}
 HEROIC_ONLY = ("The Ebb",)
 TABLES = {
     LAND: {"open_zone": {"Skar Eagle": 3, "Fell Ram": 2, "Silver Otter": 2, "Rack Raven": 2}, "subzones": {
-        "Skarhavn": None, "Keelshade": None, "The Drying Racks": {"Rack Raven": 6, "Skar Eagle": 3, "Grandfather Herring-Thief": 0}, "The Shingle": {"Rower Who Got Up": 6, "Bailer Who Got Up": 4}, "The Oar": {"Silver Otter": 5, "Skar Eagle": 2}, "The Catch Yard": {"Hookman of Skarde's": 5, "Gutter of Skarde's": 4},
-        "The Quiet Fleet": {"Rower Who Got Up": 4, "Bailer Who Got Up": 5}, "The Pier's End": {"Sky Ray": 6, "Skar Eagle": 3, "The One He Told Them About": 0}, "The High Grass": {"Fell Ram": 6, "Skar Eagle": 2, "Old Thunderhoof": 0}, "The Low Fell": {"Fell Ram": 5, "Rack Raven": 3}}},
+        "Skarhavn": None, "Keelshade": None, "The Drying Racks": {"Rack Raven": 6, "Skar Eagle": 3, "Grandfather Herring-Thief": 0}, "The Shingle": {"Risen Rower": 6, "Risen Bailer": 4}, "The Oar": {"Silver Otter": 5, "Skar Eagle": 2}, "The Catch Yard": {"Hookman of Skarde's": 5, "Gutter of Skarde's": 4},
+        "The Quiet Fleet": {"Risen Rower": 4, "Risen Bailer": 5}, "The Pier's End": {"Sky Ray": 6, "Skar Eagle": 3, "The Beast From His Stories": 0}, "The High Grass": {"Fell Ram": 6, "Skar Eagle": 2, "Old Thunderhoof": 0}, "The Low Fell": {"Fell Ram": 5, "Rack Raven": 3}}},
 }
 _N = {"herb_dreamfoil": 4, "herb_starpetal_bloom": 3, "ore_thorium": 5}
 NODES = {"skarhavn": {"slots": 30, "active_percent": 0.42, "table": _N}}
@@ -76,16 +76,16 @@ def _w(k):
 
 
 POOLS = {
-    "The One He Told Them About": [("Swallowed Fishhook", "main_hand", "of the Tiger", _w("dagger"), A), ("Shadowcut Cape", "back", "of the Monkey", _a("leather"), A), ("Ray-Tail Lash", "ranged", "of the Invoker", _w("wand"), I), ("Greaves of the Long Dive", "feet", "of the Defender", _a("plate"), S)],
+    "The Beast From His Stories": [("Swallowed Fishhook", "main_hand", "of the Tiger", _w("dagger"), A), ("Shadowcut Cape", "back", "of the Monkey", _a("leather"), A), ("Ray-Tail Lash", "ranged", "of the Invoker", _w("wand"), I), ("Greaves of the Long Dive", "feet", "of the Defender", _a("plate"), S)],
     "Old Thunderhoof": [("Thunderhoof's Shed Horn", "off_hand", "of the Restorer", None, H), ("Fell-Wool Mantle", "shoulder", "of the Prophet", _a("cloth"), H), ("Hoof-Struck Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Static-Charged Hide", "chest", "of the Eagle", _a("mail"), Y)],
     "Grandfather Herring-Thief": [("Keelshade Sunday Hat", "head", "of the Sorcerer", _a("cloth"), I), ("Crow's Nest Bow", "ranged", "of the Hunt", _w("bow"), A), ("Fish-Scale Wristguards", "wrist", "of the Eagle", _a("mail"), Y), ("Nest-Lining Ring", "ring", "of the Eagle", None, X)],
     "Skarde Hook-Hand": [("Great Fishhook Axe", "main_hand", "of the Champion", _w("axe_1h"), S), ("Skarde's Belt", "waist", "of the Tiger", _a("leather"), A), ("Weighmaster's Gauntlets", "hands", "of the Champion", _a("plate"), S), ("Undersized Ring", "ring", "of the Monkey", None, A)],
     "The Hand on the Rope": [("Bell-Rope Cord", "waist", "of the Prophet", _a("cloth"), H), ("Rope Hand Pendant", "neck", "of the Defender", None, S), ("Wrung-Out Handwraps", "hands", "of the Sorcerer", _a("cloth"), I), ("Wrist Bell Mace", "main_hand", "of the Restorer", _w("mace_1h"), H)],
-    "The Bench That Kept Rowing": [("Blade of the Ninth Oar", "two_hand", "of the Champion", _w("axe_2h"), S), ("Rower's Shoulders", "shoulder", "of the Tiger", _a("leather"), A), ("Coat of the Same Stroke", "chest", "of the Champion", _a("plate"), S), ("Calloused Gloves", "hands", "of the Eagle", _a("mail"), Y)],
+    "The Rowing Bench": [("Blade of the Ninth Oar", "two_hand", "of the Champion", _w("axe_2h"), S), ("Rower's Shoulders", "shoulder", "of the Tiger", _a("leather"), A), ("Coat of the Same Stroke", "chest", "of the Champion", _a("plate"), S), ("Calloused Gloves", "hands", "of the Eagle", _a("mail"), Y)],
     "The Eel in the Mast-Step": [("Eel-Slick Leggings", "legs", "of the Monkey", _a("leather"), A), ("Undigested Light", "off_hand", "of the Invoker", None, I), ("Mast-Step Wedge", "off_hand", "of the Defender", _w("shield"), S), ("Bilge Coil Necklace", "neck", "of the Sorcerer", None, I)],
-    "Hraudung, Who Wouldn't Turn Back": [("Trident of the Set Course", "two_hand", "of the Invoker", _w("staff"), I), ("Sunken King's Crown", "head", "of the Champion", _a("plate"), S), ("Robe of the Last Order", "chest", "of the Prophet", _a("cloth"), H), ("Keel-Iron Sword", "main_hand", "of the Champion", _w("sword_1h"), S)],
+    "Hraudung": [("Trident of the Set Course", "two_hand", "of the Invoker", _w("staff"), I), ("Sunken King's Crown", "head", "of the Champion", _a("plate"), S), ("Robe of the Last Order", "chest", "of the Prophet", _a("cloth"), H), ("Keel-Iron Sword", "main_hand", "of the Champion", _w("sword_1h"), S)],
     "The Ebb": [("Bottomless Boots", "feet", "of the Tiger", _a("leather"), A), ("Bare Seabed Veil", "back", "of the Sorcerer", _a("cloth"), I), ("Low-Water Ring", "ring", "of the Prophet", None, H), ("High and Dry Legplates", "legs", "of the Defender", _a("plate"), S)],
-    "The Cook Who Went for a Barrel": [("Forty-Seat Ladle", "main_hand", "of the Champion", _w("mace_1h"), S), ("Brined Apron", "chest", "of the Tiger", _a("leather"), A), ("Great Barrel Lid", "off_hand", "of the Defender", _w("shield"), S), ("Pinch of Salt Locket", "neck", "of the Restorer", None, H)],
+    "The Missing Cook": [("Forty-Seat Ladle", "main_hand", "of the Champion", _w("mace_1h"), S), ("Brined Apron", "chest", "of the Tiger", _a("leather"), A), ("Great Barrel Lid", "off_hand", "of the Defender", _w("shield"), S), ("Pinch of Salt Locket", "neck", "of the Restorer", None, H)],
     "Mother of the Holt": [("Otterskin Hood", "head", "of the Monkey", _a("leather"), A), ("Mussel-Cracking Stone", "main_hand", "of the Prophet", _w("mace_1h"), H), ("Slide-Smooth Chain Leggings", "legs", "of the Eagle", _a("mail"), Y), ("Water-Shedding Cloak", "back", "of the Champion", _a("cloth"), S)],
 }
 LORE = {
@@ -94,11 +94,11 @@ LORE = {
     BELL: "Somebody dropped a bell in it. It was meant for the hall, and it was the biggest that they'd ever cast, and four of them were carrying it over the top on a pole. You can still hear it on a still night. The otters like it. They swim down and push it.",
     "Skarde Hook-Hand": "Anything that comes up on a line is catch. That's what he was taught. He'll grant you that some of it talks. His father kept a thing in a jar that could count up to ten, and it was dead by the winter, and nobody wrote a song about it. Now there's a street of them, with washing out. He isn't cruel, by his own lights. He's only sorting.",
     "The Hand on the Rope": "There was a man at the stern whose job it was to hold the bell rope, and to ring it if they were in danger. He was ringing it when they went over. All the rest of him's gone. It's a good hand. It hasn't let go.",
-    "The Bench That Kept Rowing": "It was the ninth bench on the steering side, and they'd rowed together since they were lads. Nobody told them to stop. They know that they're upside down, and that there's no water. If they stop then somebody'll have to be the first to say so.",
+    "The Rowing Bench": "It was the ninth bench on the steering side, and they'd rowed together since they were lads. Nobody told them to stop. They know that they're upside down, and that there's no water. If they stop then somebody'll have to be the first to say so.",
     "The Eel in the Mast-Step": "It came in when it was as thick as a thumb, through the hole where the mast had been. It's comfortable in there. It ate the lamps one after another, as they went by, and it glows a bit now, all the way down.",
-    "Hraudung, Who Wouldn't Turn Back": "He could have. There was a moment when there was still water under her, and ninety men with their oars up, all looking at him. He'd said in front of the whole harbor that he'd bring her round the point on the ebb. He's had six hundred years to think of what he ought to have said instead. It was only two words long, and he's still not going to say it.",
+    "Hraudung": "He could have. There was a moment when there was still water under her, and ninety men with their oars up, all looking at him. He'd said in front of the whole harbor that he'd bring her round the point on the ebb. He's had six hundred years to think of what he ought to have said instead. It was only two words long, and he's still not going to say it.",
     "The Ebb": "There isn't anybody in it. It's just the water going out. But it's gone out over the edge every day since the beginning, and it's taken nine hundred boats, and by now it's got the habit.",
-    "The Cook Who Went for a Barrel": "She said that she'd be two minutes. There were forty for dinner, and the king's brother, and she'd left the pan on. That's a hundred and twelve years ago. She's still got the ladle. She keeps on finding the right barrel, and then she thinks that it could do with a little more salt.",
+    "The Missing Cook": "She said that she'd be two minutes. There were forty for dinner, and the king's brother, and she'd left the pan on. That's a hundred and twelve years ago. She's still got the ladle. She keeps on finding the right barrel, and then she thinks that it could do with a little more salt.",
     "Mother of the Holt": "She's brought up nineteen litters in that pool, and she's taught every one of them to ring the bell. She doesn't mind the giants. They're slow, and they throw fish. It's the new small ones that she can't make out. They're just about the size of something that she'd have to teach the pups to open.",
 }
 #: Kharad looks are places in world/race_registry.py's list: jarl 0 brewer 1 cook 2 smith 3 shipwright 4 skald 5 captain 6 fisherman 7 seer 8 healer 9 gate_guard 10 shieldmaiden 11 ... herder 13 hunter 14 ... carver 17 drummer 18

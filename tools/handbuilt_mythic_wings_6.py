@@ -6,7 +6,7 @@ THE GOOD KETTLE (164x172), the House That Stayed. It's on the hob, and it's as b
 THE UMBRELLA STAND (166x176), the Office of Tomorrow's Weather. It's one umbrella, and it's open, and it's indoors.
     The Hook    The Stick (1 the Doorman, Dripping)    The Canopy (2 the Storm They Filed Away)
 SUNNY SIDE (176x172), the Clutch. She laid six. It's a frying pan.
-    The Handle (1 the Short-Order Cook)    The Pan    The White    The Yolk (2 What Would Have Been the Fifth)
+    The Handle (1 the Short-Order Cook)    The Pan    The White    The Yolk (2 The Fifth Hatchling)
 THE ONE THEY GOT WRONG (168x172), Jaedenar. It's a summoning circle, and there are five points on it, and then there's another one.
     The Chalk Line (1 the Apprentice Who Drew It)    The Circle    The Middle (2 the One Who Came Instead)    The Sixth Point
 THE WISHBONE (150x176), the Marrow Shaft. Somebody's got to have the big half.
@@ -76,7 +76,7 @@ def build(ring, grid, each):
         links=[([(118, 148), (118, 158)], 13, "stone"), ([(118, 146), (118, 106)], 11, "stone"), ([(106, 104), (94, 114), (84, 126)], 9, "stone"), ([(50, 126), (38, 114), (32, 98)], 9, "stone"), ([(104, 90), (92, 74), (82, 58)], 13, "earth"), ([(34, 78), (42, 64), (54, 52)], 9, "earth")],
         pools=[(28, 90, 6, 5, 0)], water=(FE + "river_deep", .6, DW + "black_pond", .8), solid_pools=0.8,
         floors={"stone": (DW + "black_rock", 1.1), "coal": (DW + "black_rock", .6), "earth": (FE + "loam_roots", .62), "root": (WT + "wt_root_bark", .7)}, walls={"wall": (WT + "wt_root_bark", .26)}, glows=[("coal", (255, 140, 70), 3.0, .2)],
-        bosses=[(118, 109, "The Fire She Left Lit"), (74, 42, "What's Come Up Under the House")], final="What's Come Up Under the House",
+        bosses=[(118, 109, "The Unwatched Fire"), (74, 42, "The Cellar Horror")], final="The Cellar Horror",
         dressing=[*each(4, ("ip_barrel_stack", 52, 128), ("ip_barrel_stack", 82, 128), ("fe_nurse_log", 48, 32), ("fe_nurse_log", 96, 52)), *each(3, ("ip_drawers", 66, 126), ("ip_drawers", 74, 126), ("fe_woodpile", 130, 88), ("fe_woodpile", 106, 108))], bits=[], chests=[(48, 138), (18, 96), (100, 30)],
     )
     # ============================================================================================ THE UMBRELLA STAND
@@ -86,7 +86,7 @@ def build(ring, grid, each):
                "The Storm Vault": room(poly((54, 24), (106, 24), (118, 40), (112, 68), (96, 78), (64, 78), (48, 68), (42, 40)), "stone", edge=[("ab_storm_pillar", 5)]), "_eye": room(lobes((80, 50, 22, 17)), "storm", **_bare)},
         links=[([(80, 156), (80, 164)], 13, "stone"), ([(80, 154), (80, 126)], 11, "stone"), ([(56, 120), (42, 112), (30, 104)], 9, "iron"), ([(104, 120), (118, 112), (130, 104)], 9, "iron"), ([(80, 112), (80, 70)], 13, "stone"), ([(26, 72), (34, 58), (50, 52)], 9, "stone"), ([(134, 72), (126, 58), (110, 52)], 9, "stone")],
         pools=[], floors={"stone": (CS + "marble_grid", .42), "iron": (SK + "ab_iron_plates", .56), "storm": (SK + "sk_storm_rock", .7)}, walls={"wall": (SK + "sk_storm_rock", .26)}, glows=[("storm", (150, 190, 255), 4.0, .24)],
-        bosses=[(80, 120, "The Keeper of the Vault"), (80, 50, "The Storm They Locked Up")], final="The Storm They Locked Up",
+        bosses=[(80, 120, "The Keeper of the Vault"), (80, 50, "The Caged Storm")], final="The Caged Storm",
         dressing=[*each(5, ("ab_storm_pillar", 60, 34), ("ab_storm_pillar", 100, 34)), *each(4, ("ip_drawers", 20, 76), ("ip_drawers", 20, 90), ("ip_drawers", 140, 76), ("ip_drawers", 140, 90), ("ab_chain_coil", 58, 126), ("cs_valve_wheel", 102, 114))], bits=[], chests=[(32, 108), (128, 108), (104, 66)],
     )
     # ============================================================================================ SUNNY SIDE
@@ -96,7 +96,7 @@ def build(ring, grid, each):
                "The Third and the Fourth": room(lobes((30, 64, 16, 14)), "moss", edge=[("den_eggshell_pile", 3)]), "The Soft Ground": room(lobes((104, 50, 36, 26), (128, 62, 15, 13)), "moss", edge=[("fe_bone_pile", 4)]), "_pale": room(lobes((104, 50, 19, 13)), "shell", **_bare)},
         links=[([(28, 144), (28, 156)], 11, "rock"), ([(32, 138), (46, 122)], 11, "rock"), ([(68, 116), (84, 126), (102, 130)], 9, "moss"), ([(44, 104), (32, 90), (30, 76)], 9, "moss"), ([(66, 104), (78, 84), (90, 68)], 13, "moss"), ([(42, 58), (58, 46), (74, 46)], 9, "moss"), ([(130, 114), (134, 92), (126, 72)], 9, "moss")],
         pools=[], floors={"rock": (DW + "black_rock", 1.0), "moss": (FE + "moss", .62), "shell": (SK + "sk_white_stone", .7)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("shell", (255, 236, 200), 3.0, .12)],
-        bosses=[(50, 110, "The Egg-Eater"), (104, 50, "What Would Have Been the Fifth")], final="What Would Have Been the Fifth",
+        bosses=[(50, 110, "The Egg-Eater"), (104, 50, "The Fifth Hatchling")], final="The Fifth Hatchling",
         dressing=[*each(5, ("den_eggshell_pile", 60, 106), ("den_eggshell_pile", 26, 58), ("den_eggshell_pile", 90, 40)), *each(4, ("fe_bone_pile", 116, 120), ("cs_bird_nest", 132, 136), ("sf_egg_cluster", 40, 68))], bits=[], chests=[(144, 128), (20, 70), (134, 56)],
     )
     # ============================================================================================ THE ONE THEY GOT WRONG
@@ -108,7 +108,7 @@ def build(ring, grid, each):
                **{f"_p{i}": room(lobes((x, y, 8, 7)), "stone", **_bare) for i, (x, y) in enumerate(pts)}, **_line("chalk", star, 3.0, "red")},
         links=[([(84, 158), (84, 168)], 13, "stone"), ([(84, 150), (84, 136)], 11, "stone"), (_arc(84, 78, 62, 60, 0, 360, 60), 11, "stone"), *[([a, b], 9, "stone") for a, b in zip(star, star[1:])], ([(130, 40), (150, 22)], 7, "red")],
         pools=[], floors={"stone": (DW + "black_rock", .74), "red": (PL + "cathedral_runner", .95)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("red", (255, 70, 50), 3.0, .3)],
-        bosses=[(84, 146, "The Apprentice Who Drew It"), (84, 76, "The One Who Came Instead")], final="The One Who Came Instead",
+        bosses=[(84, 146, "The Careless Apprentice"), (84, 76, "The Wrong Summons")], final="The Wrong Summons",
         dressing=[], bits=[], chests=[(154, 18), pts[1], pts[4]],
     )
     # ============================================================================================ THE WISHBONE
@@ -136,7 +136,7 @@ def build(ring, grid, each):
         rooms={"The Crack": room(lobes((122, 160, 9, 9)), "rock", edge=[]), "The Pilgrims' Ledge": room(lobes((36, 134, 17, 12), (26, 124, 10, 9)), "rock", edge=[]), "The Deep Cut": room(poly((104, 142), (120, 124), (66, 34), (46, 16), (34, 30), (50, 60)), "red", edge=[]), "_floor": room(poly((104, 128), (110, 120), (60, 40), (48, 28), (44, 34), (56, 58)), "blood", **_bare), "The Scorched Shelf": room(lobes((116, 52, 15, 12), (124, 42, 9, 9)), "rock", edge=[])},
         links=[([(122, 160), (122, 170)], 11, "rock"), ([(122, 158), (118, 146), (110, 132)], 11, "rock"), ([(84, 104), (64, 118), (48, 130)], 9, "rock"), ([(86, 74), (100, 62), (110, 56)], 9, "rock"), ([(28, 118), (26, 84), (44, 54)], 9, "rock")],
         pools=[], floors={"rock": (NA + "mu_red_mud", .6), "red": (NA + "mu_red_mud", .85), "blood": (NA + "mu_red_mud", .5)}, walls={"wall": (NA + "mu_red_mud", .26)}, glows=[("blood", (255, 90, 60), 4.0, .26)],
-        bosses=[(116, 140, "The Pilgrim Who Stayed"), (56, 40, "The Blow That's Still Falling")], final="The Blow That's Still Falling",
+        bosses=[(116, 140, "The Pilgrim Who Stayed"), (56, 40, "The Falling Blow")], final="The Falling Blow",
         dressing=[*each(5, ("ashx_orc_hero_tomb", 30, 124), ("ashx_demon_ribcage", 118, 46)), *each(4, ("orc_brazier", 44, 138), ("orc_brazier", 128, 156), ("stv_axe_rack", 26, 138), ("nb_nine_banners", 40, 128), ("sn_cairn", 114, 58)), *each(3, ("fe_bone_pile", 78, 72), ("fe_bone_pile", 96, 106), ("dw_bone_heap", 126, 52), ("fe_bone_pile", 58, 60))], bits=[], chests=[(22, 126), (128, 40), (40, 24)],
     )
     # ============================================================================================ THE LAST DROP
@@ -152,14 +152,14 @@ def build(ring, grid, each):
     return P
 
 
-TL, SU, SC = "Pale Root", "Cellar Stone, Shifting", "Coal Out of the Grate"
-UP, GL, LM = "Rain That Never Fell", "Hailstone Beetle", "Vault Guard, Soaked Through"
+TL, SU, SC = "Pale Root", "Shifting Cellar Stone", "Spilled Coal"
+UP, GL, LM = "Unfallen Rain", "Hailstone Beetle", "Soaked Vault Guard"
 SP, TO, EG = "Rot Out of a Broken Shell", "Bone-Picker Crow", "Shell-Backed Crab"
-CH, HF, KB = "Chalk That Won't Rub Out", "Half of an Imp", "Knee of Something Bigger"
+CH, HF, KB = "Stubborn Chalk", "Half of an Imp", "Giant Knee"
 WG, SX, BG = "Marrow-Mad Gnawer", "Marrow-Sucker", "Living Gristle"
-CT, MO, RT = "Fever Damp", "Corpse Moth", "Lodger Who Never Left"
+CT, MO, RT = "Fever Damp", "Corpse Moth", "Overstaying Lodger"
 RD, SH, TF = "Blood-Red Dust", "Echo of the Charge", "Lost Pilgrim"
-RP, FL, GU = "Dust Where Water Was", "Dry-Mouthed Locust", "Pilgrim Who Drank Too Late"
+RP, FL, GU = "Dry Lakebed Dust", "Dry-Mouthed Locust", "Parched Pilgrim"
 TRASH = {
     KETTLE: [(118, 150, (SU, TL, SU, SC)), (66, 132, (TL, SU, SC, TL)), (110, 110, (SC, SU, TL, SU)), (32, 100, (TL, TL, SU, SC)), (88, 72, (SU, SC, TL, SC)), (46, 50, (SC, TL, SC, SU)), (96, 36, (SU, TL, SC, SU, TL))],
     BROLLY: [(80, 154, (UP, GL, UP, LM)), (62, 118, (GL, UP, LM, GL)), (98, 122, (LM, UP, GL, UP)), (26, 88, (GL, GL, UP, LM)), (134, 88, (UP, LM, GL, LM)), (80, 92, (LM, GL, LM, UP)), (60, 62, (UP, GL, LM, UP, GL))],

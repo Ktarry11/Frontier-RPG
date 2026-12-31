@@ -71,7 +71,7 @@ def build(ring, grid, each):
         links=[([(176, 108), (176, 118)], 13, "silt"), ([(176, 98), (176, 76)], 13, "silt"), ([(86, 66), (86, 46)], 9, "paving"), ([(72, 82), (72, 104)], 9, "paving"), ([(34, 68), (34, 46)], 13, "mosaic")],
         pools=[], floors={"silt": (AZ + "wet_sand", .62), "paving": (SE + "dc_old_paving", .8), "house": (SE + "dc_causeway", .85), "mosaic": (AZ + "drowned_mosaic", .95)}, walls={"wall": (FE + "sea_deep", .42)}, glows=[("mosaic", (130, 240, 235), 4.0, .22), ("house", (255, 214, 150), 2.4, .16), ("paving", (120, 190, 255), 1.4, .08)],
         dressing=[*each(15, ("az_drowned_spire", 34, 28)), *each(7, ("az_drowned_obelisk", 46, 30)), *each(7, ("kf_ancient_column", 25, 24)), *each(7, ("sea_glow_clam", 24, 29)), *each(7, ("kf_ancient_column", 43, 25)), *each(7, ("sea_glow_clam", 22, 38)), *each(7, ("az_drowned_obelisk", 39, 42)), *each(7, ("az_drowned_obelisk", 47, 37)), *each(7, ("kf_ancient_column", 30, 41)), *each(6, ("az_dig_scaffold", 125, 70)), *each(6, ("az_relic_crate", 143, 70)), *each(6, ("az_relic_crate", 124, 78)), *each(6, ("az_dig_scaffold", 144, 78)), *each(7, *[("kf_ancient_column", x, 64) for x in (32, 50, 68, 104, 118)]), *each(5, ("az_dig_cart", 150, 66), ("az_dig_scaffold", 134, 64), ("az_relic_crate", 160, 80), ("sea_glow_clam", 76, 32), ("az_relic_crate", 62, 104))], chests=[(98, 32), (84, 112), (186, 66)],
-        bosses=[(134, 74, "Overseer Szalith, Who Found the Street"), (34, 32, "The Sentinel Nobody Chained")], final="The Sentinel Nobody Chained", bits=[],
+        bosses=[(134, 74, "Overseer Szalith"), (34, 32, "The Unchained Sentinel")], final="The Unchained Sentinel", bits=[],
     )
     # ============================================================================================ THE GRAND SALOON
     P[LINER] = dict(
@@ -81,7 +81,7 @@ def build(ring, grid, each):
         links=[([(84, 156), (84, 170)], 13, "iron"), ([(84, 152), (84, 128)], 11, "iron"), ([(66, 116), (34, 116)], 9, "wood"), ([(102, 118), (136, 118)], 11, "carpet"), ([(136, 46), (102, 44)], 11, "parquet"), ([(26, 98), (30, 64)], 9, "wood")],
         pools=[], floors={"iron": (CV + "g2_24", .8), "carpet": (CV + "g2_33", .72), "wood": (CV + "g1_02", .8), "deck": (CV + "g1_20", .7), "parquet": (CV + "g1_02", 1.0)}, walls={"wall": (FE + "sea_deep", .4)}, glows=[("parquet", (255, 214, 150), 3.6, .2), ("carpet", (255, 190, 150), 1.8, .1), ("deck", (140, 200, 255), 2.0, .12)],
         dressing=[*each(11, ("cv_court_chandelier", 64, 38)), *each(6, ("sm_candelabra", 76, 49)), *each(6, ("sm_stone_column", 71, 50)), *each(6, ("sm_candelabra", 56, 50)), *each(6, ("dm_banquet_w", 58, 36)), *each(6, ("dm_banquet_w", 54, 49)), *each(6, ("dm_banquet_w", 74, 40)), *each(6, ("sm_candelabra", 72, 34)), *each(6, ("sm_stone_column", 51, 42)), *each(5, ("cv_court_desk", 75, 118)), *each(5, ("ip_trunk", 93, 118)), *each(5, ("ip_trunk", 74, 126)), *each(5, ("cv_court_desk", 94, 126)), *each(6, *[("dm_banquet_w", x, y) for x, y in ((32, 24), (98, 26), (34, 62), (96, 62))]), *each(5, *[("md_bed_left", 15, y) for y in (98, 110, 128, 140)]), *each(6, ("cv_rowboat", 150, 50), ("cv_rowboat", 150, 76), ("cv_rowboat", 150, 102), ("dm_stopped_clock", 84, 104))], chests=[(34, 140), (134, 132), (104, 20)],
-        bosses=[(84, 122, "Mister Aldous Hale, Purser"), (64, 42, "Everyone From Below")], final="Everyone From Below", bits=[],
+        bosses=[(84, 122, "Mister Aldous Hale, Purser"), (64, 42, "The Drowned Below")], final="The Drowned Below", bits=[],
     )
     # ============================================================================================ THE HOUSE OF THE NINE
     P[NOES] = dict(
@@ -91,7 +91,7 @@ def build(ring, grid, each):
         links=[([(156, 144), (156, 156)], 13, "paving"), ([(156, 140), (146, 116)], 11, "paving"), ([(100, 108), (62, 108)], 11, "carpet"), ([(34, 96), (30, 62)], 11, "garden"), ([(44, 46), (84, 42)], 11, "tile")],
         pools=[], floors={"paving": (SE + "ab_oaren_paving", .9), "carpet": (CV + "g2_08", .95), "garden": (SE + "dc_glow_meadow", .85), "tile": (SK + "ae_marble_bronze", .8), "gold": (SK + "ae_gold_floor", .9)}, walls={"wall": (FE + "sea_deep", .36)}, glows=[("gold", (255, 206, 120), 6.0, .34), ("tile", (255, 214, 140), 3.0, .16), ("carpet", (255, 210, 150), 2.0, .12), ("garden", (140, 255, 230), 1.8, .1)],
         dressing=[*each(14, ("dc_oaren_lantern_shrine", 120, 40)), *each(6, ("dm_reading_desk", 134, 41)), *each(6, ("dm_reading_desk", 113, 54)), *each(6, ("ab_glow_anemones", 130, 51)), *each(6, ("ab_glow_anemones", 107, 49)), *each(6, ("dc_oaren_lightpost", 111, 38)), *each(6, ("dc_oaren_lightpost", 108, 42)), *each(6, ("dc_oaren_lightpost", 124, 53)), *each(6, ("dm_reading_desk", 130, 36)), *each(7, ("ab_dark_lightpost", 125, 104)), *each(7, ("ab_oaren_shrine", 143, 104)), *each(7, ("ab_oaren_shrine", 124, 112)), *each(7, ("ab_dark_lightpost", 144, 112)), *each(5, *[("md_bed_left", x, y) for y in (98, 118) for x in (22, 34, 46, 58)], ("md_bed_askew", 62, 108)), *each(5, ("ab_oaren_ring", 30, 36), ("ip_bench", 40, 60))], chests=[(20, 108), (18, 60), (152, 50)],
-        bosses=[(134, 108, "Usher Meloue, Who Took Them Their Supper"), (120, 44, "The Ninth Lamp, Still Gold")], final="The Ninth Lamp, Still Gold", bits=[],
+        bosses=[(134, 108, "Usher Meloue"), (120, 44, "The Ninth Lamp")], final="The Ninth Lamp", bits=[],
     )
     # ============================================================================================ THE GIFT HOUSE
     P[GIFTS] = dict(
@@ -101,7 +101,7 @@ def build(ring, grid, each):
         links=[([(96, 156), (96, 170)], 13, "beach"), ([(96, 146), (90, 112)], 9, "marble"), ([(86, 96), (84, 56)], 9, "marble"), ([(48, 50), (28, 74)], 7, "marble"), ([(118, 44), (138, 62)], 7, "marble")],
         pools=[], floors={"beach": (CV + "g1_18", .62), "marble": (AZ + "marble_road", .8), "clover": (MG + "clover", .85), "mosaic": (AZ + "moon_mosaic", .95), "moon": (MG + "star_flowers", 1.0)}, walls={"wall": (CV + "g1_23", .5)}, glows=[("moon", (210, 225, 255), 6.0, .34), ("marble", (200, 215, 255), 2.4, .16), ("mosaic", (190, 205, 255), 2.0, .12), ("beach", (170, 190, 240), 1.2, .06)],
         dressing=[*each(13, ("az_moon_arch", 82, 34)), *each(6, ("mg_moon_crystals", 68, 37)), *each(6, ("mg_moon_crystals", 75, 48)), *each(6, ("ash_elune_statue", 75, 31)), *each(6, ("ash_elune_statue", 89, 46)), *each(6, ("ash_elune_statue", 71, 45)), *each(6, ("pw_pearl_basket", 92, 42)), *each(6, ("pw_pearl_basket", 92, 38)), *each(5, ("mg_moon_crystals", 79, 100)), *each(5, ("mg_lily_cluster", 97, 100)), *each(5, ("mg_lily_cluster", 78, 108)), *each(5, ("mg_moon_crystals", 98, 108)), *each(3, ("ip_crates", 74, 146), ("mg_white_rabbits", 116, 150), ("pw_pearl_basket", 108, 146)), *each(6, ("az_drowned_obelisk", 146, 60))], chests=[(16, 88), (152, 80), (50, 46)],
-        bosses=[(88, 104, "Novice Aelyra, Who Learned Its Name"), (82, 38, "The Moon in the Water, as It Was")], final="The Moon in the Water, as It Was", bits=[],
+        bosses=[(88, 104, "Novice Aelyra"), (82, 38, "The Moon in the Water")], final="The Moon in the Water", bits=[],
     )
     # ============================================================================================ THE ORANGERY
     P[ORANGES] = dict(
@@ -111,7 +111,7 @@ def build(ring, grid, each):
         links=[([(28, 134), (28, 146)], 11, "tile"), ([(28, 118), (34, 88)], 11, "tile"), ([(56, 84), (74, 100), (88, 110)], 9, "wood"), ([(120, 114), (152, 114)], 9, "tile"), ([(158, 84), (156, 54)], 11, "gravel"), ([(56, 72), (76, 56), (94, 42)], 11, "wood")],
         pools=[], floors={"tile": (CV + "g2_08", .8), "wood": (CV + "g1_02", .85), "gravel": (CV + "g2_23", .7), "marble": (CV + "g1_35", .85), "flowers": (CV + "g2_06", .95)}, walls={"wall": (CV + "g2_27", .42)}, glows=[("flowers", (255, 214, 140), 6.0, .3), ("marble", (255, 222, 160), 2.6, .14), ("tile", (170, 200, 255), 1.2, .07)],
         dressing=[*each(15, ("dm_glasshouse_w", 130, 34)), *each(8, ("ps_golden_tree", 140, 35)), *each(8, ("ps_golden_tree", 119, 36)), *each(8, ("dm_planter_w", 135, 48)), *each(8, ("dm_planter_w", 123, 48)), *each(8, ("ps_golden_sapling", 123, 33)), *each(8, ("ps_golden_tree", 138, 30)), *each(5, ("cv_washing", 29, 76)), *each(5, ("cv_rain_drum", 47, 76)), *each(5, ("cv_rain_drum", 28, 84)), *each(5, ("cv_washing", 48, 84)), *each(5, *[("md_bed_left", x, 104) for x in (90, 104, 118)], *[("md_bed_left", x, 122) for x in (90, 118)]), *each(6, ("dm_lamp_w", 150, 82), ("dm_lamp_w", 168, 106), ("dm_lamp_w", 150, 128), ("dm_harp", 20, 70))], chests=[(20, 90), (122, 102), (166, 130)],
-        bosses=[(38, 80, "Mistress Oriane, With All the Keys"), (130, 38, "Lord Ilmaren, Who Gave the Party")], final="Lord Ilmaren, Who Gave the Party", bits=[],
+        bosses=[(38, 80, "Mistress Oriane"), (130, 38, "Lord Ilmaren")], final="Lord Ilmaren", bits=[],
     )
     # ============================================================================================ THE SHUT GALLERY
     P[SCREAM] = dict(
@@ -121,7 +121,7 @@ def build(ring, grid, each):
         links=[([(146, 152), (146, 164)], 11, "clay"), ([(144, 144), (136, 122)], 11, "clay"), ([(108, 116), (92, 126), (78, 132)], 9, "clay"), ([(42, 120), (34, 104), (30, 94)], 9, "clay"), ([(36, 66), (52, 52), (72, 42)], 11, "amber"), ([(126, 94), (118, 74), (114, 56)], 11, "wax")],
         pools=[], floors={"clay": (AZ + "rock_hill", .5), "wax": (CV + "g1_06", .8), "amber": (CV + "g1_11", .8), "bright": (CV + "g1_09", 1.0)}, walls={"wall": (AZ + "scorched", .4)}, glows=[("bright", (255, 190, 90), 6.0, .36), ("amber", (255, 180, 80), 3.0, .18), ("wax", (255, 210, 140), 1.8, .1)],
         dressing=[*each(15, ("si_hive_crystal_large", 114, 34)), *each(7, ("si_hive_chimney", 103, 33)), *each(7, ("si_hive_crystal", 125, 37)), *each(7, ("si_hive_crystal_large", 124, 43)), *each(7, ("si_hive_crystal", 105, 45)), *each(7, ("si_hive_chimney", 101, 35)), *each(7, ("si_hive_crystal_large", 120, 31)), *each(7, ("si_hive_crystal", 108, 47)), *each(7, ("si_hive_chimney", 122, 47)), *each(6, ("si_word_wall", 124, 111)), *each(6, ("si_hive_chimney", 142, 111)), *each(6, ("si_hive_chimney", 123, 119)), *each(6, ("si_word_wall", 143, 119)), *each(7, ("si_word_wall", 22, 64), ("si_word_wall", 34, 64), ("si_word_wall", 20, 98)), *each(5, ("si_unjoined_mound", 62, 128))], chests=[(74, 142), (30, 80), (72, 32)],
-        bosses=[(133, 115, "Waxer Tzik, Who Seals the Cracks"), (114, 38, "The Scream")], final="The Scream", bits=[],
+        bosses=[(133, 115, "Waxer Tzik"), (114, 38, "The Scream")], final="The Scream", bits=[],
     )
     # ============================================================================================ THE WHITE PASTURE
     P[PASTURE] = dict(
@@ -132,7 +132,7 @@ def build(ring, grid, each):
         pools=[(170, 74, 8, 10, 0)], water=(MG + "lake_moonstone", 1.0, MG + "lake_deep", .9), solid_pools=0.85,
         floors={"rock": (DW + "gorge_floor", .8), "grass": (CV + "g2_09", .6), "flowers": (CV + "g2_01", .72), "white": (CV + "g2_06", .95)}, walls={"wall": (DW + "rock_wall", .42)}, glows=[("white", (225, 240, 255), 6.0, .3), ("flowers", (200, 225, 255), 3.0, .16), ("grass", (190, 210, 240), 1.6, .08)],
         dressing=[*each(17, ("az_crystal_tree", 134, 46)), *each(5, ("mg_flower_hedge", 128, 43)), *each(5, ("mg_flower_hedge", 147, 50)), *each(5, ("mg_moon_crystals", 143, 54)), *each(5, ("mg_flower_hedge", 145, 44)), *each(5, ("cv_giant_fern", 139, 60)), *each(5, ("mg_moon_crystals", 129, 60)), *each(5, ("cv_giant_fern", 120, 50)), *each(5, ("cv_firepit", 41, 99)), *each(5, ("cv_saddle_pile", 59, 99)), *each(5, ("cv_saddle_pile", 40, 107)), *each(5, ("cv_firepit", 60, 107)), *each(6, ("pl_giant_ribs_a", 24, 34), ("pl_giant_ribs_b", 34, 30), ("pl_giant_ribs_c", 44, 34)), *each(3, ("mg_white_rabbits", 118, 136), ("mg_white_rabbits", 156, 98))], chests=[(28, 50), (140, 146), (108, 24)],
-        bosses=[(50, 103, "Old Hashka, Who Followed the Herd"), (134, 50, "The First Mother of the Herd")], final="The First Mother of the Herd", bits=[],
+        bosses=[(50, 103, "Old Hashka"), (134, 50, "The First Mother of the Herd")], final="The First Mother of the Herd", bits=[],
     )
     # ============================================================================================ THE SLIPWAY
     P[SLIP] = dict(
@@ -147,14 +147,14 @@ def build(ring, grid, each):
     return P
 
 
-T0A, T0B, T0C = "Pick-Hand of the Court", "Reader Who Got the First Line", "Silt That Remembers Feet"
-T1A, T1B, T1C = "Dancer in Evening Dress", "Steward, Saying It's Nothing", "Stoker Who Got as Far as the Gate"
-T2A, T2B, T2C = "Bricklayer Who Never Asked", "Lamp That Leans on the Glass", "Lantern-Moth of the Deep"
-T3A, T3B, T3C = "Somebody Who's Brought Flowers", "Rower With No Water", "Bit of the Old Lake"
-T4A, T4B, T4C = "Maid With a Cloth Over Her Mouth", "Gentleman Who's Quite All Right", "Moth Off the Sheets"
-T5A, T5B, T5C = "Plugger With Both Ears Full", "Listener That Heard Too Much", "Splinter of the Old Noise"
-T6A, T6B, T6C = "Grey Bull of the Outer Herd", "Lost Light on the Grass", "Rider Who Followed Them In"
-T7A, T7B, T7C = "Lifeboatman in a Cork Jacket", "Gull That's Seen It Before", "Foam Off the Top"
+T0A, T0B, T0C = "Pick-Hand of the Court", "Cursed Reader", "Silt Walker"
+T1A, T1B, T1C = "Dancer in Evening Dress", "Nervous Steward", "Burned Stoker"
+T2A, T2B, T2C = "Obedient Bricklayer", "Leaning Lamp", "Lantern-Moth of the Deep"
+T3A, T3B, T3C = "Ghost With Flowers", "Rower With No Water", "Old Lake Water"
+T4A, T4B, T4C = "Sickroom Maid", "Infected Gentleman", "Moth Off the Sheets"
+T5A, T5B, T5C = "Plugger With Both Ears Full", "Maddened Listener", "Old Noise Splinter"
+T6A, T6B, T6C = "Grey Bull of the Outer Herd", "Lost Light on the Grass", "Lost Rider"
+T7A, T7B, T7C = "Lifeboatman in a Cork Jacket", "Old Harbor Gull", "Foam Off the Top"
 TRASH = {
     STREET: [(174, 104, (T0A, T0B, T0A, T0C)), (162, 72, (T0B, T0A, T0C, T0B)), (104, 72, (T0C, T0A, T0B, T0A)), (84, 38, (T0B, T0B, T0A, T0C)), (72, 106, (T0A, T0C, T0B, T0C)), (60, 74, (T0C, T0B, T0C, T0A)), (34, 54, (T0A, T0B, T0C, T0A, T0B))],
     LINER: [(84, 158, (T1A, T1B, T1A, T1C)), (66, 108, (T1B, T1A, T1C, T1B)), (24, 108, (T1C, T1A, T1B, T1A)), (24, 134, (T1B, T1B, T1A, T1C)), (142, 112, (T1A, T1C, T1B, T1C)), (142, 62, (T1C, T1B, T1C, T1A)), (96, 46, (T1A, T1B, T1C, T1A, T1B))],

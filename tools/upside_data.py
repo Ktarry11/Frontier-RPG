@@ -24,49 +24,49 @@ def _m(template, lo, hi, sprite, shape, school, names, where=WOOD, mult=None):
 ROSTER = {
     "Sky Mole": _m("beast_large", 31, 32, "ud_sky_mole", "beast", "physical", ["Digs Up", "Big Pink Hands", "Falls Out of the Roots"]),
     "Red Squirrel With Opinions": _m("beast_fast", 31, 32, "ud_squirrel", "beast", "physical", ["Throws an Acorn", "Up Your Trouser Leg", "Tells You Off"]),
-    "Beetle, Wrong Way Up": _m("vermin_sneaky", 31, 32, "ud_bark_beetle", "beast", "physical", ["Pinch", "Rolls Over", "Waves Its Legs"]),
+    "Upturned Beetle": _m("vermin_sneaky", 31, 32, "ud_bark_beetle", "beast", "physical", ["Pinch", "Rolls Over", "Waves Its Legs"]),
     "Hart With Leaves On": _m("beast_large", 31, 32, "ud_root_stag", "beast", "nature", ["Lowers Its Branches", "Green Hoof", "Rustles Off"]),
-    "Tree That's Had Enough": _m("elemental_bruiser", 32, 33, "ud_treant", "bruiser", "nature", ["Swings a Root", "Creaks", "Lets Go of the Cloud"]),
-    "Root That Wants a Hand": _m("elemental_bruiser", 32, 33, "ud_strangler", "bruiser", "nature", ["Round Your Boot", "Pulls Itself Up on You", "Won't Be a Bridge"]),
-    "Boar, Mostly Moss": _m("beast_large", 32, 33, "ud_moss_boar", "beast", "physical", ["Tusk", "Soft Landing", "Goes Straight Through"]),
+    "Angry Tree": _m("elemental_bruiser", 32, 33, "ud_treant", "bruiser", "nature", ["Swings a Root", "Creaks", "Lets Go of the Cloud"]),
+    "Snatching Root": _m("elemental_bruiser", 32, 33, "ud_strangler", "bruiser", "nature", ["Round Your Boot", "Pulls Itself Up on You", "Won't Be a Bridge"]),
+    "Mossy Boar": _m("beast_large", 32, 33, "ud_moss_boar", "beast", "physical", ["Tusk", "Soft Landing", "Goes Straight Through"]),
     "Spider Gone Down for the Winter": _m("vermin_sneaky", 32, 33, "ud_spider", "beast", "nature", ["Drops Up", "Green Thread", "Bites Your Hat"]),
     "Owl in a Burrow": _m("beast_fast", 32, 33, "ud_burrow_owl", "beast", "physical", ["Out of the Ground", "Both Feet", "Looks Offended"]),
-    "Bat That Stands Up Straight": _m("beast_fast", 32, 33, "ud_ground_bat", "beast", "physical", ["Flaps at You", "Small Teeth", "Gets Dizzy"]),
+    "Upright Bat": _m("beast_fast", 32, 33, "ud_ground_bat", "beast", "physical", ["Flaps at You", "Small Teeth", "Gets Dizzy"]),
     "Cross Little Sprite": _m("elemental_caster", 32, 33, "ud_sprite", "caster", "arcane", ["Spark", "Pulls Your Hair", "Fetches Her Sisters"]),
     "Cloud-Netter": _m("humanoid_rogue", 33, 34, "ud_netter", "warrior", "physical", ["Boat Hook", "Net Over Your Head", "Paid by the Barrel"]),
     "Cloud on a Rope": _m("elemental_caster", 33, 34, "ud_cloud_ray", "caster", "frost", ["Rains on You", "Tugs", "Small Thunder"]),
-    "The Fox Who Fell Up": _m("beast_fast", 32, 32, "ud_rare_fox", "rare", "arcane", ["Lands on Its Feet, Overhead", "Red Streak", "Laughs at You From Up There", "Down Again"], mult=1.7),
+    "The Floating Fox": _m("beast_fast", 32, 32, "ud_rare_fox", "rare", "arcane", ["Lands on Its Feet, Overhead", "Red Streak", "Laughs at You From Up There", "Down Again"], mult=1.7),
     "The Sunday Moth": _m("vermin_sneaky", 33, 33, "ud_rare_moth", "rare", "nature", ["Best Wings On", "Gold Powder", "Round the Lamp", "Won't Be Brushed Off"], mult=1.7),
-    "The Hill That Walked Off": _m("beast_large", 33, 33, "ud_rare_tortoise", "rare", "nature", ["Sits Down", "Whole Copse on Its Back", "Slow and Then Not", "Beak Like a Gate"], mult=1.8),
-    "Drury, Who Sells It by the Barrel": _m("humanoid_caster", 34, 34, "ud_boss_netter", "rare", "frost", ["Cold Snap", "Ties It Off", "Has a Permit", "Lets the Winch Go"], mult=1.8),
+    "The Wandering Hill": _m("beast_large", 33, 33, "ud_rare_tortoise", "rare", "nature", ["Sits Down", "Whole Copse on Its Back", "Slow and Then Not", "Beak Like a Gate"], mult=1.8),
+    "Drury": _m("humanoid_caster", 34, 34, "ud_boss_netter", "rare", "frost", ["Cold Snap", "Ties It Off", "Has a Permit", "Lets the Winch Go"], mult=1.8),
     # ---------------------------------------------------------------- the Crown
     "Borer in the Bole": _m("vermin_sneaky", 33, 34, "ud_root_crawler", "beast", "physical", ["Drills", "Sawdust in Your Eyes", "In One Side"], CROWN),
-    "Leaf Mite, Well Fed": _m("vermin_sneaky", 33, 34, "ud_leaf_mite", "beast", "nature", ["Nibbles", "Too Fat to Fly", "Sits on You"], CROWN),
-    "Sprite Who's Allergic": _m("elemental_caster", 33, 34, "ud_petal", "caster", "arcane", ["Sneezes", "Blows Its Nose on You", "Pollen Everywhere"], CROWN),
+    "Fat Leaf Mite": _m("vermin_sneaky", 33, 34, "ud_leaf_mite", "beast", "nature", ["Nibbles", "Too Fat to Fly", "Sits on You"], CROWN),
+    "Sneezing Sprite": _m("elemental_caster", 33, 34, "ud_petal", "caster", "arcane", ["Sneezes", "Blows Its Nose on You", "Pollen Everywhere"], CROWN),
     "Loose Petal": _m("elemental_caster", 34, 34, "ud_petal", "caster", "nature", ["Soft Slap", "Drifts Over Your Face", "Smells Lovely"], CROWN),
     "Bough With a Grudge": _m("elemental_bruiser", 33, 34, "ud_crown_guard", "bruiser", "nature", ["Whips Back", "Knots Up", "Remembers Being Climbed"], CROWN),
     "Old Hollow": _m("elemental_bruiser", 34, 34, "ud_boss_hollow", "boss", "nature", ["Root Like a Leg", "Groans", "Nobody's Been In for Years"], CROWN, 2.5),
-    "The Owl Who Sleeps Standing Up": _m("beast_large", 34, 34, "ud_boss_owl", "boss", "physical", ["Wing Across the Ear", "Talons", "You Woke It"], CROWN, 2.5),
-    "Puddle That Fell In": _m("elemental_caster", 34, 34, "ud_boss_puddle", "boss", "frost", ["Slaps You", "Cold All Down Your Back", "Wants to Go Home"], CROWN, 2.5),
+    "The Dozing Owl": _m("beast_large", 34, 34, "ud_boss_owl", "boss", "physical", ["Wing Across the Ear", "Talons", "You Woke It"], CROWN, 2.5),
+    "Fallen Puddle": _m("elemental_caster", 34, 34, "ud_boss_puddle", "boss", "frost", ["Slaps You", "Cold All Down Your Back", "Wants to Go Home"], CROWN, 2.5),
     "The Star-Moss": _m("elemental_bruiser", 34, 34, "ud_boss_star", "boss", "arcane", ["Glowing Fist", "Spores Like Sparks", "Thinks It's the Sky"], CROWN, 2.6),
-    "What's Eating the Blossom": _m("beast_large", 34, 34, "t1_blossom", "boss", "nature", ["Mouth All the Way Round", "Sticky", "Room for One More"], CROWN, 2.8),
-    "The Squirrel Who Remembers Where": _m("beast_large", 34, 34, "ud_boss_squirrel", "boss", "physical", ["Tail Like a Broom", "Front Teeth", "It Was HERE"], CROWN, 2.7),
+    "The Blossom Eater": _m("beast_large", 34, 34, "t1_blossom", "boss", "nature", ["Mouth All the Way Round", "Sticky", "Room for One More"], CROWN, 2.8),
+    "The Hoarding Squirrel": _m("beast_large", 34, 34, "ud_boss_squirrel", "boss", "physical", ["Tail Like a Broom", "Front Teeth", "It Was HERE"], CROWN, 2.7),
     # ---------------------------------------------------------------- the caves
     "Squirrel on Guard": _m("beast_fast", 31, 32, "ud_squirrel", "beast", "physical", ["Halt", "Hazelnut", "Chatters for Help"], LARDER),
     "Weevil in the Stores": _m("vermin_sneaky", 31, 32, "ud_leaf_mite", "beast", "physical", ["Snout", "Out of the Nut", "Eats the Label"], LARDER),
-    "The One Who's Been Counting": _m("beast_large", 32, 32, "ud_boss_mole", "boss", "physical", ["Taps You on the Head", "Claw", "Now I'll Have to Start Again"], LARDER, 2.4),
+    "The Counting Beast": _m("beast_large", 32, 32, "ud_boss_mole", "boss", "physical", ["Taps You on the Head", "Claw", "Now I'll Have to Start Again"], LARDER, 2.4),
     "Diving Beetle": _m("vermin_sneaky", 32, 33, "ud_bark_beetle", "beast", "physical", ["Oars", "Bubble", "Nips Your Ankle"], POND),
     "Water-Spider's Aunt": _m("vermin_sneaky", 32, 33, "ud_spider", "beast", "nature", ["Bell of Air", "Bite", "Doesn't Approve"], POND),
     "The Newt on the Ceiling": _m("beast_large", 33, 33, "ud_newt", "boss", "frost", ["Wet Slap", "Tail", "Upside Down to You"], POND, 2.4),
 }
-HEAVY = {"Old Hollow": "Falls Over On You", "The Owl Who Sleeps Standing Up": "Wide Awake", "Puddle That Fell In": "Splash", "The Star-Moss": "Falls Out of the Sky", "What's Eating the Blossom": "Swallows", "The Squirrel Who Remembers Where": "Cheekful", "The One Who's Been Counting": "Whole Sack of Them",
+HEAVY = {"Old Hollow": "Falls Over On You", "The Dozing Owl": "Wide Awake", "Fallen Puddle": "Splash", "The Star-Moss": "Falls Out of the Sky", "The Blossom Eater": "Swallows", "The Hoarding Squirrel": "Cheekful", "The Counting Beast": "Whole Sack of Them",
          "The Newt on the Ceiling": "Lets Go of the Ceiling"}
-HEROIC_ONLY = ("The Squirrel Who Remembers Where",)
+HEROIC_ONLY = ("The Hoarding Squirrel",)
 TABLES = {
-    WOOD: {"open_zone": {"Sky Mole": 4, "Beetle, Wrong Way Up": 3, "Red Squirrel With Opinions": 3}, "subzones": {
-        "Taproot": None, "The Old Well": {"Tree That's Had Enough": 4, "Bat That Stands Up Straight": 4, "The Fox Who Fell Up": 0}, "The Green Well": {"Hart With Leaves On": 5, "Spider Gone Down for the Winter": 4}, "The Gold Well": {"Owl in a Burrow": 4, "Cross Little Sprite": 4, "The Sunday Moth": 0},
-        "The Red Well": {"Root That Wants a Hand": 5, "Boar, Mostly Moss": 4}, "The Hanging Water": {"Cross Little Sprite": 4, "Beetle, Wrong Way Up": 4}, "The Nettery": {"Cloud-Netter": 6, "Cloud on a Rope": 4, "Drury, Who Sells It by the Barrel": 0}, "The Slip": {"Tree That's Had Enough": 5, "Root That Wants a Hand": 3},
-        "The Low Wood": {"Boar, Mostly Moss": 5, "Red Squirrel With Opinions": 3, "The Hill That Walked Off": 0}}},
+    WOOD: {"open_zone": {"Sky Mole": 4, "Upturned Beetle": 3, "Red Squirrel With Opinions": 3}, "subzones": {
+        "Taproot": None, "The Old Well": {"Angry Tree": 4, "Upright Bat": 4, "The Floating Fox": 0}, "The Green Well": {"Hart With Leaves On": 5, "Spider Gone Down for the Winter": 4}, "The Gold Well": {"Owl in a Burrow": 4, "Cross Little Sprite": 4, "The Sunday Moth": 0},
+        "The Red Well": {"Snatching Root": 5, "Mossy Boar": 4}, "The Hanging Water": {"Cross Little Sprite": 4, "Upturned Beetle": 4}, "The Nettery": {"Cloud-Netter": 6, "Cloud on a Rope": 4, "Drury": 0}, "The Slip": {"Angry Tree": 5, "Snatching Root": 3},
+        "The Low Wood": {"Mossy Boar": 5, "Red Squirrel With Opinions": 3, "The Wandering Hill": 0}}},
 }
 _N = {"herb_kingsblood": 3, "herb_liferoot": 3, "herb_fadeleaf": 2, "herb_goldthorn": 2, "ore_iron": 3, "ore_silver": 1, "ore_mithril": 1}
 NODES = {"underbough": {"slots": 26, "active_percent": 0.42, "table": _N}}
@@ -82,17 +82,17 @@ def _w(k):
 
 
 POOLS = {
-    "The Fox Who Fell Up": [("Upright Brush Tail", "back", "of the Monkey", _a("cloth"), A), ("Fox-Fast Gloves", "hands", "of the Tiger", _a("leather"), A), ("Laughing Fang", "main_hand", "of the Tiger", _w("dagger"), A), ("Circus Hoop Ring", "ring", "of the Sorcerer", None, I)],
+    "The Floating Fox": [("Upright Brush Tail", "back", "of the Monkey", _a("cloth"), A), ("Fox-Fast Gloves", "hands", "of the Tiger", _a("leather"), A), ("Laughing Fang", "main_hand", "of the Tiger", _w("dagger"), A), ("Circus Hoop Ring", "ring", "of the Sorcerer", None, I)],
     "The Sunday Moth": [("Folded Bat Wings", "shoulder", "of the Prophet", _a("cloth"), H), ("Powder-Gold Sash", "waist", "of the Invoker", _a("cloth"), I), ("Moth-Drawn Lamp", "off_hand", "of the Restorer", None, H), ("Moth-Dusted Chainmail", "chest", "of the Eagle", _a("mail"), Y)],
-    "The Hill That Walked Off": [("Hillside Shield", "off_hand", "of the Defender", _w("shield"), S), ("Copse-Crowned Helm", "head", "of the Champion", _a("plate"), S), ("Slow Boots", "feet", "of the Defender", _a("plate"), S), ("Beak Pendant", "neck", "of the Tiger", None, A)],
-    "Drury, Who Sells It by the Barrel": [("Drury's Permit", "off_hand", "of the Sorcerer", None, I), ("Winch Handle", "main_hand", "of the Champion", _w("mace_1h"), S), ("Deep-Pocketed Oilskin", "chest", "of the Tiger", _a("leather"), A), ("Cloud-Wet Gauntlets", "hands", "of the Eagle", _a("mail"), Y)],
+    "The Wandering Hill": [("Hillside Shield", "off_hand", "of the Defender", _w("shield"), S), ("Copse-Crowned Helm", "head", "of the Champion", _a("plate"), S), ("Slow Boots", "feet", "of the Defender", _a("plate"), S), ("Beak Pendant", "neck", "of the Tiger", None, A)],
+    "Drury": [("Drury's Permit", "off_hand", "of the Sorcerer", None, I), ("Winch Handle", "main_hand", "of the Champion", _w("mace_1h"), S), ("Deep-Pocketed Oilskin", "chest", "of the Tiger", _a("leather"), A), ("Cloud-Wet Gauntlets", "hands", "of the Eagle", _a("mail"), Y)],
     "Old Hollow": [("Bark Breastplate", "chest", "of the Defender", _a("plate"), S), ("Inside Knot Ring", "ring", "of the Prophet", None, H), ("Heartwood Wand", "ranged", "of the Invoker", _w("wand"), I), ("Root-Laced Boots", "feet", "of the Monkey", _a("leather"), A)],
-    "The Owl Who Sleeps Standing Up": [("Feathered Nightcap", "head", "of the Sorcerer", _a("cloth"), I), ("Talon Spear", "two_hand", "of the Champion", _w("polearm"), S), ("Owl-Down Mantle", "shoulder", "of the Tiger", _a("leather"), A), ("Closed Eye Pendant", "neck", "of the Prophet", None, H)],
-    "Puddle That Fell In": [("Muddy Rubber Boots", "feet", "of the Prophet", _a("cloth"), H), ("Rain Barrel Lid", "off_hand", "of the Defender", _w("shield"), S), ("Cave Drip Pendant", "neck", "of the Invoker", None, I), ("Damp Bracers", "wrist", "of the Eagle", _a("mail"), Y)],
+    "The Dozing Owl": [("Feathered Nightcap", "head", "of the Sorcerer", _a("cloth"), I), ("Talon Spear", "two_hand", "of the Champion", _w("polearm"), S), ("Owl-Down Mantle", "shoulder", "of the Tiger", _a("leather"), A), ("Closed Eye Pendant", "neck", "of the Prophet", None, H)],
+    "Fallen Puddle": [("Muddy Rubber Boots", "feet", "of the Prophet", _a("cloth"), H), ("Rain Barrel Lid", "off_hand", "of the Defender", _w("shield"), S), ("Cave Drip Pendant", "neck", "of the Invoker", None, I), ("Damp Bracers", "wrist", "of the Eagle", _a("mail"), Y)],
     "The Star-Moss": [("Glowing Handwraps", "hands", "of the Prophet", _a("cloth"), H), ("Moss-Grown Blade", "main_hand", "of the Champion", _w("sword_1h"), S), ("Glowworm Girdle", "waist", "of the Eagle", _a("plate"), X), ("Low Star Ring", "ring", "of the Tiger", None, A)],
-    "What's Eating the Blossom": [("Spider's Finest Silk", "back", "of the Prophet", _a("cloth"), H), ("Chewed Bough", "two_hand", "of the Sorcerer", _w("staff"), I), ("Petal-Lined Leggings", "legs", "of the Tiger", _a("leather"), A), ("Evergreen Greaves", "legs", "of the Champion", _a("plate"), S)],
-    "The Squirrel Who Remembers Where": [("Long-Sought Ring", "ring", "of the Champion", None, S), ("Nut-Brown Hood", "head", "of the Monkey", _a("leather"), A), ("Bow of Bent Hazel", "ranged", "of the Hunt", _w("bow"), A), ("Robe Full of Pockets", "chest", "of the Prophet", _a("cloth"), H)],
-    "The One Who's Been Counting": [("Tally Stick", "main_hand", "of the Restorer", _w("mace_1h"), H), ("Corded Spectacles", "neck", "of the Sorcerer", None, I), ("Digger's Pauldrons", "shoulder", "of the Champion", _a("plate"), S), ("Velvet Waistcoat", "chest", "of the Monkey", _a("leather"), A)],
+    "The Blossom Eater": [("Spider's Finest Silk", "back", "of the Prophet", _a("cloth"), H), ("Chewed Bough", "two_hand", "of the Sorcerer", _w("staff"), I), ("Petal-Lined Leggings", "legs", "of the Tiger", _a("leather"), A), ("Evergreen Greaves", "legs", "of the Champion", _a("plate"), S)],
+    "The Hoarding Squirrel": [("Long-Sought Ring", "ring", "of the Champion", None, S), ("Nut-Brown Hood", "head", "of the Monkey", _a("leather"), A), ("Bow of Bent Hazel", "ranged", "of the Hunt", _w("bow"), A), ("Robe Full of Pockets", "chest", "of the Prophet", _a("cloth"), H)],
+    "The Counting Beast": [("Tally Stick", "main_hand", "of the Restorer", _w("mace_1h"), H), ("Corded Spectacles", "neck", "of the Sorcerer", None, I), ("Digger's Pauldrons", "shoulder", "of the Champion", _a("plate"), S), ("Velvet Waistcoat", "chest", "of the Monkey", _a("leather"), A)],
     "The Newt on the Ceiling": [("Newt-Skin Girdle", "waist", "of the Tiger", _a("leather"), A), ("Silver Ripple Ring", "ring", "of the Invoker", None, I), ("Upside-Down Hood", "head", "of the Eagle", _a("mail"), Y), ("Lily-Stem Wand", "ranged", "of the Prophet", _w("wand"), H)],
 }
 LORE = {
@@ -100,12 +100,12 @@ LORE = {
     LARDER: "Four thousand and eleven acorns, two thousand hazels, and one shelf that's marked 'Not Sure.' It isn't the squirrels who count them. They only bring them in. The squirrels can't count, and they know it, and it worries them, so they've hired somebody.",
     POND: "The pools don't sit on anything. If you go in at the bottom, and swim up, then you come out inside, and it's a whole small round world in there with its own sun. The sun's a hole in the leaves. Everything that lives there thinks it's the right way up, and it's been very patient with visitors.",
     "Old Hollow": "It's the first door in the trunk, and it's been hollow since before there was a town. Children used to keep things in it. It didn't mind that. Then they all grew up, and nobody came and got them, and it's been standing there with its arms full of other people's marbles ever since.",
-    "The Owl Who Sleeps Standing Up": "It ought to be hanging by its feet, if it was going to do the thing properly. All the other birds do. It tried it once, and it fell on its head, or it fell on the sky, it's never been sure. It sleeps standing up now, and it'd rather that nobody saw.",
-    "Puddle That Fell In": "It was a pool, and a perfectly good one. It used to hang between two roots, and it had a frog. Then the clouds went, and the roots shook, and it slid off, and it went all the way down the Well. It's landed in a bough. It keeps on raining itself back up at the hole.",
+    "The Dozing Owl": "It ought to be hanging by its feet, if it was going to do the thing properly. All the other birds do. It tried it once, and it fell on its head, or it fell on the sky, it's never been sure. It sleeps standing up now, and it'd rather that nobody saw.",
+    "Fallen Puddle": "It was a pool, and a perfectly good one. It used to hang between two roots, and it had a frog. Then the clouds went, and the roots shook, and it slid off, and it went all the way down the Well. It's landed in a bough. It keeps on raining itself back up at the hole.",
     "The Star-Moss": "There's no sky down there, so the tree's grown one. It's a sort of moss, and it lights up at night, and it's got all of the stars in the right places. It's been told that it's very like. It's started to think that the other one's the copy.",
-    "What's Eating the Blossom": "It's only a caterpillar. It isn't wicked, and it doesn't know what it's in. It hatched in the bud, eighty years ago this spring, and it's been waiting just as long as everybody else has. It's got one idea, and the idea is breakfast.",
-    "The Squirrel Who Remembers Where": "They bury ten thousand each, and they forget nine, and that's how you get a wood. There's one that never forgot any. It knows where every single one of them is. It's never been able to eat one, because there's always another that it'd have to go and check on.",
-    "The One Who's Been Counting": "He's a mole, and he can't see a thing, so he does it by feel. He's very good, and he's very expensive. He'd got as far as four thousand and eleven when you knocked.",
+    "The Blossom Eater": "It's only a caterpillar. It isn't wicked, and it doesn't know what it's in. It hatched in the bud, eighty years ago this spring, and it's been waiting just as long as everybody else has. It's got one idea, and the idea is breakfast.",
+    "The Hoarding Squirrel": "They bury ten thousand each, and they forget nine, and that's how you get a wood. There's one that never forgot any. It knows where every single one of them is. It's never been able to eat one, because there's always another that it'd have to go and check on.",
+    "The Counting Beast": "He's a mole, and he can't see a thing, so he does it by feel. He's very good, and he's very expensive. He'd got as far as four thousand and eleven when you knocked.",
     "The Newt on the Ceiling": "It's got a smile that it can't do anything about. It's been standing on what you'd call the ceiling, watching you walk about on what it calls the ceiling, and it's decided that somebody ought to help you down.",
 }
 TOWN = dict(

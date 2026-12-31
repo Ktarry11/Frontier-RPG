@@ -3,7 +3,7 @@ Hand-built: the Tallows' dungeon and its cave (docs/tallows_brief.md, 25 Dec 202
 
 THE DIPPING HOUSE (216x188), level 39-41 ... a candle works, laid out the way that a candle's made. You come in at the front, and you go along the line: melt it, pour it, dip it, hang it up to dry. There's one
 big hall in the middle with the drying racks in it, and you can see across it from every other room. The King's put his chair where the finished ones used to come off.
-    The Front Step  1 Sir Sconce, Who Has the Door    The Pouring Floor  2 The Batch That Went Wrong    The Drying Hall  3 Her Dusty Majesty    The Long Room  4 Mother Dip, Who Makes Them All
+    The Front Step  1 Sir Sconce    The Pouring Floor  2 The Bad Batch    The Drying Hall  3 Her Dusty Majesty    The Long Room  4 Mother Dip
     The Finished Room  5 King Guttering the Twentieth    The Box Room (heroic only)  The Last Inch
 THE COLD STUBS (136x124), level 38-40 ..... a burial cave, all shelves, that goes around in one ring like the rim of a saucer
 
@@ -43,7 +43,7 @@ PLANS[HOUSE] = dict(
     links=[([(38, 152), (36, 132)], 11, "plank"), ([(36, 98), (38, 60)], 11, "brick"), ([(54, 112), (86, 104)], 11, "brick"), ([(62, 40), (92, 28)], 11, "brick"), ([(60, 56), (92, 78)], 9, "tin"), ([(116, 36), (116, 64)], 11, "tin"), ([(116, 126), (116, 152)], 11, "straw"), ([(170, 34), (190, 56), (190, 82)], 11, "ivory"), ([(146, 100), (176, 102)], 9, "ivory"), ([(192, 124), (190, 154)], 9, "ash")],
     pools=[], floors={"plank": (GR + "kw_wax_planks", .95), "brick": (GR + "kw_sooty_brick", 1.0), "tin": (GR + "kw_tin_sheets", .85), "ivory": (GR + "kw_temple_floor", .9), "straw": (GR + "kw_straw", .85), "ash": (GR + "kw_wick_ash", .85)}, walls={"wall": (GR + "kw_soot_rock", .6)},
     glows=[("brick", (255, 150, 70), 5.0, .2), ("ivory", (255, 214, 130), 6.0, .26), ("tin", (255, 190, 110), 4.0, .14), ("plank", (255, 190, 110), 4.0, .14)],
-    bosses=[(40, 164, "Sir Sconce, Who Has the Door"), (42, 44, "The Batch That Went Wrong"), (116, 94, "Her Dusty Majesty"), (140, 24, "Mother Dip, Who Makes Them All"), (191, 100, "King Guttering the Twentieth"), (188, 164, "The Last Inch")], final="King Guttering the Twentieth",
+    bosses=[(40, 164, "Sir Sconce"), (42, 44, "The Bad Batch"), (116, 94, "Her Dusty Majesty"), (140, 24, "Mother Dip"), (191, 100, "King Guttering the Twentieth"), (188, 164, "The Last Inch")], final="King Guttering the Twentieth",
     dressing=[*each(7, ("kw_candle_throne", 191, 90)), *each(5, ("kw_tallow_vat", 30, 34), ("kw_tallow_vat", 54, 34), ("kw_tallow_vat", 28, 112), ("kw_tallow_vat", 44, 120), ("kw_candle_rack", 96, 84), ("kw_candle_rack", 136, 84), ("kw_candle_rack", 96, 106), ("kw_candle_rack", 136, 106)), *each(4, ("kw_candle_lamp", 178, 96), ("kw_candle_lamp", 204, 96), ("kw_candle_mould", 104, 22), ("kw_candle_mould", 162, 22))], bits=[],
     chests=[(20, 128), (136, 170), (96, 20), (200, 118)],
 )
@@ -60,7 +60,7 @@ PLANS[STUBS] = dict(
     rooms={"The Dusted Rows": room(poly((54, 94), (82, 94), (86, 116), (50, 116)), "ivory", edge=_SHELF), "Grandmothers": room(lobes((26, 62, 15, 14)), "ash", edge=_SHELF), "The Little Ones": room(lobes((110, 62, 15, 14)), "ash", edge=_SHELF), "The First Saucer": room(poly((48, 12), (88, 12), (96, 28), (82, 42), (54, 42), (40, 28)), "wax", edge=_SHELF)},
     links=[(_ring(68, 64, 40, 34, 90, 270), 10, "ash"), (_ring(68, 64, 40, 34, 90, -90), 10, "ash")],
     pools=[], floors={"ivory": (GR + "kw_temple_floor", .85), "ash": (GR + "kw_wick_ash", .85), "wax": (GR + "kw_wax_cream", .7)}, walls={"wall": (GR + "kw_soot_rock", .5)}, glows=[("ivory", (255, 214, 150), 4.0, .2), ("wax", (170, 180, 210), 4.0, .14)],
-    bosses=[(68, 26, "The Smoke That Stayed")], final="The Smoke That Stayed", fixed_spawns=False, dressing=[*each(4, ("kw_stub_shelf", 60, 104), ("kw_stub_shelf", 78, 104))], bits=[], chests=[(18, 56), (120, 68)],
+    bosses=[(68, 26, "The Lingering Smoke")], final="The Lingering Smoke", fixed_spawns=False, dressing=[*each(4, ("kw_stub_shelf", 60, 104), ("kw_stub_shelf", 78, 104))], bits=[], chests=[(18, 56), (120, 68)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 PG, VH, BW, SN = "Poured Guard", "Vat Hand", "Batch-Wax", "King's Snuffer"

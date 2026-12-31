@@ -53,7 +53,7 @@ LORE = {
                             "This is the last one, and he came out right. He'll fight you the way that you fight him.",
     "Forgemaster Ilvane Ostra": "She ran the forge, and dying hasn't made much difference. If you break one of her machines she'll drag it to the anvil and start again, "
                                 "because it's a waste of good metal otherwise. Every plan down here's in her handwriting, and so are the ones for the Engine.",
-    "Thrundvar, the Engine That Hungers": "This is the thing that they were sealed in for. It's a storm in a cage, and it eats whatever has the most left to give. Somebody "
+    "Thrundvar": "This is the thing that they were sealed in for. It's a storm in a cage, and it eats whatever has the most left to give. Somebody "
                                           "used to come and sit with it. The chair's still there, and there's a book open beside it.",
     # ------------------------------------------------------------------ the Fallen Bluff
     "The Fallen Bluff": "Thunder Bluff came down in the Integration, and something has put it back up. Whoever did it had only had the place described to them. The "
@@ -65,7 +65,7 @@ LORE = {
                           "them now, and it has three heads, and they've still not agreed on whose it was.",
     "Skorrag the Tanner": "He makes things out of hide, and he's particular about where he gets it. There are eleven people in his coat so far. He'll tell you that you've got "
                           "good shoulders, and he means it kindly.",
-    "Nahari, the Huntress Who Rises": "She was the best hunter on the rise, and she's been killed a hundred times since. She keeps a trophy of everybody who managed it. "
+    "Nahari": "She was the best hunter on the rise, and she's been killed a hundred times since. She keeps a trophy of everybody who managed it. "
                                       "What she'd like is for one of them to do it well enough that she doesn't have to get up.",
     "Oroken, the Strung Shaman": "He asked the elements for help, and they came, and they weren't the ones that he knew. They've got him hung up between four totems so "
                                  "that he can't put a foot on the ground. He's been asking them to let him down for three years.",

@@ -13,7 +13,7 @@ class TheGardenersShadow(WingBoss):
     MECHS = [_row("Rakes the Bed", first=2), _doom("Marked for the Compost", first=3), _vuln("Pruned Right Back", first=5), _blow("Spade, Edge On", first=4)]
 
 
-@boss("The Seed, Which Has Its Own Ideas")
+@boss("The Stubborn Seed")
 class TheSeed(LastOne):
     PHASE_LINES = ("It goes up, and it goes down, and it goes sideways, all in about a second. There's a leaf in your hair. All round the room, things have started to come up in rows.", "It's touched the roof. It's had a look at it, and it's coming back.")
     MECHS = [_stack("Puts Down Roots", school="nature", first=2), _hold("Grows Round You", school="nature", first=4), _spread("Goes to Seed", dispel="disease", first=3), _row("Roots Coming Up in Rows", school="nature", first=6), _summon("Something Else Comes Up", "Weed With a Lawyer", phase=2), _wild("In Every Direction")]

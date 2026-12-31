@@ -9,21 +9,21 @@ T, U, C, N, R = "glass_vale", "giants_hall", "great_cats_den", "walnut", "midwin
 YULIA, OLAF, GRETA, SILAS = "sgl_gate", "sgl_fisher", "sgl_sledge", "sgl_plate"
 HALBERD, TOCK, WICKS, COLE, BESS = "sgl_tin", "sgl_clock", "sgl_candle", "sgl_ash", "sgl_china"
 
-STARTER_DROPS = {"Mouse With a List": [("sgsq_list", "List, in Very Small Writing", "It's got nine things on it, and eight of them are cheese.", 0.25)]}
+STARTER_DROPS = {"Mouse With a List": [("sgsq_list", "List in Tiny Writing", "It's got nine things on it, and eight of them are cheese.", 0.25)]}
 STARTER_IDS = {"sgsq_list": "sgl_the_ninth_thing"}
 FETCH_DROPS = {
     "Snowman With Ideas": [("sgsq_button", "Coal Button", "It's still warm on the one side.")],
-    "Squirrel With a Grudge": [("sgsq_bauble", "Glass Bauble, Bitten", "It's got a small round face in it, and it's yours.")],
+    "Squirrel With a Grudge": [("sgsq_bauble", "Bitten Glass Bauble", "It's got a small round face in it, and it's yours.")],
     "Dust Bunny": [("sgsq_fluff", "Handful of Good Grey Fluff", "It's years and years of it, and it's ever so soft.")],
-    "Tin Soldier, Wound Up": [("sgsq_key", "Winding Key", "It's about as long as your hand. It's still turning.")],
+    "Wind-Up Tin Soldier": [("sgsq_key", "Winding Key", "It's about as long as your hand. It's still turning.")],
 }
-CALLED = {"Loose Snowflake": "snowflakes", "Snowman With Ideas": "snowmen", "Robin Off a Card": "robins", "Squirrel With a Grudge": "squirrels", "Draft Through the Crack": "drafts", "The Snowman Who Ate the Carrot": "Carrot", "The Fairy Off the Top of the Tree": "fairy",
-          "Dust Bunny": "bunnies", "Tin Soldier, Wound Up": "tin soldiers", "Ember That Hopped Out": "embers", "Moth at the Candle": "moths", "Mouse With a List": "mice", "The Spider in the Clock": "spider", "The Cuckoo Who's Never Been Let Out": "cuckoo",
-          "Cat Flea": "fleas", "Hooked Burr": "burrs", "Wall Rat": "rats", "Cold Draft": "drafts", "The Old Flea": "flea", "The Bell She Lost": "bell", "The Burr in Her Side": "burr",
-          "Weevil in Residence": "weevils", "Bit of Shell": "shell", "The Nutcracker, Off Duty": "Nutcracker", "Paper Hat, Torn": "hats", "Snap That Didn't Go Off": "snaps", "The Joke That Nobody Got": "joke"}
+CALLED = {"Loose Snowflake": "snowflakes", "Snowman With Ideas": "snowmen", "Robin Off a Card": "robins", "Squirrel With a Grudge": "squirrels", "Draft Through the Crack": "drafts", "The Noseless Snowman": "Carrot", "The Treetop Fairy": "fairy",
+          "Dust Bunny": "bunnies", "Wind-Up Tin Soldier": "tin soldiers", "Stray Ember": "embers", "Moth at the Candle": "moths", "Mouse With a List": "mice", "The Spider in the Clock": "spider", "The Caged Cuckoo": "cuckoo",
+          "Cat Flea": "fleas", "Hooked Burr": "burrs", "Wall Rat": "rats", "Cold Draft": "drafts", "The Old Flea": "flea", "The Lost Bell": "bell", "The Great Burr": "burr",
+          "Weevil in Residence": "weevils", "Bit of Shell": "shell", "The Nutcracker": "Nutcracker", "Torn Paper Hat": "hats", "Dud Snapper": "snaps", "The Bad Joke": "joke"}
 
 FIGHTS = {
-    "sgl_strike_twelve": dict(zone="The Giant's Hall", at=[112, 44], radius=5, level=10, waves=[["Dust Bunny", "Dust Bunny", "Dust Bunny"], ["Tin Soldier, Wound Up", "Tin Soldier, Wound Up"], ["Mouse With a List", "Mouse With a List", "Dust Bunny"]], where="the foot of the clock",
+    "sgl_strike_twelve": dict(zone="The Giant's Hall", at=[112, 44], radius=5, level=10, waves=[["Dust Bunny", "Dust Bunny", "Dust Bunny"], ["Wind-Up Tin Soldier", "Wind-Up Tin Soldier"], ["Mouse With a List", "Mouse With a List", "Dust Bunny"]], where="the foot of the clock",
                               intro="Tock gets both hands on the key. It's as long as she is. \"It'll make a bit of a noise,\" she says, \"and they won't like it.\" The clock gives a great big click, and all along the shelf, things look up.", between=["The long hand moves. You feel it in your feet. There's something small and grey coming out from behind the clock, and there's a lot of it.", "She's hanging off the key. \"Two more minutes!\" You can hear marching."],
                               won="It strikes twelve. It goes right through you, and it goes right through the house, and there are twelve of them, and they take their time.\n\nThen there's a creak, from a very long way up, and it's a chair. Somebody enormous clears his throat. \"Is it really?\" says a voice. \"Good heavens, so it is.\""),
 }
@@ -84,7 +84,7 @@ QUESTS = [
     Q("sgl_what_hopped_out", "What's Hopped Out", HALBERD, "Fender's", 8, 10,
       "There's something that wants doing first, and it won't keep. You see the fire? There's meant to be somebody to mind it. It's been burning for three weeks, and it's spitting. There's embers come out, over the fender, and they're up and walking about on the hearth. It's stone, so it's no harm yet. But there's a rug. She's lying on it. If one of them gets as far as the furs, then there'll be no cat, and no valley, and no hall. "
       "I can't go down there, I'm tin. I had a friend who got too near. He's a sort of a spoon now.",
-      [kill("Ember That Hopped Out", 6, zone=U), kill("Dust Bunny", 3, zone=U)],
+      [kill("Stray Ember", 6, zone=U), kill("Dust Bunny", 3, zone=U)],
       "Get the bunnies as well, if you can. They're only dust, and they go up like nothing on earth.",
       "That's seen to the worst. I could see you from up here. You looked like you were stamping on stars.\n\nThat's the whole trouble, isn't it? There ought to be a man. He banks that fire up every night, and he sweeps, and he puts the guard across. He's in that chair. You can see his slippers. He's got a hole in the left one.\n\nHe's been in it for three weeks. He hasn't moved.",
       U, nxt="sgl_why_isnt_he_up"),
@@ -98,21 +98,21 @@ QUESTS = [
     Q("sgl_out_of_the_works", "Out of the Works", TOCK, "Clock-Winder's", 8, 10,
       "I'm Tock, and there was a Tick, but he retired. I live in the clock, and I keep it going, and I'd like to say that this wasn't my fault. I was winding it. I'd got it as far as a quarter to, and there was a bang, and the winding keys were gone! It was the tin soldiers. They'd run down, the whole box of them, and somebody told them that there were keys in the clock. Well, they've wound each other up, and they've gone on winding, and they can't stop. "
       "They're marching up and down the East Aisle, and they're marching off the end of it. I need my keys back, and somebody ought to let those boys have a rest.",
-      [kill("Tin Soldier, Wound Up", 5, zone=U), fetch("sgsq_key", 4)],
+      [kill("Wind-Up Tin Soldier", 5, zone=U), fetch("sgsq_key", 4)],
       "Give the key a turn the other way, once you've knocked them down. They go out like a light. They look ever so grateful.",
       "That's my big one, and that's my little one, and that's the one for the cuckoo. I'd got a dent in this one. I'm so pleased to see that dent.\n\nIt'll go, now. It'd strike, if I were to wind it. But I can't do it while she's hitting things. She had the whole clock over, on Tuesday, I was in it.\n\nShe isn't only bored. I've been watching her. She's got something the matter with her, up between the shoulders. She keeps on trying to get at it.",
       U, nxt="sgl_dont_wake_her"),
     Q("sgl_dont_wake_her", "Don't Wake Her", BESS, "Tiptoe", 9, 11,
       "Shh, she's gone off! I'm Bess, I'm a shepherdess, I'm china, I've got a sheep somewhere. I've been down here on the furs for a fortnight, because she knocked me off the shelf. I landed on her. That's the only reason that I'm in one piece. So I feel that I owe her something. There's fleas on her, and they're as big as your boot, and there's an old one that's as big as a dog. "
       "And she's lost her bell. It came off, and it rolled in with the scraps at the back, and it rings every time that she nods off, and she wakes up and hits something. I'm no good at climbing, I'd chip. You'll have to go up there yourself.",
-      [boss("The Old Flea", C), boss("The Bell She Lost", C), kill("Cat Flea", 5, zone=C)],
+      [boss("The Old Flea", C), boss("The Lost Bell", C), kill("Cat Flea", 5, zone=C)],
       "You'll go in by the cat's door, next to the woodpile. Take your boots off, if you can bear to. And don't, whatever you do, step on her tail.",
       "She's stopped twitching. Did you see that? She put her chin down, and it stayed down.\n\nIs that her bell? It's got a face. It's cross with me.\n\nThere's still the one thing. It's right between her shoulders, where you can't get at it, however you try. I've seen her roll on it, and I've seen her rub it on the chair, and then she goes and looks at him. He'd have got it out for her. He's got very good hands.",
       U, nxt="sgl_cant_reach"),
     Q("sgl_cant_reach", "The Bit She Can't Reach", BESS, "Back-Scratcher's", 9, 11,
       "It's a burr. I had a proper look at it with my crook. She'll have been out in the garden, before the snow came, and it's got its hooks in, and it's grown. It's taken root, if you want to know. It thinks that she's a lawn. It's been digging in a little bit further every night for three weeks, and she's never made a fuss about it. She only hits things. "
       "I think that if somebody had only got that out, on the first night, then there wouldn't have been any trouble at all. It'll fight you. It's very happy where it is. You go and get that burr off my cat.",
-      [boss("The Burr in Her Side", C)],
+      [boss("The Great Burr", C)],
       "When it's out, give her a scratch there. You'll need both arms. You might have to run up and down.",
       "Did you feel that? The whole floor went! That's a purr! I've not heard that since the summer!\n\nShe's had a stretch! She's put all four of her feet out, and she's turned over, and she's got her tummy up. You won't get her to hit anything now. She'd have to get up.\n\nSo that's the cat. There's still him, though. He's still sat there. There's Tock got an idea, and there's Anselm got an idea, up in the valley, he's the toymaker. I think you ought to hear the two of them.",
       U),
@@ -170,14 +170,14 @@ QUESTS = [
     Q("sgl_carrot", "He's Eaten His Own Nose", GRETA, "Slope-Keeper's", 8, 9,
       "It's my hill. I do the sledges. It's one go for a penny, and you've got to pull it back up yourself. There was a snowman at the top, we built him in my gran's time. He'd got a carrot. He'd been looking at that carrot for sixty years, it was right there on the front of his face. Then we got turned over, and it came off, and he found out that he'd got a mouth. He's eaten it. He liked it! Now he wants another. "
       "He's had the ones out of the allotment, and he's had all of the others' noses, and he's started to look at mine. I want that Carrot stopped, and there's a couple of snowmen who go about with him.",
-      [kill("The Snowman Who Ate the Carrot", 1, zone=T), kill("Snowman With Ideas", 3, zone=T)],
+      [kill("The Noseless Snowman", 1, zone=T), kill("Snowman With Ideas", 3, zone=T)],
       "If you've got an orange scarf on then I'd take it off.",
       "He's come apart? He'll go back together, they always do. I'll see to it that he's got a stick, this time.\n\nI've saved you a go. It's on the house. You sit at the front. No, you've got to tuck your feet in.\n\nThere, you screamed! It's all right, everybody screams! My gran screamed, and she'd been down it every day for eighty years. She said that it was the only bit of the day when she knew what she was doing.",
       T),
     Q("sgl_off_the_top", "Off the Top of the Tree", NOELLA, "Top Note's", 8, 9,
       "I'm the choirmistress. I've got nine sopranos, and I've got one bass, and he's shy. We do the same four songs. We do them under the tree, and we all look up, and there's the fairy on the top, with her wand out, and it just lifts you. She was thrown off on the first night. She'd stood on one leg up there, on a pine needle, for fifty years, with a smile on, and nobody'd ever asked her if she was comfortable. "
       "Well, she wasn't. She's got quite a lot to say about it. She's up at the Top of the Glass, and she's got that wand, and she's turned my bass into a pudding. That fairy's got to be brought down, and there's a lot of loose snowflakes gone up there to clap.",
-      [kill("The Fairy Off the Top of the Tree", 1, zone=T), kill("Loose Snowflake", 4, zone=T)],
+      [kill("The Treetop Fairy", 1, zone=T), kill("Loose Snowflake", 4, zone=T)],
       "Duck when it glitters. He's a perfectly nice pudding, but he can't hold a tune.",
       "She's calmed down? What did she want?\n\nShe wanted a *cushion*?\n\nWell, for heaven's sake. I've got one. I've got a velvet one. She can have a chair, if she likes. She could have a week off. We'll put a star up there. A star doesn't mind.\n\nShe's asked if she can sing. It turns out that she knows all four. Well, she would. She's been listening to us from the best seat in the house. She's a contralto! I've been looking for one of those for years.",
       T),
@@ -192,7 +192,7 @@ QUESTS = [
     Q("sgl_a_hole_in_the_ice", "Something Bit", OLAF, "Ice-Hole's", 6, 8,
       "Sit down, and don't talk, you'll frighten them. I've got a hole, and I've got a string, and I've been sitting here for thirty years. There's never been a fish in it. I know that it's painted. It's a mirror, if you want to know. It isn't about the fish. But I had a bite on Thursday! There was something on the end of it, and it pulled! "
       "I had it nearly out. It'd got a small brown face, and it was holding a hammer. It came up out of the other side of the ice. It said, 'Are you the way to the Walnut?' There's a big nut, on top of the hill, it rolled in here when we were tipped. I'd like to know who's in it. There's a wooden Nutcracker standing outside, and he won't let anybody by.",
-      [boss("The Nutcracker, Off Duty", N)],
+      [boss("The Nutcracker", N)],
       "He's got a jaw on him like a gate. Don't put your fingers anywhere near, and don't offer him a nut.",
       "He was only guarding it? He's off a shelf, then. He'll have come in with the nut.\n\nThere's mice, you say, a whole family of them? They've got little coats, on little pegs? They've had it off the weevils, and they've been too frightened to come out, because of him.\n\nI've told them that they can use the pond. There's one who's come and sat next to me. He's got his own string. He hasn't said a word.\n\nI've never been so happy in my life.",
       T),
@@ -229,14 +229,14 @@ QUESTS = [
     Q("sgl_let_him_out", "Never Been Let Out", WICKS, "Little Door's", 9, 10,
       "There's a cuckoo in that clock. Did you know that? Nobody ever does. There's a little door over the twelve, and it's stuck. He's been in there since it was made. He comes up to it, every hour, and he puts his head down, and he goes 'bonk'. I've heard him, from here. I'd always thought that it was part of the works. When the clock stopped, he got out through the back. Fifty years, he's been saving that up. "
       "He's going 'cuckoo' at everybody. He did it at the soldiers, and they fell off the shelf, and he's got the moths all worked up. He's as mad as a spoon, poor love, and he'll do himself an injury.",
-      [kill("The Cuckoo Who's Never Been Let Out", 1, zone=U), kill("Moth at the Candle", 4, zone=U)],
+      [kill("The Caged Cuckoo", 1, zone=U), kill("Moth at the Candle", 4, zone=U)],
       "Put some wax in your ears. Here, I've got plenty. He's got a very big 'cuckoo' for the size of him.",
       "Is he all right? He's only stunned. I'll have him on a bit of wool, by the candle, until he comes round.\n\nTock's been up there with a chisel, and she's got that little door open. It was only paint. Somebody'd painted it shut. It was the one bit of blue paint, and fifty years.\n\nWe've shown him. He put his head out, and he put it back in. He put it out again. He looked at the whole room.\n\nHe said it ever so quietly. I don't think that he wanted anybody to hear.",
       U),
     Q("sgl_nobody_got_it", "Nobody Got It", HALBERD, "Straight Face", 8, 10,
       "There's a chest, down in the East Aisle. It was for the two of them. There's a handle at each end of the lid, and you've got to lift them both together, and it goes 'bang', and there's a hat. There was only him to lift it, so he never did. He puts it out every year, and he puts it away again. She had a good wallop at it, and it's come open. There's paper hats blowing about, and there's snaps that go off when you walk by. I lost a man. "
       "And there's a joke. It's been folded up in there for eleven years, and nobody's read it, and it's gone bad. It's going round telling itself to people. It never gets a laugh, and it's got very nasty about it.",
-      [boss("The Joke That Nobody Got", R)],
+      [boss("The Bad Joke", R)],
       "Whatever it says to you, you don't ask 'Why?' That's how it gets you.",
       "What was it, in the end? Go on, I can take it, I'm tin.\n\n'What do you get if you cross a snowman with a cat?'\n\nI don't know. What do you get?\n\n'You get frostbite.'\n\nThat's, tick, that's quite good. That's rather, tick, ha! Because of the *cat*!\n\nI'll fold it up, and I'll put it back in for him. I'll shut the lid. It'd open all right. He'd only need somebody to take hold of the other end.",
       U),

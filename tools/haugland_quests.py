@@ -17,17 +17,17 @@ AT = TW.SPOTS
 
 STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
-    "Kerbstone That Moved": [("hglq_stone", "Turning Stone", "It's black on one side, and it's white on the other. It's worn in the middle, just where you'd put a thumb.")],
-    "Down Ram": [("hglq_fleece", "Fleece, the Long Sort", "There's a yard of it to every curl. It's stronger than it looks.")],
-    "Barrow Badger": [("hglq_plate", "Dinner Plate, Dragged", "It's a good one. It's got a name painted on the rim, and it's been licked.")],
-    "Grass Adder": [("hglq_skin", "Shed Skin, Whole", "It's all in the one piece, down to the eyes. You'd think that somebody had stepped out of it to answer the door.")],
-    "Grave-Candle": [("hglq_light", "Light, in a Jar", "It's gone in without any fuss. It's sitting at the bottom, and it's looking at you.")],
+    "Walking Kerbstone": [("hglq_stone", "Turning Stone", "It's black on one side, and it's white on the other. It's worn in the middle, just where you'd put a thumb.")],
+    "Down Ram": [("hglq_fleece", "Long Fleece", "There's a yard of it to every curl. It's stronger than it looks.")],
+    "Barrow Badger": [("hglq_plate", "Dragged Dinner Plate", "It's a good one. It's got a name painted on the rim, and it's been licked.")],
+    "Grass Adder": [("hglq_skin", "Whole Shed Skin", "It's all in the one piece, down to the eyes. You'd think that somebody had stepped out of it to answer the door.")],
+    "Grave-Candle": [("hglq_light", "Jar of Light", "It's gone in without any fuss. It's sitting at the bottom, and it's looking at you.")],
 }
-CALLED = {"Down Ram": "ram", "Barrow Badger": "badger", "Mound Owl": "owl", "Grass Adder": "adder", "Thane Out of Bed": "thane", "Grave-Candle": "candle", "Kerbstone That Moved": "kerbstone", "The Horse He Was Buried With": "horse", "The Ram That Nobody's Shorn": "ram", "The Twelfth Bearer": "bearer",
-          "The Doorkeeper, Who Wants Your Name": "doorkeeper", "Two Kings in the One Bed": "two kings", "The Show of Hands": "hands", "The Worm on the Grave Goods": "worm", "King Skuli, Who's Got the Votes": "skuli", "Coffin Bat": "bat", "What's Been at the Ropes": "ropes", "The Badger With the Crown On": "crown"}
+CALLED = {"Down Ram": "ram", "Barrow Badger": "badger", "Mound Owl": "owl", "Grass Adder": "adder", "Thane Out of Bed": "thane", "Grave-Candle": "candle", "Walking Kerbstone": "kerbstone", "The Burial Horse": "horse", "The Unshorn Ram": "ram", "The Twelfth Bearer": "bearer",
+          "The Doorkeeper": "doorkeeper", "The Two Buried Kings": "two kings", "The Show of Hands": "hands", "The Worm on the Grave Goods": "worm", "King Skuli": "skuli", "Coffin Bat": "bat", "The Rope Gnawer": "ropes", "The Badger With the Crown On": "crown"}
 
 FIGHTS = {
-    "hgl_read_it_out": dict(zone=TW.NAME, at=AT["stage"], radius=6, level=60, waves=[["Thane Out of Bed", "Kerbstone That Moved"], ["Thane Out of Bed", "Thane Out of Bed", "Grave-Candle"], ["Thane Out of Bed", "Thane Out of Bed", "Kerbstone That Moved", "Grave-Candle"]], where="the Speaking Ground, at dusk",
+    "hgl_read_it_out": dict(zone=TW.NAME, at=AT["stage"], radius=6, level=60, waves=[["Thane Out of Bed", "Walking Kerbstone"], ["Thane Out of Bed", "Thane Out of Bed", "Grave-Candle"], ["Thane Out of Bed", "Thane Out of Bed", "Walking Kerbstone", "Grave-Candle"]], where="the Speaking Ground, at dusk",
                             intro="Yrsa's standing on the stone in the middle, with the book open. The living are all down the one side, on the steps, with their hats in their hands. There's nobody on the other side. There's a lantern on every step.\n\n\"The motion,\" she says, \"is that it goes in the book.\"\n\nThe ground bumps, over by the road. There's a door open that wasn't. Somebody very tall's coming down the steps on the empty side, and he isn't coming to sit.",
                             between=["\"I'll read it again,\" says Yrsa, and she does. She's got a big voice, and it only shakes the once. There are more of them on the top step. They don't look angry. They look as if they'd give anything not to have heard it.", "Kettil's got a spade, and he's come to stand next to you. \"That's my great-uncle, and I shut his door for him. I'm ever so sorry, Uncle Bjarni,\" he says, and he hits him with it."],
                             won="They've stopped, all of them. The ones who can are sitting down. They've got their hands on their knees, and they're all on the one side, like a row of people at the dentist's.\n\n\"Three hundred and one,\" Yrsa reads, \"and three hundred and one.\"\n\nIt's so quiet that you can hear her put the stone down on the page, to keep the place."),
@@ -73,7 +73,7 @@ QUESTS = [
       R, nxt="hgl_ninety_five"),
     Q("hgl_ninety_five", "The Stones Around the Mounds", KETTIL, "True Count's", 60, 60,
       "There's a ring of stones round the foot of every mound. It's what holds the hill up. You'll see them all over the downs now, and they're not round anything. They're out for a *walk*. "
-      "Somebody's called them up. He'll have told them that they could have a say, if they'd only come and stand where he put them. I can't blame them, poor things, they've been holding up other people for a thousand years. But you can't have a vote if you haven't had a life, it isn't sense. Every Kerbstone That Moved has got a turning stone on it somewhere, tucked in where its elbow would be. Yrsa wants them back. She'll not have a vote off any of them until she's got eight. And I'll tell you what you'll find while you're looking. It'll be thanes. Those are people who *have* got a grave, and they've been told to get out of it and stand about. If there's one in your way then put him down as gently as he'll let you. He'll be somebody's.",
+      "Somebody's called them up. He'll have told them that they could have a say, if they'd only come and stand where he put them. I can't blame them, poor things, they've been holding up other people for a thousand years. But you can't have a vote if you haven't had a life, it isn't sense. Every Walking Kerbstone has got a turning stone on it somewhere, tucked in where its elbow would be. Yrsa wants them back. She'll not have a vote off any of them until she's got eight. And I'll tell you what you'll find while you're looking. It'll be thanes. Those are people who *have* got a grave, and they've been told to get out of it and stand about. If there's one in your way then put him down as gently as he'll let you. He'll be somebody's.",
       [fetch("hglq_stone", 8), kill("Thane Out of Bed", 5, zone=R)],
       "Watch them when they stand still. That's when you'll take them for a stone, and they'll take you for a door.",
       "There's all eight, and look at the wear on them! These haven't been turned by anybody dead. You've got a thumb mark there, and there. It's a great big thumb, and it's the same one on all of them.\n\nI'm going to say something, and I don't like it. I think that there's somebody going round at night and turning them *for* people.\n\nI can't say it to her. She's the count. If she was seen touching a stone they'd have her out, and they'd be right. You'd better go to her, and she'll have to ask you.",
@@ -94,15 +94,15 @@ QUESTS = [
       R, nxt="hgl_give_your_name"),
     Q("hgl_give_your_name", "He'll Want Your Name", KETTIL, "Door-Opener's", 60, 60,
       "I'm the gravedigger. I know I'm young for it. My gran did it, and her back went. I've got the key to the Long Barrow, only I'm not supposed to use it, so I'm going to put it down here and look at that bird. "
-      "It's a passage, with rooms off to both sides. They all are. There's a doorkeeper. He'll want your name, and don't give it to him, he'll write it on something. Then there are Two Kings in the One Bed. They were brothers. They both died on the same day, and there was only the one mound dug, and nobody could agree whose it was. So they were put in together, and they've been having it out ever since. Skuli's got both of their votes, he's told each one that the other's voting against. And there's a room where he does his counting. I went in there once to sweep, and I put my light down on something, and it moved over to make room. You'd better see to all three.",
-      [boss("The Doorkeeper, Who Wants Your Name", D), boss("Two Kings in the One Bed", D), boss("The Show of Hands", D)],
+      "It's a passage, with rooms off to both sides. They all are. There's a doorkeeper. He'll want your name, and don't give it to him, he'll write it on something. Then there are The Two Buried Kings. They were brothers. They both died on the same day, and there was only the one mound dug, and nobody could agree whose it was. So they were put in together, and they've been having it out ever since. Skuli's got both of their votes, he's told each one that the other's voting against. And there's a room where he does his counting. I went in there once to sweep, and I put my light down on something, and it moved over to make room. You'd better see to all three.",
+      [boss("The Doorkeeper", D), boss("The Two Buried Kings", D), boss("The Show of Hands", D)],
       "It's bigger inside than you'd think. They always are. It's a point of pride.",
       "I heard it from up here. It sounded like a lot of people clapping, and then it didn't.\n\nThey're not all his, those hands. I had a look at one that had got out. It's got a ring on it. He'll have shaken hands with somebody, and not let go.\n\nHe's still in there. He's right at the end. There's a worm got in as well, it's on his gold, and he's been telling everybody that it's a *supporter*.",
       R, nxt="hgl_the_man_himself"),
     Q("hgl_the_man_himself", "How's the Knee?", KETTIL, "Barrow-Breaker's", 60, 60,
       "I wanted to say something about him, before you go in. I've been thinking about it all night. He's not going to be what you're expecting. "
       "He was a bad king, everybody says so. He taxed eggs. But I used to have to take my gran's dinner down to her when she was digging, I'd have been six, and it got dark, and I'd got lost in between the mounds. And somebody sat down by me. He was enormous, he blocked out the stars. He asked me what I'd got in the basket. He asked me what I wanted to be. He stayed there until my gran came with the lamp, and then he wasn't there. I've never told anybody that. So I don't want you to be horrible to him. I want you to stop him. The Worm on the Grave Goods won't let you by, you'll have to do that one first. And then it's King Skuli, and he'll get up. I don't think that he's got up for a long time.",
-      [boss("The Worm on the Grave Goods", D), boss("King Skuli, Who's Got the Votes", D)],
+      [boss("The Worm on the Grave Goods", D), boss("King Skuli", D)],
       "He'll ask you how you are. You don't have to answer him, but I think that I'd find it hard not to.",
       "What did he say? He'd have said something.\n\n'Don't let them go down there.' That's all it was? He wasn't cross about it?\n\n'It's bad enough that we know.'\n\nI don't understand that. I thought that he was only doing it so as to win. I didn't think that there was anything he was *frightened* of.\n\nI've shut his door for him. I put the lamps out, and I left him the one.",
       D, nxt="hgl_sunday"),
@@ -116,7 +116,7 @@ QUESTS = [
     Q("hgl_at_the_ropes", "Something's Been at the Ropes", KETTIL, "Rope-Minder's", 60, 60,
       "They said yes! It was two hundred and eighty-one to thirty. We didn't even ask them. It was only that we'd gone up there with the dinners, and in the morning there it was. "
       "So I'm allowed. I've been looking down that hole since I was six, and I've never put my foot on the stairs. They're not like the other graves. They didn't lay them in, they let them *down*. It's as if they'd wanted to put them as far away as they could get, and they dug, and they dug, and they came out through the bottom into the sky, and they left them hanging there. I've brought new rope. I've got forty fathoms, it's Tove's best. But there's something in there. It's been at the old ones. I can hear it chewing, and I can hear the bats all go up when it moves. I can't tie a knot with that going on. You go first, would you? I'll be right behind you. I'll be a little way behind you.",
-      [boss("What's Been at the Ropes", C), kill("Coffin Bat", 5, zone=C)],
+      [boss("The Rope Gnawer", C), kill("Coffin Bat", 5, zone=C)],
       "Don't look down if you don't like it. I'd have said don't look down anyway.",
       "It's so *bright* down there. I'd thought that it'd be dark.\n\nI've done the ropes. I did all of the ones that were left, there were thirty-one of them once, and there are twenty-seven now. They're all the same. They've each of them got their back to the north.\n\nOne of the lids had come off, with the swinging. I only went to put it back. I wasn't being nosy. I think that you ought to come and look. I think that Yrsa ought to. She's got her fist shut, and there's something in it.",
       R, nxt="hgl_whose_hand"),
@@ -164,10 +164,10 @@ QUESTS = [
       "Stand in front of a mound, and step out of the way at the last minute. It's not very kind, but it's quick.",
       "Have a feel of that! You could hang a church off that.\n\nI'll start on it tonight. It'll go from here to the far wall and back forty times.\n\nMy mother made the ropes that are down there now, and her mother made the ones before. She told me something funny about it. She said that you weren't to ask who it was for. I never have. I've only ever thought, 'Well, it's somebody, and I'll not have them dropped.'",
       R, nxt="hgl_unshorn"),
-    Q("hgl_unshorn", "The Ram That Nobody's Shorn", TOVE, "Unshorn", 60, 60,
+    Q("hgl_unshorn", "The Unshorn Ram", TOVE, "Unshorn", 60, 60,
       "I'm four fathoms short. I've measured it twice. And I know where there's four fathoms, and I was hoping that I'd not have to say it. "
       "There's an old ram, up toward the top. We call him the Ram That Nobody's Shorn. My grandmother had a go, and she had her good arm broken. He's sixty years old, and he's never had a pair of shears near him, and you can't see his legs. You can't see his *face*. He goes along by the smell. There are birds living in it. They found a gate in it last year, he'd walked through a fence and he'd kept it. He's not a bad old thing, but he's got so heavy that he can't lie down, he'd not be able to get up again. He's been on his feet since I was a girl. I think that he'd be glad of it, to be honest with you. I'd sooner it was somebody quick who did it.",
-      [boss("The Ram That Nobody's Shorn", R)],
+      [boss("The Unshorn Ram", R)],
       "He's got a front, and he's got a back. You'll know which it was in a minute.",
       "That's *forty* fathoms. I'll never have to ask anybody again.\n\nThere's all sorts in it. That's the gate. That's a spoon. That's my grandmother's other shears!\n\nHe'll have had a good lie-down, then, at the end. I'm glad of that.\n\nI'll put him in with the rest. It'll go down to the lowest one, on the longest rope. She'll have the best wool in the country, whoever she is.",
       R),
@@ -188,14 +188,14 @@ QUESTS = [
     Q("hgl_who_crowned_him", "He's Had a Vote", SIGRUN, "Badger-King's", 60, 60,
       "I'd like to show you something, and I'd like you not to laugh. Yrsa's had me go round all the stones at this end, to see who was real and who wasn't. I've got it down to one that I can't place. "
       "It's a white stone. It's a good one, it's old, and it's been turned by somebody who knew what they were doing. It's by a hole. It's up in the far corner of the downs, and it's not a mound, or it might have been once, and it's fallen in. It's a badgers' sett. I went and I had a look, and there was a very big one came out, and it looked at me. It was wearing a *crown*, all gold, with a sapphire in it as big as an egg. I went and I asked Yrsa. She's been to law about sheep, and she's been to law about wells, and she's got nothing in the book at all about whether that's a king. She can't have it voting until she knows. Go and get the crown off him, and find out who it belongs to. And some of the kerbstones have got up and gone for a walk, between here and there, so put those down on your way. I've counted two of them twice.",
-      [boss("The Badger With the Crown On", N), kill("Kerbstone That Moved", 5, zone=R)],
+      [boss("The Badger With the Crown On", N), kill("Walking Kerbstone", 5, zone=R)],
       "Go in on your hands and knees. He won't take you for a visitor, but he might take you for a badger.",
       "It's got a name inside. *Gudrod.* I've never heard of him.\n\nHe's not in the book. He's not on the Row. There was a whole king down there, and he's been left off the list, and there's been nobody to him for a thousand years but badgers.\n\nThere was bedding in with him, you say. It was all round him, and it was fresh.\n\nI'm going to put the crown back. Yrsa can put him in the book, and he can have a plate, and I'll tell Solveig to make it two. And that vote ought to stand. I think that it was the *badger*. I don't care. He's been sitting with him.",
       R),
     Q("hgl_buried_horse", "He's Looking for His Hat", RAGNHILD, "Patient Rider's", 60, 60,
       "Sit down, you're blocking his light. I was just telling him about the roof. It's this side that's gone, Hallvor, it's the one that you *said* you'd fix. "
       "He's my husband. He's been in there for eleven years. I come up most days, and I do my knitting. He was in the horse, you know, he was a captain. And when he went they put his horse in with him, it was twenty-six, and it lay down by the bed and it wouldn't be moved. They were very fond of each other. I was only ever second. Well, it's got out. I don't know if somebody left the door. It's going up and down the hill, it's nothing but bones and harness, and it's looking for him. It goes to every door, and it puts its nose against it. It's had two people off the road. It's a warhorse, it doesn't know how to ask. Could you bring it home for me? You'll have to be firm. Then I'll come up and open the door for it.",
-      [boss("The Horse He Was Buried With", R)],
+      [boss("The Burial Horse", R)],
       "He's called Biscuit. I'd not say it unless you've got one.",
       "Is he quiet? You poor old thing. You put your nose there, that's right. It's *this* one, it's always been this one, you daft animal.\n\n(She's opened the door, about as wide as a horse. There's nothing to see, it's very dark. There's a sound like somebody dropping a bag of sticks, quite gently, onto straw.)\n\nThere. Now he's got everybody.\n\nHe'd a sugar lump in his pocket when he went in. I put it there. I've never told anybody. I thought, 'You'll be sorry if you haven't got one.'",
       R),
@@ -216,7 +216,7 @@ QUESTS = [
 ]
 
 # ==================================================================== the second round (29 Dec 2026): they open up behind the ones above, a few at a time
-FETCH_DROPS["Mound Owl"] = [("hglq_pin", "Hinge Pin, Nested In", "It's as long as your arm. It's got down stuck to the grease.")]
+FETCH_DROPS["Mound Owl"] = [("hglq_pin", "Nest-Lined Hinge Pin", "It's as long as your arm. It's got down stuck to the grease.")]
 FETCH_DROPS["Barrow Badger"].append(("hglq_leg", "Gnawed Chair Leg", "It's been whittled to a point. You think that he's been making himself a toothpick."))
 FETCH_DROPS["Thane Out of Bed"] = [("hglq_slate", "Roof Slate, Used as a Shield", "There's a big flat hand-print on the one side, and moss on the other.")]
 FETCH_DROPS["Coffin Bat"] = [("hglq_knot", "Old Rope's End", "The bat had made a very good bed out of it.")]

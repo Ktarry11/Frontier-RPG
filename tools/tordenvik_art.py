@@ -25,7 +25,7 @@ ROWS = {
 def main():
     for out, row in ROWS.items():
         made(*row).save(A + out + ".png")
-    # Flash, and After: she's quick, and he's always just behind her
+    # Lightning Flash: she's quick, and he's always just behind her
     pile([(made("sk_storm_elemental", INK, .25, 1.0), 332, 505, 430, False), (made("uf_living_lightning", VOLT, .35, 1.10), 168, 508, 470, False)], (512, 512)).save(A + "th_boss_flash.png")
     # the Jar House's front: the treasury, with a rod up each side of it
     house = Image.open("assets/buildings/sc_treasury.png").convert("RGBA")

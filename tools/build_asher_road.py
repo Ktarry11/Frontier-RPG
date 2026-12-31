@@ -24,15 +24,15 @@ DN, SF, WS, DS = "Desolace North", "South Felwood", "Winterspring South", "Desol
 
 #: name: (template, level, multiplier, sprite, shape, school, [its abilities, the last a boss's rage], its heavy blow)
 BOSSES = {
-    "Gorrakh, Who Was Promised": ("elemental_bruiser", 16, 1.9, "demon_brute_1", "boss", "shadow", ["Claws", "Burning Spit", "Still Hungry"], "Takes What's Owed"),
+    "Gorrakh": ("elemental_bruiser", 16, 1.9, "demon_brute_1", "boss", "shadow", ["Claws", "Burning Spit", "Still Hungry"], "Takes What's Owed"),
     "Velkoris the Buyer": ("humanoid_caster", 27, 2.1, "fw_satyr_lord", "boss", "shadow", ["Fel Bolt", "Small Print", "Raises the Price"], "Calls It In"),
     "Questioner Tull": ("humanoid_caster", 38, 1.7, "sc_tp_inquisitor", "boss", "holy", ["Holy Smite", "Asks It Again", "Doesn't Like the Answer"], "The Last Question"),
     "Captain Aldous Frey": ("humanoid_warrior", 38, 1.7, "scarlet_crusader", "boss", "physical", ["Longsword", "Deep Cut", "Rallies the Post"], "Shield to the Teeth"),
-    "Zanjali, Who Holds the Bowl": ("humanoid_caster", 51, 2.2, "troll_witchdoctor", "boss", "shadow", ["Shadow Bolt", "Bled Thin", "Drinks"], "Tips the Bowl"),
+    "Zanjali": ("humanoid_caster", 51, 2.2, "troll_witchdoctor", "boss", "shadow", ["Shadow Bolt", "Bled Thin", "Drinks"], "Tips the Bowl"),
     "Karnuth the Eight-Chained": ("elemental_bruiser", 38, 2.0, "fw_boss_doom_lord", "boss", "fire", ["Chain Lash", "Fel Breath", "Pulls the Chains Tight"], "Swings All Eight"),
-    "Karnuth, Who Doesn't Know You": ("elemental_bruiser", 54, 2.2, "fw_boss_doom_lord", "boss", "fire", ["Heavy Claw", "Felfire Breath", "Comes Back Harder"], "Swings What's Left"),
-    "Ostren Vale, Who Liked the Light": ("humanoid_caster", 61, 2.2, "cultist_robed_4", "boss", "shadow", ["Shadow Bolt", "Chalk Line", "Opens It Wider"], "Lets It All In"),
-    "Karnuth, Come Back Again": ("elemental_bruiser", 62, 2.4, "fw_boss_doom_lord", "boss", "fire", ["Ruinous Claw", "Gout of Felfire", "Won't Stay Down"], "Brings the Whole Beach With Him"),
+    "Karnuth the Forgetful": ("elemental_bruiser", 54, 2.2, "fw_boss_doom_lord", "boss", "fire", ["Heavy Claw", "Felfire Breath", "Comes Back Harder"], "Swings What's Left"),
+    "Ostren Vale": ("humanoid_caster", 61, 2.2, "cultist_robed_4", "boss", "shadow", ["Shadow Bolt", "Chalk Line", "Opens It Wider"], "Lets It All In"),
+    "Karnuth Returned": ("elemental_bruiser", 62, 2.4, "fw_boss_doom_lord", "boss", "fire", ["Ruinous Claw", "Gout of Felfire", "Won't Stay Down"], "Brings the Whole Beach With Him"),
     "Azgoroth of the Crater": ("elemental_bruiser", 59, 2.4, "as_crater_lord", "boss", "fire", ["Burning Fist", "Fel Fire", "Comes All the Way Through"], "Brings It Down"),
 }
 
@@ -323,19 +323,19 @@ FIGHTS = {
                            intro="\"Good morning to you all!\" Asher shouts, from a long way off. \"We've come to see the big one!\"",
                            between=["\"That was very nice,\" says Asher. \"Is there any more?\"", "They've stopped trying to hold him. They've let go of all eight chains at once, and they're running."],
                            won="He goes down on his face with the chains all round him. Asher stands there with his hands on his hips, grinning like a boy."),
-    "ash_the_same_one": dict(zone=SF, at=(88, 26), radius=4, level=53, waves=[["Felguard Sentry", "Border Felhound", "Felguard Sentry"], ["Karnuth, Who Doesn't Know You"]], where="the Fel Line",
+    "ash_the_same_one": dict(zone=SF, at=(88, 26), radius=4, level=53, waves=[["Felguard Sentry", "Border Felhound", "Felguard Sentry"], ["Karnuth the Forgetful"]], where="the Fel Line",
                              intro="\"Excuse me,\" says Asher. He sounds as if he's asking the way. They don't let him finish.",
                              between=["He comes out between the trees, and there's the notch. Asher puts the hammer down. \"Karnuth,\" he says, \"it's only me.\" You can see him waiting for it, and it doesn't come."],
                              won="Asher sits down beside him on the grass, and he stays there until there's nothing left to sit beside."),
-    "ash_the_light": dict(zone=WS, at=(122, 150), radius=4, level=60, waves=[["Darkwhisper Felguard", "Darkwhisper Felguard", "Darkwhisper Imp", "Darkwhisper Imp"], ["Darkwhisper Doomguard", "Darkwhisper Felguard", "Darkwhisper Imp"], ["Ostren Vale, Who Liked the Light"]], where="the mouth of Darkwhisper Gorge",
+    "ash_the_light": dict(zone=WS, at=(122, 150), radius=4, level=60, waves=[["Darkwhisper Felguard", "Darkwhisper Felguard", "Darkwhisper Imp", "Darkwhisper Imp"], ["Darkwhisper Doomguard", "Darkwhisper Felguard", "Darkwhisper Imp"], ["Ostren Vale"]], where="the mouth of Darkwhisper Gorge",
                           intro="There's a green light on the snow, and a man's sitting in front of it on a folding chair. \"Oh, you came back!\" he says to Asher. \"Do you want to see it?\"",
                           between=["\"They don't mean anything by it,\" says the man on the chair. \"They only come because it's open.\"", "He folds up the chair, and he leans it against a rock where it won't get broken. \"I do wish that you wouldn't,\" he says."],
                           won="He asks if he can see it one more time. Asher says no, quite gently, and he puts it out."),
-    "ash_the_strand": dict(zone=DS, at=(14, 140), radius=4, level=60, waves=[["Coven Felguard", "Coven Felhound", "Coven Felguard"], ["Coven Doomguard", "Coven Infernal", "Coven Felguard"], ["Karnuth, Come Back Again"]], where="the water's edge on the Grey Strand",
+    "ash_the_strand": dict(zone=DS, at=(14, 140), radius=4, level=60, waves=[["Coven Felguard", "Coven Felhound", "Coven Felguard"], ["Coven Doomguard", "Coven Infernal", "Coven Felguard"], ["Karnuth Returned"]], where="the water's edge on the Grey Strand",
                            intro="They're coming along the wet sand in a long line. Asher's looking over the tops of their heads, at the sun going down.",
                            between=["Asher says that it's a pretty color. He isn't talking to you.", "There's a notch in the left horn. Asher looks at it in the way that you'd look at a gate that you'd meant to mend."],
                            won="It's very quiet. The tide's already taking them. There isn't a mark on Asher, and he's gone back to looking at the sun."),
-    "ash_dreadmist_den": dict(zone=CB, at=(50, 44), radius=4, level=16, waves=[["Dreadmist Cultist", "Dreadmist Cultist", "Dreadmist Warlock"], ["Dreadmist Imp", "Dreadmist Imp", "Dreadmist Warlock"], ["Gorrakh, Who Was Promised"]], where="the den on Dreadmist Peak",
+    "ash_dreadmist_den": dict(zone=CB, at=(50, 44), radius=4, level=16, waves=[["Dreadmist Cultist", "Dreadmist Cultist", "Dreadmist Warlock"], ["Dreadmist Imp", "Dreadmist Imp", "Dreadmist Warlock"], ["Gorrakh"]], where="the den on Dreadmist Peak",
                               intro="Somebody's singing, inside, and he's flat. \"Keep on with that, Hob!\" Asher shouts back at him. The whole den turns round to look at you.",
                               between=["\"There's more in the back,\" Asher says. \"There's always more in the back.\"", "The last of them has stopped looking at you, and he's looking behind him. It's got tired of waiting."],
                               won="It goes down like a wall, and it's quiet, and then somebody in the back starts on the second verse."),
@@ -351,7 +351,7 @@ FIGHTS = {
                                intro="There's a light on in the post, and somebody's reading a list of names out loud, and then he stops. \"We're closed,\" he says.",
                                between=["The captain takes his helmet down off the hook, and he's in no hurry. The other one licks his pencil. \"Do you feel at all unwell?\" he asks you."],
                                won="The list's on the floor. Asher picks it up and he looks at it for as long as it takes to read, and then he puts it in the stove."),
-    "ash_the_altar": dict(zone=HE, at=(46, 122), radius=4, level=50, waves=[["Vilebranch Headhunter", "Vilebranch Headhunter", "Vilebranch Soul-Drummer"], ["Vilebranch Headhunter", "Vilebranch Soul-Drummer", "Vilebranch Headhunter", "Vilebranch Soul-Drummer"], ["Zanjali, Who Holds the Bowl"]], where="the Altar of Zul",
+    "ash_the_altar": dict(zone=HE, at=(46, 122), radius=4, level=50, waves=[["Vilebranch Headhunter", "Vilebranch Headhunter", "Vilebranch Soul-Drummer"], ["Vilebranch Headhunter", "Vilebranch Soul-Drummer", "Vilebranch Headhunter", "Vilebranch Soul-Drummer"], ["Zanjali"]], where="the Altar of Zul",
                           intro="Asher goes up the front of it with the mace on his shoulder, singing at the top of his voice. Every head on the hill comes round.",
                           between=["\"That was only the first verse,\" Asher tells them.", "The priest hasn't moved. He's been filling the bowl from a jug, and he sets the jug down, very carefully, and he turns round."],
                           won="On the far side of the stone there are two women sitting back to back, and one of them says, \"Well, it's about time.\""),
@@ -526,7 +526,7 @@ CLIMBING = ("ash_the_chains", "ash_the_same_one", "ash_the_light", "ash_the_stra
 TUNE = {"ash_the_chains": {"health": 1.5, "damage": 1.3}, "ash_the_same_one": {"health": 2.0, "damage": 1.9}, "ash_the_light": {"health": 2.2, "damage": 2.2}, "ash_the_strand": {"health": 2.4, "damage": 2.4},
         "ash_dreadmist_den": {"health": 1.0, "damage": 1.1}, "ash_the_buyer": {"health": 1.6, "damage": 1.4}, "ash_the_road": {"health": 1.4, "damage": 1.4}, "ash_the_watch_post": {"health": 1.7, "damage": 1.4},
         "ash_the_altar": {"health": 1.8, "damage": 1.4}, "ash_the_crater": {"health": 2.2, "damage": 1.6}}
-BOSS_TUNE = {"Karnuth the Eight-Chained": (3.0, 0.9), "Karnuth, Who Doesn't Know You": (3.4, 1.0), "Ostren Vale, Who Liked the Light": (4.0, 0.7), "Karnuth, Come Back Again": (3.4, 1.6), "Gorrakh, Who Was Promised": (2.0, 1.2), "Velkoris the Buyer": (4.4, 0.42), "Questioner Tull": (2.0, 0.62), "Captain Aldous Frey": (2.0, 0.62), "Zanjali, Who Holds the Bowl": (6.0, 0.7),
+BOSS_TUNE = {"Karnuth the Eight-Chained": (3.0, 0.9), "Karnuth the Forgetful": (3.4, 1.0), "Ostren Vale": (4.0, 0.7), "Karnuth Returned": (3.4, 1.6), "Gorrakh": (2.0, 1.2), "Velkoris the Buyer": (4.4, 0.42), "Questioner Tull": (2.0, 0.62), "Captain Aldous Frey": (2.0, 0.62), "Zanjali": (6.0, 0.7),
              "Azgoroth of the Crater": (2.4, 2.0)}
 
 

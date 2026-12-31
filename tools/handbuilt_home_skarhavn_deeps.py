@@ -2,7 +2,7 @@
 Hand-built: Skarhavn's dungeon and its two caves (docs/skarhavn_brief.md, 27 Dec 2026).
 
 THE UPTURNED KEEL (244x150), level 60 .... one ship, from the stern to the prow, hanging by her keel under the shelf. The planks that you're walking on are the underside of her deck, and there's sky through the hatches
-    The Steering Hold  1 Skarde Hook-Hand    The Rowing Deck  2 The Hand on the Rope  3 The Bench That Kept Rowing    The Mast-Step  4 The Eel    The Prow  5 Hraudung    The Bare Sea Bed (heroic only)  The Ebb
+    The Steering Hold  1 Skarde Hook-Hand    The Rowing Deck  2 The Hand on the Rope  3 The Rowing Bench    The Mast-Step  4 The Eel    The Prow  5 Hraudung    The Bare Sea Bed (heroic only)  The Ebb
 THE SALTING CELLAR (116x112), level 60 ... six rooms cut out of the salt, all of them the same, and that's the trouble with it
 THE BELL POOL (112x104), level 60 ........ one round pool, with a bell in it as big as a house
 
@@ -59,7 +59,7 @@ PLANS[KEEL] = dict(
     floor_shapes={"ribs_a": ("rib", _ribs(16, 62, 12, 40, 108, 5)), "ribs_b": ("rib", _ribs(72, 146, 12, 40, 108, 6)), "ribs_c": ("rib", _ribs(156, 236, 11, 40, 108, 6)),
                   **contours("bilge", [(166, 66, 9, 9), (173, 84, 10, 9)], [("rime", 1.5), ("bilge", 1.36), ("ice", 1.22), ("bilge", .80), ("rime", .72)], .12, 5), **contours("rime", [(214, 74, 17, 19)], [("rime", 1.06), ("frost", .98), ("ice", .86), ("rime", .60), ("ice", .52)], .08, 3, jag=.20), **contours("low", [(98, 19, 14, 8), (120, 20, 13, 7)], [("foam", 1.20), ("pebble", 1.04), ("foam", .72), ("pebble", .60)], .12, 4)},
     glows=[("sky", (150, 200, 255), 7.0, .26), ("frost", (150, 200, 255), 4.0, .10)],
-    bosses=[(40, 74, "Skarde Hook-Hand"), (94, 53, "The Hand on the Rope"), (124, 95, "The Bench That Kept Rowing"), (170, 92, "The Eel in the Mast-Step"), (216, 74, "Hraudung, Who Wouldn't Turn Back"), (108, 18, "The Ebb")], final="Hraudung, Who Wouldn't Turn Back",
+    bosses=[(40, 74, "Skarde Hook-Hand"), (94, 53, "The Hand on the Rope"), (124, 95, "The Rowing Bench"), (170, 92, "The Eel in the Mast-Step"), (216, 74, "Hraudung"), (108, 18, "The Ebb")], final="Hraudung",
     dressing=[("th_fish_rack", 26, 66, 7, "core"), ("th_flensing_rack", 28, 86, 7, "core"), ("stv_ships_bell", 84, 48, 6, "core"), ("th_chain_bollard", 140, 74, 6, "core"), ("th_crystal_torch", 76, 74, 6, "core"), ("th_crystal_torch", 109, 60, 6, "core"), ("th_crystal_torch", 109, 90, 6, "core"), ("th_crystal_torch", 200, 60, 6, "core"), ("th_crystal_torch", 200, 90, 6, "core"),
               ("cs_pergola_bench", 84, 98, 5, "core"), ("cs_pergola_bench", 98, 100, 5, "core"), ("cs_pergola_bench", 112, 100, 5, "core"), ("cs_pergola_bench", 100, 48, 5, "core"), ("cs_pergola_bench", 116, 48, 5, "core"), ("cs_pergola_bench", 130, 50, 5, "core")], bits=[], chests=[(20, 74), (138, 46), (184, 60)],
 )
@@ -70,7 +70,7 @@ PLANS[CELLAR] = dict(
     links=[([(58, 88), (58, 110)], 10, "salt"), ([(58, 78), (58, 62)], 8, "salt"), ([(46, 53), (30, 53)], 8, "salt"), ([(70, 53), (86, 53)], 8, "salt"), ([(24, 46), (24, 30)], 8, "salt"), ([(92, 46), (92, 30)], 8, "salt"), ([(34, 21), (48, 21)], 8, "salt"), ([(82, 21), (68, 21)], 8, "salt")],
     pools=[], water=(TH + "foam_sand", 1.0, TH + "pebble_beach", .7), floors={"salt": (TH + "packed_snow", .92), "brine": (TH + "marble_sand", .98), "blue": (TH + "glacier_ice", 1.0)}, walls={"wall": (TH + "packed_snow", .56)},
     floor_shapes={k: v for (c, r), (x, y) in _CELLS.items() for k, v in contours(f"cell{c}{r}", [(x + 12, y + 11, 8, 6.5)], [("brine", 1.12), ("salt", 1.0), ("brine", .55)] + ([("blue", .30)] if (c, r) == (1, 0) else []), .05, c + r * 3).items()},
-    glows=[("salt", (220, 236, 255), 5.0, .10)], bosses=[(58, 20, "The Cook Who Went for a Barrel")], final="The Cook Who Went for a Barrel", fixed_spawns=False, dressing=[("th_crystal_torch", 50, 78, 6, "core"), ("th_crystal_torch", 66, 14, 6, "core"), ("th_fire_pit", 66, 26, 5, "core")], bits=[], chests=[(18, 58), (100, 16)],
+    glows=[("salt", (220, 236, 255), 5.0, .10)], bosses=[(58, 20, "The Missing Cook")], final="The Missing Cook", fixed_spawns=False, dressing=[("th_crystal_torch", 50, 78, 6, "core"), ("th_crystal_torch", 66, 14, 6, "core"), ("th_fire_pit", 66, 26, 5, "core")], bits=[], chests=[(18, 58), (100, 16)],
 )
 PLANS[BELL] = dict(
     seed=6103,
@@ -82,7 +82,7 @@ PLANS[BELL] = dict(
     glows=[("pool", (120, 210, 230), 7.0, .30)], bosses=[(94, 77, "Mother of the Holt")], final="Mother of the Holt", fixed_spawns=False, dressing=[("sk_ancient_bell", 56, 48, 14, "wall"), ("th_crystal_torch", 44, 74, 6, "core"), ("th_crystal_torch", 68, 74, 6, "core")], bits=[], chests=[(14, 42), (92, 26)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-HK, GT, OA, LO, BI, WI = "Hookman of Skarde's", "Gutter of Skarde's", "Oarsman of the Keel", "Lookout of the Keel", "What Lives in the Bilge", "Keel-Wight"
+HK, GT, OA, LO, BI, WI = "Hookman of Skarde's", "Gutter of Skarde's", "Oarsman of the Keel", "Lookout of the Keel", "The Bilge Beast", "Keel-Wight"
 TRASH = {KEEL: [(36, 124, (HK, GT, HK)), (36, 106, (HK, HK, GT, GT)), (24, 78, (GT, HK, GT)), (54, 60, (HK, GT, HK, HK)), (54, 90, (OA, LO, OA)), (80, 52, (OA, OA, LO, OA)), (80, 98, (OA, LO, OA, OA)), (109, 74, (LO, WI, LO)), (128, 54, (OA, OA, WI, LO)), (142, 66, (WI, OA, WI, OA)), (98, 96, (OA, OA, OA, LO)),
                 (158, 60, (BI, BI, WI)), (182, 64, (BI, WI, BI, BI)), (158, 88, (BI, BI, BI)), (190, 78, (WI, OA, WI, OA)), (204, 58, (OA, LO, WI, OA)), (204, 90, (WI, WI, OA, LO)), (92, 20, (WI, BI, WI, BI))]}
 

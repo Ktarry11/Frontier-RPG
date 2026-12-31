@@ -5,9 +5,9 @@ on normal and no phases; the last one gets a small late twist (Kyle, 29 Nov 2026
   Shift-Boss Nettie Clamp       All Hands: calls in the crew (kill them). Heroic: Overtime, stacks on the back row (dispel the magic)
   Number Four                   Lets Off Steam: a cast (interrupt it). Heroic: Four Strokes, a row (brace)
   The Blockage                  Stuck Fast: somebody's in it up to the neck (hit it to free them). Heroic: Stinks to Heaven, jumping (disease)
-  Fizwick Drams, Who Tastes It  Try This One: stacks on the tank (cure the poison). Heroic: On the House, a healing absorb (heal them free)
+  Fizwick Drams  Try This One: stacks on the tank (cure the poison). Heroic: On the House, a healing absorb (heal them free)
   Chief Engineer Grix Fullbore  Mind Your Fingers: a warned blow on the tank (brace). Below 35%, he takes the brakes off. Heroic: Loose Bolts (kill them), Pressure Test (all brace)
-  What's in the Tank (heroic)   Down the Pipe: takes somebody away (burst them free); Lights Out, a doom (curse); it goes for the healer's next turn (be braced)
+  The Tank Ooze (heroic)   Down the Pipe: takes somebody away (burst them free); Lights Out, a doom (curse); it goes for the healer's next turn (be braced)
   Grandfather Whisker           One Big Gulp: everybody braces and shares it. Heroic: Mud in Your Eyes slows the healer (poison)
 """
 from combat.encounters import boss
@@ -32,7 +32,7 @@ class TheBlockage(Patterned):
              M("spread", "Stinks to Heaven", heroic=True, every=(0, 3), first=2, power=(0.0, 0.45), dispel="disease", school="nature")]
 
 
-@boss("Fizwick Drams, Who Tastes It")
+@boss("Fizwick Drams")
 class FizwickDrams(Patterned):
     MECHS = [M("stack", "Try This One", at="tank", every=(3, 2), first=2, cap=(4, 5), lasts=(8, 8), power=(0.05, 0.24), dispel="poison", school="nature", answer="cure the poison"),
              M("absorb", "On the House", heroic=True, every=(0, 6), first=3, fill=(0, 0.28), turns=(4, 4), burst=(0, 0.6), school="fire")]
@@ -48,7 +48,7 @@ class GrixFullbore(Patterned):
              M("soak", "Pressure Test", heroic=True, every=(0, 7), first=5, turns=2, power=(0.0, 2.6), school="fire")]
 
 
-@boss("What's in the Tank")
+@boss("The Tank Ooze")
 class WhatsInTheTank(Patterned):
     MECHS = [M("remove", "Down the Pipe", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.1), dot=(0.4, 0.6), school="shadow"),
              M("doom", "Lights Out", every=(6, 5), first=4, turns=(3, 3), power=(0.5, 1.1), spill=(0.3, 0.5), dispel="curse", school="shadow"),

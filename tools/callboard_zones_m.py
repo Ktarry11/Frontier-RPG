@@ -37,7 +37,7 @@ ZONES["the_stopped_sea"] = dict(name=SEA, sets=[
               "that nobody's told them they can stop. They stand all round the bottom of the light with their wicks out, and the cold bits off "
               "the wind get in among them, and the gulls won't leave them be. I'd like to have them all home. Signed, Relief Keeper Osric Vane, "
               "the Light.",
-              [("Drowned Lamplighter", 5, "Drowned Lamplighters round the Light", SEA), ("Gust Left Over", 4, "Gusts Left Over", SEA),
+              [("Drowned Lamplighter", 5, "Drowned Lamplighters round the Light", SEA), ("Leftover Gust", 4, "Gusts Left Over", SEA),
                ("Clockwing Gull", 3, "Clockwing Gulls", SEA), ("Boat Hermit", 2, "Boat Hermits by the Light", SEA)],
               "Tell each one that he's relieved. I don't know if they can hear it, but I'd want to be told.",
               "I've ticked them all off on the sheet. It's sunset, so that's the end of their shift. Marks are under the board."),
@@ -60,19 +60,19 @@ ZONES["the_stopped_sea"] = dict(name=SEA, sets=[
             "Oh, they're all right, then. Everybody's only waiting. I'll do the same. Marks are under the board, dear."),
     ],
     [
-        wanted("under_wave", "Wanted: Whatever Was Under the Wave",
+        wanted("under_wave", "Wanted: The Beast Under the Wave",
                "There's a sketch on this that somebody's turned to face the board: I went up to paint the big one, the wave that's always about "
                "to fall. You can see right into it if you get the light behind. There's an eye in there. I'd done about half of it when I "
                "saw that it had moved from where I'd put it. I'm going to need somebody to stand between us. Signed, Painter Lisette Morrow, the "
                "Stopped Sea.",
-               "Whatever Was Under the Wave", "Kill Whatever Was Under the Wave at the Great One", SEA,
+               "The Beast Under the Wave", "Kill The Beast Under the Wave at the Great One", SEA,
                "Bring as many people as you can. I'd counted three rows of teeth before I ran out of paper.",
                "I've called it a still life. Lisette doesn't make many jokes, I'm told, so do laugh. There's a large pouch for you."),
         kills("quiet_for_wind", "Hush for a Minute",
               "Every word's set well apart from the next: de wind say a name when she come round. I been here a long, long time, and I got de "
               "first bit of it. Den somet'ing scrape, or somet'ing splash, or one of dem birds go tick, tick, tick, and she gone. I only want de "
               "one lap wit' nothin' in de way, mon. Signed, Zul'mara the Listener, the Round.",
-              [("Gust Left Over", 5, "Gusts Left Over on the Round", SEA), ("Clockwing Gull", 4, "Clockwing Gulls over the Round", SEA),
+              [("Leftover Gust", 5, "Gusts Left Over on the Round", SEA), ("Clockwing Gull", 4, "Clockwing Gulls over the Round", SEA),
                ("Foam-Shell Crab", 3, "Foam-Shell Crabs", SEA), ("Sea-Glass Swimmer", 2, "Sea-Glass Swimmers", SEA)],
               "Do it soft. If you got to shout, shout away from me.",
               "I got two letters more! She say it like it's somebody she late for. Marks under de board, mon, and t'ank you for de quiet."),
@@ -114,14 +114,14 @@ ZONES["the_stopped_sea"] = dict(name=SEA, sets=[
               "about, and the big gulls, and the glass things that catch the sun and dazzle him. He's looking for me, I know that he is. If it was "
               "all cleared out of the way, only for a minute, then he'd see my arm. Signed, Netta Corrigan, the Stopped Sea.",
               [("Stopped Swordfish", 4, "Stopped Swordfish", SEA), ("Clockwing Gull", 4, "Clockwing Gulls", SEA),
-               ("Sea-Glass Swimmer", 4, "Sea-Glass Swimmers", SEA), ("Gust Left Over", 2, "Gusts Left Over", SEA)],
+               ("Sea-Glass Swimmer", 4, "Sea-Glass Swimmers", SEA), ("Leftover Gust", 2, "Gusts Left Over", SEA)],
               "I'll be ready. I've done my hair again.",
               "It's lovely and clear. I'm sure he's seen me now, he's only got his hands full. Marks are under the board, and God bless you."),
         kills("lodge_door", "Too Much Weather in the Hall",
               "Pinned up with a door key: every time that door opens, some of the last sea in the world comes in with whoever's come. I've had a gust "
               "under the long table that cried until morning. I've had a crab in a guest's boot, and a hermit in the cloakroom who'd taken "
               "a number. Please would somebody thin them out before I run out of hooks. Signed, Keeper Hallaya Ironkey, the Long Lodge.",
-              [("Gust Left Over", 5, "Gusts Left Over", SEA), ("Foam-Shell Crab", 4, "Foam-Shell Crabs on the Last Beach", SEA),
+              [("Leftover Gust", 5, "Gusts Left Over", SEA), ("Foam-Shell Crab", 4, "Foam-Shell Crabs on the Last Beach", SEA),
                ("Boat Hermit", 3, "Boat Hermits", SEA), ("Drowned Lamplighter", 2, "Drowned Lamplighters", SEA)],
               "Shut the door after you. I say it to everybody, and I'll go on saying it.",
               "It's dry in here, and nobody's crying. I gave the hermit his hat back and he went quietly. Marks are under the board."),
@@ -173,7 +173,7 @@ ZONES["the_long_burning"] = dict(name=BURN, sets=[
               "to do anything about the answers, but there's always one who's keen. The toll men are worse, because they're paid by the head. "
               "I've got four hunters in there under borrowed names, and I'd like to get them out by tonight. Signed, Marksman Korrin Vael, the "
               "Outer Gate.",
-              [("Street Constable, Second Class", 5, "Street Constables, Second Class", BURN), ("Toll Collector", 4, "Toll Collectors at the Crossing", BURN),
+              [("Junior Street Constable", 5, "Street Constables, Second Class", BURN), ("Toll Collector", 4, "Toll Collectors at the Crossing", BURN),
                ("Cadet of the Ninth", 3, "Cadets of the Ninth", BURN), ("Broom Imp", 2, "Broom Imps who saw you", BURN)],
               "Hold up a piece of paper as you walk. It can be this one.",
               "All four are out, and one of them's been promoted. She's very embarrassed about it. Marks are under the board."),
@@ -208,7 +208,7 @@ ZONES["the_long_burning"] = dict(name=BURN, sets=[
               "got the fever, and they come round the Old Quarter at night and cry at the doors. A constable follows them to write it down. An "
               "infernal follows the constable, and it treads on the beds. Signed, Lampman Dorrien, the Old Quarter.",
               [("Old Kennel Hound", 5, "Old Kennel Hounds", BURN), ("Paving Infernal", 3, "Paving Infernals", BURN),
-               ("Street Constable, Second Class", 3, "Street Constables, Second Class", BURN), ("Chained Flame", 3, "Chained Flames in the Fields", BURN)],
+               ("Junior Street Constable", 3, "Street Constables, Second Class", BURN), ("Chained Flame", 3, "Chained Flames in the Fields", BURN)],
               "Be quick, for the hounds' sake. They still sit if you say it in a firm voice.",
               "It's been a quiet night. There's a child here who slept straight through for the first time. Marks are under the board."),
         kills("cellar_door", "The Aldermen Are At Lunch",
@@ -226,7 +226,7 @@ ZONES["the_long_burning"] = dict(name=BURN, sets=[
                "you do with a picnic, but I like how it looks. I'd like some more. Signed, somebody at the Academy.",
                "cb_lb_page_scrap", 7, "Singed Scraps of Page from Cadets of the Ninth and Constables", "Singed Scrap of Page",
                "Most of a sentence, brown at the edges. There's a word on it that nobody here's used in a thousand years.",
-               ["Cadet of the Ninth", "Street Constable, Second Class"],
+               ["Cadet of the Ninth", "Junior Street Constable"],
                "Put them inside your sock. They check everywhere else.",
                "This one says 'snowball', and is that an animal? Don't tell me, I'd like to guess for a bit. Marks are under the board, inside a sock."),
         run("straight_line", "Is It Straight From There?",
@@ -249,7 +249,7 @@ ZONES["the_long_burning"] = dict(name=BURN, sets=[
               "Korrin's hand, in a hurry: a whole class is going to see the apple tree. It was the teacher's idea, and it's the bravest thing that I've "
               "seen anybody do in any age. They'll walk two by two and say that it's for sums. I want nobody on that road tonight who's able to "
               "count children. That's the constables, the hounds, the paving and the brooms. Signed, Marksman Korrin Vael, the Outer Gate.",
-              [("Street Constable, Second Class", 4, "Street Constables, Second Class", BURN), ("Old Kennel Hound", 4, "Old Kennel Hounds", BURN),
+              [("Junior Street Constable", 4, "Street Constables, Second Class", BURN), ("Old Kennel Hound", 4, "Old Kennel Hounds", BURN),
                ("Paving Infernal", 3, "Paving Infernals", BURN), ("Broom Imp", 3, "Broom Imps", BURN)],
               "Do it well before the bell, and then go and stand somewhere else and look bored.",
               "They each had a go at smelling it. They've been told that it was arithmetic. Marks are under the board."),
@@ -368,11 +368,11 @@ ZONES["old_orgrimmar"] = dict(name="Old Orgrimmar", sets=[
             "The orchard's got it, forty-one to two. You're invited, and that took us an hour and a half. Marks are under the board."),
     ],
     [
-        wanted("dug_down", "Wanted: The Foreman Who Dug Down",
+        wanted("dug_down", "Wanted: The Digging Foreman",
                "The ink's run, and he's gone over it again: his name's Borrag. He taught me to play knucklebones. He heard somebody knock on the "
                "other side of that wall, and he took five lads through it, and he's the one that's come back up as far as the door. He's still got "
                "the pick. He asked me through the gap if we'd mind if he let somebody in. Signed, Doorwatcher Yarrok, the Last Door.",
-               "The Foreman Who Dug Down", "Kill the Foreman Who Dug Down at the Last Door", DRAG,
+               "The Digging Foreman", "Kill the Foreman Who Dug Down at the Last Door", DRAG,
                "Bring a group. Don't knock, whatever you do. He's been listening for it.",
                "I've put his knucklebones on the ledge by the door. I'll be here if anybody else knocks. There's a large pouch for you."),
         kills("floor_by_floor", "Bottom to Top, Before Bedtime",
@@ -416,11 +416,11 @@ ZONES["old_orgrimmar"] = dict(name="Old Orgrimmar", sets=[
 kills, run, gather, wanted = page("cb_rc_")
 ZONES["the_red_court"] = dict(name=COURT, sets=[
     [
-        wanted("late_to_dinner", "Wanted: The Man Who Was Late to Dinner",
+        wanted("late_to_dinner", "Wanted: The Late Guest",
                "Small and even, with nothing crossed out: he was eleven minutes late, and he'd brought flowers to say sorry. He's been kept on the "
                "Ministers' Walk ever since with the flowers in his hand. He believes that if he can only get there he'll be let off, so he runs, and he goes straight through whoever's in the way. He's killed two of my hunters like that. Signed, Ranger Isolde Thorne, the South "
                "Gate.",
-               "The Man Who Was Late to Dinner", "Kill the Man Who Was Late to Dinner on the Ministers' Walk", COURT,
+               "The Late Guest", "Kill the Man Who Was Late to Dinner on the Ministers' Walk", COURT,
                "Take a full group, and set off in good time.",
                "I put the flowers in some water. It seemed the thing to do. There's a large pouch under the board."),
         kills("the_staff", "Mind the Staff",
@@ -458,11 +458,11 @@ ZONES["the_red_court"] = dict(name=COURT, sets=[
             "Then it's four thousand and ten. Somebody's moved in. Oh, I do hope that they're only visiting. Marks are under the board."),
     ],
     [
-        wanted("same_red", "Wanted: The Lady Who Wore the Same Red",
+        wanted("same_red", "Wanted: The Lady in Red",
                "In a clerk's hand that's a shade less steady than usual: the offence was a dress. She'd no way of knowing, and she'd had it made "
                "specially. The sentence was that she should wear it always. She walks in the Guests' Gardens, and she'll ask you what you think of it. "
                "I've entered eighty-one people who gave her an answer. Signed, a clerk, who'd be obliged if you burned this.",
-               "The Lady Who Wore the Same Red", "Kill the Lady Who Wore the Same Red in the Guests' Gardens", COURT,
+               "The Lady in Red", "Kill the Lady Who Wore the Same Red in the Guests' Gardens", COURT,
                "Take a group, and wear something dull. I can't stress that enough.",
                "I've closed the entry. I'm allowed to do that when they're dead. It was a very nice dress, you know. There's a large pouch for you."),
         kills("quiet_gate", "Somebody Left the Gate Open",

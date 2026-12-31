@@ -4,7 +4,7 @@ Hand-built: the Hush's dungeon, on two floors, and its cave (docs/hush_brief.md,
 THE LAST LAMP (208x184), level 42-43 .... an old dwarven hall, built for three hundred people with lamps. It's one great corridor bent around three sides of a square, because the Watch had to walk it, with the living rooms off it.
     The Porch    The Ringing Room  1 Door-Warden Baird    The Long Watch  2 The Unlit Watch    The Bunks    The Lamp Room, where he smashed them    the stair down
 UNDER THE OIL (196x188), level 43-44 .... barrels, down and down, in rows either side of one ramp that zigzags to the bottom, and then nothing on either side at all
-    The Tally Office    The Cooperage  3 What Learned Its Name    The Little Room  4 Lampwright Orrin, Who Kept It    The Edge of the Black  5 The Mouth    Behind the Glass (heroic only)  The Last Lamp, Still Lit
+    The Tally Office    The Cooperage  3 The Named Dark    The Little Room  4 Lampwright Orrin    The Edge of the Black  5 The Mouth    Behind the Glass (heroic only)  The Last Lamp
 THE MOONMILK (128x120), level 41-43 ..... a soft white cave with the cheese in it
 
 THE BUILDING is tools/cave_kit.py. Bake: PYTHONPATH=. python3 tools/cave_kit.py bake tools.handbuilt_home_hush_deeps
@@ -58,7 +58,7 @@ PLANS[OIL] = dict(
     pools=[(40, 40, 8, 8, 0), (100, 28, 8, 6, 0)], water=(GR + "kw_black_water", .8, GR + "kw_black_water", .5), solid_pools=0.6,
     floors={"flag": (GR + "kw_flagstones", .62), "oil": (GR + "kw_oil_stone", .95), "plate": (GR + "kw_bronze_plates", .8), "rock": (GR + "kw_blue_rock", .8), "bright": (GR + "kw_flowstone", 1.0)}, walls={"wall": (GR + "kw_blue_rock", .42)},
     glows=[("plate", (255, 190, 100), 7.0, .34), ("bright", (255, 232, 180), 7.0, .4), ("oil", (255, 170, 90), 3.0, .1), ("rock", (120, 170, 255), 4.0, .12)],
-    bosses=[(140, 146, "What Learned Its Name"), (144, 94, "Lampwright Orrin, Who Kept It"), (70, 36, "The Mouth"), (166, 36, "The Last Lamp, Still Lit")], final="The Mouth",
+    bosses=[(140, 146, "The Named Dark"), (144, 94, "Lampwright Orrin"), (70, 36, "The Mouth"), (166, 36, "The Last Lamp")], final="The Mouth",
     dressing=[*each(5, ("kw_oil_barrels", 38, 120), ("kw_oil_barrels", 60, 120), ("kw_oil_barrels", 126, 156), ("kw_oil_barrels", 150, 156)), *each(6, ("kw_lamp_lens", 166, 44))], bits=[], chests=[(24, 176), (72, 122), (110, 42), (150, 100)],
 )
 PLANS[MILK] = dict(
@@ -66,10 +66,10 @@ PLANS[MILK] = dict(
     rooms={"The Cheese Shelves": room(poly((48, 88), (80, 86), (86, 100), (80, 114), (48, 114), (42, 100)), "soft", edge=[("kw_cheese_shelf", 3)]), "The Drip": room(lobes((28, 62, 16, 14), (40, 50, 9, 7)), "white", edge=_SOFT), "The Skin": room(lobes((98, 60, 17, 14)), "white", edge=_SOFT), "The Churn": room(poly((44, 12), (78, 10), (92, 22), (86, 38), (58, 42), (40, 30)), "soft", edge=_SOFT)},
     links=[([(52, 92), (34, 72)], 10, "white"), ([(76, 92), (94, 70)], 10, "white"), ([(38, 50), (56, 36)], 10, "white"), ([(92, 50), (78, 34)], 10, "white")],
     pools=[(26, 66, 5, 3, 0), (104, 62, 6, 4, 0)], water=(GR + "kw_milk_water", .85, GR + "kw_milk_water", .7), solid_pools=0.6, floors={"soft": (GR + "kw_flowstone", .82), "white": (GR + "kw_limestone", .8)}, walls={"wall": (GR + "kw_chalk_cliff", .5)}, glows=[("white", (170, 210, 255), 4.0, .16), ("soft", (220, 230, 255), 4.0, .16)],
-    bosses=[(66, 24, "The Milk That Got Up")], final="The Milk That Got Up", fixed_spawns=False, dressing=[*each(3, ("kw_cheese_shelf", 56, 96), ("kw_cheese_shelf", 72, 96))], bits=[], chests=[(20, 56), (108, 52)],
+    bosses=[(66, 24, "The Sour Milk")], final="The Sour Milk", fixed_spawns=False, dressing=[*each(3, ("kw_cheese_shelf", 56, 96), ("kw_cheese_shelf", 72, 96))], bits=[], chests=[(20, 56), (108, 52)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-MN, LG, DH, OM, SV, BC = "Miner With No Light", "Lamp Golem", "Door Hound", "Oil-Soaked Miner", "Something in Your Voice", "Barrel Crab"
+MN, LG, DH, OM, SV, BC = "Miner With No Light", "Lamp Golem", "Door Hound", "Oil-Soaked Miner", "Voice Thief", "Barrel Crab"
 TRASH = {LAMP: [(104, 144, 42, (MN, MN, DH)), (60, 122, 42, (DH, DH, DH)), (30, 138, 42, (MN, MN, MN, MN)), (30, 114, 42, (MN, DH, MN)), (26, 74, 42, (LG, MN, MN)), (56, 25, 43, (LG, MN, LG)), (92, 25, 43, (MN, MN, MN, DH)), (126, 25, 43, (LG, MN, MN)), (104, 70, 43, (MN, LG, MN)), (176, 30, 43, (MN, MN, MN, MN)), (182, 90, 43, (LG, DH, DH)), (178, 128, 43, (MN, LG, MN))],
          OIL: [(46, 164, 43, (OM, OM, BC)), (84, 154, 43, (OM, SV, OM)), (120, 138, 43, (SV, SV, OM)), (92, 122, 43, (BC, OM, BC)), (62, 112, 43, (BC, BC, BC)), (36, 112, 44, (OM, OM, SV, OM)), (100, 98, 44, (OM, SV, OM, OM)), (46, 82, 44, (SV, BC, SV)), (120, 70, 44, (BC, SV, BC))]}
 

@@ -3,7 +3,7 @@ Hand-built: the Wandering Wood's dungeon and its two caves (docs/wandering_wood_
 
 THE HOUSE THAT STAYED (152x172), level 14-16. It's a cottage, and a tree's got his arms round it. It's the house that you'd draw when you were six: a pointed roof, a chimney with smoke coming out,
 four windows and a door.
-    The Doorstep (the way in)     The Front Room (west)  1 The Draft Under the Door     The Kitchen (east)  2 Ivy, Making Itself at Home     The Landing     The Loft (the roof)  3 The Front Tree,
+    The Doorstep (the way in)     The Front Room (west)  1 Doorway Draft     The Kitchen (east)  2 Creeping Ivy     The Landing     The Loft (the roof)  3 The Front Tree,
     Holding On     Up the Chimney (heroic only)  The First Frost
 THE HOLLOW LOG (132x96), level 10-12 ..... a fallen tree, lying down, with the stumps of its branches on it
 THE NEST (112x112), level 13-15 .......... a nest from straight above, with three eggs in it
@@ -44,7 +44,7 @@ PLANS[HOUSE] = dict(
     links=[([(72, 156), (72, 166)], 13, "path"), ([(72, 150), (72, 130)], 13, "path"), ([(90, 118), (110, 114)], 11, "boards"), ([(54, 118), (38, 104)], 11, "boards"), ([(30, 84), (36, 70), (50, 58)], 11, "loft"), ([(126, 102), (132, 82), (131, 56)], 9, "frost"), ([(126, 42), (102, 44)], 9, "frost")], more_doors=[FAST],
     pools=[], floors={"path": (AS + "asp_snow_patch", .85), "boards": (WT + "wt_heartwood_floor", .74), "loft": (WT + "wt_heartwood_floor", .6), "root": (WT + "wt_root_bark", .8), "rug": ("caelora/ground/cs_patchwork_rugs", .8), "frost": (CL + "cl_glacier_ice", .8)},
     walls={"wall": (WT + "wt_root_bark", .42)}, glows=[("rug", (255, 200, 140), 3.0, .16), ("frost", (190, 226, 255), 3.0, .14)],
-    bosses=[(72, 122, "The Draft Under the Door"), (120, 112, "Ivy, Making Itself at Home"), (76, 44, "The Front Tree, Holding On")], heroic_bosses=[(131, 46, "The First Frost")], final="The Front Tree, Holding On",
+    bosses=[(72, 122, "Doorway Draft"), (120, 112, "Creeping Ivy"), (76, 44, "The Front Tree")], heroic_bosses=[(131, 46, "The First Frost")], final="The Front Tree",
     dressing=[*each(3, ("ip_chair", 56, 128), ("ip_tea_table", 60, 131), ("ip_bench", 86, 114)), *each(4, ("ip_map_table", 128, 122), ("fe_shelf_stump", 134, 104)), *each(4, ("ip_drawers", 20, 84), ("ip_drawers", 20, 106)), *each(5, ("fe_nurse_log", 50, 42), ("asp_aspen_stump", 100, 60)), *each(3, ("ip_drawers", 66, 24), ("ip_crates", 92, 24), ("ip_crates", 98, 68))], bits=[], chests=[(18, 94), (134, 118), (106, 36)],
 )
 PLANS[LOG] = dict(
@@ -52,14 +52,14 @@ PLANS[LOG] = dict(
     rooms={"The Way In": room(rect(57, 72, 75, 90, 2), "rot", edge=[("fe_shelf_stump", 3)]), "The Log": room(rect(12, 34, 120, 62, 9), "heart", edge=[("fe_giant_mushrooms", 3), ("fe_nurse_log", 3)]), "_end": room(lobes((112, 48, 9, 13)), "ring", **_bare), "_r2": room(lobes((112, 48, 5, 8)), "heart", **_bare),
            "The Knot": room(rect(28, 10, 44, 34, 3), "rot", edge=[("fe_giant_mushrooms", 3)]), "The Stub": room(rect(84, 14, 98, 34, 3), "rot", edge=[("fe_egg_cluster", 3)])},
     links=[([(66, 84), (66, 56)], 13, "rot"), ([(36, 28), (36, 42)], 11, "rot"), ([(91, 28), (91, 42)], 9, "rot")], pools=[], floors={"heart": (WT + "wt_heartwood_floor", .62), "rot": (WT + "wt_rot_bark", .85), "ring": (WT + "wt_carved_bark", .9)}, walls={"wall": (WT + "wt_root_bark", .4)}, glows=[("rot", (200, 255, 180), 2.0, .07)],
-    bosses=[(24, 48, "Old Weevil, Who's Nearly Through")], final="Old Weevil, Who's Nearly Through", fixed_spawns=False, dressing=[], bits=[], chests=[(36, 14), (91, 18)],
+    bosses=[(24, 48, "Old Weevil")], final="Old Weevil", fixed_spawns=False, dressing=[], bits=[], chests=[(36, 14), (91, 18)],
 )
 PLANS[NEST] = dict(
     seed=3603,
     rooms={"The Way In": room(rect(47, 90, 65, 106, 2), "sticks", edge=[("asp_deadfall_pile", 3)]), "The Nest": room(lobes((56, 48, 40, 37)), "sticks", edge=[("asp_deadfall_pile", 3), ("fe_driftwood", 3)]), "_bowl": room(lobes((56, 48, 27, 25)), "down", **_bare),
            **{f"_egg{i}": room(lobes((x, y, 6, 8)), "egg", **_bare) for i, (x, y) in enumerate(((49, 53), (63, 51), (57, 38)))}},
     links=[([(56, 98), (56, 80)], 13, "sticks")], pools=[], floors={"sticks": (WT + "wt_nest_litter", .85), "down": ("frontier_town/interiors/floor_fur_carpet", .8), "egg": (CL + "cl_snow_wind", .95)}, walls={"wall": (WT + "wt_root_bark", .4)}, glows=[("egg", (255, 240, 210), 3.0, .16)],
-    bosses=[(56, 34, "The Heron Who Lost Them")], final="The Heron Who Lost Them", fixed_spawns=False, dressing=[], bits=[], chests=[(24, 60), (88, 60)],
+    bosses=[(56, 34, "The Grieving Heron")], final="The Grieving Heron", fixed_spawns=False, dressing=[], bits=[], chests=[(24, 60), (88, 60)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 MO, IV, DR, RT, SP = "Mouse of the House", "Ivy Indoors", "Bit of a Draft", "Root in the Floorboards", "Spider Behind the Dresser"

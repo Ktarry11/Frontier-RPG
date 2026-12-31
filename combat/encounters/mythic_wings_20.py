@@ -8,13 +8,13 @@ from combat.encounters.moonglade_deeps import _blow, _doom, _spread, _stack, _su
 from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
-@boss("The Hand That's Still Holding On")
+@boss("The Clinging Hand")
 class TheHandStillHolding(WingBoss):
     MECHS = [_hold("Takes You by the Hand", first=2), _blow("Swings You Off Your Feet", first=3), _stack("Rubs It Smooth", first=4), _vuln("Palm Up", first=6)]
 
 
-@boss("What He's Dreaming About")
+@boss("The Titan's Dream")
 class WhatHesDreamingAbout(LastOne):
     PHASE_LINES = ("She's stopped, and she's turned half round. The tide's come in behind you while you weren't looking, and all of the footprints are full of water.",
                    "It's got as far as it ever gets. She's saying something. The light's so bright that you've got to put your hand up. Everything on the beach leans toward her, and holds its breath.")
-    MECHS = [_row("Seventh Wave", school="frost", first=3), _doom("Go On Without Me", dispel="magic", school="holy", first=4), _spread("Sun in Your Eyes", dispel="magic", school="holy", first=2), _wall("Just Out of Reach", first=6), _summon("The Tide Turns", "Wave That Comes Back", phase=2), _vuln("Nearly Says It", first=1, phase=3)]
+    MECHS = [_row("Seventh Wave", school="frost", first=3), _doom("Go On Without Me", dispel="magic", school="holy", first=4), _spread("Sun in Your Eyes", dispel="magic", school="holy", first=2), _wall("Just Out of Reach", first=6), _summon("The Tide Turns", "Returning Wave", phase=2), _vuln("Nearly Says It", first=1, phase=3)]

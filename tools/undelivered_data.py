@@ -32,25 +32,25 @@ ROSTER = {
     "Gum-Stuck Spider": _m("beast_fast", 24, 26, "spider_2", "beast", "nature", ["Tacky Bite", "Glues Your Boots", "Stuck Fast"]),
     "Stamp-Moth": _m("beast_fast", 24, 26, "sk_sky_moth", "beast", "nature", ["Dusty Wing", "Licks You", "Perforated"]),
     "Small-Print Imp": _m("elemental_caster", 25, 27, "imp_1", "caster", "fire", ["Subject to Change", "Terms Apply", "Without Notice"]),
-    "Something He Crossed Out": _m("elemental_caster", 26, 28, "cs_ink_thrall", "caster", "shadow", ["Scribble", "Struck Through", "Blots You"]),
+    "Crossed-Out Sketch": _m("elemental_caster", 26, 28, "cs_ink_thrall", "caster", "shadow", ["Scribble", "Struck Through", "Blots You"]),
     "Runny Blot": _m("elemental_bruiser", 26, 28, "cs_hollow_shade", "bruiser", "shadow", ["Spreads", "Gets on Everything", "Won't Come Out"]),
     "Junk Mailer": _m("humanoid_rogue", 27, 29, "goblin_overseer", "warrior", "physical", ["Once-Only Offer", "Foot in the Door", "Act Now"]),
-    "Parcel That Bites": _m("beast_large", 25, 27, "cs_crated_specimen", "bruiser", "physical", ["This Way Up", "Handle With Care", "Contents Settled"]),
+    "Biting Parcel": _m("beast_large", 25, 27, "cs_crated_specimen", "bruiser", "physical", ["This Way Up", "Handle With Care", "Contents Settled"]),
     "Wrong Address": _m("undead_caster", 26, 29, "scholo_ghost_servant", "caster", "frost", ["Try Next Door", "No Such Person", "Looks Right Through You"]),
     "Chalk Hare": _m("beast_fast", 26, 28, "cs_meadow_hare", "beast", "physical", ["Both Back Feet", "Zigzag", "Boxes Your Ears"]),
     "Ink-Fishing Heron": _m("beast_fast", 27, 29, "ps_reed_heron", "beast", "physical", ["Stands Very Still", "Got You", "Blue Beak"]),
     # ---------------------------------------------------------------- rares
-    "Rex, Who's Had Nine Postmen": _m("beast_large", 27, 27, "sdb_kennel_hound", "rare", "physical", ["Hello, Ten", "Over the Gate", "Shaken About", "He's Got a Bag in There Already"], mult=1.7),
+    "Rex": _m("beast_large", 27, 27, "sdb_kennel_hound", "rare", "physical", ["Hello, Ten", "Over the Gate", "Shaken About", "He's Got a Bag in There Already"], mult=1.7),
     "The Smudge": _m("elemental_bruiser", 28, 28, "cs_ruin_shade", "rare", "shadow", ["Thumbprint", "Rubs You Out a Bit", "Can't Read You", "Made It Worse"], mult=1.7),
     "First Edition": _m("elemental_caster", 26, 26, "hb_appendix", "rare", "arcane", ["Uncut Pages", "Do Not Touch", "Foxed", "Signed by the Author"], mult=1.7),
-    "Aunt Lavinia, Who Only Writes for Money": _m("undead_caster", 29, 29, "scholo_boss_noble_lady", "rare", "shadow", ["Hoping This Finds You Well", "After All I've Done", "P.S.", "A Small Loan"], mult=1.7),
+    "Aunt Lavinia": _m("undead_caster", 29, 29, "scholo_boss_noble_lady", "rare", "shadow", ["Hoping This Finds You Well", "After All I've Done", "P.S.", "A Small Loan"], mult=1.7),
     # ---------------------------------------------------------------- the Dead Letter Office
-    "Sorting Clerk, Night Shift": _m("undead_caster", 26, 29, "az_ghost_arcanist", "caster", "arcane", ["Wrong Pile", "Shush", "Filed"], OFFICE),
+    "Sorting Clerk": _m("undead_caster", 26, 29, "az_ghost_arcanist", "caster", "arcane", ["Wrong Pile", "Shush", "Filed"], OFFICE),
     "Second-Class Porter": _m("elemental_bruiser", 26, 29, "cs_hauling_golem", "bruiser", "physical", ["Drops It", "Drops It Again", "That Was Fragile"], OFFICE),
     "Paper Cut": _m("elemental_caster", 27, 29, "cs_starchart_spectre", "warrior", "physical", ["You Didn't Feel That", "You Did Feel That", "Stings"], OFFICE),
     "Red-Ink Man": _m("humanoid_caster", 27, 29, "cv_demon_clerk", "caster", "fire", ["Overdue", "Very Overdue", "Underlined"], OFFICE),
     "Flock of Final Reminders": _m("beast_fast", 27, 29, "dw_book_flock", "beast", "physical", ["Under the Door", "Through the Window", "Down the Chimney"], OFFICE),
-    "Something for You to Sign For": _m("elemental_bruiser", 27, 27, "rl_gilded_golem", "boss", "physical", ["Corner of the Box", "Lift With Your Knees", "This Is Heavy"], OFFICE, 2.4),
+    "Heavy Delivery": _m("elemental_bruiser", 27, 27, "rl_gilded_golem", "boss", "physical", ["Corner of the Box", "Lift With Your Knees", "This Is Heavy"], OFFICE, 2.4),
     "The Franking Machine": _m("elemental_bruiser", 27, 27, "sc_saw_construct", "boss", "physical", ["Ker-Chunk", "Feeds You Through", "Goes Faster"], OFFICE, 2.4),
     "A Strongly Worded Letter": _m("elemental_caster", 28, 28, "cs_page_golem", "boss", "arcane", ["Dear Sir", "In No Uncertain Terms", "Writes in Capitals"], OFFICE, 2.4),
     "The Poison Pen": _m("elemental_caster", 29, 29, "cs_inkwyrm", "boss", "nature", ["Everybody Knows", "Unsigned", "Presses Harder"], OFFICE, 2.4),
@@ -61,16 +61,16 @@ ROSTER = {
     "Pen-Chewer": _m("beast_fast", 25, 27, "rat_plague_2", "beast", "nature", ["Chews the End", "Blue Teeth", "Nibbled"], INKWELL),
     "The Last Drop": _m("elemental_caster", 28, 28, "sun_shadow_of_tethys", "boss", "shadow", ["Runs Down Your Arm", "Same Word Again", "Nearly Dry"], INKWELL, 2.4),
 }
-HEAVY = {"Something for You to Sign For": "Lands on Your Foot", "The Franking Machine": "FIRST CLASS", "A Strongly Worded Letter": "Yours Faithfully", "The Poison Pen": "Your Husband Knows", "The Postmaster General": "Both Doors",
+HEAVY = {"Heavy Delivery": "Lands on Your Foot", "The Franking Machine": "FIRST CLASS", "A Strongly Worded Letter": "Yours Faithfully", "The Poison Pen": "Your Husband Knows", "The Postmaster General": "Both Doors",
          "The Chain Letter": "Seven Years' Bad Luck", "The Last Drop": "Full Stop"}
 HEROIC_ONLY = ("The Chain Letter",)
 TABLES = {
     LAND: {"open_zone": {"Loose Leaf": 4, "Postman's Dog": 3}, "subzones": {
         "Postmark": None, "The Small Print": {"Small-Print Imp": 5, "Loose Leaf": 4, "First Edition": 0}, "The Flap": {"Gum-Stuck Spider": 5, "Stamp-Moth": 4},
-        "The Birch Fold": {"Loose Leaf": 4, "Stamp-Moth": 3, "Postman's Dog": 3}, "Return to Sender": {"Parcel That Bites": 5, "Postman's Dog": 3, "Rex, Who's Had Nine Postmen": 0}}},
+        "The Birch Fold": {"Loose Leaf": 4, "Stamp-Moth": 3, "Postman's Dog": 3}, "Return to Sender": {"Biting Parcel": 5, "Postman's Dog": 3, "Rex": 0}}},
     LONG: {"open_zone": {"Chalk Hare": 4, "Wrong Address": 3}, "subzones": {
-        "The Address": {"Something He Crossed Out": 4, "Wrong Address": 3, "Chalk Hare": 2}, "The Blot": {"Runny Blot": 4, "Something He Crossed Out": 3, "Ink-Fishing Heron": 3, "The Smudge": 0},
-        "The Cancelled Ground": {"Wrong Address": 4, "Junk Mailer": 3}, "The Stamp": {"Junk Mailer": 5, "Ink-Fishing Heron": 2, "Aunt Lavinia, Who Only Writes for Money": 0},
+        "The Address": {"Crossed-Out Sketch": 4, "Wrong Address": 3, "Chalk Hare": 2}, "The Blot": {"Runny Blot": 4, "Crossed-Out Sketch": 3, "Ink-Fishing Heron": 3, "The Smudge": 0},
+        "The Cancelled Ground": {"Wrong Address": 4, "Junk Mailer": 3}, "The Stamp": {"Junk Mailer": 5, "Ink-Fishing Heron": 2, "Aunt Lavinia": 0},
         "The Sender's Corner": {"Chalk Hare": 5, "Wrong Address": 2}, "The Lower Edge": {"Chalk Hare": 4, "Wrong Address": 4}}},
     INKWELL: {"open_zone": {"Bottled Ink": 5, "Pen-Chewer": 4}, "subzones": {}}}
 _NODES = {"slots": 20, "active_percent": 0.45, "table": {"ore_iron": 4, "ore_silver": 1, "ore_tin": 2, "herb_wild_steelbloom": 3, "herb_kingsblood": 3, "herb_liferoot": 2, "wood_oakheart_stump": 2}}
@@ -87,11 +87,11 @@ def _w(k):
 
 
 POOLS = {
-    "Rex, Who's Had Nine Postmen": [("Postman's Torn Trousers", "legs", "of the Monkey", _a("leather"), A), ("Rex's Good Collar", "neck", "of the Champion", None, S), ("Postman's Whistle", "off_hand", "of the Restorer", None, H), ("Garden Gate Bulwark", "off_hand", "of the Defender", _w("shield"), S)],
+    "Rex": [("Postman's Torn Trousers", "legs", "of the Monkey", _a("leather"), A), ("Rex's Good Collar", "neck", "of the Champion", None, S), ("Postman's Whistle", "off_hand", "of the Restorer", None, H), ("Garden Gate Bulwark", "off_hand", "of the Defender", _w("shield"), S)],
     "The Smudge": [("Blurred Hood", "head", "of the Sorcerer", _a("cloth"), I), ("Thumb-Sized Buckler", "off_hand", "of the Defender", _w("shield"), S), ("Blurred Blade", "main_hand", "of the Tiger", _w("sword_1h"), A), ("Blurry Ring", "ring", "of the Owl", None, Y)],
     "First Edition": [("Dust Jacket Cloak", "back", "of the Invoker", _a("cloth"), I), ("Slipcase Girdle", "waist", "of the Prophet", _a("cloth"), H), ("Unused Paperknife", "main_hand", "of the Owl", _w("dagger"), I), ("Author's Own Copy", "off_hand", "of the Restorer", _w("tome"), H)],
-    "Aunt Lavinia, Who Only Writes for Money": [("Lavinia's Paste Diamonds", "neck", "of the Invoker", None, I), ("Fashionable Cane", "two_hand", "of the Physician", _w("staff"), H), ("Bed-Jacket of Slight Illness", "chest", "of the Prophet", _a("cloth"), H), ("Bequeathed Ring", "ring", "of the Champion", None, S)],
-    "Something for You to Sign For": [("Porter's Lifting Belt", "waist", "of the Champion", _a("plate"), S), ("Crate-Opener's Crowbar", "main_hand", "of the Champion", _w("mace_1h"), S), ("Bubble-Lined Mitts", "hands", "of the Defender", _a("plate"), S), ("Clumsy Porter's Boots", "feet", "of the Hunt", _a("mail"), A)],
+    "Aunt Lavinia": [("Lavinia's Paste Diamonds", "neck", "of the Invoker", None, I), ("Fashionable Cane", "two_hand", "of the Physician", _w("staff"), H), ("Bed-Jacket of Slight Illness", "chest", "of the Prophet", _a("cloth"), H), ("Bequeathed Ring", "ring", "of the Champion", None, S)],
+    "Heavy Delivery": [("Porter's Lifting Belt", "waist", "of the Champion", _a("plate"), S), ("Crate-Opener's Crowbar", "main_hand", "of the Champion", _w("mace_1h"), S), ("Bubble-Lined Mitts", "hands", "of the Defender", _a("plate"), S), ("Clumsy Porter's Boots", "feet", "of the Hunt", _a("mail"), A)],
     "The Franking Machine": [("Second Class Hand-Stamp", "two_hand", "of the Champion", _w("mace_2h"), S), ("Ink-Pad Pauldrons", "shoulder", "of the Eagle", _a("mail"), X), ("Clerk's Eyeshade", "head", "of the Monkey", _a("leather"), A), ("Franked Bracers", "wrist", "of the Defender", _a("plate"), S)],
     "A Strongly Worded Letter": [("Capital Letter", "two_hand", "of the Tiger", _w("sword_2h"), S), ("Robe of the Third Paragraph", "chest", "of the Sorcerer", _a("cloth"), I), ("Cuffs of the Undersigned", "wrist", "of the Invoker", _a("cloth"), I), ("Exclamation Mark", "ranged", "of the Hunt", _w("bow"), A)],
     "The Poison Pen": [("Unsigned Nib", "main_hand", "of the Monkey", _w("dagger"), A), ("Letter Writer's Gloves", "hands", "of the Tiger", _a("leather"), A), ("Green Ink Wand", "ranged", "of the Sorcerer", _w("wand"), I), ("Lace Curtain Cloak", "back", "of the Prophet", _a("cloth"), H)],
@@ -102,7 +102,7 @@ POOLS = {
 LORE = {
     OFFICE: "Every letter that never arrived ended up in here, and they've all been sorted, by what they say. There's a hole for bills, and there's one for love. There's one for bad news, and he keeps that one very clean. Nothing's gone out for years.",
     INKWELL: "It's where the red pen gets its ink, and the black one. Somebody knocked it over a long time ago, and nobody ever liked to be the one to pick it up.",
-    "Something for You to Sign For": "It's been brought to the door eleven hundred times, and there's never been anybody in. It isn't going back on the cart. It's going to land on somebody, and it'll be everybody who's standing there.",
+    "Heavy Delivery": "It's been brought to the door eleven hundred times, and there's never been anybody in. It isn't going back on the cart. It's going to land on somebody, and it'll be everybody who's standing there.",
     "The Franking Machine": "It stamps whatever's put in front of it. It used to be letters. If you're the one who's holding its attention, then keep your hands away from the middle.",
     "A Strongly Worded Letter": "It started out as four lines about a hedge. Then he had another think about it, and he had another drink, and he wrote it all again from the beginning, in capitals.",
     "The Poison Pen": "It never signs its name, and what it says about you is nearly true, and that's why it works. Somebody ought to go and wash it off whoever it's written to.",
@@ -146,12 +146,12 @@ ELSEWHERE = {"un_far_waiter": ("tarren_mill", (42, 30), ("Goodman Peter Aldous",
 HUB_GIVERS = {WIN, INN, SHOP, SMITH, IVOR, ESME, ARTHUR, KIT, MOSS, "hbe_mill_caravan_master", "hmf_tf_hall_scribe", CLARA, ASHE, CHASKA, AGATHA, GIZZLE}
 FACTIONS = {}
 DEFAULT_FACTION = "the_forsaken"
-STARTER_DROPS = {"Wrong Address": [("unq_chain", "Letter That Says to Send It On", "It says that a man called Desmond threw this away, and his cow fell over. It's been copied out seven times in seven different hands.", 0.25)]}
+STARTER_DROPS = {"Wrong Address": [("unq_chain", "Forwarded Letter", "It says that a man called Desmond threw this away, and his cow fell over. It's been copied out seven times in seven different hands.", 0.25)]}
 STARTER_IDS = {"unq_chain": "un_break_the_chain"}
 FETCH_DROPS = {
     "Loose Leaf": [("unq_blank", "Blank Sheet", "There's nothing on it. It's been waiting for somebody to think of something.")],
-    "Sorting Clerk, Night Shift": [("unq_blue_letter", "Small Blue Envelope", "It's addressed to 'Arthur, on the Bench'. It's been opened, and it's been stuck back down again very carefully.")],
-    "Stamp-Moth": [("unq_penny_red", "Penny Red, Unlicked", "It's got a very small king on it, and he looks surprised.")],
+    "Sorting Clerk": [("unq_blue_letter", "Small Blue Envelope", "It's addressed to 'Arthur, on the Bench'. It's been opened, and it's been stuck back down again very carefully.")],
+    "Stamp-Moth": [("unq_penny_red", "Unused Penny Red Stamp", "It's got a very small king on it, and he looks surprised.")],
 }
 CALLED = {}
 
@@ -417,7 +417,7 @@ def also(qid, objs, words):
 
 
 # ================================================================ half of the quests are kill or gather, and half of them aren't (Kyle, 24 Dec 2026)
-also("un_whose_name", [kill("Something He Crossed Out", 4, zone=L_)], "You'll have to get past Something He Crossed Out, I'm afraid. There's always a few of them sitting on the line, and they'll tell you that there's nothing to see.")
+also("un_whose_name", [kill("Crossed-Out Sketch", 4, zone=L_)], "You'll have to get past the Crossed-Out Sketch, I'm afraid. There's always a few of them sitting on the line, and they'll tell you that there's nothing to see.")
 also("un_blue_all_through", [kill("Runny Blot", 5, zone=L_)], "And if a Runny Blot comes at you, then hit it. That's what I'd do, if I'd still got the arms for it.")
 also("un_clause_nine", [kill("Small-Print Imp", 5, zone=U)], "There'll be a Small-Print Imp on every comma. They'll try to get you to agree to something. Don't agree to it, and be as rude as you like.")
 also("un_unstuck", [kill("Gum-Stuck Spider", 5, zone=U)], "And bash a few of them Gum-Stuck Spiders for me while you're at it. They stick to the string, and they come along with it, and then they're in the house.")
@@ -427,8 +427,8 @@ also("un_red_ink", [kill("Bottled Ink", 5, zone=I_)], "There's Bottled Ink all t
 QUESTS += [
     Q("un_damaged_in_transit", "Damaged in Transit", HILDA, "Parcel-Handler's", 26, 28,
       "I've got a form for that. If it's come back with a corner off, then it's a yellow one, and if it's come back wet then it's a green. I haven't got a form for when it's come back with teeth. Somebody sent them out, years ago, with holes in the lid, and nobody was in, and nobody was in again. You can see how it'd turn you. They're all over my yard now, and they've eaten the yellow forms. "
-      "I'm putting it down as 'returned to sender'. Would you see to every Parcel That Bites that you can get a boot to?",
-      [kill("Parcel That Bites", 6, zone=U)],
+      "I'm putting it down as 'returned to sender'. Would you see to every Biting Parcel that you can get a boot to?",
+      [kill("Biting Parcel", 6, zone=U)],
       "The ones marked 'this way up' go for your knees.",
       "You've opened six, then. I'll need you to sign here, and here, and that one's for the teeth.\n\nThere was a label on the inside of one of the lids. It said, 'His name's Buttons, he likes ham.' I've put it up on the wall. I do wish that somebody had been in.",
       U),

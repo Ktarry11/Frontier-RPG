@@ -12,21 +12,21 @@ M, L, C, U, O, G = "salt_mirror", "red_lagoon", "cut", "cut:_under_the_salt", "o
 (ROSALBA, TEO, HEKLA, EUSEBIO, MOKRA, SELE, JUNE, KWAME, NILDA, ILSE, HAHTU) = ("oll_innkeeper", "oll_shop", "oll_smith", "oll_salter", "oll_mokra", "oll_warden", "oll_june", "oll_purser", "oll_cook", "oll_photo", "oll_herbs")
 TOBIN, WILMER, VILLCA, PRIYA, JUSTA, GRUMBOLD, AMBROSE = "oll_edge", "oll_guide", "oll_astronomer", "oll_tech", "oll_herder", "oll_baths", "dsh_oldman"
 
-STARTER_DROPS = {"Salt-Cutter": [("ollq_card", "Safety Card, Written On", "There's a drawing of a woman putting on a mask. Somebody's written on the back of it, in pencil, very small, and they've filled it right to the edge.", 0.12)]}
+STARTER_DROPS = {"Salt-Cutter": [("ollq_card", "Scribbled Safety Card", "There's a drawing of a woman putting on a mask. Somebody's written on the back of it, in pencil, very small, and they've filled it right to the edge.", 0.12)]}
 STARTER_IDS = {"ollq_card": "oll_seat_thirty_one_c"}
 FETCH_DROPS = {
     "Copper Thief": [("ollq_receiver", "Piece of a Receiver", "It's gold on the inside, and it's as cold as a stone.")],
     "Salt-Cutter": [("ollq_pass", "Boarding Pass", "It's been folded and unfolded so often that it's gone soft. It's for a flight that was due in at six in the morning.")],
     "Blue-Tailed Skink": [("ollq_tail", "Blue Tail", "It's still going. They leave it with you, and they run off and grow another one.")],
-    "Andean Fox": [("ollq_egg", "Flamingo Egg, Not Broken", "It's white, and it's as big as your fist, and it's warm.")],
-    "Hill Scorpion": [("ollq_flower", "Cactus Flower, Pinched Off", "It's as white as paper, and it only opens for the one night.")],
+    "Andean Fox": [("ollq_egg", "Unbroken Flamingo Egg", "It's white, and it's as big as your fist, and it's warm.")],
+    "Hill Scorpion": [("ollq_flower", "Picked Cactus Flower", "It's as white as paper, and it only opens for the one night.")],
 }
-CALLED = {"Salt Crust, Walking": "slab", "Blue-Tailed Skink": "lizards", "Rim Condor": "condors", "Reflection, Loose": "reflections", "Salt-Cutter": "cutters", "Hill Scorpion": "scorpions", "The Ram's Head of Tunupa": "Tunupa", "Your Own Good Self": "me", "James's Flamingo": "flamingos",
-          "Andean Fox": "foxes", "Borax Hulk": "borax", "Devil in the Dust": "devils", "Copper Thief": "copper", "Scalding Spray": "boiling", "Block That Got Up": "blocks", "The Grey Cat of the Puna": "cat", "The Voice Between the Stations": "static", "Cutter-Boss Rusk": "Rusk", "The Salt That Healed": "heal",
-          "First Officer Whitlock": "Whitlock", "What Looks Up": "reflections", "The Moon You Had": "moon", "Captain Lowell Pruitt": "captain", "The Last Night of It": "night", "The Reef, Remembering": "reef", "The One That Goes at Dawn": "dawn", "Reflection With Nobody Over It": "reflections"}
+CALLED = {"Walking Salt Crust": "slab", "Blue-Tailed Skink": "lizards", "Rim Condor": "condors", "Loose Reflection": "reflections", "Salt-Cutter": "cutters", "Hill Scorpion": "scorpions", "The Ram's Head of Tunupa": "Tunupa", "Your Own Reflection": "me", "James's Flamingo": "flamingos",
+          "Andean Fox": "foxes", "Borax Hulk": "borax", "Devil in the Dust": "devils", "Copper Thief": "copper", "Scalding Spray": "boiling", "Walking Block": "blocks", "The Grey Cat of the Puna": "cat", "The Voice Between the Stations": "static", "Cutter-Boss Rusk": "Rusk", "The Healed Salt": "heal",
+          "First Officer Whitlock": "Whitlock", "The Upward Gaze": "reflections", "The Lost Moon": "moon", "Captain Lowell Pruitt": "captain", "The Last Night": "night", "The Remembering Reef": "reef", "The Dawn Leaver": "dawn", "Empty Reflection": "reflections"}
 
 FIGHTS = {
-    "oll_bring_them_all": dict(zone="The Salt Mirror", at=[134, 136], radius=6, level=36, waves=[["Reflection, Loose", "Reflection, Loose", "Reflection, Loose"], ["Salt Crust, Walking", "Salt Crust, Walking", "Reflection, Loose"], ["Reflection, Loose", "Reflection, Loose", "Reflection, Loose", "Salt Crust, Walking"]], where="the edge of the Standing Water, west of Saltholm",
+    "oll_bring_them_all": dict(zone="The Salt Mirror", at=[134, 136], radius=6, level=36, waves=[["Loose Reflection", "Loose Reflection", "Loose Reflection"], ["Walking Salt Crust", "Walking Salt Crust", "Loose Reflection"], ["Loose Reflection", "Loose Reflection", "Loose Reflection", "Walking Salt Crust"]], where="the edge of the Standing Water, west of Saltholm",
                                intro="They've all come out. There are three hundred of them, and they're standing in their bare feet in an inch of water, in a line as long as the town. Nobody's said very much. Dr. Villca's got a card with some words on it, and she's put it back in her pocket. Under all those feet, there are three hundred different skies, and something's coming up through one of them to see who it is.",
                                between=["\"That's the harbor,\" somebody's saying, behind you. \"That's the harbor light. Papa, you can see the harbor light.\" There isn't a papa there, and nobody says so.", "Old Mokra's gone along the line with a pile of blankets. She doesn't look down. She puts one around everybody who's stopped moving, and she does up the pin for them."],
                                won="It's so quiet that you can hear the water dry.\n\nOne by one they're finding the thing that they came for. Somebody's laughing at theirs. The captain's standing at the end of the row with his shoes in his hand, and there are fifty-one people standing with him, and he's not counting them.\n\nThen June looks at her watch. \"It's ten o'clock,\" she says, and she waves."),
@@ -69,14 +69,14 @@ QUESTS = [
     Q("oll_what_grows_back", "It Grows Back", EUSEBIO, "Salt-Raker's", 33, 35,
       "This is how you do it. You scrape it up into a heap, as high as your chest, and you leave it, and the water runs out of the bottom. My grandfather had this same row. You take it away, and in the rainy season it all comes back as flat as a bed. We've been taking it for four hundred years, and there's ten thousand million tons. I like a job that you can't finish. "
       "But it's been growing back wrong. It used to take a season, and now it's a night. It comes up thick, and it's angry, and it's got up on its feet. I had a slab walk off with my wheelbarrow! It's as though something had hurt it. You know how your hand goes hard, if you keep on rubbing it in the same place. Would you break up a few of them for me? We'll sell what's left. It's still salt.",
-      [kill("Salt Crust, Walking", 8, zone=M)],
+      [kill("Walking Salt Crust", 8, zone=M)],
       "Hit it on the lines. It's all six-sided, and it wants to come apart along the edges.",
       "That's three good heaps, and it's very clean. I'll put your name on a bag.\n\nIt's from the north-west, isn't it? They're all walking away from there. That's the Hard Pan. There are some people out there who've been digging. I took them for prospectors, and I sold them two saws.\n\nI ought to have asked what it was for. A man who buys a saw that long wants to go down.",
       M, nxt="oll_mine_went_out"),
     Q("oll_mine_went_out", "Nothing There", MOKRA, "Blanket-Bearer's", 33, 35,
       "They told you about me, did they? I'm the one who looks at nothing. I'd a sky down there as well. It had a big red world in it, and there was a wind that used to come over the grass at Nagrand, and you could see it come. I'm an old woman, and I'd lost that one twice already. I came up here, and there it was, and I'd go out every night and tell my mother what I'd had for my supper. "
       "It stopped in the winter. I'd gone out as usual, and there was my own face, and the clouds. I thought that I'd come to the wrong puddle. I'd like you to do something for me, and you're not to tell June. Go out on the big water. There are people's reflections out there that have come loose, and they walk about. I want to know if mine's one of them. If she is, then put her down gently. I don't like to think that she's still waiting for me to come.",
-      [kill("Reflection, Loose", 7, zone=M)],
+      [kill("Loose Reflection", 7, zone=M)],
       "They'll do whatever you do, and a bit late. So don't stand still. They like it when you stand still.",
       "She wasn't there. You looked at all of them, and there wasn't one with a tusk gone on the left.\n\nThen she's gone in, and I'm glad of it. She'd always say, 'Mokra, it's late, come in.'\n\nI wrote it down. I write everything down, I've got it here. It was the ninth night after the first frost. I don't suppose that it's of any use to anybody. But there's a clever woman up at the Red Lagoon with a telescope, and I've thought, for a while now, that somebody ought to show it to her.",
       M, nxt="oll_the_ninth_night"),
@@ -104,7 +104,7 @@ QUESTS = [
     Q("oll_the_cut", "Straight Down", KWAME, "Pit-Hand's", 35, 37,
       "There's a man named Rusk who does the cutting. He was a salt man, one of Eusebio's, and he'd never leave a job half done. The captain asked him how you'd put a hole in it, and he said that you can't, it'll close up behind you. So they've been cutting it faster. He's out along the port wing. "
       "Then there's what he's cut. Eusebio's right, it's sore. There's a great piece of it on the other side that's done nothing but heal, day and night, for a year, and it's got a sort of a mind to it now. It'll shut over the whole trench one of these nights with everybody down there. Somebody's got to take the saw off Rusk, and somebody's got to let the salt lie down. I'd go myself. They'd listen to me for about a minute, and then somebody'd hand me a bucket.",
-      [boss("Cutter-Boss Rusk", C), boss("The Salt That Healed", C)],
+      [boss("Cutter-Boss Rusk", C), boss("The Healed Salt", C)],
       "When the salt draws itself up, get out from under. It doesn't fall, it closes.",
       "Rusk's at the bar. Rosalba's put a beer in front of him, and he's not drunk any of it. He's looking at his hands. He told me that he hasn't seen them flat for a year.\n\nAnd the Cones have stopped walking about. Eusebio went and lay down on it with his ear to the ground. He says that it's purring.\n\nThere's only the crew left, and that's Dana. I'd hoped that she'd have talked him out of it by now.",
       M, nxt="oll_first_officer"),
@@ -118,7 +118,7 @@ QUESTS = [
     Q("oll_the_captain", "This Is Your Captain", KWAME, "Homebound", 36, 37,
       "They broke through on Sunday. I didn't know. Dana told me. It's nine feet of salt, and then there's nothing, there's just the sky, and it's got everything in it. There's a coast, she said, and there are lights all the way along. The captain stood there for a long time. Then he took off his jacket, and he folded it up, and he went out along the salt to find the way down to it. "
       "There isn't one. The doctor's sure. It's only light, you could walk toward it until you fell off the end. There are things out there as well. There's all of those reflections, with nobody to be, and there's that moon. If he gets as far as the end of the salt, then he'll jump. He'll think that it's his job to go first. Bring him back up to me. I don't care if you've got to knock him down to do it, and I don't believe that he'll come any other way.",
-      [boss("What Looks Up", U), boss("Captain Lowell Pruitt", U)],
+      [boss("The Upward Gaze", U), boss("Captain Lowell Pruitt", U)],
       "He'll want you to sit down and fasten your belt. He means it kindly.",
       "He's in the inn. He's in the last chair in the row, next to the wall. That's where he always put himself, on a flight that he wasn't flying.\n\nHe said, 'I told them, Kwame. I told every one of them.' I said that I knew that he had.\n\nI said, 'You said that you'd get them home, Lowell, and you put them down on a floor with nobody hurt, and there was a woman with soup.' I said, 'What did you think that it was going to look like?'\n\nHe's asleep now. Dana's got his shoes.",
       M),
@@ -133,7 +133,7 @@ QUESTS = [
     Q("oll_one_at_a_time", "One at a Time", MOKRA, "Quiet-Footed", 36, 37,
       "She's told me, that clever one. She cried on my shoulder, and I gave her the soup. She wants to stand them all in a row and tell them the date. I don't say that she's wrong. But I've buried a good few people, and I never wished that I'd been given the day. If you'd told me it was the ninth night after the frost, then I'd have had nothing out of the eight that went before it. "
       "Let them have it. I'll be out there. I'll do what I should've had done for me, and I'll sit on the bench with a blanket, and when it's somebody's turn, then I'll see it in their back, and I'll go over. If anybody asks me straight out, then I'll tell them straight. It's got to be safe for them to stand there, though. There's reflections come up right to the edge of the town, and there are cutters who haven't been told that it's over. Clear me a bit of quiet, would you?",
-      [kill("Reflection, Loose", 6, zone=M), kill("Salt-Cutter", 5, zone=M)],
+      [kill("Loose Reflection", 6, zone=M), kill("Salt-Cutter", 5, zone=M)],
       "It's this, or it's the doctor's way, and it can't be both. You can always tell somebody tomorrow, but you can't untell them.",
       "There were two last night. One was that dwarf from the kitchen. He looked for a while, and then he looked at me, and I had the blanket ready. He said, 'It was only a pit head. It was only the lamp on a pit head.' I said that I knew.\n\nThe doctor came and sat with me. She's not bad at it. She holds their hands, and she doesn't explain anything.\n\nJune asked me. She came and sat down right here, and she said, 'It's going to stop, isn't it?' So I told her, thirty-nine. She thought about it, and she said, 'Then I've got thirty-nine.' And she went out, and it was ten o'clock, and she waved.",
       M, requires_quests=["oll_the_captain"], excludes_quests=["oll_bring_them_all"], nxt="oll_a_sky_for_ambrose"),
@@ -176,7 +176,7 @@ QUESTS = [
     Q("oll_the_reef", "It Heard You Splash", WILMER, "Reef-Walker's", 33, 35,
       "Put your hand on this. It's rough, isn't it? It's not stone, it's coral. The whole hill's a reef, all the way down. There was a lake here once that you couldn't have seen across. Forty thousand years ago it dried up, and it left the salt, and it left this. I've got a cave where I used to take the school parties. There's a clam in there that you could sleep in. "
       "I went in last week, and it was wet. There's pools in there now. And the coral had moved. I know every bit of that cave, and there was a piece of it in the doorway, and it was as tall as a truck, and it had its arms out. It wasn't after me. It was reaching for the water. It was a living thing for nine thousand years, and somebody's gone and splashed. I can't have children in there. Would you go and tell it that it's not come back?",
-      [boss("The Reef, Remembering", O)],
+      [boss("The Remembering Reef", O)],
       "It'll open right out, like a hand. That's when you want to be behind it.",
       "It's lain down again, has it? In the back, where the deep part was?\n\nThat's where I would've gone.\n\nI took a bucket in there afterward, and I filled up the clam. It's only a clam's worth. I thought that it could have that. I sat with it for a bit.\n\nIt's a funny thing. Everybody's out there looking down at something that was over a long time ago, and I'd got one in the hill the whole time.",
       M),
@@ -197,14 +197,14 @@ QUESTS = [
     Q("oll_seat_thirty_one_c", "Seat 31C", KWAME, "Letter-Finder's", 34, 36,
       "Where did you get that? That's one of ours. It's the card from the seat pocket, with the exits on it. It's got writing on the back. Do you mind if I sit down?\n\nIt's Mr. Abiola. He was in thirty-one C, on the aisle, because of his knee. 'My dear Funmi. I'm digging a hole, and you'd laugh at me. I've got a blister, and I'm sixty-eight, and I'm the slowest one here, and they let me hold the lamp. I looked down tonight and I could see our street. Your light was on. You always leave it on.' "
       "It goes on like that, all the way around the edge. He'll have dropped it. He'll be beside himself. He's in with the rest of them, down in the trench, and I can't get to him for those blocks that get up and walk. If you could thin them out a bit, down in the starboard side, then I could get in there with a chair for him. I'd like to give it back to him myself.",
-      [kill("Block That Got Up", 5, zone=C)],
+      [kill("Walking Block", 5, zone=C)],
       "He's got a brown cardigan on. If you see him, tell him that I've got it, and that I've only read the front.",
       "I found him. He was sitting on an upturned bucket, and he was holding the lamp up for nobody, they'd all gone off for their break.\n\nI gave it to him, and he said, 'Did you read it?' and I said, 'Only the front.' And he said, 'It's a good thing. The back's all about her cooking.'\n\nHe's in room nine. He's got a bed next to the window. He's asked me if we could leave a light on in it, at night. I said that we could do that.",
       M),
     Q("oll_your_own_self", "It Took My Chair", TEO, "Second-Best", 34, 35,
       "I'm going to tell you something, and I'd like you not to laugh. I went out on the water with my chair, and I sat down, and I got up to fetch my hat. When I turned around, there was somebody sitting in it. It was me. He'd got my jacket on, and it fitted him better. He'd got a better hat! "
       "He nodded at me, as if I'd come to read the meter. He's been out there ever since. He does everybody. He'll be you, if you go. He'll do what you do, and he'll be a small bit better at it, and he'll look sorry for you. Sele says that there's one of those in there for each of us, and that this one's got tired of waiting to be told what to do. I want my chair back. I don't want to know what he'd have done with the shop.",
-      [kill("Your Own Good Self", 1, zone=M)],
+      [kill("Your Own Reflection", 1, zone=M)],
       "Do something stupid. I mean it. He won't want to copy it, and it'll put him off.",
       "That's my chair. It's still warm, I don't like that.\n\nWhat did you do? You fell over? *On purpose?* Did he do it too?\n\nHe *thought* about it! That's what I can't stand about him, he'd think about it.\n\nI've had a good look at the shop. I've moved the hats to the front, and I've done the window. I know that I said that I didn't want to know. I could just sort of tell, from how he was sitting.",
       M),
@@ -255,7 +255,7 @@ QUESTS = [
     Q("oll_right_on_time", "Right on Time", GRUMBOLD, "Dawn-Riser's", 36, 37,
       "There's a big one. It's in the cave back there, and you can hear it from here, that sort of a roar. The lass with the llamas told me about it. It'd only go off at dawn, back where it came from. They'd drive people up in the freezing dark to see it, and it was never late, not by a minute. *Sol de Manana*, she called it, the Morning Sun. "
       "It's not gone off since it got here. I don't think that it knows when it's supposed to. The sun doesn't come up over the right hill. So it's been drawing its breath in, and it's been doing that for three years. I'm sitting on top of it with no trousers on! You'll have to go in there and set it off. I'd do it from the side, and I'd do it a bit at a time, and I'd not be standing over it.",
-      [boss("The One That Goes at Dawn", G)],
+      [boss("The Dawn Leaver", G)],
       "It goes quiet, and then it sucks in. When your ears pop, you've got about as long as it takes to say it.",
       "I saw it! I saw it from the bath! It came right up through the hill, as high as a steeple, and there was a rainbow in it, and it came down as warm as tea! There wasn't a bird on that lake that kept its feet.\n\nThe lass with the llamas came running. She said, 'What time is it?' and I hadn't a clock, so I said, 'It's *morning*.'\n\nIt's gone off again since. It's every day now. It's decided for itself. We've all started setting our watches by it, and I don't think that it's right, and nobody minds.",
       L),

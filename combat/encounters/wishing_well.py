@@ -15,7 +15,7 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("The Pony That Got Too Big")
+@boss("The Oversized Pony")
 class InsteadOfAPony(Patterned):
     KIT = (0.9, 1.1)
     MECHS = [M("blow", "Wants to Be Picked Up", at="tank", every=(6, 4), first=3, turns=2, power=(0.8, 2.2), spill=(0.1, 0.4)),
@@ -51,7 +51,7 @@ class NoPenny(Patterned):
              M("absorb", "Nobody Would Say", heroic=True, every=(0, 7), first=5, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.42), school="arcane")]
 
 
-@boss("The Last Breath Somebody Wished On")
+@boss("The Birthday Breath")
 class TheBreath(Patterned):
     KIT = (0.85, 0.95)
     MECHS = [M("soak", "One Big Puff", every=(6, 5), first=2, turns=2, power=(1.1, 1.7), school="nature"),
@@ -59,7 +59,7 @@ class TheBreath(Patterned):
              M("slow", "Fluff in Your Eyes", at="healer", every=(5, 5), first=3, power=(35, 50), turns=(3, 4), dispel="poison", school="nature")]
 
 
-@boss("The Frog, Not a Prince")
+@boss("The Wishing Frog")
 class NotAPrince(Patterned):
     KIT = (0.9, 1.1)
     MECHS = [M("blow", "Leaps at the Chance", at="tank", every=(6, 4), first=3, turns=2, power=(0.8, 2.2), spill=(0.1, 0.4)),
@@ -67,9 +67,9 @@ class NotAPrince(Patterned):
              M("slow", "Frog in Your Throat", heroic=True, at="healer", every=(0, 5), first=2, power=(0, 50), turns=(0, 4), dispel="disease", school="nature")]
 
 
-@boss("The Candle That Won't Go Out")
+@boss("The Stubborn Candle")
 class WontGoOut(Patterned):
     KIT = (0.88, 0.95)
-    MECHS = [M("summon", "Lights Another One", every=(9, 7), first=4, creature="Candle, Sulking", count=(1, 1), hp=(0.05, 0.05), damage=(0.35, 0.5)),
+    MECHS = [M("summon", "Lights Another One", every=(9, 7), first=4, creature="Sulking Candle", count=(1, 1), hp=(0.05, 0.05), damage=(0.35, 0.5)),
              M("stack", "Drips All Over You", at="back", every=(5, 4), first=2, cap=(3, 3), lasts=(8, 8), power=(0.08, 0.15), dispel="magic", school="fire", answer="dispel it (magic)"),
              M("row", "Flares Right Up", heroic=True, every=(0, 5), first=3, turns=2, power=(0, 1.15), school="fire")]

@@ -20,7 +20,7 @@ STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
     "Sky Lamprey": [("hjaq_tooth", "Ring of Lamprey Teeth", "They go all the way round. There's something still in them, and it glows.")],
     "Cloudveil Jelly": [("hjaq_veil", "Yard of Cloudveil", "It's cool, and it goes on being cool.")],
-    "Red Cutter": [("hjaq_blade", "Flensing Blade, Blunted", "Somebody's done this on purpose, with a stone.")],
+    "Red Cutter": [("hjaq_blade", "Blunted Flensing Blade", "Somebody's done this on purpose, with a stone.")],
     "Chainguard": [("hjaq_key", "Winch Key", "It fits the great winches. There's a tag on it that says, 'TIGHTEN ONLY.'")],
 }
 CALLED = {"Sky Lamprey": "lamprey", "Lantern Mite": "mite", "Cloudveil Jelly": "jelly", "Pearl Ray": "ray", "Chainguard": "chainguard", "Red Cutter": "cutter", "Loose Thunder": "thunder", "Old Barnacleback": "barnacleback", "Aurelisk, the Golden Ray": "aurelisk", "Skarvind": "skarvind",

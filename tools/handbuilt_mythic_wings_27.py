@@ -2,13 +2,13 @@
 Hand-built: the mythic wings of Thunvald's four far countries (docs/mythic_design.md, 28 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE PATTERN FLOOR (196x160), The Linkworks. You cast a link from a pattern, and this is it, laid out on the floor. It's two of them, one through the other.
-    The Office    The First Link, right round    Crossed Belts (1 The Pattern-Maker, Who Only Did Small Ones)    The Second Link    The Flaw (2 The Link That Cracked)
+    The Office    The First Link, right round    Crossed Belts (1 The Pattern-Maker)    The Second Link    The Flaw (2 The Cracked Link)
 WHAT IT'S DREAMING ABOUT (190x176), The Unlit. It's the longest night that there's ever been, and it's having a nap, and it's having a very nice dream.
-    The Edge of the Blanket    The Hay Meadow (1 The Sheep It's Been Counting)    The Brook    The Orchard    The Middle of the Afternoon (2 The Summer It Dreams About)
+    The Edge of the Blanket    The Hay Meadow (1 The Counted Sheep)    The Brook    The Orchard    The Middle of the Afternoon (2 The Dream of Summer)
 THE WARDENS' ROOM (184x164), The Last Hut. Everybody who's been to the top has drawn a picture of it, and somebody's taken every one of them off them, and kept it.
-    The Coats    The Left-Hand Wall    The Right-Hand Wall    The Easel (1 The Warden Who Kept One)    The Floor at the End (2 The Drawing That Finished Itself)
+    The Coats    The Left-Hand Wall    The Right-Hand Wall    The Easel (1 The Thieving Warden)    The Floor at the End (2 The Living Drawing)
 THE WOOL BASKET (176x176), Under the Dropped Stitch. Somebody's knitting is going to need more wool than that.
-    The Handle    The Odd Ends    The Weave (1 The Cat Who Got At It)    The Ball (2 The Ball of Wool, All of It)
+    The Handle    The Odd Ends    The Weave (1 The Tangled Cat)    The Ball (2 The Great Ball of Wool)
 """
 import numpy as np
 
@@ -72,7 +72,7 @@ def build(ring, grid, each):
                       "crack": ("crack", lambda x, y: np.minimum(1.1 - np.abs(x - 170 - 3.4 * np.sin(y * .7) - 1.4 * np.sin(y * 2.1)), 13 - np.abs(y - 66)))},
         glows=[("iron", (255, 130, 60), 6.0, .16)],
         dressing=[*each(6, ("th_crystal_torch", 20, 132), ("th_crystal_torch", 44, 132), ("th_crystal_torch", 66, 58), ("th_crystal_torch", 66, 78)), *each(8, ("th_fire_pit", 148, 42), ("th_fire_pit", 148, 92))],
-        chests=[(66, 68), (44, 148), (182, 78)], bosses=[(121, 66, "The Pattern-Maker, Who Only Did Small Ones"), (160, 66, "The Link That Cracked")], final="The Link That Cracked", bits=[],
+        chests=[(66, 68), (44, 148), (182, 78)], bosses=[(121, 66, "The Pattern-Maker"), (160, 66, "The Cracked Link")], final="The Cracked Link", bits=[],
     )
     # ============================================================================================ WHAT IT'S DREAMING ABOUT
     _HAY = [("th_barley_sheaf", 8), ("th_beehive", 6)]
@@ -87,7 +87,7 @@ def build(ring, grid, each):
                       **petals("sun", 95, 46, 32, 23, [("gold", 1.0), ("grass", .86), ("gold", .72), ("warm", .56), ("path", .36)], 14, .17)},
         glows=[("grass", (255, 236, 160), 6.0, .20), ("hay", (255, 226, 140), 5.0, .20)],
         dressing=[*each(9, ("th_barley_sheaf", 74, 112), ("th_barley_sheaf", 116, 112)), *each(8, ("th_barrel_and_mug", 158, 92), ("th_fish_rack", 40, 74))],
-        chests=[(46, 114), (170, 82), (128, 34)], bosses=[(95, 108, "The Sheep It's Been Counting"), (95, 46, "The Summer It Dreams About")], final="The Summer It Dreams About", bits=[],
+        chests=[(46, 114), (170, 82), (128, 34)], bosses=[(95, 108, "The Counted Sheep"), (95, 46, "The Dream of Summer")], final="The Dream of Summer", bits=[],
         effects=dict(particles={"sprites": ["p_mote"], "count": 40, "size": 0.2, "fall": -3, "wind": 4, "sway": 16, "spin": 0}),
     )
     # ============================================================================================ THE WARDENS' ROOM
@@ -104,7 +104,7 @@ def build(ring, grid, each):
                       **{f"hill{i}": (k, (lambda b, a, f, q: lambda x, y: np.minimum(_box(92, 35, 23, 17.6)(x, y), y - b - a * np.sin(x * f + q)))(b, a, f, q)) for i, (k, b, a, f, q) in enumerate((("night", 34, 2.6, .23, .4), ("green", 39, 2.0, .31, 1.6), ("gold", 44, 1.4, .42, .2), ("white", 48.5, .8, .6, 2.0)))}},
         glows=[("board", (255, 210, 140), 5.0, .08)],
         dressing=[*each(6, ("th_crystal_torch", 80, 136), ("th_crystal_torch", 104, 136), ("th_crystal_torch", 16, 104), ("th_crystal_torch", 168, 104), ("th_crystal_torch", 32, 42), ("th_crystal_torch", 152, 42))],
-        chests=[(32, 84), (152, 84), (68, 56)], bosses=[(92, 92, "The Warden Who Kept One"), (92, 36, "The Drawing That Finished Itself")], final="The Drawing That Finished Itself", bits=[],
+        chests=[(32, 84), (152, 84), (68, 56)], bosses=[(92, 92, "The Thieving Warden"), (92, 36, "The Living Drawing")], final="The Living Drawing", bits=[],
     )
     # ============================================================================================ THE WOOL BASKET
     P[WOOL] = dict(
@@ -118,15 +118,15 @@ def build(ring, grid, each):
                       **{f"cane{i}": ("caned", (lambda k: lambda x, y: np.minimum(np.minimum(.5 - np.abs(((x * (1 if k else -1) + y * 1.4) % 7) - 3.5), 34 - y), np.minimum(y - 10, 46 - np.abs(x - 88))))(i)) for i in range(2)}},
         glows=[("wool", (220, 226, 255), 6.0, .10), ("cane", (255, 216, 160), 4.0, .06)],
         dressing=[*each(6, ("th_crystal_torch", 60, 22), ("th_crystal_torch", 116, 22), ("th_crystal_torch", 58, 108), ("th_crystal_torch", 118, 108))],
-        chests=[(28, 58), (148, 58), (88, 156)], bosses=[(88, 66, "The Cat Who Got At It"), (88, 126, "The Ball of Wool, All of It")], final="The Ball of Wool, All of It", bits=[],
+        chests=[(28, 58), (148, 58), (88, 156)], bosses=[(88, 66, "The Tangled Cat"), (88, 126, "The Great Ball of Wool")], final="The Great Ball of Wool", bits=[],
     )
     return P
 
 
-T0A, T0B, T0C = "Compass, Walking", "Off-Cut", "Apprentice With a Ruler"
-T1A, T1B, T1C = "Bee That Isn't in a Hurry", "Haycock", "Bull From the Next Field"
+T0A, T0B, T0C = "Walking Compass", "Off-Cut", "Apprentice With a Ruler"
+T1A, T1B, T1C = "Lazy Bee", "Haycock", "Bull From the Next Field"
 T2A, T2B, T2C = "Warden on His Break", "Charcoal Smudge", "Drawing of a Goat"
-T3A, T3B, T3C = "Loose End", "Knitting Needle", "Moth, at Last"
+T3A, T3B, T3C = "Loose End", "Knitting Needle", "Newborn Moth"
 TRASH = {
     LINK: [(30, 138, (T0C, T0A, T0C)), (34, 100, (T0A, T0B, T0A)), (30, 62, (T0B, T0B, T0C, T0A)), (66, 40, (T0A, T0C, T0A, T0C)), (66, 94, (T0C, T0B, T0C, T0A)), (98, 78, (T0B, T0A, T0B, T0C))],
     DREAM: [(95, 154, (T1A, T1A, T1A)), (95, 134, (T1B, T1A, T1B)), (36, 104, (T1A, T1C, T1A)), (154, 104, (T1B, T1B, T1A, T1C)), (30, 68, (T1C, T1A, T1A, T1B)), (160, 72, (T1C, T1C, T1A)), (95, 88, (T1A, T1B, T1C, T1A))],

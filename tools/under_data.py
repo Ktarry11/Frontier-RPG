@@ -24,28 +24,28 @@ def _m(template, lo, hi, sprite, shape, school, names, where=BELOW, mult=None):
 
 
 ROSTER = {
-    "Hyena, Other Side": _m("beast_fast", 37, 38, "un_hyena", "beast", "physical", ["Bites Low", "Circles", "Doesn't Laugh"]),
-    "Raptor, Other Side": _m("beast_fast", 37, 38, "un_raptor", "beast", "physical", ["Hooked Claw", "Jumps", "Two More Behind You"]),
-    "Vulture, Walking": _m("beast_fast", 37, 38, "un_vulture", "beast", "shadow", ["Beak", "Follows You", "Spreads Its Wings"]),
+    "Ghostly Hyena": _m("beast_fast", 37, 38, "un_hyena", "beast", "physical", ["Bites Low", "Circles", "Doesn't Laugh"]),
+    "Ghostly Raptor": _m("beast_fast", 37, 38, "un_raptor", "beast", "physical", ["Hooked Claw", "Jumps", "Two More Behind You"]),
+    "Walking Vulture": _m("beast_fast", 37, 38, "un_vulture", "beast", "shadow", ["Beak", "Follows You", "Spreads Its Wings"]),
     "Scorpion Under the Stone": _m("vermin_sneaky", 37, 38, "un_scorpion", "beast", "nature", ["Sting", "Pincers", "Scuttles In"]),
-    "Kodo, Other Side": _m("beast_large", 38, 39, "un_kodo", "beast", "physical", ["Horn", "Leans", "Tramples"]),
-    "Thunder Lizard, Other Side": _m("beast_large", 38, 39, "un_lizard", "beast", "nature", ["Spark", "Tail", "Crackles"]),
+    "Ghostly Kodo": _m("beast_large", 38, 39, "un_kodo", "beast", "physical", ["Horn", "Leans", "Tramples"]),
+    "Ghostly Thunder Lizard": _m("beast_large", 38, 39, "un_lizard", "beast", "nature", ["Spark", "Tail", "Crackles"]),
     "Crocolisk at the Window": _m("beast_large", 38, 39, "un_crocolisk", "beast", "frost", ["Jaws", "Drags You to the Edge", "Tail Swipe"]),
-    "Bristleback, Let Go": _m("humanoid_warrior", 38, 39, "un_quilboar", "warrior", "physical", ["Tusks", "Club", "Doesn't Know You're There"]),
-    "Thornweaver, Let Go": _m("humanoid_caster", 38, 39, "un_geomancer", "caster", "nature", ["Dark Thorns", "Roots", "Old Words"]),
-    "Soldier, Let Go": _m("undead_warrior", 39, 40, "un_grunt", "warrior", "physical", ["Old Sword", "Shield", "Still Fighting It"]),
-    "Kolkar, Let Go": _m("humanoid_warrior", 39, 40, "un_centaur", "warrior", "shadow", ["Skull on a Stick", "Hooves", "Runs You Down"]),
-    "One Who Puts Them Out": _m("undead_basic", 39, 40, "un_snuffer", "caster", "shadow", ["Puts Its Hand Out", "Cold", "Takes the Warm Out of You"]),
+    "Freed Bristleback": _m("humanoid_warrior", 38, 39, "un_quilboar", "warrior", "physical", ["Tusks", "Club", "Doesn't Know You're There"]),
+    "Freed Thornweaver": _m("humanoid_caster", 38, 39, "un_geomancer", "caster", "nature", ["Dark Thorns", "Roots", "Old Words"]),
+    "Freed Soldier": _m("undead_warrior", 39, 40, "un_grunt", "warrior", "physical", ["Old Sword", "Shield", "Still Fighting It"]),
+    "Freed Kolkar": _m("humanoid_warrior", 39, 40, "un_centaur", "warrior", "shadow", ["Skull on a Stick", "Hooves", "Runs You Down"]),
+    "Lamp Snuffer": _m("undead_basic", 39, 40, "un_snuffer", "caster", "shadow", ["Puts Its Hand Out", "Cold", "Takes the Warm Out of You"]),
     "The White Kodo": _m("beast_large", 38, 38, "un_rare_kodo", "rare", "frost", ["Slow Horn", "Leans on You", "White Dust", "Remembers the Road"], mult=1.7),
     "Second Shadow": _m("beast_fast", 39, 39, "un_rare_raptor", "rare", "shadow", ["Was Behind You", "Is Behind You", "Long Claw", "Goes When You Look"], mult=1.7),
-    "The Roc That Flies Down": _m("beast_large", 40, 40, "un_rare_roc", "rare", "nature", ["Dives Up", "Green Lightning", "Both Talons", "Falls Away From You"], mult=1.8),
+    "The Diving Roc": _m("beast_large", 40, 40, "un_rare_roc", "rare", "nature", ["Dives Up", "Green Lightning", "Both Talons", "Falls Away From You"], mult=1.8),
     # ---------------------------------------------------------------- the Well of Embers
     "Fire-Carrier": _m("humanoid_warrior", 39, 40, "un_centaur", "warrior", "fire", ["Coals", "Hooves", "Guards It"], EMBERS),
     "Hyena at the Embers": _m("beast_fast", 39, 40, "un_hyena", "beast", "physical", ["Bites Low", "Warm Coat", "Won't Leave It"], EMBERS),
     "The Hand Over the Fire": _m("elemental_bruiser", 40, 40, "un_boss_hand", "boss", "shadow", ["Fingers", "Feels Round for You", "Heavy"], EMBERS, 2.5),
-    "Sergeant Ruk, Still at His Post": _m("undead_warrior", 40, 40, "un_boss_sergeant", "boss", "fire", ["Grapeshot", "Butt of the Gun", "Holds the Line"], EMBERS, 2.5),
-    "The Two Who Fell Together": _m("vermin_sneaky", 40, 40, "un_boss_twins", "boss", "nature", ["This One", "The Other One", "All Eight at Once"], EMBERS, 2.6),
-    "What Eats the Lamps": _m("elemental_caster", 40, 40, "un_boss_eater", "boss", "fire", ["Needle Teeth", "Hangs Out Its Light", "Gulp"], EMBERS, 2.6),
+    "Sergeant Ruk's Ghost": _m("undead_warrior", 40, 40, "un_boss_sergeant", "boss", "fire", ["Grapeshot", "Butt of the Gun", "Holds the Line"], EMBERS, 2.5),
+    "The Fallen Pair": _m("vermin_sneaky", 40, 40, "un_boss_twins", "boss", "nature", ["This One", "The Other One", "All Eight at Once"], EMBERS, 2.6),
+    "The Lamp Eater": _m("elemental_caster", 40, 40, "un_boss_eater", "boss", "fire", ["Needle Teeth", "Hangs Out Its Light", "Gulp"], EMBERS, 2.6),
     "The Khan Underfoot": _m("humanoid_warrior", 40, 40, "t1_khan", "boss", "shadow", ["Long Axe", "Heel", "Knows Where You'll Step"], EMBERS, 2.8),
     "The First Dark": _m("elemental_caster", 40, 40, "un_boss_dark", "boss", "shadow", ["Looks", "Looks Again", "Folds Over You"], EMBERS, 2.7),
     # ---------------------------------------------------------------- the caves
@@ -56,14 +56,14 @@ ROSTER = {
     "Follower of the Herd": _m("beast_fast", 38, 39, "un_hyena", "beast", "physical", ["Bites Low", "Waits for the Slow One", "Runs In"], HERD),
     "The One at the Back": _m("beast_large", 39, 39, "un_boss_herd", "boss", "physical", ["Horn", "Shoulder", "Turns Round"], HERD, 2.4),
 }
-HEAVY = {"The Hand Over the Fire": "Makes a Fist", "Sergeant Ruk, Still at His Post": "Last Round", "The Two Who Fell Together": "Both of Them Land", "What Eats the Lamps": "Every Lamp at Once", "The Khan Underfoot": "Brings Both Feet Down", "The First Dark": "Shuts",
+HEAVY = {"The Hand Over the Fire": "Makes a Fist", "Sergeant Ruk's Ghost": "Last Round", "The Fallen Pair": "Both of Them Land", "The Lamp Eater": "Every Lamp at Once", "The Khan Underfoot": "Brings Both Feet Down", "The First Dark": "Shuts",
          "Old Slow Water": "Goes Down With You", "The One at the Back": "Stops, and Turns"}
 HEROIC_ONLY = ("The First Dark",)
 TABLES = {
-    BELOW: {"open_zone": {"Hyena, Other Side": 4, "Raptor, Other Side": 3, "Vulture, Walking": 2, "Scorpion Under the Stone": 2}, "subzones": {
-        "The Other Crossroads": None, "The Five Windows": {"Crocolisk at the Window": 4, "Thunder Lizard, Other Side": 3, "Scorpion Under the Stone": 2}, "The Great Window": {"Crocolisk at the Window": 4, "Kodo, Other Side": 3, "Thunder Lizard, Other Side": 2},
-        "The Broken Window": {"Crocolisk at the Window": 3, "Soldier, Let Go": 4, "Vulture, Walking": 2}, "The Low Herd": {"Kodo, Other Side": 6, "Hyena, Other Side": 2, "The White Kodo": 0}, "The Khan's Dark": {"Kolkar, Let Go": 4, "One Who Puts Them Out": 4},
-        "The Thornfall": {"Bristleback, Let Go": 5, "Thornweaver, Let Go": 4}, "Dreadmist, Hanging": {"One Who Puts Them Out": 3, "Vulture, Walking": 3, "The Roc That Flies Down": 0}, "The Long Gulf": {"Soldier, Let Go": 4, "One Who Puts Them Out": 2, "Second Shadow": 0}}},
+    BELOW: {"open_zone": {"Ghostly Hyena": 4, "Ghostly Raptor": 3, "Walking Vulture": 2, "Scorpion Under the Stone": 2}, "subzones": {
+        "The Other Crossroads": None, "The Five Windows": {"Crocolisk at the Window": 4, "Ghostly Thunder Lizard": 3, "Scorpion Under the Stone": 2}, "The Great Window": {"Crocolisk at the Window": 4, "Ghostly Kodo": 3, "Ghostly Thunder Lizard": 2},
+        "The Broken Window": {"Crocolisk at the Window": 3, "Freed Soldier": 4, "Walking Vulture": 2}, "The Low Herd": {"Ghostly Kodo": 6, "Ghostly Hyena": 2, "The White Kodo": 0}, "The Khan's Dark": {"Freed Kolkar": 4, "Lamp Snuffer": 4},
+        "The Thornfall": {"Freed Bristleback": 5, "Freed Thornweaver": 4}, "Dreadmist, Hanging": {"Lamp Snuffer": 3, "Walking Vulture": 3, "The Diving Roc": 0}, "The Long Gulf": {"Freed Soldier": 4, "Lamp Snuffer": 2, "Second Shadow": 0}}},
 }
 _N = {"herb_khadgar": 3, "herb_fadeleaf": 2, "herb_goldthorn": 2, "ore_iron": 3, "ore_mithril": 2, "ore_gold": 1}
 NODES = {"nadir": {"slots": 24, "active_percent": 0.42, "table": _N}}
@@ -81,11 +81,11 @@ def _w(k):
 POOLS = {
     "The White Kodo": [("White Horn Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Herd-Pale Leggings", "legs", "of the Tiger", _a("leather"), A), ("Cloak of the Long Road", "back", "of the Prophet", _a("cloth"), H), ("Hoof-Dust Vial", "neck", "of the Sorcerer", None, I)],
     "Second Shadow Cloak": [("Backstabbing Claw", "main_hand", "of the Tiger", _w("dagger"), A), ("Striped Hood", "head", "of the Monkey", _a("leather"), A), ("Mail of the Quick Look", "chest", "of the Eagle", _a("mail"), Y), ("Paranoid's Ring", "ring", "of the Invoker", None, I)],
-    "The Roc That Flies Down": [("Downward Bow", "ranged", "of the Hunt", _w("bow"), A), ("Green-Lit Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Talon-Ribbed Gauntlets", "hands", "of the Champion", _a("plate"), S), ("Falling Storm Feather", "back", "of the Eagle", _a("cloth"), Y)],
+    "The Diving Roc": [("Downward Bow", "ranged", "of the Hunt", _w("bow"), A), ("Green-Lit Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Talon-Ribbed Gauntlets", "hands", "of the Champion", _a("plate"), S), ("Falling Storm Feather", "back", "of the Eagle", _a("cloth"), Y)],
     "The Hand Over the Fire": [("Singed Handguards", "hands", "of the Defender", _a("plate"), S), ("Five-Finger Cinch", "waist", "of the Tiger", _a("leather"), A), ("Palmful of Light", "off_hand", "of the Restorer", None, H), ("Cold-Handed Ring", "ring", "of the Sorcerer", None, I)],
-    "Sergeant Ruk, Still at His Post": [("Ruk's Long Gun", "ranged", "of the Hunt", _w("gun"), A), ("Buttoned Watch-Coat", "chest", "of the Eagle", _a("mail"), Y), ("Cannon Rammer", "two_hand", "of the Champion", _w("polearm"), S), ("Boots of the Third Watch", "feet", "of the Defender", _a("plate"), S)],
-    "The Two Who Fell Together": [("This One's Fang", "main_hand", "of the Tiger", _w("dagger"), A), ("Other Twin's Knife", "off_hand", "of the Tiger", _w("dagger"), A), ("Eight-Knuckled Wraps", "wrist", "of the Prophet", _a("cloth"), H), ("Web-Hung Leggings", "legs", "of the Eagle", _a("mail"), Y)],
-    "What Eats the Lamps": [("Lamp-Eater's Lure", "ranged", "of the Invoker", _w("wand"), I), ("Lamplit Robe", "chest", "of the Sorcerer", _a("cloth"), I), ("Scale-Lit Girdle", "waist", "of the Prophet", _a("cloth"), H), ("Swallowed Star Pendant", "neck", "of the Restorer", None, H)],
+    "Sergeant Ruk's Ghost": [("Ruk's Long Gun", "ranged", "of the Hunt", _w("gun"), A), ("Buttoned Watch-Coat", "chest", "of the Eagle", _a("mail"), Y), ("Cannon Rammer", "two_hand", "of the Champion", _w("polearm"), S), ("Boots of the Third Watch", "feet", "of the Defender", _a("plate"), S)],
+    "The Fallen Pair": [("This One's Fang", "main_hand", "of the Tiger", _w("dagger"), A), ("Other Twin's Knife", "off_hand", "of the Tiger", _w("dagger"), A), ("Eight-Knuckled Wraps", "wrist", "of the Prophet", _a("cloth"), H), ("Web-Hung Leggings", "legs", "of the Eagle", _a("mail"), Y)],
+    "The Lamp Eater": [("Lamp-Eater's Lure", "ranged", "of the Invoker", _w("wand"), I), ("Lamplit Robe", "chest", "of the Sorcerer", _a("cloth"), I), ("Scale-Lit Girdle", "waist", "of the Prophet", _a("cloth"), H), ("Swallowed Star Pendant", "neck", "of the Restorer", None, H)],
     "The Khan Underfoot": [("Axe of the Khan Underfoot", "two_hand", "of the Champion", _w("axe_2h"), S), ("Heel-Plate Helm", "head", "of the Champion", _a("plate"), S), ("Far Side Shield", "off_hand", "of the Defender", _w("shield"), S), ("Rider's Unlit Spaulders", "shoulder", "of the Tiger", _a("leather"), A)],
     "The First Dark": [("Shadowless Staff", "two_hand", "of the Invoker", _w("staff"), I), ("Lightless Hood", "head", "of the Prophet", _a("cloth"), H), ("Lightless Mail", "chest", "of the Eagle", _a("mail"), X), ("Deep Stair Ring", "ring", "of the Tiger", None, A)],
     "Old Slow Water": [("Slow Water Bracers", "wrist", "of the Champion", _a("plate"), S), ("Drowned Lantern Hook", "main_hand", "of the Tiger", _w("axe_1h"), A), ("Black-Pool Slippers", "feet", "of the Sorcerer", _a("cloth"), I), ("Ancient Tooth Necklace", "neck", "of the Defender", None, S)],
@@ -96,9 +96,9 @@ LORE = {
     DEEP: "Every well in the Barrens comes out somewhere down here. This one doesn't go up. It's the only one that anybody's found that goes the other way.",
     HERD: "The kodos have always known. When one of them's ready it'll leave the herd, and it'll walk to the graveyard by itself, and the rest stand and watch it go. Down here there's another one, that's walked underneath it for sixty years, and it doesn't stop when the first one does. It's got its own road.",
     "The Hand Over the Fire": "It's how it all started. It's one of the ones who were let go, and there's only the hand of it left, it's done it so often. It feels along the ground until it comes to something warm.",
-    "Sergeant Ruk, Still at His Post": "He's got a post, and he was told to hold it. His other half died at it, on the first morning of the fighting. Ruk felt it go. He looked down, and there was nobody at the end of his boots. He thought about it, and he decided that nobody had relieved him.",
-    "The Two Who Fell Together": "They're spiders, a pair of them, and they'd lived all their lives with a floor between them. One of them bit through.",
-    "What Eats the Lamps": "It isn't one of anybody. It came up from lower down, when it saw that there were lights being carried about, and it was very hungry, and it's never had to leave.",
+    "Sergeant Ruk's Ghost": "He's got a post, and he was told to hold it. His other half died at it, on the first morning of the fighting. Ruk felt it go. He looked down, and there was nobody at the end of his boots. He thought about it, and he decided that nobody had relieved him.",
+    "The Fallen Pair": "They're spiders, a pair of them, and they'd lived all their lives with a floor between them. One of them bit through.",
+    "The Lamp Eater": "It isn't one of anybody. It came up from lower down, when it saw that there were lights being carried about, and it was very hungry, and it's never had to leave.",
     "The Khan Underfoot": "Up above he'd been a great man. He'd had nine hundred riders, and he'd been killed by a farmer with a pitchfork. It was the second of them who thought that it was a waste. He'd walked every step of it. He'd never been asked, and he'd never been warm, and he'd been good at it.",
     "The First Dark": "Before there was anybody up there, there weren't any stars down here. It isn't angry about them. It had only thought that they were temporary.",
     "Old Slow Water": "The wells go dry, and the water's got to go somewhere. It's all come here. It's been drip, drip, drip, since the last rains, and there's been something lying in it with its mouth open.",

@@ -14,7 +14,7 @@ STA=int(sys.argv[2]) if len(sys.argv)>2 else 0
 N=int(sys.argv[1]) if len(sys.argv)>1 else 3
 F=[('Gallery Zero',['Overseer Sannoreth']),('Gallery Zero',['The Counterpart']),('Gallery Zero',['The Hinge']),
 ('The Sunless Call',['Tidewarden Ssarath']),('The Sunless Call',['The Drowning Hand']),('The Sunless Call',['High Tidecaller Ysandra']),('The Sunless Call',['Shadow of Tethys']),
-('U',['Skarnvald, the Gate-Thane']),('U',["Skald-Chief Vey'thrar"]),('U',['The Foundry Sentinel']),('U',['Calyx, the Living Crucible']),('U',['Corvane the Grafted','Isselt the Grafted','Brannoc the Grafted']),('U',['Lancer Prime Kaedris']),('U',['Forgemaster Ilvane Ostra']),('U',['Thrundvar, the Engine That Hungers']),
+('U',['Skarnvald, the Gate-Thane']),('U',["Skald-Chief Vey'thrar"]),('U',['The Foundry Sentinel']),('U',['Calyx, the Living Crucible']),('U',['Corvane the Grafted','Isselt the Grafted','Brannoc the Grafted']),('U',['Lancer Prime Kaedris']),('U',['Forgemaster Ilvane Ostra']),('U',['Thrundvar']),
 ('L',['Grandmother Coil']),('L',['The Pale Shark']),('L',['The Lure']),('L',['The Trench Ghost']),('L',['The Walking Hill']),('L',['The Bell Mother']),('L',['The Boiling Fist'])]
 Z={'U':'The Underforge of the First House'}
 hits={}

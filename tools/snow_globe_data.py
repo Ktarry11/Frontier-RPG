@@ -31,42 +31,42 @@ ROSTER = {
     "Robin Off a Card": _m("beast_fast", 6, 8, "vy_war_bird", "beast", "physical", ["Puts His Chest Out", "Pecks", "Was Here First"]),
     "Squirrel With a Grudge": _m("beast_fast", 6, 8, "cs_canopy_squirrel", "beast", "physical", ["Throws a Bauble", "Up Your Trouser Leg", "Chatters at You"]),
     "Draft Through the Crack": _m("elemental_caster", 7, 9, "sk_gust_sprite", "caster", "nature", ["Whistles", "Lifts You an Inch", "Smells of Dinner"]),
-    "The Snowman Who Ate the Carrot": _m("elemental_bruiser", 9, 9, "yeti_2", "rare", "frost", ["Looks at Your Nose", "Has a Nibble", "Two Coal Eyes", "Wants Another"], mult=1.7),
-    "The Fairy Off the Top of the Tree": _m("elemental_caster", 9, 9, "cs_goldleaf_sprite", "rare", "arcane", ["Glitters at You", "On One Leg for Fifty Years", "Pudding", "Still Smiling"], mult=1.7),
+    "The Noseless Snowman": _m("elemental_bruiser", 9, 9, "yeti_2", "rare", "frost", ["Looks at Your Nose", "Has a Nibble", "Two Coal Eyes", "Wants Another"], mult=1.7),
+    "The Treetop Fairy": _m("elemental_caster", 9, 9, "cs_goldleaf_sprite", "rare", "arcane", ["Glitters at You", "On One Leg for Fifty Years", "Pudding", "Still Smiling"], mult=1.7),
     # ---------------------------------------------------------------- the Giant's Hall
     "Dust Bunny": _m("beast_fast", 8, 10, "cs_meadow_hare", "beast", "physical", ["Up Your Nose", "Breeds", "Goes Under Something"], SHELF),
-    "Tin Soldier, Wound Up": _m("humanoid_warrior", 9, 11, "noble_armoured", "warrior", "physical", ["Left", "Right", "About Turn, Into You"], SHELF),
-    "Ember That Hopped Out": _m("elemental_caster", 8, 10, "elemental_fire_1", "caster", "fire", ["Pop", "On Your Sock", "Glows When You Blow on It"], SHELF),
+    "Wind-Up Tin Soldier": _m("humanoid_warrior", 9, 11, "noble_armoured", "warrior", "physical", ["Left", "Right", "About Turn, Into You"], SHELF),
+    "Stray Ember": _m("elemental_caster", 8, 10, "elemental_fire_1", "caster", "fire", ["Pop", "On Your Sock", "Glows When You Blow on It"], SHELF),
     "Moth at the Candle": _m("beast_fast", 8, 10, "cs_wither_moth", "beast", "nature", ["Bats About", "Dusty Wings", "Can't Help It"], SHELF),
     "Mouse With a List": _m("humanoid_rogue", 9, 11, "rat_plague_2", "beast", "physical", ["Squeaks", "Takes Your Cheese", "Ticks You Off"], SHELF),
     "The Spider in the Clock": _m("beast_large", 11, 11, "spider_3", "rare", "nature", ["Spins", "Grabs the Minute Hand", "Wraps You for Later", "All the Time in the World"], SHELF, 1.7),
-    "The Cuckoo Who's Never Been Let Out": _m("beast_fast", 11, 11, "cs_clockwork_owl", "rare", "physical", ["Cuckoo", "Cuckoo, Again", "Bonk", "Thirteen O'Clock"], SHELF, 1.7),
+    "The Caged Cuckoo": _m("beast_fast", 11, 11, "cs_clockwork_owl", "rare", "physical", ["Cuckoo", "Cuckoo, Again", "Bonk", "Thirteen O'Clock"], SHELF, 1.7),
     # ---------------------------------------------------------------- the Cat
     "Cat Flea": _m("beast_fast", 9, 10, "st_bark_beetle", "beast", "physical", ["Jumps", "Bites", "Jumps Again"], CAT),
     "Hooked Burr": _m("elemental_bruiser", 9, 11, "cs_thorn_bramble", "bruiser", "nature", ["Hooks In", "Sticks", "Digs"], CAT),
     "Cold Draft": _m("elemental_caster", 10, 11, "elemental_air_3", "caster", "nature", ["Gets Down Your Neck", "Whistles", "Blows the Lamp Out"], CAT),
     "Wall Rat": _m("beast_fast", 11, 11, "rat_plague_1", "beast", "shadow", ["Bites Your Ankle", "Runs Up the Wall", "Drops on You"], CAT),
     "The Old Flea": _m("beast_large", 9, 9, "st_beetle_mother", "boss", "physical", ["Jumps on You", "Bites Deep", "Has a Good Drink"], CAT, 2.2),
-    "The Bell She Lost": _m("elemental_bruiser", 10, 10, "um_tolling_bell", "boss", "physical", ["Tinkle", "Rolls Off", "Gives You Away"], CAT, 2.3),
-    "The Burr in Her Side": _m("elemental_bruiser", 11, 11, "um_old_mother_thistle", "boss", "physical", ["Hooks In", "Digs a Bit Deeper", "Likes It Here"], CAT, 2.5),
-    "The Rat She Never Caught": _m("beast_large", 11, 11, "rat_plague_2", "boss", "physical", ["Is Bigger Than You'd Think", "Gets Away", "Turns Round"], CAT, 2.5),
+    "The Lost Bell": _m("elemental_bruiser", 10, 10, "um_tolling_bell", "boss", "physical", ["Tinkle", "Rolls Off", "Gives You Away"], CAT, 2.3),
+    "The Great Burr": _m("elemental_bruiser", 11, 11, "um_old_mother_thistle", "boss", "physical", ["Hooks In", "Digs a Bit Deeper", "Likes It Here"], CAT, 2.5),
+    "The Uncaught Rat": _m("beast_large", 11, 11, "rat_plague_2", "boss", "physical", ["Is Bigger Than You'd Think", "Gets Away", "Turns Round"], CAT, 2.5),
     # ---------------------------------------------------------------- the caves
     "Weevil in Residence": _m("beast_fast", 6, 7, "cs_heartwood_beetle", "beast", "physical", ["Chews", "Has Paid Up to March", "Slams the Door"], NUT),
     "Bit of Shell": _m("elemental_bruiser", 6, 8, "st_pumice_golem", "bruiser", "physical", ["Sharp Side", "Curved Side", "Under Your Bare Foot"], NUT),
-    "The Nutcracker, Off Duty": _m("humanoid_warrior", 8, 8, "dm_warpwood_crusher", "boss", "physical", ["Clack", "Pulls His Own Lever", "Shows You His Teeth"], NUT, 2.1),
-    "Paper Hat, Torn": _m("elemental_caster", 8, 9, "cs_quillwing", "caster", "physical", ["Comes Down Over Your Eyes", "Rustles", "Too Small for You"], CRACKER),
-    "Snap That Didn't Go Off": _m("elemental_caster", 8, 10, "cs_spark_imp", "caster", "fire", ["Fizz", "Wait for It", "Snap"], CRACKER),
-    "The Joke That Nobody Got": _m("elemental_bruiser", 10, 10, "cs_page_golem", "boss", "physical", ["Knock, Knock", "Explains Itself", "Tells It Again, Louder"], CRACKER, 2.2),
+    "The Nutcracker": _m("humanoid_warrior", 8, 8, "dm_warpwood_crusher", "boss", "physical", ["Clack", "Pulls His Own Lever", "Shows You His Teeth"], NUT, 2.1),
+    "Torn Paper Hat": _m("elemental_caster", 8, 9, "cs_quillwing", "caster", "physical", ["Comes Down Over Your Eyes", "Rustles", "Too Small for You"], CRACKER),
+    "Dud Snapper": _m("elemental_caster", 8, 10, "cs_spark_imp", "caster", "fire", ["Fizz", "Wait for It", "Snap"], CRACKER),
+    "The Bad Joke": _m("elemental_bruiser", 10, 10, "cs_page_golem", "boss", "physical", ["Knock, Knock", "Explains Itself", "Tells It Again, Louder"], CRACKER, 2.2),
 }
-HEAVY = {"The Old Flea": "Lands on You From the Rafters", "The Bell She Lost": "Dong", "The Burr in Her Side": "All of Its Hooks", "The Rat She Never Caught": "It's Behind You", "The Nutcracker, Off Duty": "Shuts His Mouth", "The Joke That Nobody Got": "The Punchline"}
-HEROIC_ONLY = ("The Rat She Never Caught",)
+HEAVY = {"The Old Flea": "Lands on You From the Rafters", "The Lost Bell": "Dong", "The Great Burr": "All of Its Hooks", "The Uncaught Rat": "It's Behind You", "The Nutcracker": "Shuts His Mouth", "The Bad Joke": "The Punchline"}
+HEROIC_ONLY = ("The Uncaught Rat",)
 TABLES = {
     GLOBE: {"open_zone": {"Loose Snowflake": 4, "Robin Off a Card": 3, "Squirrel With a Grudge": 3}, "subzones": {
-        "Little Flurry": None, "The Giant's Stair": None, "The Pines": {"Robin Off a Card": 6, "Squirrel With a Grudge": 4}, "The Hill": {"Snowman With Ideas": 6, "Loose Snowflake": 3, "The Snowman Who Ate the Carrot": 0}, "The Pond": {"Squirrel With a Grudge": 5, "Loose Snowflake": 4},
-        "The Deep Drifts": {"Draft Through the Crack": 7, "Snowman With Ideas": 3}, "The Top of the Glass": {"Loose Snowflake": 6, "Robin Off a Card": 3, "The Fairy Off the Top of the Tree": 0}}},
+        "Little Flurry": None, "The Giant's Stair": None, "The Pines": {"Robin Off a Card": 6, "Squirrel With a Grudge": 4}, "The Hill": {"Snowman With Ideas": 6, "Loose Snowflake": 3, "The Noseless Snowman": 0}, "The Pond": {"Squirrel With a Grudge": 5, "Loose Snowflake": 4},
+        "The Deep Drifts": {"Draft Through the Crack": 7, "Snowman With Ideas": 3}, "The Top of the Glass": {"Loose Snowflake": 6, "Robin Off a Card": 3, "The Treetop Fairy": 0}}},
     SHELF: {"open_zone": {"Dust Bunny": 5, "Moth at the Candle": 3}, "subzones": {
-        "Quarter To": None, "The Clock": {"Mouse With a List": 6, "The Spider in the Clock": 0}, "The West Aisle": {"Dust Bunny": 5, "Mouse With a List": 4}, "The East Aisle": {"Tin Soldier, Wound Up": 7, "Dust Bunny": 2}, "The Hearth": {"Ember That Hopped Out": 8, "Dust Bunny": 2},
-        "The Furs": {"Dust Bunny": 5}, "The Long Shelf": {"Moth at the Candle": 6, "Dust Bunny": 4, "The Cuckoo Who's Never Been Let Out": 0}}},
+        "Quarter To": None, "The Clock": {"Mouse With a List": 6, "The Spider in the Clock": 0}, "The West Aisle": {"Dust Bunny": 5, "Mouse With a List": 4}, "The East Aisle": {"Wind-Up Tin Soldier": 7, "Dust Bunny": 2}, "The Hearth": {"Stray Ember": 8, "Dust Bunny": 2},
+        "The Furs": {"Dust Bunny": 5}, "The Long Shelf": {"Moth at the Candle": 6, "Dust Bunny": 4, "The Caged Cuckoo": 0}}},
 }
 _N = {"ore_copper": 5, "ore_tin": 1, "herb_peacebloom": 5, "herb_silverleaf": 3, "herb_earthroot": 2, "wood_ashwood": 4}
 NODES = {"glass_vale": {"slots": 22, "active_percent": 0.45, "table": _N}, "giants_hall": {"slots": 18, "active_percent": 0.45, "table": {**_N, "wood_ashwood": 7, "ore_tin": 3}}}
@@ -82,27 +82,27 @@ def _w(k):
 
 
 POOLS = {
-    "The Snowman Who Ate the Carrot": [("Snowman's Scarf", "back", "of the Champion", _a("cloth"), S), ("Twig Arm Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Snow-Packed Mitts", "hands", "of the Defender", _a("plate"), S), ("Second-Best Hat", "head", "of the Tiger", _a("leather"), A)],
-    "The Fairy Off the Top of the Tree": [("Star-Tipped Wand", "ranged", "of the Invoker", _w("wand"), I), ("Slightly Bent Wings", "back", "of the Restorer", _a("cloth"), H), ("Slippers of One Leg", "feet", "of the Prophet", _a("cloth"), H), ("Tinsel Belt", "waist", "of the Hunt", _a("mail"), A)],
+    "The Noseless Snowman": [("Snowman's Scarf", "back", "of the Champion", _a("cloth"), S), ("Twig Arm Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Snow-Packed Mitts", "hands", "of the Defender", _a("plate"), S), ("Second-Best Hat", "head", "of the Tiger", _a("leather"), A)],
+    "The Treetop Fairy": [("Star-Tipped Wand", "ranged", "of the Invoker", _w("wand"), I), ("Slightly Bent Wings", "back", "of the Restorer", _a("cloth"), H), ("Slippers of One Leg", "feet", "of the Prophet", _a("cloth"), H), ("Tinsel Belt", "waist", "of the Hunt", _a("mail"), A)],
     "The Spider in the Clock": [("Big Wheel Silks", "legs", "of the Sorcerer", _a("cloth"), I), ("Minute Hand Blade", "main_hand", "of the Champion", _w("sword_1h"), S), ("Eight Small Boots", "feet", "of the Monkey", _a("leather"), A), ("Cogwheel Buckler", "off_hand", "of the Defender", _w("shield"), S)],
-    "The Cuckoo Who's Never Been Let Out": [("Little Blue Door", "off_hand", "of the Eagle", _w("shield"), X), ("Spring-Loaded Jerkin", "chest", "of the Tiger", _a("leather"), A), ("Thirteenth Hour Beak", "main_hand", "of the Hunt", _w("dagger"), A), ("Clock Weight Chain", "neck", "of the Prophet", None, H)],
+    "The Caged Cuckoo": [("Little Blue Door", "off_hand", "of the Eagle", _w("shield"), X), ("Spring-Loaded Jerkin", "chest", "of the Tiger", _a("leather"), A), ("Thirteenth Hour Beak", "main_hand", "of the Hunt", _w("dagger"), A), ("Clock Weight Chain", "neck", "of the Prophet", None, H)],
     "The Old Flea": [("Rent Book", "off_hand", "of the Invoker", _w("tome"), I), ("Spring-Heeled Shoes", "feet", "of the Hunt", _a("mail"), A), ("Sharp Little Straw", "main_hand", "of the Tiger", _w("dagger"), A), ("Landlord's Waistcoat", "chest", "of the Champion", _a("mail"), S)],
-    "The Bell She Lost": [("Red Ribbon Collar", "neck", "of the Champion", None, S), ("Muffled Clapper", "main_hand", "of the Defender", _w("mace_1h"), S), ("Hush-Lined Hood", "head", "of the Restorer", _a("cloth"), H), ("Steady-Hand Gloves", "hands", "of the Monkey", _a("leather"), A)],
-    "The Burr in Her Side": [("Long Back-Scratcher", "two_hand", "of the Champion", _w("polearm"), S), ("Burr-Hook Pauldrons", "shoulder", "of the Defender", _a("plate"), S), ("Ginger Fur Trousers", "legs", "of the Tiger", _a("leather"), A), ("Gnarled Root Club", "main_hand", "of the Prophet", _w("mace_1h"), H)],
-    "The Rat She Never Caught": [("Tailed Cloak", "back", "of the Monkey", _a("cloth"), A), ("Lance-Length Whisker", "two_hand", "of the Hunt", _w("polearm"), A), ("Big Round Mouse Ears", "head", "of the Sorcerer", _a("cloth"), I), ("Cheese Rind Ring", "ring", "of the Restorer", None, H)],
-    "The Nutcracker, Off Duty": [("Windup Lever", "main_hand", "of the Champion", _w("mace_1h"), S), ("Painted-On Jacket", "chest", "of the Defender", _a("plate"), S), ("Cotton-Wool Beard", "neck", "of the Invoker", None, I), ("Walnut Half Shield", "off_hand", "of the Eagle", _w("shield"), X)],
-    "The Joke That Nobody Got": [("Punchline", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Gold Paper Crown", "head", "of the Prophet", _a("cloth"), H), ("Tiny Screwdriver Ring", "ring", "of the Monkey", None, A), ("Comb Belt", "waist", "of the Eagle", _a("mail"), Y)],
+    "The Lost Bell": [("Red Ribbon Collar", "neck", "of the Champion", None, S), ("Muffled Clapper", "main_hand", "of the Defender", _w("mace_1h"), S), ("Hush-Lined Hood", "head", "of the Restorer", _a("cloth"), H), ("Steady-Hand Gloves", "hands", "of the Monkey", _a("leather"), A)],
+    "The Great Burr": [("Long Back-Scratcher", "two_hand", "of the Champion", _w("polearm"), S), ("Burr-Hook Pauldrons", "shoulder", "of the Defender", _a("plate"), S), ("Ginger Fur Trousers", "legs", "of the Tiger", _a("leather"), A), ("Gnarled Root Club", "main_hand", "of the Prophet", _w("mace_1h"), H)],
+    "The Uncaught Rat": [("Tailed Cloak", "back", "of the Monkey", _a("cloth"), A), ("Lance-Length Whisker", "two_hand", "of the Hunt", _w("polearm"), A), ("Big Round Mouse Ears", "head", "of the Sorcerer", _a("cloth"), I), ("Cheese Rind Ring", "ring", "of the Restorer", None, H)],
+    "The Nutcracker": [("Windup Lever", "main_hand", "of the Champion", _w("mace_1h"), S), ("Painted-On Jacket", "chest", "of the Defender", _a("plate"), S), ("Cotton-Wool Beard", "neck", "of the Invoker", None, I), ("Walnut Half Shield", "off_hand", "of the Eagle", _w("shield"), X)],
+    "The Bad Joke": [("Punchline", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Gold Paper Crown", "head", "of the Prophet", _a("cloth"), H), ("Tiny Screwdriver Ring", "ring", "of the Monkey", None, A), ("Comb Belt", "waist", "of the Eagle", _a("mail"), Y)],
 }
 LORE = {
     CAT: "The old giant's got a hunting cat, and she's fourteen, and she's ginger. She used to bring him home a bear. She sleeps behind his chimney now, where the bricks stay warm, and she'll let you walk right by her if you're small enough. There's a worn place on her back, where two people used to put their hands.",
     NUT: "It rolled in when the valley was tipped. It's been on the sideboard since the year before last, because nobody's got the teeth for it. There's a family of mice living in the left half, and they've never told him that they're there.",
     CRACKER: "You need two people. He puts it out every midwinter, by the clock, and he looks at it, and he puts it away again. The cat's had a go at it. It's got a hat in it, and a snap, and a very small set of screwdrivers.",
     "The Old Flea": "It's as big as a dog, because she's as big as a barn. It's been on her since she was a kitten, and it's had the best place for all of that time, and it's bitten every one of the others off it.",
-    "The Bell She Lost": "The giant hung it on her so that the birds would have a chance. It's bronze, and there's a rune in it. It came off in the scraps, and it's been ringing itself ever since, and it wakes her up every time that she nods off.",
-    "The Burr in Her Side": "It only wanted a lift. It got its hooks in, out in the garden, and it had a look round, and it was warm. It's put down roots. She's very patient about it, for somebody who's got a thorn bush growing between her shoulders.",
-    "The Rat She Never Caught": "There's always one. She's sat by that hole every night for fourteen years. It's got a notch in its ear from the only time that she got close. It's nearly as old as she is, and it'd miss her.",
-    "The Nutcracker, Off Duty": "He's got one lever, and one job, and a very fine jacket. He was put next to the nuts, and then he was put on top of the nuts, and nobody ever told him if he was supposed to be guarding them.",
-    "The Joke That Nobody Got": "It's been folded up in the dark for eleven years, waiting for somebody to say 'Go on, then, what does it say?' It's quite a good one. It's only that it's forgotten how to stop.",
+    "The Lost Bell": "The giant hung it on her so that the birds would have a chance. It's bronze, and there's a rune in it. It came off in the scraps, and it's been ringing itself ever since, and it wakes her up every time that she nods off.",
+    "The Great Burr": "It only wanted a lift. It got its hooks in, out in the garden, and it had a look round, and it was warm. It's put down roots. She's very patient about it, for somebody who's got a thorn bush growing between her shoulders.",
+    "The Uncaught Rat": "There's always one. She's sat by that hole every night for fourteen years. It's got a notch in its ear from the only time that she got close. It's nearly as old as she is, and it'd miss her.",
+    "The Nutcracker": "He's got one lever, and one job, and a very fine jacket. He was put next to the nuts, and then he was put on top of the nuts, and nobody ever told him if he was supposed to be guarding them.",
+    "The Bad Joke": "It's been folded up in the dark for eleven years, waiting for somebody to say 'Go on, then, what does it say?' It's quite a good one. It's only that it's forgotten how to stop.",
 }
 TOWN = dict(
     map=TW, inn="sgl_innkeeper", trainers={"sgl_baker": ["cooking"], "sgl_toys": ["woodcutting", "woodworking"], "sgl_post": ["tailoring"]},

@@ -10,20 +10,20 @@ T, U, O, P, M = "slack_tide", "thunderhead", "weather_house", "puddle", "still_m
 PETRA, IONE, JOSS, TACITUS, PIPPA = "slk_point", "slk_shepherd", "slk_farmer", "slk_bells", "slk_hem"
 RUFUS, EZRA, TEMPEST, PIM, GRICE, REEL = "slk_soggy", "slk_rod", "slk_sulk", "slk_clerk", "slk_porter", "slk_pilot"
 
-STARTER_DROPS = {"Fair-Weather Warden": [("slkq_card", "Card, Half Burned", "You can still read the end of it. It says '...ight Spells, Turning to Rain Later'.", 0.25)]}
+STARTER_DROPS = {"Fair-Weather Warden": [("slkq_card", "Half-Burned Card", "You can still read the end of it. It says '...ight Spells, Turning to Rain Later'.", 0.25)]}
 STARTER_IDS = {"slkq_card": "slk_turning_to_rain"}
 FETCH_DROPS = {
     "Stranded Sky Crab": [("slkq_crab", "Sky Crab Claw", "It's still got a bit of cloud in it. You can hear it, if you shake it.")],
     "Dry-Throated Gull": [("slkq_flask", "Somebody's Water Flask", "There's a beak-hole in the lid. It's still about half full.")],
     "Tide-Line Scavenger": [("slkq_line", "Coil of Mooring Line", "It's good line. Somebody's cut it, and they were in a hurry.")],
     "Billow Wolf": [("slkq_pelt", "Handful of Billow", "You can't really call it fur. It's cold, and it won't stay in your hand.")],
-    "Hail, by the Sack": [("slkq_ice", "Hailstone, Fist-Sized", "It isn't melting. It's been told not to.")],
-    "Fork, Looking for a Tree": [("slkq_spark", "Spark in a Jar", "It keeps looking at your hat.")],
+    "Sack of Hail": [("slkq_ice", "Fist-Sized Hailstone", "It isn't melting. It's been told not to.")],
+    "Forked Lightning": [("slkq_spark", "Spark in a Jar", "It keeps looking at your hat.")],
     "Clerk With Good News": [("slkq_ink", "Bottle of Yellow Ink", "They've only got the one color.")],
 }
-CALLED = {"Stranded Sky Crab": "crabs", "Dry-Throated Gull": "gulls", "Beached Ray": "rays", "Tide-Line Scavenger": "scavengers", "Cloud Sheep, Shrinking": "sheep", "Walking Topsoil": "dust devil", "Unfiled Squall": "squalls", "Rumble": "thunder", "Billow Wolf": "wolves", "Fork, Looking for a Tree": "lightning", "Fair-Weather Warden": "wardens",
-          "Hail, by the Sack": "hail", "Clerk With Good News": "clerks", "Puddle-Jumper": "toads", "Last Wisp of the Tide": "wisps", "The Last Bit of the Tide": "last of the tide", "Scattered Showers": "showers", "The Cold Front": "cold front", "The Forecaster, Who's Never Wrong": "forecaster", "Director Fayre, Who Only Does Fine": "Director",
-          "Eyewall Rider": "riders", "Outer Wind": "wind", "Perfectly Calm": "calm", "Old Barnacle-Back": "Barnacle-Back", "The Fish That Stayed Out": "fish", "The Drizzle That Never Got Its Chance": "drizzle", "Warden-Captain Solace Bright": "Solace", "Thunder, Filed": "thunder"}
+CALLED = {"Stranded Sky Crab": "crabs", "Dry-Throated Gull": "gulls", "Beached Ray": "rays", "Tide-Line Scavenger": "scavengers", "Shrinking Cloud Sheep": "sheep", "Walking Topsoil": "dust devil", "Unfiled Squall": "squalls", "Rumble": "thunder", "Billow Wolf": "wolves", "Forked Lightning": "lightning", "Fair-Weather Warden": "wardens",
+          "Sack of Hail": "hail", "Clerk With Good News": "clerks", "Puddle-Jumper": "toads", "Last Wisp of the Tide": "wisps", "The Last Bit of the Tide": "last of the tide", "Scattered Showers": "showers", "The Cold Front": "cold front", "The Forecaster": "forecaster", "Director Fayre": "Director",
+          "Eyewall Rider": "riders", "Outer Wind": "wind", "Perfectly Calm": "calm", "Old Barnacle-Back": "Barnacle-Back", "The Stranded Fish": "fish", "The Disappointed Drizzle": "drizzle", "Warden-Captain Solace Bright": "Solace", "Filed Thunder": "thunder"}
 
 FIGHTS = {
     "slk_ring_it_in": dict(zone=TIDE, at=[126, 110], radius=5, level=43, waves=[["Tide-Line Scavenger", "Tide-Line Scavenger"], ["Tide-Line Scavenger", "Tide-Line Scavenger", "Dry-Throated Gull"], ["Tide-Line Scavenger", "Tide-Line Scavenger", "Tide-Line Scavenger"]], where="the fog bells on the Bell Sands",
@@ -32,7 +32,7 @@ FIGHTS = {
     "slk_let_her_out": dict(zone=HEAD, at=[166, 162], radius=5, level=45, waves=[["Fair-Weather Warden", "Fair-Weather Warden"], ["Fair-Weather Warden", "Fair-Weather Warden", "Fair-Weather Warden"]], where="the edge of the Sulk",
                             intro="Tempest stands up. It gets dark, quite quickly. A man with a parasol comes round the corner and says, \"Now, what did we say about this?\"", between=["\"She's upset,\" says one of the wardens. \"She'll feel much better after a sit-down.\" His hat's just blown off."],
                             won="She's taller than she was. She looks at what's left of the parasols, and she starts to laugh, and it goes on for a good while, and it's coming from everywhere. \"Oh, that's better,\" she says."),
-    "slk_pull_the_lever": dict(zone=HEAD, at=[112, 172], radius=5, level=46, waves=[["Fair-Weather Warden", "Rumble"], ["Hail, by the Sack", "Hail, by the Sack", "Rumble"], ["Fork, Looking for a Tree", "Fork, Looking for a Tree", "Hail, by the Sack"]], where="the drawers in the Filing",
+    "slk_pull_the_lever": dict(zone=HEAD, at=[112, 172], radius=5, level=46, waves=[["Fair-Weather Warden", "Rumble"], ["Sack of Hail", "Sack of Hail", "Rumble"], ["Forked Lightning", "Forked Lightning", "Sack of Hail"]], where="the drawers in the Filing",
                                intro="Auntie Gale spits on her hands. She takes hold of the big brass handle, and she says something to it that you wouldn't say in front of a Tide-Reeve.", between=["All of the drawers have started to rattle. The labels are peeling off.", "\"It's stuck, no, it isn't, it's only shy!\" Gale's got both feet against the drawers. \"Come on, my love, out you get!\""],
                                won="It goes all at once, every drawer, the whole nine days of it. It goes over you, and round you, and it's gone out over the edge with a noise like everybody that you've ever met getting up to dance."),
 }
@@ -134,14 +134,14 @@ QUESTS = [
     Q("slk_never_wrong", "Never Wrong", GRICE, "Card-Carrier's", 45, 46,
       "So somebody's going up there, then. I've known Alder Finch for thirty years. He's the one in the Chart Room, with the pointer. He's the forecaster. He'd look at the sky, and he'd lick his finger, and he'd have a guess. It was a sort of conversation, he said, and the sky generally won. Then she told him that he could just say it, and it'd be so. You try that for a week. You try having nobody answer you back. "
       "He'll not let you past. He can't be wrong, so he can't be stopped, and he hates it. I'd like you to go in there and win an argument with him.",
-      [boss("The Forecaster, Who's Never Wrong", O)],
+      [boss("The Forecaster", O)],
       "I've got his old hat here. He'd better have it back, after.",
       "What did he do?\n\nHe looked up, did he? And there was a bit of wet coming in at the window, and it wasn't on the card, and it got him right in the eye. And he laughed.\n\nThat'll do me. I've been carrying cards for forty years, and I never knew that you could miss being wrong.",
       U, nxt="slk_only_fine"),
     Q("slk_only_fine", "Only Fine", PIM, "Letter-Bearer's", 45, 46,
       "She's in the big hall, at the end. I've got the envelope, and I've got the letter in it, and I've got as far as the door three times. I heard her in there. She's writing out tomorrow. She's got lovely handwriting. She won't look at it while she's got that pen in her hand, and she's holding on to it as if it was the side of a boat, and there's an awful lot of sunshine in there with her. "
       "You'll have to get the pen off the Director. I'm so sorry. I'll be right behind you with the letter, I promise.",
-      [boss("Director Fayre, Who Only Does Fine", O)],
+      [boss("Director Fayre", O)],
       "Please don't be too hard on her. I know that you'll have to be.",
       "She's read it. She read it twice. She's still got the bit of barley in her hand.\n\nShe said, 'I didn't know that there was anybody who wanted it.' Then she put her head down on the desk, and it rained. It was only on the desk. I think that it was her.\n\nSo there's no Director now, and somebody's got to do tomorrow. There are two ladies out by the statues, and they've come all the way up that rope bridge, and they're not agreeing.",
       U),
@@ -149,7 +149,7 @@ QUESTS = [
     Q("slk_somebody_honest", "Somebody Honest", SIOBHAN, "Forecast-Reader's", 45, 46,
       "I'll do it. I'll tell you why. There's got to be somebody who says it out loud, so that a fella can look at his boat and think, 'Not tonight.' That's all a forecast is. It isn't a promise. I read them out for eleven years, and I never once wished that it was better than it was, I only wanted them to have heard it. If it's going to blow, then I'll write 'blow'. And I'll put a bit of rain on Joss's barley every Thursday. "
       "Gale thinks that there shouldn't be a card at all. She might be right. But if you want me at that desk then I'll need some proper weather to put on it. There's hail loose all over the Filing, and the thunder's got into the drawers. Get it in order for me.",
-      [kill("Hail, by the Sack", 6, zone=U), kill("Rumble", 6, zone=U)],
+      [kill("Sack of Hail", 6, zone=U), kill("Rumble", 6, zone=U)],
       "If you do that, then it's me, and it stays me. I'd want you to be sure.",
       "That's a grand big desk, isn't it?\n\nHere is the forecast for Slackwater. The tide's coming in, with rain later. Good, and occasionally poor.\n\nWould you listen to that? You can hear them, all the way down the string. There's ninety people standing on a beach and cheering at the word 'poor'.",
       U, requires_quests=["slk_only_fine"], excludes_quests=["slk_nobodys_business"], nxt="slk_the_other_bell"),
@@ -215,7 +215,7 @@ QUESTS = [
     Q("slk_tuesday", "Tuesday", LINUS, "Cloud-Drawn", 42, 44,
       "I set them all to draw clouds. I thought that it'd keep them cheerful. They're quite good, but they've started to get it wrong, and it's only been nine days. That one's got legs. I can't correct it, because I've looked at it for so long that I'm not sure. There's one of the real thing left up in the Boat Meadow, after a fashion. The sheep are made of it. "
       "They're going savage with the thirst, though, and I can't take a class up there. Would you quieten a few of them down for me, so that we can go and stand near one?",
-      [kill("Cloud Sheep, Shrinking", 6, zone=T)],
+      [kill("Shrinking Cloud Sheep", 6, zone=T)],
       "Bring your own hat, if you're coming. We've a lot of trouble with hats.",
       "They all sat round it in a ring. One of them put her hand in, right up to the shoulder, and she shut her eyes. She said, 'That's it. That's what it smelled like.'\n\nThe lad with the blank page did another one. It's still blank. But he's drawn a very small boat at the bottom.",
       T),
@@ -258,7 +258,7 @@ QUESTS = [
     Q("slk_excuse_me", "Excuse Me", EZRA, "Four-Times-Struck", 44, 46,
       "It isn't a hobby. People ask me that. I just seem to be where it's going. The first time, I was on a church, and I woke up in a tree. And I'll tell you something, I've never felt so noticed in my life. There's a lot of lightning in here now, and it's got nowhere to land. It just wanders around with its hands in its pockets. Give it something tall, and it'd cry. "
       "I've got some jars. I had an idea that I could take a few of them home, and let them go somewhere with a good view. They'll put up a fight. It's kind of what they do.",
-      [kill("Fork, Looking for a Tree", 6, zone=U), fetch("slkq_spark", 4)],
+      [kill("Forked Lightning", 6, zone=U), fetch("slkq_spark", 4)],
       "Take your watch off. And your belt. And I'd leave the sword, but I can see that you won't.",
       "Look at them in there. They're all pointing at you.\n\nI'm going to walk them over to that island, and up to the top of it, and I'm going to take the lids off, and I'll stand well back. I might not stand all that far back.",
       U),
@@ -279,7 +279,7 @@ QUESTS = [
     Q("slk_long_shelf", "Hail and Wolves", RUFUS, "Oakum's", 44, 46,
       "There's a way along the top, and you can see the whole of the Slack Tide from it. I go and I look at my house. My wife's hung a sheet out of the window, and she's painted 'IDIOT' on it, so I know that she's all right. But the hail's got out up there, and it comes down in sacks, and there are wolves on the Long Shelf that'd have the boots off you. "
       "I'd like to go and wave. She'll be cross that I haven't. Clear them off it for me, and bring me a bit of that wolf, and I'll wring it out. I've got used to being damp.",
-      [kill("Hail, by the Sack", 4, zone=U), kill("Billow Wolf", 5, zone=U), fetch("slkq_pelt", 4)],
+      [kill("Sack of Hail", 4, zone=U), kill("Billow Wolf", 5, zone=U), fetch("slkq_pelt", 4)],
       "If you get to the edge, then give her a wave from me. You'll want to use both arms.",
       "She saw me! I jumped up and down for a quarter of an hour, and then she came out, and she stood there with her hands on her hips.\n\nShe went in, and she came out with another sheet. It's taken me a while to read it. It says, 'BRING MILK'.",
       U),

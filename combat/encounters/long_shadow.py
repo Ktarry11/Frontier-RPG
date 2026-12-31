@@ -15,7 +15,7 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("Cobb, Who's Mending the Harness")
+@boss("Cobb the Harness-Mender")
 class Cobb(Patterned):
     KIT = (1.0, 1.2)
     MECHS = [M("blow", "Nails You Down", at="tank", every=(5, 4), first=3, turns=2, power=(0.8, 2.2), spill=(0.2, 0.45)),
@@ -31,7 +31,7 @@ class StoneInTheShoe(Patterned):
              M("wall", "Won't Budge", heroic=True, every=(0, 6), first=5, power=(0, -0.6), turns=2, thorns=(0, 0.25))]
 
 
-@boss("The Echo, Which Won't Stop")
+@boss("The Endless Echo")
 class Tongue(Patterned):
     KIT = (0.9, 0.95)
     MECHS = [M("cast", "Change of Subject", every=(6, 4), first=2, window=2, power=(0.24, 0.85), school="shadow", punish=(2, 9)),
@@ -39,7 +39,7 @@ class Tongue(Patterned):
              M("steal", "Twisted Words", heroic=True, every=(0, 6), first=5, turns=(0, 2), punish=(0, 8))]
 
 
-@boss("The Long Shadow, Getting Up")
+@boss("The Rising Shadow")
 class LongShadow(Patterned):
     KIT = (1.0, 1.05)
     PHASES = (0.45,)
@@ -51,7 +51,7 @@ class LongShadow(Patterned):
              M("doom", "Out Like a Light", heroic=True, every=(0, 6), first=5, turns=(3, 3), power=(0, 1.0), spill=(0, 0.5), dispel="curse", school="shadow")]
 
 
-@boss("The Road, Which Goes On")
+@boss("The Endless Road")
 class Road(Patterned):
     KIT = (0.9, 0.9)
     MECHS = [M("blow", "Nine Hundred Miles", at="tank", every=(5, 4), first=3, turns=2, power=(1.5, 2.2), spill=(0.3, 0.45)),
@@ -59,7 +59,7 @@ class Road(Patterned):
              M("row", "Round the Next Bend", every=(7, 6), first=5, turns=2, power=(0.7, 1.1), school="nature")]
 
 
-@boss("The Wolf He Never Caught")
+@boss("The Uncaught Wolf")
 class WolfNeverCaught(Patterned):
     KIT = (1.15, 1.25)
     MECHS = [M("blow", "Off Over the Hill", at="tank", every=(5, 4), first=3, turns=2, power=(0.75, 2.2), spill=(0.15, 0.4)),

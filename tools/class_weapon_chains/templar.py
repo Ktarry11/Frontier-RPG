@@ -18,7 +18,7 @@ FORMS = [
          lambda g: proc("crit", 21, 4, f"Your critical strikes have a chance to throw away the scabbard: you attack again at once, and gain {round(36 * g)} Haste Rating for 3 turns.",
                         buff("bare_blade", "No Scabbard", 3, haste=round(36 * g)), extra_attack=True),
          "The scabbard's in a river somewhere. He was making a point."),
-    form("stood_ground", "Oathkeeper", "Auremond, the Ground He Stood On", "main_hand", "sword_1h", "tank", ("gear_epic_sword_1h_1", .12, .8, 1.15), {"agility": 34, "stamina": 62}, {"defense_rating": 38, "block_value": 50},
+    form("stood_ground", "Oathkeeper", "Auremond, the Hallowed Ground", "main_hand", "sword_1h", "tank", ("gear_epic_sword_1h_1", .12, .8, 1.15), {"agility": 34, "stamina": 62}, {"defense_rating": 38, "block_value": 50},
          lambda g: proc("block", 34, 5, f"When you block, your oath has a chance to hold: a ward absorbs 8% of your maximum health for 3 turns, and the attacker takes {round(220 * g)} Holy damage.",
                         ward("oath_holds", "The Oath Holds", 3, .08), damage_flat=round(220 * g), school="holy"),
          "It's about four feet square. Nobody's had it off him yet."),
@@ -60,7 +60,7 @@ QUESTS = [
 ]
 DROPS = {
     "Grand Crusader Dathrohan": ("clwq_auremonds_guard", "A Plain Sword Guard", "There's a notch in it, where it's been hung on a nail.", 1.0, "cb_brass_fitting"),
-    "Forgemaster Ilvane Ostra": ("clwq_giving_steel", "The Bar She Kept for Herself", "You can bend it right around your knee. It's back before you've let go.", 1.0, "cb_forge_slag"),
+    "Forgemaster Ilvane Ostra": ("clwq_giving_steel", "Her Bendy Metal Bar", "You can bend it right around your knee. It's back before you've let go.", 1.0, "cb_forge_slag"),
 }
 CREATURES = {
     "The Saint of the Bridge": ("humanoid_warrior", 61, 2.6, "cw_rare_first_founder", "boss", "holy", ["Never Took a Step Back", "Two Hundred Years of Kneeling", "Looks Over Your Head"], "Strikes Down Everybody Who Stammered"),

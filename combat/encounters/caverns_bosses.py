@@ -273,7 +273,7 @@ class TheGovernor(AgeBoss):
     MECHS = [M("blow", "The Ceremonial Blade", every=4, at="tank", turns=2, power=1.0, answer="defensive cooldown"),
              M("cast", "Any Other Business", every=6, first=3, power=0.45, school="fire"),
              M("vuln", "On the Record", every=4, first=2, cap=4, per=0.06, power=0.7),
-             M("summon", "Quorum", phase=2, every=1, creature="Street Constable, Second Class", count=2, hp=0.03, damage=0.6),
+             M("summon", "Quorum", phase=2, every=1, creature="Junior Street Constable", count=2, hp=0.03, damage=0.6),
              M("ramp", "He Remembers How", phase=3, per=8, cap=6),
              M("soak", "Fire in the Records Office", every=7, turns=2, power=1.6, school="fire")]
     SHORT = {"name": "By Order", "turns": 4, "guard": 0.4, "reward": 0.35, "open": "Out of Regulations",

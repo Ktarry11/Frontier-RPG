@@ -66,7 +66,7 @@ PLANS[WORKS] = dict(
     floor_shapes={"biglink": ("link", _oval(106, 130, 24, 17, 5.2)), "lanes": ("rail", _rails(148, 196, 147, 181, (156, 164, 172, 180, 188))), "roller": ("link", _many(_slab(150, 158, 194, 160.4), _slab(150, 168, 194, 170.4))), "bench1": ("mat", _many(*[_slab(18, 146 + 9 * k, 56, 149 + 9 * k) for k in range(4)])), "mat": ("mat", _slab(94, 198, 118, 206)), "crack": ("hot", _CRACK), "clink": ("link", _oval(34, 84, 18, 13, 4.6)),
                   "gant": ("gold", _many(_slab(68, 43, 144, 47), _slab(104, 26, 108, 66))), "runl": ("hot", _many(_slab(84, 112, 85.4, 150), _slab(127, 112, 128.4, 150))), **heaps("ash", [("ash", 60, 178, 7), ("ash", 128, 60, 8), ("ash", 74, 60, 7), ("ash", 166, 74, 7), ("ash", 90, 104, 7)], 61), **contours("tap", [(180, 88, 14, 13)], [("hot", 1.0), ("slag", .84), ("hot", .55), ("slag", .42)], .12, 7)},
     glows=[("slag", (255, 120, 40), 4.0, .10), ("plate", (255, 170, 90), 4.0, .04)],
-    bosses=[(106, 194, "The Bellows That Never Breathed Out"), (172, 162, "The Hammer, With Nobody on the End of It"), (38, 160, "Groa, on Her Third Shift"), (34, 92, "What's in the Crack"), (106, 52, "Brynjulf, Master of the Works"), (180, 96, "The Fire They Took From the Mountain")], final="Brynjulf, Master of the Works",
+    bosses=[(106, 194, "The Swollen Bellows"), (172, 162, "The Swinging Hammer"), (38, 160, "Groa of the Third Shift"), (34, 92, "The Crack Dweller"), (106, 52, "Brynjulf, Master of the Works"), (180, 96, "The Stolen Fire")], final="Brynjulf, Master of the Works",
     dressing=[("ab_crucible", 88, 192, 6, "core"), ("ab_crucible", 124, 208, 6, "core"), ("ip_smelter", 154, 150, 7, "core"), ("ip_smelter", 190, 150, 7, "core"), ("ip_forge", 20, 144, 6, "core"), ("sc_brazier", 80, 30, 6, "core"), ("sc_brazier", 132, 30, 6, "core"), ("th_war_banner", 94, 28, 8, "core"), ("th_war_banner", 118, 28, 8, "core"), ("sn_pulley_hoist", 70, 40, 9, "core"), ("sn_pulley_hoist", 142, 40, 9, "core"), ("th_chain_link", 48, 74, 5, "core"), ("sc_street_lamp", 92, 152, 6, "core"), ("sc_street_lamp", 120, 152, 6, "core")], bits=[], chests=[(20, 178), (192, 178), (194, 98)],
 )
 PLANS[FLUE] = dict(
@@ -75,7 +75,7 @@ PLANS[FLUE] = dict(
     links=[([(62, 104), (62, 119)], 12, "soot"), ([(50, 92), (34, 74)], 11, "soot"), ([(74, 92), (90, 76)], 11, "soot"), ([(32, 52), (44, 40)], 11, "clink"), ([(92, 54), (80, 40)], 11, "clink")],
     pools=[(62, 26, 8, 5, 0), (18, 60, 4, 3, 0)], water=(TH + "lava_crust", 1.4, TH + "lava_crust", 1.8), solid_pools=True, floors={"soot": (TH + "ember_ash", .80), "clink": (TH + "basalt", 1.10), "soft": (TH + "ember_ash", 1.08), "glow": (TH + "lava_crust", 1.05)}, walls={"wall": (TH + "basalt", .50)},
     floor_shapes={**heaps("drift", [("soft", 72, 100, 8), ("soft", 26, 70, 7), ("soft", 100, 72, 7), ("soft", 46, 28, 6), ("soft", 80, 36, 6)], 71), **contours("ring", [(62, 30, 20, 13)], [("glow", 1.0), ("clink", .90), ("glow", .62), ("clink", .54)], .10, 8)},
-    glows=[("clink", (255, 120, 40), 4.0, .10)], bosses=[(62, 42, "The Smoke That Won't Go Up")], final="The Smoke That Won't Go Up", fixed_spawns=False, dressing=[("sn_scaffold", 76, 92, 8, "core"), ("sn_scaffold", 106, 58, 7, "core")], bits=[], chests=[(18, 72), (108, 74)],
+    glows=[("clink", (255, 120, 40), 4.0, .10)], bosses=[(62, 42, "The Heavy Smoke")], final="The Heavy Smoke", fixed_spawns=False, dressing=[("sn_scaffold", 76, 92, 8, "core"), ("sn_scaffold", 106, 58, 7, "core")], bits=[], chests=[(18, 72), (108, 74)],
 )
 PLANS[VAULT] = dict(
     seed=14353,
@@ -86,7 +86,7 @@ PLANS[VAULT] = dict(
     glows=[("earth", (255, 210, 120), 4.0, .07)], bosses=[(100, 40, "The Barrel From the Good Year")], final="The Barrel From the Good Year", fixed_spawns=False, dressing=[("sc_street_lamp", 30, 98, 5, "core"), ("sc_long_table", 74, 78, 5, "core")], bits=[], chests=[(84, 80), (14, 56)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-SM, HA, RI, GO = "Third-Shift Smith", "Third-Shift Hauler", "Rivet, Still Hot", "Chain-Walker"
+SM, HA, RI, GO = "Third-Shift Smith", "Third-Shift Hauler", "Hot Rivet", "Chain-Walker"
 TRASH = {WORKS: [(94, 202, (SM, HA, SM)), (118, 202, (SM, SM, HA)), (72, 182, (RI, RI, SM)), (140, 182, (GO, SM, HA)), (22, 172, (SM, HA, SM, HA)), (52, 172, (SM, RI, SM)), (24, 152, (HA, HA, SM)), (156, 176, (GO, HA, HA)), (188, 174, (RI, RI, RI, RI)), (188, 154, (GO, SM, SM)), (106, 170, (SM, GO, SM)), (82, 144, (HA, SM, HA)), (130, 144, (RI, SM, RI)), (84, 112, (SM, GO, HA)), (128, 112, (RI, RI, RI, SM)), (62, 104, (HA, RI, HA)), (18, 78, (RI, RI, GO)), (50, 82, (SM, HA, HA)), (150, 106, (RI, GO, RI)), (168, 80, (RI, RI, RI, RI)), (106, 86, (GO, SM, SM, GO)), (56, 60, (HA, SM, HA)), (78, 54, (GO, SM, HA)), (134, 54, (GO, HA, SM))]}
 
 

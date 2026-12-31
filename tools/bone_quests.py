@@ -14,7 +14,7 @@ R, L, E, K = "ossara", "long_bone", "ear", "knuckle"
 IGNACIO, AOIFE, MEENAKSHI, TORVALD, KWAME = "bnc_teeth", "bnc_ribs", "bnc_basin", "bnc_hand", "bnc_break"
 AT = TW.SPOTS
 
-STARTER_DROPS = {"Brace That Walks Its Rounds": [("bncq_plate", "Brass Plate Off a Brace", "It says, 'If found, please return to him.'", 0.12)]}
+STARTER_DROPS = {"Walking Brace": [("bncq_plate", "Brass Plate Off a Brace", "It says, 'If found, please return to him.'", 0.12)]}
 STARTER_IDS = {"bncq_plate": "bnc_if_found"}
 FETCH_DROPS = {
     "Grub in the Meal": [("bncq_meal", "Sack of Fine Meal", "It's as soft as flour, and it's a good deal older.")],
@@ -23,15 +23,15 @@ FETCH_DROPS = {
     "Red-Leaf Hart": [("bncq_velvet", "Strip of Red Velvet", "He'd rubbed it off on a rib. It's as warm as a glove.")],
 }
 CALLED = {"Vulture With a Favorite Rib": "vulture", "Rust-Coat Hyena": "hyena", "Grub in the Meal": "grub", "Bone-Boring Beetle": "beetle", "Spinner in the Ribs": "spider", "Red-Leaf Hart": "hart", "Leather-Wing Out of the Eaves": "leather-wing", "Hip-Socket Crab": "crab", "Eel on the Cord": "eel", "Ridge-Back Goat": "goat",
-          "Tail Rattler": "rattler", "Tooth-Puller in a Kerchief": "kerchief", "Orderly on the Long Shift": "orderl", "Brace That Walks Its Rounds": "brace", "Old Patience": "Patience", "The One That Got the Kneecap": "kneecap", "Splinter": "splinter", "Splint Number Nine": "Number Nine", "The Red, Coming Back": "red",
-          "What Knits at Night": "knit", "Doctor Achterberg, Who Set the Leg": "Doctor", "What's Making Him Better": "making him better", "The Earwig, Fully Grown": "earwig", "What Cracks the Knuckles": "fist", "Wax Mite": "mite", "Grit in the Joint": "grit"}
+          "Tail Rattler": "rattler", "Tooth-Puller in a Kerchief": "kerchief", "Orderly on the Long Shift": "orderl", "Walking Brace": "brace", "Old Patience": "Patience", "The Kneecap Thief": "kneecap", "Splinter": "splinter", "Splint Number Nine": "Number Nine", "The Returning Red": "red",
+          "The Night Knitter": "knit", "Doctor Achterberg": "Doctor", "The Mending Marrow": "making him better", "The Giant Earwig": "earwig", "The Knuckle Cracker": "fist", "Wax Mite": "mite", "Grit in the Joint": "grit"}
 
 FIGHTS = {
-    "bnc_better_soon": dict(zone=TW.NAME, at=AT["break"], radius=6, level=49, waves=[["Orderly on the Long Shift", "Orderly on the Long Shift"], ["Brace That Walks Its Rounds", "Orderly on the Long Shift", "Orderly on the Long Shift"], ["Brace That Walks Its Rounds", "Orderly on the Long Shift", "Brace That Walks Its Rounds", "Orderly on the Long Shift"]], where="the Break in the Long Thigh",
+    "bnc_better_soon": dict(zone=TW.NAME, at=AT["break"], radius=6, level=49, waves=[["Orderly on the Long Shift", "Orderly on the Long Shift"], ["Walking Brace", "Orderly on the Long Shift", "Orderly on the Long Shift"], ["Walking Brace", "Orderly on the Long Shift", "Walking Brace", "Orderly on the Long Shift"]], where="the Break in the Long Thigh",
                             intro="It's six o'clock. They come out in a line, two and two, in clean aprons, and they stand round the Break with their hands folded. There must be sixty of them. \"Better soon,\" they say, all together. Then one of them sees Sister Colette standing next to you. \"She isn't on the rota,\" he says. \"Matron, there's somebody here who isn't on the *rota*.\"",
                             between=["Sister Colette's reading to them out of the book. It's the Order's own book. \"'He was restless when the weather changed,'\" she says. \"That's the first Doctor, he wrote that. The leg was *broken* then. Did none of you ever wonder?\"", "Kwame's got the tar pot out. He's painted a line across the ground. \"This is where the bridge was,\" he says. \"I'd like you all to keep to your own side of it.\""],
                             won="Some of them have sat down. A big man with a mop's got his face in his apron.\n\n\"We only wanted him to be comfortable,\" he says.\n\nSister Colette sits down next to him. She doesn't say anything. After a while she takes the other end of the mop."),
-    "bnc_something_to_hold": dict(zone=TW.NAME, at=AT["palm"], radius=6, level=50, waves=[["Bone-Boring Beetle", "Bone-Boring Beetle", "Leather-Wing Out of the Eaves"], ["Bone-Boring Beetle", "Leather-Wing Out of the Eaves", "Bone-Boring Beetle", "Leather-Wing Out of the Eaves"], ["Brace That Walks Its Rounds", "Bone-Boring Beetle", "Brace That Walks Its Rounds", "Leather-Wing Out of the Eaves"]], where="the middle of the Open Hand",
+    "bnc_something_to_hold": dict(zone=TW.NAME, at=AT["palm"], radius=6, level=50, waves=[["Bone-Boring Beetle", "Bone-Boring Beetle", "Leather-Wing Out of the Eaves"], ["Bone-Boring Beetle", "Leather-Wing Out of the Eaves", "Bone-Boring Beetle", "Leather-Wing Out of the Eaves"], ["Walking Brace", "Bone-Boring Beetle", "Walking Brace", "Leather-Wing Out of the Eaves"]], where="the middle of the Open Hand",
                                   intro="They've carried it all the way from Brow on forty shoulders, and they've set it down in the middle of the palm. It's a stone, a big round gray one, and it's got blankets on it. They'd lit fires round it all day so that it'd be warm.\n\nAnd then the ground tips. All round you, very slowly, five white hills start to lean in. Everything that's ever lived in the cracks of him comes running out.",
                                   between=["You can't see the sunset any more. You can't see the road. There's only a gap at the top, and there's a star in it. \"Stand still,\" says Uncle Torvald. \"Everybody stand very still. He won't hurt us. He knows that we're here.\"", "Somebody's started the song. It's the skipping song, about the bridge. It's a silly tune. There are nine hundred people, and they all know it."],
                                   won="The fingers come down round the stone, one after another. The little one goes last. There's room for a person to stand, in between, and there's a person standing in every gap.\n\nHe holds it. You can feel him holding it. And then there's a sound that goes all the way up the arm, and along the ribs, and out over the Teeth, and it's got sand in it, and it goes on for a very long time.\n\nSomebody whispers, \"What was that?\"\n\n\"He's let his breath out,\" says Zekani."),
@@ -104,14 +104,14 @@ QUESTS = [
     Q("bnc_good_night", "He Kept It", ZEKANI, "Listener's", 48, 48,
       "I been t'inkin' about it. Twenty year I say good night to him, an' it come back up de hole, 'Good night.' It's only an echo, mon, I ain't stupid. But you get used to it. An' den it stop comin' back. "
       "So I go in. I get as far as de drum. An' dere's somebody *talkin'*, very low, very quick, on de other side. It ain't him. I know what he sound like, he don't sound like not'in'. It's an earwig. It got to be twenty foot long. It been in dere since before anybody, an' it been tellin' him t'ings. I heard some of it. It say, 'Dey don't care about you. Dey cut you up for *buttons*.' You go in dere an' you shut it up. An' mind de mites.",
-      [boss("The Earwig, Fully Grown", E), kill("Wax Mite", 4, zone=E)],
+      [boss("The Giant Earwig", E), kill("Wax Mite", 4, zone=E)],
       "It goin' to talk to you too. So you got to sing. It don't matter what, I do de one about de goat.",
       "It's gone quiet. It's a *good* quiet, now.\n\nI go in after you. I sit down by dat round window, an' I say, 'We say sorry first, mon, every time. You must've heard us.'\n\nAn' I wait. An' I say, 'Good night.'\n\nIt come back. Only it ain't an echo. It's about an hour after.",
       R),
     Q("bnc_all_one_night", "It Used to Be a View", TORVALD, "Palm-Dweller's", 48, 49,
       "Come and stand in my door. You're looking west. My father put the door there on purpose. You'd have the one finger on your left, and the one on your right, and the sun'd go down right in the middle, like an egg into a cup. "
       "That's my whole sky now, that bit there. We've packed twice. Kirsten's unpacked it all again, she says that he's never dropped anybody yet. I'd like to know what it sounds like inside. If I had a stiff finger then I'd know that it was going before you could see it. There's a gap in the joint, over there, and you can get in. You'll hear them, they go off like cannon. There's something in there that does it. It's got a fist. And there's a grit in the joint that's worn itself up into a sort of a man.",
-      [boss("What Cracks the Knuckles", K), kill("Grit in the Joint", 4, zone=K)],
+      [boss("The Knuckle Cracker", K), kill("Grit in the Joint", 4, zone=K)],
       "If it starts to close while you're in there, then come out. Don't stop for your hat.",
       "Not a crack. I've had my ear on the wall all this time.\n\nHe's still closing, though. It's only that he's doing it quietly. I'd thought that it was a fist, you know. I'd thought, well, he's angry, and I'd be angry.\n\nYou don't make a fist like *that*. My granddaughter does that. She'll do it when she's asleep, and you put your finger in.",
       R),
@@ -153,7 +153,7 @@ QUESTS = [
     Q("bnc_give_it_back", "The Best Jaw in the Country", KWAME, "Bridge-Keeper's", 49, 49,
       "He'd be better by now if it wasn't for the knee. Mr. Grange'll tell you. There's a hole on his chart, and it says 'fifty-seven,' and there's nothing drawn in. There ought to be a kneecap. "
       "A hyena got it. I don't mean three thousand years ago, I mean my grandfather saw it. It was lying loose, it was about as big as a cart, and a pup came by and picked it up, and it wouldn't put it down. It's never put it down! It's grown up round it. It's as big as a horse, and it goes round the Long Thigh with a kneecap in its mouth, growling. I've got no bridge. I haven't got anything to do. I'd like to give him back his *knee*.",
-      [boss("The One That Got the Kneecap", R)],
+      [boss("The Kneecap Thief", R)],
       "I've tried a stick. It looked at the stick, and it looked at me.",
       "You've got it! It's all over teeth. Here, take the other end.\n\nMr. Grange came down with his pencil. We put it back between us, it took eleven of us with ropes. It went in with a sort of a *click*, and everybody looked at each other.\n\nHe's put the number in. He did it in ink.",
       R),
@@ -174,7 +174,7 @@ QUESTS = [
     Q("bnc_clear_the_rounds", "The Ninth Strap", KWAME, "Strap-Loosener's", 49, 50,
       "They've put a fence round it. That's *my bridge*. I've had my dinner on that spot every day for twenty-two years, and now I've got to show a pass. "
       "They were always all right, the Order. They'd give you a cup of tea. It's since the leg took, they've gone odd. They won't have any noise. They won't have a dog. They had old Lars off the road for *coughing*. And it's those braces that I can't stand. They were only ever supposed to be holding him. They get up, now, and they go round, and if you're standing about with a bit of a stoop then they'll come and straighten you. I can hear Lars from here. We've got to thin them out before Sister Colette goes up there, or she'll never get near.",
-      [kill("Brace That Walks Its Rounds", 5, zone=R), kill("Orderly on the Long Shift", 5, zone=R)],
+      [kill("Walking Brace", 5, zone=R), kill("Orderly on the Long Shift", 5, zone=R)],
       "The orderlies'll tell you to lie down, and I shouldn't do it if I were you.",
       "That'll do it. I've had a look through the fence. There's a gap that you could drive a cart through.\n\nLars says that his back's never felt better, he's furious about it.\n\nShe's coming up the road now. She's got her apron on.",
       R, nxt="bnc_better_soon"),
@@ -188,14 +188,14 @@ QUESTS = [
     Q("bnc_into_the_leg", "The Door in the Leg", MOKRA, "Marrow-Walker's", 49, 50,
       "I've been in that leg a hundred times. My first job was carrying the lamp. You'd go in at the Break, and it was as dry as a biscuit, it was all little gray arches, and you could hear your own boots. "
       "I put my head in this morning. It's all gone red, and it's *warm*. There's that brace, the big one, they call it Number Nine, it's standing right in the way with its straps out. After that it's all wet, and it's got up, and it's walking about, and it's his blood. I don't know how else to say it to you. You'll have to go through the both of them. I hate it. I've spent my whole life telling cutters to be careful of him. You go in there, and you say sorry, and you mean it.",
-      [boss("Splint Number Nine", L), boss("The Red, Coming Back", L)],
+      [boss("Splint Number Nine", L), boss("The Returning Red", L)],
       "Put your hand flat on him first. You've got to say it out loud, mind.",
       "So you did say it, then.\n\nI said it too, from out here. I've got my hand on him now. It's going like a clock.\n\nI thought I'd be frightened. It's only that he's *well*. I've never known him when he was well.",
       L, nxt="bnc_the_one_idea"),
     Q("bnc_the_one_idea", "The One Idea", RUTH, "Headwoman's", 49, 50,
       "I've had the bell rung. They're all down in the square, with their bundles. I've told them nine o'clock. If you aren't back by nine then we go out by the Teeth, and we don't look round. "
       "Here's what Mr. Grange says. It'll be knitting, right up past the red. That's what joins it. Then there'll be the Doctor. He'll talk to you, and it'll all make sense, so I should try not to listen. And then there's the thing that's making him better, and that's up at the top end, where it's growing. That's the one. If it finishes, then he'll have two good legs. He'll put his hand down on the ground to push himself up, and you know what's in his hand. I don't want him to be hurt. I want him *mended*. I'd just like him to be mended lying down.",
-      [boss("What Knits at Night", L), boss("Doctor Achterberg, Who Set the Leg", L), boss("What's Making Him Better", L)],
+      [boss("The Night Knitter", L), boss("Doctor Achterberg", L), boss("The Mending Marrow", L)],
       "It's nine o'clock, remember. I'll give you until five past.",
       "It's four minutes past.\n\nIt's really stopped, and it's *sound*? Mr. Grange, sit down before you fall down. He's got two good legs, and he isn't getting up!\n\nTell them that they can unpack. Tell them, will somebody ring that, what is it, Torvald? What do you mean, it hasn't?\n\nIt's *still closing*?",
       L, nxt="bnc_a_verse_for_every_plank"),

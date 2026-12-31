@@ -56,7 +56,7 @@ def build(ring, grid, each):
         pools=[(120, 76, 7, 5, 0)], water=(MG + "lake_moonstone", 1.0, MG + "lake_deep", .9), solid_pools=0.85,
         floors={"gravel": (CV + "g2_23", .75), "white": (CV + "g2_03", .8), "red": (CV + "g2_21", .9), "blue": (SE + "dc_court_silt", .95), "ochre": (CV + "g1_28", .75), "wet": (CV + "g2_02", .95)}, walls={"wall": (CV + "g1_12", .55)}, glows=[("wet", (255, 226, 180), 4.0, .2), ("white", (255, 245, 225), 1.8, .1), ("blue", (150, 190, 255), 2.0, .12), ("red", (255, 170, 130), 1.8, .1)],
         dressing=[*each(17, ("cv_spare_peak", 96, 48)), *each(6, ("cv_clay_animals", 103, 46)), *each(6, ("cv_clay_animals", 89, 47)), *each(6, ("cv_clay_shelf", 87, 57)), *each(6, ("cv_clay_shelf", 110, 52)), *each(6, ("cv_clay_shelf", 109, 56)), *each(6, ("cv_spare_boulders", 82, 50)), *each(6, ("cv_clay_animals", 91, 61)), *each(6, ("cv_spare_boulders", 104, 61)), *each(6, ("cv_rain_drum", 87, 120)), *each(6, ("cv_spare_boulders", 105, 120)), *each(6, ("cv_spare_boulders", 86, 128)), *each(6, ("cv_rain_drum", 106, 128)), *each(7, ("cv_great_hammer", 40, 118), ("cv_rain_drum", 150, 118), ("cv_great_chisel", 28, 60)), *each(6, ("cv_clay_animals", 164, 58))], chests=[(20, 86), (172, 88), (20, 128)],
-        bosses=[(96, 124, "The Digger, Who Wasn't Called In"), (96, 52, "The Rest of the Clay")], final="The Rest of the Clay", bits=[],
+        bosses=[(96, 124, "The Digger"), (96, 52, "The Leftover Clay")], final="The Leftover Clay", bits=[],
     )
     # ============================================================================================ THE MUSEUM
     P[GLASS] = dict(
@@ -66,7 +66,7 @@ def build(ring, grid, each):
         links=[([(140, 138), (140, 148)], 13, "tile"), ([(140, 134), (138, 112)], 9, "tile"), ([(104, 106), (74, 109)], 9, "marble"), ([(28, 106), (28, 78)], 9, "marble"), ([(40, 66), (60, 50), (82, 42)], 11, "wood")],
         pools=[], floors={"tile": (CV + "g2_24", .8), "marble": (CV + "g2_31", .95), "wood": (CV + "g2_34", .9), "black": (CV + "g2_32", 1.0), "disc": (CV + "g2_33", .8)}, walls={"wall": (CV + "g2_13", .5)}, glows=[("disc", (170, 255, 170), 5.0, .28), ("marble", (255, 200, 170), 1.8, .1), ("black", (190, 230, 190), 2.0, .1)],
         dressing=[*each(14, ("cv_burn_seedling", 111, 36)), *each(6, ("cv_burn_statue", 98, 39)), *each(6, ("cv_burn_statue", 122, 44)), *each(6, ("cv_court_bust", 104, 51)), *each(6, ("cv_burn_old_arms", 104, 35)), *each(6, ("cv_burn_old_arms", 118, 32)), *each(6, ("cv_court_bust", 119, 51)), *each(5, ("cv_burn_old_arms", 128, 102)), *each(5, ("cv_court_bust", 146, 102)), *each(5, ("cv_court_bust", 127, 110)), *each(5, ("cv_burn_old_arms", 147, 110)), *each(5, *[("cv_court_bust", x, 90) for x in (106, 120, 134, 148, 160)], *[("cv_burn_statue", x, 103) for x in (28, 44, 60)]), *each(6, ("cv_burn_old_arms", 104, 112), ("cv_hide_map", 30, 56), ("cv_first_egg", 72, 104)), *each(4, ("cv_court_screen", 134, 131), ("cv_stopped_clock", 150, 132))], chests=[(20, 114), (42, 80), (160, 114)],
-        bosses=[(137, 106, "Curator Yazreth, Do Not Touch"), (111, 40, "The Last Soldier, Under Glass")], final="The Last Soldier, Under Glass", bits=[],
+        bosses=[(137, 106, "Curator Yazreth"), (111, 40, "The Last Clay Soldier")], final="The Last Clay Soldier", bits=[],
     )
     # ============================================================================================ THE RIVER GATE
     P[GATE] = dict(
@@ -76,7 +76,7 @@ def build(ring, grid, each):
         links=[([(32, 154), (32, 168)], 13, "brick"), ([(34, 146), (40, 120)], 11, "brick"), ([(64, 108), (82, 122), (98, 134)], 9, "wet"), ([(112, 122), (120, 104), (124, 84)], 11, "wet"), ([(104, 72), (96, 60), (88, 50)], 11, "brick"), ([(46, 96), (50, 76), (56, 54)], 11, "iron")],
         pools=[], floors={"brick": (CV + "g2_28", .7), "iron": (CV + "g2_16", .75), "wet": (CV + "g1_19", .95), "river": (CV + "g1_29", .8)}, walls={"wall": (CV + "g2_21", .42)}, glows=[("river", (150, 220, 255), 5.0, .26), ("wet", (150, 200, 255), 1.8, .1), ("brick", (255, 200, 130), 2.0, .14), ("iron", (255, 190, 120), 2.0, .14)],
         dressing=[*each(16, ("uc_sluice_gate", 70, 34)), *each(6, ("cv_tide_rocks", 62, 31)), *each(6, ("ip_barrel_stack", 80, 44)), *each(6, ("dw_iron_lamp", 63, 48)), *each(6, ("dw_iron_lamp", 59, 45)), *each(6, ("dw_iron_lamp", 80, 38)), *each(6, ("cv_tide_rocks", 77, 46)), *each(6, ("dw_iron_lamp", 36, 103)), *each(6, ("ip_barrel_stack", 54, 103)), *each(6, ("ip_barrel_stack", 35, 111)), *each(6, ("dw_iron_lamp", 55, 111)), *each(6, ("cv_shop_counter", 110, 67), ("cv_shop_counter", 126, 67), ("cv_shop_counter", 142, 67)), *each(5, *[("dw_iron_lamp", x, y) for x, y in ((24, 146), (42, 160), (100, 124), (116, 142), (104, 82), (134, 82), (150, 72))])], chests=[(148, 82), (118, 148), (30, 50)],
-        bosses=[(45, 107, "Warden Grekka, Both Hands on the Wheel"), (70, 38, "The River, Leaning on the Door")], final="The River, Leaning on the Door", bits=[],
+        bosses=[(45, 107, "Warden Grekka"), (70, 38, "The River at the Door")], final="The River at the Door", bits=[],
     )
     # ============================================================================================ THE FOUNDERS' TABLE
     P[MASONS] = dict(
@@ -86,7 +86,7 @@ def build(ring, grid, each):
         links=[([(40, 132), (40, 144)], 13, "stone"), ([(40, 126), (40, 100)], 11, "stone"), ([(60, 94), (78, 102), (98, 108)], 9, "stone"), ([(128, 98), (134, 78), (134, 56)], 11, "wood"), ([(28, 82), (28, 50)], 11, "stone"), ([(44, 38), (62, 38), (80, 38)], 11, "marble")],
         pools=[], floors={"stone": (SK + "sk_ancient_slabs", .7), "wood": (CV + "g1_02", .85), "rubble": (CV + "g1_33", .7), "marble": (CV + "g1_35", .9), "gold": (CV + "g2_08", .95)}, walls={"wall": (SK + "sk_storm_rock", .34)}, glows=[("gold", (255, 214, 140), 5.0, .26), ("marble", (255, 224, 170), 2.4, .14), ("stone", (170, 200, 255), 1.4, .08)],
         dressing=[*each(15, ("dm_banquet_w", 123, 34)), *each(7, ("cv_antler_chair", 132, 44)), *each(7, ("sm_candelabra", 137, 35)), *each(7, ("sm_stone_column", 119, 48)), *each(7, ("cv_antler_chair", 113, 35)), *each(7, ("sm_stone_column", 131, 46)), *each(7, ("sm_candelabra", 133, 30)), *each(7, ("sm_candelabra", 116, 31)), *each(4, ("ip_trunk", 31, 88)), *each(4, ("ip_crates", 49, 88)), *each(4, ("ip_crates", 30, 96)), *each(4, ("ip_trunk", 50, 96)), *each(7, *[("dm_banquet_w", x, y) for x, y in ((96, 26), (150, 26), (96, 52), (150, 52))]), *each(6, ("ip_desk", 26, 84), ("ip_desk", 56, 84), ("ip_map_table", 116, 100), ("cv_great_chisel", 28, 28), ("cv_great_hammer", 38, 48))], chests=[(20, 102), (136, 116), (166, 20)],
-        bosses=[(40, 92, "Paymaster Orsine Kelt"), (123, 38, "Old Bramwold, Who Laid the Table")], final="Old Bramwold, Who Laid the Table", bits=[],
+        bosses=[(40, 92, "Paymaster Orsine Kelt"), (123, 38, "Old Bramwold")], final="Old Bramwold", bits=[],
     )
     # ============================================================================================ THE HARBOR BOOK
     P[HARBOR] = dict(
@@ -96,16 +96,16 @@ def build(ring, grid, each):
         links=[([(86, 156), (86, 170)], 13, "silt"), ([(86, 152), (86, 134)], 11, "pale"), ([(66, 122), (48, 116), (30, 104)], 9, "pale"), ([(106, 122), (124, 116), (144, 104)], 9, "pale"), ([(26, 66), (38, 42), (66, 26)], 9, "pale"), ([(148, 66), (134, 42), (106, 26)], 9, "pale"), ([(86, 26), (86, 56)], 13, "mosaic")],
         pools=[], floors={"silt": (SE + "kf_silt", .8), "pale": (AZ + "marble_road", .82), "kelp": (SE + "kf_hall_lightfall", .85), "mosaic": (AZ + "drowned_mosaic", .9), "water": (CV + "g1_29", .95)}, walls={"wall": (SE + "kf_kelp_wall", .45)}, glows=[("water", (150, 255, 235), 6.0, .3), ("mosaic", (150, 220, 255), 3.0, .16), ("pale", (170, 210, 255), 2.4, .14), ("kelp", (200, 255, 160), 1.8, .1)],
         dressing=[*each(16, ("az_drowned_obelisk", 86, 70)), *each(6, ("kf_ancient_column", 75, 73)), *each(6, ("sea_glow_clam", 76, 79)), *each(6, ("sea_glow_clam", 92, 82)), *each(6, ("sea_glow_clam", 76, 67)), *each(6, ("az_tide_altar", 81, 84)), *each(6, ("kf_ancient_column", 96, 71)), *each(6, ("kf_naga_shrine", 77, 124)), *each(6, ("az_dig_scaffold", 95, 124)), *each(6, ("az_dig_scaffold", 76, 132)), *each(6, ("kf_naga_shrine", 96, 132)), *each(7, ("az_tide_altar", 86, 14)), *each(5, ("kf_mooring_post", 58, 72), ("kf_mooring_post", 114, 72))], chests=[(20, 104), (152, 104), (104, 20)],
-        bosses=[(86, 128, "Scribe Vezhari, Who Can Read Some of It"), (86, 74, "The Harbormaster")], final="The Harbormaster", bits=[],
+        bosses=[(86, 128, "Scribe Vezhari"), (86, 74, "The Harbormaster")], final="The Harbormaster", bits=[],
     )
     return P
 
 
-T0A, T0B, T0C = "Lump With One Good Arm", "Barrow Boy, Baked Hard", "Duck That Got Finished First"
-T1A, T1B, T1C = "Museum Guard, Asleep on His Feet", "School Party, Second Form", "Infernal Off a Plinth"
-T2A, T2B, T2C = "Porter With Somebody's Trunk", "Eel From Under the Gate", "Red Water, Running"
-T3A, T3B, T3C = "Bailiff With an Inventory", "Prier-Up of Gems", "Chair That Pushed Itself Back"
-T4A, T4B, T4C = "Rubbing-Taker of the Hand", "Name That Came Loose", "Kelp-Grown Bollard"
+T0A, T0B, T0C = "Lump With One Good Arm", "Baked Barrow Boy", "Finished Duck"
+T1A, T1B, T1C = "Sleeping Museum Guard", "School Party", "Infernal Off a Plinth"
+T2A, T2B, T2C = "Trunk Porter", "Eel From Under the Gate", "Running Red Water"
+T3A, T3B, T3C = "Bailiff With an Inventory", "Prier-Up of Gems", "Haunted Chair"
+T4A, T4B, T4C = "Rubbing-Taker of the Hand", "Loose Name", "Kelp-Grown Bollard"
 TRASH = {
     CLAY: [(98, 156, (T0A, T0B, T0A, T0C)), (54, 122, (T0B, T0A, T0C, T0B)), (142, 122, (T0C, T0A, T0B, T0A)), (28, 74, (T0B, T0B, T0A, T0C)), (162, 72, (T0A, T0C, T0B, T0C)), (56, 66, (T0C, T0B, T0C, T0A)), (114, 68, (T0A, T0B, T0C, T0A, T0B))],
     GLASS: [(140, 140, (T1A, T1B, T1A, T1C)), (110, 94, (T1B, T1A, T1C, T1B)), (58, 111, (T1C, T1A, T1B, T1A)), (30, 96, (T1B, T1B, T1A, T1C)), (30, 66, (T1A, T1C, T1B, T1C)), (62, 48, (T1C, T1B, T1C, T1A)), (134, 28, (T1A, T1B, T1C, T1A, T1B))],

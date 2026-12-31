@@ -3,6 +3,9 @@
 A save knows a place by its name, so one made in the old name's day would drop you at the start of the world. The names are put
 right in the save's own dictionaries before anything reads them (core/game_state.py), and only in the parts that are about places.
 """
+import json
+from functools import lru_cache
+from pathlib import Path
 
 #: 25 Dec 2026: the joke places got their real names
 RENAMED = {
@@ -13,12 +16,33 @@ RENAMED = {
 }
 
 
+@lru_cache(maxsize=1)
+def _creatures():
+    """31 Dec 2026: 870 creatures and 2,800 attacks got plainer names. {"creatures": {old: new}, "abilities": {old: new}}"""
+    try:
+        return json.loads((Path(__file__).resolve().parent.parent / "data/creatures/renamed.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def creature(name):
+    return _creatures().get("creatures", {}).get(name, name)
+
+
+def attack(name):
+    return _creatures().get("abilities", {}).get(name, name)
+
+
+def _now(name):
+    return RENAMED.get(name) or creature(name)
+
+
 def put_right(value):
-    """The same data with every old place name replaced, keys too. Anything that isn't one comes back as it was."""
+    """The same data with every old place or creature name replaced, keys too. Anything that isn't one comes back as it was."""
     if isinstance(value, str):
-        return RENAMED.get(value, value)
+        return _now(value)
     if isinstance(value, list):
         return [put_right(v) for v in value]
     if isinstance(value, dict):
-        return {(RENAMED.get(k, k) if isinstance(k, str) else k): put_right(v) for k, v in value.items()}
+        return {(_now(k) if isinstance(k, str) else k): put_right(v) for k, v in value.items()}
     return value

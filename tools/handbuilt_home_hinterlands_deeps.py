@@ -3,10 +3,10 @@ Hand-built: the Hinterlands' dungeon and its two caves (docs/hinterlands_brief.m
 
 JINTHA'ALOR (200x216), level 50-52 ... the stair. Back and forth up the mountain, a landing on each side, with a flight between each two, and it gets newer as it goes up, until the last step's still wet.
     The Skull Gate    The First Landing  1 Toll-Keeper Mazj'in    The Kennels  2 Old Gnasher    The Drum Pit    The Prayer Landing  3 Vile Priestess Hexx    The Shut Door (the wind that's in there)  4 The Wind Under the Stair
-    The Top Step  5 Step Nine Thousand and One    The Empty Seat (heroic only)  What They Thought Was Up There
+    The Top Step  5 Step Nine Thousand and One    The Empty Seat (heroic only)  The Imagined God
 THE STAIR UNDER THE STAIR (208x208), level 51-52 ... everybody who was ever thrown off the top came down here, and they've built it again, downward. One great shaft, with a ledge all the way around it, and an island in the middle where they land.
-    The Way Down    The Shelf of Sandals  2 Ix'wani, Who Pairs the Sandals    The Ledge  1 The First One Over    The Other Temple  4 High Priest Mal'kiri    Where They Land  3 Everybody Who Landed
-    The Bottom Step  5 Somebody Who's Still Falling    The Place He Stood (heroic only)  The Hand in Your Back
+    The Way Down    The Shelf of Sandals  2 Ix\'wani the Sandal Keeper    The Ledge  1 The First One Over    The Other Temple  4 High Priest Mal'kiri    Where They Land  3 The Pile of the Fallen
+    The Bottom Step  5 Falling Ghost    The Place He Stood (heroic only)  The Pushing Hand
 THE WEAVER'S CUT (132x120), level 48-50 .... a crack under Shadra'Alor, hung with web from end to end
 SKULK ROCK (128x124), level 49-51 .......... a hill that somebody split, with something green and slow in the bottom of it
 
@@ -49,7 +49,7 @@ PLANS[STAIR] = dict(
     links=[([(62, 204), (84, 196), (100, 184)], 13, "old"), ([(156, 186), (158, 202)], 10, "dirt"), ([(166, 170), (150, 152), (136, 136)], 13, "mid"), ([(92, 132), (70, 140)], 11, "mid"), ([(150, 122), (170, 118)], 9, "mid"), ([(96, 118), (76, 104), (60, 90)], 13, "mid"), ([(62, 76), (80, 62), (100, 46)], 13, "new"), ([(146, 38), (166, 28)], 9, "new")],
     pools=[], floors={"old": (STV + "stv_ruin", .82), "mid": (STV + "stv_ruin", 1.0), "new": (STV + "stv_plaza", 1.02), "sand": (STV + "stv_arena_sand", .85), "dirt": (FE + "fe_ogre_dirt", .85), "wind": (FE + "fe_marble_moss", 1.0)}, walls={"wall": (FE + "fe_granite_cliff", .5)},
     glows=[("new", (255, 205, 140), 4.0, .14), ("wind", (190, 225, 255), 5.0, .18), ("sand", (255, 170, 90), 4.0, .14)],
-    bosses=[(150, 174, "Toll-Keeper Mazj'in"), (160, 205, "Old Gnasher"), (120, 122, "Vile Priestess Hexx"), (180, 116, "The Wind Under the Stair"), (124, 38, "The Newest Step"), (178, 24, "What They Thought Was Up There")], final="The Newest Step",
+    bosses=[(150, 174, "Toll-Keeper Mazj'in"), (160, 205, "Old Gnasher"), (120, 122, "Vile Priestess Hexx"), (180, 116, "The Wind Under the Stair"), (124, 38, "The Newest Step"), (178, 24, "The Imagined God")], final="The Newest Step",
     dressing=[*each(6, ("stv_troll_altar", 120, 113), ("stv_troll_idol_head", 28, 80), ("stv_troll_idol_head", 104, 32), ("stv_troll_idol_head", 140, 30), ("stv_troll_obelisk", 96, 170), ("stv_troll_obelisk", 40, 196)), *each(5, ("stv_troll_steps", 86, 192), ("stv_troll_steps", 150, 148), ("stv_troll_steps", 76, 108), ("stv_troll_steps", 82, 58), ("stv_troll_brazier", 46, 142)), *each(4, ("ip_chair", 178, 16))], bits=[], chests=[(182, 204), (34, 146), (188, 126), (24, 90)],
 )
 _BONE = [("stv_troll_skull_pile", 3), ("stv_troll_column_fallen", 4)]
@@ -71,7 +71,7 @@ PLANS[UNDER] = dict(
     links=[([(104, 184), (104, 164)], 13, "old"), (_arc(90, 180, 62), 13, "old"), (_arc(90, 0, 62), 13, "old"), (_arc(180, 270, 62), 13, "dark"), (_arc(0, -90, 62), 13, "dark"), ([(44, 122), (32, 130)], 11, "old"), ([(158, 136), (168, 148)], 11, "old"), ([(60, 64), (44, 50)], 11, "dark"), ([(148, 60), (160, 46)], 11, "dark"), ([(42, 104), (66, 104), (92, 104)], 9, "bone"), ([(166, 104), (142, 104), (116, 104)], 9, "bone"), ([(102, 47), (102, 26)], 9, "pale")],
     pools=[], floors={"old": (STV + "stv_ruin", .62), "dark": (STV + "stv_ruin", .46), "dust": ("tirisfal/materials/tf_crypt_floor", .8), "bone": ("tirisfal/materials/tf_bone_dirt", .8), "pale": (STV + "stv_plaza", 1.0)}, walls={"wall": ("tirisfal/materials/tf_crypt_wall", .3)},
     glows=[("bone", (130, 235, 200), 5.0, .2), ("dark", (110, 200, 190), 4.0, .1), ("pale", (255, 236, 190), 6.0, .3)],
-    bosses=[(174, 152, "The First One Over"), (26, 134, "Ix'wani, Who Pairs the Sandals"), (104, 104, "Everybody Who Landed"), (34, 46, "High Priest Mal'kiri, Who Did the Pushing"), (170, 40, "Somebody Who's Still Falling"), (102, 18, "The Hand in Your Back")], final="Somebody Who's Still Falling",
+    bosses=[(174, 152, "The First One Over"), (26, 134, "Ix'wani the Sandal Keeper"), (104, 104, "The Pile of the Fallen"), (34, 46, "High Priest Mal'kiri"), (170, 40, "Falling Ghost"), (102, 18, "The Pushing Hand")], final="Falling Ghost",
     dressing=[*each(6, ("stv_troll_altar", 30, 34), ("stv_troll_idol_head", 176, 26), ("stv_troll_obelisk", 188, 156)), *each(4, ("stv_troll_steps", 104, 172), ("stv_troll_steps", 60, 150), ("stv_troll_steps", 148, 150), ("stv_troll_steps", 58, 60), ("stv_troll_steps", 150, 60), ("stv_troll_brazier", 92, 182), ("stv_troll_brazier", 116, 182))], bits=[], chests=[(14, 144), (188, 160), (18, 50), (186, 52)],
 )
 PLANS[CUT] = dict(
@@ -91,7 +91,7 @@ PLANS[ROCK] = dict(
     bosses=[(90, 30, "The Slow Green")], final="The Slow Green", fixed_spawns=False, dressing=[], bits=[], chests=[(108, 96), (38, 34)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-SL, HB, KN, SD, GU = "Step-Layer, Long Dead", "Vilebranch Headhunter", "Vilebranch Kennel Dog", "Vilebranch Soul-Drummer", "Gust That Can't Get Out"
+SL, HB, KN, SD, GU = "Dead Step-Layer", "Vilebranch Headhunter", "Vilebranch Kennel Dog", "Vilebranch Soul-Drummer", "Bottled Gust"
 FA, FH, FD, LG = "Fallen Axe-Bearer", "Fallen Headhunter", "Fallen Witch Doctor", "Landing Ghost"
 TRASH = {UNDER: [(104, 176, 51, (FA, FH, FA)), (132, 158, 51, (FA, FA, FD)), (74, 156, 51, (FH, FD, FH)), (50, 130, 51, (LG, LG, LG)), (166, 118, 51, (FA, FH, FA, FD)), (76, 104, 51, (LG, LG, FA)), (132, 104, 51, (LG, LG, FA)), (46, 84, 52, (FD, FA, FD)), (68, 54, 52, (FA, FH, FA, FH)), (160, 84, 52, (FA, FD, FA, FD)), (136, 54, 52, (LG, LG, LG, LG)), (150, 30, 52, (FA, FA, FH, FD))], STAIR: [(56, 200, 50, (HB, HB, KN)), (106, 180, 50, (HB, SD, HB)), (128, 170, 50, (SL, SL, SL)), (140, 204, 50, (KN, KN, HB)), (150, 152, 50, (SL, SL, SL, SL)), (52, 138, 51, (SD, HB, SD, HB)), (100, 130, 51, (HB, SD, HB)), (142, 130, 51, (SL, SL, SD)), (168, 112, 51, (GU, GU, GU)), (60, 84, 51, (SL, SL, SL, SL)), (32, 86, 51, (SL, SD, SL, SD)), (82, 60, 51, (SL, SL, GU, SL)), (106, 44, 51, (SL, SL, SL))]}
 

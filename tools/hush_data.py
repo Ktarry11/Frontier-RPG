@@ -30,7 +30,7 @@ ROSTER = {
     "Long-Billed Feeler": _m("beast_fast", 40, 42, "kw_feeler_bird", "beast", "physical", ["Feels for You", "Unpicks a Seam", "Stabs Where You Were"]),
     "Pale Mole": _m("beast_large", 40, 42, "kw_pale_mole", "beast", "physical", ["Shovel Hand", "Soft Ground", "Pulls You Down to Look"]),
     "Thunderfoot": _m("beast_large", 42, 42, "kw_thunderfoot", "rare", "physical", ["Head Down", "Big Low Bell", "Walks Through You", "Doesn't Follow"], mult=1.7),
-    "The One Who Answers": _m("elemental_caster", 42, 42, "kw_one_who_answers", "rare", "shadow", ["Says It Back", "Your Own Voice", "Come In and Wash Your Hands", "A Bit Sharp"], mult=1.7),
+    "The Answering Voice": _m("elemental_caster", 42, 42, "kw_one_who_answers", "rare", "shadow", ["Says It Back", "Your Own Voice", "Come In and Wash Your Hands", "A Bit Sharp"], mult=1.7),
     # ---------------------------------------------------------------- the Far Bells
     "Whisker Bear": _m("beast_large", 42, 43, "kw_whisker_bear", "beast", "physical", ["Heavy Paw", "Feels You Coming", "Leans"], BELLS),
     "Shore Listener": _m("beast_large", 42, 44, "kw_listening_crab", "beast", "physical", ["Pinch", "Two Legs Up", "Closer"], BELLS),
@@ -43,24 +43,24 @@ ROSTER = {
     "Lamp Golem": _m("elemental_bruiser", 42, 43, "kw_lamp_golem", "bruiser", "physical", ["Stone Fist", "Up the Corridor", "Down the Corridor"], LAMP),
     "Door Hound": _m("beast_fast", 42, 43, "kw_listening_hound", "beast", "physical", ["Bite", "Got In Somehow", "Hears Your Heart"], LAMP),
     "Oil-Soaked Miner": _m("undead_warrior", 43, 44, "kw_oil_miner", "warrior", "fire", ["Slick Hands", "Drips", "Don't Strike a Light"], OIL),
-    "Something in Your Voice": _m("elemental_caster", 43, 44, "kw_listener", "caster", "shadow", ["Calls You", "Laughs Like You", "Around the Corner"], OIL),
+    "Voice Thief": _m("elemental_caster", 43, 44, "kw_listener", "caster", "shadow", ["Calls You", "Laughs Like You", "Around the Corner"], OIL),
     "Barrel Crab": _m("beast_large", 43, 44, "kw_barrel_crab", "beast", "physical", ["Pinch", "Out of the Barrel", "Back In It"], OIL),
     "Door-Warden Baird": _m("undead_warrior", 42, 42, "kw_bell_knight", "boss", "physical", ["Rings First", "Then Swings", "By the Regulations"], LAMP, 2.4),
     "The Unlit Watch": _m("elemental_bruiser", 43, 43, "kw_unlit_watch", "boss", "physical", ["Up", "Down", "Where's the Lamp"], LAMP, 2.4),
-    "What Learned Its Name": _m("elemental_caster", 43, 43, "kw_learned_its_name", "boss", "shadow", ["Says Your Name", "Says It Better", "Waits for You to Answer"], OIL, 2.4),
-    "Lampwright Orrin, Who Kept It": _m("humanoid_caster", 44, 44, "kw_lamp_keeper", "boss", "fire", ["Keep Back", "Hot Oil", "You'll Bring It Here"], OIL, 2.4),
+    "The Named Dark": _m("elemental_caster", 43, 43, "kw_learned_its_name", "boss", "shadow", ["Says Your Name", "Says It Better", "Waits for You to Answer"], OIL, 2.4),
+    "Lampwright Orrin": _m("humanoid_caster", 44, 44, "kw_lamp_keeper", "boss", "fire", ["Keep Back", "Hot Oil", "You'll Bring It Here"], OIL, 2.4),
     "The Mouth": _m("beast_large", 44, 44, "kw_mouth", "boss", "frost", ["Bites the Dark", "Hangs Out Its Light", "Breathes In"], OIL, 2.6),
-    "The Last Lamp, Still Lit": _m("elemental_caster", 44, 44, "kw_last_lamp", "boss", "holy", ["Too Bright", "A Hundred and Forty Years", "Burns Straight Up"], OIL, 2.5),
+    "The Last Lamp": _m("elemental_caster", 44, 44, "kw_last_lamp", "boss", "holy", ["Too Bright", "A Hundred and Forty Years", "Burns Straight Up"], OIL, 2.5),
     # ---------------------------------------------------------------- the Moonmilk
     "Milk-Pale Crawler": _m("beast_fast", 41, 43, "kw_milk_crawler", "beast", "nature", ["Nip", "Off the Ceiling", "Soft Feet"], MILK),
     "Curdled Drip": _m("elemental_caster", 41, 43, "kw_curdled_drip", "caster", "nature", ["Cold Drop", "Sets", "Sour"], MILK),
-    "The Milk That Got Up": _m("elemental_bruiser", 43, 43, "kw_milk_got_up", "boss", "nature", ["Leans In", "Sets Around You", "Drip, Drip"], MILK, 2.3),
+    "The Sour Milk": _m("elemental_bruiser", 43, 43, "kw_milk_got_up", "boss", "nature", ["Leans In", "Sets Around You", "Drip, Drip"], MILK, 2.3),
 }
-HEAVY = {"Door-Warden Baird": "Last Bell", "The Unlit Watch": "End of the Round", "What Learned Its Name": "Your Whole Name", "Lampwright Orrin, Who Kept It": "Nine Hundred Barrels", "The Mouth": "Shut", "The Last Lamp, Still Lit": "All of It at Once", "The Milk That Got Up": "Whole Bucket"}
-HEROIC_ONLY = ("The Last Lamp, Still Lit",)
+HEAVY = {"Door-Warden Baird": "Last Bell", "The Unlit Watch": "End of the Round", "The Named Dark": "Your Whole Name", "Lampwright Orrin": "Nine Hundred Barrels", "The Mouth": "Shut", "The Last Lamp": "All of It at Once", "The Sour Milk": "Whole Bucket"}
+HEROIC_ONLY = ("The Last Lamp",)
 TABLES = {
     FOLD: {"open_zone": {"Strayed Ram": 3, "Listening Hound": 4, "Pale Mole": 2}, "subzones": {
-        "Coldbyre": None, "The Draft Side": {"Strayed Ram": 4, "Listening Hound": 3}, "The Combings": {"Long-Billed Feeler": 9}, "The Nine Folds": {"Strayed Ram": 8, "Thunderfoot": 0}, "The Milk": {"Pale Mole": 8}, "The Last Post": {"Listening Hound": 7, "The One Who Answers": 0},
+        "Coldbyre": None, "The Draft Side": {"Strayed Ram": 4, "Listening Hound": 3}, "The Combings": {"Long-Billed Feeler": 9}, "The Nine Folds": {"Strayed Ram": 8, "Thunderfoot": 0}, "The Milk": {"Pale Mole": 8}, "The Last Post": {"Listening Hound": 7, "The Answering Voice": 0},
         "Moonmilk Bank": {"Listening Hound": 5, "Pale Mole": 3}}},
     BELLS: {"open_zone": {"Whisker Bear": 4, "Far Hound": 3, "Quiet One": 2}, "subzones": {
         "The Far Post": {"Quiet One": 8}, "The Hill With No Bell": {"Far Hound": 8, "The Ninth Hound": 0}, "The Lamp Gate": {"Quiet One": 5, "Far Hound": 3}, "The Blackshore": {"Shore Listener": 9, "Table for Eight": 0}, "The Bone Meadow": {"Whisker Bear": 8}, "The Thirty": {"Shore Listener": 5, "Quiet One": 3}}},
@@ -81,16 +81,16 @@ def _w(k):
 
 POOLS = {
     "Thunderfoot": [("Bellwether's Yoke", "shoulder", "of the Defender", _a("plate"), S), ("Horn-Tip Knuckles", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Stubborn Ram's Fleece", "back", "of the Restorer", _a("cloth"), H), ("Gate-Breaker Boots", "feet", "of the Champion", _a("plate"), S)],
-    "The One Who Answers": [("Throat-Lozenge Charm", "neck", "of the Sorcerer", None, I), ("Hood of the Second Voice", "head", "of the Invoker", _a("cloth"), I), ("Echo-Strung Bow", "ranged", "of the Monkey", _w("bow"), A), ("Clean White Mitts", "hands", "of the Prophet", _a("cloth"), H)],
+    "The Answering Voice": [("Throat-Lozenge Charm", "neck", "of the Sorcerer", None, I), ("Hood of the Second Voice", "head", "of the Invoker", _a("cloth"), I), ("Echo-Strung Bow", "ranged", "of the Monkey", _w("bow"), A), ("Clean White Mitts", "hands", "of the Prophet", _a("cloth"), H)],
     "The Ninth Hound": [("Ninth Hound's Pelt", "back", "of the Monkey", _a("cloth"), A), ("Last in Line Collar", "neck", "of the Hunt", None, A), ("Soft-Shut Leggings", "legs", "of the Tiger", _a("leather"), A), ("Gate-Latch Bracers", "wrist", "of the Champion", _a("plate"), S)],
     "Table for Eight": [("Table-Top Shield", "off_hand", "of the Defender", _w("shield"), S), ("Second-Course Claw", "main_hand", "of the Champion", _w("axe_1h"), S), ("Napkin-White Hauberk", "chest", "of the Eagle", _a("mail"), Y), ("Place-Setting Band", "ring", "of the Prophet", None, H)],
     "Door-Warden Baird": [("Baird's Bell", "main_hand", "of the Defender", _w("mace_1h"), S), ("Eyeless Helm", "head", "of the Champion", _a("plate"), S), ("Regulation Gauntlets", "hands", "of the Hunt", _a("mail"), A), ("Doorstep Loop", "ring", "of the Restorer", None, H)],
     "The Unlit Watch": [("Unlit Lens", "off_hand", "of the Invoker", None, I), ("Greaves of the Same Corridor", "legs", "of the Defender", _a("plate"), S), ("Round-Walker's Girdle", "waist", "of the Eagle", _a("mail"), Y), ("Tunnel Stone Maul", "two_hand", "of the Champion", _w("mace_2h"), S)],
-    "What Learned Its Name": [("Echoing Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Corner Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Hush-Soled Slippers", "feet", "of the Monkey", _a("leather"), A), ("Blank Name Tag", "neck", "of the Prophet", None, H)],
-    "Lampwright Orrin, Who Kept It": [("Lampwright's Scorched Robe", "chest", "of the Invoker", _a("cloth"), I), ("Lamp-Smashing Hammer", "main_hand", "of the Eagle", _w("mace_1h"), X), ("Last Watch Beard-Clasp", "ring", "of the Sorcerer", None, I), ("Candle-Singed Cuffs", "wrist", "of the Prophet", _a("cloth"), H)],
+    "The Named Dark": [("Echoing Mantle", "shoulder", "of the Sorcerer", _a("cloth"), I), ("Corner Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Hush-Soled Slippers", "feet", "of the Monkey", _a("leather"), A), ("Blank Name Tag", "neck", "of the Prophet", None, H)],
+    "Lampwright Orrin": [("Lampwright's Scorched Robe", "chest", "of the Invoker", _a("cloth"), I), ("Lamp-Smashing Hammer", "main_hand", "of the Eagle", _w("mace_1h"), X), ("Last Watch Beard-Clasp", "ring", "of the Sorcerer", None, I), ("Candle-Singed Cuffs", "wrist", "of the Prophet", _a("cloth"), H)],
     "The Mouth": [("Glowing Stalk Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Jawbone Pauldrons", "shoulder", "of the Champion", _a("plate"), S), ("Throat-Hide Jerkin", "chest", "of the Hunt", _a("leather"), A), ("Hidden Fang Spear", "two_hand", "of the Tiger", _w("polearm"), A)],
-    "The Last Lamp, Still Lit": [("Ancient Halo", "head", "of the Prophet", _a("cloth"), H), ("Steady Flame Wand", "ranged", "of the Restorer", _w("wand"), H), ("Pathlighter Breastplate", "chest", "of the Defender", _a("plate"), S), ("First Dawn Blade", "main_hand", "of the Hunt", _w("sword_1h"), A)],
-    "The Milk That Got Up": [("Curd-Set Cuirass", "chest", "of the Champion", _a("plate"), S), ("Skimmer's Wand", "ranged", "of the Invoker", _w("wand"), I), ("Drip-Drip Sash", "waist", "of the Restorer", _a("cloth"), H), ("Cheese Shelf Boots", "feet", "of the Hunt", _a("mail"), A)],
+    "The Last Lamp": [("Ancient Halo", "head", "of the Prophet", _a("cloth"), H), ("Steady Flame Wand", "ranged", "of the Restorer", _w("wand"), H), ("Pathlighter Breastplate", "chest", "of the Defender", _a("plate"), S), ("First Dawn Blade", "main_hand", "of the Hunt", _w("sword_1h"), A)],
+    "The Sour Milk": [("Curd-Set Cuirass", "chest", "of the Champion", _a("plate"), S), ("Skimmer's Wand", "ranged", "of the Invoker", _w("wand"), I), ("Drip-Drip Sash", "waist", "of the Restorer", _a("cloth"), H), ("Cheese Shelf Boots", "feet", "of the Hunt", _a("mail"), A)],
 }
 LORE = {
     LAMP: "They came down with three hundred lamps, and they built a hall to keep them in. It's got handrails now, and there isn't one lamp in it that works. The dead are still on shift. The door was shut from the inside.",
@@ -98,11 +98,11 @@ LORE = {
     MILK: "It drips, and it sets, and it's as soft as curd, and they keep the cheese in it all summer. There's a good thick door. Nobody's ever asked what the milk does when the door's shut.",
     "Door-Warden Baird": "Regulations say that you ring before you strike, so that nobody can say they weren't told. He's been dead for a hundred years. He's never missed the bell.",
     "The Unlit Watch": "It was built to carry a lamp up the corridor, and then down the corridor. The lamp went out. Nobody had thought to tell it about that.",
-    "What Learned Its Name": "It started with footsteps, and then it was coughs. By the winter it could do your mother. It's got everybody's voice, and it's never had anything to say with one.",
-    "Lampwright Orrin, Who Kept It": "He put out two hundred and ninety-nine lamps in one night, and he saved everybody who was left. Then he had one more to do. He's still holding it.",
+    "The Named Dark": "It started with footsteps, and then it was coughs. By the winter it could do your mother. It's got everybody's voice, and it's never had anything to say with one.",
+    "Lampwright Orrin": "He put out two hundred and ninety-nine lamps in one night, and he saved everybody who was left. Then he had one more to do. He's still holding it.",
     "The Mouth": "It hangs a small cold light out in front of itself, on a stalk, and it waits. It came up out of the Black a hundred and forty years ago, because somebody had done the same thing, and theirs was brighter.",
-    "The Last Lamp, Still Lit": "He put it in here so that nothing would find it. It's been looked at by one man for a hundred and forty years, and he was crying for most of it. It wants to be looked at by somebody else.",
-    "The Milk That Got Up": "It's had a very long time to set, and nobody had stirred it.",
+    "The Last Lamp": "He put it in here so that nothing would find it. It's been looked at by one man for a hundred and forty years, and he was crying for most of it. It wants to be looked at by somebody else.",
+    "The Sour Milk": "It's had a very long time to set, and nobody had stirred it.",
 }
 TOWN = dict(
     map=TW, inn="hsh_innkeeper", trainers={"hsh_cook": ["cooking", "fishing"], "hsh_herbs": ["herbalism", "alchemy"], "hsh_smith": ["blacksmithing", "mining"], "hsh_hide": ["leatherworking", "skinning"]},

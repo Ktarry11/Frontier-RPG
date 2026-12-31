@@ -89,7 +89,7 @@ QUESTS = [
          done="Look, it's taking. It's growing into the crack all on its own.\n\nI saw Fly last night. She came up on the ridge, and she looked at me, and I whistled for her, and she wanted to come. She shook all over with wanting to. Then she looked back over her shoulder, and she went.\n\nIt's out there. It's found the herd, and she's the only thing that's standing in front of it."),
     dict(id="clw_hunter_7", title="The Huntress's String", zone="The Fallen Bluff", frm="clw_eleri", to="clw_eleri",
          asks="It needs a string. I've tried gut and I've tried wire, and it won't have either.\n\nThere was a huntress in Thunder Bluff called Nahari. They say that she'd walk for three days so as not to waste an arrow, and that she thanked every animal that she ever took. She died, and now there's something wearing her that doesn't thank anybody. But it's still her bow, and it's still her string. Go up the Bluff and let her rest, and ask her for it.",
-         do=[boss_down("Nahari, the Huntress Who Rises", "The Fallen Bluff"), fetch("clwq_nahari_string")],
+         do=[boss_down("Nahari", "The Fallen Bluff"), fetch("clwq_nahari_string")],
          yes="Say thank you to her, from me.",
          done="Go on, draw it back.\n\nDid you hear that? That was him. That was him, that's just how he sounded, coming down off the hill in the snow.\n\nAnd there, that's Fly. That's her barking. I had her for seven years, and I heard her bark twice. You've got to go now. You've got to go right now."),
     dict(id="clw_hunter_8", title="Gorrathul", zone=WM, frm="clw_eleri", to="clw_eleri",
@@ -101,7 +101,7 @@ QUESTS = [
 
 DROPS = {
     "Alzzin the Wildshaper": ("clwq_unbowed_wood", "Unbowed Heartwood", "You can bend it to the ground, and it stands straight up again.", 1.0, "cb_living_seed"),
-    "Nahari, the Huntress Who Rises": ("clwq_nahari_string", "Nahari's Bowstring", "It's been waxed every day for years by somebody who cared about it.", 1.0, "qi_gold_thread"),
+    "Nahari": ("clwq_nahari_string", "Nahari's Bowstring", "It's been waxed every day for years by somebody who cared about it.", 1.0, "qi_gold_thread"),
 }
 CREATURES = {
     "Oskul the Hidemaster": ("humanoid_warrior", 60, 2.2, "na_stitched_brute", "boss", "physical", ["Skinning Blade", "Opens You From Hip to Shoulder", "Blood Up to the Elbows"], "One Clean Cut"),

@@ -3,12 +3,12 @@ Underbough's fights (tools/upside_data.py, docs/upside_down_brief.md): the Crown
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   Old Hollow                     Drops a Bough, a warned blow; Shuts You Inside, takes somebody out (break them free). Heroic: Bark Over the Knot, a wall (stop hitting it)
-  The Owl Who Sleeps Standing Up Opens One Eye, takes somebody's turn; Comes Down Feet First, a warned blow; Heroic: Asks Who, a cast (interrupt it)
-  Puddle That Fell In            Rains Upward, everybody braces; In Your Boots, spreads (dispel the magic). Heroic: Soaks It Up, a healing absorb
+  The Dozing Owl Opens One Eye, takes somebody's turn; Comes Down Feet First, a warned blow; Heroic: Asks Who, a cast (interrupt it)
+  Fallen Puddle            Rains Upward, everybody braces; In Your Boots, spreads (dispel the magic). Heroic: Soaks It Up, a healing absorb
   The Star-Moss                  Lights Up, a cast (interrupt it); Clings, stacks (dispel the poison). Heroic: Burns Out, a row
-  What's Eating the Blossom      Has a Bite, a warned blow; Spins You Up, holds somebody; below 65% it calls the mites; below 30% it's still hungry. Heroic: Green All Over, everybody braces
+  The Blossom Eater      Has a Bite, a warned blow; Spins You Up, holds somebody; below 65% it calls the mites; below 30% it's still hungry. Heroic: Green All Over, everybody braces
   The Squirrel (heroic)          Nut From a Great Height, a row; Buries You for Later, takes somebody out; below 50% it remembers where everything is
-  The One Who's Been Counting    Loses Its Place, a cast; Throws the Hazels, a row. Heroic: Starts Again From One, faster each time
+  The Counting Beast    Loses Its Place, a cast; Throws the Hazels, a row. Heroic: Starts Again From One, faster each time
   The Newt on the Ceiling        Tongue, holds somebody; Drops In, everybody braces. Heroic: Blinks, slows the healer
 """
 from combat.encounters import boss
@@ -22,14 +22,14 @@ class OldHollow(Patterned):
              M("wall", "Bark Over the Knot", heroic=True, every=(0, 6), first=5, power=(0, -0.6), turns=2, thorns=(0, 0.25))]
 
 
-@boss("The Owl Who Sleeps Standing Up")
+@boss("The Dozing Owl")
 class TheOwl(Patterned):
     KIT = (0.82, 0.95)
     MECHS = [M("steal", "Opens One Eye", every=(7, 6), first=4, turns=2), M("blow", "Comes Down Feet First", at="tank", every=(5, 5), first=2, turns=2, power=(0.85, 1.9), spill=(0.2, 0.4)),
              M("cast", "Asks Who", heroic=True, every=(0, 6), first=3, window=2, power=(0, 0.9), school="arcane", punish=(0, 9))]
 
 
-@boss("Puddle That Fell In")
+@boss("Fallen Puddle")
 class ThePuddle(Patterned):
     KIT = (0.82, 0.95)
     MECHS = [M("soak", "Rains Upward", every=(6, 6), first=4, turns=2, power=(0.6, 1.6), school="frost"), M("spread", "In Your Boots", every=(5, 4), first=2, power=(0.05, 0.12), dispel="magic", school="frost"),
@@ -43,18 +43,18 @@ class TheStarMoss(Patterned):
              M("row", "Burns Out", heroic=True, every=(0, 6), first=5, turns=2, power=(0, 1.1), school="fire")]
 
 
-@boss("What's Eating the Blossom")
+@boss("The Blossom Eater")
 class WhatsEatingTheBlossom(Patterned):
     KIT = (0.62, 1.05)
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("It stops chewing. It looks round at you with every one of its eyes, and there's a rustle, all through the leaves, and it's the little ones coming to see what there is.",
                    "It's got a petal hanging out of its mouth, and it's as long as a sail. There are four left. It looks at them, and it looks at you.")
     MECHS = [M("blow", "Has a Bite", at="tank", every=(5, 5), first=3, turns=2, power=(0.9, 1.9), spill=(0.2, 0.4)), M("hold", "Spins You Up", every=(7, 6), first=4, count=(1, 1), turns=(2, 2), power=(0.1, 0.3), school="nature"),
-             M("summon", "The Little Ones Come", phase=2, every=(8, 7), first=1, creature="Leaf Mite, Well Fed", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)), M("ramp", "Still Hungry", phase=3, per=(4, 5), cap=(4, 5)),
+             M("summon", "The Little Ones Come", phase=2, every=(8, 7), first=1, creature="Fat Leaf Mite", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)), M("ramp", "Still Hungry", phase=3, per=(4, 5), cap=(4, 5)),
              M("soak", "Green All Over", heroic=True, every=(0, 7), first=5, turns=2, power=(0, 1.6), school="nature")]
 
 
-@boss("The Squirrel Who Remembers Where")
+@boss("The Hoarding Squirrel")
 class TheSquirrel(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
@@ -63,7 +63,7 @@ class TheSquirrel(Patterned):
              M("ramp", "Remembers Where Everything Is", phase=2, per=(4, 5), cap=(5, 5))]
 
 
-@boss("The One Who's Been Counting")
+@boss("The Counting Beast")
 class TheCounter(Patterned):
     KIT = (0.85, 0.96)
     MECHS = [M("cast", "Loses Its Place", every=(6, 5), first=3, window=2, power=(0.3, 0.88), punish=(3, 9)), M("row", "Throws the Hazels", every=(5, 4), first=2, turns=2, power=(0.4, 1.1)), M("ramp", "Starts Again From One", heroic=True, per=(0, 5), cap=(0, 5))]

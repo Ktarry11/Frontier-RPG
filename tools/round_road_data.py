@@ -27,50 +27,50 @@ def _m(template, lo, hi, sprite, shape, school, names, where=ROAD, mult=None):
 
 ROSTER = {
     # ---------------------------------------------------------------- Wendway
-    "Cedar Stump, Out for a Walk": _m("elemental_bruiser", 22, 23, "rr_cedar_stump", "bruiser", "nature", ["Root in the Path", "Leans", "Four Hundred Rings"]),
+    "Walking Cedar Stump": _m("elemental_bruiser", 22, 23, "rr_cedar_stump", "bruiser", "nature", ["Root in the Path", "Leans", "Four Hundred Rings"]),
     "White Fox on the Wall": _m("beast_fast", 22, 23, "rr_white_fox", "beast", "fire", ["Nips", "Pale Fire", "Wasn't There a Minute Ago"]),
     "Raccoon Dog in a Hat": _m("humanoid_rogue", 22, 23, "rr_raccoon_dog", "warrior", "physical", ["Flask to the Ear", "Sells You a Leaf", "Drums on Its Stomach"]),
-    "Macaque With Your Staff": _m("beast_fast", 22, 23, "rr_macaque", "beast", "physical", ["Pokes You With It", "Shows Its Teeth", "Up a Tree"]),
+    "Staff-Stealing Macaque": _m("beast_fast", 22, 23, "rr_macaque", "beast", "physical", ["Pokes You With It", "Shows Its Teeth", "Up a Tree"]),
     "Moss-Back Boar": _m("beast_large", 22, 23, "rr_moss_boar", "beast", "physical", ["Straight Down the Rows", "Gores", "Sheds a Fern"]),
-    "Umbrella Nobody Came Back For": _m("elemental_caster", 23, 24, "rr_umbrella", "caster", "frost", ["Hops", "Shuts on You", "One Wet Eye"]),
+    "Forgotten Umbrella": _m("elemental_caster", 23, 24, "rr_umbrella", "caster", "frost", ["Hops", "Shuts on You", "One Wet Eye"]),
     "River Child": _m("humanoid_rogue", 23, 24, "rr_river_imp", "warrior", "frost", ["Pulls You Under", "Beautiful Manners", "Mustn't Spill"]),
     "Gorge Salamander": _m("beast_large", 23, 24, "rr_salamander", "beast", "nature", ["Wide Mouth", "Slime", "Looks Like a Rock"]),
-    "Mountain Goblin, Very Proud": _m("humanoid_warrior", 24, 25, "rr_mountain_goblin", "warrior", "nature", ["Feather Fan", "Knocks You Down the Hill", "Tells You That You're Doing It Wrong"]),
+    "Proud Mountain Goblin": _m("humanoid_warrior", 24, 25, "rr_mountain_goblin", "warrior", "nature", ["Feather Fan", "Knocks You Down the Hill", "Tells You That You're Doing It Wrong"]),
     "Three-Legged Crow": _m("beast_fast", 23, 24, "rr_three_crow", "beast", "physical", ["Three Sets of Claws", "Knows the Way", "Out of the Sun"]),
     "Cliff Serow": _m("beast_large", 23, 24, "rr_serow", "beast", "physical", ["Short Horns", "Goes Straight Up", "Stares at You"]),
-    "Sandals, Worn Through": _m("elemental_bruiser", 24, 25, "rr_sandal_beast", "bruiser", "physical", ["Nine Hundred Miles", "Left, Right", "Straw in Your Eyes"]),
+    "Worn-Out Sandals": _m("elemental_bruiser", 24, 25, "rr_sandal_beast", "bruiser", "physical", ["Nine Hundred Miles", "Left, Right", "Straw in Your Eyes"]),
     "Walker With No Face": _m("undead_basic", 24, 25, "rr_mist_pilgrim", "bruiser", "shadow", ["Asks You the Way", "Walks Through You", "Little Bell"]),
-    "Lantern That Got Up": _m("elemental_bruiser", 24, 25, "rr_walking_lantern", "bruiser", "fire", ["Stone Arm", "Opens Its Shutter", "Been Lit All Night"]),
-    "The Raccoon Dog Who Sold You That": _m("humanoid_rogue", 23, 23, "rr_sold_you_that", "rare", "physical", ["It Was a Leaf the Whole Time", "Turns Into a Kettle", "No Refunds", "Gets Away With It"], mult=1.6),
-    "Longer Than the Bridge": _m("vermin_sneaky", 25, 25, "rr_centipede", "rare", "nature", ["All of Its Feet at Once", "Round the Mountain Seven Times", "Venom", "Hates Spit"], mult=1.7),
-    "Somebody Very Small in a Big Hat": _m("elemental_caster", 24, 24, "rr_rain_child", "rare", "frost", ["Tilts the Hat", "Tofu", "It Starts to Rain", "Follows You Home"], mult=1.6),
+    "Walking Lantern": _m("elemental_bruiser", 24, 25, "rr_walking_lantern", "bruiser", "fire", ["Stone Arm", "Opens Its Shutter", "Been Lit All Night"]),
+    "The Raccoon Dog Peddler": _m("humanoid_rogue", 23, 23, "rr_sold_you_that", "rare", "physical", ["It Was a Leaf the Whole Time", "Turns Into a Kettle", "No Refunds", "Gets Away With It"], mult=1.6),
+    "The Bridge Serpent": _m("vermin_sneaky", 25, 25, "rr_centipede", "rare", "nature", ["All of Its Feet at Once", "Round the Mountain Seven Times", "Venom", "Hates Spit"], mult=1.7),
+    "Small Spirit in a Big Hat": _m("elemental_caster", 24, 24, "rr_rain_child", "rare", "frost", ["Tilts the Hat", "Tofu", "It Starts to Rain", "Follows You Home"], mult=1.6),
     # ---------------------------------------------------------------- the Eighty-Eighth
-    "Walker Who Nearly Got There": _m("undead_basic", 24, 25, "rr_nearly_there", "bruiser", "shadow", ["Knocks on the Floor", "So Close", "Won't Sit Down"], LAST),
+    "Exhausted Pilgrim": _m("undead_basic", 24, 25, "rr_nearly_there", "bruiser", "shadow", ["Knocks on the Floor", "So Close", "Won't Sit Down"], LAST),
     "Temple Lantern": _m("elemental_bruiser", 24, 25, "rr_temple_lantern", "bruiser", "fire", ["Burns Low", "Falls on You", "Hot Stone"], LAST),
-    "Bundle That Nobody Wanted": _m("elemental_bruiser", 24, 25, "rr_bundle", "bruiser", "physical", ["Flops", "Old Rope", "Something Sharp in the Bottom"], LAST),
+    "Unwanted Bundle": _m("elemental_bruiser", 24, 25, "rr_bundle", "bruiser", "physical", ["Flops", "Old Rope", "Something Sharp in the Bottom"], LAST),
     "Hornet in the Rafters": _m("vermin_sneaky", 24, 25, "rr_hornet", "beast", "nature", ["Sting", "Clicks Its Jaws", "Drops on You"], LAST),
-    "The One Who Says Ah": _m("humanoid_warrior", 24, 24, "rr_boss_open_mouth", "boss", "fire", ["Thunder Club", "Stamps", "Mouth Wide Open"], LAST, 2.4),
-    "The One Who Says Um": _m("humanoid_warrior", 24, 24, "rr_boss_shut_mouth", "boss", "frost", ["Flat of the Hand", "Grinds His Teeth", "Mouth Shut Tight"], LAST, 2.4),
-    "Everything They Were Carrying": _m("elemental_bruiser", 25, 25, "rr_boss_bundles", "boss", "physical", ["Trunk Lid", "Trailing Rope", "All of It at Once"], LAST, 2.5),
-    "The Bell Nobody's Rung": _m("elemental_caster", 25, 25, "rr_boss_bell", "boss", "nature", ["Bronze Lip", "Still Ringing", "Longing"], LAST, 2.5),
-    "Everybody's Staff": _m("elemental_bruiser", 26, 26, "rr_boss_staffs", "boss", "holy", ["Ten Thousand Knocks", "Splinters", "The Light Where Its Heart Is"], LAST, 2.7),
-    "The Landlady, Who'd Rather You Stayed": _m("humanoid_caster", 26, 26, "rr_long_neck", "boss", "shadow", ["Tea, Too Hot", "Over Your Shoulder", "Turns Down the Lamp"], LAST, 2.6),
+    "The Temple Guard Agyo": _m("humanoid_warrior", 24, 24, "rr_boss_open_mouth", "boss", "fire", ["Thunder Club", "Stamps", "Mouth Wide Open"], LAST, 2.4),
+    "The Temple Guard Ungyo": _m("humanoid_warrior", 24, 24, "rr_boss_shut_mouth", "boss", "frost", ["Flat of the Hand", "Grinds His Teeth", "Mouth Shut Tight"], LAST, 2.4),
+    "The Walking Baggage": _m("elemental_bruiser", 25, 25, "rr_boss_bundles", "boss", "physical", ["Trunk Lid", "Trailing Rope", "All of It at Once"], LAST, 2.5),
+    "The Unrung Bell": _m("elemental_caster", 25, 25, "rr_boss_bell", "boss", "nature", ["Bronze Lip", "Still Ringing", "Longing"], LAST, 2.5),
+    "The Pile of Staves": _m("elemental_bruiser", 26, 26, "rr_boss_staffs", "boss", "holy", ["Ten Thousand Knocks", "Splinters", "The Light Where Its Heart Is"], LAST, 2.7),
+    "The Landlady": _m("humanoid_caster", 26, 26, "rr_long_neck", "boss", "shadow", ["Tea, Too Hot", "Over Your Shoulder", "Turns Down the Lamp"], LAST, 2.6),
     # ---------------------------------------------------------------- the caves
     "Whirlpool Imp": _m("humanoid_rogue", 23, 24, "rr_whirl_imp", "warrior", "frost", ["Holds Your Ankles", "Laughs in Bubbles", "Cold Hands"], WHIRL),
     "Salamander From Further Down": _m("beast_large", 23, 24, "rr_deep_salamander", "beast", "nature", ["No Eyes", "Clamps On", "Rolls"], WHIRL),
-    "The Carp That Got Up the Falls": _m("beast_large", 24, 24, "rr_boss_carp", "boss", "frost", ["Slaps the Water", "Whiskers", "Nearly a Dragon"], WHIRL, 2.4),
+    "The Waterfall Carp": _m("beast_large", 24, 24, "rr_boss_carp", "boss", "frost", ["Slaps the Water", "Whiskers", "Nearly a Dragon"], WHIRL, 2.4),
     "Pantry Hornet": _m("vermin_sneaky", 24, 25, "rr_hornet", "beast", "nature", ["Sting", "Fat on Persimmons", "Gets in Your Collar"], KITCHEN),
     "Her Daughter-in-Law": _m("undead_basic", 24, 25, "rr_daughter", "caster", "shadow", ["Sweeps Up", "Doesn't Look at You", "Shakes Her Head"], KITCHEN),
     "The Old Woman With the Good Knife": _m("humanoid_warrior", 25, 25, "rr_hag", "boss", "physical", ["Chops", "Wild White Hair", "Sniffs"], KITCHEN, 2.4),
 }
-HEAVY = {"The One Who Says Ah": "Brings It Down", "The One Who Says Um": "Claps", "Everything They Were Carrying": "Lets Go of It", "The Bell Nobody's Rung": "Comes Off the Beam", "Everybody's Staff": "All of Them Together", "The Landlady, Who'd Rather You Stayed": "Tucks You In",
-         "The Carp That Got Up the Falls": "Goes Under You", "The Old Woman With the Good Knife": "Two-Handed"}
-HEROIC_ONLY = ("The Landlady, Who'd Rather You Stayed",)
+HEAVY = {"The Temple Guard Agyo": "Brings It Down", "The Temple Guard Ungyo": "Claps", "The Walking Baggage": "Lets Go of It", "The Unrung Bell": "Comes Off the Beam", "The Pile of Staves": "All of Them Together", "The Landlady": "Tucks You In",
+         "The Waterfall Carp": "Goes Under You", "The Old Woman With the Good Knife": "Two-Handed"}
+HEROIC_ONLY = ("The Landlady",)
 TABLES = {
-    ROAD: {"open_zone": {"White Fox on the Wall": 3, "Raccoon Dog in a Hat": 3, "Cedar Stump, Out for a Walk": 3}, "subzones": {
-        "Number One": None, "The Cedar Mile": {"Cedar Stump, Out for a Walk": 5, "White Fox on the Wall": 4}, "The Tea Hills": {"Moss-Back Boar": 5, "White Fox on the Wall": 2, "Raccoon Dog in a Hat": 3, "The Raccoon Dog Who Sold You That": 0},
-        "The Hot Water": {"Macaque With Your Staff": 6, "Raccoon Dog in a Hat": 3}, "The Vine Bridge": {"River Child": 5, "Gorge Salamander": 4, "Longer Than the Bridge": 0}, "The Red Valley": {"Mountain Goblin, Very Proud": 5, "Three-Legged Crow": 4},
-        "The Cape": {"Cliff Serow": 5, "Umbrella Nobody Came Back For": 3, "Somebody Very Small in a Big Hat": 0}, "Eighty-Seven": {"Sandals, Worn Through": 6, "Umbrella Nobody Came Back For": 3}, "The Steps": {"Walker With No Face": 5, "Lantern That Got Up": 5}}},
+    ROAD: {"open_zone": {"White Fox on the Wall": 3, "Raccoon Dog in a Hat": 3, "Walking Cedar Stump": 3}, "subzones": {
+        "Number One": None, "The Cedar Mile": {"Walking Cedar Stump": 5, "White Fox on the Wall": 4}, "The Tea Hills": {"Moss-Back Boar": 5, "White Fox on the Wall": 2, "Raccoon Dog in a Hat": 3, "The Raccoon Dog Peddler": 0},
+        "The Hot Water": {"Staff-Stealing Macaque": 6, "Raccoon Dog in a Hat": 3}, "The Vine Bridge": {"River Child": 5, "Gorge Salamander": 4, "The Bridge Serpent": 0}, "The Red Valley": {"Proud Mountain Goblin": 5, "Three-Legged Crow": 4},
+        "The Cape": {"Cliff Serow": 5, "Forgotten Umbrella": 3, "Small Spirit in a Big Hat": 0}, "Eighty-Seven": {"Worn-Out Sandals": 6, "Forgotten Umbrella": 3}, "The Steps": {"Walker With No Face": 5, "Walking Lantern": 5}}},
 }
 _N = {"herb_bruiseweed": 3, "herb_wild_steelbloom": 2, "herb_kingsblood": 2, "ore_tin": 3, "ore_iron": 3, "ore_silver": 2, "ore_coal": 1}
 NODES = {"wendway": {"slots": 26, "active_percent": 0.42, "table": _N}}
@@ -86,29 +86,29 @@ def _w(k):
 
 
 POOLS = {
-    "The Raccoon Dog Who Sold You That": [("Leaf Cloak", "back", "of the Defender", _a("cloth"), S), ("Tailed Kettle", "off_hand", "of the Restorer", None, H), ("Bill of Sale", "neck", "of the Monkey", None, A), ("Genuine Silk Sash", "waist", "of the Sorcerer", _a("cloth"), I)],
-    "Longer Than the Bridge": [("One Plate of Very Many", "chest", "of the Champion", _a("mail"), S), ("Hundredth Boot", "feet", "of the Tiger", _a("mail"), A), ("Spit-Strung Bow", "ranged", "of the Hunt", _w("bow"), A), ("Seven-Loop Ring", "ring", "of the Prophet", None, H)],
-    "Somebody Very Small in a Big Hat": [("The Big Hat", "head", "of the Prophet", _a("cloth"), H), ("Following Rain Cloak", "back", "of the Monkey", _a("cloth"), A), ("Red Clay Lantern", "off_hand", "of the Sorcerer", None, I), ("Tofu Knife", "main_hand", "of the Tiger", _w("dagger"), A)],
-    "The One Who Says Ah": [("Left-Hand Thunder Club", "main_hand", "of the Champion", _w("mace_1h"), S), ("Red-Lacquered Shoulders", "shoulder", "of the Defender", _a("plate"), S), ("Inhaling Pendant", "neck", "of the Sorcerer", None, I), ("Gatekeeper's Bare Feet", "feet", "of the Tiger", _a("leather"), A)],
-    "The One Who Says Um": [("Flat Blue Hand", "hands", "of the Defender", _a("plate"), S), ("Exhaling Pendant", "neck", "of the Prophet", None, H), ("Shut-Mouth Mask", "head", "of the Monkey", _a("leather"), A), ("Right-Hand Splinter", "ranged", "of the Invoker", _w("wand"), I)],
-    "Everything They Were Carrying": [("Bundle Rope Belt", "waist", "of the Champion", _a("plate"), S), ("Sunday Best Coat", "chest", "of the Tiger", _a("leather"), A), ("Stickered Trunk Lid", "off_hand", "of the Defender", _w("shield"), S), ("Well-Bottom Pendant", "neck", "of the Restorer", None, H)],
-    "The Bell Nobody's Rung": [("Bell Rope Sash", "waist", "of the Prophet", _a("cloth"), H), ("Bronze Bell Striker", "two_hand", "of the Champion", _w("mace_2h"), S), ("Grasping Hand Gloves", "hands", "of the Invoker", _a("cloth"), I), ("Clear Note Bracers", "wrist", "of the Eagle", _a("plate"), "str_int_hybrid")],
-    "Everybody's Staff": [("Pilgrim's Walking Staff", "two_hand", "of the Restorer", _w("staff"), H), ("Twin Travelers' Spear", "two_hand", "of the Hunt", _w("polearm"), A), ("Pilgrim's Stamped Coat", "chest", "of the Sorcerer", _a("cloth"), I), ("Four-Lined Hat", "head", "of the Champion", _a("plate"), S)],
-    "The Landlady, Who'd Rather You Stayed": [("Bathhouse Yukata", "chest", "of the Prophet", _a("cloth"), H), ("Room Forty-Four Key", "neck", "of the Tiger", None, A), ("Very Long Scarf", "back", "of the Defender", _a("cloth"), S), ("Tea-Whisk Wand", "ranged", "of the Sorcerer", _w("wand"), I)],
-    "The Carp That Got Up the Falls": [("Climbing Dragon Scale", "off_hand", "of the Champion", _w("shield"), S), ("Whirlpool Ring", "ring", "of the Sorcerer", None, I), ("Whisker-Wrapped Grips", "hands", "of the Tiger", _a("leather"), A), ("Leggings of the Hundredth Try", "legs", "of the Eagle", _a("mail"), Y)],
+    "The Raccoon Dog Peddler": [("Leaf Cloak", "back", "of the Defender", _a("cloth"), S), ("Tailed Kettle", "off_hand", "of the Restorer", None, H), ("Bill of Sale", "neck", "of the Monkey", None, A), ("Genuine Silk Sash", "waist", "of the Sorcerer", _a("cloth"), I)],
+    "The Bridge Serpent": [("One Plate of Very Many", "chest", "of the Champion", _a("mail"), S), ("Hundredth Boot", "feet", "of the Tiger", _a("mail"), A), ("Spit-Strung Bow", "ranged", "of the Hunt", _w("bow"), A), ("Seven-Loop Ring", "ring", "of the Prophet", None, H)],
+    "Small Spirit in a Big Hat": [("The Big Hat", "head", "of the Prophet", _a("cloth"), H), ("Following Rain Cloak", "back", "of the Monkey", _a("cloth"), A), ("Red Clay Lantern", "off_hand", "of the Sorcerer", None, I), ("Tofu Knife", "main_hand", "of the Tiger", _w("dagger"), A)],
+    "The Temple Guard Agyo": [("Left-Hand Thunder Club", "main_hand", "of the Champion", _w("mace_1h"), S), ("Red-Lacquered Shoulders", "shoulder", "of the Defender", _a("plate"), S), ("Inhaling Pendant", "neck", "of the Sorcerer", None, I), ("Gatekeeper's Bare Feet", "feet", "of the Tiger", _a("leather"), A)],
+    "The Temple Guard Ungyo": [("Flat Blue Hand", "hands", "of the Defender", _a("plate"), S), ("Exhaling Pendant", "neck", "of the Prophet", None, H), ("Shut-Mouth Mask", "head", "of the Monkey", _a("leather"), A), ("Right-Hand Splinter", "ranged", "of the Invoker", _w("wand"), I)],
+    "The Walking Baggage": [("Bundle Rope Belt", "waist", "of the Champion", _a("plate"), S), ("Sunday Best Coat", "chest", "of the Tiger", _a("leather"), A), ("Stickered Trunk Lid", "off_hand", "of the Defender", _w("shield"), S), ("Well-Bottom Pendant", "neck", "of the Restorer", None, H)],
+    "The Unrung Bell": [("Bell Rope Sash", "waist", "of the Prophet", _a("cloth"), H), ("Bronze Bell Striker", "two_hand", "of the Champion", _w("mace_2h"), S), ("Grasping Hand Gloves", "hands", "of the Invoker", _a("cloth"), I), ("Clear Note Bracers", "wrist", "of the Eagle", _a("plate"), "str_int_hybrid")],
+    "The Pile of Staves": [("Pilgrim's Walking Staff", "two_hand", "of the Restorer", _w("staff"), H), ("Twin Travelers' Spear", "two_hand", "of the Hunt", _w("polearm"), A), ("Pilgrim's Stamped Coat", "chest", "of the Sorcerer", _a("cloth"), I), ("Four-Lined Hat", "head", "of the Champion", _a("plate"), S)],
+    "The Landlady": [("Bathhouse Yukata", "chest", "of the Prophet", _a("cloth"), H), ("Room Forty-Four Key", "neck", "of the Tiger", None, A), ("Very Long Scarf", "back", "of the Defender", _a("cloth"), S), ("Tea-Whisk Wand", "ranged", "of the Sorcerer", _w("wand"), I)],
+    "The Waterfall Carp": [("Climbing Dragon Scale", "off_hand", "of the Champion", _w("shield"), S), ("Whirlpool Ring", "ring", "of the Sorcerer", None, I), ("Whisker-Wrapped Grips", "hands", "of the Tiger", _a("leather"), A), ("Leggings of the Hundredth Try", "legs", "of the Eagle", _a("mail"), Y)],
     "The Old Woman With the Good Knife": [("The Good Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Bloodstained Kitchen Apron", "chest", "of the Champion", _a("mail"), S), ("White Hair Cord", "neck", "of the Invoker", None, I), ("Daughter-in-Law's Slippers", "feet", "of the Prophet", _a("cloth"), H)],
 }
 LORE = {
     LAST: "There are eighty-eight temples on the road, and this is the last one, and it's where you leave your staff. It came through on the first night with everybody else, only it came through higher up. Four thousand staffs were leaning on the walls. Nobody's come for four years to leave another one, and they've noticed.",
     WHIRL: "The tide goes one way through the strait and the other way back, and where they meet, it turns. You can stand on the cape and look right down the hole. There's a cave behind the falling water, and a fish has been trying to get up it for longer than there's been a road.",
     KITCHEN: "Every mountain pass has got a hut with a light on, and an old woman, and a pot. She's ever so pleased to see you. She'll be busy in the back for a minute, and she'll ask you not to look in the other room.",
-    "The One Who Says Ah": "There are two of them at every gate. This one's got his mouth open, and it's the first sound that there ever was. He's meant to keep the wrong people out. He can't remember what the right ones looked like.",
-    "The One Who Says Um": "The other one's got his mouth shut, and it's the last sound. Between the two of them they've said everything. They've been carved from the one tree, and they've never seen each other's faces.",
-    "Everything They Were Carrying": "You're supposed to put it down, at the end. People brought all sorts, in bundles, on their backs, for seven hundred miles: ashes, and letters, and things that they'd said to their sons. They set them down here, and they went home lighter, and nobody ever thought about where it went.",
-    "The Bell Nobody's Rung": "You ring it when you come in, so that they'll know you're here. It's hung there for four years, and it's listened to them all going past at the bottom of the hill. It'd give anything for somebody to pull the rope.",
-    "Everybody's Staff": "Your staff walks with you. It's the first one who ever walked the road, and he's next to you the whole way. Then you get to the end, and you lean him on the wall, and you go home. It isn't angry. There are four thousand of him in there, and he only wanted to know if anybody was ever going to come back.",
-    "The Landlady, Who'd Rather You Stayed": "It's such a nice inn. There's a bath, and there's supper, and the bed's been turned down. You could go on in the morning. You've been saying that for a while, now, and she's never looked at the clock.",
-    "The Carp That Got Up the Falls": "If a carp can get to the top of the falls, then it turns into a dragon. Everybody knows that. This one's got the whiskers, and it's got one of the horns. It's always the last ten feet.",
+    "The Temple Guard Agyo": "There are two of them at every gate. This one's got his mouth open, and it's the first sound that there ever was. He's meant to keep the wrong people out. He can't remember what the right ones looked like.",
+    "The Temple Guard Ungyo": "The other one's got his mouth shut, and it's the last sound. Between the two of them they've said everything. They've been carved from the one tree, and they've never seen each other's faces.",
+    "The Walking Baggage": "You're supposed to put it down, at the end. People brought all sorts, in bundles, on their backs, for seven hundred miles: ashes, and letters, and things that they'd said to their sons. They set them down here, and they went home lighter, and nobody ever thought about where it went.",
+    "The Unrung Bell": "You ring it when you come in, so that they'll know you're here. It's hung there for four years, and it's listened to them all going past at the bottom of the hill. It'd give anything for somebody to pull the rope.",
+    "The Pile of Staves": "Your staff walks with you. It's the first one who ever walked the road, and he's next to you the whole way. Then you get to the end, and you lean him on the wall, and you go home. It isn't angry. There are four thousand of him in there, and he only wanted to know if anybody was ever going to come back.",
+    "The Landlady": "It's such a nice inn. There's a bath, and there's supper, and the bed's been turned down. You could go on in the morning. You've been saying that for a while, now, and she's never looked at the clock.",
+    "The Waterfall Carp": "If a carp can get to the top of the falls, then it turns into a dragon. Everybody knows that. This one's got the whiskers, and it's got one of the horns. It's always the last ten feet.",
     "The Old Woman With the Good Knife": "She's got lovely manners. She's put another log on, she's told you to warm your feet. She did look in the other room herself, once, a long time ago, and she's never been able to say what she did it for.",
 }
 TOWN = dict(

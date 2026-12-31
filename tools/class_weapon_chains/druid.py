@@ -83,11 +83,11 @@ DROPS = {
 }
 CREATURES = {
     "Haelorn, the Grieving Stag": ("beast_large", 61, 2.2, "ps_giant_elk", "boss", "nature", ["Antlers Full of Trees", "Creeping Rose", "Calls for Him Again"], "Lowers His Whole Head"),
-    "Bramble, Who Can't Find Him": ("beast_large", 61, 2.2, "th_root_bear", "boss", "physical", ["Digs Through You", "Furrowed Hide", "Roars at Nobody"], "Both Paws Down"),
+    "Bramble, the Lost Dog": ("beast_large", 61, 2.2, "th_root_bear", "boss", "physical", ["Digs Through You", "Furrowed Hide", "Roars at Nobody"], "Both Paws Down"),
 }
-TUNE = {"Haelorn, the Grieving Stag": (1.6, 2.7), "Bramble, Who Can't Find Him": (1.6, 2.7)}
+TUNE = {"Haelorn, the Grieving Stag": (1.6, 2.7), "Bramble, the Lost Dog": (1.6, 2.7)}
 FIGHTS = [
-    dict(id="clw_gardens_children", zone=HE, at=(97, 36), radius=6, level=60, trial="twins", where="the garden at Seradane", tune={"health": 2.5, "damage": 5.6}, waves=[["Haelorn, the Grieving Stag"]], twin="Bramble, Who Can't Find Him",
+    dict(id="clw_gardens_children", zone=HE, at=(97, 36), radius=6, level=60, trial="twins", where="the garden at Seradane", tune={"health": 2.5, "damage": 5.6}, waves=[["Haelorn, the Grieving Stag"]], twin="Bramble, the Lost Dog",
          intro="They're on either side of a doorway with nothing in it. The stag's got his head down, and the bear's up on his hind legs, and neither of them has noticed that they're both crying.",
          won="You put the staff back in the ground, and the door opens. There's a great deal of roaring coming out of it, about somebody hitting too early, and then a quiet, tired voice says, \"Stop fighting and just pull already.\" The bear's ears go up. The stag's already running.",
          trial_words={"title": "Which of them's worse hurt", "left": "Bramble", "even": "Even", "right": "Haelorn", "apart_name": "Seeing Red", "apart": "{who} can see that the other one's losing, and goes wild!",

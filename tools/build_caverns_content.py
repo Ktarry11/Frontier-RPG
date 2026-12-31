@@ -52,7 +52,7 @@ ROSTER = {
     "Kevin": _m("beast_large", "raptor_3", "rare", "physical", ["Kevin's Bite", "Kevin Bites Again", "Won't Let Go", "Everybody Knows Kevin"], SHORE, 1.9),
     "Bother": _m("beast_fast", "cv_fever_bird", "rare", "nature", ["Peck", "Peck on the Same Spot", "Stolen Hat", "Oh, Bother"], SHORE, 1.9),
     "One Toe Too Many": _m("beast_large", "cv_roller", "rare", "physical", ["Six-Toed Kick", "Heavy Landing", "Flattened", "It Had Meant to Stop at Five"], SHORE, 1.9),
-    "The Mother of Everything Small": _m("beast_large", "cv_moth_bear", "rare", "nature", ["Patient Claw", "All of Them at Once", "Fetched Back", "Not Near the Nursery"], SHORE, 1.9),
+    "Mother of Vermin": _m("beast_large", "cv_moth_bear", "rare", "nature", ["Patient Claw", "All of Them at Once", "Fetched Back", "Not Near the Nursery"], SHORE, 1.9),
     # ================================================================ the Unfinished Hills
     "Rough Cut": _m("elemental_bruiser", "golem_stone_2", "bruiser", "physical", ["Square Fist", "Shoulder Barge", "Knocked Flat"], HILLS),
     "Block-Hauler": _m("elemental_bruiser", "cs_hauling_golem", "bruiser", "physical", ["Swung Block", "Set Down Hard", "In the Way"], HILLS),
@@ -77,7 +77,7 @@ ROSTER = {
     "The Best Dancer": _m("humanoid_rogue", "scholo_boss_noble_lady", "rare", "shadow", ["First Dance", "Spun Round", "Led by the Wrist", "She Hasn't Sat Down for Nine Days"], LANTERN, 1.9),
     "Old Snips": _m("elemental_bruiser", "cs_grove_treant", "rare", "nature", ["Snip", "Snip, Snip", "Shaped", "There's a Bird Nesting in Him"], LANTERN, 1.9),
     "The Lake's Own": _m("beast_large", "az_serpent_hatchling", "rare", "frost", ["Older Than the Lake", "The Moon Goes Out", "Held in the Deep End", "They Dug It Around Him"], LANTERN, 1.9),
-    "Lord Verrin, Who Feels Marvellous": _m("humanoid_warrior", "scholo_boss_noble_lord", "rare", "shadow", ["A Firm Handshake", "Never Better", "Look at This!", "He Was Dead in the Spring"], LANTERN, 1.9),
+    "Lord Verrin": _m("humanoid_warrior", "scholo_boss_noble_lord", "rare", "shadow", ["A Firm Handshake", "Never Better", "Look at This!", "He Was Dead in the Spring"], LANTERN, 1.9),
     # ================================================================ the Moon Road
     "Road Sentinel": _m("elemental_bruiser", "ae_sentinel", "warrior", "arcane", ["Halt", "Moon-Glass Blade", "Turned Back"], ROAD),
     "Eclipse Shade": _m("undead_caster", "cs_mirror_shade", "caster", "shadow", ["A Bit Darker", "Thirteenth Night", "Counted Out"], ROAD),
@@ -100,7 +100,7 @@ ROSTER = {
     "Quiet Coast Crawler": _m("beast_large", "crab_giant_1", "bruiser", "physical", ["Slow Pincer", "Sideways, Fast", "Shut Tight"], QUIET),
     "Thunder Ridge Longtail": _m("beast_large", "basilisk", "bruiser", "nature", ["Tail", "Static in the Teeth", "Numb"], QUIET),
     "The Welcoming Party": _m("undead_caster", "scholo_ghost_servant", "rare", "shadow", ["There You Are", "We Kept You a Plate", "Come In Out of the Dark", "They've Been Waiting for Years"], QUIET, 1.9),
-    "Somebody's Dog": _m("beast_fast", "az_ghost_hound", "rare", "shadow", ["Won't Fetch", "Jumped Up At", "Pulled by the Sleeve", "He's Still Listening for the Door"], QUIET, 1.9),
+    "Stray Dog": _m("beast_fast", "az_ghost_hound", "rare", "shadow", ["Won't Fetch", "Jumped Up At", "Pulled by the Sleeve", "He's Still Listening for the Door"], QUIET, 1.9),
     "Old Unhunted": _m("beast_large", "boar_4", "rare", "physical", ["Tusks to the Ground", "Nobody Ever Came", "Through the Fence", "Forty Years Without a Scratch"], QUIET, 1.9),
     "The Man With the List": _m("undead_warrior", "pl_darrowshire_ghost", "rare", "shadow", ["You're Not On Here", "Crossed Through", "Read Out Twice", "It Has Everybody's Name On It"], QUIET, 1.9),
 }
@@ -115,7 +115,7 @@ def _t(*rows):
 
 TABLES = {
     SHORE: {"open_zone": _t(("Lesser Thrumble", 4), ("Thrumble", 3), ("Mossback Wander", 3), ("Fernstalker", 2)), "subzones": {
-        "The Unnamed Door": None, "The Ring of First Fire": None, "The Nursery": {"Mossback Wander": 4, "Lesser Thrumble": 4, "The Mother of Everything Small": 0},
+        "The Unnamed Door": None, "The Ring of First Fire": None, "The Nursery": {"Mossback Wander": 4, "Lesser Thrumble": 4, "Mother of Vermin": 0},
         "The Warm Shallows": {"Tidepool Clatter": 5, "Wadewing": 3, "Bother": 0}, "The Tall Ferns": {"Fernstalker": 5, "Fever-Lit Moth": 3, "Kevin": 0},
         "The First Print": {"Wadewing": 4, "Thrumble": 3, "Fevered Thrumble": 3}, "The Prints": {"Fevered Thrumble": 3, "Wadewing": 3, "Lesser Thrumble": 3, "One Toe Too Many": 0},
         "The Hill Road": {"Mossback Wander": 4, "Fernstalker": 3}}},
@@ -126,7 +126,7 @@ TABLES = {
         "The Plumb Line": {"Plumb Wisp": 5, "Fevered Clay": 3, "Off by an Inch": 0}, "The Dry Bed": {"Fevered Clay": 4, "Half a Ram": 3}}},
     LANTERN: {"open_zone": _t(("Lamp-Drunk Moth", 4), ("Rosewalk Saber", 3), ("Clipped Warden", 3)), "subzones": {
         "The Moonlit Door": None, "The Festival Green": None, "The Moon": {"Canal Serpent": 5, "Lamp-Drunk Moth": 3, "The Lake's Own": 0},
-        "The Terraces": {"Clipped Warden": 4, "Garden Engine": 3, "Fever-Bright Footman": 2, "Lord Verrin, Who Feels Marvellous": 0}, "The Night Farms": {"Lamp-Drunk Moth": 4, "Rosewalk Saber": 3, "Fever-Bright Footman": 2},
+        "The Terraces": {"Clipped Warden": 4, "Garden Engine": 3, "Fever-Bright Footman": 2, "Lord Verrin": 0}, "The Night Farms": {"Lamp-Drunk Moth": 4, "Rosewalk Saber": 3, "Fever-Bright Footman": 2},
         "The Glasshouses": {"Garden Engine": 5, "Lamp-Drunk Moth": 3}, "The West Gardens": {"Clipped Warden": 5, "Rosewalk Saber": 3, "Old Snips": 0},
         "The Outer Gate": {"Fever-Bright Guest": 4, "Fever-Bright Footman": 4}, "The Rose Walk": {"Rosewalk Saber": 4, "Fever-Bright Guest": 4, "The Best Dancer": 0}}},
     ROAD: {"open_zone": _t(("Eclipse Shade", 4), ("Garden Saber", 3), ("Road Sentinel", 3)), "subzones": {
@@ -137,7 +137,7 @@ TABLES = {
     QUIET: {"open_zone": _t(("Fever-Struck Boar", 4), ("Fever-Struck Prowler", 3), ("Unarrived Traveller", 3)), "subzones": {
         "The Third Door": None, "Razor Hill": None, "Orgrimmar's Gate": {"Unarrived Watchman": 5, "Unarrived Traveller": 3, "The Man With the List": 0}, "The Valley": None, "The Crossroads": None,
         "The Outlines": {"Unarrived Builder": 5, "Unarrived Traveller": 4, "The Welcoming Party": 0}, "The Still Water": {"Fever-Struck Prowler": 4, "Fever-Struck Kodo": 4, "Old Unhunted": 0},
-        "The Southfury": {"Fever-Struck Boar": 4, "Quiet Coast Crawler": 3}, "The Quiet Coast": {"Quiet Coast Crawler": 5, "Unarrived Traveller": 3, "Somebody's Dog": 0},
+        "The Southfury": {"Fever-Struck Boar": 4, "Quiet Coast Crawler": 3}, "The Quiet Coast": {"Quiet Coast Crawler": 5, "Unarrived Traveller": 3, "Stray Dog": 0},
         "Thunder Ridge": {"Thunder Ridge Longtail": 5, "Fever-Struck Boar": 3}}},
 }
 
@@ -160,7 +160,7 @@ RARE_POOLS = {
                ("Speckled Egg", "off_hand", "of the Physician", None, H), ("Ring Out of the Nest", "ring", "of the Falcon", None, A)],
     "One Toe Too Many": [("Severed Giant Toe", "main_hand", "of the Berserker", _w("mace_1h"), S), ("Wide-Fitting Boots", "feet", "of the Ramparts", _a("plate"), S),
                          ("Muddy Print Belt", "waist", "of the Beastmaster", _a("mail"), A), ("Hoof-Bone Signet", "ring", "of the Champion", None, S)],
-    "The Mother of Everything Small": [("Nest-Lined Robe", "chest", "of the Lifebloom", _a("cloth"), H), ("Snail Shell Charm", "trinket", "of the Restorer", None, H),
+    "Mother of Vermin": [("Nest-Lined Robe", "chest", "of the Lifebloom", _a("cloth"), H), ("Snail Shell Charm", "trinket", "of the Restorer", None, H),
                                        ("Brooding Gloves", "hands", "of the Restorer", _a("leather"), H), ("Shell-Fragment Hauberk", "chest", "of the Stormcaller", _a("mail"), Y)],
     "Second Draft": [("Corrected Greatsword", "two_hand", "of the Executioner", _w("sword_2h"), S), ("Second-Draft Cowl", "head", "of the Archmage", _a("cloth"), I),
                      ("Rubbed-Out Girdle", "waist", "of the Soldier", _a("plate"), S), ("Inventor's Sketch", "trinket", "of the Hourglass", None, I)],
@@ -176,7 +176,7 @@ RARE_POOLS = {
                   ("Clipped-Leaf Shoulders", "shoulder", "of the Thornhide", _a("leather"), A), ("Snipped Paper Nest", "off_hand", "of the Hierophant", None, H)],
     "The Lake's Own": [("Moon-Swallower Scale Cloak", "back", "of the Torrent", _a("cloth"), I), ("Deep-End Greaves", "feet", "of the Sentinel", _a("plate"), S),
                        ("Lake-Eel Belt", "waist", "of the Dawn", _a("mail"), H), ("Queen's Lost Pearl", "ring", "of the Torrent", None, I)],
-    "Lord Verrin, Who Feels Marvellous": [("Verrin's Walking Stick", "two_hand", "of the Warmonger", _w("mace_2h"), S), ("Unbuttoned Dress Coat", "chest", "of the Champion", _a("plate"), S),
+    "Lord Verrin": [("Verrin's Walking Stick", "two_hand", "of the Warmonger", _w("mace_2h"), S), ("Unbuttoned Dress Coat", "chest", "of the Champion", _a("plate"), S),
                                           ("Verrin's Medicine Glass", "off_hand", "of the Witchfire", None, I), ("Loosened Signet", "ring", "of the Unbroken", None, S)],
     "First Through the Gap": [("Too-Early Axe", "two_hand", "of the Berserker", _w("axe_2h"), S), ("Gap-Scorched Leggings", "legs", "of the Pyre", _a("cloth"), I),
                               ("Doorway Helm", "head", "of the Ramparts", _a("plate"), S), ("Green-Lit Pendant", "neck", "of the Pyre", None, I)],
@@ -188,7 +188,7 @@ RARE_POOLS = {
                                   ("Gate-Key Bow", "ranged", "of the Longbow", _w("bow"), A), ("Promise Locket", "neck", "of the Nightstalker", None, A)],
     "The Welcoming Party": [("Warming Plate Shield", "off_hand", "of the Ramparts", _w("shield"), S), ("Guest-Room Slippers", "feet", "of the Archmage", _a("cloth"), I),
                             ("Night Lamp", "off_hand", "of the Moon", None, I), ("Embroidered Cloak", "back", "of the Physician", _a("cloth"), H)],
-    "Somebody's Dog": [("Chewed Leather Belt", "waist", "of the Nightstalker", _a("leather"), A), ("Stray's Collar", "neck", "of the Beastmaster", None, A),
+    "Stray Dog": [("Chewed Leather Belt", "waist", "of the Nightstalker", _a("leather"), A), ("Stray's Collar", "neck", "of the Beastmaster", None, A),
                        ("Fetching Stick", "main_hand", "of the Oracle", _w("mace_1h"), H), ("Doormat Shoulders", "shoulder", "of the Falcon", _a("mail"), A)],
     "Old Unhunted": [("Old Boar Tusk", "main_hand", "of the Champion", _w("sword_1h"), S), ("Unscratched Hide Leggings", "legs", "of the Lifebloom", _a("leather"), H),
                      ("Bristle-Backed Hood", "head", "of the Thornhide", _a("leather"), A), ("Fence-Breaker Gauntlets", "hands", "of the Warmonger", _a("plate"), S)],

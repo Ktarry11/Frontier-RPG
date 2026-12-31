@@ -41,7 +41,7 @@ TRASH_ACTIONS, TRASH_WIN = 5, 0.95
 #: else, the rises want 72, the High Rise wants 75, and Cairne wins half his fights with a party in full 75s. {boss: (the item level
 #: it's fitted at, the share that party wins, actions a member, the most its scripted hits are scaled)}
 _RISE, _HIGH = (72, 0.6, 20, 2.6), (75, 0.6, 21, 3.0)
-GOALS = {"The Lift-Warden": (69, 0.65, 19, 2.4), "Nahari, the Huntress Who Rises": (72, 0.5, 22, 2.6), "The Mourning Mother": (72, 0.5, 22, 2.6),
+GOALS = {"The Lift-Warden": (69, 0.65, 19, 2.4), "Nahari": (72, 0.5, 22, 2.6), "The Mourning Mother": (72, 0.5, 22, 2.6),
          "Neyani Gloomwalker, the Unbloomed": (72, 0.5, 22, 2.6), "Ixaveth, Mother of Hooks": (75, 0.55, 22, 3.0),
          "Cairne Bloodhoof, Unmade": (75, 0.5, 28, 3.0),
          # the Unwound Hours' hardest (Kyle, 23 Dec 2026: "Morrigan champion can be the hardest boss")
@@ -73,7 +73,7 @@ RAIDS = {
     "himmelhval": ("Himmelhval", [["Hrafnir Ironhook"], ["Harvestmaster Ulfgrim"], ["Sligra, the Lamprey Queen"], ["Jarnkett, the Chain Colossus"], ["Blodvarr, the Red Tide"], ["Perlind, the Pearl Warden"],
                                   ["Vargrind, the Iron Warden"], ["The Heart of Himmelhval"]]),
     "fallen_bluff": ("The Fallen Bluff", [["The Lift-Warden"], ["The Hungering Pack"], ["Skorrag the Tanner"],
-                                          ["Nahari, the Huntress Who Rises"], ["Oroken, the Strung Shaman"], ["The Vision-Drinker"],
+                                          ["Nahari"], ["Oroken, the Strung Shaman"], ["The Vision-Drinker"],
                                           ["The Mourning Mother"], ["The Choir of Elders"], ["The Ancestor-Engine"],
                                           ["Neyani Gloomwalker, the Unbloomed"], ["The Totem of Mouths"],
                                           ["Vorghast, the Butcher of the Bluff"], ["Ixaveth, Mother of Hooks"],
@@ -83,7 +83,7 @@ RAIDS = {
                           ["Shadow of Tethys"]]),
     "underforge": (UF, [["Skarnvald, the Gate-Thane"], ["Skald-Chief Vey'thrar"], ["The Foundry Sentinel"],
                         ["Calyx, the Living Crucible"], ["Corvane the Grafted"], ["Lancer Prime Kaedris"],
-                        ["Forgemaster Ilvane Ostra"], ["Thrundvar, the Engine That Hungers"]]),
+                        ["Forgemaster Ilvane Ostra"], ["Thrundvar"]]),
     "leviathans": (None, [["The Pale Shark"], ["The Lure"], ["Grandmother Coil"], ["The Bell Mother"], ["The Trench Ghost"],
                           ["The Walking Hill"], ["The Boiling Fist"]]),
     "t2_hunts": (None, [["Steingrund, the Walking Mountain"], ["Valkra, the Thunderbird"], ["Azhar of the Golden Mask"], ["Kagemori, the Moonlit Blade"], ["Amberis, the Hive Queen"], ["Cindrak, the Comet Drake"],

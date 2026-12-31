@@ -101,7 +101,7 @@ M.POOLS = {}
 #: gems out of the ore, one at most a swing
 VEINS = {"ore_upsand": [["gem_eclipse_moonstone", 0.10]], "ore_oxblood": [["gem_court_garnet", 0.12]]}
 #: the sand comes off whoever's been here too long, by name (entities/mob_materials.py)
-DROPS = {"upward_sand": {"creatures": ["Sea-Glass Swimmer", "Gust Left Over", "Minute Hand", "Lamp-Smoke", "Somebody's Footsteps", "Unarrived Traveller", "Unarrived Watchman", "The First Animal", "The Last Wave",
+DROPS = {"upward_sand": {"creatures": ["Sea-Glass Swimmer", "Leftover Gust", "Minute Hand", "Lamp-Smoke", "Ghostly Footsteps", "Unarrived Traveller", "Unarrived Watchman", "The First Animal", "The Last Wave",
                                        "Lord Aelthas of the Lanterns", "The Governor of Kalimdor", "The Farseer Who Noticed", "The Last Warchief", "Morrigan's Champion"],
                          "zones": ["The Stopped Sea", "The Quiet Azeroth", "The Hour That Stuck", "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Unnamed Shore", "The Lantern Provinces", "The Long Burning",
                                    "The Grown-Over City", "The Red Court"],
@@ -186,7 +186,7 @@ R.ENCHANTS = {
     "enchant_weapon_a_minute_ago": _e("Enchant Weapon: A Minute Ago", "weapon", 322, {}, "cvc_a_minute_ago", {"minute_dust": 14, "upward_sand": 4, "gem_eclipse_moonstone": 2}, None,
                                       {"trigger": "on_heal_cast", "chance": 10, "icd": 5, "smart_heal_pct": 25, "describe": "10% chance on each heal to put somebody back how they were a minute ago: your most wounded ally is healed for 25% as much. Can't happen again for 5 turns."}),
 }
-R.SEA_ENCHANT_FOUND = {"enchant_weapon_same_again": "The Keeper of the Stuck Hour", "enchant_weapon_a_minute_ago": "The Guest Who Brought It", "enchant_chest_borrowed_year": "The Ninth Dance", "enchant_ring_second_hand": "The Last Stroke"}
+R.SEA_ENCHANT_FOUND = {"enchant_weapon_same_again": "The Keeper of the Stuck Hour", "enchant_weapon_a_minute_ago": "The Sick Guest", "enchant_chest_borrowed_year": "The Ninth Dance", "enchant_ring_second_hand": "The Last Stroke"}
 
 _c, HOUR = R._c, 3600
 MEALS = {"cvc_meal_fern_stew": {"stamina": 22, "spirit": 18}, "cvc_meal_yesterdays_loaf": {"strength": 21, "agility": 21}, "cvc_meal_sunset_smelt": {"spell_power": 32, "intellect": 10}}

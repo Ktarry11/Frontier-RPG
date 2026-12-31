@@ -2,11 +2,11 @@
 Hand-built: the mythic wings of Thunvald's far north (docs/mythic_design.md, 28 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE TIN ROOM (212x170), The Long Store. It's where they put the labels on. It's four tins with their lids off, from above, and each one's bigger than the last.
-    The Label Shop    The Smallest Size    The Handy Size    The Family Size (1 The Label-Painter, Who'd Never Seen Her)    The Largest Size (2 The Whale on the Label)
+    The Label Shop    The Smallest Size    The Handy Size    The Family Size (1 The Label-Painter)    The Largest Size (2 The Whale on the Label)
 THE PIPE LOFT (176x190), The Drumhold. Before there was a hammer, they used to sing her to sleep. It's an organ, lying on its back: a keyboard as long as a street, and seven pipes.
-    The Keys    Seven Pipes, short to long    The Last Pipe (1 The Organist, Who Played Her to Sleep)    The Swell (2 The Lullaby, Which Nobody Finished)
+    The Keys    Seven Pipes, short to long    The Last Pipe (1 The Organist)    The Swell (2 The Lullaby)
 NUMBER THREE (160x200), The Long Audience. It's where the third in line went in, and he's still in there. It's a 3, with a gold line let into the floor for the whole of its length.
-    The Tail    The Bottom Turn    The Middle (1 Number Two, Who Hasn't Finished)    The Top Turn    The Other End (2 Number Three, Who Asked for More Time)
+    The Tail    The Bottom Turn    The Middle (1 Number Two)    The Top Turn    The Other End (2 Number Three)
 """
 import numpy as np
 
@@ -88,7 +88,7 @@ def build(ring, grid, each):
             **{f"roll{i}": ("tin", (lambda k: lambda x, y: np.minimum(.8 - np.abs((x - 14 - k * 9)), np.minimum(y - 134, 150 - y)))(i)) for i in range(4)}, **{f"sheet{i}": ("paper", _box(x, y, 2.6, 2.0)) for i, (x, y) in enumerate(((20, 156), (44, 142), (42, 158), (18, 140)))}},
         glows=[("rim", (255, 220, 190), 5.0, .10)],
         dressing=[*each(6, ("th_crystal_torch", 16, 132), ("th_crystal_torch", 46, 132), ("th_crystal_torch", 58, 48), ("th_crystal_torch", 64, 122), ("th_crystal_torch", 122, 62), ("th_crystal_torch", 190, 62), ("th_crystal_torch", 122, 108), ("th_crystal_torch", 190, 108)), *each(4, ("th_red_jars", 200, 82), ("th_red_jars", 156, 48))],
-        chests=[(16, 148), (72, 48), (192, 96)], bosses=[(92, 110, "The Label-Painter, Who'd Never Seen Her"), (160, 82, "The Whale on the Label")], final="The Whale on the Label", bits=[],
+        chests=[(16, 148), (72, 48), (192, 96)], bosses=[(92, 110, "The Label-Painter"), (160, 82, "The Whale on the Label")], final="The Whale on the Label", bits=[],
     )
     # ============================================================================================ THE PIPE LOFT
     kx0, ky0, kx1, ky1 = _KEYS
@@ -106,7 +106,7 @@ def build(ring, grid, each):
             **{f"sw{i}": ("velvet2", _ring(62, 42, r, r * .65, .8)) for i, r in enumerate((38, 28, 18, 9))}, "moon": ("star", _disc(62, 42, 5, 4))},
         glows=[("brass", (255, 214, 140), 5.0, .12), ("velvet", (190, 170, 255), 6.0, .12)],
         dressing=[*each(6, ("th_crystal_torch", 22, 42), ("th_crystal_torch", 102, 50), ("th_crystal_torch", 62, 16), ("th_crystal_torch", 62, 68), ("th_crystal_torch", 160, 168), ("th_crystal_torch", 90, 168))],
-        chests=[(42, 118), (86, 98), (34, 30)], bosses=[(152, 100, "The Organist, Who Played Her to Sleep"), (62, 42, "The Lullaby, Which Nobody Finished")], final="The Lullaby, Which Nobody Finished", bits=[],
+        chests=[(42, 118), (86, 98), (34, 30)], bosses=[(152, 100, "The Organist"), (62, 42, "The Lullaby")], final="The Lullaby", bits=[],
         effects=dict(particles={"sprites": ["p_mote"], "count": 34, "size": 0.2, "fall": -4, "wind": 0, "sway": 18, "spin": 0}),
     )
     # ============================================================================================ NUMBER THREE
@@ -139,13 +139,13 @@ def build(ring, grid, each):
         glows=[("marble", (130, 140, 255), 4.0, .08)],
         dressing=[*[("ae_bench", int(round(cx + rx * np.cos(np.radians(d)))), int(round(cy + ry * np.sin(np.radians(d)))), 3, "core") for cx, cy, rx, ry, ds in ((76, 138, 54, 50, (110, 80, 45, 15, -20)), (76, 56, 48, 46, (30, 0, -30, -75, -100))) for d in ds],
                   *each(6, ("ae_candelabra", 24, 154), ("ae_candelabra", 22, 28), ("ae_candelabra", 66, 24), ("ae_candelabra", 60, 52), ("ae_candelabra", 122, 152), ("ae_candelabra", 122, 56))],
-        chests=[(118, 160), (118, 44), (26, 46)], bosses=[(92, 93, "Number Two, Who Hasn't Finished"), (44, 36, "Number Three, Who Asked for More Time")], final="Number Three, Who Asked for More Time", bits=[],
+        chests=[(118, 160), (118, 44), (26, 46)], bosses=[(92, 93, "Number Two"), (44, 36, "Number Three")], final="Number Three", bits=[],
     )
     return P
 
 
 T0A, T0B, T0C = "Tin With Its Lid Up", "Drift of Labels", "Hand From the Packing Line"
-T2A, T2B, T2C = "Chair You Weren't Offered", "Stopped Minute", "Long Pause"
+T2A, T2B, T2C = "Rude Chair", "Stopped Minute", "Long Pause"
 T1A, T1B, T1C = "Very Low Note", "Very High Note", "Keeper of the Bellows"
 TRASH = {
     TIN: [(34, 146, (T0C, T0B, T0C)), (33, 116, (T0B, T0B, T0A)), (34, 92, (T0A, T0A, T0C)), (72, 58, (T0A, T0B, T0A, T0C)), (78, 86, (T0B, T0C, T0B)), (130, 80, (T0A, T0B, T0B, T0A))],

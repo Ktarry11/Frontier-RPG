@@ -2,8 +2,8 @@
 Hand-built: the Wishing Well's dungeon and its two caves (docs/wishing_well_brief.md, 25 Dec 2026).
 
 THE DANDELION (176x184), level 23-25. It's a dandelion clock. Somebody blew on it once, and wished, and there's one seed left.
-    The Root (the way in)     The Stem  1 The Pony That Got Too Big     The Leaf     The Seed Head, all round     2 The Genie's Small Print  (west)    3 The Wish to Be Left Alone (east)     The Middle  4 The Wish With No Penny
-    The Last Seed (heroic only)  The Last Breath Somebody Wished On
+    The Root (the way in)     The Stem  1 The Oversized Pony     The Leaf     The Seed Head, all round     2 The Genie's Small Print  (west)    3 The Wish to Be Left Alone (east)     The Middle  4 The Wish With No Penny
+    The Last Seed (heroic only)  The Birthday Breath
 THE BUCKET (112x112), level 20-22 ....... a bucket, with its handle up and the rope still on
 THE BIRTHDAY (132x116), level 22-24 ..... a birthday cake, with five candles, and one of them's still lit
 
@@ -50,7 +50,7 @@ PLANS[DANDY] = dict(
            "The Draft": room(lobes((24, 38, 14, 13)), "dark", edge=[]), "_well": room(lobes((88, 68, 15, 13)), "light", **_bare)},
     links=[([(88, 168), (88, 180)], 13, "stone"), ([(88, 166), (88, 138)], 13, "stone"), ([(62, 134), (44, 124), (34, 104)], 11, "stone"), ([(114, 134), (132, 124), (144, 104)], 11, "stone"), ([(40, 88), (54, 80), (66, 74)], 11, "stone"), ([(136, 88), (122, 80), (110, 74)], 11, "stone"), ([(88, 50), (88, 24)], 13, "stone"), ([(76, 20), (48, 24), (30, 34)], 9, "dark")],
     pools=[], floors={"stone": (CS + "cs_marble_grid", .6), "straw": ("mulgore/ground/mu_den_straw", .86), "wood": (CS + "cs_library_wood", .54), "light": (SK + "ae_marble_bronze", .84), "dark": ("deadwind/ground/dw_black_rock", 1.0)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .42)}, glows=[("light", (255, 236, 180), 5.0, .26), ("stone", (255, 230, 180), 1.6, .06)],
-    bosses=[(88, 136, "The Pony That Got Too Big"), (31, 96, "The Small Print"), (145, 96, "The Wish to Be Left Alone"), (88, 64, "The Wish With No Penny"), (24, 38, "The Last Breath Somebody Wished On")], final="The Wish With No Penny",
+    bosses=[(88, 136, "The Oversized Pony"), (31, 96, "The Small Print"), (145, 96, "The Wish to Be Left Alone"), (88, 64, "The Wish With No Penny"), (24, 38, "The Birthday Breath")], final="The Wish With No Penny",
     dressing=[*each(3, ("ip_desk", 24, 88), ("ip_trunk", 138, 90), ("ip_barrel_stack", 64, 128)), *each(4, ("ip_bookcase", 20, 84), ("ip_wardrobe", 154, 88), ("cs_crystal_lantern", 68, 52), ("cs_crystal_lantern", 108, 52), ("cs_crystal_lantern", 66, 84), ("cs_crystal_lantern", 110, 84))], bits=[], chests=[(20, 106), (156, 106), (102, 18)],
 )
 PLANS[BUCKET] = dict(
@@ -58,17 +58,17 @@ PLANS[BUCKET] = dict(
     rooms={"The Way In": room(rect(47, 92, 65, 106, 2), "brick", edge=[]), "The Landing": room(rect(36, 72, 76, 86, 1), "wood", edge=[("ip_barrel_stack", 3)]), "The Well Floor": room(lobes((54, 42, 34, 27), (80, 34, 20, 18)), "moss", edge=[("mg_lily_cluster", 3)]), "The Pantry": room(rect(4, 74, 24, 92, 1), "brick", edge=[("ip_barrel_stack", 3)])},
     links=[([(56, 98), (56, 108)], 11, "brick"), ([(56, 96), (56, 80)], 13, "wood"), ([(56, 76), (56, 60)], 13, "wood"), ([(40, 80), (18, 82)], 7, "wood")], pools=[(72, 32, 17, 10, 0), (30, 46, 5, 4, 0)], water=(MG + "mg_lake_moonstone", 1.0, MG + "mg_lake_deep", .9), solid_pools=0.8,
     floors={"brick": ("plaguelands/ground/pl_mossy_flag", .9), "wood": (WT + "wt_heartwood_floor", .8), "moss": (FE + "fe_moss_stones", .8)}, walls={"wall": ("plaguelands/ground/pl_mossy_flag", .4)}, glows=[("pool", (160, 220, 255), 3.0, .2), ("moss", (200, 240, 220), 2.0, .1)],
-    bosses=[(52, 48, "The Frog, Not a Prince")], final="The Frog, Not a Prince", fixed_spawns=False, dressing=[*each(8, ("gz_buckets_rope", 44, 28)), *each(4, ("mg_lily_cluster", 60, 30), ("mg_lily_cluster", 82, 40))], bits=[], chests=[(10, 84), (92, 46)],
+    bosses=[(52, 48, "The Wishing Frog")], final="The Wishing Frog", fixed_spawns=False, dressing=[*each(8, ("gz_buckets_rope", 44, 28)), *each(4, ("mg_lily_cluster", 60, 30), ("mg_lily_cluster", 82, 40))], bits=[], chests=[(10, 84), (92, 46)],
 )
 PLANS[CAKE] = dict(
     seed=3803,
     rooms={"The Hall Door": room(rect(54, 92, 78, 108, 1), "wood", edge=[]), "Long Table Feast": room(rect(14, 46, 118, 86, 3), "wood", edge=[("ip_barrel_stack", 3), ("ip_trunk", 3)]), "_cloth": room(rect(30, 58, 102, 74, 1), "cloth", **_bare), "The Top End": room(poly((34, 14), (98, 14), (106, 26), (98, 40), (34, 40), (26, 26)), "stone", edge=[])},
     links=[([(66, 98), (66, 112)], 13, "wood"), ([(66, 94), (66, 80)], 13, "wood"), ([(66, 50), (66, 34)], 15, "stone")], pools=[],
     floors={"wood": (WT + "wt_heartwood_floor", .74), "cloth": ("plaguelands/ground/pl_cathedral_runner", .85), "stone": (CS + "cs_star_tiles", .75)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .4)}, glows=[("stone", (255, 200, 100), 6.0, .3), ("cloth", (255, 214, 150), 2.4, .12)],
-    bosses=[(66, 28, "The Candle That Won't Go Out")], final="The Candle That Won't Go Out", fixed_spawns=False, dressing=[*each(6, *[("dm_banquet_w", x, 64) for x in (36, 52, 80, 96)]), *each(5, ("sn_streamers", 30, 50), ("sn_streamers", 66, 50), ("sn_streamers", 102, 50)), *each(8, ("sm_candelabra", 38, 24), ("sm_candelabra", 50, 20), ("sm_candelabra", 82, 20), ("sm_candelabra", 94, 24)), *each(11, ("sm_candelabra", 66, 22))], bits=[], chests=[(20, 80), (112, 80)],
+    bosses=[(66, 28, "The Stubborn Candle")], final="The Stubborn Candle", fixed_spawns=False, dressing=[*each(6, *[("dm_banquet_w", x, 64) for x in (36, 52, 80, 96)]), *each(5, ("sn_streamers", 30, 50), ("sn_streamers", 66, 50), ("sn_streamers", 102, 50)), *each(8, ("sm_candelabra", 38, 24), ("sm_candelabra", 50, 20), ("sm_candelabra", 82, 20), ("sm_candelabra", 94, 24)), *each(11, ("sm_candelabra", 66, 22))], bits=[], chests=[(20, 80), (112, 80)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-GF, FL, HW, AP, SE = "Lamp-Moth", "Dust of an Old Wish", "Half a Wish", "Second Thought", "Wish That Wants to Go"
+GF, FL, HW, AP, SE = "Lamp-Moth", "Dust of an Old Wish", "Half a Wish", "Second Thought", "Restless Wish"
 TRASH = {DANDY: [(88, 168, 23, (GF, GF, GF)), (72, 140, 23, (GF, GF, FL)), (104, 144, 23, (FL, FL, GF)), (36, 116, 24, (SE, FL, FL)), (130, 130, 24, (HW, HW, FL)), (56, 78, 24, (HW, AP, SE)), (120, 78, 24, (SE, SE, HW)), (88, 42, 25, (AP, AP, SE)), (80, 22, 25, (AP, HW, HW))]}
 
 

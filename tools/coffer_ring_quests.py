@@ -333,10 +333,10 @@ def build():
         zone=CR))
     A(Q("crx_keep_it_sealed", "Keep It Sealed", MENDER, 21, 22, "Unlisted",
         "One crate in the Bonded Stores has no number on it, only a label that says keep sealed, and somebody opened "
-        "it. The dock hands call what came out Item Four Hundred and Six, because that's the space it left on the "
+        "it. The dock hands call what came out Item 406, because that's the space it left on the "
         "shelf. Two of them came to me with burns shaped like a lens. I've treated a lot of strange things since the "
-        "sky broke, but never a sunburn from indoors. Find Item Four Hundred and Six in the Bonded Stores and stop it.",
-        [k("Item Four Hundred and Six", 1)],
+        "sky broke, but never a sunburn from indoors. Find Item 406 in the Bonded Stores and stop it.",
+        [k("Item 406", 1)],
         "It holds people still while it looks at them. Don't stand alone in front of it.",
         "Stopped, and the burns on my patients have stopped spreading.\n\nThe dock hands brought me the label off its "
         "crate. Under the keep sealed, somebody had written in tiny letters: property of the Meridian Athenaeum, "

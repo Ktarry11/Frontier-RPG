@@ -27,48 +27,48 @@ def _m(template, lo, hi, sprite, shape, school, names, where=UNDER, mult=None):
 ROSTER = {
     # ---------------------------------------------------------------- Under the Wave
     "Crab in Three-Four Time": _m("beast_large", 34, 36, "sea_clambed_crab", "beast", "physical", ["One", "Two", "Three, and Pinch"]),
-    "Gull Who Can't Stand the Tune": _m("beast_fast", 34, 36, "cs_stormcrest_gull", "beast", "physical", ["Screams Through the Slow Bit", "Goes for the Sheet Music", "Beak"]),
+    "Irritated Gull": _m("beast_fast", 34, 36, "cs_stormcrest_gull", "beast", "physical", ["Screams Through the Slow Bit", "Goes for the Sheet Music", "Beak"]),
     "Drip Off the Wave": _m("elemental_caster", 35, 37, "cs_water_wisp", "caster", "frost", ["Down the Back of Your Neck", "Splat", "Looks in at the Window"]),
     "Hush-Boy Wrecker": _m("humanoid_rogue", 35, 37, "pirate_bosun", "warrior", "physical", ["Points at His Ears", "Rope's End", "Can't Hear You"]),
     "Tide-Hound Off the Lead": _m("beast_fast", 35, 37, "sun_tide_hound", "beast", "frost", ["Jumps Up", "Shakes Himself Off", "Has Your Hat"]),
     "Quiet Jack Tarry": _m("humanoid_rogue", 37, 37, "pirate_captain", "rare", "physical", ["Lowers His Voice", "Shush", "A Hundred Thousand Gold", "Nothing Personal"], mult=1.7),
-    "The Ray Who Came to Listen": _m("beast_large", 37, 37, "sea_rare_old_goldenwing", "rare", "nature", ["Wings Down Flat", "Tail Up", "Out of the Way", "Keeps Everybody Back"], mult=1.7),
+    "The Listening Ray": _m("beast_large", 37, 37, "sea_rare_old_goldenwing", "rare", "nature", ["Wings Down Flat", "Tail Up", "Out of the Way", "Keeps Everybody Back"], mult=1.7),
     # ---------------------------------------------------------------- the Standing Sea
-    "Shark, Turning Left": _m("beast_fast", 36, 38, "coral_reef_shark", "beast", "physical", ["Turns Left", "Turns Left Again", "Comes Round and Bites"], SEA),
+    "Circling Shark": _m("beast_fast", 36, 38, "coral_reef_shark", "beast", "physical", ["Turns Left", "Turns Left Again", "Comes Round and Bites"], SEA),
     "Jelly Going Nowhere": _m("elemental_caster", 36, 38, "sea_lagoon_jelly", "caster", "nature", ["Trails Across Your Face", "Tingles", "Drifts Into You"], SEA),
     "Sailor With His Foot on the Rail": _m("humanoid_warrior", 37, 39, "drowned_sailor_1", "warrior", "physical", ["Abandon Ship", "Swings for You", "The Rail's Gone"], SEA),
     "Hush-Boy Diver": _m("humanoid_rogue", 36, 38, "pirate_cutthroat_1", "warrior", "physical", ["Taps the Side of His Head", "Snip", "Pockets It"], SEA),
     "Eel in the Deep Part": _m("beast_large", 37, 39, "sea_blue_hole_moray", "beast", "frost", ["Up Through the Floor", "Holds On", "Goes Back Down"], SEA),
-    "The Hammerhead Who Was Nearly Out": _m("beast_large", 39, 39, "coral_old_hammerhead", "rare", "physical", ["One More Flick", "Sixty Years of It", "Side to Side", "Eats the Stool"], SEA, 1.7),
-    "The Lookout Who Said It Was a Swell": _m("humanoid_warrior", 39, 39, "drowned_sailor_3", "rare", "physical", ["It's Only a Swell", "Nothing to See", "Don't Look Behind You", "Glass Across the Ear"], SEA, 1.7),
+    "The Trapped Hammerhead": _m("beast_large", 39, 39, "coral_old_hammerhead", "rare", "physical", ["One More Flick", "Sixty Years of It", "Side to Side", "Eats the Stool"], SEA, 1.7),
+    "The Mistaken Lookout": _m("humanoid_warrior", 39, 39, "drowned_sailor_3", "rare", "physical", ["It's Only a Swell", "Nothing to See", "Don't Look Behind You", "Glass Across the Ear"], SEA, 1.7),
     # ---------------------------------------------------------------- the Big One
-    "Sailor, Still Bailing": _m("humanoid_warrior", 37, 38, "drowned_sailor_2", "warrior", "frost", ["Bucketful", "Another Bucketful", "The Bucket"], BIG),
-    "Lantern-Fish That Got Lost": _m("beast_fast", 37, 39, "abyss_abyssal_lanternfish", "beast", "nature", ["Shines It in Your Eyes", "Thought You Were Food", "Goes Out"], BIG),
+    "Bailing Sailor": _m("humanoid_warrior", 37, 38, "drowned_sailor_2", "warrior", "frost", ["Bucketful", "Another Bucketful", "The Bucket"], BIG),
+    "Lost Lantern-Fish": _m("beast_fast", 37, 39, "abyss_abyssal_lanternfish", "beast", "nature", ["Shines It in Your Eyes", "Thought You Were Food", "Goes Out"], BIG),
     "Pocket of Cold Water": _m("elemental_caster", 37, 39, "md_moonwater", "caster", "frost", ["Takes Your Breath Away", "Up to the Long Pier", "Doesn't Mean To"], BIG),
-    "Siren Who's Forgotten Hers": _m("humanoid_caster", 38, 39, "sun_wavecaller", "caster", "shadow", ["Hums a Bit of It", "It Goes Something Like", "Loses Her Place"], BIG),
+    "Songless Siren": _m("humanoid_caster", 38, 39, "sun_wavecaller", "caster", "shadow", ["Hums a Bit of It", "It Goes Something Like", "Loses Her Place"], BIG),
     "Crab in the Captain's Hat": _m("beast_large", 37, 38, "sea_wreck_lurker", "bruiser", "physical", ["Gives an Order", "Pinches You for Cheek", "Goes Down With the Ship"], BIG),
     "The Shark at the Very Front": _m("beast_large", 38, 38, "lev_ghost_shark", "boss", "physical", ["Shows You All of Them", "Rolls Over", "Swims Straight at You"], BIG, 2.4),
-    "Captain Tull, One Arm Up": _m("humanoid_warrior", 38, 38, "sea_rare_captain_abernathy_cole", "boss", "shadow", ["Stand to Your Posts", "Across the Deck", "Never Told Them to Stop"], BIG, 2.4),
+    "Captain Tull": _m("humanoid_warrior", 38, 38, "sea_rare_captain_abernathy_cole", "boss", "shadow", ["Stand to Your Posts", "Across the Deck", "Never Told Them to Stop"], BIG, 2.4),
     "The Undertow": _m("beast_large", 39, 39, "seacave_what_ate_the_whale", "boss", "frost", ["Round Your Ankles", "Straight Down", "All Mouth"], BIG, 2.5),
-    "The Big One, Listening": _m("elemental_bruiser", 39, 39, "cv_boss_last_wave", "boss", "frost", ["Leans In", "Waves a Hand at You", "A Ship Falls Out of It"], BIG, 2.7),
+    "The Big One": _m("elemental_bruiser", 39, 39, "cv_boss_last_wave", "boss", "frost", ["Leans In", "Waves a Hand at You", "A Ship Falls Out of It"], BIG, 2.7),
     "The Seventh Wave": _m("elemental_bruiser", 39, 39, "sun_drowning_hand", "boss", "frost", ["The One Behind It", "Always the Biggest", "Doesn't Care for Music"], BIG, 2.7),
     # ---------------------------------------------------------------- the caves
     "Crab on the Off-Beat": _m("beast_large", 34, 35, "cv_foam_crab", "beast", "physical", ["And", "And Again", "Comes in Late"], DRUM),
-    "Boom That Came Back": _m("elemental_caster", 34, 36, "rd_hollow_echo", "caster", "nature", ["Rattles Your Teeth", "Same Again, Quieter", "Under Your Feet"], DRUM),
-    "Old Thump, Who Keeps Time": _m("beast_large", 36, 36, "sea_rare_hymnback", "boss", "physical", ["Both Claws", "Counts You In", "A Bit Quicker"], DRUM, 2.3),
+    "Swinging Boom": _m("elemental_caster", 34, 36, "rd_hollow_echo", "caster", "nature", ["Rattles Your Teeth", "Same Again, Quieter", "Under Your Feet"], DRUM),
+    "Old Thump": _m("beast_large", 36, 36, "sea_rare_hymnback", "boss", "physical", ["Both Claws", "Counts You In", "A Bit Quicker"], DRUM, 2.3),
     "Jelly With a Wheeze": _m("elemental_caster", 36, 37, "kelp_bladder_jelly", "caster", "nature", ["Breathes In", "Breathes Out", "Gets You in the Face"], BOX),
     "Small Flat Note": _m("beast_fast", 36, 38, "cs_cistern_eel", "beast", "physical", ["Sets Your Teeth on Edge", "Slides Down", "Bites on the Beat"], BOX),
-    "The Eel With a Tune in Him": _m("beast_large", 38, 38, "sea_ironjaw", "boss", "physical", ["All the Landings at Once", "Rolls on the Bass Side", "Can't Get It Up or Down"], BOX, 2.3),
+    "The Humming Eel": _m("beast_large", 38, 38, "sea_ironjaw", "boss", "physical", ["All the Landings at Once", "Rolls on the Bass Side", "Can't Get It Up or Down"], BOX, 2.3),
 }
-HEAVY = {"The Shark at the Very Front": "Comes Out of the Front of It", "Captain Tull, One Arm Up": "Brings the Arm Down", "The Undertow": "Has the Floor Away", "The Big One, Listening": "Forty Ships at Once", "The Seventh Wave": "All of It", "Old Thump, Who Keeps Time": "The Loud Bit", "The Eel With a Tune in Him": "Right Out, and Shut"}
+HEAVY = {"The Shark at the Very Front": "Comes Out of the Front of It", "Captain Tull": "Brings the Arm Down", "The Undertow": "Has the Floor Away", "The Big One": "Forty Ships at Once", "The Seventh Wave": "All of It", "Old Thump": "The Loud Bit", "The Humming Eel": "Right Out, and Shut"}
 HEROIC_ONLY = ("The Seventh Wave",)
 TABLES = {
-    UNDER: {"open_zone": {"Crab in Three-Four Time": 4, "Gull Who Can't Stand the Tune": 4}, "subzones": {
-        "Friday": None, "The Landing": {"Crab in Three-Four Time": 5, "Gull Who Can't Stand the Tune": 3}, "The Low Green": {"Hush-Boy Wrecker": 5, "Tide-Hound Off the Lead": 5, "Crab in Three-Four Time": 2, "Quiet Jack Tarry": 0, "The Ray Who Came to Listen": 0},
-        "The High Green": {"Drip Off the Wave": 6, "Gull Who Can't Stand the Tune": 4}, "The Long Pier": None, "The Jetties": {"Gull Who Can't Stand the Tune": 5, "Drip Off the Wave": 2}}},
-    SEA: {"open_zone": {"Shark, Turning Left": 4, "Jelly Going Nowhere": 4}, "subzones": {
-        "The Long Swell": {"Shark, Turning Left": 5, "Jelly Going Nowhere": 4}, "Dry Dock": None, "The Back of It": {"Sailor With His Foot on the Rail": 6, "Eel in the Deep Part": 3, "The Lookout Who Said It Was a Swell": 0},
-        "The Shoulder": {"Eel in the Deep Part": 6, "Hush-Boy Diver": 4, "The Hammerhead Who Was Nearly Out": 0}, "The Hollow": {"Shark, Turning Left": 4, "Eel in the Deep Part": 4, "Jelly Going Nowhere": 4}, "The Curl": {"Hush-Boy Diver": 6, "Jelly Going Nowhere": 3}, "The Fingers": {"Jelly Going Nowhere": 4, "Sailor With His Foot on the Rail": 3}}},
+    UNDER: {"open_zone": {"Crab in Three-Four Time": 4, "Irritated Gull": 4}, "subzones": {
+        "Friday": None, "The Landing": {"Crab in Three-Four Time": 5, "Irritated Gull": 3}, "The Low Green": {"Hush-Boy Wrecker": 5, "Tide-Hound Off the Lead": 5, "Crab in Three-Four Time": 2, "Quiet Jack Tarry": 0, "The Listening Ray": 0},
+        "The High Green": {"Drip Off the Wave": 6, "Irritated Gull": 4}, "The Long Pier": None, "The Jetties": {"Irritated Gull": 5, "Drip Off the Wave": 2}}},
+    SEA: {"open_zone": {"Circling Shark": 4, "Jelly Going Nowhere": 4}, "subzones": {
+        "The Long Swell": {"Circling Shark": 5, "Jelly Going Nowhere": 4}, "Dry Dock": None, "The Back of It": {"Sailor With His Foot on the Rail": 6, "Eel in the Deep Part": 3, "The Mistaken Lookout": 0},
+        "The Shoulder": {"Eel in the Deep Part": 6, "Hush-Boy Diver": 4, "The Trapped Hammerhead": 0}, "The Hollow": {"Circling Shark": 4, "Eel in the Deep Part": 4, "Jelly Going Nowhere": 4}, "The Curl": {"Hush-Boy Diver": 6, "Jelly Going Nowhere": 3}, "The Fingers": {"Jelly Going Nowhere": 4, "Sailor With His Foot on the Rail": 3}}},
 }
 _N = {"herb_stranglekelp": 5, "herb_goldthorn": 2, "herb_liferoot": 2, "ore_iron": 3, "ore_gold": 1, "ore_mithril": 2, "wood_driftwood_stump": 5}
 _FISH = {"slots": 8, "active_percent": 0.6, "table": {"fish_rockscale_cod": 3, "fish_firefin_snapper": 4, "fish_mithril_head_trout": 2}}
@@ -86,28 +86,28 @@ def _w(k):
 
 POOLS = {
     "Quiet Jack Tarry": [("Soft-Soled Boots of a Wrecker", "feet", "of the Tiger", _a("leather"), A), ("Wrecker's False Light", "ranged", "of the Sorcerer", _w("wand"), I), ("Jack's Velvet Collar", "neck", "of the Monkey", None, A), ("Looter's Sack", "back", "of the Champion", _a("cloth"), S)],
-    "The Ray Who Came to Listen": [("Gold Wing Mantle", "shoulder", "of the Restorer", _a("cloth"), H), ("Front-Row Hauberk", "chest", "of the Eagle", _a("mail"), Y), ("Tail-Spine Knife", "main_hand", "of the Hunt", _w("dagger"), A), ("Smooth Sand Ring", "ring", "of the Prophet", None, H)],
-    "The Hammerhead Who Was Nearly Out": [("Ship Figurehead Helm", "head", "of the Defender", _a("plate"), S), ("Broken Barstool", "main_hand", "of the Champion", _w("mace_1h"), S), ("Sharkskin Bracers", "wrist", "of the Tiger", _a("leather"), A), ("Borrowed Hook", "neck", "of the Hunt", None, A)],
-    "The Lookout Who Said It Was a Swell": [("Crow's Nest Coat", "chest", "of the Hunt", _a("mail"), A), ("Cracked Glass", "off_hand", "of the Invoker", None, I), ("Mast-Climber's Leggings", "legs", "of the Monkey", _a("leather"), A), ("Halyard Belt", "waist", "of the Champion", _a("plate"), S)],
+    "The Listening Ray": [("Gold Wing Mantle", "shoulder", "of the Restorer", _a("cloth"), H), ("Front-Row Hauberk", "chest", "of the Eagle", _a("mail"), Y), ("Tail-Spine Knife", "main_hand", "of the Hunt", _w("dagger"), A), ("Smooth Sand Ring", "ring", "of the Prophet", None, H)],
+    "The Trapped Hammerhead": [("Ship Figurehead Helm", "head", "of the Defender", _a("plate"), S), ("Broken Barstool", "main_hand", "of the Champion", _w("mace_1h"), S), ("Sharkskin Bracers", "wrist", "of the Tiger", _a("leather"), A), ("Borrowed Hook", "neck", "of the Hunt", None, A)],
+    "The Mistaken Lookout": [("Crow's Nest Coat", "chest", "of the Hunt", _a("mail"), A), ("Cracked Glass", "off_hand", "of the Invoker", None, I), ("Mast-Climber's Leggings", "legs", "of the Monkey", _a("leather"), A), ("Halyard Belt", "waist", "of the Champion", _a("plate"), S)],
     "The Shark at the Very Front": [("Second Row Tooth", "main_hand", "of the Champion", _w("sword_1h"), S), ("Grey Fin Cloak", "back", "of the Monkey", _a("cloth"), A), ("Gill-Slit Helm", "head", "of the Eagle", _a("mail"), Y), ("Rough-Hide Gloves", "hands", "of the Tiger", _a("leather"), A)],
-    "Captain Tull, One Arm Up": [("Raised Arm Glove", "hands", "of the Champion", _a("plate"), S), ("Tull's Speaking Trumpet", "off_hand", "of the Prophet", None, H), ("Captain's Blue Greatcoat", "chest", "of the Sorcerer", _a("cloth"), I), ("Dry-Powder Flintlock", "ranged", "of the Hunt", _w("gun"), A)],
+    "Captain Tull": [("Raised Arm Glove", "hands", "of the Champion", _a("plate"), S), ("Tull's Speaking Trumpet", "off_hand", "of the Prophet", None, H), ("Captain's Blue Greatcoat", "chest", "of the Sorcerer", _a("cloth"), I), ("Dry-Powder Flintlock", "ranged", "of the Hunt", _w("gun"), A)],
     "The Undertow": [("Castaway's Boots", "feet", "of the Defender", _a("plate"), S), ("Drag-Line Whip of a Spear", "two_hand", "of the Hunt", _w("polearm"), A), ("Cold Water Kilt", "legs", "of the Eagle", _a("mail"), Y), ("Held Breath Pendant", "neck", "of the Restorer", None, H)],
-    "The Big One, Listening": [("Merry Widow's Mast", "two_hand", "of the Restorer", _w("staff"), H), ("Friday's Breakwater", "off_hand", "of the Defender", _w("shield"), S), ("Wave Crest Shoulderguards", "shoulder", "of the Champion", _a("plate"), S), ("Curl-Top Hood", "head", "of the Invoker", _a("cloth"), I)],
+    "The Big One": [("Merry Widow's Mast", "two_hand", "of the Restorer", _w("staff"), H), ("Friday's Breakwater", "off_hand", "of the Defender", _w("shield"), S), ("Wave Crest Shoulderguards", "shoulder", "of the Champion", _a("plate"), S), ("Curl-Top Hood", "head", "of the Invoker", _a("cloth"), I)],
     "The Seventh Wave": [("Seventh Wave Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Storm-Drain Robe", "chest", "of the Prophet", _a("cloth"), H), ("Wrist-Deep Wraps", "wrist", "of the Tiger", _a("leather"), A), ("Seventh Ring", "ring", "of the Sorcerer", None, I)],
-    "Old Thump, Who Keeps Time": [("Drum-Skin Buckler", "off_hand", "of the Eagle", _w("shield"), X), ("Four-Clawed Pincer", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Purple Shell Pauldrons", "shoulder", "of the Defender", _a("plate"), S), ("Metronome Necklace", "neck", "of the Invoker", None, I)],
-    "The Eel With a Tune in Him": [("Bellows-Fold Sash", "waist", "of the Restorer", _a("cloth"), H), ("Pearl Button Ring", "ring", "of the Monkey", None, A), ("Bass Scale Leggings", "legs", "of the Hunt", _a("mail"), A), ("Reed Knife", "main_hand", "of the Sorcerer", _w("dagger"), I)],
+    "Old Thump": [("Drum-Skin Buckler", "off_hand", "of the Eagle", _w("shield"), X), ("Four-Clawed Pincer", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Purple Shell Pauldrons", "shoulder", "of the Defender", _a("plate"), S), ("Metronome Necklace", "neck", "of the Invoker", None, I)],
+    "The Humming Eel": [("Bellows-Fold Sash", "waist", "of the Restorer", _a("cloth"), H), ("Pearl Button Ring", "ring", "of the Monkey", None, A), ("Bass Scale Leggings", "legs", "of the Hunt", _a("mail"), A), ("Reed Knife", "main_hand", "of the Sorcerer", _w("dagger"), I)],
 }
 LORE = {
     BIG: "They'd thought for sixty years that it was only water. Britta Holm's walked all the way round the outside of it with a bit of chalk, and she's marked where it's hollow. There are forty ships in there, and there's a way in, and there's a place right in the middle where it goes quiet.",
     DRUM: "It's as round as a plate, and the floor's stretched, and there are two sticks lying across it that are each as long as a boat. The crabs have always kept time in here. Nobody's ever liked to ask who used to.",
     BOX: "The sea goes in and out of it, about once a minute, and it takes a breath each time. It's got a low note at the one end, and a high one at the other. An eel lives in it, and he's got a squeezebox stuck halfway down.",
     "The Shark at the Very Front": "He was ahead of it all. There was nothing in front of him but beach. He'd have been the first thing that anybody in Friday ever saw of it, and he's never got over it.",
-    "Captain Tull, One Arm Up": "He put up his arm, and he shouted 'Hold fast!' It was a good order, and they were a good crew. They've held fast for sixty years. He'd only meant until it had gone by.",
+    "Captain Tull": "He put up his arm, and he shouted 'Hold fast!' It was a good order, and they were a good crew. They've held fast for sixty years. He'd only meant until it had gone by.",
     "The Undertow": "Every sea's got a part of it that wants you to come and see the bottom. It isn't cruel. It's just never understood why people don't stay.",
-    "The Big One, Listening": "It was only passing. It'd come from the other side of the world, with forty ships in its pockets, and it was going to go by a mile out. Then it heard a fiddle. It's been bending down ever since, so as not to miss the end.",
+    "The Big One": "It was only passing. It'd come from the other side of the world, with forty ships in its pockets, and it was going to go by a mile out. Then it heard a fiddle. It's been bending down ever since, so as not to miss the end.",
     "The Seventh Wave": "Any sailor'll tell you that they come in sevens, and that it's the last one that gets you. This one's been stuck in the queue for sixty years. It hasn't got an ear for music, and it'd like to get by.",
-    "Old Thump, Who Keeps Time": "He's kept the band together on more bad nights than they know about. He's got a beat in him as slow as a tide. Then he felt the big one lean, and it went up, and he can't get it down again.",
-    "The Eel With a Tune in Him": "It was lying on the bottom, and it was red, and it was wriggling. He's never made a sound in his life, and now he can't breathe in without a polka.",
+    "Old Thump": "He's kept the band together on more bad nights than they know about. He's got a beat in him as slow as a tide. Then he felt the big one lean, and it went up, and he can't get it down again.",
+    "The Humming Eel": "It was lying on the bottom, and it was red, and it was wriggling. He's never made a sound in his life, and now he can't breathe in without a polka.",
 }
 TOWN = dict(
     map=TW, inn="wav_innkeeper", trainers={"wav_cook": ["cooking", "fishing"], "wav_clock": ["engineering"]},

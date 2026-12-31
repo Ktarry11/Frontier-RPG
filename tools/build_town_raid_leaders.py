@@ -179,7 +179,7 @@ LEADERS = {
     "The Weathervane": ("rl_weathervane", "elemental_caster", [
         hit("Iron Beak", 210, 0, "physical", 20), aoe("Turning Wind", 170, 4, "nature"),
         stun("Pointed North", 200, 5, "nature"), weaken("Creak", {"hit_rating": -8}, 5)]),
-    "The First Who Followed": ("rl_first_who_followed", "humanoid_rogue", [
+    "The First Follower": ("rl_first_who_followed", "humanoid_rogue", [
         hit("Walking Stick", 200), hit("The Shadow Reaches", 320, 4, "shadow"),
         dot("Long Shadow", 48, 4, "shadow", dispel="magic"), weaken("Followed Home", {"agility": -20}, 6)]),
 }

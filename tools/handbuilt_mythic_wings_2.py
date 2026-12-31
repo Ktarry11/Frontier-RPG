@@ -2,7 +2,7 @@
 Hand-built: the second eight mythic wings (docs/mythic_design.md, 24 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE LISTENING EAR (160x150), Razorfen Kraul. The Kraul grew out of a dead god's blood, and this part of it's his ear. The quilboar have been whispering in it for a thousand years.
-    The Lobe    The Bowl (1 Old Wax)    The Fold    The Drum (2 What the Boar God Heard)
+    The Lobe    The Bowl (1 Old Wax)    The Fold    The Drum (2 The Boar God\'s Answer)
 THE BETTING FLOOR (156x150), Durnholde Keep. There used to be fights down here, and there used to be a crowd. The crowd hasn't gone home, and there's a lot of money on you.
     The Turnstile    The Counter (1 the Bookmaker)    The Ring (2 the Undefeated)
 THE STORM NURSERY (150x166), the Thunderwell. You don't catch a storm that size. You've got to raise one from small. It's shaped like what it's for.
@@ -14,7 +14,7 @@ THE STAFF ROOM (150x140), Scholomance. The one door that the students were never
 THE NINTH RING (160x160), the Eighth Ring. There were only ever plans for a ninth. This is the plans. The floor's paper, and so is the drop.
     The Title Block    The First Draft (1 the Draughtsman's First Mistake)    The Final Version (2 the Ring Nobody Built)
 THE THIRD FUNERAL (140x166), the King's Second Funeral. There's another booking after the king's. It's yours. The place is an hourglass, and it's running.
-    The Bottom Half    The Neck (1 the Undertaker, Measuring You)    The Top Half (2 The One in Your Place)
+    The Bottom Half    The Neck (1 the Undertaker, Measuring You)    The Top Half (2 The Impostor)
 TANK NINE (120x170), the Pumphouse. It was full before they'd finished connecting it. From above it's a bottle, and there's no label.
     The Hatch    The Shoulders (1 the Last Man Sent to Look)    The Bottom (2 Number Nine)
 """
@@ -63,7 +63,7 @@ def build(ring, grid, each):
         rooms={"The Thorn Gate": room(lobes((30, 148, 11, 9)), "earth", edge=[]), "The Whispering Rows": room(lobes((36, 84, 17, 13), (26, 72, 11, 10), (48, 94, 11, 9)), "earth", edge=[]), "The Offering Ledge": room(lobes((62, 26, 18, 10), (78, 22, 10, 8)), "earth", edge=[]), "The Bone Garden": room(lobes((112, 134, 19, 11), (128, 126, 11, 10)), "earth", edge=[]), "The Hollow": room(lobes((124, 62, 32, 27), (102, 50, 15, 13), (146, 76, 14, 14)), "flower", edge=[]), "_scar": room(lobes((124, 62, 15, 11)), "blood", **_bare)},
         links=[([(30, 148), (30, 160)], 11, "earth"), ([(30, 146), (44, 128), (38, 110), (38, 92)], 11, "earth"), ([(28, 66), (36, 44), (54, 30)], 9, "earth"), ([(82, 24), (100, 28), (110, 42)], 9, "earth"), ([(52, 92), (74, 80), (98, 66)], 13, "earth"), ([(54, 98), (76, 116), (98, 130)], 9, "earth"), ([(130, 120), (142, 104), (142, 86)], 9, "earth")],
         pools=[], floors={"earth": (NA + "mu_red_mud", .62), "flower": (NA + "mu_red_grass", .7), "blood": (NA + "mu_red_mud", .4)}, walls={"wall": (NA + "mu_red_mud", .24)}, glows=[("blood", (255, 110, 90), 4.0, .24), ("flower", (255, 190, 170), 1.6, .08)],
-        bosses=[(41, 118, "The Stone They Prayed To"), (124, 62, "What the Boar God Heard")], final="What the Boar God Heard",
+        bosses=[(41, 118, "The Prayer Stone"), (124, 62, "The Boar God's Answer")], final="The Boar God's Answer",
         dressing=[*each(5, ("mu_bone_thorn_ring", 124, 44), ("mu_bone_thorn_bush", 104, 44), ("mu_bone_thorn_bush", 150, 84), ("ashx_nightmare_thorns", 146, 60), ("mu_bone_thorn_bush", 22, 142)), *each(4, ("mu_qb_skull_totem", 24, 78), ("mu_qb_skull_totem", 34, 76), ("mu_qb_skull_totem", 44, 86), ("na_bone_altar", 66, 22), ("mu_qb_bone_heap", 116, 130), ("mu_qb_bone_heap", 104, 138), ("mu_qb_skull_totem", 108, 72)), *each(3, ("mu_bone_scatter", 132, 122), ("mu_bone_scatter", 74, 28))], bits=[], chests=[(20, 70), (82, 20), (124, 138)],
     )
     # ============================================================================================ THE BETTING FLOOR
@@ -83,7 +83,7 @@ def build(ring, grid, each):
         rooms={"The Lift": room(rect(12, 128, 36, 142, 2), "iron", edge=[]), "The Long Gantry": room(rect(16, 54, 128, 84, 3), "iron", edge=[]), **{f"_g{i}{j}": room(lobes((x, y, 9, 8)), "coil", **_bare) for i, x in enumerate((46, 74, 102)) for j, y in enumerate((36, 102))}, "The Great Cage": room(lobes((148, 68, 24, 27)), "coil", edge=[]), "_bars": room(lobes((148, 68, 15, 17)), "glass", **_bare), "The Control Gallery": room(rect(132, 114, 164, 128, 3), "iron", edge=[])},
         links=[([(24, 134), (24, 144)], 13, "iron"), ([(24, 132), (24, 108), (26, 76)], 11, "iron"), *[([(x, 66), (x, y)], 7, "iron") for x in (46, 74, 102) for y in (36, 102)], ([(118, 68), (138, 68)], 13, "iron"), ([(148, 120), (148, 88)], 9, "iron")],
         pools=[], floors={"iron": (SK + "ab_iron_plates", .8), "coil": (SK + "ae_night_floor", .7), "glass": (SK + "ae_night_floor", 1.15)}, walls={"wall": (SK + "sk_storm_rock", .34)}, glows=[("glass", (170, 210, 255), 5.0, .3), ("coil", (150, 190, 255), 3.0, .2)],
-        bosses=[(24, 106, "Stormwright Volta"), (148, 66, "The Storm That Wouldn't Break")], final="The Storm That Wouldn't Break",
+        bosses=[(24, 106, "Stormwright Volta"), (148, 66, "The Endless Storm")], final="The Endless Storm",
         dressing=[*[("uf_storm_cage", x, y, 5, "core") for x in (46, 74, 102) for y in (32, 104)], *each(5, ("ab_storm_pillar", 130, 50), ("ab_storm_pillar", 130, 86), ("ab_storm_pillar", 164, 50), ("ab_storm_pillar", 164, 86)), *each(4, ("ab_chain_coil", 32, 60), ("ab_chain_coil", 60, 80), ("cs_storm_rod", 88, 58), ("cs_storm_rod", 116, 80), ("cs_valve_wheel", 138, 118), ("ip_desk", 156, 118))], bits=[], chests=[(18, 60), (160, 124), (168, 68)],
     )
     # ============================================================================================ THE AXE
@@ -93,7 +93,7 @@ def build(ring, grid, each):
         rooms={"The Barrow Door": room(rect(68, 154, 92, 168, 2), "stone", edge=[]), "The Hall of Hands": room(rect(56, 96, 104, 130, 4), "stone", edge=[]), "The West Cairns": room(lobes((26, 108, 13, 12), (20, 92, 10, 10)), "earth", edge=[]), "The East Cairns": room(lobes((134, 108, 13, 12), (140, 92, 10, 10)), "earth", edge=[]), "The Block": room(lobes((80, 42, 38, 28)), "stone", edge=[]), "_worn": room(lobes((80, 42, 22, 15)), "pale", **_bare)},
         links=[([(80, 160), (80, 170)], 13, "stone"), ([(80, 158), (80, 124)], 11, "stone"), ([(62, 112), (34, 108)], 9, "earth"), ([(98, 112), (126, 108)], 9, "earth"), ([(80, 102), (80, 62)], 13, "stone"), ([(22, 86), (30, 64), (50, 50)], 7, "earth"), ([(138, 86), (130, 64), (110, 50)], 7, "earth")],
         pools=[], floors={"stone": (DW + "black_rock", 1.1), "earth": (NA + "mu_red_mud", .5), "pale": (SK + "ab_iron_plates", .7)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("pale", (200, 220, 255), 3.0, .18)],
-        bosses=[(80, 142, "Keeper of the Edge"), (80, 42, "The Axe That Was Here First")], final="The Axe That Was Here First",
+        bosses=[(80, 142, "Keeper of the Edge"), (80, 42, "The First Axe")], final="The First Axe",
         dressing=[*each(4, ("mu_rr_cairn_pulled", 22, 104), ("mu_rr_cairn_pulled", 32, 114), ("mu_rr_cairn_pulled", 16, 90), ("mu_rr_cairn_pulled", 138, 104), ("mu_rr_cairn_pulled", 128, 114), ("mu_rr_cairn_pulled", 144, 90), ("orc_brazier", 62, 100), ("orc_brazier", 98, 100), ("orc_brazier", 62, 126), ("orc_brazier", 98, 126)), *each(4, ("stv_axe_rack", 56, 32), ("stv_axe_rack", 104, 32)), *each(5, ("nb_nine_banners", 80, 22)), *each(3, ("fe_bone_pile", 62, 54), ("fe_bone_pile", 100, 56))], bits=[], chests=[(20, 98), (140, 98), (108, 44)],
     )
     # ============================================================================================ THE STAFF ROOM
@@ -119,7 +119,7 @@ def build(ring, grid, each):
         pools=[(48, 78, 5, 9, 0), (112, 78, 5, 9, 0), (80, 44, 9, 4, 0)], water=(SK + "ae_glass_walk", .7, UF + "storm_void", .8), solid_pools=0.85,
         floors={"paper": (CS + "blue_slate", .62), "line": (AZ + "wet_marble", 1.05), "real": (SK + "ae_avenue_marble", .95)}, walls={"wall": (CS + "blue_slate", .3)},
         glows=[("line", (200, 225, 255), 1.6, .3), ("real", (255, 235, 190), 3.0, .22), ("pool", (120, 160, 255), 3.0, .3)],
-        bosses=[(80, 130, "The Draughtsman's First Mistake"), (80, 78, "The Ring Nobody Built")], final="The Ring Nobody Built",
+        bosses=[(80, 130, "The Draughtsman's First Mistake"), (80, 78, "The Ancient Ring")], final="The Ancient Ring",
         dressing=[*ring(("cs_storm_rod", "na_drafting_table", "cs_lens_telescope"), 5, 80, 78, 47, 41, (0, 40, 140, 180, 220, 320)), *ring("ae_sigil_banner", 4, 80, 78, 31, 26, (45, 135, 225, 315)), *each(4, ("uf_blueprint_lectern", 72, 142), ("uf_blueprint_lectern", 88, 142))],
         bits=[], chests=[(150, 140), (10, 140), (80, 30)],
     )
@@ -130,7 +130,7 @@ def build(ring, grid, each):
         rooms={"The Grave Stair": room(rect(65, 148, 85, 164, 2), "earth", edge=[]), "The Preparing Room": room(rect(18, 110, 48, 136, 2), "stone", edge=[]), "The Flower Store": room(rect(102, 110, 132, 136, 2), "stone", edge=[]), "The Procession": room(rect(64, 62, 86, 136, 2), "stone", edge=[]), "_run": room(rect(71, 44, 79, 138, 0), "black", **_bare), "The Waiting Crypt": room(poly((44, 22), (60, 12), (90, 12), (106, 22), (106, 46), (90, 56), (60, 56), (44, 46)), "stone", edge=[]), "_bier": room(rect(62, 24, 88, 40, 2), "black", **_bare)},
         links=[([(75, 156), (75, 166)], 13, "earth"), ([(75, 154), (75, 130)], 11, "stone"), ([(68, 122), (42, 122)], 9, "stone"), ([(82, 122), (108, 122)], 9, "stone"), ([(75, 68), (75, 48)], 13, "stone")],
         pools=[], floors={"earth": (PL + "sorrow_gravel", .7), "stone": (CS + "marble_grid", .52), "black": (CS + "violet_flagstones", .4)}, walls={"wall": (DW + "rock_wall", .32)}, glows=[("black", (220, 210, 255), 2.4, .12)],
-        bosses=[(75, 142, "The Undertaker Below"), (75, 34, "The One in Your Place")], final="The One in Your Place",
+        bosses=[(75, 142, "The Undertaker Below"), (75, 34, "The Impostor")], final="The Impostor",
         dressing=[*grid("sarcophagus", 3, (68, 82), (74, 90, 106)), *each(4, ("uc_coffin_stack", 24, 114), ("uc_coffin_stack", 24, 130), ("ip_desk", 40, 114), ("ip_statue", 52, 28), ("ip_statue", 98, 28), ("bbc_candelabra", 60, 44), ("bbc_candelabra", 90, 44)), *each(3, ("dh_hedge", 108, 116), ("dh_hedge", 120, 116), ("ip_bench", 60, 50), ("ip_bench", 90, 50))], bits=[], chests=[(42, 132), (126, 130), (98, 18)],
     )
     # ============================================================================================ TANK NINE
@@ -141,7 +141,7 @@ def build(ring, grid, each):
         links=[([(28, 154), (28, 164)], 13, "iron"), ([(28, 152), (30, 132), (40, 108)], 11, "iron"), ([(110, 140), (108, 122), (100, 108)], 9, "iron"), ([(24, 68), (132, 68)], 7, "iron"), ([(78, 22), (78, 112)], 7, "iron")],
         pools=[(50, 46, 9, 7, 0), (106, 46, 9, 7, 0), (50, 90, 9, 7, 0), (106, 90, 9, 7, 0)], water=(DW + "black_pond", .5, DW + "black_pond", .4), solid_pools=0.8,
         floors={"iron": (SK + "ab_iron_plates", .66), "wet": (SK + "ab_iron_plates", .42), "black": (DW + "black_glass", .5)}, walls={"wall": (SK + "ab_iron_plates", .22)}, glows=[("black", (120, 170, 220), 3.0, .16)],
-        bosses=[(30, 130, "The Last Man Sent to Look"), (78, 66, "Nine, Up to the Brim")], final="Nine, Up to the Brim",
+        bosses=[(30, 130, "The Last Man Sent to Look"), (78, 66, "The Overfull Ninth Cask")], final="The Overfull Ninth Cask",
         dressing=[*each(4, ("uc_pipe_cluster", 98, 138), ("cs_valve_wheel", 110, 138), ("cs_valve_wheel", 122, 138), ("gob_boiler_tank", 124, 150), ("uc_pipe_cluster", 28, 62), ("uc_pipe_cluster", 128, 76), ("gob_pipe_tangle", 78, 24)), *each(3, ("stv_dock_lantern", 74, 58), ("sn_rope_coil", 34, 150), ("ip_crates", 100, 152))], bits=[], chests=[(126, 144), (126, 60), (68, 112)],
     )
     return P
@@ -150,11 +150,11 @@ def build(ring, grid, each):
 WQ, QT, EM = "Whisper With Tusks", "Quilboar at Prayer", "Thorn Louse"
 AC, PI, HB = "Shade in the Stands", "Old Pit Hound", "Pit Enforcer"
 LC, NN, TT = "Caged Squall", "Cage Attendant", "Half-Grown Thunderhead"
-WP, OA, SP_ = "Whetted Shade", "Orc Who Died Lifting It", "Spark Off the Edge"
+WP, OA, SP_ = "Whetted Shade", "Crushed Orc Lifter", "Spark Off the Edge"
 SU, HM2, CD = "Proctor's Shade", "Swarm of Papers", "Failed Candidate"
 AN, SC, EB = "Annotation", "Scale Figure", "Rubbed-Out Wall"
 FW, MR, YB = "Black-Veiled Mourner", "Grave Wreath", "Gravedigger's Shade"
-SR, OD, RT = "Search Party", "Black Water", "Something in the Dark With a Lamp"
+SR, OD, RT = "Search Party", "Black Water", "Lamp-Bearing Shade"
 TRASH = {
     EAR: [(30, 148, (WQ, QT, WQ, EM)), (38, 86, (EM, EM, QT, EM)), (28, 70, (QT, WQ, QT, WQ)), (64, 28, (EM, WQ, EM, QT)), (78, 80, (WQ, WQ, QT, EM)), (110, 132, (WQ, EM, WQ, QT)), (138, 98, (QT, EM, QT, WQ, WQ))],
     BETS: [(26, 156, (AC, HB, AC, AC)), (28, 84, (HB, AC, HB, PI)), (56, 72, (PI, AC, PI, AC)), (60, 102, (AC, AC, HB, PI)), (102, 120, (PI, PI, AC, HB)), (148, 80, (HB, AC, AC, HB)), (102, 32, (PI, AC, HB, AC, PI))],

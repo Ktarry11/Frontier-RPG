@@ -6,7 +6,7 @@ from tools.build_underforge_loot import pct
 B, EC, BL = "elemental_bruiser", "elemental_caster", "beast_large"
 (HOLD,) = W.FLOORS
 BOSSES = {
-    "The Flake That Didn't Land": (EC, "ey_wing_flake", None, "fire", ("Six Sharp Corners", "Turns in the Light", "Hangs There", "Drifts Across", "No Two Alike", "Lands on Your Eyelash", "Goes Straight Through"), True, 2.8),
+    "The Hovering Snowflake": (EC, "ey_wing_flake", None, "fire", ("Six Sharp Corners", "Turns in the Light", "Hangs There", "Drifts Across", "No Two Alike", "Lands on Your Eyelash", "Goes Straight Through"), True, 2.8),
     "The Quiet Before the Knock": (B, "ey_wing_quiet", None, "frost", ("Leans In", "Holds Its Breath", "Nobody Moves", "Cold All the Way Down", "One Long Look North", "Presses on Your Ears", "Waits for You to Speak"), True, 3.2),
 }
 TRASH_ROWS = {
@@ -16,7 +16,7 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Flake That Didn't Land": [("Star Point Dagger", "main_hand", P, "dagger", "rogue_crit"), ("Collar of Standing Snow", "neck", A, None, "high_healer"), ("Settled Dust Leggings", "legs", A, "cloth", "arcane_crit"), ("Bracers of the Unfallen", "wrist", A, "plate", "strength_crit")],
+    "The Hovering Snowflake": [("Star Point Dagger", "main_hand", P, "dagger", "rogue_crit"), ("Collar of Standing Snow", "neck", A, None, "high_healer"), ("Settled Dust Leggings", "legs", A, "cloth", "arcane_crit"), ("Bracers of the Unfallen", "wrist", A, "plate", "strength_crit")],
     "The Quiet Before the Knock": [("Numberless Staff", "main_hand", P, "staff", "high_healer"), ("Hood of Silence", "head", A, "mail", "hunter"), ("Wall of Held Breath", "off_hand", P, "shield", "bulwark"), ("Gauntlets of the Four Hundredth", "hands", A, "plate", "strength_crit")],
 }
 TRINKETS = {
@@ -25,6 +25,6 @@ TRINKETS = {
 }
 LORE = {HOLD: "They've all stood in a doorway and waited one out. Nobody's ever gone up and had a look at it from above. It isn't as if nothing's happening. It's more as if everything's just about to. You're standing in between one beat and the one that comes after, and there's a good deal more room in there than you'd have thought."}
 BOSS_LORE = {
-    "The Flake That Didn't Land": "It was the last one down when it stopped, and it was a yard off the ground. It's had a good long look at where it was going, and it's changed its mind. All the rest of them have been lying out there for forty years, being walked on. It's decided that it would sooner be the only one.",
+    "The Hovering Snowflake": "It was the last one down when it stopped, and it was a yard off the ground. It's had a good long look at where it was going, and it's changed its mind. All the rest of them have been lying out there for forty years, being walked on. It's decided that it would sooner be the only one.",
     "The Quiet Before the Knock": "It's only what's there when the snow isn't. It's always been between one fall and the next, and you've never had the time to notice it. It's having a bit longer every week. It's very big, and it's very calm, and it doesn't see any reason why the next one should come at all.",
 }

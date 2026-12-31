@@ -10,7 +10,7 @@ PEOPLE = [
     who("aurenne", "Dawnkeeper Aurenne", ES, 112, 32, "aetherian", "female", "aetherian/aetherian_w6", "We count them in, up here. I've got every sunrise that there ever was, except for one."),
 ]
 FORMS = [
-    form("warm_hands", "Blessings", "Solmirath, Warm Hands", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_2", .1, 1.2, 1.15), {"intellect": 42, "spirit": 26, "stamina": 16}, {"healing_power": 140},
+    form("warm_hands", "Blessings", "Solmirath, the Healing Hand", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_2", .1, 1.2, 1.15), {"intellect": 42, "spirit": 26, "stamina": 16}, {"healing_power": 140},
          lambda g: proc("heal_cast", 16, 4, "Your heals have a chance to share the sun out: up to 3 other allies are healed for 32% as much, and the first is healed over 4 turns for 75% of your healing power.",
                         hot("warm_hands", "Warm Hands", 4, .75), splash_heal={"pct": .32, "max_targets": 3}),
          "Hold it in both of yours for a minute. There, that's better, isn't it?"),
@@ -20,7 +20,7 @@ FORMS = [
          "There aren't any shadows at noon. It's a hard time of day to tell lies in."),
     form("daybreak", "Seraphim", "Solmirath, Daybreak", "main_hand", "mace_1h", "tank", ("gear_epic_mace_1h_2", .08, 1.0, 1.0), {"strength": 26, "intellect": 16, "stamina": 60}, {"defense_rating": 40, "block_value": 48},
          lambda g: proc("damage_taken", 14, 5, f"When you're hit, the day has a chance to break: a ward absorbs 9% of your maximum health for 3 turns, and you gain {round(700 * g)} armor.",
-                        ward("daybreak", "Daybreak", 3, .09), buff("first_light", "Stood Up in the Light", 3, armor=round(700 * g))),
+                        ward("daybreak", "Daybreak", 3, .09), buff("first_light", "Lifted by the Light", 3, armor=round(700 * g))),
          "The night's always biggest just before it. That's worth knowing."),
     form("sunlance", "Valkyrie", "Solmirath, the Sunlance", "main_hand", "mace_1h", "melee_dps", ("gear_epic_mace_1h_2", .04, 1.4, 1.1), {"strength": 74, "stamina": 28}, {"crit_chance_physical": 38, "hit_rating": 20},
          lambda g: proc("crit", 22, 4, f"Your critical strikes have a chance to throw the sun: {round(330 * g)} Holy damage, and you gain {round(58 * g)} Strength for 3 turns.",
@@ -53,7 +53,7 @@ QUESTS = [
          "There's a dent in the handle, on the side. That's from her thumb. She held it for nine nights.\n\nIt's gone out. He's been waving it at people, and it's a thing for sitting still with. I can polish it, but I can't light it. I've only got other people's mornings."),
     step(ID, 5, "Nahari's Spark", "The Fallen Bluff", "aurenne", "bellamy",
          "It wants a light that knows what the dark's like. If you use a bright new one, the poor thing will only be frightened.\n\nThere's a huntress up on the Fallen Bluff, called Nahari. They killed her, and she got up again, and they killed her, and she got up again. Every time she's come back there's been a spark, and it's been a bit stronger. When you've let her rest for good, she won't need the last of them. I think she'd like it to go to a village.",
-         [boss_down("Nahari, the Huntress Who Rises", "The Fallen Bluff"), fetch("clwq_rising_spark")],
+         [boss_down("Nahari", "The Fallen Bluff"), fetch("clwq_rising_spark")],
          "Say good morning to her, from me. She's earned one.",
          "Oh, it's warm! Look at that, I've got a shadow. I've not seen him for ages. He's put on weight.\n\nIt went straight in, didn't it? It's as if it knew. Solmirath, that's it, that's what it used to say on the plate.\n\nThere are eleven of us left in Little Ammer. I've told them to bolt the doors, and to put the kettles on. I'm going to sit down out there in the middle of the field, and I'm going to talk to it. I've got sixty years of things to tell it. I only need somebody to see that I'm not interrupted."),
     step(ID, 6, "Till Morning", SCR, "bellamy", "bellamy",
@@ -63,8 +63,8 @@ QUESTS = [
          "Did you see it? Did you see it? It was pink, all down the one side!\n\nIt just let go. I'd got to the bit about my wife, and it gave this great big sigh, and it said, \"Is it always like that?\" I said, \"What, morning? It's every single day.\" It said, \"I only ever had the one.\" And I said, \"Well, you should've said. You don't have to keep it. There's another one tomorrow.\"\n\nIt had never thought of that. It'd been hanging on to that one for sixty years, in case.\n\nI rang the bell. My word, didn't I ring it. And eleven old people came out in their nightshirts and stood in the road with their eyes shut and their faces up.\n\nIt's still here. It lies in the ditch, on the shady side. It comes out every day at a quarter to six to watch. You keep that mace, and you keep it warm. It's good for hands, and it's good for the truth, and it'll stand between, and it throws beautifully. Good morning to you!"),
 ]
 DROPS = {
-    "Grand Crusader Victor Hale": ("clwq_solmiraths_mace", "Solmirath, Gone Cold", "It's been painted red. The paint won't stay on.", 1.0, "cb_plank"),
-    "Nahari, the Huntress Who Rises": ("clwq_rising_spark", "The Last Time She Got Up", "It's a very stubborn little light.", 1.0, "cb_ember_tin"),
+    "Grand Crusader Victor Hale": ("clwq_solmiraths_mace", "Cold Solmirath", "It's been painted red. The paint won't stay on.", 1.0, "cb_plank"),
+    "Nahari": ("clwq_rising_spark", "Stubborn Little Light", "It's a very stubborn little light.", 1.0, "cb_ember_tin"),
 }
 CREATURES = {
     "The Small Hours": ("demon_caster", 61, 1.9, "ar_boss_night", "boss", "shadow", ["Four in the Morning", "Everything You Ever Said", "Cold Side of the Bed"], "No Point Getting Up"),

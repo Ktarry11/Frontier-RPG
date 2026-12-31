@@ -31,17 +31,17 @@ LETTERS, NPCS = [], []
 
 ITEMS = {
     "lowmere_tile": ("Blue Tile From Lowmere", "It's got half a fish on it.", ["Lowmere Looter", "Salvage Thug"]),
-    "good_crystal": ("Pylon Crystal, Not Cracked", "It rings if you flick it.", ["Pylon Sentinel", "Cracked Rune Golem"]),
+    "good_crystal": ("Uncracked Pylon Crystal", "It rings if you flick it.", ["Pylon Sentinel", "Cracked Rune Golem"]),
     "bent_shears": ("Construct's Garden Shears", "They've been sharpened every day for four hundred years, and there's not much left of them.", ["Runaway Topiary", "Gilded Peafowl"]),
-    "caught_thing": ("Something Out of the Net", "It's a birthday present. It's still got the paper on.", ["Net-Tangled Harpy", "Catch Gnawer"]),
-    "weevil_corn": ("Sound Grain, Reclaimed", "The weevils had it in a heap, ready for the winter.", ["Grain Weevil", "Furrow Boar"]),
+    "caught_thing": ("Netted Birthday Present", "It's a birthday present. It's still got the paper on.", ["Net-Tangled Harpy", "Catch Gnawer"]),
+    "weevil_corn": ("Reclaimed Good Grain", "The weevils had it in a heap, ready for the winter.", ["Grain Weevil", "Furrow Boar"]),
     "clear_glass": ("Clear Lightning Glass", "There's a branch in it, as fine as a hair, all the way through.", ["Glassborn", "Glass-Back Crawler"]),
-    "warm_coal": ("Coal, Taken Back", "It's got a child's glove round it.", ["Coal Thief", "Coal Thief Firestarter"]),
+    "warm_coal": ("Recovered Coal", "It's got a child's glove round it.", ["Coal Thief", "Coal Thief Firestarter"]),
     "veyr_ribbon": ("Ribbon Off a Veyr Spear", "Each of them's a different color. There's a name sewn on the back.", ["Veyr Trench-Raider", "Veyr Wall-Scaler"]),
     "true_rivet": ("Rivet With a Notch in It", "Somebody's filed a little mark on it, where you'd only find it if you knew.", ["Hull Construct", "Slip Repair Drone"]),
     "whale_song": ("Humming Pebble", "It hums one long note, and then it waits.", ["Skimming Ray", "Cloud Serpent"]),
-    "banned_page": ("Page That Was Meant to Be Burned", "It's a recipe for soup.", ["Censor-Inquisitor", "Archive Warden"]),
-    "green_seed": ("Seed That's Still Green", "It weighs hardly anything, and you find that you're holding it very carefully.", ["Greyfall Moth", "Pale Stag"]),
+    "banned_page": ("Half-Burned Page", "It's a recipe for soup.", ["Censor-Inquisitor", "Archive Warden"]),
+    "green_seed": ("Green Seed", "It weighs hardly anything, and you find that you're holding it very carefully.", ["Greyfall Moth", "Pale Stag"]),
 }
 
 QUESTS = [

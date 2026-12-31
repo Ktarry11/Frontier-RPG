@@ -138,7 +138,7 @@ SETS = {
                                                    "again for 4 turns.")}}},
     "lh_late_camp": {"name": "The Late Camp", "pieces": {"neck": "Antique Choker", "ring1": "Ring of the Bent Nail", "back": "Cloak of Two Hundred Winters"},
                      "bonuses": {"2": {"stats": {CP: 12}},
-                                 "3": {"proc": dot("on_weapon_swing", 15, 4, "lh_borrowed_day", "Borrowed From Tomorrow", 4, "physical", 2.0,
+                                 "3": {"proc": dot("on_weapon_swing", 15, 4, "lh_borrowed_day", "Borrowed Time", 4, "physical", 2.0,
                                                    "Your weapon strikes have a 15% chance to land again tomorrow: 4 turns of Physical damage. Can't happen "
                                                    "again for 4 turns.")}}},
     "lh_silver_camp": {"name": "The Silver Camp", "pieces": {"neck": "Lanternmaker's Locket", "ring1": "Reserved Seat Ring"},

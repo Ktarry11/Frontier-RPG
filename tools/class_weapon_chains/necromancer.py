@@ -3,7 +3,7 @@ from tools.class_weapon_chains import boss_down, buff, curse, dot, fetch, fight,
 
 ID, CLASS, TITLE = "necromancer", "Necromancer", "The Night Shift"
 EW, WP, HB = "Eastern Plaguelands West", "Western Plaguelands North", "Western Hillsbrad"
-START = {"item_id": "clwq_work_roster", "name": "Work Roster, Very Old", "icon": "qi_ledger",
+START = {"item_id": "clwq_work_roster", "name": "Old Work Roster", "icon": "qi_ledger",
          "description": "It's a list of who's on nights. There are sixty names, and it's been signed every evening for nineteen years. Tonight's been signed too."}
 PEOPLE = [
     who("tamsin", "Reeve Tamsin Cobb", EW, 68, 124, "undead", "female", "forsaken/forsaken_w4", "You'll have to excuse the hand, it's somebody else's. My own's drying."),
@@ -65,11 +65,11 @@ DROPS = {
 CREATURES = {
     "The Gravewright": ("humanoid_caster", 61, 2.4, "pl_boss_abom_butcher", "boss", "shadow", ["Pulls a Thread", "Loose Stitching", "Fresh Parts"], "Takes You to Pieces"),
     "Nameless Warden": ("humanoid_warrior", 60, 1.0, "skeleton_warrior_2", "warrior", "physical", ["Farmer's Fists", "Forgets Why", "Stands in the Road"], None),
-    "Cart Horse, Reassembled": ("beast_large", 60, 1.0, "pl_skeletal_warhorse", "beast", "physical", ["Shoe Like an Anvil", "Drags the Cart", "Too Many Knees"], None),
+    "Rebuilt Cart Horse": ("beast_large", 60, 1.0, "pl_skeletal_warhorse", "beast", "physical", ["Shoe Like an Anvil", "Drags the Cart", "Too Many Knees"], None),
 }
 TUNE = {"The Gravewright": (2.8, 1.9)}
 FIGHTS = [
-    dict(id="clw_gravewright", zone=EW, at=(60, 128), radius=6, level=60, trial="feast", where="the road by the Marris Stead", tune={"health": 2.2, "damage": 4.8}, waves=[["The Gravewright"]], plates=["Nameless Warden", "Cart Horse, Reassembled"],
+    dict(id="clw_gravewright", zone=EW, at=(60, 128), radius=6, level=60, trial="feast", where="the road by the Marris Stead", tune={"health": 2.2, "damage": 4.8}, waves=[["The Gravewright"]], plates=["Nameless Warden", "Rebuilt Cart Horse"],
          intro="He climbs down off a cart that's still twitching, and he wipes his hands on his apron. \"I'm looking for a Mrs. Cobb,\" says the Gravewright. \"I only need the inside.\"",
          won="He looks around for another piece, and there aren't any left. Along the road, fifty-four people are standing with their arms folded. \"But how do you do it?\" he asks them, and he falls down.",
          trial_words={"title": "Until he needs a part", "eats": "The Gravewright takes {who} apart in two quick movements, and he patches himself up with it!", "hungry": "He reaches behind him for a spare part, and there's nobody there. Something important falls off him.", "rage_name": "Good as New"}),

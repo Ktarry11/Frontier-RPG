@@ -28,10 +28,10 @@ ROSTER = {
     # ---------------------------------------------------------------- the Wandering Wood
     "Acorn-Fed Boar": _m("beast_large", 10, 12, "cs_goldcrest_boar", "beast", "physical", ["Snuffles", "Charges", "That Was His Acorn"]),
     "Leaf-Pile Spider": _m("beast_fast", 10, 12, "spider_2", "beast", "nature", ["Was in the Leaves", "Bites", "Goes Back in the Leaves"]),
-    "Twig That Got Left Behind": _m("elemental_bruiser", 11, 12, "treant_2", "bruiser", "nature", ["Scratches", "Drops a Branch", "Wants to Know Where Everybody Is"]),
-    "Owl, Up Too Early": _m("beast_fast", 10, 12, "st_canopy_owl", "beast", "physical", ["Glares", "Swoops", "It's the Middle of the Day"]),
+    "Lost Twig": _m("elemental_bruiser", 11, 12, "treant_2", "bruiser", "nature", ["Scratches", "Drops a Branch", "Wants to Know Where Everybody Is"]),
+    "Bleary Owl": _m("beast_fast", 10, 12, "st_canopy_owl", "beast", "physical", ["Glares", "Swoops", "It's the Middle of the Day"]),
     "Hallow Tree-Marker": _m("humanoid_rogue", 11, 13, "bandit_human_5", "warrior", "physical", ["White Paint in Your Eye", "Hatchet", "Puts an X on You"]),
-    "The Stag With a Town on His Mind": _m("beast_large", 13, 13, "cv_leaf_stag", "rare", "nature", ["This Way, Please", "Lowers His Head", "Stamps", "We're Late"], mult=1.7),
+    "The Homesick Stag": _m("beast_large", 13, 13, "cv_leaf_stag", "rare", "nature", ["This Way, Please", "Lowers His Head", "Stamps", "We're Late"], mult=1.7),
     "Whitewash Pete": _m("humanoid_rogue", 13, 13, "bandit_human_1", "rare", "physical", ["Big Wet Brush", "X Marks the Spot", "Kicks the Bucket Over", "Second Coat"], mult=1.7),
     # ---------------------------------------------------------------- the Winter Ground
     "Thin Winter Lynx": _m("beast_fast", 13, 15, "sf_snowdrift_lynx", "beast", "physical", ["Hungry Bite", "Circles You Twice", "All Ribs and Teeth"], WINTER),
@@ -47,24 +47,24 @@ ROSTER = {
     "Bit of a Draft": _m("elemental_caster", 14, 16, "elemental_air_3", "caster", "frost", ["Round Your Ankles", "Blows the Candle Out", "Bangs a Door"], HOUSE),
     "Root in the Floorboards": _m("elemental_bruiser", 15, 16, "tf_upturned_root", "bruiser", "physical", ["Trips You", "Up Through the Rug", "Trips You Again"], HOUSE),
     "Spider Behind the Dresser": _m("beast_fast", 14, 16, "spider_4", "beast", "nature", ["Runs Out", "Runs at You", "It's Bigger Than You Thought"], HOUSE),
-    "The Draft Under the Door": _m("elemental_caster", 15, 15, "elemental_air_1", "boss", "physical", ["Whistles", "Gets in at Your Neck", "Puts the Fire Out"], HOUSE, 2.3),
-    "Ivy, Making Itself at Home": _m("elemental_bruiser", 15, 15, "cs_ivy_lurker", "boss", "physical", ["Has the Good Chair", "Has Your Other Arm", "Goes Up the Wall"], HOUSE, 2.4),
-    "The Front Tree, Holding On": _m("elemental_bruiser", 16, 16, "az_autumn_treant", "boss", "physical", ["Shuts the Door", "Puts an Arm Round the House", "Shakes the Snow Off"], HOUSE, 2.6),
+    "Doorway Draft": _m("elemental_caster", 15, 15, "elemental_air_1", "boss", "physical", ["Whistles", "Gets in at Your Neck", "Puts the Fire Out"], HOUSE, 2.3),
+    "Creeping Ivy": _m("elemental_bruiser", 15, 15, "cs_ivy_lurker", "boss", "physical", ["Has the Good Chair", "Has Your Other Arm", "Goes Up the Wall"], HOUSE, 2.4),
+    "The Front Tree": _m("elemental_bruiser", 16, 16, "az_autumn_treant", "boss", "physical", ["Shuts the Door", "Puts an Arm Round the House", "Shakes the Snow Off"], HOUSE, 2.6),
     "The First Frost": _m("elemental_bruiser", 16, 16, "sf_hoarfrost_stalker", "boss", "physical", ["Flowers on the Window", "Knocks Once", "Comes Down the Chimney"], HOUSE, 2.6),
     # ---------------------------------------------------------------- the caves
-    "Weevil, Eating": _m("beast_fast", 10, 11, "tf_grain_weevil", "beast", "physical", ["Munch", "Crunch", "Doesn't Look Up"], LOG),
+    "Feasting Weevil": _m("beast_fast", 10, 11, "tf_grain_weevil", "beast", "physical", ["Munch", "Crunch", "Doesn't Look Up"], LOG),
     "Fat Beetle Grub": _m("beast_large", 10, 12, "cs_sap_leech", "beast", "nature", ["Wriggles", "Rolls Onto You", "Squeaks"], LOG),
-    "Old Weevil, Who's Nearly Through": _m("beast_large", 12, 12, "st_bark_beetle", "boss", "physical", ["Big Munch", "Wood Dust", "Doesn't Look Up Either"], LOG, 2.2),
+    "Old Weevil": _m("beast_large", 12, 12, "st_bark_beetle", "boss", "physical", ["Big Munch", "Wood Dust", "Doesn't Look Up Either"], LOG, 2.2),
     "Egg-Thief Owl": _m("beast_fast", 13, 14, "cs_canopy_owl", "beast", "physical", ["Tilts Its Head", "Swoops Past", "Only Wanted the One"], NEST),
     "Jackdaw With a Blanket": _m("beast_fast", 13, 15, "vulture_1", "beast", "physical", ["Tugs", "Pecks", "It's His Now"], NEST),
-    "The Heron Who Lost Them": _m("beast_large", 15, 15, "um_heron_of_seven_necks", "boss", "physical", ["Looks Down Her Beak", "Stabs", "Covers Them Up"], NEST, 2.3),
+    "The Grieving Heron": _m("beast_large", 15, 15, "um_heron_of_seven_necks", "boss", "physical", ["Looks Down Her Beak", "Stabs", "Covers Them Up"], NEST, 2.3),
 }
-HEAVY = {"The Draft Under the Door": "Slams Every Door in the House", "Ivy, Making Itself at Home": "Through the Window", "The Front Tree, Holding On": "Brings a Big Branch Down", "The First Frost": "Hard Overnight", "Old Weevil, Who's Nearly Through": "Bites Clean Through", "The Heron Who Lost Them": "Both Wings"}
+HEAVY = {"Doorway Draft": "Slams Every Door in the House", "Creeping Ivy": "Through the Window", "The Front Tree": "Brings a Big Branch Down", "The First Frost": "Hard Overnight", "Old Weevil": "Bites Clean Through", "The Grieving Heron": "Both Wings"}
 HEROIC_ONLY = ("The First Frost",)
 TABLES = {
-    WOOD: {"open_zone": {"Acorn-Fed Boar": 4, "Leaf-Pile Spider": 3, "Owl, Up Too Early": 3}, "subzones": {
-        "Tanglefoot": None, "The South Road": {"Acorn-Fed Boar": 5, "Twig That Got Left Behind": 5}, "The Front of the Wood": {"Twig That Got Left Behind": 5, "Owl, Up Too Early": 3, "The Stag With a Town on His Mind": 0}, "The High Groves": {"Hallow Tree-Marker": 7, "Owl, Up Too Early": 3, "Whitewash Pete": 0},
-        "The East Grove": {"Acorn-Fed Boar": 6, "Leaf-Pile Spider": 3}, "The West Grove": {"Leaf-Pile Spider": 6, "Twig That Got Left Behind": 3}, "The Near Groves": {"Leaf-Pile Spider": 4, "Owl, Up Too Early": 5}}},
+    WOOD: {"open_zone": {"Acorn-Fed Boar": 4, "Leaf-Pile Spider": 3, "Bleary Owl": 3}, "subzones": {
+        "Tanglefoot": None, "The South Road": {"Acorn-Fed Boar": 5, "Lost Twig": 5}, "The Front of the Wood": {"Lost Twig": 5, "Bleary Owl": 3, "The Homesick Stag": 0}, "The High Groves": {"Hallow Tree-Marker": 7, "Bleary Owl": 3, "Whitewash Pete": 0},
+        "The East Grove": {"Acorn-Fed Boar": 6, "Leaf-Pile Spider": 3}, "The West Grove": {"Leaf-Pile Spider": 6, "Lost Twig": 3}, "The Near Groves": {"Leaf-Pile Spider": 4, "Bleary Owl": 5}}},
     WINTER: {"open_zone": {"Thin Winter Lynx": 4, "Snowdrift With Eyes": 4}, "subzones": {
         "The Mouth": {"Thin Winter Lynx": 5, "Snowdrift With Eyes": 4}, "Halfway": None, "The Ponds": {"Heron on One Leg": 6, "Thin Winter Lynx": 3}, "The Side Valley": {"Hallow Axeman": 5, "Hallow Sawyer": 4, "Foreman Crosscut Bill": 0}, "The Upper Vale": {"Snowdrift With Eyes": 5, "Thin Winter Lynx": 3, "The Big Drift": 0}}},
 }
@@ -82,27 +82,27 @@ def _w(k):
 
 
 POOLS = {
-    "The Stag With a Town on His Mind": [("Shed Antler Staff", "two_hand", "of the Restorer", _w("staff"), H), ("Leaf-Mould Mantle", "back", "of the Monkey", _a("cloth"), A), ("Hoof-Print Bracers", "wrist", "of the Hunt", _a("mail"), A), ("Oak-Gall Ring", "ring", "of the Invoker", None, I)],
+    "The Homesick Stag": [("Shed Antler Staff", "two_hand", "of the Restorer", _w("staff"), H), ("Leaf-Mould Mantle", "back", "of the Monkey", _a("cloth"), A), ("Hoof-Print Bracers", "wrist", "of the Hunt", _a("mail"), A), ("Oak-Gall Ring", "ring", "of the Invoker", None, I)],
     "Whitewash Pete": [("Pete's Bucket", "head", "of the Defender", _a("plate"), S), ("Wide Bristle Brush", "main_hand", "of the Champion", _w("mace_1h"), S), ("Paint-Stiff Trousers", "legs", "of the Tiger", _a("leather"), A), ("Marked Tree Vest", "chest", "of the Sorcerer", _a("cloth"), I)],
     "Foreman Crosscut Bill": [("Two-Man Saw Half", "two_hand", "of the Champion", _w("sword_2h"), S), ("Bill's Loud Check Shirt", "chest", "of the Hunt", _a("mail"), A), ("Foreman's Pencil", "off_hand", "of the Prophet", None, H), ("Steel-Toed Boots", "feet", "of the Defender", _a("plate"), S)],
     "The Big Drift": [("High-Set Shoulderplates", "shoulder", "of the Champion", _a("plate"), S), ("Snowed-In Shawl", "back", "of the Restorer", _a("cloth"), H), ("Lost Glove of the Drift", "hands", "of the Monkey", _a("leather"), A), ("Icicle Out of the Gutter", "main_hand", "of the Invoker", _w("dagger"), I)],
-    "The Draft Under the Door": [("Draft Stopper Belt", "waist", "of the Prophet", _a("cloth"), H), ("Whistling Hood", "head", "of the Tiger", _a("leather"), A), ("Faulty Latch Pendant", "neck", "of the Monkey", None, A), ("Cold Handle Gauntlets", "hands", "of the Defender", _a("plate"), S)],
-    "Ivy, Making Itself at Home": [("Trellis Shield", "off_hand", "of the Eagle", _w("shield"), X), ("Long-Handled Ivy Cutter", "two_hand", "of the Hunt", _w("polearm"), A), ("Ivy-Wound Leggings", "legs", "of the Sorcerer", _a("cloth"), I), ("Tendril Band", "ring", "of the Champion", None, S)],
-    "The Front Tree, Holding On": [("Elbow Knot Club", "main_hand", "of the Champion", _w("mace_1h"), S), ("Living Bark Vest", "chest", "of the Defender", _a("plate"), S), ("Last Red Leaf", "neck", "of the Restorer", None, H), ("Bow of a Bent Branch", "ranged", "of the Hunt", _w("bow"), A)],
+    "Doorway Draft": [("Draft Stopper Belt", "waist", "of the Prophet", _a("cloth"), H), ("Whistling Hood", "head", "of the Tiger", _a("leather"), A), ("Faulty Latch Pendant", "neck", "of the Monkey", None, A), ("Cold Handle Gauntlets", "hands", "of the Defender", _a("plate"), S)],
+    "Creeping Ivy": [("Trellis Shield", "off_hand", "of the Eagle", _w("shield"), X), ("Long-Handled Ivy Cutter", "two_hand", "of the Hunt", _w("polearm"), A), ("Ivy-Wound Leggings", "legs", "of the Sorcerer", _a("cloth"), I), ("Tendril Band", "ring", "of the Champion", None, S)],
+    "The Front Tree": [("Elbow Knot Club", "main_hand", "of the Champion", _w("mace_1h"), S), ("Living Bark Vest", "chest", "of the Defender", _a("plate"), S), ("Last Red Leaf", "neck", "of the Restorer", None, H), ("Bow of a Bent Branch", "ranged", "of the Hunt", _w("bow"), A)],
     "The First Frost": [("Window-Flower Wand", "ranged", "of the Sorcerer", _w("wand"), I), ("Milk-Bottle Lid Buckler", "off_hand", "of the Defender", _w("shield"), S), ("Crunchy Boots", "feet", "of the Hunt", _a("mail"), A), ("Rimed Shoulderguards", "shoulder", "of the Monkey", _a("leather"), A)],
-    "Old Weevil, Who's Nearly Through": [("Wood-Dust Gloves", "hands", "of the Invoker", _a("cloth"), I), ("Wing-Case Pauldrons", "shoulder", "of the Eagle", _a("mail"), Y), ("Old Beetle's Mandible", "main_hand", "of the Tiger", _w("dagger"), A), ("Punched Ring", "ring", "of the Prophet", None, H)],
-    "The Heron Who Lost Them": [("Grey Wader's Boots", "feet", "of the Restorer", _a("cloth"), H), ("Beak-Sharp Sword", "main_hand", "of the Champion", _w("sword_1h"), S), ("Eggshell Helm", "head", "of the Champion", _a("plate"), S), ("Down-Lined Jerkin", "chest", "of the Tiger", _a("leather"), A)],
+    "Old Weevil": [("Wood-Dust Gloves", "hands", "of the Invoker", _a("cloth"), I), ("Wing-Case Pauldrons", "shoulder", "of the Eagle", _a("mail"), Y), ("Old Beetle's Mandible", "main_hand", "of the Tiger", _w("dagger"), A), ("Punched Ring", "ring", "of the Prophet", None, H)],
+    "The Grieving Heron": [("Grey Wader's Boots", "feet", "of the Restorer", _a("cloth"), H), ("Beak-Sharp Sword", "main_hand", "of the Champion", _w("sword_1h"), S), ("Eggshell Helm", "head", "of the Champion", _a("plate"), S), ("Down-Lined Jerkin", "chest", "of the Tiger", _a("leather"), A)],
 }
 LORE = {
     HOUSE: "She built it in his branches when she was twenty, and it's gone south with him seventy-one times. He's got it in his lap now, and he's grown right round it, to keep the wind off. He means it kindly. You can't get the back door open.",
     LOG: "He fell over on the way south, four hundred years ago. He was a big one, and he was in a hurry. All of the others walk round him, every year, and they slow down a bit when they do it.",
     NEST: "The wood follows the herons, and the herons follow the warm. She's come down here to lay them every winter, because there'd be a wood round her by then. She's sat on them for six weeks, and there's nothing round her at all.",
-    "The Draft Under the Door": "It's only a little one. It gets in, and it goes round your ankles, and it goes out again. This house hasn't got anywhere for it to go out. It's been round the front room about nine thousand times, and it's picking up speed.",
-    "Ivy, Making Itself at Home": "It only came in for the warm. It was very well-behaved, and it wiped its feet. Then she asked it if it would like a chair, and that was that. It's got the kitchen now. It's got plans for the stairs.",
-    "The Front Tree, Holding On": "He's carried her south since she was a baby in a basket. This year she patted him, and she said, 'I don't think I can do it again, old love.' So he brought her here ahead of everybody, and he put his arms round the house, and he's not going to let anything happen.",
+    "Doorway Draft": "It's only a little one. It gets in, and it goes round your ankles, and it goes out again. This house hasn't got anywhere for it to go out. It's been round the front room about nine thousand times, and it's picking up speed.",
+    "Creeping Ivy": "It only came in for the warm. It was very well-behaved, and it wiped its feet. Then she asked it if it would like a chair, and that was that. It's got the kitchen now. It's got plans for the stairs.",
+    "The Front Tree": "He's carried her south since she was a baby in a basket. This year she patted him, and she said, 'I don't think I can do it again, old love.' So he brought her here ahead of everybody, and he put his arms round the house, and he's not going to let anything happen.",
     "The First Frost": "It always comes on the same night, and it goes from door to door, and it breathes on the glass. It's never met a house that wouldn't let it in. It's trying the chimney.",
-    "Old Weevil, Who's Nearly Through": "He started at the one end when he was very small. He's always thought that there must be something wonderful at the other. He's about a yard off.",
-    "The Heron Who Lost Them": "She hasn't lost them. They're right there under her. It's only that there ought to be trees, and there ought to be a town with its lights on, and she's started to think that she's brought them to the wrong place.",
+    "Old Weevil": "He started at the one end when he was very small. He's always thought that there must be something wonderful at the other. He's about a yard off.",
+    "The Grieving Heron": "She hasn't lost them. They're right there under her. It's only that there ought to be trees, and there ought to be a town with its lights on, and she's started to think that she's brought them to the wrong place.",
 }
 TOWN = dict(
     map=TW, inn="wwd_innkeeper", trainers={"wwd_cook": ["cooking"], "wwd_leaf": ["herbalism"], "wwd_wheel": ["woodcutting", "woodworking"]},

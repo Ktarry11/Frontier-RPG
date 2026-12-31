@@ -17,14 +17,14 @@ AT = TW.SPOTS
 
 STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
-    "Race Otter": [("kvfq_tag", "Sack Tag, Chewed", "It's got a number on it, and a mill's mark, and a good many small tooth holes.")],
-    "Warm Eel": [("kvfq_cup", "Cup of the River, Below the Ninth", "You'd have thought that somebody had been washing up in it.")],
+    "Race Otter": [("kvfq_tag", "Chewed Sack Tag", "It's got a number on it, and a mill's mark, and a good many small tooth holes.")],
+    "Warm Eel": [("kvfq_cup", "Cup of River Water", "You'd have thought that somebody had been washing up in it.")],
     "Slipped Cog": [("kvfq_peg", "Oak Tooth", "It's as long as your leg. It's got a place worn in it where it met the next one, every day, for sixty years.")],
-    "Weir Heron": [("kvfq_line", "Trout Line, With the Hook On", "It's been swallowed, and it's been thought better of.")],
+    "Weir Heron": [("kvfq_line", "Trout Line and Hook", "It's been swallowed, and it's been thought better of.")],
     "Wheel-Pit Crab": [("kvfq_grease", "Lump of Wheel Grease", "The crab was very fond of it. It had been keeping it under one arm.")],
 }
-CALLED = {"Weir Heron": "heron", "Spray Toad": "toad", "Race Otter": "otter", "Loose Water": "loose water", "Heap of Flour": "flour", "Flour Moth": "moth", "Slipped Cog": "cog", "Warm Eel": "eel", "Wheel-Pit Crab": "crab", "The One-Legged Heron": "heron", "The Pike That Nobody Mentions": "pike",
-          "The Tenth Mill": "tenth", "The Eel in the Wheel-Pit": "eel", "The Great Spur Wheel, Off Its Shaft": "spur wheel", "The Damsel, Who Never Stops Talking": "damsel", "The Dust, Waiting for a Candle": "dust", "The Runner": "Runner", "Word That Got Away": "word", "Everything That Nobody Heard": "nobody heard",
+CALLED = {"Weir Heron": "heron", "Spray Toad": "toad", "Race Otter": "otter", "Loose Water": "loose water", "Heap of Flour": "flour", "Flour Moth": "moth", "Slipped Cog": "cog", "Warm Eel": "eel", "Wheel-Pit Crab": "crab", "The One-Legged Heron": "heron", "The Millpond Pike": "pike",
+          "The Tenth Mill": "tenth", "The Eel in the Wheel-Pit": "eel", "The Runaway Spur Wheel": "spur wheel", "The Damsel": "damsel", "The Flour Dust": "dust", "The Runner": "Runner", "Escaped Word": "word", "The Unheard Shout": "nobody heard",
           "Blind Crayfish": "crayfish", "The Old Dog Otter": "dog otter"}
 
 FIGHTS = {
@@ -102,8 +102,8 @@ QUESTS = [
       R, nxt="kvf_good_mornings"),
     Q("kvf_good_mornings", "Five Weeks of Good Mornings", EYVIND, "Ledge-Sitter's", 60, 60,
       "You're not from here. You've come *in*. Everybody else waves. "
-      "I'll be all right in a minute. I've been thinking about what I'd say if anybody ever came, and I had a very good speech, and it's gone. It's the leg. I was leaning out to have a look, and the moss came off. I've splinted it to an oar. I've had trout, they fall past, you only have to be quick. I'm all right for trout. But I'm not on my own in here. You'll have noticed that it's quiet. Everybody in that valley's been shouting for three hundred years, and there's nobody who's heard a word of it, and I'll tell you where it's all gone. It came in here. It's Everything That Nobody Heard, and it's at the back, and it talks all night. It's told me that somebody's dinner was ready in my great-grandfather's time. It's lonely, that's all, but it's got very big, and it's between me and the way out. Could you have a word with it?",
-      [boss("Everything That Nobody Heard", C), kill("Word That Got Away", 5, zone=C)],
+      "I'll be all right in a minute. I've been thinking about what I'd say if anybody ever came, and I had a very good speech, and it's gone. It's the leg. I was leaning out to have a look, and the moss came off. I've splinted it to an oar. I've had trout, they fall past, you only have to be quick. I'm all right for trout. But I'm not on my own in here. You'll have noticed that it's quiet. Everybody in that valley's been shouting for three hundred years, and there's nobody who's heard a word of it, and I'll tell you where it's all gone. It came in here. It's The Unheard Shout, and it's at the back, and it talks all night. It's told me that somebody's dinner was ready in my great-grandfather's time. It's lonely, that's all, but it's got very big, and it's between me and the way out. Could you have a word with it?",
+      [boss("The Unheard Shout", C), kill("Escaped Word", 5, zone=C)],
       "Don't interrupt it. If you cut across it then it goes back to the beginning.",
       "It's stopped, listen to that! That's what it's like when nobody wants anything.\n\nDid you hear the last thing? It was a woman's voice. It said, 'Oh, there you are.' It sounded so pleased.\n\nI'm not ready to go back yet. I know that they've got a door. You tell them to put the kettle on, and that I'm coming. I want to tell somebody what I saw first. If I wait until I'm out there again then I'll have to do it with my hands, and I don't know that there's a sign for it.",
       C, nxt="kvf_somebodys_roof"),
@@ -117,14 +117,14 @@ QUESTS = [
     Q("kvf_didnt_stop", "I Didn't Stop the Mill", EYVIND, "Mill-Stopper's", 60, 60,
       "It'll have run out of anything to grind by the second day. Do you know what happens to a mill if you let it run empty? It starts on itself. "
       "That's five weeks. I can feel it from here, it's got a limp. The great spur wheel will have jumped its shaft by now, and it'll be rolling about. There'll be something living in the pit, there always is if you leave the grating up. And there's the damsel. You'll want to know about her. She's only an iron bar, she stands on the stone and she rattles, and that's what shakes the grain down. She never stops talking, that's why we call her it. Well, she's got nobody to talk to and nothing to shake. She'll be in a state. You see to those three, or else you'll not get up the ladder. My tea's on the windowsill. Don't drink it.",
-      [boss("The Eel in the Wheel-Pit", D), boss("The Great Spur Wheel, Off Its Shaft", D), boss("The Damsel, Who Never Stops Talking", D)],
+      [boss("The Eel in the Wheel-Pit", D), boss("The Runaway Spur Wheel", D), boss("The Damsel", D)],
       "Mind your sleeves. You don't go near a wheel in long sleeves.",
       "You've done her? She'd got quiet by the end, had she? She does like to be listened to.\n\nI can feel the difference. That's the limp gone.\n\nIt's still going round, though. It's only the one stone. That'll be the Runner.\n\nHe's the top one. He's four hundred years old, and he's the best that there is, and he can smell if there's no grain under him. I've been putting that red stuff through him for thirty-one years, and I washed him down every night. I never got it all out.",
       D, nxt="kvf_the_runner"),
     Q("kvf_the_runner", "Dust in the Mill", GUNNHILD, "Stone-Dresser's", 60, 60,
       "I dressed that stone. I go down there twice a year with a pick, and I lie on him, and I cut his grooves. I know his face better than I know my husband's. "
       "He was all right in the spring. I'll say that. He was warm, but they do get warm. And I put my ear on him, it's how you tell if there's a crack, and he was *humming*. You'd think that I'd have said something. I went home, and I had a bath, and I thought about something else. Well, he's The Runner, so he's running, by himself, with nothing in his mouth. He's thrown so much dust up that the whole of the loft's full of it. It's only flour, and you'd not think that it'd hurt you. You go up there with a candle, and they'll find your boots in the Fourth. So see to the dust first, and don't take a light. Then you'll have to stop him. Hit him on the high side, where the grooves run out. I'm giving you my good pick for it. I can't do it. I've tried to think of myself doing it.",
-      [boss("The Dust, Waiting for a Candle", D), boss("The Runner", D)],
+      [boss("The Flour Dust", D), boss("The Runner", D)],
       "When he lifts, you get out from under. He's four tons, and he's not looking.",
       "I felt it go! I was holding on to the anvil, and it went right out of my hands.\n\nGive me that. That's a piece of him, isn't it? Look, it's red all the way in. It's gone in like wine into a tablecloth.\n\nHe'll never be right again. I'll cut them a new one, it'll take me until the summer, and it's going to be for *barley*.\n\nI'll keep the bit. I thought that I'd put it on the shelf. It's ticking, do you hear? I don't think that I'd like to sleep in the same house as it.",
       D, nxt="kvf_settling"),
@@ -189,7 +189,7 @@ QUESTS = [
     Q("kvf_the_pike", "We Don't Talk About It", TRYGVE, "Pike-Fisher's", 60, 60,
       "You've been up at the Millpond, haven't you? Did you see anything? You don't have to say. We don't talk about it. "
       "I'll tell you, since you're going home. There's a pike in there. It's been in there since my grandad's time. He told my dad, and my dad told me, and I've told nobody, because you only want to be the man who *saw* it if you've got somebody who'll believe you. It ate an anchor. There was a boat on the pond, back then, for the summer fair, and it ate the anchor, and it towed that boat round and round for two days with a brass band on it. It's in the town book. It only says, 'Fair, some music.' I've fished that pond for forty years. I've had it look at me. I had one hand in the water, and there was this eye, and it was the size of a plate, and it was just thinking about it. I'm too old for it now. I'd like to know that somebody'd had a go. You'll want to clear those otters off the bank first, mind, or they'll have your bait before he's seen it.",
-      [kill("Race Otter", 5, zone=R), boss("The Pike That Nobody Mentions", R)],
+      [kill("Race Otter", 5, zone=R), boss("The Millpond Pike", R)],
       "You'll see the ducks all go to the one end. That's when you want to get your feet up.",
       "You *didn't* do it!\n\nHow big was it? No, show me. Use both of your arms.\n\nCome over here, and do that again, for Oddny. ODDNY, COME AND LOOK AT THIS! Go on, show her how big it was!\n\nIt's been forty years. I thought that I'd made up the eye.\n\nDid it have the anchor on it? It did, didn't it? I *knew* it was an anchor. My sister always said it was a kettle.",
       R),

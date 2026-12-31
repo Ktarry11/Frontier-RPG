@@ -47,6 +47,6 @@ def build(ring, grid, each):
     )}
 
 
-NS, CR, HS = "Mason on the Night Shift", "Carrier, Two at a Time", "Hearthstone, Still Warm"
+NS, CR, HS = "Mason on the Night Shift", "Hurried Carrier", "Warm Hearthstone"
 TRASH = {STAIR: [(74, 186, (CR, NS, CR, NS)), (100, 176, (CR, CR, NS, HS)), (88, 162, (HS, CR, NS, CR)), (36, 150, (HS, HS, CR)), (144, 146, (NS, CR, NS, CR)), (88, 138, (NS, HS, NS, CR)), (88, 74, (HS, NS, HS, NS)), (88, 58, (NS, CR, HS, CR, NS))]}
 SHADES = {STAIR: 0.12}

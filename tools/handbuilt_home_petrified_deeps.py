@@ -2,7 +2,7 @@
 Hand-built: Malachar's dungeon and its two caves (docs/petrified_sea_brief.md, 26 Dec 2026).
 
 FULL FATHOM FIVE (188x184), level 53-54 ... the Company's shaft, and it's a fathom a room: green, then greener, then blue, then black, and at the bottom of it the sea's still wet
-    The Shaft Head    The Green Fathom  1 The Grouper in the Shaft    The Cutting Floor  2 Ganger Holt Slade    The Blue Fathom  3 Ninety-One Needles    The Black Fathom  4 The Anchor Nobody Weighed
+    The Shaft Head    The Green Fathom  1 The Grouper in the Shaft    The Cutting Floor  2 Ganger Holt Slade    The Blue Fathom  3 Ninety-One Needles    The Black Fathom  4 The Sunken Anchor
     The Last Fathom  5 The Last Wet Fathom    The Lamp Room (heroic only)  The Light at the Bottom
 THE AIR POCKET (128x116), level 52-53 ..... a string of bubbles that never got to the top. Every room's round, and it's wet in there
 THE SWIM-THROUGH (148x104), level 52-53 ... right through the inside of the reef, and it changes color as you go
@@ -46,7 +46,7 @@ PLANS[FATHOM] = dict(
     floors={"boards": ("moonglade/ground/mg_boardwalk", .8), "green": (PT + "swell", 1.15), "foam": (PT + "foam", .7), "blocks": (PT + "chippings", .85), "blue": (PT + "trough", .95), "crest": (PT + "crest", .95), "black": (PT + "deep", 1.15), "sand": ("sea/ground/sea_lit_sand", .8)},
     walls={"wall": (PT + "wall", .5)},
     glows=[("green", (90, 255, 205), 4.0, .16), ("foam", (225, 245, 255), 4.0, .14), ("blue", (90, 150, 255), 5.0, .24), ("crest", (120, 180, 255), 4.0, .16), ("black", (110, 110, 220), 4.0, .14), ("sand", (120, 230, 255), 6.0, .26), ("boards", (255, 190, 110), 4.0, .18)],
-    bosses=[(82, 148, "The Grouper in the Shaft"), (151, 147, "Ganger Holt Slade"), (150, 88, "Ninety-One Needles"), (90, 86, "The Anchor Nobody Weighed"), (93, 32, "The Last Wet Fathom"), (26, 92, "The Light at the Bottom")], final="The Last Wet Fathom",
+    bosses=[(82, 148, "The Grouper in the Shaft"), (151, 147, "Ganger Holt Slade"), (150, 88, "Ninety-One Needles"), (90, 86, "The Sunken Anchor"), (93, 32, "The Last Wet Fathom"), (26, 92, "The Light at the Bottom")], final="The Last Wet Fathom",
     dressing=[*each(6, ("cs_lift_pulley", 20, 156)), *each(5, ("pw_brass_heap", 38, 170), ("pw_brass_heap", 104, 40), ("pw_brass_heap", 80, 38)), *each(4, ("bs_powder_barrels", 16, 166), ("cs_cut_block_stack", 166, 136), ("cs_cut_block_stack", 162, 157), ("cs_cut_block_stack", 136, 147)), *each(9, ("pt_ship_undead", 76, 76)),
               *each(5, ("pt_clam", 58, 42), ("pt_clam", 128, 42)), *each(4, ("az_giant_clam", 92, 22)), *ring("pt_splash", 4, 150, 88, 20, 15, (20, 90, 160, 230, 310))], bits=[], chests=[(18, 84), (166, 158), (136, 24)],
 )
@@ -57,7 +57,7 @@ PLANS[POCKET] = dict(
            "The Big Bubble": room(lobes((80, 34, 29, 23)), "wet", edge=_WET), "_shore": room(lobes((80, 32, 20, 14)), "sand", **_bare)},
     links=[([(28, 92), (44, 86)], 9, "wet"), ([(70, 86), (88, 92)], 8, "wet"), ([(46, 72), (32, 60)], 9, "wet"), ([(60, 70), (70, 50)], 11, "wet"), ([(34, 46), (54, 38)], 8, "wet")],
     pools=[(80, 24, 14, 6, 0), (56, 88, 7, 4, 0), (24, 48, 6, 4, 0)], water=("moonglade/ground/mg_lake_mid", .9, "moonglade/ground/mg_lake_mid", .7), solid_pools=0.75, floors={"wet": ("sea/ground/sea_kelp_bed", .7), "sand": ("sea/ground/sea_lit_sand", .8)}, walls={"wall": (PT + "wall", .6)},
-    glows=[("wet", (110, 240, 210), 4.0, .18), ("sand", (150, 235, 255), 5.0, .2)], bosses=[(82, 38, "What's Been Breathing In Here")], final="What's Been Breathing In Here", fixed_spawns=False, dressing=[*each(5, ("rowboat_wreck", 62, 34)), *each(4, ("az_giant_clam", 100, 34))], bits=[], chests=[(112, 82), (18, 60)],
+    glows=[("wet", (110, 240, 210), 4.0, .18), ("sand", (150, 235, 255), 5.0, .2)], bosses=[(82, 38, "The Cave Breather")], final="The Cave Breather", fixed_spawns=False, dressing=[*each(5, ("rowboat_wreck", 62, 34)), *each(4, ("az_giant_clam", 100, 34))], bits=[], chests=[(112, 82), (18, 60)],
 )
 PLANS[SWIM] = dict(
     seed=5803,
@@ -65,10 +65,10 @@ PLANS[SWIM] = dict(
            "The Gold Room": room(lobes((96, 78, 16, 13)), "amber", edge=[("pt_barrel_amber", 4), ("pt_brain_ring", 4)]), "The Violet Reach": room(poly((106, 18), (128, 12), (138, 28), (130, 46), (108, 44)), "violet", edge=[("pt_fan_amethyst", 5), ("pt_outcrop", 5)]), "The Window": room(lobes((52, 24, 24, 13)), "foam", edge=[("pt_cluster_white", 4), ("pt_splash", 4)])},
     links=[([(26, 78), (44, 70)], 10, "rose"), ([(68, 72), (86, 78)], 10, "red"), ([(104, 70), (118, 40)], 10, "amber"), ([(110, 30), (72, 26)], 11, "violet"), ([(54, 56), (52, 34)], 8, "red")],
     pools=[(54, 68, 4, 3, 0)], water=(PT + "coral_red", 1.1, PT + "coral_red", .7), solid_pools=0.6, floors={"rose": (PT + "coral_rose", .85), "red": (PT + "coral_red", .85), "amber": (PT + "coral_amber", .85), "violet": (PT + "trough", .9), "foam": (PT + "foam", .85)}, walls={"wall": (PT + "wall_deep", .5)},
-    glows=[("rose", (255, 150, 190), 5.0, .24), ("red", (255, 110, 70), 5.0, .24), ("amber", (255, 205, 100), 5.0, .26), ("violet", (190, 140, 255), 5.0, .28), ("foam", (225, 240, 255), 5.0, .22)], bosses=[(50, 24, "The Moon That Swam In")], final="The Moon That Swam In", fixed_spawns=False, dressing=[*each(8, ("pt_coral_arch", 66, 22))], bits=[], chests=[(132, 20), (104, 86)],
+    glows=[("rose", (255, 150, 190), 5.0, .24), ("red", (255, 110, 70), 5.0, .24), ("amber", (255, 205, 100), 5.0, .26), ("violet", (190, 140, 255), 5.0, .28), ("foam", (225, 240, 255), 5.0, .22)], bosses=[(50, 24, "The Swimming Moon")], final="The Swimming Moon", fixed_spawns=False, dressing=[*each(8, ("pt_coral_arch", 66, 22))], bits=[], chests=[(132, 20), (104, 86)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-SH, CD, JK, LT, TH = "Shaft Hand", "Diver on the Company's Clock", "Jet-Banded Krait", "Lantern With Teeth", "Trench Hag, Still Soft"
+SH, CD, JK, LT, TH = "Shaft Hand", "Diver on the Company's Clock", "Jet-Banded Krait", "Lantern With Teeth", "Soft-Shelled Trench Hag"
 TRASH = {FATHOM: [(46, 158, 53, (SH, SH, CD, SH)), (66, 144, 53, (SH, CD, SH, SH)), (96, 156, 53, (CD, SH, CD, SH)), (118, 146, 53, (SH, SH, SH, CD)), (138, 134, 53, (SH, CD, SH, CD)), (164, 134, 53, (SH, SH, CD, SH)), (152, 116, 53, (CD, JK, CD, SH)), (134, 96, 53, (JK, JK, CD, JK)), (166, 80, 53, (JK, LT, JK, LT)), (120, 86, 54, (JK, LT, JK, JK)),
                   (76, 98, 54, (LT, LT, JK, LT)), (102, 76, 54, (LT, TH, LT, JK)), (92, 60, 54, (TH, LT, TH, LT)), (54, 36, 54, (TH, TH, LT, TH)), (130, 38, 54, (TH, TH, TH, LT)), (46, 92, 54, (LT, LT, TH, LT))]}
 

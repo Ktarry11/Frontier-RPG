@@ -63,12 +63,12 @@ class LastOne(WingBoss):
 
 
 # ================================================================ THE DRAINED LAKE
-@boss("Old Scald, Who Kept It Warm")
+@boss("Old Scald")
 class OldScald(WingBoss):
     MECHS = [_again("Tops the Lake Up"), _stack("Scalding", school="fire"), _row("Off the Ladle", first=2, school="fire"), _summon("Needs More Coal", "Bathwater Cinder", first=5)]
 
 
-@boss("What Was Asleep on the Bottom")
+@boss("The Bottom Sleeper")
 class AsleepOnTheBottom(LastOne):
     PHASE_LINES = ("The crust splits, and bits of it get up and walk.", "It's wide awake now, and it isn't happy about it.")
     MECHS = [_soak("Rolls Onto You"), _vuln("Can't Get Comfortable"), _absorb("Blanket of Fire", school="fire", first=4), _summon("Flying Bedposts", "Crust-Walker", phase=2), _wild("Wide Awake")]
@@ -77,17 +77,17 @@ class AsleepOnTheBottom(LastOne):
 # ================================================================ THE WAKING SIDE
 @boss("The Stag Naralex Dreamed")
 class TheThousandthSheep(WingBoss):
-    MECHS = [_hold("Rooted Where You Stand"), _blow("Puts His Head Down", first=2), _summon("Calls the Herd", "Ram That Isn't Real", first=4), _slow("Drowsy")]
+    MECHS = [_hold("Rooted Where You Stand"), _blow("Puts His Head Down", first=2), _summon("Calls the Herd", "Dream Ram", first=4), _slow("Drowsy")]
 
 
-@boss("The Dream With Nobody In It")
+@boss("The Empty Dream")
 class TheDream(LastOne):
     PHASE_LINES = ("You've had this dream before. So has it.", "It's getting light. The dream doesn't want it to.")
     MECHS = [_steal("You're Falling", first=3), _remove("Somebody You Miss", school="arcane"), _doom("You've Forgotten Something", first=4, school="arcane"), _reflect("It's the Dream Again", phase=2), _wild("Nearly Morning")]
 
 
 # ================================================================ THE HOWLING CELLAR
-@boss("The Cellarman, Who Only Sniffs")
+@boss("The Cellarman")
 class TheCellarman(WingBoss):
     MECHS = [_cast("Breathe In"), _hold("Corked", first=5), _spread("The Year of the Plague"), _blow("Off the Top Shelf", first=4)]
 
@@ -124,12 +124,12 @@ class TheLongestOverdue(LastOne):
 
 
 # ================================================================ THE CONFESSIONAL
-@boss("The Father Who Heard It All")
+@boss("The Weary Confessor")
 class TheFather(WingBoss):
     MECHS = [_cast("Say That Again"), _drain("Penance"), _vuln("Thirty Years of It"), _remove("Behind the Little Door", first=4)]
 
 
-@boss("Everything You Ever Said in There")
+@boss("The Confessional Voice")
 class EverythingSaid(LastOne):
     PHASE_LINES = ("The small ones get up first.", "It's all coming out now.")
     MECHS = [_soak("Everybody Hears", school="shadow"), _doom("The One Thing"), _reflect("Your Own Words", first=5), _summon("Little White Ones", "Small Lie", phase=2, count=(3, 3)), _wild("It All Comes Out")]
@@ -141,19 +141,19 @@ class TheWarden(WingBoss):
     MECHS = [_remove("Into the Cell"), _row("Roll Call", first=3), _wall("Eyes Front", first=5), _doom("Signed In", school="holy", first=4)]
 
 
-@boss("The Escapee, Back for Its Blanket")
+@boss("The Escapee")
 class TheEscapee(LastOne):
     PHASE_LINES = ("It shakes itself, and the moths come out.", "It's overtired, and there's no talking to it.")
     MECHS = [_blow("Where Is It?"), _absorb("Squashed", school="physical"), _spread("Fluff in the Throat"), _summon("Out Come the Moths", "Drowse-Moth", phase=2, count=(3, 3)), _wild("Overtired")]
 
 
 # ================================================================ THE UPSIDE FLOOR
-@boss("The Hauler That Let Go")
+@boss("The Runaway Hauler")
 class TheHauler(WingBoss):
     MECHS = [_row("Swinging Load", first=2), _vuln("Rivets in the Joints"), _steal("Overbalanced"), _race("Winding the Chain")]
 
 
-@boss("Inspector Vauss, Still Falling")
+@boss("Inspector Vauss")
 class InspectorVauss(LastOne):
     PHASE_LINES = ("He's coming round again, and he's reaching for you.", "He can see the bottom.")
     MECHS = [_soak("Mind Out!"), _stack("Noted"), _cast("Safety Violation", school="arcane"), _remove("Hold On to Something", phase=2), _wild("He Can See the Bottom")]

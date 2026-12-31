@@ -190,7 +190,7 @@ P_HEART = dict(
     walls={"wall": (UF + "foundry_brick", .66), "wall_storm": (UF + "storm_wall", .74)},
     solid_floors=("void", "storm"), glows=[("storm", (150, 120, 255), 3.4, .40), ("scorch", (110, 150, 255), 1.6, .18)],
     areas={"The Conduit Way": (30, 66, 130, 124), "The Cradle": (32, 123, 128, 201)},
-    bosses=[(80, 44, "Forgemaster Ilvane Ostra"), (80, 160, "Thrundvar, the Engine That Hungers")], final="Thrundvar, the Engine That Hungers", chests=[(138, 38), (16, 176)],
+    bosses=[(80, 44, "Forgemaster Ilvane Ostra"), (80, 160, "Thrundvar")], final="Thrundvar", chests=[(138, 38), (16, 176)],
     packs=[(60, [(58, 82, "Ghost of the First House"), (62, 79, "Ghost of the First House"), (62, 85, "First House Lancer")]),
            (60, [(90, 90, "Living Lightning"), (84, 88, "Living Lightning"), (86, 92, "Hunger-Wrought")]),
            (60, [(80, 130, "Hunger-Wrought"), (74, 128, "Ghost of the First House"), (86, 128, "Living Lightning"), (80, 134, "Forge-Bound Golem")])],

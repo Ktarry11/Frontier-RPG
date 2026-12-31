@@ -9,7 +9,7 @@ only ever met on a mythic run, four mechanics on a wing's first and three phases
   The Egg-Eater        Cracked on the Edge (brace); Salt in It, stacks on the tank (cover them); Order Up gives her her health back (interrupt her); All Six at Once, a row (brace)
   The Fifth                   Falls Over on Everybody (all brace); Runny, stacks on the back row (disease); from 65%, soldiers (kill them); from 30%, it's all over the pan. Hungry takes health from whoever's lowest
   The Apprentice              Reads It Out, a cast (interrupt it); Rubbed Out, a doom (curse); Holds Up the Book sends spells back (hold them); Candle Goes Over, a row (brace)
-  The One Who Came Instead    Has a Look (brace); Sits on You: somebody's held (magic); from 65%, imps (kill them); from 30%, it's working out how to get home. Got Your Name Wrong slows the healer (curse)
+  The Wrong Summons    Has a Look (brace); Sits on You: somebody's held (magic); from 65%, imps (kill them); from 30%, it's working out how to get home. Got Your Name Wrong slows the healer (curse)
   The Gnawer                  Won't Let Go: somebody's held (burst them free); Shakes Its Head (brace); Bitten to the Bone, stacks on the tank (cover them); Buries You takes a next turn (be braced)
   The Wish                    What You Asked For, a doom (curse); Be Careful, spells come back (hold them); from 65%, gnawers (kill them); from 30%, everybody's wishing. It Came True (all brace)
   The Lodger                  Falls on You (brace); Shhh slows the healer (curse); One for the Road gives him his health back (interrupt him); Cabbage and Beer, jumping (disease)
@@ -26,15 +26,15 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
 # ================================================================ THE GOOD KETTLE
-@boss("The Fire She Left Lit")
+@boss("The Unwatched Fire")
 class TheHob(WingBoss):
     MECHS = [_blow("Full Up the Chimney"), _stack("Singed", school="fire", dispel="magic", first=2), _remove("Shut In With It", school="fire", first=4), _row("Comes Out of the Grate", school="fire", first=5)]
 
 
-@boss("What's Come Up Under the House")
+@boss("The Cellar Horror")
 class TheWhistle(LastOne):
     PHASE_LINES = ("The floor's gone. There's a great deal more of it down there, and it's all coming up.", "The whole house has tipped. You can hear the tree holding on.")
-    MECHS = [_soak("Drags the Floor Down", school="fire"), _slow("Cold From Underneath", dispel="magic", school="fire", first=2), _wall("Closes Its Bark", first=6), _summon("Sends Up More of It", "Coal Out of the Grate", phase=2), _wild("Reaches the Top Step")]
+    MECHS = [_soak("Drags the Floor Down", school="fire"), _slow("Cold From Underneath", dispel="magic", school="fire", first=2), _wall("Closes Its Bark", first=6), _summon("Sends Up More of It", "Spilled Coal", phase=2), _wild("Reaches the Top Step")]
 
 
 # ================================================================ THE UMBRELLA STAND
@@ -43,10 +43,10 @@ class TheDoorman(WingBoss):
     MECHS = [_blow("Key in the Ribs"), _steal("Locks You In", first=6), _spread("Soaked to the Bone", school="frost", dispel="disease", first=2), _cast("Nobody Goes Past Me", school="frost", first=5)]
 
 
-@boss("The Storm They Locked Up")
+@boss("The Caged Storm")
 class TheFiledStorm(LastOne):
     PHASE_LINES = ("The bars have gone, and the rain's coming up through the floor.", "It's got out of the vault. It's nine years behind, and it's going to catch up.")
-    MECHS = [_blow("Struck Twice"), _doom("Under the Wrong Tree", school="nature", dispel="magic", first=2), _reflect("Throws It Back at You", first=5), _summon("Every Drop They Kept Back", "Rain That Never Fell", phase=2), _wild("All Nine Years at Once")]
+    MECHS = [_blow("Struck Twice"), _doom("Under the Wrong Tree", school="nature", dispel="magic", first=2), _reflect("Throws It Back at You", first=5), _summon("Every Drop They Kept Back", "Unfallen Rain", phase=2), _wild("All Nine Years at Once")]
 
 
 # ================================================================ SUNNY SIDE
@@ -55,19 +55,19 @@ class TheCook(WingBoss):
     MECHS = [_blow("Cracked on the Stones"), _vuln("Licked Raw"), _again("Still Hungry", first=5), _row("Sweeps the Hollow", school="fire", first=4)]
 
 
-@boss("What Would Have Been the Fifth")
+@boss("The Fifth Hatchling")
 class TheFifth(LastOne):
     PHASE_LINES = ("The crows have come down out of the trees. They've been waiting for one of you to stop moving.", "It's heard the cuckoo get fed. It's trying to stand up.")
     MECHS = [_soak("Falls Over on Everybody", school="fire"), _stack("Never Set", school="nature", dispel="disease", first=2), _drain("Ever So Hungry", first=5), _summon("Crows Come Down", "Bone-Picker Crow", phase=2), _wild("It Wants to Be Fed")]
 
 
 # ================================================================ THE ONE THEY GOT WRONG
-@boss("The Apprentice Who Drew It")
+@boss("The Careless Apprentice")
 class TheApprentice(WingBoss):
     MECHS = [_cast("Reads It Out", school="shadow", first=2), _doom("Rubbed Out", dispel="curse", first=4), _reflect("Holds Up the Book", first=6), _row("Candle Goes Over", school="fire", first=5)]
 
 
-@boss("The One Who Came Instead")
+@boss("The Wrong Summons")
 class TheOneInstead(LastOne):
     PHASE_LINES = ("Some of what was meant to come is turning up now, and it's not all there.", "It's stood up. It's worked out how it got here. It thinks that it can do it again, if everybody helps.")
     MECHS = [_blow("Has a Closer Look"), _hold("Sits on You", school="shadow", first=4), _slow("Got Your Name Wrong", dispel="curse", school="shadow", first=5), _summon("The Ones They Wanted", "Half of an Imp", phase=2), _wild("Wants to Go Home")]
@@ -94,7 +94,7 @@ class TheLodger(WingBoss):
 @boss("The Landlady of Stratholme")
 class TheLandlady(LastOne):
     PHASE_LINES = ("There are doors opening, all the way along the landing. She doesn't look round.", "She licks her finger and thumb, and she puts out the lamp. \"Nobody's going out,\" she says.")
-    MECHS = [_blow("Back Inside"), _doom("You Had the Bread", school="shadow", dispel="magic", first=2), _hold("Locked In", school="shadow", first=5), _summon("All Eleven Doors", "Lodger Who Never Left", phase=2), _wild("Lights Out")]
+    MECHS = [_blow("Back Inside"), _doom("You Had the Bread", school="shadow", dispel="magic", first=2), _hold("Locked In", school="shadow", first=5), _summon("All Eleven Doors", "Overstaying Lodger", phase=2), _wild("Lights Out")]
 
 
 # ================================================================ WHERE IT LANDED
@@ -103,7 +103,7 @@ class TheLifter(WingBoss):
     MECHS = [_row("Brings Down the Side of the Cut"), _remove("Throws You Against the Glass", school="physical", first=4), _slow("Dust in the Eyes", first=2), _wall("Stands His Ground at Last", first=6)]
 
 
-@boss("The Blow That's Still Falling")
+@boss("The Falling Blow")
 class TheBlow(LastOne):
     PHASE_LINES = ("Somebody shouted, a very long time ago, and it's got here.", "It's nearly down. You can feel the whole of the canyon get out of the way.")
     MECHS = [_blow("Still Falling"), _vuln("Split to the Haft"), _soak("The Far Side", first=5), _summon("The Whole Warband", "Echo of the Charge", phase=2), _wild("Nearly Down")]
@@ -118,4 +118,4 @@ class TheToastmaster(WingBoss):
 @boss("The Thirst Under the Hill")
 class TheLastDrop(LastOne):
     PHASE_LINES = ("The dust's got up out of the font, and it's walking.", "The floor's cracked right across. You can hear the river coming down to it.")
-    MECHS = [_soak("Opens Under You", school="frost"), _absorb("Drinks It All In", school="frost", first=5), _blow("Dry as Bone", school="frost", first=2), _summon("Dust Gets Up", "Dust Where Water Was", phase=2), _wild("Sixty Years' Thirst")]
+    MECHS = [_soak("Opens Under You", school="frost"), _absorb("Drinks It All In", school="frost", first=5), _blow("Dry as Bone", school="frost", first=2), _summon("Dust Gets Up", "Dry Lakebed Dust", phase=2), _wild("Sixty Years' Thirst")]

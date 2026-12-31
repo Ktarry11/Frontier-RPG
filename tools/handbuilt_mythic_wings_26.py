@@ -2,15 +2,15 @@
 Hand-built: the mythic wings of the five countries behind Stenhald's North Door (docs/mythic_design.md, 28 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE BOWLS (188x176), The Rain-Wives' Hall. Every rain has something in it, and they didn't always want to hear. The ones they didn't like got put down here, a bowl to each.
-    The Landing    five bowls, lip to lip (1 The Bowl That Was Never Emptied)    The Great Bowl (2 The Rain She Asked For)
+    The Landing    five bowls, lip to lip (1 The Bottomless Bowl)    The Great Bowl (2 The Summoned Rain)
 THE WINNERS' ROOM (180x168), The Losers' Hall. It's a very grand room, and nobody's ever used it. You can't sit in there. There's nobody to sit with.
-    The Red Carpet    The Cups on the Left, and on the Right    The Podium (1 The Man Who Does the Cups)    The Big Chair (2 Everybody Who Was Ever Right)
+    The Red Carpet    The Cups on the Left, and on the Right    The Podium (1 The Cup Trickster)    The Big Chair (2 The Know-It-All)
 THE BACK OF HIS MIND (184x172), Behind the Face. The king was four hundred feet tall, and he'd still go into a room and forget why.
-    The Passage    It Was on the Left, and It Was on the Right    The Tip of His Tongue (1 The Name That He Nearly Had)    The Back of His Mind (2 What He Came In Here For)
+    The Passage    It Was on the Left, and It Was on the Right    The Tip of His Tongue (1 The Half-Remembered Name)    The Back of His Mind (2 The Forgotten Errand)
 INSIDE THE BIG ONE (172x186), The Jar House. There's one jar that they've never put on a shelf. It's too big. You can walk about in it.
-    The Shoulder    The Neck (1 The Cork)    The Glass (2 The Bolt That Was Too Good to Use)
+    The Shoulder    The Neck (1 The Cork)    The Glass (2 The Perfect Bolt)
 THE KIT STORE (196x170), The Sunk Muster. They'd ordered for two thousand. It's all here, and it's all still got the string on.
-    The Counter    The Left Rank    The Right Rank    The Boots (1 The Quartermaster, Who's Got Your Size)    The Parade (2 The Army That Never Turned Up)
+    The Counter    The Left Rank    The Right Rank    The Boots (1 The Quartermaster)    The Parade (2 The Missing Army)
 """
 import numpy as np
 
@@ -64,7 +64,7 @@ def build(ring, grid, each):
                      | contours("great", [(94, 46, 42, 30)], [("rim", .97), ("glaze", .91), ("rim", .78), ("wet", .74), ("sky", .62), ("wet", .56), ("sky", .44), ("deep", .38), ("sky", .22), ("deep", .16)], .015, 9) | {"crack": ("deep", lambda x, y: np.minimum(.7 - np.abs(x - 152 - 3 * np.sin(y * .5) - (y - 70) * .4), 14 - np.abs(y - 70)))},
         glows=[("rim", (150, 220, 255), 5.0, .12), ("moss", (120, 200, 190), 4.0, .06)],
         dressing=[*each(6, ("th_crystal_torch", 82, 158), ("th_crystal_torch", 106, 158), ("th_crystal_torch", 62, 60), ("th_crystal_torch", 126, 60)), *each(8, ("th_root_tree", 58, 34), ("th_root_tree", 130, 34))],
-        chests=[(28, 66), (160, 66), (94, 22)], bosses=[(94, 94, "The Bowl That Was Never Emptied"), (94, 46, "The Rain She Asked For")], final="The Rain She Asked For", bits=[],
+        chests=[(28, 66), (160, 66), (94, 22)], bosses=[(94, 94, "The Bottomless Bowl"), (94, 46, "The Summoned Rain")], final="The Summoned Rain", bits=[],
         effects=dict(particles={"sprites": ["p_mote"], "count": 34, "size": 0.18, "fall": -20, "wind": 0, "sway": 4, "spin": 0}),
     )
     # ============================================================================================ THE WINNERS' ROOM
@@ -80,7 +80,7 @@ def build(ring, grid, each):
                       **petals("laurel", 90, 36, 36, 18, [("gold", 1.0), ("marble", .88), ("red", .74), ("gold", .52), ("red", .46), ("white", .24)], 20, .07)},
         glows=[("marble", (255, 226, 160), 5.0, .08)],
         dressing=[*each(6, ("th_crystal_torch", 80, 140), ("th_crystal_torch", 100, 140), ("th_crystal_torch", 74, 82), ("th_crystal_torch", 106, 82), ("th_crystal_torch", 60, 24), ("th_crystal_torch", 120, 24)), *each(8, ("th_gong", 22, 94), ("th_gong", 158, 94))],
-        chests=[(54, 118), (126, 118), (48, 40)], bosses=[(90, 88, "The Man Who Does the Cups"), (90, 34, "Everybody Who Was Ever Right")], final="Everybody Who Was Ever Right", bits=[],
+        chests=[(54, 118), (126, 118), (48, 40)], bosses=[(90, 88, "The Cup Trickster"), (90, 34, "The Know-It-All")], final="The Know-It-All", bits=[],
     )
     # ============================================================================================ THE BACK OF HIS MIND
     P[MIND] = dict(
@@ -94,7 +94,7 @@ def build(ring, grid, each):
                       "spoon_b": ("gold", lambda x, y: 1 - np.sqrt(((x - 34) / 6) ** 2 + ((y - 118) / 4) ** 2)), "spoon_h": ("gold", _box(46, 114, 8, .9, -.3)), "key_r": ("gold", lambda x, y: np.minimum(4.2 - np.hypot(x - 152, y - 110), np.hypot(x - 152, y - 110) - 2.4)), "key_s": ("gold", _box(142, 117, 8, .8, -.6)), "key_t": ("gold", _box(136, 119, 1, 2.4, -.6))},
         glows=[("pale", (190, 190, 255), 5.0, .08), ("pink", (255, 160, 160), 5.0, .12)],
         dressing=[*each(6, ("th_crystal_torch", 84, 156), ("th_crystal_torch", 100, 156), ("th_crystal_torch", 66, 46), ("th_crystal_torch", 118, 46)), *each(8, ("th_barrel_and_mug", 24, 96), ("th_giant_cart", 162, 96), ("th_war_banner", 56, 26), ("th_beehive", 128, 28))],
-        chests=[(54, 100), (130, 100), (92, 22)], bosses=[(92, 98, "The Name That He Nearly Had"), (92, 42, "What He Came In Here For")], final="What He Came In Here For", bits=[],
+        chests=[(54, 100), (130, 100), (92, 22)], bosses=[(92, 98, "The Half-Remembered Name"), (92, 42, "The Forgotten Errand")], final="The Forgotten Errand", bits=[],
     )
     # ============================================================================================ INSIDE THE BIG ONE
     P[JAR] = dict(
@@ -108,7 +108,7 @@ def build(ring, grid, each):
                       **contours("scorch", [(86, 132, 24, 17)], [("burn", 1.02), ("glass", .92), ("gold", .72), ("burn", .64), ("hot", .44), ("gold", .22)], .14, 11, jag=.5), **{f"fork{i}": ("gold", (lambda a: lambda x, y: np.minimum(.9 - np.abs(-(x - 86) * np.sin(a) + (y - 132) * np.cos(a) + 2.6 * np.sin(((x - 86) * np.cos(a) + (y - 132) * np.sin(a)) * .45)), np.minimum((x - 86) * np.cos(a) + (y - 132) * np.sin(a) - 12, 40 - ((x - 86) * np.cos(a) + (y - 132) * np.sin(a)))))(np.radians(a))) for i, a in enumerate((18, 66, 118, 164, 214, 326))}},
         glows=[("glass", (160, 210, 255), 6.0, .16)],
         dressing=[*each(6, ("th_crystal_torch", 60, 24), ("th_crystal_torch", 112, 24)), *each(9, ("th_chain_link", 50, 150), ("th_chain_link", 122, 150))],
-        chests=[(50, 28), (122, 28), (86, 162)], bosses=[(86, 70, "The Cork"), (86, 132, "The Bolt That Was Too Good to Use")], final="The Bolt That Was Too Good to Use", bits=[],
+        chests=[(50, 28), (122, 28), (86, 162)], bosses=[(86, 70, "The Cork"), (86, 132, "The Perfect Bolt")], final="The Perfect Bolt", bits=[],
     )
     # ============================================================================================ THE KIT STORE
     P[KITS] = dict(
@@ -121,16 +121,16 @@ def build(ring, grid, each):
                       **{f"file{i}{j}": ("chalk", _box(40 + i * 9.7, 20 + j * 8, 1.5, .8)) for i in range(13) for j in range(5) if abs(i - 6) > 1 or j == 4}, **{f"pace{j}": ("chalk", _box(98, 14 + j * 44, 62, .4)) for j in range(2)}, **petals("badge", 98, 34, 13, 11, [("brass", 1.0), ("iron", .80), ("red", .52), ("brass", .26)], 8, .10)},
         glows=[("peat", (200, 210, 160), 4.0, .06), ("plank", (255, 200, 140), 4.0, .05)],
         dressing=[*each(6, ("th_crystal_torch", 82, 142), ("th_crystal_torch", 114, 142), ("th_crystal_torch", 84, 86), ("th_crystal_torch", 112, 86), ("th_crystal_torch", 36, 18), ("th_crystal_torch", 160, 18))],
-        chests=[(16, 116), (180, 116), (36, 52)], bosses=[(98, 92, "The Quartermaster, Who's Got Your Size"), (98, 34, "The Army That Never Turned Up")], final="The Army That Never Turned Up", bits=[],
+        chests=[(16, 116), (180, 116), (36, 52)], bosses=[(98, 92, "The Quartermaster"), (98, 34, "The Missing Army")], final="The Missing Army", bits=[],
     )
     return P
 
 
-T0A, T0B, T0C = "Drop That's Got Something to Say", "Ladle With Nobody Holding It", "Frog in the Bowl"
+T0A, T0B, T0C = "Talking Drop", "Floating Ladle", "Frog in the Bowl"
 T1A, T1B, T1C = "Second Place", "Cup With Its Lid On", "Moth in the Bunting"
-T2A, T2B, T2C = "Half of a Tune", "Thing With No Name to It", "Idea He Had on the Stairs"
-T3A, T3B, T3C = "Tingle", "Fingerprint on the Glass", "Label That's Come Loose"
-T4A, T4B, T4C = "Uniform, One Size", "Boots, Left and Right", "Store Weevil, Regulation"
+T2A, T2B, T2C = "Half of a Tune", "Unnamed Invention", "Forgotten Idea"
+T3A, T3B, T3C = "Tingle", "Fingerprint on the Glass", "Loose Label"
+T4A, T4B, T4C = "Empty Uniform", "Marching Boots", "Regulation Weevil"
 TRASH = {
     BOWLS: [(92, 160, (T0C, T0A, T0C)), (94, 128, (T0A, T0B, T0A)), (48, 112, (T0C, T0C, T0A, T0B)), (140, 112, (T0B, T0A, T0B, T0A)), (36, 70, (T0A, T0A, T0C, T0B)), (152, 70, (T0B, T0C, T0A, T0C))],
     CUPS: [(90, 146, (T1C, T1B, T1C)), (90, 122, (T1A, T1C, T1A)), (38, 96, (T1B, T1B, T1A, T1C)), (142, 96, (T1A, T1B, T1C, T1B)), (90, 66, (T1A, T1A, T1C, T1B))],

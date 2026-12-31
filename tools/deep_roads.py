@@ -33,7 +33,7 @@ ITEMS = {
     "ship_cutlery": ("Fork Off the Leeward Star", "It's got LS on the handle, and a barnacle's been using it as a house.", ["Clambed Crab", "Pearlthief Murloc"]),
     "bent_glaive": ("Warden's Practice Glaive", "It's blunt on purpose. Somebody's sharpened it.", ["Brine Court Myrmidon", "Brine Court Tidehunter"]),
     "glow_letter": ("Bead With a Light in It", "It goes long, long, short, long. That's somebody's name.", ["Abyssal Lanternfish", "Darklight Siphonophore"]),
-    "unnamed_thing": ("Something That Isn't Called Anything", "It's round, and it's warm, and you don't know the word for it, because there isn't one.", ["Tidepool Clatter", "Lesser Thrumble"]),
+    "unnamed_thing": ("Nameless Gadget", "It's round, and it's warm, and you don't know the word for it, because there isn't one.", ["Tidepool Clatter", "Lesser Thrumble"]),
     "first_try": ("A Maker's First Try", "It's a hand. It's got six fingers, and somebody's crossed one out.", ["Rough Cut", "Chisel-Hand"]),
     "wish_slip": ("Wish Off a Lantern", "'For Nana's knee.'", ["Lamp-Drunk Moth", "Canal Serpent"]),
     "hinge": ("One of Kurzul's Hinges", "It's a very good hinge.", ["Unarrived Watchman", "Unarrived Builder"]),
@@ -138,7 +138,7 @@ QUESTS = [
     q("hundred_and_forty", "A Hundred and Forty Lamps", "cvu_lamplighter", "under_the_drag", 1,
       "There's a hundred and forty lamps on this street. I counted a hundred and twelve this morning. It isn't the rats. A rat doesn't carry a lamp by the handle.\n\nI sat up for them. I took a flask and a stick. It was a whole line of them, coming up out of that new door that wasn't there when Yarrok was a boy, and they each took one, and they went back down. They didn't break any. One of them trimmed a wick for me. I'd got my stick up, and I put it down again. "
       "Something down there's making them dig. They've got the fever, and they can't stop, and they're doing it in the pitch dark. They're not stealing. I think that they're frightened. I need my lamps back, mind, I've got children on this street. But whatever's got them digging, I'd want it hit.",
-      [fetch("stolen_lamp", 7), boss("The Foreman Who Dug Down", "under_the_drag")],
+      [fetch("stolen_lamp", 7), boss("The Digging Foreman", "under_the_drag")],
       "If there's one with a blue shade on, that's my wife's. I'm not cross. I'd only like it back.",
       "That's the lot, and hers is with them. They'd kept it going. They'd *polished* it.\n\nI've put it to the vote. It carried, hands up, the whole street. There's to be a lamp left on the top step every night, by that door, with a loaf. If there's any of them left down there who can still find their way up, then they'll see it.", None, POOL="drag"),
     q("coat", "Sir Anselm's Coat", "cvr_guest", "red_court", 2,
@@ -172,16 +172,16 @@ TOPICS = {
 }
 
 FIGHTS = {
-    "the_hat": dict(zone="The Unfinished Hills", door="The Unnamed Shore", level=61, waves=[["Rough Cut", "Chisel-Hand", "Rough Cut"], ["The One With Tam's Hat On", "Fevered Clay"]], where="the path in from the Shore, in the Unfinished Hills",
+    "the_hat": dict(zone="The Unfinished Hills", door="The Unnamed Shore", level=61, waves=[["Rough Cut", "Chisel-Hand", "Rough Cut"], ["The Thief of Tam's Hat", "Fevered Clay"]], where="the path in from the Shore, in the Unfinished Hills",
                     intro="It's got a very small hat on, right on the top. It bends down, and down, until its face is level with yours, and it's got a thumbprint where the nose should be. \"EVENING,\" it says. \"I'M TAM, IS THERE ANY PEPPER?\"",
                     between=["\"TAM DOES THIS,\" it tells you, and it cracks its knuckles, and bits come off. Somebody shouts, from inside its coat pocket, that he's never done that in his life."],
                     won="It sits down with a thump, and it takes the hat off, and it holds it out to you in two fingers. A cross man with no hat climbs out of its pocket, and he pats it on the knee, and he says that it was the voice that needed work."),
 }
 BOSSES = {
-    "The One With Tam's Hat On": ("elemental_bruiser", 61, 2.1, "cv_makers_helper", "boss", "physical", ["Cracks Its Knuckles", "Does Tam's Walk", "Thumbprint"], "Asks for the Pepper"),
+    "The Thief of Tam's Hat": ("elemental_bruiser", 61, 2.1, "cv_makers_helper", "boss", "physical", ["Cracks Its Knuckles", "Does Tam's Walk", "Thumbprint"], "Asks for the Pepper"),
 }
 TUNE = {"the_hat": (1.0, 1.5)}
-BOSS_TUNE = {"The One With Tam's Hat On": (1.9, 1.6)}
+BOSS_TUNE = {"The Thief of Tam's Hat": (1.9, 1.6)}
 
 
 def _a(k):

@@ -14,21 +14,21 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("The Draft Under the Door")
+@boss("Doorway Draft")
 class DraftUnderTheDoor(Patterned):
     KIT = (1.0, 1.1)
     MECHS = [M("row", "Round and Round", every=(5, 4), first=3, turns=2, power=(0.4, 1.2), school="frost"),
              M("doom", "Out Goes the Lamp", heroic=True, every=(0, 6), first=4, turns=(3, 3), power=(0.0, 1.0), spill=(0.0, 0.5), dispel="curse", school="shadow")]
 
 
-@boss("Ivy, Making Itself at Home")
+@boss("Creeping Ivy")
 class IvyAtHome(Patterned):
     KIT = (1.0, 1.25)
     MECHS = [M("remove", "Has Hold of You", every=(7, 6), first=3, turns=(3, 3), free=(0.07, 0.1), dot=(0.12, 0.45), school="nature"),
              M("summon", "More of It", heroic=True, every=(0, 7), first=4, creature="Ivy Indoors", count=(0, 2), hp=(0.0, 0.05), damage=(0.0, 0.5))]
 
 
-@boss("The Front Tree, Holding On")
+@boss("The Front Tree")
 class FrontTree(Patterned):
     KIT = (1.0, 1.3)
     PHASES = (0.35,)
@@ -46,14 +46,14 @@ class FirstFrost(Patterned):
              M("blow", "Snaps", at="tank", every=(7, 6), first=5, turns=2, power=(1.5, 2.2), spill=(0.3, 0.45))]
 
 
-@boss("Old Weevil, Who's Nearly Through")
+@boss("Old Weevil")
 class OldWeevil(Patterned):
     KIT = (1.0, 1.25)
     MECHS = [M("blow", "Nearly There", at="tank", every=(5, 4), first=3, turns=2, power=(0.7, 2.3), spill=(0, 0.4)),
              M("slow", "Sawdust", heroic=True, at="healer", every=(0, 5), first=2, power=(0, 50), turns=(0, 4), dispel="magic", school="nature")]
 
 
-@boss("The Heron Who Lost Them")
+@boss("The Grieving Heron")
 class HeronWhoLostThem(Patterned):
     KIT = (1.0, 1.25)
     MECHS = [M("row", "Off My Eggs", every=(5, 4), first=3, turns=2, power=(0.4, 1.2), school="physical"),

@@ -13,16 +13,16 @@ ROSTER = {
     "Sea-Glass Swimmer": _m("elemental_bruiser", "cv_glass_man", "warrior", "frost", ["Glass Arm", "Long Stroke", "Swum Through"], SEA),
     "Foam-Shell Crab": _m("beast_large", "cv_foam_crab", "bruiser", "physical", ["Slow Claw", "Frozen Spray", "Shut Like a Door"], SEA),
     "Clockwing Gull": _m("beast_fast", "cv_clock_gull", "beast", "physical", ["Same Dive Again", "Snatched Chip", "Pecked on the Hour"], SEA),
-    "Gust Left Over": _m("elemental_bruiser", "cv_last_wind", "caster", "nature", ["Cold Draught", "Doors Banging", "Off Your Feet"], SEA),
+    "Leftover Gust": _m("elemental_bruiser", "cv_last_wind", "caster", "nature", ["Cold Draught", "Doors Banging", "Off Your Feet"], SEA),
     "Drowned Lamplighter": _m("undead_warrior", "cv_drowned_keeper", "warrior", "shadow", ["Wet Sleeve", "Boat Hook", "Come In Under"], SEA),
     "Boat Hermit": _m("beast_large", "cv_boat_hermit", "bruiser", "physical", ["Dropped Keel", "Backed Into It", "Bailing Out"], SEA),
     "Stopped Swordfish": _m("beast_fast", "coral_reef_shark", "beast", "frost", ["Point First", "Hung in the Air", "Cut on the Way Past"], SEA),
     "The Same Seagull": _m("beast_fast", "vy_storm_hawk", "rare", "physical", ["Your Lunch", "Your Lunch, Again", "Laughing at You", "It's Been the Same One the Whole Time"], SEA, 1.9),
     "First Mate Corrigan": _m("undead_warrior", "dm_noble_general", "rare", "shadow", ["All Hands", "Belaying Pin", "Keelhauled", "He's Still Got Six Hours of His Watch to Go"], SEA, 1.9),
-    "Whatever Was Under the Wave": _m("beast_large", "abyss_gulper_eel", "rare", "frost", ["Shadow on the Bottom", "Mouth Like a Cellar", "Dragged Off the Shelf", "It Was About to Come Up"], SEA, 1.9),
+    "The Beast Under the Wave": _m("beast_large", "abyss_gulper_eel", "rare", "frost", ["Shadow on the Bottom", "Mouth Like a Cellar", "Dragged Off the Shelf", "It Was About to Come Up"], SEA, 1.9),
     "The Sunset's Own": _m("elemental_bruiser", "elemental_fire_3", "rare", "fire", ["Last Light", "In Your Eyes", "Burnt Copper", "It Isn't Allowed to Go Down"], SEA, 1.9),
     # ================================================================ the Long Burning
-    "Street Constable, Second Class": _m("humanoid_warrior", "cv_constable", "warrior", "physical", ["Move Along", "Truncheon", "Down at the Station"], BURN),
+    "Junior Street Constable": _m("humanoid_warrior", "cv_constable", "warrior", "physical", ["Move Along", "Truncheon", "Down at the Station"], BURN),
     "Toll Collector": _m("humanoid_warrior", "cv_tax_collector", "bruiser", "fire", ["Exact Change", "Late Fee", "Repossessed"], BURN),
     "Broom Imp": _m("demon_caster", "cv_broom_imp", "caster", "fire", ["Hot Ashes", "Swept Up", "Missed a Bit"], BURN),
     "Old Kennel Hound": _m("demon_hound", "cv_old_felhound", "beast", "shadow", ["Grey Muzzle", "Bad Tempered", "Won't Let Go of the Sleeve"], BURN),
@@ -32,7 +32,7 @@ ROSTER = {
     "Wine-Fed Alderman": _m("humanoid_warrior", "cv_alderman", "bruiser", "shadow", ["Points of Order", "Red Vintage", "Motion Carried"], BURN),
     "The Inspector of Hedges": _m("humanoid_warrior", "fw_doomguard", "rare", "fire", ["Measuring Rod", "Not to Regulation", "Trimmed", "There Haven't Been Any Hedges for Nine Hundred Years"], BURN, 1.9),
     "Employee of the Age": _m("demon_caster", "cv_demon_clerk", "rare", "shadow", ["Rubber Stamp", "In Triplicate", "Working Through Lunch", "He Hasn't Had a Day Off Since the Invasion"], BURN, 1.9),
-    "Somebody's Good Dog": _m("demon_hound", "taf_kennel_felhound", "rare", "shadow", ["Sat on Your Feet", "Wouldn't Drop It", "Rolled Right Over", "His Tag Says Biscuit"], BURN, 1.9),
+    "Lost Good Dog": _m("demon_hound", "taf_kennel_felhound", "rare", "shadow", ["Sat on Your Feet", "Wouldn't Drop It", "Rolled Right Over", "His Tag Says Biscuit"], BURN, 1.9),
     "The Last Bonfire": _m("elemental_bruiser", "elemental_fire_4", "rare", "fire", ["Old Timber", "Older Timber", "Still Hungry", "It Used to Be an Orchard"], BURN, 1.9),
     # ================================================================ the Grown-Over City
     "Ivy Guard": _m("undead_warrior", "cv_ivy_guard", "warrior", "shadow", ["Halt, in the Name of Nobody", "Rusted Axe", "Grown Into the Wall"], GROWN),
@@ -54,7 +54,7 @@ ROSTER = {
     "Fevered Digger": _m("humanoid_warrior", "dm_grunt", "warrior", "shadow", ["Pick Handle", "Can't Stop Now", "Nearly Through"], UNDER),
     "Spore Creeper": _m("beast_large", "cs_bloated_toad", "caster", "nature", ["Puff", "Itching All Over", "Seeing Two of You"], UNDER),
     "Old Two-Lamps": _m("humanoid_rogue", "goblin_overseer", "rare", "shadow", ["The First Lamp", "The Second Lamp", "Dark as Anything", "He's Got Everybody's Lamps but His Own"], UNDER, 1.9),
-    "The Foreman Who Dug Down": _m("humanoid_warrior", "dm_boss_gordok", "rare", "shadow", ["Bigger Pick", "Put Your Backs Into It", "Roof's Coming In", "Somebody's Promised Him the Bottom"], UNDER, 1.9),
+    "The Digging Foreman": _m("humanoid_warrior", "dm_boss_gordok", "rare", "shadow", ["Bigger Pick", "Put Your Backs Into It", "Roof's Coming In", "Somebody's Promised Him the Bottom"], UNDER, 1.9),
     "Grandfather Rat": _m("beast_large", "rat_plague_2", "rare", "physical", ["No Teeth Left", "One Tooth Left", "Sat on Your Chest", "He's Older Than the Street Is"], UNDER, 1.9),
     # ================================================================ the Red Court
     "Oxblood Courtier": _m("humanoid_rogue", "cv_courtier", "beast", "shadow", ["A Low Bow", "Forgive My Glove", "Such a Pleasure"], COURT),
@@ -64,8 +64,8 @@ ROSTER = {
     "Collared Mosquito": _m("beast_fast", "cv_mosquito", "beast", "shadow", ["Long Drink", "Whine in the Ear", "Back for More"], COURT),
     "Red Glass Hound": _m("beast_fast", "cv_red_hound", "beast", "shadow", ["Splinter Bite", "Goes Where She Points", "Cut to Ribbons"], COURT),
     "Rose Wall": _m("elemental_bruiser", "cs_thorn_bramble", "bruiser", "nature", ["Thorn", "Closed Behind You", "In Full Flower"], COURT),
-    "The Man Who Was Late to Dinner": _m("humanoid_warrior", "noble_armoured", "rare", "shadow", ["Terribly Sorry", "Won't Happen Again", "On His Knees", "It Was Eleven Minutes"], COURT, 1.9),
-    "The Lady Who Wore the Same Red": _m("humanoid_caster", "scholo_boss_ghost_lady", "rare", "shadow", ["Such a Lovely Colour", "Unpicked", "Hem Coming Down", "She Hadn't Known"], COURT, 1.9),
+    "The Late Guest": _m("humanoid_warrior", "noble_armoured", "rare", "shadow", ["Terribly Sorry", "Won't Happen Again", "On His Knees", "It Was Eleven Minutes"], COURT, 1.9),
+    "The Lady in Red": _m("humanoid_caster", "scholo_boss_ghost_lady", "rare", "shadow", ["Such a Lovely Colour", "Unpicked", "Hem Coming Down", "She Hadn't Known"], COURT, 1.9),
     "The Portrait Painter": _m("humanoid_caster", "bloodelf_magister", "rare", "arcane", ["Hold Still", "Something About the Mouth", "Painted Over", "It Was a Very Good Likeness"], COURT, 1.9),
     "Her Second-Best Hound": _m("beast_large", "dw_tumour_wolf", "rare", "shadow", ["Good Girl", "Bad Girl", "Fetched Something", "The Best One's Out With Her"], COURT, 1.9),
 }
@@ -76,13 +76,13 @@ def _t(*rows):
 
 
 TABLES = {
-    SEA: {"open_zone": _t(("Sea-Glass Swimmer", 4), ("Gust Left Over", 3), ("Clockwing Gull", 3)), "subzones": {
+    SEA: {"open_zone": _t(("Sea-Glass Swimmer", 4), ("Leftover Gust", 3), ("Clockwing Gull", 3)), "subzones": {
         "The Last Beach": {"Foam-Shell Crab": 4, "Clockwing Gull": 4, "The Same Seagull": 0}, "The Sun Road": {"Sea-Glass Swimmer": 4, "Clockwing Gull": 3, "Stopped Swordfish": 2},
-        "The Standing Waves": {"Stopped Swordfish": 4, "Sea-Glass Swimmer": 3, "Boat Hermit": 2, "First Mate Corrigan": 0}, "The Great One": {"Stopped Swordfish": 4, "Sea-Glass Swimmer": 4, "Whatever Was Under the Wave": 0},
-        "The Round": {"Gust Left Over": 6, "Clockwing Gull": 2}, "The Light": {"Drowned Lamplighter": 5, "Boat Hermit": 3}, "The Sun": {"Sea-Glass Swimmer": 3, "Gust Left Over": 3, "The Sunset's Own": 0}}},
+        "The Standing Waves": {"Stopped Swordfish": 4, "Sea-Glass Swimmer": 3, "Boat Hermit": 2, "First Mate Corrigan": 0}, "The Great One": {"Stopped Swordfish": 4, "Sea-Glass Swimmer": 4, "The Beast Under the Wave": 0},
+        "The Round": {"Leftover Gust": 6, "Clockwing Gull": 2}, "The Light": {"Drowned Lamplighter": 5, "Boat Hermit": 3}, "The Sun": {"Sea-Glass Swimmer": 3, "Leftover Gust": 3, "The Sunset's Own": 0}}},
     BURN: {"open_zone": _t(("Broom Imp", 4), ("Paving Infernal", 3), ("Chained Flame", 3)), "subzones": {
-        "The Outer Gate": {"Street Constable, Second Class": 4, "Toll Collector": 3}, "The Crossing": {"Toll Collector": 4, "Street Constable, Second Class": 4, "Employee of the Age": 0},
-        "The Parade Ground": {"Street Constable, Second Class": 4, "Old Kennel Hound": 4, "Somebody's Good Dog": 0}, "The Burning Moon": {"Chained Flame": 5, "Broom Imp": 3, "The Last Bonfire": 0},
+        "The Outer Gate": {"Junior Street Constable": 4, "Toll Collector": 3}, "The Crossing": {"Toll Collector": 4, "Junior Street Constable": 4, "Employee of the Age": 0},
+        "The Parade Ground": {"Junior Street Constable": 4, "Old Kennel Hound": 4, "Lost Good Dog": 0}, "The Burning Moon": {"Chained Flame": 5, "Broom Imp": 3, "The Last Bonfire": 0},
         "The Academy": {"Cadet of the Ninth": 6, "Wine-Fed Alderman": 2}, "The Fields": {"Old Kennel Hound": 4, "Chained Flame": 3, "Paving Infernal": 2}, "The Glasshouse": None, "The Old Quarter": None,
         "The Iron Hedge": {"Paving Infernal": 4, "Wine-Fed Alderman": 3, "The Inspector of Hedges": 0}}},
     GROWN: {"open_zone": _t(("Moss-Back Wolf", 4), ("Strangler Bloom", 3), ("Ivy Guard", 3)), "subzones": {
@@ -91,10 +91,10 @@ TABLES = {
         "The Hall of Nobody": {"Ivy Guard": 5, "Rust-Red Stalker": 2, "Drill Sergeant Vorka": 0}, "The Orchard": {"Strangler Bloom": 3, "Fern Kodo": 3}, "The Open Pens": {"Fern Kodo": 5, "Moss-Back Wolf": 3}}},
     UNDER: {"open_zone": _t(("Drag Rat", 4), ("Seepwater Ooze", 3)), "subzones": {
         "The Way Down": {"Drag Rat": 5, "Seepwater Ooze": 3, "Grandfather Rat": 0}, "The Slit": {"Drag Rat": 3, "Lamp Thief": 3}, "Lamp Street": None, "The Moot": None, "The Warm End": None,
-        "The Mushroom Rooms": {"Spore Creeper": 5, "Blind Cave Lurker": 3, "Old Two-Lamps": 0}, "The Long Stair": {"Blind Cave Lurker": 3, "Lamp Thief": 4, "Fevered Digger": 2}, "The Last Door": {"Fevered Digger": 6, "The Foreman Who Dug Down": 0}}},
+        "The Mushroom Rooms": {"Spore Creeper": 5, "Blind Cave Lurker": 3, "Old Two-Lamps": 0}, "The Long Stair": {"Blind Cave Lurker": 3, "Lamp Thief": 4, "Fevered Digger": 2}, "The Last Door": {"Fevered Digger": 6, "The Digging Foreman": 0}}},
     COURT: {"open_zone": _t(("Oxblood Courtier", 4), ("Collared Mosquito", 3), ("Red Glass Hound", 3)), "subzones": {
         "The South Gate": None, "The West Gate": {"Lacquered Guard": 4, "Oxblood Courtier": 3}, "The East Gate": {"Lacquered Guard": 4, "Collared Mosquito": 3}, "The Heart": {"Lacquered Guard": 6},
-        "The Ministers' Walk": {"Oxblood Courtier": 4, "Silver-Fingered Steward": 4, "The Man Who Was Late to Dinner": 0}, "The Guests' Gardens": {"Lady-in-Waiting": 4, "Oxblood Courtier": 3, "The Lady Who Wore the Same Red": 0},
+        "The Ministers' Walk": {"Oxblood Courtier": 4, "Silver-Fingered Steward": 4, "The Late Guest": 0}, "The Guests' Gardens": {"Lady-in-Waiting": 4, "Oxblood Courtier": 3, "The Lady in Red": 0},
         "The Long Gallery": {"Lady-in-Waiting": 4, "Silver-Fingered Steward": 3, "The Portrait Painter": 0}, "The Kneeling Court": {"Lacquered Guard": 4, "Red Glass Hound": 4, "Her Second-Best Hound": 0}, "The Laundry": {"Collared Mosquito": 5, "Silver-Fingered Steward": 2},
         "The Orchard of Names": {"Rose Wall": 5, "Collared Mosquito": 3}, "The Empty Quarter": {"Red Glass Hound": 4, "Rose Wall": 3}}},
 }
@@ -114,21 +114,21 @@ def _w(k):
 RARE_POOLS = {
     "The Same Seagull": [("Gull Beak Dagger", "main_hand", "of the Quickblade", _w("dagger"), A), ("Cape of the Same Seagull", "back", "of the Falcon", _a("cloth"), A), ("Gull-Proof Hat", "head", "of the Physician", _a("cloth"), H), ("Swallowed Locket", "neck", "of the Restorer", None, H)],
     "First Mate Corrigan": [("Corrigan's Watch-Coat", "chest", "of the Vanquisher", _a("plate"), S), ("Six O'Clock Ring", "ring", "of the Hourglass", None, I), ("Deck-Walker's Boots", "feet", "of the Assassin", _a("leather"), A), ("The Mate's Pistol", "ranged", "of the Longbow", _w("gun"), A)],
-    "Whatever Was Under the Wave": [("Cellar-Mouth Greaves", "feet", "of the Ramparts", _a("plate"), S), ("Shelf-Dragger's Hide", "chest", "of the Thornhide", _a("leather"), A), ("Tidewater Tooth", "main_hand", "of the Executioner", _w("sword_1h"), S), ("Drowned Bell-Rope", "waist", "of the Dawn", _a("mail"), H)],
+    "The Beast Under the Wave": [("Cellar-Mouth Greaves", "feet", "of the Ramparts", _a("plate"), S), ("Shelf-Dragger's Hide", "chest", "of the Thornhide", _a("leather"), A), ("Tidewater Tooth", "main_hand", "of the Executioner", _w("sword_1h"), S), ("Drowned Bell-Rope", "waist", "of the Dawn", _a("mail"), H)],
     "The Sunset's Own": [("Rod of the Last Light", "ranged", "of the Pyre", _w("wand"), I), ("Burnt-Copper Mantle", "shoulder", "of the Pyre", _a("cloth"), I), ("Stubborn Ring", "ring", "of the Physician", None, H), ("Evening-Coloured Kilt", "legs", "of the Stormcaller", _a("mail"), Y)],
     "The Inspector of Hedges": [("Surveyor's Rod", "two_hand", "of the Soldier", _w("polearm"), S), ("Inspector's Clipped Gloves", "hands", "of the Witchfire", _a("cloth"), I), ("Hedge-Height Helm", "head", "of the Bulwark", _a("plate"), S), ("Badge of Hedges", "neck", "of the Sentinel", None, S)],
     "Employee of the Age": [("Inspector's Stamp", "main_hand", "of the Oracle", _w("mace_1h"), H), ("Sleeve-Garters of Good Conduct", "wrist", "of the Archmage", _a("cloth"), I), ("Unused Holiday Voucher", "trinket", "of the Archmage", None, I), ("Ledger of the Age", "off_hand", "of the Hourglass", None, I)],
-    "Somebody's Good Dog": [("Biscuit's Collar", "neck", "of the Unbroken", None, S), ("Fetch-Worn Grips", "hands", "of the Nightstalker", _a("leather"), A), ("Hearthrug Cloak", "back", "of the Prophet", _a("cloth"), H), ("Good Dog's Girdle", "waist", "of the Champion", _a("plate"), S)],
+    "Lost Good Dog": [("Biscuit's Collar", "neck", "of the Unbroken", None, S), ("Fetch-Worn Grips", "hands", "of the Nightstalker", _a("leather"), A), ("Hearthrug Cloak", "back", "of the Prophet", _a("cloth"), H), ("Good Dog's Girdle", "waist", "of the Champion", _a("plate"), S)],
     "The Last Bonfire": [("Charred Applewood Staff", "two_hand", "of the Pyre", _w("staff"), I), ("Orchard-Ash Robe", "chest", "of the Restorer", _a("cloth"), H), ("Ember-Eaten Axe", "main_hand", "of the Berserker", _w("axe_1h"), S), ("Last Warm Boots", "feet", "of the Tidecaller", _a("mail"), I)],
     "Drill Sergeant Vorka": [("Vorka's Voice Locket", "neck", "of the Warmonger", None, S), ("Parade Pauldrons", "shoulder", "of the Champion", _a("plate"), S), ("Pointing Stick", "main_hand", "of the Vanquisher", _w("mace_1h"), S), ("Mirror-Polished Boots", "feet", "of the Sentinel", _a("plate"), S)],
     "The Queen of the Roost": [("Matriarch's Barb", "two_hand", "of the Longbow", _w("polearm"), A), ("Bank-Hatched Hauberk", "chest", "of the Beastmaster", _a("mail"), A), ("Nest-Thrown Bracers", "wrist", "of the Falcon", _a("mail"), A), ("Egg-Warmer Belt", "waist", "of the Lifebloom", _a("leather"), H)],
     "Boomstick": [("Boomstick's One Last Shell", "trinket", "of the Quickblade", None, A), ("Bird's Nest Hat", "head", "of the Restorer", _a("leather"), H), ("Rivet Gun of Old Boomstick", "ranged", "of the Beastmaster", _w("gun"), A), ("Steam-Whistle Gauntlets", "hands", "of the Tinkerer", _a("mail"), Y)],
     "Old Ironjaw": [("Auctioneer's Lost Gavel", "main_hand", "of the Hierophant", _w("mace_1h"), H), ("Ironjaw-Hide Leggings", "legs", "of the Thornhide", _a("leather"), A), ("Lily-Pad Buckler of Ironjaw", "off_hand", "of the Bulwark", _w("shield"), S), ("Bid Ring", "ring", "of the Archmage", None, I)],
     "Old Two-Lamps": [("The Other Lamp", "off_hand", "of the Pyre", None, I), ("Lamp-Thief's Soft Shoes", "feet", "of the Viper", _a("leather"), A), ("Candle Snuffer Dagger", "main_hand", "of the Assassin", _w("dagger"), A), ("Unlit Miner's Hood", "head", "of the Nightstalker", _a("leather"), A)],
-    "The Foreman Who Dug Down": [("The Bigger Pick", "two_hand", "of the Warmonger", _w("axe_2h"), S), ("Props-and-Planks Breastplate", "chest", "of the Ramparts", _a("plate"), S), ("Bottom-of-the-Shaft Signet", "ring", "of the Berserker", None, S), ("Roof-Fall Shoulders", "shoulder", "of the Crusade", _a("plate"), X)],
+    "The Digging Foreman": [("The Bigger Pick", "two_hand", "of the Warmonger", _w("axe_2h"), S), ("Props-and-Planks Breastplate", "chest", "of the Ramparts", _a("plate"), S), ("Bottom-of-the-Shaft Signet", "ring", "of the Berserker", None, S), ("Roof-Fall Shoulders", "shoulder", "of the Crusade", _a("plate"), X)],
     "Grandfather Rat": [("Grandfather's Tooth", "main_hand", "of the Viper", _w("dagger"), A), ("Rat-Fur Mitts", "hands", "of the Swift Hand", _a("cloth"), H), ("Street-Old Tail Belt", "waist", "of the Quickblade", _a("leather"), A), ("Cheese Medal", "neck", "of the Prophet", None, H)],
-    "The Man Who Was Late to Dinner": [("Broken Pocket Watch", "trinket", "of the Vanquisher", None, S), ("Apologetic Gorget", "neck", "of the Crusade", None, X), ("Knee-Worn Legplates", "legs", "of the Vanquisher", _a("plate"), S), ("Dinner Sword", "main_hand", "of the Soldier", _w("sword_1h"), S)],
-    "The Lady Who Wore the Same Red": [("Gown of the Same Red", "chest", "of the Void", _a("cloth"), I), ("Unpicked Hem Slippers", "feet", "of the Witchfire", _a("cloth"), I), ("Sharpened Hairpin", "main_hand", "of the Void", _w("dagger"), I), ("Dance-Card Choker", "neck", "of the Swift Hand", None, H)],
+    "The Late Guest": [("Broken Pocket Watch", "trinket", "of the Vanquisher", None, S), ("Apologetic Gorget", "neck", "of the Crusade", None, X), ("Knee-Worn Legplates", "legs", "of the Vanquisher", _a("plate"), S), ("Dinner Sword", "main_hand", "of the Soldier", _w("sword_1h"), S)],
+    "The Lady in Red": [("Gown of the Same Red", "chest", "of the Void", _a("cloth"), I), ("Unpicked Hem Slippers", "feet", "of the Witchfire", _a("cloth"), I), ("Sharpened Hairpin", "main_hand", "of the Void", _w("dagger"), I), ("Dance-Card Choker", "neck", "of the Swift Hand", None, H)],
     "The Portrait Painter": [("Half-Painted Mask", "off_hand", "of the Swift Hand", None, H), ("Painter's Spattered Cuffs", "wrist", "of the Lifebloom", _a("leather"), H), ("Palette-Knife Wand", "ranged", "of the Moon", _w("wand"), I), ("Good-Likeness Mask", "head", "of the Dawn", _a("mail"), H)],
     "Her Second-Best Hound": [("Second-Best Collar", "neck", "of the Assassin", None, A), ("Red-Glass Fang", "main_hand", "of the Falcon", _w("sword_1h"), A), ("Kennel-Mistress's Spaulders", "shoulder", "of the Beastmaster", _a("mail"), A), ("Fetched Leg-Guards", "legs", "of the Tidecaller", _a("mail"), I)],
 }

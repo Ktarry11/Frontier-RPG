@@ -15,24 +15,24 @@ KONDO = "rnd_kondo"
 NOZOMI, YOSHIO, RYOSEN, FUMIKO = "rnd_tea", "rnd_bridge", "rnd_gate", "rnd_lamp"
 AT = TW.SPOTS
 
-STARTER_DROPS = {"Sandals, Worn Through": [("rndq_letter", "Letter in the Toe of a Sandal", "Somebody's folded it up very small and walked on it for seven hundred miles.", 0.12)]}
+STARTER_DROPS = {"Worn-Out Sandals": [("rndq_letter", "Letter in the Toe of a Sandal", "Somebody's folded it up very small and walked on it for seven hundred miles.", 0.12)]}
 STARTER_IDS = {"rndq_letter": "rnd_in_the_toe"}
 FETCH_DROPS = {
-    "Raccoon Dog in a Hat": [("rndq_tangerine", "Tangerine, Hardly Bruised", "There's a bite out of it, and it's been turned around so that you wouldn't notice.")],
-    "Macaque With Your Staff": [("rndq_staff", "Walker's Staff", "There's a colored cloth on the grip, and four lines written down the side, and tooth marks.")],
-    "Mountain Goblin, Very Proud": [("rndq_leaf", "One Perfect Red Leaf", "He'd been keeping it flat, between two boards.")],
+    "Raccoon Dog in a Hat": [("rndq_tangerine", "Nearly Perfect Tangerine", "There's a bite out of it, and it's been turned around so that you wouldn't notice.")],
+    "Staff-Stealing Macaque": [("rndq_staff", "Walker's Staff", "There's a colored cloth on the grip, and four lines written down the side, and tooth marks.")],
+    "Proud Mountain Goblin": [("rndq_leaf", "One Perfect Red Leaf", "He'd been keeping it flat, between two boards.")],
     "Three-Legged Crow": [("rndq_bell", "Little Brass Bell", "You tie it to your bag, so that the bears know to be somewhere else.")],
 }
-CALLED = {"Cedar Stump, Out for a Walk": "stumps", "White Fox on the Wall": "fox", "Raccoon Dog in a Hat": "raccoon dogs", "Macaque With Your Staff": "monkey", "Moss-Back Boar": "boar", "Umbrella Nobody Came Back For": "umbrellas", "River Child": "children", "Gorge Salamander": "salamanders",
-          "Mountain Goblin, Very Proud": "gentlemen", "Three-Legged Crow": "crows", "Cliff Serow": "serow", "Sandals, Worn Through": "sandals", "Walker With No Face": "faces", "Lantern That Got Up": "lanterns", "The Raccoon Dog Who Sold You That": "a leaf", "Longer Than the Bridge": "centipede",
-          "The One Who Says Ah": "gate", "The One Who Says Um": "gate", "Everything They Were Carrying": "bundles", "The Bell Nobody's Rung": "bell", "Everybody's Staff": "staff", "The Carp That Got Up the Falls": "carp", "The Old Woman With the Good Knife": "old woman", "Whirlpool Imp": "imps"}
+CALLED = {"Walking Cedar Stump": "stumps", "White Fox on the Wall": "fox", "Raccoon Dog in a Hat": "raccoon dogs", "Staff-Stealing Macaque": "monkey", "Moss-Back Boar": "boar", "Forgotten Umbrella": "umbrellas", "River Child": "children", "Gorge Salamander": "salamanders",
+          "Proud Mountain Goblin": "gentlemen", "Three-Legged Crow": "crows", "Cliff Serow": "serow", "Worn-Out Sandals": "sandals", "Walker With No Face": "faces", "Walking Lantern": "lanterns", "The Raccoon Dog Peddler": "a leaf", "The Bridge Serpent": "centipede",
+          "The Temple Guard Agyo": "gate", "The Temple Guard Ungyo": "gate", "The Walking Baggage": "bundles", "The Unrung Bell": "bell", "The Pile of Staves": "staff", "The Waterfall Carp": "carp", "The Old Woman With the Good Knife": "old woman", "Whirlpool Imp": "imps"}
 
 FIGHTS = {
     "rnd_other_half": dict(zone="Wendway", at=AT["bridge_end"], radius=5, level=24, waves=[["River Child", "River Child"], ["Gorge Salamander", "River Child", "River Child"], ["River Child", "River Child", "Gorge Salamander", "River Child"]], where="the near end of the vine bridge",
                            intro="The old bridge is down. It's lying in the river like a dropped ribbon, and there's one new vine across, and there are nineteen people on it, tying knots with their feet over nothing. \"Don't let anything pull it,\" says Yoshio. Down in the green water a lot of small round heads have come up to look.",
                            between=["\"That's the second line!\" They're singing, out there. It's how they keep the knots in time, and there's a troll's voice in it, a bit behind, getting the words wrong.", "One of the river children has stopped at the edge of the bank. He's holding on to a loose end. He looks at it, and he looks at you, and he hands it up to somebody, very carefully, so as not to spill. The others haven't noticed."],
                            won="Yoshio walks out to the middle. He jumps, once, with both feet. The whole thing swings out over the gorge and comes back, and nineteen people breathe out.\n\n\"There,\" he says. \"It's twelve hundred years old.\""),
-    "rnd_all_of_them": dict(zone="Wendway", at=AT["steps_foot"], radius=6, level=25, waves=[["Walker With No Face", "Walker With No Face"], ["Lantern That Got Up", "Walker With No Face", "Lantern That Got Up"], ["Walker With No Face", "Lantern That Got Up", "Walker With No Face", "Walker With No Face"]], where="the bottom of the Steps",
+    "rnd_all_of_them": dict(zone="Wendway", at=AT["steps_foot"], radius=6, level=25, waves=[["Walker With No Face", "Walker With No Face"], ["Walking Lantern", "Walker With No Face", "Walking Lantern"], ["Walker With No Face", "Walking Lantern", "Walker With No Face", "Walker With No Face"]], where="the bottom of the Steps",
                             intro="They've all come up from the garden. There are eleven hundred of them, in white, and you can hear the little bells. The Abbot's at the front in his good sandals. He's looking at the place where you said that the steps were, and he can't see a thing, and he's lifted his foot up anyway.",
                             between=["\"I'm standing on something,\" says the Abbot. He sounds about six years old. \"I'm standing on something, and it isn't there.\" Behind him somebody's started to cry, and they've started to push.", "Mori's got the flag up. \"Two at a time, please, ladies and gentlemen! Mind the gentleman's staff!\" Not one of them can see it, and they're all going up."],
                             won="It takes the whole of the afternoon. They go past you in twos, up into the cloud, and every one of them bobs their head to you as they go by. You can hear the bells for a long time after you can't see them.\n\nLinnea's the last one. She stops with one foot on the bottom step. \"I haven't decided yet,\" she says, and she goes up."),
@@ -55,7 +55,7 @@ QUESTS = [
     Q("rnd_a_clean_page", "A Clean Page", SHIGERU, "Stamp-Bearer's", 22, 24,
       "You haven't got a book. Everybody's got a book. Here, I'll start you a clean one, and we'll say no more about it. It's three red stamps, and I write the name over the top, and then you blow on it. *There.* That's Number One, and now you're a walker, and people will give you tangerines. "
       "You go out of the gate and you turn left. Everybody turns left. The first bit's the Cedar Mile, and it's a thousand years old, and it's the best walk in the world. But the stumps have started to get up. When a tree's been standing in the one place for four hundred years, and it's been cut down, I don't suppose you can blame it for wanting to have a look around. They sit in the middle of the path, though, and they trip people. There's a fox, as well. There's always a fox. Clear me the way as far as the big lantern, and then come back and I'll see that your page is dry.",
-      [kill("Cedar Stump, Out for a Walk", 7, zone=R), kill("White Fox on the Wall", 4, zone=R)],
+      [kill("Walking Cedar Stump", 7, zone=R), kill("White Fox on the Wall", 4, zone=R)],
       "If you hear a stick tapping along next to you, and there's nobody there, then you're doing it right.",
       "It's all dry. Look at that, there's not a smudge on it.\n\nYou've done this before, haven't you? I don't mean here. I can tell by how you came in through the gate. People who are starting look up at it. You looked at the step.",
       R, nxt="rnd_walkers_lunch"),
@@ -69,7 +69,7 @@ QUESTS = [
     Q("rnd_not_the_dish_rack", "It's Walked Further Than You Have", HARUKO, "Staff-Washer's", 22, 24,
       "When you come in at the door, you put your staff in the rack, and you wash its foot before you wash your own. That's the rule. It isn't a stick. It's *him*, the first one who ever walked it, and he's walked next to you all day, and he's got mud on him. "
       "I had thirty-one of them in that rack last night. I went out for the washing, and when I came back in there was a monkey going over the wall with four of them under its arm. They've got them up at the hot water. They sit in the pool all day with only their heads out, and they poke each other. There's an old gentleman upstairs who won't come out of his room. He's walked with that one since his wife died. He says that he can't very well go without them both.",
-      [fetch("rndq_staff", 7), kill("Macaque With Your Staff", 3, zone=R)],
+      [fetch("rndq_staff", 7), kill("Staff-Stealing Macaque", 3, zone=R)],
       "Carry them upright, if you would. You wouldn't carry a person under your arm.",
       "I've washed them, every one, and I've dried them, and I took the old gentleman's up to him myself. I stood it by his door and I knocked.\n\nHe came out with his hair combed. He looked at it, and he said, 'You've been in the bath, haven't you?' Then he laughed. I've not heard him do that.",
       R),
@@ -83,7 +83,7 @@ QUESTS = [
     Q("rnd_genuine_silk", "Genuine Silk", NOZOMI, "Tea-Picker's", 23, 24,
       "I've been had. I'm so *angry*. I'm the fourth in my family to work this hill, and my grandmother could tell a liar by how he held his cup. A man came by in a big hat. He'd got a bolt of silk, blue, with cranes on it, and he said that it'd been his mother's. I gave him my whole spring picking. It was the first flush! I drink that by myself with the door shut! "
       "I got it home, and I unrolled it on the bed, and it was a leaf. It was one large leaf. I should've looked at his feet. You can always tell by the feet. He's got my tea up there on the ridge, and he's having a party with it, I can hear them drumming on their stomachs.",
-      [boss("The Raccoon Dog Who Sold You That", R)],
+      [boss("The Raccoon Dog Peddler", R)],
       "He'll try to sell you something. He can't help it. He'd try and sell you his own tail.",
       "He's drunk it. He's drunk the lot, the wretch. He's left me the tin. He's washed it out, and he's put something in the bottom.\n\nIt's blue silk. It's got cranes on. It's a real one, it's only about as big as my hand, and it's very old.\n\nWell, now I don't know what to think. I believe that it might have been his mother's.",
       R),
@@ -101,17 +101,17 @@ QUESTS = [
       "It got forty-four verses. I only know t'irty.",
       "You feel dat? You jump on it, go on! See how she *swing*!\n\nI tied de last one. De old man check it, an' he check it again, an' he didn't say nothin', he just walk across. He's seventy-t'ree year old. He say dat de next one's mine to lead, an' he'll be sittin' on de bank wit' a cup of tea, tellin' me what I did wrong.",
       R, nxt="rnd_longer_than"),
-    Q("rnd_longer_than", "Longer Than the Bridge", YOSHIO, "Archer's", 25, 25,
+    Q("rnd_longer_than", "The Bridge Serpent", YOSHIO, "Archer's", 25, 25,
       "I didn't want to say it in front of the others. When the old bridge went into the river, something moved it out of the way. "
       "There's a story. There was a centipede that went seven times round a mountain, and it ate dragons. An archer shot it. He shot it twice, and the arrows bounced, and then he remembered something, and he licked the third one. It can't abide spit. That's the whole of the story. My mother used to tell it to me when I wouldn't eat my dinner. Well, there's one under my bridge. I measured it as it went by, against the posts. I've got ninety paces of bridge, and I got to ninety, and there was still more of it coming.",
-      [boss("Longer Than the Bridge", R)],
+      [boss("The Bridge Serpent", R)],
       "Lick whatever you're going to hit it with. I know what it sounds like, but do it.",
       "You did lick it? I'd have been ever so cross if my mother had been right, and I'd never told you.\n\nThe nineteen of them walked across tonight with lanterns, just for the pleasure of it. I counted the paces, and it's ninety-one. It's always been ninety. I think that she's tied an extra knot.",
       R),
     Q("rnd_one_perfect_leaf", "Come As I Am", EDMUND, "Late Walker's", 24, 25,
       "I died in a ditch outside Brill, and I got up again, and I was very cross about it for some years. Then I heard that there was a road where you dress for your own funeral and then go for a nice walk. I thought, 'Edmund, that's you.' "
       "I'd like to leave something at each of the temples. The living leave a coin. I haven't got a coin. I've been leaving a leaf, a red one, out of the Valley, it's the best color that there is, it's like being shouted at. But there are some gentlemen up there with very long noses and a great opinion of themselves, and they've been *collecting*. They've got the good ones pressed between boards. One of them told me that I wasn't fit to pick up a leaf, because I hadn't suffered. I showed him my ribs. He said that it wasn't the same thing.",
-      [fetch("rndq_leaf", 6), kill("Mountain Goblin, Very Proud", 3, zone=R)],
+      [fetch("rndq_leaf", 6), kill("Proud Mountain Goblin", 3, zone=R)],
       "They can't stand to be laughed at. I'd start with the nose.",
       "Oh, look at them. That one's still got the green in the middle.\n\nI left the first of them at the little shrine by the bridge. I stood there for a bit. I've been round four times, and I'd always thought that I was doing it for a joke. I'd got my head bowed, you know, and my hands like this. I thought, 'Who are you doing this for, you old fool?' And I'd really like to know.",
       R),
@@ -132,14 +132,14 @@ QUESTS = [
     Q("rnd_something_to_hold", "Something to Hold It By", KANAE, "Knife-Grinder's", 23, 24,
       "Everybody wants the blade. They pick it up, and they hold it to the light, and they say, 'Ooh.' Nobody ever looks at the handle. The handle's the bit that you'll be holding for forty years. "
       "I make mine out of cedar. It's got to be a stump that's been standing in the wet for a good long time. It goes hard, and it stops minding things. I used to go up the Mile with a saw, and pick one out, and say sorry to it. Now they've got up, and they won't hold still. And there's a serow on the Cape that's been at my horn pile, and I do the collars out of horn. So I've got nine blades on the bench, and they're the best that I've ever done, and you can't pick one of them up. Would you see to that for me? I'd go, but I'm not allowed to run any more.",
-      [kill("Cedar Stump, Out for a Walk", 5, zone=R), kill("Cliff Serow", 6, zone=R)],
+      [kill("Walking Cedar Stump", 5, zone=R), kill("Cliff Serow", 6, zone=R)],
       "Say sorry to the stumps, if you don't mind. I always do.",
       "Go on, shut your hand on it, and have a feel. It isn't cold, is it? A bad one's always cold.\n\nI've done nine, and I've kept the tenth back. My hands aren't what they were. I thought that I'd make one to fit them how they are now, and not how they used to be. It's a bit of an odd shape. It's the only one that I've ever made for me.",
       R),
     Q("rnd_hundredth_try", "The Last Ten Feet", LINNEA, "Undecided Walker's", 24, 25,
       "There's a fish. I know, but listen. There's a cave behind the falling water, down at the Cape, and there's a waterfall in it, and there's a *carp*, and it's as big as a bus, and it's trying to get up it. If it gets to the top it turns into a dragon. Fumiko told me. It's always the last ten feet. "
       "I went to watch it every day for a week. I thought that it'd be inspiring. It goes up, and it goes up, and then it falls off. And it's got angry. It's been thrashing around so much in there that the whirl's getting wider, and there was a boat, yesterday, that only just got out. I've done eleven exams, and I passed them all, and I sat there on a rock and I cried about a *fish*. The imps have come up to watch as well, there's a whole row of them, and they laugh at it every time that it falls. I think that somebody's got to tell it that it's allowed to stop.",
-      [boss("The Carp That Got Up the Falls", W), kill("Whirlpool Imp", 5, zone=W)],
+      [boss("The Waterfall Carp", W), kill("Whirlpool Imp", 5, zone=W)],
       "It's got one horn already. It's so close. That's what gets me.",
       "It let go? It just stopped, and it went down, and it was only a fish?\n\nFumiko says that she saw something go out past the point, about sunset. It was long, and it was gold, and it wasn't in any hurry. She says that it wasn't the light. She says that maybe it was never about the ten feet.\n\nI've got a letter from the university. I'm not going to open it yet. I'm not *scared* of it. I just want to see what's round the next bit.",
       R),
@@ -160,14 +160,14 @@ QUESTS = [
     Q("rnd_in_the_toe", "In the Toe of a Sandal", RYOSEN, "Letter-Walker's", 24, 25,
       "Where was this? It was in a *sandal*? Let me find my other glasses. It's been walked on, it's as thin as an onion skin. "
       "'To whoever does my last stamp. I'm sorry about the state of the book. It got wet at Thirty-Eight, and a goat had some of it. I wanted to say that I didn't think that I'd get this far. I started because I'd lost my job, and I didn't want to tell my wife. I'm going to tell her when I get home. Would you mind writing something nice on the page? She's going to want to see it.' It's dated the night before. He'd have been standing right here. I know who that is, he does my gutters. He's never said a word. His sandals got up and walked off with it, along with everybody's. Go and get me some peace out there, would you? I'd like to be able to take a man to one side without being trodden on.",
-      [kill("Sandals, Worn Through", 6, zone=R)],
+      [kill("Worn-Out Sandals", 6, zone=R)],
       "I'm going to go and make a pot of tea, and I'm going to put three cups out.",
       "He told her. She was on the *bus*. She'd come out to surprise him, she was sitting six feet away from him when it happened. She'd known since the March, his boss had telephoned.\n\nThey've got the tent by the pond. He still gets his book out, of an evening, and he looks at the last page. I've written on it for him. It's got no stamp, I haven't got the right. I just put, 'Well walked.'",
       R),
     Q("rnd_nearly_there", "Nearly There", RYOSEN, "Garden-Sweeper's", 24, 25,
       "Welcome to Eighty-Seven. You're nearly there! I'm so sorry, I say it without thinking. I've said it to eleven hundred people, and they're all in my garden. "
       "I did send them on, to begin with. They'd go out by the back gate, and they'd walk for a day, and they'd come in by the front one, and there'd be Number One again. They'd look at me as if I'd done it. In the end they just sat down. They're tired, and it isn't their legs. They took their sandals off, and they put them in a pile by the wall, and I thought, well, that's sensible. And the pile got up. It's all of that walking, you see, it's got to go somewhere. It goes round and round my wall every night, left, right, left, right, with nobody in it. And it's set off the umbrellas, and they're hopping. None of us can sleep.",
-      [kill("Sandals, Worn Through", 8, zone=R), kill("Umbrella Nobody Came Back For", 4, zone=R)],
+      [kill("Worn-Out Sandals", 8, zone=R), kill("Forgotten Umbrella", 4, zone=R)],
       "If you find a pair that fits you, I'd leave them. You don't know where they've been.",
       "It's so quiet. I'd forgotten that there were frogs.\n\nI've a question for you, and you'll think that I'm silly. When you came in at the front gate, I said, 'Welcome,' and you stopped, and you looked up over my head. You looked for quite a time. There's nothing up there, it's only cloud.\n\nWhat were you looking at?",
       R, nxt="rnd_the_wrong_way"),
@@ -190,21 +190,21 @@ QUESTS = [
     Q("rnd_ah_and_um", "The Two Gate Statues", RYOSEN, "Gate-Opener's", 25, 26,
       "There's one on each side. There's one at every gate on the road, and I've walked past mine every morning for thirty years, and I say good morning to them. The one with his mouth open, he's saying the first sound that there is. The other one's saying the last. It's everything, between the two of them. Nothing gets by. "
       "They were left up there on their own. Nobody's told them good morning for four years. They were made to frighten off whatever's wicked, and I think they've been so frightened themselves that they can't tell any more. You'll have to go through them. I'm sorry for it. They were very fine work. When you've done it, there's a bell, just inside, on the left. You ring it. It's how you say that you've come.",
-      [boss("The One Who Says Ah", E88), boss("The One Who Says Um", E88), boss("The Bell Nobody's Rung", E88)],
+      [boss("The Temple Guard Agyo", E88), boss("The Temple Guard Ungyo", E88), boss("The Unrung Bell", E88)],
       "Say good morning to them first. It might not help. I'd like them to have heard it.",
       "I heard it! They all heard it! They'll have heard it at Number One!\n\nMrs. Kondo sat down on the step, and she said, 'That's the one. That's the one that's on the postcard.' She's had that postcard in her bag since she was a girl.\n\nThere's somebody still in there, isn't there? I can hear them. They're knocking on the floor. It's very slow. It's like somebody who's waiting to be asked to come out.",
       R, nxt="rnd_leaning_on_the_wall"),
     Q("rnd_leaning_on_the_wall", "Leaning on the Wall", KONDO, "Staff-Bearer's", 26, 26,
       "It's where you leave your staff. You've leaned on him for seven hundred miles, and you get to the last one, and you don't need him any more. You put him on the wall with the rest of them, and you say thank you, and you walk down the hill with nothing in your hand. I did it when I was twenty. I cried like a baby. "
       "There were four thousand of them in that hall, on the night that it all came apart. They've been on that wall in the dark ever since, and there's been nobody. I don't know if you've ever been left somewhere. You'd start to wonder what you'd done. I think that they've got up. I think he's put himself together out of all of them, and he's standing in the door, and he won't let anybody finish, because he knows what they do when they've finished.",
-      [boss("Everybody's Staff", E88)],
+      [boss("The Pile of Staves", E88)],
       "Take yours in with you. I'd like it if he saw that somebody'd brought one.",
       "He came apart in your arms? They just all lay down?\n\nWe went in after you. Nobody said anything. We picked them up, one at a time, and we leaned them back on the wall, and it took us until it was light. Everybody found their own. There was a man from the bus who found his father's.\n\nAnd I'll tell you what, not one of us could do it. We'd come all of that way to leave them there, and we stood in that hall with our sticks in our hands, and we looked at each other. So there's eleven hundred people going down the hill, and they've every one of them still got hold of him.",
       R, nxt="rnd_say_thank_you"),
     Q("rnd_put_it_down", "Put It Down", URZOK, "Unburdened Grunt's", 25, 26,
       "So it's open. I was at the back. I went up those steps with my eyes shut and the bag on my shoulder, and I got as far as the big room, and I couldn't go in. "
       "There's a thing in there, in the second hall, and it's made of what everybody put down. It's bundles, and trunks, it's seven hundred years' worth. It's as big as a siege tower. It looked at my bag. It held its arms out, like you would for a child. It *wants* it. And I thought, if I give it to that, then it's only going to be one more thing that it's got to carry. That isn't putting it down. That's only giving it to somebody else. You go and put a stop to it. I've got to think about this ladle.",
-      [boss("Everything They Were Carrying", E88)],
+      [boss("The Walking Baggage", E88)],
       "There's a man's name on the handle. I've never told anybody that. His name's Oren.",
       "I went in when it was quiet. It was only luggage. There were people's names on it.\n\nI sat down there. I took it out, and I washed it, and I made soup. There was a pot. There were some old folk from the bus who hadn't had any dinner. I served it to them out of his ladle, and I told them whose it was, and I told them what I did. Nobody said that it was all right.\n\nOne of them held her bowl out again.\n\nI'm going to keep it. I'm going to be in that hut on the pass, with the widow. We'll need a ladle.",
       R),

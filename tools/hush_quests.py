@@ -12,17 +12,17 @@ F, B, L, U, M = "white_fold", "far_bells", "last_lamp", "last_lamp:_under_the_oi
 (MORWEN, EWAN, HILDA, UNA, BRONA, TAM, HESPER, ALASDAIR, RORY, ANNA, YUSUF, SHEEP) = ("hsh_innkeeper", "hsh_shop", "hsh_smith", "hsh_hide", "hsh_cook", "hsh_herbs", "hsh_elder", "hsh_ringer", "hsh_rory", "hsh_tuner", "hsh_painter", "hsh_counter")
 AILSA, FERGUS, NAN, DOUGAL, CLERK = "hsh_ailsa", "hsh_post", "hsh_stones", "hsh_gate", "hsh_clerk"
 
-STARTER_DROPS = {"Miner With No Light": [("hshq_tally", "Tally Stick, Snapped", "It's got notches cut in it, and they stop at twenty-nine. You can feel where he'd started on the next one.", 0.12)]}
+STARTER_DROPS = {"Miner With No Light": [("hshq_tally", "Snapped Tally Stick", "It's got notches cut in it, and they stop at twenty-nine. You can feel where he'd started on the next one.", 0.12)]}
 STARTER_IDS = {"hshq_tally": "hsh_thirty"}
 FETCH_DROPS = {
     "Strayed Ram": [("hshq_wool", "Good Hank of Wool", "It's so white that it's hard to look at for long. Nobody here knows that.")],
     "Long-Billed Feeler": [("hshq_quill", "Feeler's Quill", "It bends right around your finger, and it springs back.")],
     "Pale Mole": [("hshq_moleskin", "Bit of Moleskin", "It's got no nap to it. You can stroke it either way.")],
-    "Whisker Bear": [("hshq_whisker", "Whisker, As Long As Your Arm", "If you hold one end, then you can feel somebody breathing at the other side of the room.")],
+    "Whisker Bear": [("hshq_whisker", "Arm-Length Whisker", "If you hold one end, then you can feel somebody breathing at the other side of the room.")],
 }
-CALLED = {"Strayed Ram": "rams", "Listening Hound": "hounds", "Long-Billed Feeler": "feelers", "Pale Mole": "moles", "Thunderfoot": "Thunderfoot", "The One Who Answers": "answers", "Whisker Bear": "bears", "Shore Listener": "crabs", "Quiet One": "quiet", "Far Hound": "hounds",
-          "The Ninth Hound": "ninth", "Table for Eight": "Table", "Miner With No Light": "miners", "Lamp Golem": "golems", "Door Hound": "hounds", "Door-Warden Baird": "Baird", "The Unlit Watch": "Watch", "What Learned Its Name": "name", "Lampwright Orrin, Who Kept It": "Orrin", "The Mouth": "Mouth",
-          "The Last Lamp, Still Lit": "lamp", "Milk-Pale Crawler": "crawlers", "The Milk That Got Up": "milk"}
+CALLED = {"Strayed Ram": "rams", "Listening Hound": "hounds", "Long-Billed Feeler": "feelers", "Pale Mole": "moles", "Thunderfoot": "Thunderfoot", "The Answering Voice": "answers", "Whisker Bear": "bears", "Shore Listener": "crabs", "Quiet One": "quiet", "Far Hound": "hounds",
+          "The Ninth Hound": "ninth", "Table for Eight": "Table", "Miner With No Light": "miners", "Lamp Golem": "golems", "Door Hound": "hounds", "Door-Warden Baird": "Baird", "The Unlit Watch": "Watch", "The Named Dark": "name", "Lampwright Orrin": "Orrin", "The Mouth": "Mouth",
+          "The Last Lamp": "lamp", "Milk-Pale Crawler": "crawlers", "The Sour Milk": "milk"}
 
 FIGHTS = {
     "hsh_light_the_house": dict(zone="The Far Bells", at=[64, 52], radius=5, level=44, waves=[["Quiet One", "Quiet One", "Far Hound"], ["Far Hound", "Far Hound", "Quiet One"], ["Quiet One", "Quiet One", "Quiet One", "Whisker Bear"]], where="the lamp-house by the Lamp Gate, in the Far Bells",
@@ -79,7 +79,7 @@ QUESTS = [
     Q("hsh_ailsas_sheep", "Ailsa's Sheep", YUSUF, "Cave-Lighter's", 41, 43,
       "I asked Ailsa. I said, 'If you could find out what's on the front of your face, and it might hurt, would you want to?' She thought about it for the whole of a milking, and then she said, 'Would the sheep be there?' So I'm going to do it. It's called the Moonmilk. It's where they keep the cheese in summer. "
       "It isn't empty. There's always been a drip in there, and it sets, and it's soft, like curd. It's been setting for a very long time, and now there's a lot of it, and some of it's got up. It doesn't mind the dark. I don't know what it'll do about a candle. Would you go in first, and get rid of the milk that walks? Then I'll bring her, and she'll bring her favorite one, and we'll shut the door.",
-      [boss("The Milk That Got Up", M)],
+      [boss("The Sour Milk", M)],
       "Go in on the left side. If you hear it stop dripping, then it's standing up.",
       "We did it. I lit it. I held it down low, behind my hand, and I let it up a bit at a time.\n\nShe'd got hold of my sleeve. She didn't say anything for so long that I thought I'd hurt her. Then she put her hand out, and she stopped it, just before it touched, and she *looked at it*. She'd never missed a sheep by an inch in her life.\n\nShe said, 'Is that what it's been doing? All this time? It's just been stood there being like *that*?'\n\nI've got to go and lie down. She's still in there. She's got four of them now, and she's telling them apart.",
       F, nxt="hsh_past_the_last_post"),
@@ -101,7 +101,7 @@ QUESTS = [
     Q("hsh_nine_hundred_barrels", "Nine Hundred Barrels", HESPER, "Oil-Finder's", 43, 44,
       "It's nine hundred. Dougal's told me that three times, and I've made him go outside and come back in and tell me again. We had nine hundred barrels, and one lamp still lit, and my grandmother grew up feeling her way along a wall. She fell in the river when she was six. She'd a scar that you could put your finger in. "
       "He's still in there. That's what it means, isn't it, if it's burning? Somebody's got to trim it. He'll be two hundred years old, and he's sat down there with the only light in the world, and he's let us think that there wasn't one. There's something in there with him, too, that Dougal says calls out your own name to you from around the corner. You go in to Orrin, and you ask him why. I'd like to hear it. Then you can do as you please.",
-      [boss("What Learned Its Name", U), boss("Lampwright Orrin, Who Kept It", U)],
+      [boss("The Named Dark", U), boss("Lampwright Orrin", U)],
       "If somebody calls you, and you know that they're not there, then don't answer. That's good advice anywhere.",
       "He said what?\n\n*'It follows the light. It came up out of the black, and it had thirty of them in the time that it took me to find the door. So I put them all out. I ran up and down in the dark, and I broke every lamp that I could find. I told them that there wasn't any oil. I couldn't do the last one. I couldn't do it. I only wanted to have the one.'*\n\nOh, you stupid man. You poor stupid man.\n\nHe could've told us. We'd have been frightened, and we'd have been quiet, and we'd have *known*.\n\nA hundred and forty years. He could've come up, any day of it, and said that he was sorry.",
       F, nxt="hsh_the_mouth"),
@@ -171,10 +171,10 @@ QUESTS = [
       "Tap it with a knuckle, please, not with a sword. I've got to live with these people.",
       "One cracked, one mossy, and the last one's perfect. Good, I can work with that.\n\nRinging *back*? There isn't a bell out there. Alasdair told me. They took it down.\n\nWas it the same note? *Exactly* the same? And how long after?\n\nThen that's not an echo. I know what an echo is. That's somebody learning a tune.",
       F, nxt="hsh_the_one_who_answers"),
-    Q("hsh_the_one_who_answers", "The One Who Answers", ANNA, "Perfect-Pitched", 41, 43,
+    Q("hsh_the_one_who_answers", "The Answering Voice", ANNA, "Perfect-Pitched", 41, 43,
       "I've sat out by the Last Post for four nights, with a hot bottle, and I've listened to it. It's getting better. The first night, it was only the one bell. Then it did the whole of the evening call, all five notes, and it got the last one a bit sharp. Last night it did Fergus's cough. "
       "I had a pupil like that. He could play back anything, and he never had the least idea what it was. There's a shepherd who went out to it on Tuesday. He'd heard his wife. She was in bed, next to him! They found him in time. So there's something out there, and it answers, and I don't think that it's lonely. It'll be in the rough grass around the post. I'd be grateful if you'd close the lid on it.",
-      [kill("The One Who Answers", 1, zone=F)],
+      [kill("The Answering Voice", 1, zone=F)],
       "It'll use my voice, I should think. I'd never say 'please help'. I'd say 'excuse me'.",
       "Good, it's stopped. I had it doing the *Moonlight* by the end, and I'm sorry to say that it was better than some.\n\nWhat did it say to you?\n\nNo, you needn't tell me. I heard mine, on the third night. It was my mother, telling me to come in and wash my hands.\n\nI stayed where I was. But I washed my hands.",
       F),

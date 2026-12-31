@@ -20,7 +20,7 @@ FORMS = [
          "There are two of you in there, and only the one of you gets tired."),
     form("crowned_brute", "Tyrant", "Azkarath, the Crowned Brute", "two_hand", "sword_2h", "tank", ("gear_epic_sword_2h_1", .32, 1.1, .95), {"agility": 84, "stamina": 86}, {"dodge_rating": 44, "defense_rating": 44},
          lambda g: proc("damage_taken", 14, 5, f"When you're hit, he has a chance to take it for you: you gain {round(950 * g)} armor and a ward that absorbs 7% of your maximum health for 3 turns, and the attacker deals 7% less damage.",
-                        buff("crowned_hide", "Somebody Else's Hide", 3, armor=round(950 * g)), ward("crowned_ward", "He Takes It for You", 3, .07), curse("outstared", "Outstared", 3, damage_dealt_pct=-7)),
+                        buff("crowned_hide", "Somebody Else's Hide", 3, armor=round(950 * g)), ward("crowned_ward", "Taking the Hit for You", 3, .07), curse("outstared", "Outstared", 3, damage_dealt_pct=-7)),
          "He was a king of something once. He doesn't like to be pushed."),
 ]
 QUESTS = [
@@ -62,11 +62,11 @@ DROPS = {
     "Overseer Sannoreth": ("clwq_willing_clasp", "Willing Clasp", "It'll shut if you'd both like it to.", 1.0, "qi_shackle"),
 }
 CREATURES = {
-    "Soreth, What's Left Outside": ("elemental_bruiser", 61, 2.4, "as_crater_lord", "boss", "fire", ["A Hundred Years of It", "Burning Through", "Does It by the Book"], "Straight Line Through a Town"),
+    "Soreth": ("elemental_bruiser", 61, 2.4, "as_crater_lord", "boss", "fire", ["A Hundred Years of It", "Burning Through", "Does It by the Book"], "Straight Line Through a Town"),
 }
-TUNE = {"Soreth, What's Left Outside": (2.6, 2.0)}
+TUNE = {"Soreth": (2.6, 2.0)}
 FIGHTS = [
-    dict(id="clw_soreth", zone=TS, at=(26, 142), radius=6, level=60, trial="shell", school="fire", where="the Scorched Road", tune={"health": 2.5, "damage": 5.0}, waves=[["Soreth, What's Left Outside"]],
+    dict(id="clw_soreth", zone=TS, at=(26, 142), radius=6, level=60, trial="shell", school="fire", where="the Scorched Road", tune={"health": 2.5, "damage": 5.0}, waves=[["Soreth"]],
          intro="It's twenty feet tall, and it's burning, and it's walking in a perfectly straight line. There's a scrap of blindfold still tied around one horn. Somebody behind you's shouting his name.",
          won="It folds up in the road, and it gets smaller, and it goes on getting smaller, until there's only a man lying there with smoke coming off him. His brother's already on his knees beside him.",
          trial_words={"title": "The hide", "shell_name": "Bad Temper", "soft_name": "He Can Hear You", "cracks": "The hide splits, and there's a man's face in there, looking out! Now!".replace(" Now!", " Hit it now!"), "burst": "It lashes out at everything around it!",

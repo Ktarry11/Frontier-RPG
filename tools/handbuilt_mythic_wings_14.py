@@ -29,10 +29,10 @@ def build(ring, grid, each):
         floors={"white": (SF + "sf_salt_white", .84), "plates": (SF + "sf_salt_plates", .82), "track": (SF + "sf_track_rut", .98), "glaze": (SF + "sf_salt_glazed", .76)}, walls={"wall": (SK + "sk_white_stone", .46)}, glows=[("glaze", (255, 236, 200), 5.0, .09), ("white", (214, 230, 255), 2.4, .12), ("track", (255, 214, 160), 2.4, .12)],
         dressing=[*each(18, ("ds_salt_pinnacles", 102, 40)), *each(12, ("ds_salt_pinnacles", 82, 36), ("ds_salt_pinnacles", 122, 38)), *each(9, ("ds_salt_pinnacles", 90, 62), ("ds_salt_pinnacles", 118, 60)), *each(13, ("ds_salt_pinnacles", 34, 42)), *each(8, ("ds_salt_pinnacles", 30, 100), ("ds_salt_pinnacles", 66, 98)),
                   *each(5, ("ash_travel_trunks", 118, 132), ("ash_travel_trunks", 140, 134), ("si_salt_sledge", 126, 130), ("si_salt_sledge", 158, 92)), *each(4, ("si_salt_stack", 148, 84), ("si_salt_stack", 166, 88), ("sn_cairn", 48, 110)), *each(4, ("sn_rib_bones", 112, 144))], chests=[(168, 74), (24, 36), (146, 146)],
-        bosses=[(46, 128, "The Runner, Nearly There"), (102, 52, "What the Salt Has Kept")], final="What the Salt Has Kept", bits=[],
+        bosses=[(46, 128, "The Tireless Runner"), (102, 52, "The Salt's Keepsake")], final="The Salt's Keepsake", bits=[],
     )}
 
 
-KA, KB, KC = "Traveler, Kept", "Crystal, Nearly Finished", "Deer in the Clear Part"
+KA, KB, KC = "Kept Traveler", "Half-Grown Crystal", "Deer in the Clear Part"
 TRASH = {SLOW: [(44, 148, (KA, KB, KA, KC)), (50, 104, (KB, KA, KC, KB)), (92, 128, (KC, KA, KB, KA)), (128, 134, (KA, KA, KB, KC)), (158, 98, (KA, KB, KA, KB)), (36, 50, (KB, KC, KB, KA)), (130, 56, (KA, KB, KC, KA, KB))]}
 SHADES = {SLOW: 0.02}

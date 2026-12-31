@@ -136,7 +136,7 @@ STORY = {
         "Shells first, then the sump. The Pick-Mother won't make either easy.",
     ),
     'arc_dry_below': (
-        "I've got the prospector's seam report, the Deathguard's whistle and the apothecary's shells on one table, and all of them say the same thing. The kobolds walked past ten years of iron every day to keep digging toward something under the sump. They found it, and nothing that's come out of that mine since has behaved like a kobold.\n\nI sent people down to the sump in Drywhisker Deeps, south-east of here. One came back, and he said the water isn't the bottom.\n\nGo all the way down. Kill What They Dug Into, and the Deep Seeps that come with it. Bring up what the kobolds were leaving on the floor down there. A creature that leaves things on a floor has stopped mining.",
+        "I've got the prospector's seam report, the Deathguard's whistle and the apothecary's shells on one table, and all of them say the same thing. The kobolds walked past ten years of iron every day to keep digging toward something under the sump. They found it, and nothing that's come out of that mine since has behaved like a kobold.\n\nI sent people down to the sump in Drywhisker Deeps, south-east of here. One came back, and he said the water isn't the bottom.\n\nGo all the way down. Kill The Buried Flame, and the Deep Seeps that come with it. Bring up what the kobolds were leaving on the floor down there. A creature that leaves things on a floor has stopped mining.",
         "Bring me what's on the sump floor, and come back up.",
     ),
     'are_the_beachhead': (

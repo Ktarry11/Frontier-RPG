@@ -85,7 +85,7 @@ PLANS[MILL] = dict(
     floor_shapes={"spur": ("wheel", _cog(102, 112, 21, 26, 1.8, 13.5)), "arms": ("wheel", _spokes(102, 112, 15, 8, 1.3, 3)), "hub": ("iron", _cog(102, 112, 5, 8, .5)), "pit_a": ("wheel", _cog(148, 162, 10, 14, 1.4, 5.5, .86, .1)), "pit_b": ("iron", _cog(168.5, 168, 7, 10, 1.3, 2.6, .86, .3)), "pit_c": ("wheel", _cog(170, 152, 5.5, 8, 1.2, 2)),
                   **heaps("chute", [("gold", 32, 98, 14), ("flour", 28, 40, 9), ("flour", 56, 34, 8), ("flour", 164, 30, 5), ("salt", 172, 106, 13)], 21), **{f"sieve{i}": ("dark", _box(43, 27 + i * 6.2, 24, .6)) for i in range(5)}, "bed": ("rock", _cog(136, 45, 21, 1, 0, 0, .80)), "cut": ("groove", _furrows(136, 45, 20)), "eye": ("red", _cog(136, 45, 4.4, 1, 0, 0, .80)), "spill": ("red", lambda x, y: np.minimum(2.2 + .9 * np.sin(x * .5) - np.abs(y - 45 - 3 * np.sin(x * .16)), np.minimum(x - 154, 176 - x)))},
     glows=[("flour", (255, 236, 200), 5.0, .10)],
-    bosses=[(48, 164, "The Eel in the Wheel-Pit"), (102, 112, "The Great Spur Wheel, Off Its Shaft"), (32, 100, "The Damsel, Who Never Stops Talking"), (44, 40, "The Dust, Waiting for a Candle"), (136, 45, "The Runner"), (174, 106, "Nobody Said When")], final="The Runner",
+    bosses=[(48, 164, "The Eel in the Wheel-Pit"), (102, 112, "The Runaway Spur Wheel"), (32, 100, "The Damsel"), (44, 40, "The Flour Dust"), (136, 45, "The Runner"), (174, 106, "Overgrown Flour Sack")], final="The Runner",
     dressing=[("sk_giant_gear", 134, 176, 13, "core"), ("sk_giant_gear", 184, 178, 11, "core"), ("th_giant_cart", 90, 200, 9, "core"), ("th_crystal_torch", 84, 92, 7, "core"), ("th_crystal_torch", 124, 94, 7, "core"), ("th_barrel_and_mug", 20, 92, 8, "core"), ("vot_crate_stack", 66, 28, 6, "core"), ("th_red_jars", 108, 32, 8, "core"), ("th_red_jars", 170, 62, 8, "core"), ("th_red_heap", 166, 42, 7, "core"), ("th_crystal_torch", 112, 64, 7, "core"), ("th_crystal_torch", 158, 24, 7, "core"), ("th_beehive", 188, 116, 6, "core")], bits=[], chests=[(20, 184), (184, 148), (16, 110)],
 )
 PLANS[BEHIND] = dict(
@@ -94,7 +94,7 @@ PLANS[BEHIND] = dict(
     links=[([(62, 100), (62, 111)], 12, "stone"), ([(46, 88), (30, 68)], 9, "stone"), ([(80, 88), (98, 68)], 9, "stone"), ([(28, 54), (44, 34)], 9, "stone"), ([(98, 52), (82, 36)], 9, "stone")],
     pools=[(62, 14, 14, 4, 0)], water=(TH + "falling_water", .95, TH + "river_stones", .8), floors={"stone": (TH + "river_stones", .92), "wet": (TH + "basalt", 1.35), "vein": (TH + "veined_stone", 1.15), "sky": (TH + "open_sky", 1.05)}, walls={"wall": (TH + "basalt", .72)},
     floor_shapes={**contours("ring", [(62, 31, 20, 12)], [("vein", 1.2), ("wet", 1.0), ("vein", .78), ("wet", .60), ("vein", .38), ("wet", .20)], .05, 7), **contours("say", [(26, 62, 8, 6)], [("vein", 1.0), ("stone", .66)], .05, 3), **contours("hear", [(100, 60, 8, 7)], [("vein", 1.0), ("stone", .66)], .05, 4)},
-    glows=[("wet", (120, 200, 255), 4.0, .10)], bosses=[(62, 30, "Everything That Nobody Heard")], final="Everything That Nobody Heard", fixed_spawns=False, dressing=[("th_crystal_torch", 74, 90, 5, "core"), ("th_barrel_and_mug", 50, 92, 5, "core")], bits=[], chests=[(18, 62), (108, 62)],
+    glows=[("wet", (120, 200, 255), 4.0, .10)], bosses=[(62, 30, "The Unheard Shout")], final="The Unheard Shout", fixed_spawns=False, dressing=[("th_crystal_torch", 74, 90, 5, "core"), ("th_barrel_and_mug", 50, 92, 5, "core")], bits=[], chests=[(18, 62), (108, 62)],
 )
 PLANS[RACE] = dict(
     seed=6503,

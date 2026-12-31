@@ -3100,7 +3100,7 @@ SPECS["The Skeleton Coast"] = dict(
     rock_lines=[(_bent([(26, 90), (30, 72), (28, 52), (33, 38)]), 3.0), (_bent([(52, 100), (54, 80), (60, 64)]), 3.4), (_bent([(76, 66), (74, 50), (79, 36)]), 2.8), (_bent([(106, 100), (104, 82), (100, 66), (104, 50)]), 3.4), (_bent([(124, 72), (126, 54), (122, 40)]), 3.0)],
     roads=[], portal=(86, 105),
     giver=("hz_skeleton_petrus", (94, 92)),
-    subzones=[("The Skeleton Coast", 0, 0, 160, 108), ("The Gravel Plain", 56, 70, 48, 34), ("The Fog Line", 34, 18, 72, 28), ("The Colony", 106, 16, 50, 30), ("The Iron That Fell", 108, 56, 44, 42), ("The Roaring Dunes", 6, 40, 48, 58)],
+    subzones=[("The Skeleton Coast", 0, 0, 160, 108), ("The Gravel Plain", 56, 70, 48, 34), ("The Fog Line", 34, 18, 72, 28), ("The Colony", 106, 16, 50, 30), ("The Fallen Iron", 108, 56, 44, 42), ("The Roaring Dunes", 6, 40, 48, 58)],
     materials={"land": ("shimmering_flats/materials/sf_dust_hardpan", "stonetalon/materials/st_pumice_gravel"), "dune": ("shimmering_flats/materials/tan_dune_ripple", None), "beach": ("feralas/ground/fe_beach_sand", None), "shingle": ("feralas/ground/fe_shingle", None), "iron": ("stonetalon/materials/st_scoria", None),
                "water_s": ("hillsbrad/materials/hb_sea_shallow", None), "water_d": ("hillsbrad/materials/hb_sea_deep", None), "rock": ("shimmering_flats/materials/tan_dust_drift", None)},
     regions={"dune": [(28, 66, 9, 28), (56, 82, 9, 18), (76, 52, 7, 16), (104, 76, 9, 24), (124, 56, 8, 18)], "beach": [(30, 22, 46, 9), (90, 22, 44, 8), (144, 20, 30, 9)], "shingle": [(132, 28, 12, 5)], "iron": [(136, 74, 11, 9)]},

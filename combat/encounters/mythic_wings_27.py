@@ -9,12 +9,12 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
 # ================================================================ THE PATTERN FLOOR
-@boss("The Pattern-Maker, Who Only Did Small Ones")
+@boss("The Pattern-Maker")
 class ThePatternMaker(WingBoss):
     MECHS = [_vuln("Marks Where You'll Break", first=2), _remove("Wipes You Off the Floor", school="physical", first=4), _row("Rules a Line", first=3), _again("Draws It Again, a Bit Smaller", first=5)]
 
 
-@boss("The Link That Cracked")
+@boss("The Cracked Link")
 class TheLinkThatCracked(LastOne):
     PHASE_LINES = ("The crack's gone right through. It's opened like a mouth, and it's white in there, and there's a noise coming out of it that isn't iron.",
                    "It's straightened itself out. It isn't a link any more. It's a mile of hot iron with a grudge, and it's remembered what it was for.")
@@ -22,12 +22,12 @@ class TheLinkThatCracked(LastOne):
 
 
 # ================================================================ WHAT IT'S DREAMING ABOUT
-@boss("The Sheep It's Been Counting")
+@boss("The Counted Sheep")
 class TheCountedSheep(WingBoss):
     MECHS = [_slow("Getting Sleepy", dispel="magic", school="nature", first=2), _row("Over the Gate and Over You", first=3), _absorb("Stampeding Sheep", school="nature", first=5), _blow("Doesn't Bother With the Gate", first=4)]
 
 
-@boss("The Summer It Dreams About")
+@boss("The Dream of Summer")
 class TheSummerItDreams(LastOne):
     PHASE_LINES = ("It's got hotter. The field's gone white, and the bees have stopped, and there's a crack right across the sky with snow coming in at it.",
                    "Something's turned over, behind the sky. It isn't quite awake. The sun's trying to be in every part of it at the same time, so that it won't be.")
@@ -35,12 +35,12 @@ class TheSummerItDreams(LastOne):
 
 
 # ================================================================ THE WARDENS' ROOM
-@boss("The Warden Who Kept One")
+@boss("The Thieving Warden")
 class TheWardenWhoKeptOne(WingBoss):
     MECHS = [_steal("Has It Out of Your Pocket", first=3), _wall("Stands in Front of It", first=5), _doom("He'll Have to Report You", dispel="curse", school="shadow", first=2), _fix("Lads, a Hand Here", "Warden on His Break", first=4)]
 
 
-@boss("The Drawing That Finished Itself")
+@boss("The Living Drawing")
 class TheDrawing(LastOne):
     PHASE_LINES = ("It's put you in. You're down in the corner, and it's a fair likeness, and it's just got out the rubber.",
                    "The paper's run out, and it's gone on. There are hills where the wall was. There's a wind, and it smells of grass, and it's drawing the rest of the hut.")
@@ -48,12 +48,12 @@ class TheDrawing(LastOne):
 
 
 # ================================================================ THE WOOL BASKET
-@boss("The Cat Who Got At It")
+@boss("The Tangled Cat")
 class TheWoolCat(WingBoss):
     MECHS = [_hold("Between Both Paws", school="physical", first=3), _vuln("Kneads You", first=2), _blow("Off the Top", first=4), _reflect("Swears at You", first=6)]
 
 
-@boss("The Ball of Wool, All of It")
+@boss("The Great Ball of Wool")
 class TheBallOfWool(LastOne):
     PHASE_LINES = ("It's half the size that it was, and the other half's all round you. You can't see the floor. Somewhere under there, something's knitting.",
                    "There's a sleeve. You can see what it was going to be, now, and who for, and they'd have been about as big as the sky.")

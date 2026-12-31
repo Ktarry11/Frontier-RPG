@@ -9,7 +9,7 @@ T, U, A, H, F, D = "darkshore_north", "darkshore_south", "auberdine", "lamplit_h
 NAELIN, UDA, KELANIS, WINCE, TIBBET = "dsh_light", "dsh_bones", "dsh_ranger", "dsh_salvage", "dsh_gauge"
 THAELAN, INES, ANAYA, MOSS, RAKHA, DECLAN = "dsh_grove", "dsh_scholar", "dsh_anaya", "dsh_bear", "dsh_scout", "dsh_declan"
 
-STARTER_DROPS = {"Highborne Shade": [("dsq_invitation", "Invitation, Water-Stained", "It's in a very old hand. It asks for the pleasure of the company of Cerellean Whiteclaw, at the lighting of the lamps, on an evening ten thousand years ago.", 0.2)]}
+STARTER_DROPS = {"Highborne Shade": [("dsq_invitation", "Water-Stained Invitation", "It's in a very old hand. It asks for the pleasure of the company of Cerellean Whiteclaw, at the lighting of the lamps, on an evening ten thousand years ago.", 0.2)]}
 STARTER_IDS = {"dsq_invitation": "dsh_the_pleasure_of_your_company"}
 FETCH_DROPS = {
     "Shingle Crawler": [("dsq_leg", "Crawler Leg", "It's as long as your arm, and it's still got some fight in it.")],
@@ -18,7 +18,7 @@ FETCH_DROPS = {
 }
 CALLED = {"Shingle Crawler": "crawlers", "Moonstalker Prowler": "moonstalkers", "Thistle Bear": "bears", "Cliffspring Fisher": "fishers", "Dark Strand Cultist": "cultists", "The Pale Moonstalker": "pale", "Old Limpet-Back": "Limpet-Back",
           "Highborne Shade": "shades", "Fog Stalker": "stalkers", "Raging Grizzly": "grizzlies", "Blackwood Warrior": "warriors", "Blackwood Shaman": "shaman", "Reef Crawler": "crawlers", "The Lady With the Lamp": "Lady", "Longtooth of the Spit": "Longtooth",
-          "Servant Who Stayed On": "servants", "Guest, Late for Dinner": "guests", "Watchman of Ameth'Aran": "watchmen", "Hound of the House": "hounds", "Lamp-Mist": "mist", "Housekeeper Ysille": "Ysille", "The Evening Choir": "choir", "Watch-Captain Theladris": "Theladris", "The Held Breath": "breath",
+          "Loyal Servant": "servants", "Late Dinner Guest": "guests", "Watchman of Ameth'Aran": "watchmen", "Hound of the House": "hounds", "Lamp-Mist": "mist", "Housekeeper Ysille": "Ysille", "The Evening Choir": "choir", "Watch-Captain Theladris": "Theladris", "The Held Breath": "breath",
           "Weir-Builder": "builders", "Cliffspring Diver": "divers", "Lady Vesthra of the Weir": "Vesthra", "Blackwood Den-Guard": "guards", "Sleepless Pathfinder": "pathfinders", "Den-Mother Urshka": "Urshka"}
 
 FIGHTS = {

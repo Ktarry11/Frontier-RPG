@@ -60,7 +60,7 @@ QUESTS = [
 ]
 DROPS = {
     "Grand Crusader Victor Hale": ("clwq_valdorien_haft", "Haft of Valdorien", "It's got a red ribbon tied around it, and somebody's written HOLY on that in ink.", 1.0, "cb_plank"),
-    "The Mourning Mother": ("clwq_mothers_tear", "Tear That Holds No Grudge", "It's perfectly clear, and it weighs more than you'd think.", 1.0, "cb_pearl"),
+    "The Mourning Mother": ("clwq_mothers_tear", "Forgiving Tear", "It's perfectly clear, and it weighs more than you'd think.", 1.0, "cb_pearl"),
 }
 CREATURES = {
     "Ser Isaude Varrane": ("humanoid_warrior", 61, 2.4, "sb_yard_enforcer", "boss", "holy", ["Asks What You Did", "Sentence Is Passed", "Twelve Years on the Road"], "The Stroke She Didn't Land"),

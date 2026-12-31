@@ -33,10 +33,10 @@ ROSTER = {
     "Shade-Cutter": _m("humanoid_rogue", 26, 28, "syndicate_rogue_2", "warrior", "physical", ["Long Scissors", "Snip", "Rolls You Up in It"]),
     "One of His Dogs": _m("beast_fast", 26, 28, "ls_shadow_dog", "beast", "shadow", ["Stay", "Cold Teeth", "Goes Round Behind You"]),
     "Big Noon": _m("beast_large", 28, 28, "ps_boss_cave_lion", "rare", "physical", ["One Lazy Paw", "Doesn't Get Up", "Gets Up", "No Shade Anywhere"], mult=1.7),
-    "Snip, Who Moves the Line": _m("humanoid_rogue", 28, 28, "syndicate_rogue_3", "rare", "physical", ["Very Long Scissors", "Along the Dotted Line", "Bit Off the Hem", "Sold to the Gentleman in the Hat"], mult=1.7),
+    "Snip the Tailor": _m("humanoid_rogue", 28, 28, "syndicate_rogue_3", "rare", "physical", ["Very Long Scissors", "Along the Dotted Line", "Bit Off the Hem", "Sold to the Gentleman in the Hat"], mult=1.7),
     # ---------------------------------------------------------------- the Old Herd
-    "Cow That Isn't There": _m("beast_large", 28, 30, "ls_shadow_kodo", "beast", "shadow", ["Walks Through You", "Leans", "Swishes at a Fly"], HERD),
-    "Bull That Isn't There": _m("beast_large", 29, 31, "ls_shadow_bull", "beast", "shadow", ["Paws the Ground", "Horns, Nearly", "All of the Weight and None of the Bull"], HERD),
+    "Phantom Cow": _m("beast_large", 28, 30, "ls_shadow_kodo", "beast", "shadow", ["Walks Through You", "Leans", "Swishes at a Fly"], HERD),
+    "Phantom Bull": _m("beast_large", 29, 31, "ls_shadow_bull", "beast", "shadow", ["Paws the Ground", "Horns, Nearly", "All of the Weight and None of the Bull"], HERD),
     "Horn-Ridge Harpy": _m("humanoid_caster", 28, 30, "harpy_2", "caster", "nature", ["Screeches", "Drops a Rock", "Goes for Your Hat"], HERD),
     "Herd-Thief Outrider": _m("humanoid_warrior", 28, 30, "centaur_2", "warrior", "physical", ["Lasso", "Kicks Backwards", "That's My Cow"], HERD),
     "Walking Cairn": _m("elemental_bruiser", 29, 31, "elemental_earth_1", "bruiser", "nature", ["Puts a Stone on You", "Puts Another Stone on You", "Falls Over on Purpose"], HERD),
@@ -49,29 +49,29 @@ ROSTER = {
     "Rope Adder": _m("beast_fast", 29, 31, "serpent_2", "beast", "nature", ["Loops Round Your Ankle", "Pulls Tight", "Doesn't Let Go"], BOOT),
     "Bit of Grit": _m("elemental_bruiser", 29, 31, "golem_stone_2", "bruiser", "physical", ["Gets Underfoot", "Rolls", "Right on the Sore Place"], BOOT),
     "Scrap of Shadow": _m("elemental_caster", 30, 31, "voidwalker_1", "caster", "shadow", ["Tugs at Your Feet", "Goes Cold", "Wants to Go Home"], BOOT),
-    "Cobb, Who's Mending the Harness": _m("humanoid_warrior", 30, 30, "goblin_overseer", "boss", "physical", ["Tap", "Tap Tap", "Holds the Nails in His Teeth"], BOOT, 2.4),
+    "Cobb the Harness-Mender": _m("humanoid_warrior", 30, 30, "goblin_overseer", "boss", "physical", ["Tap", "Tap Tap", "Holds the Nails in His Teeth"], BOOT, 2.4),
     "The Stone From His Boot": _m("elemental_bruiser", 30, 30, "golem_stone_1", "boss", "physical", ["Just There", "Every Other Step", "Works Its Way Round"], BOOT, 2.5),
-    "The Echo, Which Won't Stop": _m("elemental_caster", 31, 31, "rd_hollow_echo", "boss", "physical", ["And I'll Tell You What", "Where Was I", "No, Listen"], BOOT, 2.5),
-    "The Long Shadow, Getting Up": _m("undead_warrior", 31, 31, "ls_shadow_drover", "boss", "physical", ["Feels About for His Hat", "Leans on You", "Looks Down the Road"], BOOT, 2.7),
-    "The Road, Which Goes On": _m("elemental_bruiser", 31, 31, "mountain_giant_sandstone", "boss", "physical", ["One More Mile", "Uphill", "And After That, Another One"], BOOT, 2.6),
+    "The Endless Echo": _m("elemental_caster", 31, 31, "rd_hollow_echo", "boss", "physical", ["And I'll Tell You What", "Where Was I", "No, Listen"], BOOT, 2.5),
+    "The Rising Shadow": _m("undead_warrior", 31, 31, "ls_shadow_drover", "boss", "physical", ["Feels About for His Hat", "Leans on You", "Looks Down the Road"], BOOT, 2.7),
+    "The Endless Road": _m("elemental_bruiser", 31, 31, "mountain_giant_sandstone", "boss", "physical", ["One More Mile", "Uphill", "And After That, Another One"], BOOT, 2.6),
     # ---------------------------------------------------------------- the caves
     "Runt of the Pack": _m("beast_fast", 25, 26, "fe_longtooth_wolf", "beast", "physical", ["Yaps", "Has Your Bootlace", "Runs In and Out"], CROOK),
     "Grey Follower": _m("beast_fast", 25, 27, "az_timber_wolf", "beast", "physical", ["Bites", "Waits for You to Look Away", "Bites Again"], CROOK),
-    "The Wolf He Never Caught": _m("beast_large", 27, 27, "ps_dire_wolf", "boss", "physical", ["Quick One", "Was Never Where He Threw It", "Teeth, at Last"], CROOK, 2.3),
+    "The Uncaught Wolf": _m("beast_large", 27, 27, "ps_dire_wolf", "boss", "physical", ["Quick One", "Was Never Where He Threw It", "Teeth, at Last"], CROOK, 2.3),
     "Bit of an Echo": _m("elemental_caster", 28, 29, "cs_cloudborn_shade", "caster", "nature", ["Dong", "Ong", "Ng"], BELL),
     "Straggler": _m("beast_large", 28, 30, "ram", "beast", "physical", ["Butts", "Stands There", "Butts Harder"], BELL),
     "The Bellwether": _m("beast_large", 30, 30, "tf_rime_ram", "boss", "physical", ["This Way", "Keep Up", "Head Down and Go"], BELL, 2.4),
 }
-HEAVY = {"Cobb, Who's Mending the Harness": "Down Comes the Big Hammer", "The Stone From His Boot": "Full Weight on It", "The Echo, Which Won't Stop": "And Another Thing", "The Long Shadow, Getting Up": "One Hand Comes Down", "The Road, Which Goes On": "Falls Away Under You",
-         "The Wolf He Never Caught": "Goes for the Throat", "The Bellwether": "Over the Edge"}
-HEROIC_ONLY = ("The Road, Which Goes On",)
+HEAVY = {"Cobb the Harness-Mender": "Down Comes the Big Hammer", "The Stone From His Boot": "Full Weight on It", "The Endless Echo": "And Another Thing", "The Rising Shadow": "One Hand Comes Down", "The Endless Road": "Falls Away Under You",
+         "The Uncaught Wolf": "Goes for the Throat", "The Bellwether": "Over the Edge"}
+HEROIC_ONLY = ("The Endless Road",)
 TABLES = {
     SHADOW: {"open_zone": {"Glare Lizard": 4, "Noon Vulture": 3, "Sunstruck Hyena": 3}, "subzones": {
-        "Brim": None, "The Hatband": {"Scorpion on the Line": 5, "Shade-Cutter": 3}, "The Buttons": {"One of His Dogs": 5, "Shade-Cutter": 3}, "The Long Arm": {"Shade-Cutter": 6, "Noon Vulture": 3, "Snip, Who Moves the Line": 0},
+        "Brim": None, "The Hatband": {"Scorpion on the Line": 5, "Shade-Cutter": 3}, "The Buttons": {"One of His Dogs": 5, "Shade-Cutter": 3}, "The Long Arm": {"Shade-Cutter": 6, "Noon Vulture": 3, "Snip the Tailor": 0},
         "The Pockets": {"One of His Dogs": 4, "Scorpion on the Line": 4}, "The Glare": {"Glare Lizard": 6, "Noon Vulture": 4, "Big Noon": 0}, "The Knees": {"Sunstruck Hyena": 6, "Scorpion on the Line": 3}, "The Heel": {"One of His Dogs": 6, "Sunstruck Hyena": 2}}},
-    HERD: {"open_zone": {"Cow That Isn't There": 5, "Horn-Ridge Harpy": 3, "Walking Cairn": 2}, "subzones": {
-        "The East Canyon": {"Cow That Isn't There": 6, "Horn-Ridge Harpy": 3}, "The West Canyon": {"Horn-Ridge Harpy": 6, "Walking Cairn": 3, "Auntie Cutbank": 0}, "The Table": {"Walking Cairn": 5, "Bull That Isn't There": 4}, "The East Box": {"Herd-Thief Outrider": 8},
-        "The West Box": {"Cow That Isn't There": 4, "Walking Cairn": 5}, "The Draw": {"Bull That Isn't There": 6, "Cow That Isn't There": 3, "The Bull With No Brand": 0}, "Spur": None}},
+    HERD: {"open_zone": {"Phantom Cow": 5, "Horn-Ridge Harpy": 3, "Walking Cairn": 2}, "subzones": {
+        "The East Canyon": {"Phantom Cow": 6, "Horn-Ridge Harpy": 3}, "The West Canyon": {"Horn-Ridge Harpy": 6, "Walking Cairn": 3, "Auntie Cutbank": 0}, "The Table": {"Walking Cairn": 5, "Phantom Bull": 4}, "The East Box": {"Herd-Thief Outrider": 8},
+        "The West Box": {"Phantom Cow": 4, "Walking Cairn": 5}, "The Draw": {"Phantom Bull": 6, "Phantom Cow": 3, "The Bull With No Brand": 0}, "Spur": None}},
 }
 _N = {"ore_iron": 4, "ore_silver": 1, "ore_gold": 1, "herb_kingsblood": 3, "herb_wild_steelbloom": 3, "herb_liferoot": 2, "herb_bruiseweed": 2, "wood_ashwood": 1}
 NODES = {"long_shadow": {"slots": 22, "active_percent": 0.45, "table": _N}, "old_herd": {"slots": 24, "active_percent": 0.45, "table": {**_N, "ore_iron": 5}}}
@@ -88,27 +88,27 @@ def _w(k):
 
 POOLS = {
     "Big Noon": [("Sun-Bleached Mantle", "shoulder", "of the Tiger", _a("leather"), A), ("Noonhide Belt", "waist", "of the Hunt", _a("mail"), A), ("Embercoal Claw", "main_hand", "of the Champion", _w("fist_weapon"), A), ("Mane-Trimmed Cowl", "head", "of the Prophet", _a("cloth"), H)],
-    "Snip, Who Moves the Line": [("Giant Scissor Blade", "main_hand", "of the Tiger", _w("sword_1h"), A), ("Offcut Cloak", "back", "of the Monkey", _a("cloth"), A), ("Tailor's Chalk Ring", "ring", "of the Invoker", None, I), ("Measuring-Tape Sash", "waist", "of the Restorer", _a("cloth"), H)],
+    "Snip the Tailor": [("Giant Scissor Blade", "main_hand", "of the Tiger", _w("sword_1h"), A), ("Offcut Cloak", "back", "of the Monkey", _a("cloth"), A), ("Tailor's Chalk Ring", "ring", "of the Invoker", None, I), ("Measuring-Tape Sash", "waist", "of the Restorer", _a("cloth"), H)],
     "The Bull With No Brand": [("Unbranded Hide Chestguard", "chest", "of the Monkey", _a("leather"), A), ("Broken Gate Bar", "two_hand", "of the Champion", _w("mace_2h"), S), ("Rib-Bone Bracers", "wrist", "of the Eagle", _a("mail"), Y), ("Loose Nose-Ring", "ring", "of the Defender", None, S)],
     "Auntie Cutbank": [("Shawl of Many Nieces", "back", "of the Sorcerer", _a("cloth"), I), ("Auntie's Second-Best Rock", "off_hand", "of the Prophet", None, H), ("Ledge-Dweller's Gloves", "hands", "of the Hunt", _a("mail"), A), ("Cutbank Feather Pendant", "neck", "of the Invoker", None, I)],
-    "Cobb, Who's Mending the Harness": [("Cobb's Hobnail Hammer", "main_hand", "of the Champion", _w("mace_1h"), S), ("Shepherd's Pocketed Apron", "chest", "of the Hunt", _a("mail"), A), ("Bridle Leather Shoes", "feet", "of the Sorcerer", _a("cloth"), I), ("Thimble-Knuckled Gauntlets", "hands", "of the Defender", _a("plate"), S)],
+    "Cobb the Harness-Mender": [("Cobb's Hobnail Hammer", "main_hand", "of the Champion", _w("mace_1h"), S), ("Shepherd's Pocketed Apron", "chest", "of the Hunt", _a("mail"), A), ("Bridle Leather Shoes", "feet", "of the Sorcerer", _a("cloth"), I), ("Thimble-Knuckled Gauntlets", "hands", "of the Defender", _a("plate"), S)],
     "The Stone From His Boot": [("Found Stone Chip", "neck", "of the Defender", None, S), ("Limping Greaves", "legs", "of the Champion", _a("plate"), S), ("Rubbed-Smooth Buckler", "off_hand", "of the Eagle", _w("shield"), X), ("Blister-Guard Wraps", "wrist", "of the Tiger", _a("leather"), A)],
-    "The Echo, Which Won't Stop": [("Staff of the Long Story", "two_hand", "of the Prophet", _w("staff"), H), ("Ear-Bent Hood", "head", "of the Monkey", _a("leather"), A), ("Lastword Dagger", "main_hand", "of the Invoker", _w("dagger"), I), ("Canyon-Red Spaulders", "shoulder", "of the Eagle", _a("mail"), Y)],
-    "The Long Shadow, Getting Up": [("Drover's Long Crook", "two_hand", "of the Tiger", _w("polearm"), A), ("Trimmed Hat Brim", "head", "of the Defender", _a("plate"), S), ("Robe of the Cool Side", "chest", "of the Restorer", _a("cloth"), H), ("Absent Host's Ring", "ring", "of the Sorcerer", None, I)],
-    "The Road, Which Goes On": [("Milestone Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Mile-Eater Boots", "feet", "of the Hunt", _a("mail"), A), ("Dust-Colored Mantle", "shoulder", "of the Invoker", _a("cloth"), I), ("Homeward Signpost Charm", "neck", "of the Prophet", None, H)],
-    "The Wolf He Never Caught": [("Crook-Dented Shield", "off_hand", "of the Defender", _w("shield"), S), ("Grey Wolf Ruff", "back", "of the Tiger", _a("cloth"), A), ("Trackless Paws", "feet", "of the Monkey", _a("leather"), A), ("Prized Fang Necklace", "neck", "of the Eagle", None, Y)],
+    "The Endless Echo": [("Staff of the Long Story", "two_hand", "of the Prophet", _w("staff"), H), ("Ear-Bent Hood", "head", "of the Monkey", _a("leather"), A), ("Lastword Dagger", "main_hand", "of the Invoker", _w("dagger"), I), ("Canyon-Red Spaulders", "shoulder", "of the Eagle", _a("mail"), Y)],
+    "The Rising Shadow": [("Drover's Long Crook", "two_hand", "of the Tiger", _w("polearm"), A), ("Trimmed Hat Brim", "head", "of the Defender", _a("plate"), S), ("Robe of the Cool Side", "chest", "of the Restorer", _a("cloth"), H), ("Absent Host's Ring", "ring", "of the Sorcerer", None, I)],
+    "The Endless Road": [("Milestone Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("Mile-Eater Boots", "feet", "of the Hunt", _a("mail"), A), ("Dust-Colored Mantle", "shoulder", "of the Invoker", _a("cloth"), I), ("Homeward Signpost Charm", "neck", "of the Prophet", None, H)],
+    "The Uncaught Wolf": [("Crook-Dented Shield", "off_hand", "of the Defender", _w("shield"), S), ("Grey Wolf Ruff", "back", "of the Tiger", _a("cloth"), A), ("Trackless Paws", "feet", "of the Monkey", _a("leather"), A), ("Prized Fang Necklace", "neck", "of the Eagle", None, Y)],
     "The Bellwether": [("Belled Collar", "neck", "of the Champion", None, S), ("Fleece-Lined Leggings", "legs", "of the Prophet", _a("cloth"), H), ("Ram's Horn Bow", "ranged", "of the Hunt", _w("bow"), A), ("Follow-Me Bracers", "wrist", "of the Defender", _a("plate"), S)],
 }
 LORE = {
     BOOT: "A giant came through here with his cattle, a very long time ago, and this is where he camped. His rope's still on the wall, and his blankets are still on the ground. He took off his boot to get a stone out of it. He put it back on again in a great hurry, and he left everything else where it was.",
     CROOK: "He had two crooks, a good one and an old one. He threw the old one at a wolf, and he missed. She waited until he'd gone, and then she moved into his lambing cave. It's got straw in it, and it's out of the wind, and she thinks that it's very funny.",
     BELL: "You put a bell on the one that the rest of them follow, and then you don't have to go looking. It fell off. It rolled into a canyon, and it's still ringing, and there's something in there that's still waiting for the others to catch up.",
-    "Cobb, Who's Mending the Harness": "He found the biggest harness in the world, and he thought that it was the biggest job in the world. He's been mending it for eleven years. He's nearly finished one strap. He won't have it that nobody's coming back for it, and he doesn't let his men say so either.",
+    "Cobb the Harness-Mender": "He found the biggest harness in the world, and he thought that it was the biggest job in the world. He's been mending it for eleven years. He's nearly finished one strap. He won't have it that nobody's coming back for it, and he doesn't let his men say so either.",
     "The Stone From His Boot": "It isn't much of a stone, for a giant. It's about as big as a house. It was always there, on the same place, for nine hundred miles. He threw it at the wall when he'd got it out. It's the reason that he stopped here, and it's had a long time to think about that.",
-    "The Echo, Which Won't Stop": "The gallery's got an echo in it, and it was listening on the night that he left. It's been saying it over to itself ever since, so as not to lose any. It's still got his voice. It'll tell you what happened, but it doesn't know which part of it matters, so it's kept the lot.",
-    "The Long Shadow, Getting Up": "He said, 'Wait here, I won't be a minute.' It's a shadow, so it did what he did, and he'd sat down, so it sat down too. It's held on to this place for all this time, because it's the last ground that he ever stood on. It's been letting go of it, a finger at a time.",
-    "The Road, Which Goes On": "It's what he'd been walking on when he picked up the stone. It goes past the edge of every map that he ever had, and he always said that he'd get to the end of it. It's come in through the side of the hill to see where he'd got to.",
-    "The Wolf He Never Caught": "She's very old, and she never had a lamb off him in her life. She only liked being chased. He'd shout, and he'd throw something, and she'd be over the hill with her tongue out. It hasn't been the same.",
+    "The Endless Echo": "The gallery's got an echo in it, and it was listening on the night that he left. It's been saying it over to itself ever since, so as not to lose any. It's still got his voice. It'll tell you what happened, but it doesn't know which part of it matters, so it's kept the lot.",
+    "The Rising Shadow": "He said, 'Wait here, I won't be a minute.' It's a shadow, so it did what he did, and he'd sat down, so it sat down too. It's held on to this place for all this time, because it's the last ground that he ever stood on. It's been letting go of it, a finger at a time.",
+    "The Endless Road": "It's what he'd been walking on when he picked up the stone. It goes past the edge of every map that he ever had, and he always said that he'd get to the end of it. It's come in through the side of the hill to see where he'd got to.",
+    "The Uncaught Wolf": "She's very old, and she never had a lamb off him in her life. She only liked being chased. He'd shout, and he'd throw something, and she'd be over the hill with her tongue out. It hasn't been the same.",
     "The Bellwether": "He goes at the front, and all of the others come after him, and that's how it works. He went in here, and he turned round, and there was nobody behind him. He's an honest sheep, and he can't think what he did wrong.",
 }
 TOWN = dict(

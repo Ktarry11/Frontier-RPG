@@ -17,17 +17,17 @@ AT = TW.SPOTS
 
 STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
-    "Slag That Got Away": [("gloq_rivet", "Works Rivet, Bent", "It's as long as your hand, and it's got a number stamped on it.")],
-    "Apple Fox": [("gloq_apple", "Apple With a Bite Out of It", "It's red right the way through. It's still a very good apple.")],
-    "Works-Gate Guard": [("gloq_order", "Work Order, Signed", "It says 'TIP IT,' and it's got a date on it, and that's tomorrow.")],
+    "Runaway Slag": [("gloq_rivet", "Bent Works Rivet", "It's as long as your hand, and it's got a number stamped on it.")],
+    "Apple Fox": [("gloq_apple", "Bitten Apple", "It's red right the way through. It's still a very good apple.")],
+    "Works-Gate Guard": [("gloq_order", "Signed Work Order", "It says 'TIP IT,' and it's got a date on it, and that's tomorrow.")],
     "Black-Glass Beetle": [("gloq_copper", "Copper-Green Wing Case", "If you hold it over a candle then the flame goes green.")],
-    "Coal Goat": [("gloq_bell", "Goat Bell, No Clapper", "Something's eaten the clapper.")],
+    "Coal Goat": [("gloq_bell", "Goat Bell Without a Clapper", "Something's eaten the clapper.")],
 }
-CALLED = {"Coal Goat": "goat", "Hearth Salamander": "salamander", "Black-Glass Beetle": "beetle", "Slag That Got Away": "slag", "Cider Wasp": "wasp", "Apple Fox": "fox", "Works-Gate Guard": "guard", "The Goat Who Ate the Coals": "goat", "The Fox With the Gold One": "fox", "The Star That Didn't Go Out": "star",
-          "The Bellows That Never Breathed Out": "bellows", "The Hammer, With Nobody on the End of It": "hammer", "Groa, on Her Third Shift": "groa", "What's in the Crack": "crack", "Brynjulf, Master of the Works": "brynjulf", "Flue Soot": "soot", "The Smoke That Won't Go Up": "smoke", "Cider Grub": "grub", "The Barrel From the Good Year": "barrel"}
+CALLED = {"Coal Goat": "goat", "Hearth Salamander": "salamander", "Black-Glass Beetle": "beetle", "Runaway Slag": "slag", "Cider Wasp": "wasp", "Apple Fox": "fox", "Works-Gate Guard": "guard", "The Coal-Eating Goat": "goat", "The Gold-Toothed Fox": "fox", "The Undying Star": "star",
+          "The Swollen Bellows": "bellows", "The Swinging Hammer": "hammer", "Groa of the Third Shift": "groa", "The Crack Dweller": "crack", "Brynjulf, Master of the Works": "brynjulf", "Flue Soot": "soot", "The Heavy Smoke": "smoke", "Cider Grub": "grub", "The Barrel From the Good Year": "barrel"}
 
 FIGHTS = {
-    "glo_on_the_winch": dict(zone=TW.NAME, at=AT["winch"], radius=6, level=60, waves=[["Works-Gate Guard", "Works-Gate Guard", "Slag That Got Away"], ["Works-Gate Guard", "Works-Gate Guard", "Works-Gate Guard"], ["Slag That Got Away", "Slag That Got Away", "Slag That Got Away", "Slag That Got Away"]], where="the winch at the Long Pour, with a link on it",
+    "glo_on_the_winch": dict(zone=TW.NAME, at=AT["winch"], radius=6, level=60, waves=[["Works-Gate Guard", "Works-Gate Guard", "Runaway Slag"], ["Works-Gate Guard", "Works-Gate Guard", "Works-Gate Guard"], ["Runaway Slag", "Runaway Slag", "Runaway Slag", "Runaway Slag"]], where="the winch at the Long Pour, with a link on it",
                              intro="It's on the cradle already. It's as long as a street, and it's hanging out over the edge by a third of itself, and it's groaning.\n\nThere's nobody at the winch. There was somebody. They've had their orders, and they've let off the brake, and they've gone home for their dinner.\n\n\"It's *going*,\" says Liv. She's got both arms round the handle, and her boots are sliding. \"I can't wind it on my own! Get them off me! Get them off, and then come and *push*!\"",
                              between=["It's gone out another yard. There's a noise like a church door. All down the slipway there are guards coming, at a run, and they've got no idea what they're running to stop.", "\"That's got it! That's holding it!\" There's someone else on the handle, and it's Stig. He's dropped everything that he was carrying. And the channel's backed up behind you, and there's a whole day's slag got up out of it to see what's keeping them."],
                              won="It moves, and it's only an inch.\n\nThere are four of you on the handle, and then there are nine. You don't know where they've come from. There's somebody singing the time. There's an old man next to you with a very bad back, and he's wearing a towel.\n\nIt comes in like a tooth. There's a jolt, and it's all the way on, and it sits there in the cradle, and it ticks.\n\nNobody says anything. Somebody looks over the edge. You can see right down through the dark, and there's a bit of coast, very small, and there's a light on it.\n\n\"I thought that it was only the ground,\" says Stig."),
@@ -51,7 +51,7 @@ QUESTS = [
     Q("glo_mind_the_river", "Mind the River", GUNNVOR, "Nine-Year", 60, 60,
       "Welcome to Glodmark. That's the river, and that's the mountain, and that's the other mountain. Don't put your hand in anything that's red, and if it's black and it's shiny then don't put your hand in that either. "
       "I'd have somebody show you round, only I haven't got anybody. They're all on the links. They've been on double shifts since Tuesday, and nobody'll tell me what for, and I only run the town. And while they've all got their heads down there's slag getting out of the channel, it cools off a bit and it grows legs, and it goes for a walk. It had the washing off my line this morning. There's salamanders as well. They come down for the warm, and there's no harm in them, but they'll sit on your doorstep, and they weigh as much as a cow, and then you can't get out to go to work. I've been in my own kitchen since six. If you'd clear me a few of those, and see what that slag's been picking up on its way, then I'll put the kettle on.",
-      [kill("Slag That Got Away", 6, zone=R), kill("Hearth Salamander", 4, zone=R), fetch("gloq_rivet", 5)],
+      [kill("Runaway Slag", 6, zone=R), kill("Hearth Salamander", 4, zone=R), fetch("gloq_rivet", 5)],
       "You can jump it at the narrow bits, but I wouldn't tell anybody that I said so.",
       "I can get out of my own front door! That's more than I could say this morning.\n\n(She's looking at one of the rivets. She turns it over to see the number.)\n\nFour-oh-seven. That's one of Brynjulf's. That was his best, he was so proud of that. What's that doing in the river?\n\nHe'll not tell me. I took his dinner over to the gate, and somebody took it off me, and somebody brought back yesterday's plate.\n\nGo and see Liv, she's down at the Long Pour. Everything ends up going by her in the end. She's in a funny mood. It was something that the old troll said.",
       R, nxt="glo_what_did_you_call_it"),
@@ -79,7 +79,7 @@ QUESTS = [
     Q("glo_only_the_ground", "It's Only the Ground", GUNNVOR, "Kept-Warm", 60, 60,
       "He said, 'It's only the ground'? Those were the words? That's Brynjulf, that's him all over. He's very clever, and he's never looked out of a window in his life. "
       "I've been married to him for nineteen years. I've had ten of them. I used to say to people that he'd be home when this one was done, and then there'd be another one, and I stopped saying it. I've not been angry about it. I thought that it was *important*. And now he's made something that wasn't perfect, and he can't bear to look at it, and he'd drop it on somebody's head sooner than have it sitting in the yard. I've been over to the gate, and Groa won't let me by. She's been on for three shifts, she can't even see that it's me. Well, I can't get in there, but I should think you can. You put a stop to her, and you make her sit down, and then you find Brynjulf up on that gantry of his. And you *make* him stop. I don't mind how. He's never listened to anybody who wasn't holding a hammer.",
-      [boss("Groa, on Her Third Shift", D), boss("Brynjulf, Master of the Works", D)],
+      [boss("Groa of the Third Shift", D), boss("Brynjulf, Master of the Works", D)],
       "He'll tell you that he's nearly finished. Don't you believe it.",
       "He sat down? He *sat* down? What, on the floor?\n\nWhat did he say?\n\n(You tell her. He'd said, 'How many?' You'd told him that you didn't know. You'd said that there was a boy called Tiki. He'd looked at his hands for a long while, and he'd said, 'I never put that in.')\n\nWell, he's got it now.\n\nHe's sent somebody running to stop it? But it's gone. It went down to the Long Pour an hour ago, I saw it go by the window! They'll have it on the cradle. There's only *Liv* there!",
       R, nxt="glo_on_the_winch"),
@@ -108,14 +108,14 @@ QUESTS = [
     Q("glo_do_three", "Somebody's Got to Do Three", SMITH, "Left-Handed", 60, 60,
       "Can you hear it? It goes one, and it goes two. And then there's a gap, and it's just as long as it'd take you to do three. I've been listening to that gap since I was four. "
       "It's the big hammer. There was a man called Hallstein, he had the sweetest swing in the whole Works, they used to come and watch him do it. He went home one night, and he didn't come back in, it was only his heart, he was ninety. And the hammer didn't know. It's still doing it. It's got nobody on the end of it. And it can't finish, since he always did the third one with his eyes shut, and it doesn't know how that bit goes. It's sent four people to the healer. And there's the bellows by the door, they've been holding their breath since the day that the place opened, and one of these days they'll let it all go at once and take the roof off. I'd like it seen to while there's nobody working. I can't do it. I'm left-handed, I'd put it off its stroke.",
-      [boss("The Bellows That Never Breathed Out", D), boss("The Hammer, With Nobody on the End of It", D)],
+      [boss("The Swollen Bellows", D), boss("The Swinging Hammer", D)],
       "It'll do one, and it'll do two. You want to be somewhere else by then.",
       "It did three? You heard it?\n\n(She's put her own hammer down, and she's listening. There's people talking, a long way off, and there's a kettle.)\n\nIt's *stopped*. I've never heard this town before.\n\nHe was my great-granddad. I never met him. I only ever knew him by that, the one and the two. I used to lie in bed and I'd do the three for him, on the wall.\n\nWas it a good one? It'd have been a good one.",
       R),
     Q("glo_got_in", "Something's Got In", THYRA, "Hairline", 60, 60,
       "You know how I said that it goes 'tunk'? I've been listening at it. It doesn't only go 'tunk.' There's something in there that goes 'tunk' *back*. "
       "It isn't the one in the yard, it's what they cut out of it. They sawed the bad piece off, and they took it back in to the pit, to melt it. And it won't melt. It's been in there for three days, and it's got hotter and hotter, and the crack's got longer. It's a good deal longer than the piece is! I went and had a look at it through a bit of smoked glass, and it turned over. I think that whatever pulled on that link, it left something behind. It's like when you get a splinter. I don't mean that *we* did. I mean that we're the splinter. I'm sorry, I'm not putting this very well, I've not been to bed. You go down to the casting pit and get it out of there. And if it looks at you, then I'd sooner that you didn't tell me what sort of a look it was.",
-      [boss("What's in the Crack", D)],
+      [boss("The Crack Dweller", D)],
       "Tap it first. If it stops, then it's heard you.",
       "You got it out? And it went cold, all at once, like that?\n\n(She's got her pen over the page, and she isn't writing.)\n\nI've got to put something. I can't put 'wear and tear.'\n\nI'm going to put, 'It hurt.' I don't know what I mean by it. I'll just put it down, and somebody can come along in four hundred years, and they'll say, 'What did she mean by that?' And perhaps they'll go and find out.",
       R),
@@ -137,7 +137,7 @@ QUESTS = [
     Q("glo_the_gold_one", "There's Only Ever One", YRSA, "Gold-Apple", 60, 60,
       "Can I show you something? It's this branch, just up here. You see that stalk? There was a gold one on it, on Monday. "
       "You get one every eleven years. I don't know who's going to have it. They don't talk about it, it might be any of them. Last time it was the left-hand Twin, and she's been unbearable ever since. It isn't worth anything. It's just an apple, you eat it like any other apple. But whoever has it, they'll remember something that they'd forgotten. It'll be something nice. It'd be somebody's voice, or it might be the way that a room smelled. I was saving it for Sigvard, down at the Steps. His wife's been gone for six years, and he told me that he couldn't get her laugh. And there's this fox. He's not like the rest of them, he's pale, and there's three of him, and he's had it. And I can't get near him for the wasps, they're all over the windfalls and they're as drunk as lords. He won't have eaten it. He'll just be *looking* at it.",
-      [boss("The Fox With the Gold One", R), kill("Cider Wasp", 5, zone=R)],
+      [boss("The Gold-Toothed Fox", R), kill("Cider Wasp", 5, zone=R)],
       "It's the one with the shadow. The others haven't thought of it.",
       "There's not a mark on it. He'd been carrying it round by the stalk.\n\nI took it over to Sigvard while you were getting your breath back. He didn't want to. He said it was a waste, on an old man. He had the one bite, and he sat there. And he went, '*Ha!*' right out loud, only it wasn't him. It was like a goose. It was a dreadful laugh! He did it again, and he was crying, and he said, 'That's it, that's her.'\n\nHe gave me the core. I've put it in, just there.\n\nI went and left a bowl of the ordinary ones out for that fox. I think that he only wanted something nice to look at.",
       R),
@@ -152,14 +152,14 @@ QUESTS = [
     Q("glo_lad_with_a_brush", "They Used to Send a Lad", ORM, "Chimney-Watcher's", 60, 60,
       "It's not smoking. (There's a colossal bang, and a lump of rock the size of a house goes over.) No, I know it's doing *that*. I'm saying that it isn't smoking. That's the thing that you've got to look out for. "
       "It should go straight up. You should have a nice gray line, and then it leans over a bit at the top. That's a happy mountain. And that one's got nothing coming out of it at all, and if it isn't coming out, then it's staying *in*. They used to send a lad up there with a brush, in my granddad's day, he'd do it twice a year. And they stopped, because he said that there was somebody up there. He said it was a big smoke, and it'd got stuck halfway, and it wouldn't talk to him. It's all the soot that's piled in underneath, it's gone solid, and it walks about. If that's not shifted by the end of the week then it'll come out of somewhere else, and I've been working out where, and I think that it's the inn. There's a door round the side. You'll want to tie something over your face.",
-      [boss("The Smoke That Won't Go Up", C), kill("Flue Soot", 6, zone=C)],
+      [boss("The Heavy Smoke", C), kill("Flue Soot", 6, zone=C)],
       "If you're not sure which way's up, then spit.",
       "There it goes! Look at that! That's lovely, that is. It's got a bit of a curl on it.\n\nIt went up ever so slowly. It stopped at the top, right on the edge there, and I thought, 'Oh, no.' I took my hat off to it. I don't know why. I just thought that somebody ought to say cheerio.\n\nAnd it went. It's all the way up there, now. It's caught up with the others.\n\nIt was only frightened of the last bit. I'm the same with ladders.",
       R),
     Q("glo_lit_all_through", "Lit All the Way Through", ORM, "Goat-Counter's", 60, 60,
       "I've got a light on the mountain. I've had it for three nights. I've written it down. It says 'light,' and it says 'going up,' and it says 'going *along*.' "
       "I thought that it was the start of something. You get a crack in the side, sometimes, and it'll glow. So I got the glass on it, and it's a goat. I know what you're going to say, they've all of them been at the coal. But they eat it cold! This one's been at the hot end. It's gone right up to the rim, and it's had its head in there, and it's lit all the way through like a lantern. You can see its *ribs*. And wherever it goes, it sets fire to its dinner. It's had the whole of the south side. It's had a fence, and it's had my chair, and I was only off it for a minute, and all the others have started following it about, since it's so nice and warm. I don't want them learning it. You get that one down off there, and thin the rest of them out a bit, or I'll have a hundred of them.",
-      [boss("The Goat Who Ate the Coals", R), kill("Coal Goat", 4, zone=R)],
+      [boss("The Coal-Eating Goat", R), kill("Coal Goat", 4, zone=R)],
       "Don't stand downhill of it. That goes for the mountain as well.",
       "It's gone out? Is it all right?\n\nIt coughed up a coal? That's all it was, then. That'll have been sitting there for a week, and it must've had such a stomach on it. I'd be running about setting fire to people.\n\nIt's just an ordinary one, now. It's over there. It looks a bit embarrassed.\n\nI kept the coal. It's still going. I've got it in a bucket under my new chair, and I don't mind telling you, it's taken years off me.",
       R),
@@ -195,7 +195,7 @@ QUESTS = [
     Q("glo_came_down_twice", "De One Dat Come Back", JABU, "Boatman's", 60, 60,
       "I tell you a ting, and you don't tell Liv. She got enough on her mind. Dere be one of dem dat come *back*. "
       "I see it wit' my own eye. I be sittin' up on de heap, dere, havin' a smoke, and she do de pour. And it go down, like it always do, all pretty. And I be watchin' one of de little ones. It go, and it go, and it get to where it should go out. And it don't go out! It stop, and it hang dere for a bit, like it be tinkin'. And den it come right back up again, mon, faster dan it go down, and it go over my head, *whoosh*, and take de end off my pipe. And it been up dere on de Tip ever since, runnin' about, all lit up. I tink somebody down dere make a wish so hard dat de star take fright. It don't know what to do wit' it. You got to go catch it, and turn it round. Somebody be waitin' on dat. And mind de slag, it be all stirred up, it like to chase it.",
-      [boss("The Star That Didn't Go Out", R), kill("Slag That Got Away", 4, zone=R)],
+      [boss("The Undying Star", R), kill("Runaway Slag", 4, zone=R)],
       "Don't look right at it. Look a little bit to de side, like wit' a pretty girl.",
       "You turn it round? It go back down?\n\n(You tell him that it went very slowly. It had seemed as if it had something to carry.)\n\nGood, good. Dat be good.\n\nI know what it be, I tink. I don't say it before. De night before dey fish me up, I be lyin' in de boat. My wife, she been gone two years. And I see one go over, and I say to it, 'I don't want nothin'. I just like to be somewhere *warm*.'\n\nAnd de very next mornin', here come dis big hook.\n\n(He looks at his pipe for a bit.)\n\nI better be careful what I say to de next one.",
       R),
@@ -203,8 +203,8 @@ QUESTS = [
 
 # ==================================================================== the second round (29 Dec 2026): they open up behind the ones above, a few at a time
 FETCH_DROPS["Hearth Salamander"] = [("gloq_sock", "Shed Salamander Skin", "It's as soft as a glove. You could hold it in a candle all day.")]
-FETCH_DROPS["Slag That Got Away"].append(("gloq_blue", "Bit of Blue Clinker", "It's the color of the sky at about teatime. Nobody knows what does that."))
-FETCH_DROPS["Works-Gate Guard"].append(("gloq_shift", "Shift Token, Not Handed In", "It says 'NIGHTS' on it. It's been worn thin by somebody's thumb."))
+FETCH_DROPS["Runaway Slag"].append(("gloq_blue", "Bit of Blue Clinker", "It's the color of the sky at about teatime. Nobody knows what does that."))
+FETCH_DROPS["Works-Gate Guard"].append(("gloq_shift", "Unreturned Shift Token", "It says 'NIGHTS' on it. It's been worn thin by somebody's thumb."))
 FETCH_DROPS["Black-Glass Beetle"].append(("gloq_lens", "Round of Black Glass", "The beetle had ground it perfectly smooth. You can look straight at the river through it."))
 TOPICS["glo_number_one"] = {
     "one": ("\"Is there a page for the very first link?\"", "It's the first thing in the book. I've read it a hundred times, and I've never *read* it.\n\n'Number One was poured by the King, and beaten by the King, and the weather was fair.' And then there's the weight. He did it all himself, he'd not let anybody else touch it. You'd think that it was because he was proud.\n\nIt's got a note at the side. I'd always taken it for a bit of a joke. He's put, 'I've left a way in.'"),
@@ -243,7 +243,7 @@ QUESTS += [
     Q("glo_he_likes_blue", "He Likes Blue", STIG, "Color-Finder's", 60, 60,
       "We've had an answer! It came up in a *bucket*! They'd let a rope down for old Jabu'kai's fish, and there was a bit of bark tied on to the handle, and it's from him. It's from *Tiki*. It says, 'Dear Star Lady, can you do blue.' "
       "It's gone up on the wall. Everybody's been in to look at it. The Master read it, and he had to go and stand by the furnace. We'd asked him, you see, what color they liked! And we've done green, and we've done gold, and I did a sort of a brown, by accident. But there's nobody's ever done blue. It isn't in any of the books. I've tried *everything*. I put my own hat in. And I was coming back over the river, and I dropped a spanner on a bit of slag, and it broke open, and it was like looking at the *sky*. I don't know what does it. It's only the runny ones, they've got it in the middle. You couldn't get me a few, could you? I'm going to drop the lot in and see.",
-      [kill("Slag That Got Away", 8, zone=R), fetch("gloq_blue", 6)],
+      [kill("Runaway Slag", 8, zone=R), fetch("gloq_blue", 6)],
       "You've got to crack it to find out. It's a bit like an egg. You'll want to stand back, though, and it's not like an egg after that.",
       "Tip them in there. I've got the bag, I'm holding on to it with both hands, look, I've tied it to my *neck*.\n\n(It takes them until dark. You go down to the lip with everybody else. Liv's got the lever. She looks along at him, and he nods, and he trips over his own foot.)\n\n(It goes yellow, and it goes white. And then the whole of the underneath of the sky goes *blue*. It hangs there. It comes down in long slow threads, like rain on a window.)\n\n(There isn't anybody talking.)\n\nHe'll be stood there *now*. He'll be stood there with his stick.\n\nI've never got anything right before. I've got things wrong in ways that people liked. But that was the one that I was *trying* to do.\n\nGerd's got hold of my sleeve. She says it's so that I don't fall in.",
       R, requires_quests=["glo_the_pour", "glo_heavy"]),

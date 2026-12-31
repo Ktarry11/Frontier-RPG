@@ -47,7 +47,7 @@ D = second_name
 Q, PRE, FILE, HEAD = ROOT / "data" / "quests", "sn_", "climb_story", "THE CLIMB'S STORY"
 XP, GOLD = (lambda lv: 75 * lv + 60), (lambda lv: 320 * lv)
 TUNE = {"the_debt": (0.85, 0.5), "the_farm": (1.1, 2.0), "the_gunner": (1.2, 1.8), "the_wall": (1.2, 1.9), "the_toll": (1.5, 2.8)}      # tools/sim_quest_fight.py --level
-BOSS_TUNE = {"Haddo the Collector": (1.6, 0.9), "Captain Rhosk": (2.0, 0.8), "Marl Oxley, Gunner of the Drownbell": (2.4, 0.8), "Old Hungry, Who Walks in the Middle": (2.6, 0.8), "Garrick Sloane, Who Wasn't": (3.0, 0.9)}
+BOSS_TUNE = {"Haddo the Collector": (1.6, 0.9), "Captain Rhosk": (2.0, 0.8), "Marl Oxley, Gunner of the Drownbell": (2.4, 0.8), "Old Hungry": (2.6, 0.8), "Garrick Sloane": (3.0, 0.9)}
 
 
 

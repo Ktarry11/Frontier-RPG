@@ -17,14 +17,14 @@ AT = TW.SPOTS
 
 STARTER_DROPS, STARTER_IDS = {}, {}
 FETCH_DROPS = {
-    "Harvest Gull": [("sotq_tin", "Tin of Lamp Light, Dented", "There's a whale on the label, and she's leaping. It says, 'HIMMELHVAL, BEST QUALITY, LYSBY.'")],
+    "Harvest Gull": [("sotq_tin", "Dented Tin of Lamp Light", "There's a whale on the label, and she's leaping. It says, 'HIMMELHVAL, BEST QUALITY, LYSBY.'")],
     "Lamplight Watchman": [("sotq_docket", "Watchman's Sealed Docket", "It's an order from the Harborlord. It says, 'If anybody asks, it's full.'")],
     "Hunting Hook": [("sotq_barb", "Barb With a Name Cut in It", "Every thrower puts his name on his own.")],
     "Rosehorn Hare": [("sotq_fat", "Hare Tallow", "It's gray, and it smells, and it burns.")],
-    "Quay Reaver": [("sotq_peg", "Tenter Peg, Snapped", "It's as long as your leg. Something's bitten it through.")],
+    "Quay Reaver": [("sotq_peg", "Snapped Tenter Peg", "It's as long as your leg. Something's bitten it through.")],
 }
 CALLED = {"Harvest Gull": "gull", "Rosehorn Hare": "hare", "Bloodrose Walker": "rose", "Renderer's Hound": "hound", "Lamplight Watchman": "watchman", "Hunting Hook": "hook", "Quay Reaver": "reaver", "Old Fatwing": "fatwing", "The First Rose": "first rose", "The Ghost Skimmer": "skimmer",
-          "Thrumglass, the Jar That Still Beats": "jar", "Old Hoister, the Crane That Walks": "crane", "Hakonar, Keeper of the Red Book": "keeper", "The Milewyrm": "milewyrm", "Harborlord Edvard": "harborlord", "Runs Eel": "eel", "The Crimson Undertow": "undertow", "Wick Moth": "moth", "Everbright, the Wick That Won't Go Down": "wick"}
+          "Thrumglass": "jar", "Old Hoister": "crane", "Hakonar, Keeper of the Red Book": "keeper", "The Milewyrm": "milewyrm", "Harborlord Edvard": "harborlord", "Runs Eel": "eel", "The Crimson Undertow": "undertow", "Wick Moth": "moth", "Everbright": "wick"}
 
 FIGHTS = {
     "sot_the_dark_night": dict(zone=TW.NAME, at=AT["square"], radius=7, level=60, waves=[["Quay Reaver", "Quay Reaver", "Harvest Gull"], ["Hunting Hook", "Hunting Hook", "Hunting Hook", "Bloodrose Walker"], ["Quay Reaver", "Quay Reaver", "Renderer's Hound", "Renderer's Hound"]], where="the great lamp in the square",
@@ -113,7 +113,7 @@ QUESTS = [
     Q("sot_still_beating", "Something's Still Beating", CORNELIA, "Six-Fires", 60, 60,
       "You've been in the Long Store? Did you hear it? It's by the scales. You feel it in your teeth before you hear it. "
       "That's the first jar. My family filled it, on the first day, with their own hands, and they were so excited that they put the lid on before it'd stopped. We used to be proud of that. I'd be taken in to listen, on my birthday. It goes when she goes. When she stops, so does it. And it's been stopping, and then it goes like a mad thing to catch up. The glass has cracked. It's nine feet tall and it's full of eight hundred years of light, and it thinks that it's a heart. If it breaks, there'll be no Long Store. There'll be no hill. And there's Old Hoister, the great crane, it's older than the walls, and it's got it into its iron head that the jar's a thing to be put back where it came from. It keeps on trying to pick it up. You've got to stop the pair of them.",
-      [boss("Thrumglass, the Jar That Still Beats", D), boss("Old Hoister, the Crane That Walks", D)],
+      [boss("Thrumglass", D), boss("Old Hoister", D)],
       "Listen for the gap. It'll hit you when it catches up.",
       "Has it stopped? Did it break?\n\n(It hadn't broken. The lid had come off by itself, very gently. It'd all gone up, in one long red breath, right through the roof. It had gone north.)\n\nIt went *home*.\n\nI've had six fires under six pots for my whole life. My mother told me that you've got to want to do it, or it goes cloudy. I'd have told you that I did.\n\nI've put one of them out. It was only to see what it felt like. I keep looking over at it.",
       R),
@@ -202,7 +202,7 @@ QUESTS = [
     Q("sot_everbright", "A Lamp in the Cellar", ALARIC, "Lighthouse-Keeper's", 60, 60,
       "This is a professional matter. I wonder if you would oblige me. There's a lamp in the cellars under this town that's been burning for a hundred and sixty years, and nobody's filled it. "
       "I kept a light for forty years, and I'll tell you, that isn't possible. A lamp burns what you put in it. I went down to look. It's a small thing, it's tin, with an ordinary wick, it's the sort that you'd put on a sill. It's as bright as the noon sun, and it's getting brighter. There's a face in it. Every moth in Thunvald's down there, and they're on fire, and they don't seem to mind. The girl says that somebody lit it for a man who was late. She asked them to leave it on until he came. I believe that it's burning what *she* left in it. I should have seen it at once. I had one myself. Somebody ought to go down and tell it that it may stop. I'd do it, but I'm extremely flammable.",
-      [boss("Everbright, the Wick That Won't Go Down", N), kill("Wick Moth", 6, zone=N)],
+      [boss("Everbright", N), kill("Wick Moth", 6, zone=N)],
       "Don't simply blow on it. I'd consider that rude.",
       "It went out by itself? In the end? What did you do?\n\n(You'd told it that he wasn't coming. It had got so bright then that you couldn't see your own hands. And you'd said that you were sorry, and that it'd been a good light, and that anybody would have seen it. It'd gone down to a blue bead. There'd been a sort of a sigh.)\n\nYes, I think that's what one would want to be told.\n\nMine was for a ship called the Constance. I died at the top of the stairs, with the oil can in my hand. They tell me that I got up again and I went on for another three weeks. She had gone down in the first hour.\n\nI've never said that to anybody. I expect that it's the dark. One finds that one can.\n\nThank you. Would you put that one out, by the door, as you leave? I should like to sit.",
       R),

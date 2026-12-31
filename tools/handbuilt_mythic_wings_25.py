@@ -2,11 +2,11 @@
 Hand-built: the mythic wings of Thunvald's old road and its capital (docs/mythic_design.md, 28 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE OUTSIDE OF THE DOOR (190x176), The Night Hall. It's the lane, as it looks to somebody who's been let down by it. There are eleven doors, and there's a light in every window.
-    The End of the Lane    The Lane, right round (1 The One Who Knocks)    eleven doorsteps    The Last House (2 The Door That's Never Been Opened)
+    The End of the Lane    The Lane, right round (1 The Knocking Dead)    eleven doorsteps    The Last House (2 The Sealed Door)
 THE FIRST GRAVE (180x180), The Long Barrow. It was here before the barrow was. There's a ring of stones, and there's a ring inside it, and you've got to go right round to get in.
-    The Cut    The Outer Ring    The Gap in the Stones (1 The Dog Who Dug It)    The Middle (2 The First One They Ever Put In)
+    The Cut    The Outer Ring    The Gap in the Stones (1 The Digging Dog)    The Middle (2 The First Buried)
 UNDER THE TABLE (206x168), The Long Feast. It's where everything goes that gets dropped at that table, and there's four hundred years of it, and there are boots.
-    Under the Cloth    The Near Boots    The Bones (1 The Hound Who's Had All of Them)    The Far Boots    The Middle Leg (2 What's Been Holding On to Their Ankles)
+    Under the Cloth    The Near Boots    The Bones (1 The Bone-Fed Hound)    The Far Boots    The Middle Leg (2 The Ankle Grabber)
 """
 import numpy as np
 
@@ -77,7 +77,7 @@ def build(ring, grid, each):
                       "mat": ("step", _box(95, 72, 17, 12)), "mat_i": ("door", _box(95, 72, 15.6, 10.6)), **{f"plank{i}": ("path", _box(95 - 11.6 + i * 5.8, 72, .35, 10.4)) for i in range(5)}, **{f"bolt{i}": ("bolt", _box(95, 65.6 + i * 6.4, 14.6, .9)) for i in range(3)}},
         glows=[("yard", (255, 200, 120), 6.0, .16)],
         dressing=[*[("th_stump_house" if i % 2 else "th_mound_door", x, y - 3 if y < 82 else y + 4, 11, "core") for i, (x, y) in enumerate(_STEPS)], *each(6, ("th_crystal_torch", 74, 60), ("th_crystal_torch", 116, 60), ("th_crystal_torch", 88, 140), ("th_crystal_torch", 102, 140))],
-        chests=[(107, 156), (152, 104), (38, 104)], bosses=[(95, 128, "The One Who Knocks"), (95, 72, "The Door That's Never Been Opened")], final="The Door That's Never Been Opened", bits=[],
+        chests=[(107, 156), (152, 104), (38, 104)], bosses=[(95, 128, "The Knocking Dead"), (95, 72, "The Sealed Door")], final="The Sealed Door", bits=[],
         effects=dict(particles={"sprites": ["p_snow"], "count": 60, "size": 0.22, "fall": 26, "wind": 5, "sway": 14, "spin": 0}),
     )
     # ============================================================================================ THE FIRST GRAVE
@@ -94,7 +94,7 @@ def build(ring, grid, each):
                       "him": ("bone", lambda x, y: 1 - np.sqrt(((x - 90 - 1.2 * np.sin(y * .4)) / 2.6) ** 2 + ((y - 88) / 6.4) ** 2)), **heaps("dug", [("earth", 104, 52, 6), ("earth", 76, 56, 5), ("deep", 90, 49, 5), ("earth", 32, 96, 5), ("earth", 146, 72, 5)], 6)},
         glows=[("grass", (170, 210, 255), 5.0, .14), ("chalk", (230, 236, 255), 4.0, .06)],
         dressing=[*ring(("th_runestone", "th_worn_statue", "th_runestone"), 8, 90, 88, 47, 40, range(18, 360, 36)), *each(6, ("th_crystal_torch", 80, 162), ("th_crystal_torch", 100, 162))],
-        chests=[(34, 112), (146, 112), (110, 98)], bosses=[(90, 44, "The Dog Who Dug It"), (90, 88, "The First One They Ever Put In")], final="The First One They Ever Put In", bits=[],
+        chests=[(34, 112), (146, 112), (110, 98)], bosses=[(90, 44, "The Digging Dog"), (90, 88, "The First Buried")], final="The First Buried", bits=[],
     )
     # ============================================================================================ UNDER THE TABLE
     _pairs = [(x, y, up) for y, up in ((104, False), (28, True)) for x in (28, 38, 58, 68, 138, 148, 168, 178)]
@@ -110,14 +110,14 @@ def build(ring, grid, each):
                       **{f"b{i}": ("bone", _box(x, y, 6, .9, t)) for i, (x, y, t) in enumerate(((92, 72, .5), (114, 80, -.4), (96, 84, -.9), (112, 70, .9)))}},
         glows=[("rug", (255, 170, 110), 5.0, .12), ("board", (255, 190, 120), 4.0, .04)],
         dressing=[*each(6, ("th_crystal_torch", 84, 146), ("th_crystal_torch", 122, 146), ("th_crystal_torch", 82, 24), ("th_crystal_torch", 124, 24)), *each(9, ("th_barrel_and_mug", 84, 48), ("th_barrel_and_mug", 124, 106))],
-        chests=[(24, 100), (182, 48), (124, 156)], bosses=[(103, 76, "The Hound Who's Had All of Them"), (103, 36, "What's Been Holding On to Their Ankles")], final="What's Been Holding On to Their Ankles", bits=[],
+        chests=[(24, 100), (182, 48), (124, 156)], bosses=[(103, 76, "The Bone-Fed Hound"), (103, 36, "The Ankle Grabber")], final="The Ankle Grabber", bits=[],
     )
     return P
 
 
-T0A, T0B, T0C = "Somebody at the Window", "Hound That's Not Allowed In", "Cold That Stands on the Step"
+T0A, T0B, T0C = "Face at the Window", "Banished Hound", "Doorstep Cold"
 T1A, T1B, T1C = "Bearer With No Handles", "Stone Off the Ring", "Owl of the First Night"
-T2A, T2B, T2C = "Dropped Drumstick", "Boot That's Tapping", "Rat With a Napkin On"
+T2A, T2B, T2C = "Dropped Drumstick", "Tapping Boot", "Rat With a Napkin On"
 TRASH = {
     LANE: [(92, 156, (T0B, T0A, T0B)), (60, 118, (T0C, T0A, T0C)), (130, 118, (T0A, T0B, T0A, T0B)), (28, 82, (T0B, T0B, T0C, T0A)), (160, 82, (T0C, T0A, T0A, T0C)), (62, 40, (T0A, T0C, T0B, T0A)), (128, 40, (T0B, T0C, T0A, T0B))],
     GRAVE: [(90, 160, (T1C, T1A, T1C)), (60, 138, (T1B, T1A, T1A)), (120, 138, (T1C, T1B, T1C, T1A)), (32, 92, (T1A, T1A, T1B, T1C)), (148, 92, (T1B, T1C, T1B, T1A)), (50, 44, (T1A, T1B, T1A, T1C)), (130, 44, (T1C, T1C, T1A, T1B))],

@@ -31,13 +31,13 @@ LETTERS, NPCS = [], []
 
 ITEMS = {
     "road_nail": ("Caltrop", "Four points on it, and one of them's always up.", ["Razormane Scout", "Razormane Battleguard"]),
-    "thunder_scale": ("Scale That Still Sparks", "It makes your teeth itch.", ["Thunder Lizard", "Crackling Thunderhide"]),
+    "thunder_scale": ("Sparking Scale", "It makes your teeth itch.", ["Thunder Lizard", "Crackling Thunderhide"]),
     "net_float": ("Painted Net Float", "It's got a little blue eye on it, so that it can see its way home.", ["Coastal Murloc", "Murloc Netcaster"]),
     "coconut": ("Green Coconut", "Something's been trying to open it for a long time.", ["Isle Coconut Crab", "Sand Burrower"]),
     "ship_brass": ("Brass Fitting", "There's a maker's name on it, from Kul Tiras.", ["Wreck Scavenger", "Drowned Crewman"]),
     "straw_hand": ("Straw Hand", "It's holding on to your sleeve.", ["Dead Field Harrower", "Risen Farmhand"]),
     "seed_corn": ("Handful of Good Seed", "It's dry, it's gold, and nothing's wrong with it at all.", ["Blighted Grain Thresher", "Solliden Farmhand"]),
-    "clean_moss": ("Grave Moss, Curled Up", "It pulls away from the light and tries to get behind your thumb.", ["Grave Moss Creeper", "Risen Husk"]),
+    "clean_moss": ("Curled Grave Moss", "It pulls away from the light and tries to get behind your thumb.", ["Grave Moss Creeper", "Risen Husk"]),
     "toll_coin": ("Hargak's Toll Penny", "It's been stamped with a very small H.", ["Road Bandit", "Bandit Cutthroat"]),
     "clean_oil": ("Flask of Clean Oil", "It doesn't smell of anything. That's how you know.", ["Venture Co. Oil Driller", "Pumpjack Guard"]),
     "old_tusk": ("Tusk of a Very Old Kodo", "There's a village scratched on it, with a fence and a well.", ["Aged Kodo", "Giantbone Hyena"]),

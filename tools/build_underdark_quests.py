@@ -934,7 +934,7 @@ DROPS = {
     "Druse Crawler": [("geode_druse", "Druse With an Inclusion",
                        "The crystal grew around something that was made. It is still in there.", 0.35)],
     "Shelf-Grown": [
-        ("grown_page", "A Page, Grown",
+        ("grown_page", "Page Grown From a Leaf",
          "The fibres run through the letters. The marks are part of the sheet. It is warm.", 0.14,
          "db_grown_page"),
         ("grown_leaf", "Grown Leaf",

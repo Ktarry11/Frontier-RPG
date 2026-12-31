@@ -31,8 +31,8 @@ ROSTER = {
     "Walking Stook": _m("elemental_bruiser", "th_stook", "warrior", "physical", ["Armful of Straw", "Ears in Your Eyes", "Leans on You"]),
     "Red Stalk": _m("elemental_bruiser", "th_red_stalk", "warrior", "shadow", ["Bends to the North", "Keeps Time", "Drinks Your Boots Dry"]),
     "Old Long-Whiskers": _m("beast_fast", "th_rare_whiskers", "rare", "physical", ["Knows Every Trap", "Took the Cheese Anyway", "Whiskers in Your Face", "Thirty Winters Old"], mult=1.9),
-    "The Raven Who Isn't Afraid of Tom": _m("beast_fast", "th_rare_raven", "rare", "shadow", ["Sat on His Hat", "Three Good Pecks", "Laughs Like a Gate", "Takes Your Lunch"], mult=1.9),
-    "What's Had the Ducks": _m("beast_large", "th_rare_pond", "rare", "nature", ["One Eye Over the Water", "Pulls You Under the Lilies", "Feathers in Its Teeth", "Tail Like a Barn Door"], mult=2.0),
+    "The Fearless Raven": _m("beast_fast", "th_rare_raven", "rare", "shadow", ["Sat on His Hat", "Three Good Pecks", "Laughs Like a Gate", "Takes Your Lunch"], mult=1.9),
+    "The Duck Thief": _m("beast_large", "th_rare_pond", "rare", "nature", ["One Eye Over the Water", "Pulls You Under the Lilies", "Feathers in Its Teeth", "Tail Like a Barn Door"], mult=2.0),
     # ---------------------------------------------------------------- the Tithe Barn
     "Barn Rat": _m("vermin_sneaky", "th_barley_mouse", "beast", "physical", ["Bites the Back of Your Knee", "Under the Boards", "Squeals for the Others"], BARN),
     "Sack-Weevil": _m("beast_large", "bn_beetle", "beast", "nature", ["Bores a Hole in You", "Flour Dust", "Hard Little Back"], BARN),
@@ -41,24 +41,24 @@ ROSTER = {
     "Long-Tail and Company": _m("vermin_sneaky", "th_boss_longtail", "boss", "physical", ["Eleven Heads Are Better", "Everybody Pull Left", "Plague of Opinions"], BARN, 2.6),
     "The Weevil in the Good Sack": _m("beast_large", "th_boss_weevil", "boss", "nature", ["Snout Through the Seam", "Turns You to Flour", "Hollows You Out"], BARN, 2.6),
     "The Hay Devil in the Loft": _m("elemental_caster", "th_boss_haydevil", "boss", "nature", ["Round and Round", "Straw Through a Plank", "Lifts the Lot"], BARN, 2.7),
-    "The Flail That Nobody's Holding": _m("humanoid_warrior", "th_boss_flail", "boss", "physical", ["Up, and Over, and Down", "Beats the Husk Off You", "Never Learned to Stop"], BARN, 2.7),
+    "The Dancing Flail": _m("humanoid_warrior", "th_boss_flail", "boss", "physical", ["Up, and Over, and Down", "Beats the Husk Off You", "Never Learned to Stop"], BARN, 2.7),
     "The Old Woman of the Last Sheaf": _m("elemental_caster", "th_boss_lastsheaf", "boss", "shadow", ["Wants Her Supper", "Ribbon Round Your Throat", "Bows to the North"], BARN, 2.9),
-    "Mistress Soot, Who Sleeps on the Sacks": _m("beast_fast", "th_boss_barncat", "boss", "physical", ["Pats You", "Pretends Not to Look", "Eyes Like Two Doors"], BARN, 2.8),
+    "Mistress Soot": _m("beast_fast", "th_boss_barncat", "boss", "physical", ["Pats You", "Pretends Not to Look", "Eyes Like Two Doors"], BARN, 2.8),
     # ---------------------------------------------------------------- the caves
     "Mole's Cousin": _m("beast_large", "th_moles_cousin", "beast", "physical", ["Throws Earth", "Hands Like Spades", "Doesn't Hold With Light"], MOLE),
     "Blind Worm": _m("beast_large", "th_blind_worm", "beast", "nature", ["Both Ends the Same", "Slides Over You", "Goes Round the Stone"], MOLE),
     "The Gentleman in the Velvet Coat": _m("beast_large", "th_boss_velvet", "boss", "physical", ["Excuse My Hands", "Ushers You Out", "Best Velvet"], MOLE, 2.4),
     "Pantry Slug": _m("beast_large", "th_cellar_slug", "beast", "shadow", ["Red All the Way Through", "Leaves a Trail", "Been in the Jars"], CELLAR),
     "Woodlouse in the Dark": _m("vermin_sneaky", "bn_beetle", "beast", "physical", ["Too Many Legs", "Rolls Up", "Drops Off the Shelf"], CELLAR),
-    "The Turnip That Got Up": _m("elemental_bruiser", "th_boss_turnip", "boss", "nature", ["Knocks on the Lid", "Purple in the Face", "Roots Through the Floor"], CELLAR, 2.4),
+    "The Walking Turnip": _m("elemental_bruiser", "th_boss_turnip", "boss", "nature", ["Knocks on the Lid", "Purple in the Face", "Roots Through the Floor"], CELLAR, 2.4),
 }
-HEAVY = {"Long-Tail and Company": "All of Them at Once", "The Weevil in the Good Sack": "Splits the Sack", "The Hay Devil in the Loft": "Takes the Roof Up", "The Flail That Nobody's Holding": "Down on the Floor", "The Old Woman of the Last Sheaf": "Cut Me Down, Then", "Mistress Soot, Who Sleeps on the Sacks": "Pounces",
-         "The Gentleman in the Velvet Coat": "Brings the Ceiling In", "The Turnip That Got Up": "Falls Over on You"}
-HEROIC_ONLY = ("Mistress Soot, Who Sleeps on the Sacks",)
+HEAVY = {"Long-Tail and Company": "All of Them at Once", "The Weevil in the Good Sack": "Splits the Sack", "The Hay Devil in the Loft": "Takes the Roof Up", "The Dancing Flail": "Down on the Floor", "The Old Woman of the Last Sheaf": "Cut Me Down, Then", "Mistress Soot": "Pounces",
+         "The Gentleman in the Velvet Coat": "Brings the Ceiling In", "The Walking Turnip": "Falls Over on You"}
+HEROIC_ONLY = ("Mistress Soot",)
 TABLES = {
     LAND: {"open_zone": {"Barley Mouse": 4, "Field Raven": 3, "Harvest Beetle": 3, "Hedge Boar": 2}, "subzones": {
-        "Sunnavang": None, "The Lying-Down": {"Barley Mouse": 4, "Harvest Beetle": 3}, "The Standing Barley": {"Barley Mouse": 5, "Harvest Beetle": 4, "Field Raven": 1, "Old Long-Whiskers": 0}, "The Cabbage Rows": {"Cabbage Grub": 7, "Mead-Drunk Wasp": 2}, "Tall Tom": {"Field Raven": 5, "Mead-Drunk Wasp": 5, "The Raven Who Isn't Afraid of Tom": 0},
-        "The Duck Pond": {"Mead-Drunk Wasp": 4, "Hedge Boar": 4, "What's Had the Ducks": 0}, "The Red Acre": {"Red Stalk": 8}, "The Stooks": {"Walking Stook": 6, "Barley Mouse": 3}, "The Furrows": {"Field Raven": 5, "Hedge Boar": 3}, "The Fallow": {"Field Raven": 2, "Harvest Beetle": 2}}},
+        "Sunnavang": None, "The Lying-Down": {"Barley Mouse": 4, "Harvest Beetle": 3}, "The Standing Barley": {"Barley Mouse": 5, "Harvest Beetle": 4, "Field Raven": 1, "Old Long-Whiskers": 0}, "The Cabbage Rows": {"Cabbage Grub": 7, "Mead-Drunk Wasp": 2}, "Tall Tom": {"Field Raven": 5, "Mead-Drunk Wasp": 5, "The Fearless Raven": 0},
+        "The Duck Pond": {"Mead-Drunk Wasp": 4, "Hedge Boar": 4, "The Duck Thief": 0}, "The Red Acre": {"Red Stalk": 8}, "The Stooks": {"Walking Stook": 6, "Barley Mouse": 3}, "The Furrows": {"Field Raven": 5, "Hedge Boar": 3}, "The Fallow": {"Field Raven": 2, "Harvest Beetle": 2}}},
 }
 _N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_sungrass": 5, "ore_thorium": 3}
 NODES = {"sunnavang": {"slots": 32, "active_percent": 0.42, "table": _N}}
@@ -75,16 +75,16 @@ def _w(k):
 
 POOLS = {
     "Old Long-Whiskers": [("Whisker Rapier", "main_hand", "of the Tiger", _w("sword_1h"), A), ("Cheese-Colored Cape", "back", "of the Monkey", _a("cloth"), A), ("Trap Spring Ring", "ring", "of the Champion", None, S), ("Sock-Lined Slippers", "feet", "of the Restorer", _a("cloth"), H)],
-    "The Raven Who Isn't Afraid of Tom": [("Scarecrow's Straw Hat", "head", "of the Invoker", _a("cloth"), I), ("Magpie's Hoard Necklace", "neck", "of the Eagle", None, X), ("Wingbeat Longbow", "ranged", "of the Hunt", _w("bow"), A), ("Tom's Other Glove", "hands", "of the Champion", _a("plate"), S)],
-    "What's Had the Ducks": [("Pond-Bottom Greaves", "legs", "of the Hunt", _a("mail"), Y), ("Duck-Down Mantle", "shoulder", "of the Restorer", _a("cloth"), H), ("Feathered Tooth Axe", "main_hand", "of the Champion", _w("axe_1h"), S), ("Lily Pad Shield", "off_hand", "of the Defender", _w("shield"), S)],
+    "The Fearless Raven": [("Scarecrow's Straw Hat", "head", "of the Invoker", _a("cloth"), I), ("Magpie's Hoard Necklace", "neck", "of the Eagle", None, X), ("Wingbeat Longbow", "ranged", "of the Hunt", _w("bow"), A), ("Tom's Other Glove", "hands", "of the Champion", _a("plate"), S)],
+    "The Duck Thief": [("Pond-Bottom Greaves", "legs", "of the Hunt", _a("mail"), Y), ("Duck-Down Mantle", "shoulder", "of the Restorer", _a("cloth"), H), ("Feathered Tooth Axe", "main_hand", "of the Champion", _w("axe_1h"), S), ("Lily Pad Shield", "off_hand", "of the Defender", _w("shield"), S)],
     "Long-Tail and Company": [("Eleven-Way Knot", "waist", "of the Monkey", _a("leather"), A), ("Compromise Band", "ring", "of the Eagle", None, X), ("Gnawed Greathelm", "head", "of the Defender", _a("plate"), S), ("Rat-Tail Whip", "ranged", "of the Sorcerer", _w("wand"), I)],
     "The Weevil in the Good Sack": [("Mole's Snout Drill", "main_hand", "of the Tiger", _w("dagger"), A), ("Holey Burlap Vest", "chest", "of the Restorer", _a("cloth"), H), ("Weevil-Back Pauldrons", "shoulder", "of the Champion", _a("plate"), S), ("Flour-Dusted Wraps", "wrist", "of the Invoker", _a("cloth"), I)],
     "The Hay Devil in the Loft": [("Barn Pitchfork", "two_hand", "of the Champion", _w("polearm"), S), ("Hood of Going Round", "head", "of the Eagle", _a("mail"), Y), ("Bottled Wisp", "off_hand", "of the Sorcerer", None, I), ("Loft-Ladder Boots", "feet", "of the Tiger", _a("leather"), A)],
-    "The Flail That Nobody's Holding": [("Flail Swipple", "main_hand", "of the Champion", _w("mace_1h"), S), ("Threshing-Floor Legplates", "legs", "of the Defender", _a("plate"), S), ("Leather Hinge Bracers", "wrist", "of the Monkey", _a("leather"), A), ("Four-Handed Staff", "two_hand", "of the Restorer", _w("staff"), H)],
+    "The Dancing Flail": [("Flail Swipple", "main_hand", "of the Champion", _w("mace_1h"), S), ("Threshing-Floor Legplates", "legs", "of the Defender", _a("plate"), S), ("Leather Hinge Bracers", "wrist", "of the Monkey", _a("leather"), A), ("Four-Handed Staff", "two_hand", "of the Restorer", _w("staff"), H)],
     "The Old Woman of the Last Sheaf": [("Red Hair Ribbon", "neck", "of the Prophet", None, H), ("Shawl of Plaited Straw", "back", "of the Invoker", _a("cloth"), I), ("Bloodied Sickle", "main_hand", "of the Hunt", _w("axe_1h"), A), ("Harvest Home Hauberk", "chest", "of the Champion", _a("mail"), Y)],
-    "Mistress Soot, Who Sleeps on the Sacks": [("Doorjamb Claw", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Black Fur Muffler", "shoulder", "of the Monkey", _a("leather"), A), ("Cat's Unworn Bell", "ring", "of the Prophet", None, H), ("Giant Saucer Shield", "off_hand", "of the Defender", _w("shield"), S)],
+    "Mistress Soot": [("Doorjamb Claw", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Black Fur Muffler", "shoulder", "of the Monkey", _a("leather"), A), ("Cat's Unworn Bell", "ring", "of the Prophet", None, H), ("Giant Saucer Shield", "off_hand", "of the Defender", _w("shield"), S)],
     "The Gentleman in the Velvet Coat": [("Second-Best Velvet Waistcoat", "chest", "of the Tiger", _a("leather"), A), ("Farmer's Good Spade", "two_hand", "of the Champion", _w("axe_2h"), S), ("Foggy Spectacles", "head", "of the Restorer", _a("cloth"), H), ("Tunnel-Smooth Sabatons", "feet", "of the Defender", _a("plate"), S)],
-    "The Turnip That Got Up": [("Taproot Cudgel", "main_hand", "of the Restorer", _w("mace_1h"), H), ("Leaf-Top Epaulets", "shoulder", "of the Hunt", _a("mail"), Y), ("Apple Peel Belt", "waist", "of the Champion", _a("plate"), S), ("Turnip Lantern", "off_hand", "of the Invoker", None, I)],
+    "The Walking Turnip": [("Taproot Cudgel", "main_hand", "of the Restorer", _w("mace_1h"), H), ("Leaf-Top Epaulets", "shoulder", "of the Hunt", _a("mail"), Y), ("Apple Peel Belt", "waist", "of the Champion", _a("plate"), S), ("Turnip Lantern", "off_hand", "of the Invoker", None, I)],
 }
 LORE = {
     BARN: "Everything that's grown on the farm comes in at the big door, and one part in ten of it stays here for whoever hasn't got any. It's a good rule. The barn's so big that there's weather in the rafters. When you go in you use the hole that they cut for the cat. It's then that you notice how you're looking at the place. You're keeping close to the wall, and you're listening.",
@@ -93,11 +93,11 @@ LORE = {
     "Long-Tail and Company": "There are eleven of them, and they got their tails in a knot as babies, and they've never been able to agree on how to undo it. They put it to a vote. It takes them all night to cross a floor. What you've got to remember is that when there's food in it, or somebody's hurt one of them, it's always unanimous.",
     "The Weevil in the Good Sack": "They put by one sack from every harvest, the best of it, for seed. It's been sitting at the back for a year, and it's looked a bit fuller every time that anybody went by. Torkel's been telling people about it. He's said, 'That's a sack that's going to surprise us.'",
     "The Hay Devil in the Loft": "You'll have seen one on a hot day, going across a field with its skirts full of straw. This one came in by the loft door, and somebody shut it. It's been going round ever since. It isn't angry. It's only that it's got to keep moving, and it's run out of room.",
-    "The Flail That Nobody's Holding": "Four generations have swung it, and it's got their hands worn into the handle, one inside of the other. The last of them died in the middle of a harvest, on the upstroke. He was a man who'd never left a job half done. They took him home. They forgot to tell the flail.",
+    "The Dancing Flail": "Four generations have swung it, and it's got their hands worn into the handle, one inside of the other. The last of them died in the middle of a harvest, on the upstroke. He was a man who'd never left a job half done. They took him home. They forgot to tell the flail.",
     "The Old Woman of the Last Sheaf": "You don't leave the last sheaf on the field. You plait it into an old woman, and you give her a ribbon and a place by the fire, and she keeps the luck in till the spring. They've done it for longer than they've had the jars. This year the last sheaf that they cut was in the Red Acre. Nobody liked it. Nobody liked to say. They put the ribbon on her, and they sat her down, and she said, 'Is that all?'",
-    "Mistress Soot, Who Sleeps on the Sacks": "She belongs to Aud, or else it's the other way about. She's never been fed, since she's never asked. She's asleep at the moment. You can tell, because her tail's not moving. You've been standing here for some time now, and you've just seen that her tail's not moving, and that her eyes are open.",
+    "Mistress Soot": "She belongs to Aud, or else it's the other way about. She's never been fed, since she's never asked. She's asleep at the moment. You can tell, because her tail's not moving. You've been standing here for some time now, and you've just seen that her tail's not moving, and that her eyes are open.",
     "The Gentleman in the Velvet Coat": "He's got beautiful manners. He's never seen anybody, so he's always assumed that everybody's a gentleman. He had the whole of the Stooks to himself, underneath, and then the plow came through his library. He's put it down to a misunderstanding. He'd like it if you'd all go away, and he's prepared to help you do it.",
-    "The Turnip That Got Up": "It's only a turnip. It's had a drop a day for a year, and it's got to thinking. It's thought, 'It's dark.' It's thought, 'There's a lid.' It took until last Tuesday for it to think of the next thing. It's sitting on the stairs now, and it's trying to work out what stairs are for.",
+    "The Walking Turnip": "It's only a turnip. It's had a drop a day for a year, and it's got to thinking. It's thought, 'It's dark.' It's thought, 'There's a lid.' It took until last Tuesday for it to think of the next thing. It's sitting on the stairs now, and it's trying to work out what stairs are for.",
 }
 TOWN = dict(
     map=TW, inn="snv_innkeeper", trainers={"snv_cook": ["cooking", "fishing"], "snv_mate": ["engineering"], "snv_captain": ["skinning"]},

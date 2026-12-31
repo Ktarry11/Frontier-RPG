@@ -2,7 +2,7 @@
 Hand-built: Arrebol's quarry and its two caves (docs/arrebol_brief.md, 27 Dec 2026).
 
 THE LONG EVENING (190x188), level 24 ..... they've dug straight down through the evenings, and every floor of it's older than the last
-    The Adit    The Tally Yard  1 Gangmaster Ulick Sorrell    The Gold Face  2 The Afternoon, Let Out    The Riddle  3 The Riddling Engine
+    The Adit    The Tally Yard  1 Gangmaster Ulick Sorrell    The Gold Face  2 The Lost Afternoon    The Riddle  3 The Riddling Engine
     The Salon   4 Lady Honoria Ashlar    The Black Seam  5 The Night Underneath    The Top Step (heroic only)  The Very First Evening
 THE WEDDING CUT (112x118), level 22-23 ... somebody's opened one good evening, from forty years ago, and it hasn't finished
 THE DARK SHIFT (118x116), level 23-24 ... the old workings, where it's stayed dark
@@ -49,7 +49,7 @@ PLANS[QUARRY] = dict(
     pools=[], water=(AR + "teal", 1.0, AR + "teal", .7),
     floors={**{c: (AR + c, .86) for c in ("rose", "cream", "tangerine", "carmine", "violet", "gold", "teal")}, "bright": (AR + "gold", .98), "trod": (AR + "trod", .82), "night": (AR + "night", .8), "dusk": (AR + "violet", .55), "pit": (AR + "night", .34), "boards": ("round_road/ground/rr_floorboards", .92), "rug": ("sky/ground/ae_royal_carpet", .9)}, walls={"wall": (AR + "wall", .66)},
     glows=[("bright", (255, 190, 90), 8.0, .12), ("gold", (255, 180, 90), 5.0, .05), ("boards", (255, 190, 110), 4.0, .16), ("cream", (255, 210, 170), 4.0, .08), ("dusk", (120, 100, 200), 4.0, .10)],
-    bosses=[(36, 160, "Gangmaster Ulick Sorrell"), (45, 104, "The Afternoon, Let Out"), (44, 40, "The Riddling Engine"), (116, 100, "Lady Honoria Ashlar"), (147, 36, "The Night Underneath"), (92, 20, "The Very First Evening")], final="The Night Underneath",
+    bosses=[(36, 160, "Gangmaster Ulick Sorrell"), (45, 104, "The Lost Afternoon"), (44, 40, "The Riddling Engine"), (116, 100, "Lady Honoria Ashlar"), (147, 36, "The Night Underneath"), (92, 20, "The Very First Evening")], final="The Night Underneath",
     dressing=[("cv_court_desk", 116, 90, 5, "core"), ("cs_lift_tower", 28, 152, 8, "core"), ("gob_ore_cart", 88, 166, 5, "core"), ("gob_ore_cart", 106, 172, 5, "core"), ("cs_lift_tower", 62, 98, 8, "core"), ("sn_scaffold", 28, 112, 7, "core"), ("cs_salvaged_blocks", 36, 96, 4, "core"), ("cs_salvaged_blocks", 56, 114, 4, "core"), ("vot_crate_stack", 32, 118, 5, "core"), ("cs_cutters_rack", 52, 93, 4, "core"), ("ar_hoodoo", 66, 108, 7, "core"), ("ar_rock", 24, 104, 5, "core"), ("cs_salvaged_blocks", 30, 44, 4, "core"), ("cs_cutters_rack", 58, 48, 4, "core"), ("ar_jars", 54, 32, 3, "core"), ("ar_spire_night", 128, 30, 9, "core"), ("ar_spire_night", 168, 32, 9, "core"), ("ar_rock_night", 134, 52, 6, "core"), ("ar_rock_night", 162, 54, 5, "core"), ("gob_ore_cart", 150, 56, 5, "core"), ("ar_jars", 108, 96, 3, "core"), ("ar_jars", 126, 104, 3, "core")], bits=[], chests=[(166, 104), (24, 168), (100, 12)],
 )
 PLANS[CUT] = dict(
@@ -58,7 +58,7 @@ PLANS[CUT] = dict(
            "The Dance": room(poly((26, 16), (44, 8), (72, 8), (90, 18), (88, 38), (70, 50), (42, 50), (26, 36)), "cream", edge=[("ar_jars", 3), ("cs_tub_tree", 6), ("ar_hoodoo", 6)]), "_d1": room(lobes((58, 28, 23, 14)), "gold", **_bare), "_d2": room(lobes((58, 28, 14, 8)), "bright", **_bare)},
     links=[([(56, 108), (56, 116)], 11, "rose"), ([(42, 98), (28, 80)], 10, "tangerine"), ([(70, 98), (84, 82)], 10, "carmine"), ([(28, 64), (42, 42)], 10, "cream"), ([(86, 58), (76, 42)], 10, "cream")],
     pools=[], water=(AR + "teal", 1.0, AR + "teal", .7), floors={**{c: (AR + c, .88) for c in ("rose", "cream", "tangerine", "carmine", "gold")}, "bright": (AR + "gold", .98)}, walls={"wall": (AR + "wall", .72)},
-    glows=[("bright", (255, 190, 90), 9.0, .12), ("gold", (255, 180, 90), 6.0, .06), ("cream", (255, 210, 170), 4.0, .04)], bosses=[(58, 27, "The Guest Who Stayed On")], final="The Guest Who Stayed On", fixed_spawns=False, dressing=[("si_rug_cushions", 44, 34, 4, False), ("si_rug_cushions", 72, 34, 4, False), ("cv_feast_table", 40, 22, 6, "core"), ("cv_feast_table", 76, 20, 6, "core"), ("cv_feast_table", 38, 41, 6, "core"), ("cs_mismatched_chairs", 78, 42, 6, "core"), ("cs_tub_tree", 58, 14, 6, "core"), ("ar_jars", 50, 45, 3, "core"), ("ar_jars", 66, 45, 3, "core")], bits=[], chests=[(18, 78), (94, 72)],
+    glows=[("bright", (255, 190, 90), 9.0, .12), ("gold", (255, 180, 90), 6.0, .06), ("cream", (255, 210, 170), 4.0, .04)], bosses=[(58, 27, "The Overstaying Guest")], final="The Overstaying Guest", fixed_spawns=False, dressing=[("si_rug_cushions", 44, 34, 4, False), ("si_rug_cushions", 72, 34, 4, False), ("cv_feast_table", 40, 22, 6, "core"), ("cv_feast_table", 76, 20, 6, "core"), ("cv_feast_table", 38, 41, 6, "core"), ("cs_mismatched_chairs", 78, 42, 6, "core"), ("cs_tub_tree", 58, 14, 6, "core"), ("ar_jars", 50, 45, 3, "core"), ("ar_jars", 66, 45, 3, "core")], bits=[], chests=[(18, 78), (94, 72)],
 )
 PLANS[SHIFT] = dict(
     seed=2213,

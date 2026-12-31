@@ -238,7 +238,7 @@ ROLE_TWO = {
     "damage": {"text": "Your critical strikes leave an enemy Opened Up for 3 turns. It takes 2% more damage from everybody, stacking to 6%.",
                "proc": {"trigger": "on_damage_cast", "chance": 100, "icd": 0, "crit_only": True, "apply_effect": {"effect_id": "t2_opened_up", "name": "Opened Up", "effect_type": "debuff", "duration": 3, "stat_mods": {"damage_taken_pct": 0.02}, "max_stacks": 3, "on_target": True}}},
     "tank": {"text": "Each time you block, dodge or parry, you get a ward worth 4% of your maximum health for 2 turns.",
-             "procs": [{"trigger": t, "chance": 100, "icd": 1, "apply_effect": {"effect_id": "t2_stand", "name": "Stood Your Ground", "effect_type": "buff", "duration": 2, "absorb_pct_max_health": 0.04, "on_target": False}} for t in ("on_block", "on_avoid")]},
+             "procs": [{"trigger": t, "chance": 100, "icd": 1, "apply_effect": {"effect_id": "t2_stand", "name": "Stand Your Ground", "effect_type": "buff", "duration": 2, "absorb_pct_max_health": 0.04, "on_target": False}} for t in ("on_block", "on_avoid")]},
     "healer": {"text": "Your critical heals have a 35% chance to give back 3% of your mana.", "proc": {"trigger": "on_heal_cast", "chance": 35, "icd": 1, "crit_only": True, "grant_resource": {"resource": "mana", "pct_max": 0.03}}},
     "damage_healer": {"text": "Your damage also heals your lowest ally for 7% of the damage dealt.", "proc": {"trigger": "on_damage_cast", "chance": 100, "icd": 0, "smart_heal_pct": 7}},
 }

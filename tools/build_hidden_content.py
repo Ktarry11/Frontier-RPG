@@ -1107,7 +1107,7 @@ ZONES["The Coal Forest"] = dict(
         "Gulpmaw": _creature("beast_large", 34, True, "crocolisk_1",
             DMG("Jaws Like a Door"), DMG("Tail Through the Water", 1.8, 3), DOT("Held Under", 0.5, sch="physical", d=5),
             BUF("Sinks Out of Sight", armor=70, magic_resistance=30), DEB("Bog Slime", agility=-24, intellect=-16)),
-        "The Green Before": _creature("elemental_caster", 34, True, "treant_2",
+        "The First Green": _creature("elemental_caster", 34, True, "treant_2",
             DMG("Spore Lash", sch="magic"), DOT("Thick Air", 0.55, d=6), HEAL("Everything Grows", 2.2, 5),
             DEB("Choked on Green", intellect=-25, attack_power=-30), BUF("The Forest Closes In", sch="magic", armor=60,
                                                                         magic_resistance=60),
@@ -1119,7 +1119,7 @@ ZONES["The Coal Forest"] = dict(
         "The Black Water": {"Black-Water Gulper": 3, "Griffinfly": 2, "Gulpmaw": 0},
         "The Griffinfly Reach": {"Griffinfly": 3, "Hunched Stalker": 2},
         "The Coal Seam": {"Coal-Mire Crawler": 3, "Half-Coal Shambler": 2, "The Thousand-Leg": 0},
-        "The First Grove": {"Half-Coal Shambler": 3, "Hunched Stalker": 1, "The Green Before": 0}}),
+        "The First Grove": {"Half-Coal Shambler": 3, "Hunched Stalker": 1, "The First Green": 0}}),
     weights={},
     loot={
         "The Thousand-Leg": [
@@ -1136,7 +1136,7 @@ ZONES["The Coal Forest"] = dict(
             ("Bog-Iron Girdle", "waist", "of the Defender", "Fished out of its stomach, with a buckle still on.", "plate", None),
             ("The Drowned Hymnal", "off_hand", "of the Prophet", "The pages fused together under the water. It still glows a little.", None, "tome"),
         ],
-        "The Green Before": [
+        "The First Green": [
             ("First Leaf Staff", "main_hand", "of the Prophet", "A staff grown, not cut. It puts out a new frond in the spring.", None, "staff", "epic"),
             ("Fern-Crown of the First Forest", "head", "of the Wolf", "Older than every tree you've ever seen.", "leather", None, "epic"),
             ("Spore-Cloud Robes", "chest", "of the Invoker", "Shake them and the air goes green.", "cloth", None),
@@ -1805,8 +1805,8 @@ def quests():
             ("Peat-Black Cloak", "back", "of the Tiger", None, None, "Cloak (Str/Agi)"),
             ("Scale-Bark Girdle", "waist", "of the Hunt", "mail", None, "Mail Belt (Agi/Int/AP)")),
           nxt="hz_coal_green"),
-        Q("hz_coal_green", "The Green Before", "hz_coal_vesna", cf, 34,
-          [{"type": "kill", "target": "The Green Before", "count": 1}, {"type": "kill", "target": "The Thousand-Leg", "count": 1}],
+        Q("hz_coal_green", "The First Green", "hz_coal_vesna", cf, 34,
+          [{"type": "kill", "target": "The First Green", "count": 1}, {"type": "kill", "target": "The Thousand-Leg", "count": 1}],
           "There's something at the heart of the grove. The forest grows toward it and it pulls the "
           "forest back down into the coal. It's the whole age in one place. And there's a millipede "
           "as long as a wagon train coiled round the seam it feeds from.\n\nI need you to end both "
@@ -2773,7 +2773,7 @@ PARKED_ZONES["The Lowfold"] = dict(
                                       DMG("Pack Lunge", 1.5, 3), DOT("Torn", 0.4, sch="physical")),
         "Sunken Fieldwork Golem": _creature("elemental_bruiser", _LF[1], False, "cs_worker_golem", DMG("Rusted Fist", 1.05),
                                             DMG("Furrow Slam", 1.4, 3), BUF("Packed Earth", armor=80)),
-        "Reeve Ancel, Who Stayed": _creature("undead_caster", _LF[1], True, "cs_ring_spectre",
+        "Reeve Ancel": _creature("undead_caster", _LF[1], True, "cs_ring_spectre",
             DMG("The Reeve's Word", sch="magic"), DMG("Calling the Fold Home", 1.0, 5, "magic"),
             DOT("Cold of the Long Fall", 0.55, d=5), DEB("Bound to the Lane", agility=-24, intellect=-24),
             DMG("The Last Bell", 2.0, 4, "magic")),
@@ -2784,12 +2784,12 @@ PARKED_ZONES["The Lowfold"] = dict(
     encounters=_skull_table("The Lowfold", {"Cloudfold Jackal": 2, "Lowfold Harpy": 2}, {
         "The Slipped Rows": {"Sunken Fieldwork Golem": 3, "Cloudfold Jackal": 2},
         "The Old Lane": {"Lowfold Harpy": 3, "Fold Storm Imp": 2},
-        "The Tilted Houses": {"Grieving Foldwife": 3, "Fold Storm Imp": 1, "Reeve Ancel, Who Stayed": 0},
+        "The Tilted Houses": {"Grieving Foldwife": 3, "Fold Storm Imp": 1, "Reeve Ancel": 0},
         "The West Lane": {"Cloudfold Jackal": 3, "Lowfold Harpy": 1},
         "The Dark Orchard": {"Lowfold Harpy": 3, "Grieving Foldwife": 1, "The Orchard-Eater": 0}}),
     weights={},
     loot={
-        "Reeve Ancel, Who Stayed": [
+        "Reeve Ancel": [
             ("Reeve's Chain of Office", "neck", "of the Prophet", "The fold's chain of office. The links are cold, and they never warm.", None, None),
             ("Lantern-Keeper's Robe", "chest", "of the Sorcerer", "", "cloth", None),
             ("Fold-Warden's Greaves", "legs", "of the Defender", "", "plate", None),
@@ -2855,11 +2855,11 @@ def lowfold_quests():
              ("Fold-Oak Staff", "main_hand", "of the Physician", None, "staff", "Staff (Int/Healing)")),
            nxt="hz_lowfold_reeve"),
         Qw("hz_lowfold_reeve", "The Reeve Who Stayed", _LF[1],
-           [{"type": "kill", "target": "Reeve Ancel, Who Stayed", "count": 1},
+           [{"type": "kill", "target": "Reeve Ancel", "count": 1},
             {"type": "kill", "target": "Grieving Foldwife", "count": 5}],
            "I've heard the story from every one of the dead, and they all tell it the same way. When the fold slid off its "
            "island, the reeve told everyone to stay, because help would come. It didn't, and "
-           "they stayed anyway. Reeve Ancel, Who Stayed, is still in the tilted houses, still telling them to wait.\n\n"
+           "they stayed anyway. Reeve Ancel, is still in the tilted houses, still telling them to wait.\n\n"
            "The Grieving Foldwives keep his house for him, and they'll keep you from him if they can. Go up there and "
            "let him stop waiting. Take friends, because none of them want to be told it's over.",
            "Don't let him talk you round. He's had centuries of practice at telling people to wait, and he's very good at it.",
@@ -3017,14 +3017,14 @@ ZONES["The Coil"] = dict(
         "The Coil-Maker": _creature("undead_caster", _CO[1], True, "cs_gilded_serpent",
             DMG("Tentacle", sch="magic"), DMG("The Shell Remembers", 1.0, 5, "magic"), DOT("Drawn Inward", 0.55, d=5),
             DEB("Coiled", agility=-24, armor=-40), DMG("Back Into the Chamber", 2.1, 4, "magic")),
-        "Fellow Aldric Penmore, Who Walled It": _creature("humanoid_caster", _CO[1], True, "cs_rogue_scholar",
+        "Fellow Aldric Penmore": _creature("humanoid_caster", _CO[1], True, "cs_rogue_scholar",
             DMG("Founding Charter", sch="magic"), DMG("Nothing Written Down", 1.0, 5, "magic"),
             DEB("Struck From the Record", intellect=-26, agility=-20), DOT("Ink Under the Skin", 0.55, d=5),
             DMG("The Wall Goes Up", 2.0, 4, "magic")),
     },
     encounters=_skull_table("The Coil", {"Coil Crawler": 2, "Septum Crab": 2}, {
         "The Outer Whorl": {"Septum Crab": 3, "Coil Crawler": 2},
-        "The Middle Whorl": {"Shell-Grown Tortoise": 3, "Chamber Echo": 2, "Fellow Aldric Penmore, Who Walled It": 0},
+        "The Middle Whorl": {"Shell-Grown Tortoise": 3, "Chamber Echo": 2, "Fellow Aldric Penmore": 0},
         "The Inner Whorl": {"Old Ink": 3, "Founder's Shade": 2},
         "The Mouth": {"Coil Crawler": 3, "Septum Crab": 2},
         "The Living Chamber": {"Chamber Echo": 3, "Old Ink": 1, "The Coil-Maker": 0}}),
@@ -3037,7 +3037,7 @@ ZONES["The Coil"] = dict(
             ("Tentacle-Grip Gloves", "hands", "of the Assassin", "", "leather", None),
             ("Chamberstone Helm", "head", "of the Defender", "", "plate", None),
         ],
-        "Fellow Aldric Penmore, Who Walled It": [
+        "Fellow Aldric Penmore": [
             ("Penmore's Unwritten Ledger", "off_hand", "of the Prophet", "Every page is blank. He made sure of it.", None, "tome"),
             ("Founding Fellow's Robe", "chest", "of the Sorcerer", "", "cloth", None),
             ("Wall-Builder's Girdle", "waist", "of the Champion", "", "plate", None),
@@ -3116,7 +3116,7 @@ ZONES["The Hedgewild"] = dict(
         "The Hedge-King": _creature("elemental_bruiser", _HW[1], True, "cs_rare_strangler_queen",
             DMG("Branch Fist"), DMG("The Maze Closes", 1.0, 5), DEB("Hedged In", agility=-26),
             DOT("Thorns Grown Through", 0.55, sch="physical", d=5), BUF("Three Centuries Thick", armor=100)),
-        "Lady Imelda Delacorte, Who Planted It": _creature("undead_caster", _HW[1], True, "cs_vapour_wraith",
+        "Lady Imelda Delacorte": _creature("undead_caster", _HW[1], True, "cs_vapour_wraith",
             DMG("The Last Waltz", sch="magic"), DMG("Guests Never Leave", 1.0, 5, "magic"), DOT("Cold Hand on Your Arm", 0.55, d=5),
             DEB("Charmed", intellect=-24, agility=-22), DMG("The Last Dance", 2.1, 4, "magic")),
     },
@@ -3124,7 +3124,7 @@ ZONES["The Hedgewild"] = dict(
         "The Outer Walks": {"Maze Bramble": 3, "Maze Hedgehog": 2, "Gardenseed Swarm": 1},
         "The Inner Walks": {"Rose Horror": 3, "Hedge Strangler": 2, "Lost Guest": 1},
         "The Folly": {"Hedge Strangler": 3, "Rose Horror": 1, "The Hedge-King": 0},
-        "The Long Walk": {"Delacorte Footman": 3, "Lost Guest": 2, "Lady Imelda Delacorte, Who Planted It": 0},
+        "The Long Walk": {"Delacorte Footman": 3, "Lost Guest": 2, "Lady Imelda Delacorte": 0},
         "The Carriage Sweep": {"Maze Hedgehog": 3, "Gardenseed Swarm": 1}}),
     weights={},
     loot={
@@ -3135,7 +3135,7 @@ ZONES["The Hedgewild"] = dict(
             ("Boxwood Bracers", "wrist", "of the Hunt", "", "mail", None),
             ("Green-Heart Wand", "main_hand", "of the Physician", "", None, "wand"),
         ],
-        "Lady Imelda Delacorte, Who Planted It": [
+        "Lady Imelda Delacorte": [
             ("Last Party Dance Card", "off_hand", "of the Prophet", "Every name on it is crossed out but one.", None, "tome"),
             ("Ballroom Gloves", "hands", "of the Sorcerer", "", "cloth", None),
             ("Delacorte Signet", "ring", "of the Monkey", "The house's rose, worn almost smooth.", None, None),
@@ -3334,7 +3334,7 @@ def sky124_quests():
              ("Septum-Wood Staff", "main_hand", "of the Physician", None, "staff", "Staff (Int/Healing)")),
            nxt="hz_coil_penmore"),
         Qw("hz_coil_penmore", "The Fellow Who Walled It", "hz_coil_gwen", co, _CO[1],
-           [k("Fellow Aldric Penmore, Who Walled It", 1), k("Shell-Grown Tortoise", 5)],
+           [k("Fellow Aldric Penmore", 1), k("Shell-Grown Tortoise", 5)],
            "Fellow Aldric Penmore found this shell, and he decided the world didn't need to know about it. He walled "
            "it off and swore the others to silence, and when he died he stayed to make sure. He's out in the middle "
            "whorl, and the Shell-Grown Tortoises have grown right into the walls round him.\n\nI don't think anyone "
@@ -3460,7 +3460,7 @@ def sky124_quests():
              ("Maze-Runner's Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)")),
            elite=True, nxt="hz_hedgewild_lady"),
         Qw("hz_hedgewild_lady", "The Lady Who Planted It", "hz_hedgewild_arthur", hw, _HW[1],
-           [k("Lady Imelda Delacorte, Who Planted It", 1)],
+           [k("Lady Imelda Delacorte", 1)],
            "Lady Imelda Delacorte planted this maze and threw the last party the house ever gave. When the guests "
            "went in, she went to the family's tomb on the long walk and waited, and she's still waiting for them to "
            "find their way to her. I've seen her at the tomb door in a ball gown, holding a candle that never burns "
@@ -5396,7 +5396,7 @@ ZONES["Lost Property"] = dict(
                                  DEB("Mislabelled", agility=-16, intellect=-16), DMG("Put That Back", 1.4, 3, "arcane")),
         "Hungry Trunk": _creature("beast_large", 54, False, "um_hollow_chest", DMG("Lid", 1.05),
                                   DOT("Splinters", 0.42), BUF("Double Locked", armor=70)),
-        "Library Book, Overdue": _creature("beast_fast", 55, False, "dw_book_flock", DMG("Paper Cut", sch="shadow"),
+        "Library Book": _creature("beast_fast", 55, False, "dw_book_flock", DMG("Paper Cut", sch="shadow"),
                                            DMG("Whole Shelf", 1.5, 3, "shadow"), DEB("Lost Your Place", intellect=-18, spirit=-18)),
         "Empty Armour": _creature("humanoid_warrior", 55, False, "noble_armoured", DMG("Somebody Else's Sword"),
                                   DMG("Nobody Inside", 1.6, 3), BUF("Still Standing Guard", armor=80)),
@@ -5404,18 +5404,18 @@ ZONES["Lost Property"] = dict(
             DMG("Stamp", sch="arcane"), DMG("Return to Sender", 1.8, 3, "arcane"),
             DEB("No Such Address", agility=-22, intellect=-22), BUF("Closed for Lunch", sch="arcane", armor=100, magic_resistance=60),
             DMG("Final Notice", 1.0, 5, "arcane")),
-        "What Nobody Came Back For": _creature("elemental_bruiser", 56, True, "cs_page_golem",
+        "Forgotten Page Golem": _creature("elemental_bruiser", 56, True, "cs_page_golem",
             DMG("All of It at Once"), DMG("Avalanche of Coats", 1.8, 3), DOT("Somebody's Name on the Collar", 0.5, sch="shadow", d=4),
             DEB("Heavier Than It Looks", agility=-20, strength=-20), DMG("Remember Me", 1.3, 4, "shadow")),
     },
     encounters=_skull_table("Lost Property", {"Aisle Drone": 3, "Hungry Trunk": 2}, {
         "Lost Property": {"Aisle Drone": 3, "Hungry Trunk": 2},
         "The Counter": {"Aisle Drone": 3},
-        "Lights": {"Aisle Drone": 2, "Library Book, Overdue": 3},
-        "Small Things": {"Hungry Trunk": 4, "Library Book, Overdue": 2},
+        "Lights": {"Aisle Drone": 2, "Library Book": 3},
+        "Small Things": {"Hungry Trunk": 4, "Library Book": 2},
         "Things That Went": {"Hungry Trunk": 3, "Aisle Drone": 2},
-        "Likenesses": {"Empty Armour": 4, "Library Book, Overdue": 2},
-        "The Long Wait": {"Empty Armour": 3, "Hungry Trunk": 2, "What Nobody Came Back For": 0},
+        "Likenesses": {"Empty Armour": 4, "Library Book": 2},
+        "The Long Wait": {"Empty Armour": 3, "Hungry Trunk": 2, "Forgotten Page Golem": 0},
         "The Last Bay": {"Aisle Drone": 3, "Empty Armour": 2, "The Forwarding Clerk": 0}}),
     weights={},
     loot={
@@ -5426,7 +5426,7 @@ ZONES["Lost Property"] = dict(
             ("Forwarded Hauberk", "chest", "of the Hunt", "Somebody's mended it twice, in two different colours.", "mail", None),
             ("Wanderer's Ring", "ring", "of the Prophet", "There are initials inside it, and they aren't yours.", None, None),
         ],
-        "What Nobody Came Back For": [
+        "Forgotten Page Golem": [
             ("Shared Overcoat", "back", "of the Champion", "Forty different coats, sewn into one. It's still got things in the pockets.", None, None, "epic"),
             ("Someone's Good Boots", "feet", "of the Tiger", "They'd only been worn the once.", "leather", None),
             ("High Shelf Helm", "head", "of the Bear", "The dust on it was thicker than the steel.", "plate", None),
@@ -5480,7 +5480,7 @@ def ungoro_hidden_quests():
           nxt="hz_lost_clerk"),
         Q("hz_lost_clerk", "Inventory Tag Ring", "hz_lost_winnie", lp, _LP[1],
           [{"type": "kill", "target": "The Forwarding Clerk", "count": 1},
-           {"type": "kill", "target": "Library Book, Overdue", "count": 5}],
+           {"type": "kill", "target": "Library Book", "count": 5}],
           "I've had a visit from the head office, love. There's a tall one in white that works in the Last Bay, up at the top of "
           "the aisle, and he's called the Forwarding Clerk. He's been down with his stamp. He looked at my stool, and he "
           "looked at me, and he wrote something on a label, and he tied it on my wrist. It says that I'm item forty thousand "
@@ -5493,14 +5493,14 @@ def ungoro_hidden_quests():
             ("Clerk-Stamped Robe", "chest", "of the Sorcerer", "cloth", None, "Cloth Chest (Int/Sta)"),
             ("Last Bay Spaulders", "shoulder", "of the Hunt", "mail", None, "Mail Shoulders (Agi/Int/AP)")),
           nxt="hz_lost_coats", elite=True),
-        Q("hz_lost_coats", "What Nobody Came Back For", "hz_lost_winnie", lp, _LP[1],
-          [{"type": "kill", "target": "What Nobody Came Back For", "count": 1}],
+        Q("hz_lost_coats", "Forgotten Page Golem", "hz_lost_winnie", lp, _LP[1],
+          [{"type": "kill", "target": "Forgotten Page Golem", "count": 1}],
           "There was always one shelf at the back. Every office has got one. It's where you put the things that are never "
           "going to be collected, and you can tell which ones they are, and you put them there anyway, just in case. Well, "
           "the machines have got a whole bay like that, at the end of the long one with the statues in. Everything in it "
           "has been waiting so long that it's got up. I can hear it at night, walking about, and I think it's looking for "
           "someone. I went and stood at the end of the bay last week, and I couldn't make myself go in. Will you go and "
-          "see to What Nobody Came Back For, please? Do it kindly, if there's a kind way.",
+          "see to the Forgotten Page Golem, please? Do it kindly, if there's a kind way.",
           "It'll say names while you're fighting it. I don't think it means you any harm by them.",
           "I heard it stop. It's so quiet, isn't it?\n\nI walked down there after, and I hung them all up, every coat, with the "
           "names facing out. It took me most of the night. I'm going to stay on a while. Somebody ought to be on the counter, "
@@ -5531,7 +5531,7 @@ ZONES["The Old Sky"] = dict(
             DMG("Four Thousand and Nine", sch="shadow"), DMG("Four Thousand and Ten", 1.8, 3, "shadow"),
             DEB("Start Again", agility=-22, intellect=-22), BUF("Do Not Interrupt", sch="arcane", armor=100, magic_resistance=60),
             DMG("Puts One Out", 1.0, 5, "shadow")),
-        "The Star That Wouldn't Set": _creature("elemental_bruiser", 60, True, "sk_falling_star",
+        "The Lingering Star": _creature("elemental_bruiser", 60, True, "sk_falling_star",
             DMG("Very Old Light", sch="arcane"), DMG("Falls, and Keeps Falling", 1.8, 3, "arcane"), DOT("Homesick", 0.5, sch="arcane", d=4),
             DEB("Too Bright to Look At", agility=-20, strength=-20), DMG("One Last Time Round", 1.3, 4, "fire")),
     },
@@ -5542,7 +5542,7 @@ ZONES["The Old Sky"] = dict(
         "The Second Crescent": {"Fallen Spark": 4, "Star-Licking Addax": 2},
         "The Quiet Tip": {"Fallen Spark": 3, "Night-Blue Jackal": 2},
         "The Counting Place": {"Tally-Keeper": 4, "The One Who Counts Them": 0},
-        "The Lake of Stars": {"Fallen Spark": 4, "Star-Licking Addax": 2, "The Star That Wouldn't Set": 0}}),
+        "The Lake of Stars": {"Fallen Spark": 4, "Star-Licking Addax": 2, "The Lingering Star": 0}}),
     weights={},
     loot={
         "The One Who Counts Them": [
@@ -5552,7 +5552,7 @@ ZONES["The Old Sky"] = dict(
             ("Crossed-Out Leggings", "legs", "of the Monkey", "There's a neat line through each of the seams.", "leather", None),
             ("Spyglass-Lens Pendant", "neck", "of the Hunt", "Hold it up, and there's one more star than there was.", None, None),
         ],
-        "The Star That Wouldn't Set": [
+        "The Lingering Star": [
             ("Homesick Lantern", "main_hand", "of the Prophet", "It always leans the same way, and it isn't north.", None, "mace_1h", "epic"),
             ("Skyfall Hauberk", "chest", "of the Hunt", "It's warm in the middle, about the size of a hand.", "mail", None),
             ("Cloak of the Right Stars", "back", "of the Tiger", "Bilal would know every one of them.", None, None),
@@ -5616,8 +5616,8 @@ def silithus_hidden_quests():
             ("Tally-Broken Spaulders", "shoulder", "of the Bear", "plate", None, "Plate Shoulders (Str/Sta)"),
             ("Vest of the Four Thousand", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)")),
           nxt="hz_oldsky_wouldnt_set", elite=True),
-        Q("hz_oldsky_wouldnt_set", "The Star That Wouldn't Set", "hz_oldsky_storyteller", z, _OS[1],
-          [{"type": "kill", "target": "The Star That Wouldn't Set", "count": 1}],
+        Q("hz_oldsky_wouldnt_set", "The Lingering Star", "hz_oldsky_storyteller", z, _OS[1],
+          [{"type": "kill", "target": "The Lingering Star", "count": 1}],
           "I've left this one until last, because I don't want to ask it. A sky's meant to turn. That's how you know it's alive. This one's "
           "been stuck on the same hour since the night we came, and I thought that was a gift, and I've lain here under it like a "
           "greedy old woman. It's the big one that's holding it, the one down on the lake. It's the last star that was up over the desert "
@@ -5642,32 +5642,32 @@ ZONES["The Far Bank"] = dict(
     kind="skull", parent="The Old Herd", levels=_FB,
     creatures={
         "Pike in the Shallows": _creature("beast_fast", 31, False, "eel_electric_1", DMG("Snap", 1.05), DOT("Long Teeth", 0.4, sch="physical"), DMG("Out of Nowhere", 1.5, 3)),
-        "Bank That's Giving Way": _creature("elemental_bruiser", 31, False, "elemental_earth_2", DMG("Slump"), DEB("Up to Your Ankles", agility=-14), BUF("Settles", armor=60)),
-        "What Got the Other Calves": _creature("beast_large", 32, False, "bayou_bull_gator", DMG("Roll", 1.05), DMG("Drags You In", 1.6, 3), DOT("Hangs On", 0.42, sch="physical")),
+        "Crumbling Bank": _creature("elemental_bruiser", 31, False, "elemental_earth_2", DMG("Slump"), DEB("Up to Your Ankles", agility=-14), BUF("Settles", armor=60)),
+        "The Calf Eater": _creature("beast_large", 32, False, "bayou_bull_gator", DMG("Roll", 1.05), DMG("Drags You In", 1.6, 3), DOT("Hangs On", 0.42, sch="physical")),
         "Fly the Size of a Dog": _creature("beast_fast", 32, False, "si_wasp", DMG("Bite", 0.95), DOT("Itches", 0.35, sch="magic"), DEB("In Your Ear", intellect=-14, spirit=-14)),
-        "The River, That Night": _creature("elemental_bruiser", 33, True, "md_moonwater",
+        "The Flooding River": _creature("elemental_bruiser", 33, True, "md_moonwater",
             DMG("Comes Down All at Once", sch="frost"), DMG("A Whole Tree", 1.8, 3), DEB("Out of Your Depth", agility=-20, strength=-20), DOT("Cold", 0.5, sch="frost", d=4), DMG("Under", 1.3, 4, "frost")),
-        "The Calf, All Grown Up": _creature("beast_large", 33, True, "ps_woolly_rhino",
+        "The Calf": _creature("beast_large", 33, True, "ps_woolly_rhino",
             DMG("Leans on You"), DMG("Puts His Head Down", 1.8, 3), BUF("Not One Step Further", armor=100, magic_resistance=60), DEB("Stamps", agility=-20, intellect=-20), DMG("Bellows", 1.3, 4)),
     },
-    encounters=_skull_table("The Far Bank", {"Bank That's Giving Way": 3, "Fly the Size of a Dog": 2}, {
-        "The Far Bank": {"Bank That's Giving Way": 3, "Fly the Size of a Dog": 2},
+    encounters=_skull_table("The Far Bank", {"Crumbling Bank": 3, "Fly the Size of a Dog": 2}, {
+        "The Far Bank": {"Crumbling Bank": 3, "Fly the Size of a Dog": 2},
         "The First Step": {"Fly the Size of a Dog": 3},
-        "The One With No Boot": {"Bank That's Giving Way": 3, "Fly the Size of a Dog": 3},
-        "The Longest Step": {"Bank That's Giving Way": 4, "What Got the Other Calves": 1},
-        "The Last Step on This Side": {"What Got the Other Calves": 3, "Fly the Size of a Dog": 2},
-        "The River He Went Into": {"Pike in the Shallows": 4, "What Got the Other Calves": 3, "The River, That Night": 0},
-        "Where He Got It Out": {"Pike in the Shallows": 2, "The Calf, All Grown Up": 0}}),
+        "The One With No Boot": {"Crumbling Bank": 3, "Fly the Size of a Dog": 3},
+        "The Longest Step": {"Crumbling Bank": 4, "The Calf Eater": 1},
+        "The Last Step on This Side": {"The Calf Eater": 3, "Fly the Size of a Dog": 2},
+        "The River He Went Into": {"Pike in the Shallows": 4, "The Calf Eater": 3, "The Flooding River": 0},
+        "Where He Got It Out": {"Pike in the Shallows": 2, "The Calf": 0}}),
     weights={},
     loot={
-        "The River, That Night": [
+        "The Flooding River": [
             ("Mantle of the High Water", "shoulder", "of the Prophet", "There's a line on it, and there's a date, and somebody's written 'never again'.", "cloth", None, "epic"),
             ("Flood-Worn Greaves", "legs", "of the Champion", "It's rounded off all of the corners.", "plate", None),
             ("Reed-Cutter", "main_hand", "of the Tiger", "It's been a long way, and it's still got an edge.", None, "dagger"),
             ("Gauntlets Full of Silt", "hands", "of the Hunt", "You tip them out, and there's always some more.", "mail", None),
             ("Smooth Pebble Ring", "ring", "of the Sorcerer", "It took nine thousand years to get it like that.", None, None),
         ],
-        "The Calf, All Grown Up": [
+        "The Calf": [
             ("Outgrown Halter", "neck", "of the Bear", "It's got a tag on it. The tag's got a hat on.", None, None, "epic"),
             ("Bull-Hide Jerkin", "chest", "of the Monkey", "He shed it one spring, and he went and got another.", "leather", None),
             ("Boots of the Last Ford", "feet", "of the Prophet", "They're dry on the inside.", "cloth", None),
@@ -5680,24 +5680,24 @@ ZONES["April"] = dict(
     kind="skull", parent="The Winter Ground", levels=_AP,
     creatures={
         "Bee With a Great Deal On": _creature("beast_fast", 16, False, "cw_honeyguard_wasp", DMG("Bumps Into You", 0.95), DOT("Sting", 0.35, sch="magic"), DEB("Pollen", agility=-10)),
-        "Lamb, Sprung": _creature("beast_large", 16, False, "tf_fair_goat", DMG("All Four Feet"), DMG("Boing", 1.5, 3), BUF("Can't Be Told", armor=30)),
+        "Springing Lamb": _creature("beast_large", 16, False, "tf_fair_goat", DMG("All Four Feet"), DMG("Boing", 1.5, 3), BUF("Can't Be Told", armor=30)),
         "Sudden Shower": _creature("elemental_caster", 17, False, "elemental_water", DMG("Down Your Neck", sch="frost"), DEB("Soaks You", intellect=-10, spirit=-10), DMG("With the Sun Still Out", 1.4, 3, "frost")),
         "Bulb Thief": _creature("beast_fast", 17, False, "cs_thornback_hedgehog", DMG("Nips"), DOT("Digs", 0.35, sch="physical"), DMG("Rolls Up at You", 1.5, 3)),
-        "The Hare Who's Madder Than March": _creature("beast_fast", 18, True, "sk_sky_hare",
+        "The Mad March Hare": _creature("beast_fast", 18, True, "sk_sky_hare",
             DMG("Boxes Your Ears"), DMG("Left, Right, Left", 1.7, 3), BUF("Runs Rings Round You", agility=14), DEB("What Day Is It", intellect=-14, spirit=-14), DMG("Kicks Off Your Hat", 1.2, 4)),
         "The Last Bit of Snow": _creature("elemental_bruiser", 18, True, "sf_glacier_hulk",
             DMG("Slides Off the Roof", sch="frost"), DMG("Everything That's Left", 1.7, 3, "frost"), BUF("In the Shade of the Wall", armor=70, magic_resistance=40), DEB("Drips on You", agility=-14, strength=-14), DMG("Won't Go", 1.2, 4, "frost")),
     },
-    encounters=_skull_table("April", {"Bee With a Great Deal On": 3, "Lamb, Sprung": 2}, {
-        "April": {"Bee With a Great Deal On": 3, "Lamb, Sprung": 2},
-        "The Stalk of It": {"Lamb, Sprung": 3, "Bulb Thief": 2},
-        "The Long Leaf": {"Bulb Thief": 4, "Sudden Shower": 2, "The Hare Who's Madder Than March": 0},
-        "The Short Leaf": {"Lamb, Sprung": 3, "Sudden Shower": 2},
+    encounters=_skull_table("April", {"Bee With a Great Deal On": 3, "Springing Lamb": 2}, {
+        "April": {"Bee With a Great Deal On": 3, "Springing Lamb": 2},
+        "The Stalk of It": {"Springing Lamb": 3, "Bulb Thief": 2},
+        "The Long Leaf": {"Bulb Thief": 4, "Sudden Shower": 2, "The Mad March Hare": 0},
+        "The Short Leaf": {"Springing Lamb": 3, "Sudden Shower": 2},
         "The Six Petals": {"Bee With a Great Deal On": 4, "Sudden Shower": 2},
         "The Trumpet": {"Bee With a Great Deal On": 3, "The Last Bit of Snow": 0}}),
     weights={},
     loot={
-        "The Hare Who's Madder Than March": [
+        "The Mad March Hare": [
             ("Boxing Wraps", "hands", "of the Monkey", "They've got a carrot in each of them.", "leather", None),
             ("Hop-Skip Boots", "feet", "of the Tiger", "It's very hard to walk in a straight line in them.", "leather", None),
             ("Long-Eared Hood", "head", "of the Sorcerer", "You can hear the grass growing.", "cloth", None),
@@ -5719,7 +5719,7 @@ NPCS["hz_farbank_vet"] = dict(name="Kendra Wojcik, Large Animals", zone="The Far
 NPCS["hz_april_wilf"] = dict(name="Wilf Appleyard, Retired", zone="April", race="human", gender="male", variant=52,
                              greeting="Now then, mind the edges. I've just done those. I had an allotment in Barnsley for forty years, and I never had a "
                                       "spring like this one. It's been going since I got here.")
-DROPS["What Got the Other Calves"] = ("farbank_tag", "Ear Tag With a Hat on It", "It's as big as a dinner plate, and it's been chewed. The mark on it's a hat.", 0.75)
+DROPS["The Calf Eater"] = ("farbank_tag", "Ear Tag With a Hat on It", "It's as big as a dinner plate, and it's been chewed. The mark on it's a hat.", 0.75)
 DROPS["Bulb Thief"] = ("april_bulb", "Daffodil Bulb", "It's got a very small label tied to it, and it says 'N. Marrow', and a year.", 0.75)
 NODE_PARENT.update({"The Far Bank": "old_herd", "April": "winter_ground"})
 HOMEBREW_LEVELS = {"The Far Bank": list(_FB), "April": list(_AP)}
@@ -5729,7 +5729,7 @@ def homebrew_hidden_quests():
     f, a = "the_far_bank", "april"
     return [
         Q("hz_farbank_tracks", "Follow the Feet", "hz_farbank_vet", f, _FB[0],
-          [{"type": "kill", "target": "Fly the Size of a Dog", "count": 6}, {"type": "kill", "target": "Bank That's Giving Way", "count": 5}],
+          [{"type": "kill", "target": "Fly the Size of a Dog", "count": 6}, {"type": "kill", "target": "Crumbling Bank", "count": 5}],
           "I followed a set of tracks in here. I do that, it's a habit, you see a hoof and you want to know who's on the end of it. I'd gone about a mile before I looked "
           "behind me, and I saw that I'd been walking in a footprint. He was running, and he was heavy, and he'd only got the one boot on. Look, there's his toes. And there's "
           "a calf that's gone through ahead of him, and she was in trouble. I've had a hundred calls like that, and it's always at night, and it's always raining. I want to get "
@@ -5748,8 +5748,8 @@ def homebrew_hidden_quests():
           "That's six of them. I've washed them.\n\nI'm going to put them up on that far side, in a row, under the big tree. I'd like him to be able to see that somebody wrote it down.",
           R(_FB[0] + 1, ("Corded Tag", "neck", "of the Monkey", None, None, "Necklace (Agi/Sta)"), ("Waders of the Far Side", "legs", "of the Hunt", "mail", None, "Mail Legs (Agi/Int/AP)"),
             ("Herd-Keeper's Ring", "ring", "of the Prophet", None, None, "Ring (Int/Spi)")), nxt="hz_farbank_river"),
-        Q("hz_farbank_river", "The River, That Night", "hz_farbank_vet", f, _FB[1],
-          [{"type": "kill", "target": "The River, That Night", "count": 1}, {"type": "kill", "target": "Pike in the Shallows", "count": 5}],
+        Q("hz_farbank_river", "The Flooding River", "hz_farbank_vet", f, _FB[1],
+          [{"type": "kill", "target": "The Flooding River", "count": 1}, {"type": "kill", "target": "Pike in the Shallows", "count": 5}],
           "I've worked it out, from the bank. It wasn't this river. This one's quite a nice river. It'd rained in the hills for a week, and it came down all in the one night, like a wall, with "
           "whole trees in it. It's happened to me. You stand there with a rope, and you know that if you go in then you won't be coming out, and the calf's looking at you. And you tell "
           "yourself that you'll only go up to your waist. That night never went away. It's still in there, round the ford, going up and down. I can't get across while it's there, and I've "
@@ -5760,7 +5760,7 @@ def homebrew_hidden_quests():
           R(_FB[1], ("Trusty Rope Belt", "waist", "of the Bear", "plate", None, "Plate Belt (Str/Sta)"), ("Robe of the Quiet Ford", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)"),
             ("Ford-Walker's Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)")), nxt="hz_farbank_calf", elite=True),
         Q("hz_farbank_calf", "Good Lad", "hz_farbank_vet", f, _FB[1],
-          [{"type": "kill", "target": "The Calf, All Grown Up", "count": 1}],
+          [{"type": "kill", "target": "The Calf", "count": 1}],
           "So he got it out. I'm not going to cry, I'm at work. He put it on the bank, and it took him. And it's still here! It's on the other side, and it's as big as a church, and it won't let "
           "anybody near. I did try. I had a bucket. It put its head down, and it pawed a hole that you could've parked in. It's standing in the exact spot where he set it down. He'll have said, 'You stop there,' "
           "and he'd have said that he wouldn't be a minute. I think that's just how he talked. I can't get close enough to look at its feet, and it's got a stone in one of them, and it's limping, and it "
@@ -5771,7 +5771,7 @@ def homebrew_hidden_quests():
           R(_FB[1], ("Good Lad's Greataxe", "main_hand", "of the Bear", None, "axe_2h", "Two-Hand Axe (Str/Sta)"), ("Gate-Opener's Staff", "two_hand", "of the Prophet", None, "staff", "Staff (Int/Spi)"),
             ("Bell-Hearer's Shoulderguards", "shoulder", "of the Tiger", "leather", None, "Leather Shoulders (Agi/Crit)")), elite=True),
         Q("hz_april_bulbs", "Somebody Planted These", "hz_april_wilf", a, _AP[0],
-          [{"type": "fetch", "target": "april_bulb", "count": 6}, {"type": "kill", "target": "Lamb, Sprung", "count": 5}],
+          [{"type": "fetch", "target": "april_bulb", "count": 6}, {"type": "kill", "target": "Springing Lamb", "count": 5}],
           "I thought that they were wild. You do, with daffs, they get everywhere. Then I dug one up, and there was a label on it, done in pencil. It says 'N. Marrow', and there's a year, and they've "
           "all got them. There's one lot for every year, and there's seventy-one years. That's somebody who's put in a hundred or so bulbs every back-end, and she's never missed. That's what I call a gardener. And there's hedgehogs in "
           "here digging them up! They stack them in the hedge. I'd have a go at them myself, but it's my back, and I keep on getting knocked over by lambs. Would you see about the lambs, and get me "
@@ -5781,7 +5781,7 @@ def homebrew_hidden_quests():
           R(_AP[0], ("Allotment Cap", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)"), ("Gardener's Dibber", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
             ("Kneeling Greaves", "legs", "of the Champion", "plate", None, "Plate Legs (Str/Sta)")), nxt="hz_april_hare"),
         Q("hz_april_hare", "Madder Than March", "hz_april_wilf", a, _AP[1],
-          [{"type": "kill", "target": "The Hare Who's Madder Than March", "count": 1}, {"type": "kill", "target": "Bee With a Great Deal On", "count": 5}],
+          [{"type": "kill", "target": "The Mad March Hare", "count": 1}, {"type": "kill", "target": "Bee With a Great Deal On", "count": 5}],
           "It's been the first fine day of the year since I got here. It's lovely, and I'd not change it. But it's never got to be the second one. I'd got my beans on the windowsill, and I "
           "thought to myself, 'I'll put those out when it's warmed up a bit,' and it's never warmed up a bit. There's a hare down on the Long Leaf, and I blame him. He's supposed to go mad in March, "
           "and then he's supposed to stop. He's not stopped. He's boxed my ears, and he's boxed the wheelbarrow. As long as he's at it, we can't get on. And mind out for the bees. They're not "
@@ -5868,8 +5868,8 @@ ZONES["Noon"] = dict(
     creatures={
         "Crab With a Tan": _creature("beast_large", _NO[0], False, "crab_giant_1", DMG("Pinch"), DMG("Flicks Hot Sand", 1.4, 3), BUF("Digs a Hole", armor=45)),
         "Heat Off the Stones": _creature("elemental_caster", _NO[0], False, "elemental_fire_3", DMG("Shimmer", sch="fire"), DOT("Sunburn", 0.4, sch="fire"), DEB("Too Hot to Think", intellect=-10, spirit=-10)),
-        "Shadow That Shrank": _creature("beast_fast", _NO[1], False, "ls_shadow_dog", DMG("Nips Your Heels", sch="shadow"), DMG("Gets Under You", 1.5, 3, "shadow"), DEB("Trips You Up", agility=-12)),
-        "Gull That Wants Your Lunch": _creature("beast_fast", _NO[1], False, "cs_stormcrest_gull", DMG("Peck", 0.95), DEB("Has Your Sandwich", strength=-12), DMG("Straight Down", 1.5, 3)),
+        "Shrunken Shadow": _creature("beast_fast", _NO[1], False, "ls_shadow_dog", DMG("Nips Your Heels", sch="shadow"), DMG("Gets Under You", 1.5, 3, "shadow"), DEB("Trips You Up", agility=-12)),
+        "Hungry Gull": _creature("beast_fast", _NO[1], False, "cs_stormcrest_gull", DMG("Peck", 0.95), DEB("Has Your Sandwich", strength=-12), DMG("Straight Down", 1.5, 3)),
         "The Long Lunch": _creature("beast_large", _NO[1], True, "turtle_snapping",
             DMG("Rolls Over on You"), DMG("Belly Flop", 1.7, 3), BUF("Five More Minutes", armor=80, magic_resistance=50), DEB("Yawns, and So Do You", agility=-16, intellect=-16), DMG("Snaps at a Fly", 1.2, 4)),
         "Eleven Hundred Noons": _creature("elemental_caster", _NO[1], True, "um_sun_that_came_through",
@@ -5878,10 +5878,10 @@ ZONES["Noon"] = dict(
     encounters=_skull_table("Noon", {"Crab With a Tan": 3, "Heat Off the Stones": 2}, {
         "Noon": {"Crab With a Tan": 3, "Heat Off the Stones": 2},
         "The Way Out of the Fog": {"Crab With a Tan": 3},
-        "The Warm Shallows": {"Gull That Wants Your Lunch": 3, "Crab With a Tan": 3},
-        "The Driftwood": {"Shadow That Shrank": 4, "Heat Off the Stones": 2},
-        "The Hammock": {"Gull That Wants Your Lunch": 3, "The Long Lunch": 0},
-        "The Last Bar": {"Heat Off the Stones": 4, "Shadow That Shrank": 2, "Eleven Hundred Noons": 0}}),
+        "The Warm Shallows": {"Hungry Gull": 3, "Crab With a Tan": 3},
+        "The Driftwood": {"Shrunken Shadow": 4, "Heat Off the Stones": 2},
+        "The Hammock": {"Hungry Gull": 3, "The Long Lunch": 0},
+        "The Last Bar": {"Heat Off the Stones": 4, "Shrunken Shadow": 2, "Eleven Hundred Noons": 0}}),
     weights={},
     loot={
         "The Long Lunch": [
@@ -5908,7 +5908,7 @@ ZONES["The Tickle"] = dict(
         "Newfoundland Wolf": _creature("beast_fast", _TK[0], False, "ps_dire_wolf", DMG("Bite"), DOT("Hangs On", 0.4, sch="physical"), BUF("One Long Howl", attack_power=16)),
         "Turr by the Thousand": _creature("beast_fast", _TK[0], False, "cv_clock_gull", DMG("Beaks", 0.95), DEB("You Can't Hear Yourself", intellect=-12, spirit=-12), DMG("Off the Cliff All Together", 1.5, 3)),
         "Woodland Caribou": _creature("beast_large", _TK[1], False, "cs_mosshorn_elk", DMG("Antlers", 1.05), DMG("Down Off the Barrens", 1.5, 3), BUF("Winter Coat", armor=55)),
-        "The Berg That Grounded": _creature("elemental_bruiser", _TK[1], True, "sf_rare_kneeling_king",
+        "The Grounded Iceberg": _creature("elemental_bruiser", _TK[1], True, "sf_rare_kneeling_king",
             DMG("Growlers", sch="frost"), DMG("Rolls Over", 1.0, 5, "frost"), DEB("The Cold Comes Off It", agility=-20, strength=-20), DOT("Ten Thousand Years of Melt", 0.55, sch="frost", d=4), DMG("Calves", 1.9, 4, "frost")),
         "The Old Hag": _creature("undead_caster", _TK[1], True, "seacave_what_ate_the_whale",
             DMG("Sits on Your Chest", sch="shadow"), DMG("You Can't Call Out", 1.8, 4, "shadow"), DEB("Can't Move Your Arms", agility=-22, strength=-22), DOT("Three in the Morning", 0.55, sch="shadow", d=4), DMG("Leans Down Close", 1.3, 3, "shadow")),
@@ -5916,13 +5916,13 @@ ZONES["The Tickle"] = dict(
     encounters=_skull_table("The Tickle", {"Newfoundland Wolf": 3, "Woodland Caribou": 2}, {
         "The Tickle": {"Newfoundland Wolf": 3, "Woodland Caribou": 2},
         "The Landwash": {"Harbor Ice": 3, "Newfoundland Wolf": 2},
-        "The Pack": {"Harbor Ice": 4, "White Bear Off the Pack": 2, "The Berg That Grounded": 0},
+        "The Pack": {"Harbor Ice": 4, "White Bear Off the Pack": 2, "The Grounded Iceberg": 0},
         "The Bird Cliffs": {"Turr by the Thousand": 5},
         "The High Barrens": {"Woodland Caribou": 4, "Newfoundland Wolf": 3},
         "Resettled": {"Newfoundland Wolf": 2, "The Old Hag": 0}}),
     weights={},
     loot={
-        "The Berg That Grounded": [
+        "The Grounded Iceberg": [
             ("Iceberg Ring", "ring", "of the Invoker", "It fizzes if you put it in a drink. That's air from before there were people.", None, None, "epic"),
             ("Ice-Pan Shield", "off_hand", "of the Defender", "You can see right through it, and it's blue.", None, "shield"),
             ("Sealer's Gaff", "two_hand", "of the Hunt", "It's for getting from one pan to the next one, and you want to be quick.", None, "polearm"),
@@ -5941,20 +5941,20 @@ ZONES["The Tickle"] = dict(
 ZONES["The Shady Rest"] = dict(
     kind="skull", parent="The Drowned Road", levels=_SR,
     creatures={
-        "Guest Who Never Checked Out": _creature("undead_caster", _SR[0], False, "pl_darrowshire_ghost", DMG("Rings the Bell", sch="shadow"), DOT("Smoke in the Lungs", 0.42, sch="shadow"), DEB("Asks for Another Pillow", intellect=-18, spirit=-18)),
-        "Cinder That Got Away": _creature("elemental_caster", _SR[0], False, "elemental_fire_1", DMG("Spits", sch="fire"), DOT("Catches Your Sleeve", 0.42, sch="fire"), DMG("Up the Curtains", 1.5, 3, "fire")),
+        "Overstaying Guest": _creature("undead_caster", _SR[0], False, "pl_darrowshire_ghost", DMG("Rings the Bell", sch="shadow"), DOT("Smoke in the Lungs", 0.42, sch="shadow"), DEB("Asks for Another Pillow", intellect=-18, spirit=-18)),
+        "Stray Cinder": _creature("elemental_caster", _SR[0], False, "elemental_fire_1", DMG("Spits", sch="fire"), DOT("Catches Your Sleeve", 0.42, sch="fire"), DMG("Up the Curtains", 1.5, 3, "fire")),
         "Croc in the Cellar": _creature("beast_large", _SR[1], False, "crocolisk_2", DMG("Jaws", 1.05), DMG("Up Through the Boards", 1.6, 3), DOT("Death Roll", 0.42, sch="physical")),
         "Rafter Spider": _creature("beast_fast", _SR[1], False, "spider_4", DMG("Fangs"), DEB("Web in Your Face", agility=-18), DOT("Marsh Venom", 0.42, sch="nature")),
         "The Man in the Corner": _creature("humanoid_rogue", _SR[1], True, "pirate_captain",
             DMG("Knife Under the Table"), DMG("Puts Out the Candle", 1.8, 3), DEB("You Didn't See Me", intellect=-24, spirit=-24), DOT("Something in Your Drink", 0.5, sch="nature", d=4), DMG("Pays in Full", 1.3, 4)),
-        "The Night It Burned": _creature("elemental_bruiser", _SR[1], True, "elemental_fire_4",
+        "The Great Fire": _creature("elemental_bruiser", _SR[1], True, "elemental_fire_4",
             DMG("Through the Kitchen", sch="fire"), DMG("The Roof Comes In", 1.9, 4, "fire"), DOT("Every Room at Once", 0.55, sch="fire", d=4), DEB("Can't See the Door", agility=-24), DMG("Up the Stairs", 1.3, 3, "fire")),
     },
-    encounters=_skull_table("The Shady Rest", {"Cinder That Got Away": 2, "Croc in the Cellar": 2}, {
-        "The Shady Rest": {"Cinder That Got Away": 2, "Croc in the Cellar": 2},
+    encounters=_skull_table("The Shady Rest", {"Stray Cinder": 2, "Croc in the Cellar": 2}, {
+        "The Shady Rest": {"Stray Cinder": 2, "Croc in the Cellar": 2},
         "The Road In": {"Croc in the Cellar": 3},
-        "The Yard": {"Cinder That Got Away": 4, "Guest Who Never Checked Out": 2, "The Night It Burned": 0},
-        "The Stable Side": {"Guest Who Never Checked Out": 4, "Rafter Spider": 2},
+        "The Yard": {"Stray Cinder": 4, "Overstaying Guest": 2, "The Great Fire": 0},
+        "The Stable Side": {"Overstaying Guest": 4, "Rafter Spider": 2},
         "The Back Path": {"Rafter Spider": 4, "Croc in the Cellar": 2},
         "The Boathouse": {"Croc in the Cellar": 2, "The Man in the Corner": 0}}),
     weights={},
@@ -5966,7 +5966,7 @@ ZONES["The Shady Rest"] = dict(
             ("Table Knife", "main_hand", "of the Assassin", "It's not from this table.", None, "dagger"),
             ("Silent-Partner Spaulders", "shoulder", "of the Hunt", "", "mail", None),
         ],
-        "The Night It Burned": [
+        "The Great Fire": [
             ("Guest Book Page", "off_hand", "of the Invoker", "It's scorched all round the edge, and there are nine names on it, and they've all been ticked.", None, "tome", "epic"),
             ("Bucket-Line Gauntlets", "hands", "of the Bear", "Everybody took a turn.", "plate", None),
             ("Singed Apron", "chest", "of the Prophet", "She went back in for it. She'd have been told off.", "cloth", None),
@@ -5979,24 +5979,24 @@ ZONES["The Old Bed"] = dict(
     kind="skull", parent="The Headwaters", levels=_OB,
     creatures={
         "Stranded Trout": _creature("beast_fast", _OB[0], False, "md_blind_eel", DMG("Slap"), DMG("One Good Jump", 1.5, 3), DEB("Slippery", agility=-14)),
-        "Stone That Misses It": _creature("elemental_bruiser", _OB[0], False, "golem_stone_2", DMG("Rolls at You", 1.05), BUF("Smooth All Over", armor=65), DMG("Downhill", 1.5, 3)),
-        "Heron Who's Still Waiting": _creature("beast_fast", _OB[1], False, "ps_reed_heron", DMG("Stabs"), DMG("Very, Very Fast", 1.6, 3), BUF("Stands on One Leg", agility=14)),
-        "Bridge Troll, Out of Work": _creature("humanoid_warrior", _OB[1], False, "ogre_1", DMG("Toll"), DMG("No Change Given", 1.5, 3), DEB("Who's That Trip-Trapping", spirit=-14, intellect=-14)),
-        "The Mill That Won't Stop": _creature("elemental_bruiser", _OB[1], True, "cs_sluice_construct",
+        "Mourning Stone": _creature("elemental_bruiser", _OB[0], False, "golem_stone_2", DMG("Rolls at You", 1.05), BUF("Smooth All Over", armor=65), DMG("Downhill", 1.5, 3)),
+        "Waiting Heron": _creature("beast_fast", _OB[1], False, "ps_reed_heron", DMG("Stabs"), DMG("Very, Very Fast", 1.6, 3), BUF("Stands on One Leg", agility=14)),
+        "Unemployed Bridge Troll": _creature("humanoid_warrior", _OB[1], False, "ogre_1", DMG("Toll"), DMG("No Change Given", 1.5, 3), DEB("Who's That Trip-Trapping", spirit=-14, intellect=-14)),
+        "The Runaway Mill": _creature("elemental_bruiser", _OB[1], True, "cs_sluice_construct",
             DMG("Paddle"), DMG("Round It Comes", 1.7, 3), DOT("Under the Stone", 0.5, sch="physical", d=4), BUF("Nothing in the Hopper", armor=90), DMG("Throws a Cog", 1.3, 4)),
         "The Last Deep Pool": _creature("elemental_caster", _OB[1], True, "elemental_water",
             DMG("Cold at the Bottom", sch="frost"), DMG("It's Deeper Than It Looks", 1.8, 4, "frost"), DEB("Clings to You", agility=-18, strength=-18), DOT("Won't Let You Go Too", 0.5, sch="frost", d=4), DMG("Splash", 1.2, 3, "frost")),
     },
-    encounters=_skull_table("The Old Bed", {"Stone That Misses It": 3, "Heron Who's Still Waiting": 2}, {
-        "The Old Bed": {"Stone That Misses It": 3, "Heron Who's Still Waiting": 2},
-        "The Stepping Stones": {"Stone That Misses It": 4},
-        "Under the Bridge": {"Bridge Troll, Out of Work": 4, "Stranded Trout": 2},
-        "The Oxbow Pools": {"Stranded Trout": 4, "Heron Who's Still Waiting": 3},
-        "The Mill Race": {"Stone That Misses It": 3, "Bridge Troll, Out of Work": 2, "The Mill That Won't Stop": 0},
-        "The Deep Bend": {"Stranded Trout": 3, "Heron Who's Still Waiting": 2, "The Last Deep Pool": 0}}),
+    encounters=_skull_table("The Old Bed", {"Mourning Stone": 3, "Waiting Heron": 2}, {
+        "The Old Bed": {"Mourning Stone": 3, "Waiting Heron": 2},
+        "The Stepping Stones": {"Mourning Stone": 4},
+        "Under the Bridge": {"Unemployed Bridge Troll": 4, "Stranded Trout": 2},
+        "The Oxbow Pools": {"Stranded Trout": 4, "Waiting Heron": 3},
+        "The Mill Race": {"Mourning Stone": 3, "Unemployed Bridge Troll": 2, "The Runaway Mill": 0},
+        "The Deep Bend": {"Stranded Trout": 3, "Waiting Heron": 2, "The Last Deep Pool": 0}}),
     weights={},
     loot={
-        "The Mill That Won't Stop": [
+        "The Runaway Mill": [
             ("Miller's Dusty Hood", "head", "of the Prophet", "You pat it, and there's a loaf's worth in there.", "cloth", None),
             ("Sluice Gate Shield", "off_hand", "of the Defender", "It goes up, and it goes down.", None, "shield"),
             ("Millstone Crusher", "main_hand", "of the Bear", "It's the small one.", None, "mace_2h"),
@@ -6015,22 +6015,22 @@ ZONES["The Old Bed"] = dict(
 ZONES["Low Water"] = dict(
     kind="skull", parent="The Standing Sea", levels=_LW,
     creatures={
-        "Crab, Carrying a Church": _creature("beast_large", _LW[0], False, "sun_wreck_crab", DMG("Pincer", 1.05), DMG("Rings the Bell at You", 1.5, 3), BUF("Goes Inside", armor=100)),
-        "Something Buried, Breathing": _creature("beast_large", _LW[0], False, "fe_clam_giant" if False else "dg_eelmaster_ssorvek", DMG("Grabs an Ankle"), DEB("Up to Your Knees", agility=-18), DOT("Pulls", 0.42, sch="physical")),
-        "Gull, Sixty Years Fat": _creature("beast_fast", _LW[1], False, "sk_sky_goat" if False else "cv_fever_bird", DMG("Beak"), DMG("Too Heavy to Fly", 1.6, 3), DEB("Shrieks", intellect=-18, spirit=-18)),
-        "Salt That Stood Up": _creature("elemental_bruiser", _LW[1], False, "sun_spume_elemental", DMG("Rasp", sch="nature"), DOT("In the Cut", 0.42, sch="nature"), BUF("Crusts Over", armor=90)),
+        "Church-Backed Crab": _creature("beast_large", _LW[0], False, "sun_wreck_crab", DMG("Pincer", 1.05), DMG("Rings the Bell at You", 1.5, 3), BUF("Goes Inside", armor=100)),
+        "Breathing Mound": _creature("beast_large", _LW[0], False, "fe_clam_giant" if False else "dg_eelmaster_ssorvek", DMG("Grabs an Ankle"), DEB("Up to Your Knees", agility=-18), DOT("Pulls", 0.42, sch="physical")),
+        "Fat Old Gull": _creature("beast_fast", _LW[1], False, "sk_sky_goat" if False else "cv_fever_bird", DMG("Beak"), DMG("Too Heavy to Fly", 1.6, 3), DEB("Shrieks", intellect=-18, spirit=-18)),
+        "Salt Golem": _creature("elemental_bruiser", _LW[1], False, "sun_spume_elemental", DMG("Rasp", sch="nature"), DOT("In the Cut", 0.42, sch="nature"), BUF("Crusts Over", armor=90)),
         "The Eel in the Bell Tower": _creature("beast_large", _LW[1], True, "eel_electric_2",
             DMG("Down the Rope", sch="nature"), DMG("Every Bell at Once", 1.8, 4, "nature"), DEB("Your Teeth Hum", agility=-24, intellect=-24), DOT("Wraps Round the Spire", 0.5, sch="physical", d=4), DMG("Out of the Louvers", 1.3, 3)),
-        "What the Sea Left to Mind the Place": _creature("elemental_bruiser", _LW[1], True, "mar_deepstone_behemoth",
+        "The Sea's Guardian": _creature("elemental_bruiser", _LW[1], True, "mar_deepstone_behemoth",
             DMG("Tidies You Up"), DMG("Puts You Back Where You Were", 1.9, 4), BUF("It Said It Wouldn't Be Long", armor=120, magic_resistance=70), DEB("You're Letting the Draft In", strength=-24, agility=-24), DMG("Shuts the Door", 1.3, 3)),
     },
-    encounters=_skull_table("Low Water", {"Crab, Carrying a Church": 2, "Salt That Stood Up": 3}, {
-        "Low Water": {"Crab, Carrying a Church": 2, "Salt That Stood Up": 3},
-        "The Shelf": {"Crab, Carrying a Church": 3},
-        "The Weed Beds": {"Something Buried, Breathing": 4, "Gull, Sixty Years Fat": 2},
-        "Church Street": {"Crab, Carrying a Church": 3, "Gull, Sixty Years Fat": 2, "The Eel in the Bell Tower": 0},
-        "The Salt Pans": {"Salt That Stood Up": 5},
-        "The Trench": {"Something Buried, Breathing": 3, "Salt That Stood Up": 2, "What the Sea Left to Mind the Place": 0}}),
+    encounters=_skull_table("Low Water", {"Church-Backed Crab": 2, "Salt Golem": 3}, {
+        "Low Water": {"Church-Backed Crab": 2, "Salt Golem": 3},
+        "The Shelf": {"Church-Backed Crab": 3},
+        "The Weed Beds": {"Breathing Mound": 4, "Fat Old Gull": 2},
+        "Church Street": {"Church-Backed Crab": 3, "Fat Old Gull": 2, "The Eel in the Bell Tower": 0},
+        "The Salt Pans": {"Salt Golem": 5},
+        "The Trench": {"Breathing Mound": 3, "Salt Golem": 2, "The Sea's Guardian": 0}}),
     weights={},
     loot={
         "The Eel in the Bell Tower": [
@@ -6040,7 +6040,7 @@ ZONES["Low Water"] = dict(
             ("Rope-Burned Gauntlets", "hands", "of the Hunt", "", "mail", None),
             ("Belfry Lead Belt", "waist", "of the Defender", "Somebody had it off the roof.", "plate", None),
         ],
-        "What the Sea Left to Mind the Place": [
+        "The Sea's Guardian": [
             ("Front Door of the Sea", "off_hand", "of the Defender", "There's a mat in front of it, and it's soaked.", None, "shield", "epic"),
             ("Caretaker's Ring of Keys", "ring", "of the Physician", "There's one for every rock pool.", None, None),
             ("Barnacle-Studded Hauberk", "chest", "of the Hunt", "", "mail", None),
@@ -6056,7 +6056,7 @@ ZONES["The Batad Terraces"] = dict(
         "Golden Apple Snail": _creature("beast_large", _BT[0], False, "cs_blight_grub", DMG("Rasps"), DOT("Eats Everything", 0.42, sch="nature"), BUF("Shuts the Lid", armor=100)),
         "Paddy Cobra": _creature("beast_fast", _BT[1], False, "serpent_1", DMG("Strike"), DOT("Spits in Your Eye", 0.45, sch="nature"), DEB("Can't See", agility=-20)),
         "Cloud Rat": _creature("beast_fast", _BT[0], False, "rat_plague_2", DMG("Teeth", 0.95), DMG("Down Out of the Mist", 1.5, 3), DEB("Has the Seed Rice", spirit=-20)),
-        "Mud That Slid": _creature("elemental_bruiser", _BT[1], False, "dw_mud_horror", DMG("Slumps"), DMG("Takes the Wall With It", 1.6, 3), DEB("Buried to the Waist", agility=-22)),
+        "Mudslide": _creature("elemental_bruiser", _BT[1], False, "dw_mud_horror", DMG("Slumps"), DMG("Takes the Wall With It", 1.6, 3), DEB("Buried to the Waist", agility=-22)),
         "The Amihan": _creature("elemental_caster", _BT[1], True, "sk_lightning_elemental",
             DMG("Wind Off the Ridge", sch="nature"), DMG("Flattens the Whole Crop", 1.0, 5, "nature"), DEB("Cold Rain", agility=-26, strength=-26), DOT("Nine Days of It", 0.55, sch="nature", d=4), DMG("Finds the Weak Wall", 1.9, 4, "nature")),
         "The Idaw": _creature("undead_caster", _BT[1], True, "dw_many_eyed_crow",
@@ -6066,7 +6066,7 @@ ZONES["The Batad Terraces"] = dict(
         "The Batad Terraces": {"Terrace Carabao": 2, "Golden Apple Snail": 3},
         "The Low Paddies": {"Golden Apple Snail": 4, "Paddy Cobra": 2},
         "The Middle Steps": {"Terrace Carabao": 3, "Paddy Cobra": 3},
-        "The Broken Wall": {"Mud That Slid": 5, "The Amihan": 0},
+        "The Broken Wall": {"Mudslide": 5, "The Amihan": 0},
         "The Village": {"Cloud Rat": 4},
         "The Cloud Forest": {"Cloud Rat": 4, "Paddy Cobra": 2, "The Idaw": 0}}),
     weights={},
@@ -6099,11 +6099,11 @@ NPCS["hz_lowwater_mairead"] = dict(name="Mairead MacInnes", zone="Low Water", ra
                                    greeting="Watch your feet on the weed. My granny used to say that there was a town out past the point, and that you could hear the bells of it at a low spring tide. We all told her that it was the drink.")
 NPCS["hz_batad_lola"] = dict(name="Lola Inan Buyuccan", zone="The Batad Terraces", race="human", gender="female", variant=60,
                              greeting="Kumusta. You've come up all those steps? You'll want water. You'll want to sit. Then you'll want to help me, because I've seen your arms, and there's a wall down.")
-DROPS["Shadow That Shrank"] = ("noon_shadow", "Very Small Shadow", "It's yours, or it's somebody's, at twelve o'clock. It folds.", 0.75)
+DROPS["Shrunken Shadow"] = ("noon_shadow", "Very Small Shadow", "It's yours, or it's somebody's, at twelve o'clock. It folds.", 0.75)
 DROPS["Turr by the Thousand"] = ("tickle_letter", "Page of a Letter", "It's been lining a nest. It starts, 'Dear Mother, the new house has got a tap.'", 0.75)
-DROPS["Guest Who Never Checked Out"] = ("shady_token", "Luggage Tag, Scorched", "There's a room number on it, and there's a name, and somebody's drawn a small line through it.", 0.75)
-DROPS["Bridge Troll, Out of Work"] = ("oldbed_toll", "Toll, Paid in Full", "It's a button, or it's a nice stone, or it's half of a biscuit.", 0.75)
-DROPS["Something Buried, Breathing"] = ("lowwater_slate", "House Slate", "There's a number painted on it, and it's got a limpet on it as well.", 0.75)
+DROPS["Overstaying Guest"] = ("shady_token", "Scorched Luggage Tag", "There's a room number on it, and there's a name, and somebody's drawn a small line through it.", 0.75)
+DROPS["Unemployed Bridge Troll"] = ("oldbed_toll", "Full Toll", "It's a button, or it's a nice stone, or it's half of a biscuit.", 0.75)
+DROPS["Breathing Mound"] = ("lowwater_slate", "House Slate", "There's a number painted on it, and it's got a limpet on it as well.", 0.75)
 DROPS["Cloud Rat"] = ("batad_seed", "Handful of Tinawon", "It's red rice, and it only comes once in a year, and it's been saved from the year before for two thousand years.", 0.75)
 NODE_PARENT.update({"Noon": "darkshore_south", "The Tickle": "darkshore_north", "The Shady Rest": "drowned_road", "The Old Bed": "headwaters", "Low Water": "standing_sea", "The Batad Terraces": "under_the_wave"})
 HOMEBREW_LEVELS.update({"Noon": list(_NO), "The Tickle": list(_TK), "The Shady Rest": list(_SR), "The Old Bed": list(_OB), "Low Water": list(_LW), "The Batad Terraces": list(_BT)})
@@ -6127,7 +6127,7 @@ def homebrew_hidden_quests_2():
           "They go for your heels. You've got to stamp, and then grab it while it's flat.",
           "Hold that corner. Now that's what I call an awning!\n\nOh, that's lovely. That's the first time I've been able to open both eyes at once.\n\nYou've come from Auberdine? How are they all? Is it still foggy? It was only foggy for a bit, when I left.",
           R(_NO[0], ("Patchwork Shade Cloak", "back", "of the Prophet", None, None, "Cloak (Int/Spi)"), ("Sand-Shoes", "feet", "of the Tiger", "leather", None, "Leather Boots (Agi/Crit)"), ("Cod-Splitter's Bracers", "wrist", "of the Champion", "plate", None, "Plate Bracers (Str/Sta)")), nxt="hz_noon_lunch"),
-        Q("hz_noon_lunch", "The Long Lunch", "hz_noon_stennis", n, _NO[1], [_K("The Long Lunch", 1), _K("Gull That Wants Your Lunch", 5)],
+        Q("hz_noon_lunch", "The Long Lunch", "hz_noon_stennis", n, _NO[1], [_K("The Long Lunch", 1), _K("Hungry Gull", 5)],
           "You're not having me on, it's really been three years? I'd have said it was a fortnight. I've got to get back, Mother'll have my dinner on, she'll have had it on for three years. I'd a boat. It's over on the big bar, under those trees, with the hammock. Well, I say it's a boat. "
           "There's a turtle on it. He came up for a doze on the first day, and there's never been an afternoon, so he's never got up. I've asked him. I've pushed him with an oar. He's about as big as a chapel, and he's not a bit pleased to be woken. "
           "And I can't put a sandwich down to have a think about it, because of those gulls.",
@@ -6160,13 +6160,13 @@ def homebrew_hidden_quests_2():
           "If you find that you can't move, then try it with the one finger. If you can get the one finger to go, then the rest of you'll follow.",
           "She's gone right out of the house?\n\nThen I'm going to open all of the windows.\n\nDo you know what was under the bed? It's a box, and it's full of letters. They're all to me, there's one for every week. She'd nobody to give them to either.\n\nYou'll have to excuse me, my love. I've got sixty years of post.",
           R(_TK[1], ("Shoebox of Letters", "off_hand", "of the Physician", None, "tome", "Off-Hand (Int/Spi/Healing)"), ("Rock Climber's Fist", "main_hand", "of the Tiger", None, "fist_weapon", "Fist (Str/Agi)"), ("Father's Nailed Cuffs", "wrist", "of the Defender", "plate", None, "Plate Bracers (Sta/Def)")), nxt="hz_tickle_berg", elite=True),
-        Q("hz_tickle_berg", "Growler", "hz_tickle_clarabel", t, _TK[1], [_K("The Berg That Grounded", 1), _K("White Bear Off the Pack", 4)],
+        Q("hz_tickle_berg", "Growler", "hz_tickle_clarabel", t, _TK[1], [_K("The Grounded Iceberg", 1), _K("White Bear Off the Pack", 4)],
           "There's one more thing, and then I'll let you alone. There's a berg in the mouth of the tickle. They come down every spring from the north, they're as big as a cathedral, and they go by, and you wave. This one's grounded. It's stuck fast on the bottom, and it's got the whole harbor stopped up behind it, and there's bears coming ashore off the ice. "
           "I've been thinking. If I'm here, then I can't be the only one. There were ninety-one of us. There'll be somebody else in a chair somewhere, looking at a car park. If they came home, they'd come by the water, wouldn't they? They'd come around that point. I'd like it to be open. I'd like to have the lamp lit.",
           "When it creaks, it's thinking about rolling. You don't want to be underneath it when it's made up its mind.",
           "There she goes, she's away! Look at her, she's turning round, and she's as blue as anything!\n\nYou can see right out. I'd forgotten how far you could see.\n\nI've put the kettle on, and I've put out ninety-one cups. Well, I've put out eleven, that's all that there is. They can take it in turns.\n\n...Is that an engine? Hush a minute. Is that a boat?",
           R(_TK[1], ("Window Lamp Pendant", "neck", "of the Physician", None, None, "Necklace (Int/Spi/Healing)"), ("Growler-Splitter", "main_hand", "of the Bear", None, "axe_2h", "Two-Hand Axe (Str/Sta)"), ("Wharf-Watcher's Coat", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)")), elite=True),
-        Q("hz_shady_tags", "Where It Was Hottest", "hz_shady_agnetha", s, _SR[0], [_F("shady_token", 6), _K("Cinder That Got Away", 5)],
+        Q("hz_shady_tags", "Where It Was Hottest", "hz_shady_agnetha", s, _SR[0], [_F("shady_token", 6), _K("Stray Cinder", 5)],
           "You know the ruin, on the marsh road? It's an inn. It's called the Shady Rest, and it burned down years ago, and nobody's ever found out who did it. I must have heard ten people tell me about it in the first month. It was deserters, or it was orcs, or it was the innkeeper, for the money. Nobody had been to look at the floor. So I went to look at the floor, "
           "and I put my hand on the hearth, and I was standing here, and it was still burning! It's that night. It's always that night. I'm not a brave woman, but I'm a very thorough one. I'd like to know who was staying. There's guests out there in the yard, and they've still got their luggage tags. And there are bits of the fire running about loose, and I can't take a measurement with my skirt alight.",
           "Don't tell them that it's on fire. They know, and they'd only like somebody to do something about it.",
@@ -6178,19 +6178,19 @@ def homebrew_hidden_quests_2():
           "He'll put the light out first. They always do, they think that it's clever.",
           "He's told me. He'd not told anybody, he thought that they'd hang him for being a spy, and he *was* a spy.\n\nHe smelled it before anybody else did. He was sitting up, you see. He was the only one who was still awake. He went up those stairs nine times. That's how he got the hand.\n\nHe'd got a pencil on him. He'd been writing a report.",
           R(_SR[1], ("Spy's Pencil", "main_hand", "of the Assassin", None, "dagger", "Dagger (Agi/Hit/Crit)"), ("Stair Climber's Boots", "feet", "of the Champion", "plate", None, "Plate Boots (Str/Sta)"), ("Pushed-Back Hood", "head", "of the Sorcerer", "cloth", None, "Cloth Helm (Int/SP/Crit)")), nxt="hz_shady_night", elite=True),
-        Q("hz_shady_night", "The Shady Rest", "hz_shady_agnetha", s, _SR[1], [_K("The Night It Burned", 1), _K("Croc in the Cellar", 4)],
+        Q("hz_shady_night", "The Shady Rest", "hz_shady_agnetha", s, _SR[1], [_K("The Great Fire", 1), _K("Croc in the Cellar", 4)],
           "It was hottest in the kitchen, low down, on the left-hand side of the stove. I'd have bet my pension on it. There's a flue there, and there's a bird's nest in it. That's all that it was. It was swallows. The cook had seen them in the spring, and she'd said, 'Leave them be, they're no trouble,' and she'd used the other stove. Then it was a cold night, and it was a full house, and somebody lit it to be helpful. "
           "Nobody did it. I get one of those about every other year, and it's the hardest letter to write, because people would so much rather have a villain. I can't close the file while it's still burning. Would you put it out? It's been a very long night for them, and there's a croc coming up through the cellar as well, and that's not even a part of it.",
           "It'll go up before it comes at you. When you hear it draw, get away from the walls.",
           "Listen to that. It's just frogs.\n\nThey're all standing in the yard, in their blankets. They're looking at the sky. It's getting light. I don't think that they've seen that before.\n\nI've written it up. 'The cause was swallows, there were nine guests, and none of them were lost.' I've put his name on it too, at the bottom, where it says who raised the alarm. He's asked me if he could have a copy.",
           R(_SR[1], ("Closed Case File", "off_hand", "of the Invoker", None, "tome", "Off-Hand (Int/SP)"), ("Swallow's-Nest Pendant", "neck", "of the Monkey", None, None, "Necklace (Agi/Sta)"), ("Bucket-Carrier's Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)")), elite=True),
-        Q("hz_oldbed_toll", "Toll, Paid in Full", "hz_oldbed_barnaby", o, _OB[0], [_F("oldbed_toll", 6), _K("Stone That Misses It", 5)],
+        Q("hz_oldbed_toll", "Full Toll", "hz_oldbed_barnaby", o, _OB[0], [_F("oldbed_toll", 6), _K("Mourning Stone", 5)],
           "I've kept this bridge for thirty-one years. It went over the river, and the river ran down the hill, as they used to. Then there was a morning when I got up, and I put the kettle under the pump, and I looked out, and it'd gone. It'd turned around and gone up the hill, and it had left all of this. I'd never seen the bottom of it. It's got the nicest stones. "
           "I'd a fellow who lived underneath. There's a few of them now, they've come down from the other bridges, and they've got nothing to do. They've started taking the toll off *me*. They won't give it back, and they're upset, and they can't tell you why. And the stones are rolling about at night, looking for it. I know how they feel. Would you see about it? I'd not want them hurt more than you've got to.",
           "If one asks you who's going over his bridge, then you tell him that it's a very small goat. He'll like that. He's not been asked in a long time.",
           "That's my button. That's my good stone. I gave him that one on his birthday.\n\nI've had a talk with them. I've said that we'll go halves. He'll sit under it, and I'll sit on it, and if anybody ever comes along, then we'll both have a go at them.\n\nYou'll take half a biscuit? It's only been the once round.",
           R(_OB[0], ("Bridge-Keeper's Hat", "head", "of the Bear", "plate", None, "Plate Helm (Str/Sta)"), ("Good Stone Ring", "ring", "of the Prophet", None, None, "Ring (Int/Spi)"), ("Very Small Goat's Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)")), nxt="hz_oldbed_mill"),
-        Q("hz_oldbed_mill", "Nothing in the Hopper", "hz_oldbed_barnaby", o, _OB[1], [_K("The Mill That Won't Stop", 1), _K("Heron Who's Still Waiting", 4)],
+        Q("hz_oldbed_mill", "Nothing in the Hopper", "hz_oldbed_barnaby", o, _OB[1], [_K("The Runaway Mill", 1), _K("Waiting Heron", 4)],
           "You can hear it, can't you? It's that knocking. It's the mill, down on the race. It hasn't had any water for a year, and it hasn't got any corn, and it won't stop. It's going round and round on nothing at all, and it's shaking itself to bits. The miller went up the hill after the river, and he said that he'd be back when he'd had a word with it. "
           "I went and I stood in front of the wheel, and I told it that it could have a rest. It very nearly had my arm. Somebody's got to stop it who can hit a bit harder than I can. I'd do it kindly. There's a lot of us who've been going round on nothing. There's herons on the race as well, and they've not eaten in a year, and they'll take you for a fish.",
           "It throws things when it's going well. When it's going badly, it throws bigger things.",
@@ -6202,19 +6202,19 @@ def homebrew_hidden_quests_2():
           "Don't dive in. It looks as though you could touch the bottom, and everybody who's said so was wrong.",
           "There, you can see right down. There's my other boot.\n\nIt's warm at the edges. Put your hand in. I've dug it a bit of a channel, look, only a spade wide, and it's having a look at it. It's come out about a yard. It's gone under the bridge.\n\nI'm going to go and stand on it. I'd like to be there. It's a very good bridge, you know. It goes over something.",
           R(_OB[1], ("Spade a River Followed", "two_hand", "of the Bear", None, "polearm", "Polearm (Str/Sta)"), ("Willow-Shade Mantle", "shoulder", "of the Owl", "cloth", None, "Cloth Shoulders (Int/Spi)"), ("Other Boot", "feet", "of the Tiger", "leather", None, "Leather Boots (Agi/Crit)")), elite=True),
-        Q("hz_lowwater_slates", "What's the Address?", "hz_lowwater_mairead", w, _LW[0], [_F("lowwater_slate", 6), _K("Crab, Carrying a Church", 4)],
+        Q("hz_lowwater_slates", "What's the Address?", "hz_lowwater_mairead", w, _LW[0], [_F("lowwater_slate", 6), _K("Church-Backed Crab", 4)],
           "When the wave stood up, it had to get the water from somewhere. I'm the only one who thought of that, they were all looking at the wave. So I walked out the other way, past the point, and I kept on going, and my feet stayed dry. It's the bottom of the sea. It's been sat here with nothing on it for sixty years! And there's a street in it. "
           "She was right, my granny. There's a church, and there's a row of houses, and there's a wee shop. I want to put it all down on paper, but there's no telling which house is which. The slates have come off the doors. They've been dragged down into the sand by something that breathes, I don't care to think what. And there's crabs that have moved into the masonry.",
           "If the sand's going up and down, then go around it. If it stops, then run.",
           "That's number one, that's number two, and that's the manse. Number five's got a name on it, and it's 'MacInnes'.\n\nThat's us, we're from here. That's how she knew. She wasn't telling a story, she was telling us where the house was.\n\nI said that it was the drink. I said it at her *funeral*.",
           R(_LW[0], ("Roof Slate Shield", "off_hand", "of the Defender", None, "shield", "Shield (Sta/Def)"), ("Dry-Shod Boots", "feet", "of the Owl", "cloth", None, "Cloth Boots (Int/Spi)"), ("Sand-Walker's Girdle", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta)")), nxt="hz_lowwater_bells"),
-        Q("hz_lowwater_bells", "Granny's Bells", "hz_lowwater_mairead", w, _LW[1], [_K("The Eel in the Bell Tower", 1), _K("Gull, Sixty Years Fat", 5)],
+        Q("hz_lowwater_bells", "Granny's Bells", "hz_lowwater_mairead", w, _LW[1], [_K("The Eel in the Bell Tower", 1), _K("Fat Old Gull", 5)],
           "She used to stand on the step on a still night, with her head on one side, and she'd say, 'There, that's them now.' None of us could hear a thing. I've been in the church, and it's got a bell. It's got six of them, and they're as green as grass. I'd like to ring them. I'd like to ring them just the once, and I'd like it to be loud. "
           "There's an eel in the tower. It's as long as the street, and it's wound around and around the inside, and when it's in a temper it sets the whole lot humming, and my hair stands on end. It must have been that. It's been that, all the time. But I'm still not giving her bells to a fish. There's gulls all over the roof, too. They've never had to go and look for their dinner, and you'd not believe the size of them.",
           "Don't touch the rope while it's cross. I did, and I could taste pennies until Sunday.",
           "Will you take the other rope? You pull, and you let it go up, and then you pull. You've got to trust it.\n\nThat was for her. They'll have heard that in Friday. They'll have heard it in *Booty Bay*.\n\nThere, that's them now, Granny.",
           R(_LW[1], ("Bell-Rope", "waist", "of the Tiger", "leather", None, "Leather Belt (Agi/Crit)"), ("Verger's Staff", "two_hand", "of the Physician", None, "staff", "Staff (Int/Spi/Healing)"), ("Ringer's Pauldrons", "shoulder", "of the Bear", "plate", None, "Plate Shoulders (Str/Sta)")), nxt="hz_lowwater_minder", elite=True),
-        Q("hz_lowwater_minder", "Doorhook Coat", "hz_lowwater_mairead", w, _LW[1], [_K("What the Sea Left to Mind the Place", 1), _K("Salt That Stood Up", 5)],
+        Q("hz_lowwater_minder", "Doorhook Coat", "hz_lowwater_mairead", w, _LW[1], [_K("The Sea's Guardian", 1), _K("Salt Golem", 5)],
           "There's somebody looking after it. I'd wondered why it's so tidy. There's no wrecks, and there's no rubbish, and somebody's been sweeping the street. It's a big stone thing, in the trench at the end, and I think that the sea left it here. It'll have said, 'I'm away up to listen to a tune, and I'll be back in a minute. Don't let anybody in.' "
           "And it's been sixty years. I've tried to tell it that I live here. I showed it the slate. It picked me up, and it put me back on the beach, and it wasn't rough about it, but it's got no idea of its own strength. I want to put flowers in number five. I'd like to sit in the front room for five minutes. You'll need to get past it for me. And there's salt walking about out there as well, and it's not on anybody's side.",
           "It doesn't want to hurt you. It wants you to be somewhere else, and it's very sure about it.",
@@ -6232,7 +6232,7 @@ def homebrew_hidden_quests_2():
           "Six handfuls is enough. You could plant a mountain with six handfuls, if you'd got the time.",
           "Have a smell of that. That's what it's meant to smell like.\n\nI'll put this one by for Lea. I know that there's no road. But I didn't know that there'd be a mountain here either, and there is.\n\nYou take a bit. Go on, put it in your pocket. That way it's in two places. That's what my mother would've done.",
           R(_BT[0] + 1, ("Granary Ladder", "two_hand", "of the Hunt", None, "polearm", "Polearm (Agi/Int/AP)"), ("Seed Pouch Ring", "ring", "of the Physician", None, None, "Ring (Int/Spi/Healing)"), ("Rat-Catcher's Gloves", "hands", "of the Assassin", "leather", None, "Leather Gloves (Agi/Hit/Crit)")), nxt="hz_batad_wall"),
-        Q("hz_batad_wall", "The Wall That Fell", "hz_batad_lola", b, _BT[1], [_K("The Amihan", 1), _K("Mud That Slid", 5)],
+        Q("hz_batad_wall", "The Wall That Fell", "hz_batad_lola", b, _BT[1], [_K("The Amihan", 1), _K("Mudslide", 5)],
           "The amihan's the wind from the northeast. It brings the cool, and it's the time for planting, and we're glad of it. But it's come down here into the wrong place, the same as us, and it can't find the sea, and it can't find Luzon. So it goes around and around on the ridge. It's brought down the big wall, on the east side. That's nineteen terraces, and it's all gone in one go, and it's mud now. The mud gets up and walks about. "
           "I can put a wall back. I've put back forty walls. I can't do it in that. Somebody'll have to go up there and make it be quiet for a minute. Don't kill it, you can't kill a wind. You only have to make it listen.",
           "It'll go for whatever's weakest. So stand close together, and don't leave a gap.",
@@ -6260,13 +6260,13 @@ ZONES["The Turlough"] = dict(
         "Winter Water": _creature("elemental_caster", _TL[1], False, "elemental_water", DMG("Comes Up Through the Grass", sch="frost"), DEB("Cold to the Bone", strength=-14, agility=-14), DMG("Fills the Hollow", 1.5, 3, "frost")),
         "The Glas Gaibhnenn": _creature("beast_large", _TL[1], True, "ps_steppe_bison",
             DMG("Horns"), DMG("Runs You Down", 1.8, 3), BUF("Seven Sons' Watch", armor=80, magic_resistance=50), DEB("Bellow", attack_power=-30, strength=-16), DMG("Hooves in the Rock", 1.3, 4)),
-        "The Lake, Coming Back": _creature("elemental_caster", _TL[1], True, "um_mother_undertow",
+        "The Returning Lake": _creature("elemental_caster", _TL[1], True, "um_mother_undertow",
             DMG("Up From the Swallow Hole", sch="frost"), DMG("Forty Fields Under", 1.8, 4, "frost"), DOT("In Over Your Boots", 0.5, sch="frost", d=4), DEB("The Pull of It", agility=-18, strength=-18), DMG("Rises Another Foot", 1.3, 3, "frost")),
     },
     encounters=_skull_table("The Turlough", {"Pavement Goat": 3, "Loose Clint": 3}, {
         "The Turlough": {"Pavement Goat": 3, "Loose Clint": 3},
         "The Green Road": {"Pavement Goat": 4, "Hooded Crow of the Burren": 2},
-        "The Dry Lake": {"Winter Water": 4, "The Lake, Coming Back": 0},
+        "The Dry Lake": {"Winter Water": 4, "The Returning Lake": 0},
         "The Hazel Wood": {"Hooded Crow of the Burren": 4},
         "The Winter Road": {"Pavement Goat": 3, "Hooded Crow of the Burren": 2},
         "The Portal Tomb": {"Loose Clint": 4, "The Glas Gaibhnenn": 0}}),
@@ -6279,7 +6279,7 @@ ZONES["The Turlough"] = dict(
             ("Seven Sons' Treads", "feet", "of the Champion", "They wore out seven sets of iron shoes in walking after her, one son to each day.", "plate", None),
             ("Horn of the Glas", "main_hand", "of the Tiger", "She shed it on the pavement, and there's still a hollow there that's the shape of it.", None, "dagger"),
         ],
-        "The Lake, Coming Back": [
+        "The Returning Lake": [
             ("Gentian-Blue Mantle", "shoulder", "of the Prophet", "The flower's that same blue, and it's no bigger than your fingernail.", "cloth", None),
             ("Tied-Off Boat Rope", "waist", "of the Monkey", "The knot's eleven feet up the post, and in January that's just about right.", "leather", None),
             ("Swallow-Hole Stave", "two_hand", "of the Invoker", "If you put your ear against the end of it, you can hear the water going away.", None, "staff"),
@@ -6295,7 +6295,7 @@ ZONES["The Garden Under the Roof"] = dict(
         "Cave Centipede": _creature("vermin_sneaky", _GR[0], False, "cs_gnawer_root_borer", DMG("Bites"), DOT("Venom in the Wrist", 0.45, sch="magic"), DMG("Drops Off the Wall", 1.5, 3)),
         "Macaque From the Doline": _creature("beast_fast", _GR[0], False, "cs_goldback_ape", DMG("Scratches"), DEB("Has Your Pack Open", strength=-14), DMG("Throws a Rock", 1.4, 3)),
         "Pale River Eel": _creature("beast_fast", _GR[1], False, "md_blind_eel", DMG("Bites"), DMG("Shock", 1.5, 3, "nature"), DEB("Slick With It", agility=-16)),
-        "Rockfall That's Settling": _creature("elemental_bruiser", _GR[1], False, "golem_stone_3", DMG("Slides"), DMG("Another Piece Comes Down", 1.6, 3), BUF("Finds Its Level", armor=70)),
+        "Settling Rockfall": _creature("elemental_bruiser", _GR[1], False, "golem_stone_3", DMG("Slides"), DMG("Another Piece Comes Down", 1.6, 3), BUF("Finds Its Level", armor=70)),
         "The Cloud in the Cave": _creature("elemental_caster", _GR[1], True, "sk_hollow_storm",
             DMG("Rolls Down the Passage", sch="nature"), DMG("Breaks Against the Roof", 1.8, 4, "nature"), DEB("You Can't See Your Feet", agility=-20, intellect=-20), DOT("Wet Through", 0.5, sch="nature", d=4), DMG("The Mountain Breathes Out", 1.3, 3, "nature")),
         "The Wall at the End": _creature("elemental_bruiser", _GR[1], True, "hz_mar_boss_weeping_stone",
@@ -6303,11 +6303,11 @@ ZONES["The Garden Under the Roof"] = dict(
     },
     encounters=_skull_table("The Garden Under the Roof", {"Roof Swiftlet": 3, "Cave Centipede": 3}, {
         "The Garden Under the Roof": {"Roof Swiftlet": 3, "Cave Centipede": 3},
-        "The Way Down": {"Rockfall That's Settling": 3, "Roof Swiftlet": 3},
+        "The Way Down": {"Settling Rockfall": 3, "Roof Swiftlet": 3},
         "The River Bend": {"Pale River Eel": 4, "Cave Centipede": 2},
         "The First Garden": {"Macaque From the Doline": 5, "The Cloud in the Cave": 0},
         "The Long Dark": {"Cave Centipede": 4, "Pale River Eel": 2},
-        "The White Wall": {"Rockfall That's Settling": 4, "The Wall at the End": 0}}),
+        "The White Wall": {"Settling Rockfall": 4, "The Wall at the End": 0}}),
     weights={},
     loot={
         "The Cloud in the Cave": [
@@ -6392,7 +6392,7 @@ def homebrew_hidden_quests_3():
           "She turns to the left. It's a thing that you notice when you've watched her for a week.",
           "She went down on the grass, and she had a drink, and then she lay down? She'll be tired. She's been walking since before there was a parish.\n\nI went and I measured one of the hollows. It isn't rainwater. I'll have to write to the journal, if there's still a journal.\n\nI've told her that I'll do the Sundays.",
           R(_TL[1], ("Smith's Seventh Hammer", "main_hand", "of the Champion", None, "mace_1h", "Mace (Str/Sta)"), ("Tomb-Slab Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def)"), ("Cow-Minder's Cloak", "back", "of the Hunt", None, None, "Cloak (Agi/Int/AP)")), nxt="hz_turlough_lake", elite=True),
-        Q("hz_turlough_lake", "Where the Lake Goes", "hz_turlough_nora", t, _TL[1], [_K("The Lake, Coming Back", 1), _K("Winter Water", 5)],
+        Q("hz_turlough_lake", "Where the Lake Goes", "hz_turlough_nora", t, _TL[1], [_K("The Returning Lake", 1), _K("Winter Water", 5)],
           "You'll have seen a boat tied up in a field. That's a turlough. It means a dry lake. All the summer it's grass, and you could play hurling on it. Then there's a wet week in October, and the water comes up out of a hole in the middle, and by the morning you've got swans. In the spring it goes back down again, and it doesn't leave by any stream, because there isn't one. There's only the hole. "
           "It's been dry since we landed. I'd thought that the water had been left behind at home. But I was down there last night, and I could hear it underneath, and it's angry, and it isn't going to stop at the tidemark. It's been shut down there for years, and it'll come up all at once and it'll have my cottage. If you met it at the hole and took the temper out of it, I think that it'd rise as it ought to.",
           "The grass goes dark first, and then it's round your ankles. Keep moving, and don't let it get behind you.",
@@ -6404,7 +6404,7 @@ def homebrew_hidden_quests_3():
           "Shake out your boots. I'll say that to you every morning, and one morning you'll be glad.",
           "That's the stove. That's the lid of the pot, but it isn't the pot. That's Mr. Huy's spoon, he's had that since he was in the army.\n\nI'll write it all down in the book, and I'll put 'returned'. The company won't be asking. But I signed for it.\n\nSit down, there's coffee. We carried the coffee as well, and the monkeys didn't want it.",
           R(_GR[0], ("Porter's Head-Strap", "head", "of the Bear", "plate", None, "Plate Helm (Str/Sta)"), ("Rope-Keeper's Gloves", "hands", "of the Tiger", "leather", None, "Leather Gloves (Agi/Crit)"), ("Mr. Huy's Spoon", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)")), nxt="hz_garden_river"),
-        Q("hz_garden_river", "When the Water's Up", "hz_garden_khanh", g, _GR[0] + 1, [_K("Pale River Eel", 6), _K("Rockfall That's Settling", 4)],
+        Q("hz_garden_river", "When the Water's Up", "hz_garden_khanh", g, _GR[0] + 1, [_K("Pale River Eel", 6), _K("Settling Rockfall", 4)],
           "There's two seasons in here. In the dry one you can wade it, and you hold on to the person in front. In the wet one it comes up ninety meters, and it fills the passage, and there's a lake where we're sitting. You can see the mud on the walls, up there, higher than a church. We always left in August. "
           "I can't tell you what month we're in. It's been rising by about a hand each day. I want to put a line across at the bend, so that somebody could get over in the dark if they had to. But there's eels in it that haven't got any eyes, and they'll give you a kick like a horse. And the rockfall by the entrance hasn't finished falling. You put a peg into it, and it gets up.",
           "They can't see you, but they can feel you put your foot in. So put it in slowly.",
@@ -6455,13 +6455,13 @@ ZONES["The Black Beach"] = dict(
         "White Water": _creature("elemental_caster", _BB[1], False, "md_moonwater", DMG("Up the Beach", sch="frost"), DEB("In Your Boots", agility=-8), DMG("Backwash", 1.4, 3, "frost")),
         "The Third Troll": _creature("beast_large", _BB[1], True, "rl_maw_of_stone",
             DMG("Half a Fist"), DMG("Brings the Mast Down", 1.7, 3), BUF("Stone to the Shoulder", armor=55, magic_resistance=30), DEB("Bellows at the Sun", attack_power=-14, agility=-9), DMG("Drags Its Leg", 1.2, 4)),
-        "The Wave Nobody Counted": _creature("elemental_caster", _BB[1], True, "sun_spume_elemental",
+        "The Uncounted Wave": _creature("elemental_caster", _BB[1], True, "sun_spume_elemental",
             DMG("Further Up Than the Last One", sch="frost"), DMG("All the Way to the Cliff", 1.7, 4, "frost"), DEB("Takes Your Feet", agility=-10, strength=-10), DOT("Black Sand in It", 0.4, sch="frost", d=4), DMG("Goes Back Out With You", 1.2, 3, "frost")),
     },
     encounters=_skull_table("The Black Beach", {"Broken Column": 2, "Skua": 3}, {
         "The Black Beach": {"Broken Column": 2, "Skua": 3},
         "The Home Field": {"Ewe Off the Hill": 5},
-        "The Sands": {"White Water": 4, "Skua": 2, "The Wave Nobody Counted": 0},
+        "The Sands": {"White Water": 4, "Skua": 2, "The Uncounted Wave": 0},
         "The Columns": {"Broken Column": 4, "The Third Troll": 0},
         "The Meltwater": {"White Water": 2, "Ewe Off the Hill": 3}}),
     weights={},
@@ -6473,7 +6473,7 @@ ZONES["The Black Beach"] = dict(
             ("Basalt-Column Greaves", "legs", "of the Bear", "They're six-sided, and you can't get the pair the wrong way round.", "mail", None),
             ("Shipyard Rope Belt", "waist", "of the Monkey", "It'd go around you eleven times.", "leather", None),
         ],
-        "The Wave Nobody Counted": [
+        "The Uncounted Wave": [
             ("Black-Sand Slippers", "feet", "of the Prophet", "You'll be shaking it out for years.", "cloth", None),
             ("Surf-Watcher's Hood", "head", "of the Owl", "You don't turn your back on it. Everybody who lives here says that.", "cloth", None),
             ("Skerry Shard Dagger", "main_hand", "of the Tiger", "It's as black as a tooth, and it's a good deal sharper.", None, "dagger"),
@@ -6489,7 +6489,7 @@ ZONES["The Sixteen Lakes"] = dict(
         "Wolf Off the Ridge": _creature("beast_fast", _SL[0], False, "az_timber_wolf", DMG("Bite"), DOT("Doesn't Let Go", 0.35, sch="physical"), DMG("From the Other Side", 1.4, 3)),
         "Lake-Bottom Crayfish": _creature("beast_large", _SL[0], False, "cs_pool_crayfish", DMG("Pinches"), BUF("Lime on Its Back", armor=45), DEB("Has You by the Boot", agility=-10)),
         "Spill": _creature("elemental_caster", _SL[1], False, "cs_water_wisp", DMG("Over the Sill", sch="frost"), DMG("Finds the Gap", 1.5, 3, "frost"), DEB("Wet Moss", agility=-11)),
-        "The Sill That Gave Way": _creature("elemental_bruiser", _SL[1], True, "cs_moss_golem",
+        "The Broken Sill": _creature("elemental_bruiser", _SL[1], True, "cs_moss_golem",
             DMG("Lime and Moss"), DMG("The Whole Lake Behind It", 1.8, 4, "frost"), BUF("Grows Back", armor=70, magic_resistance=40), DEB("Knee-Deep and Rising", agility=-14), DMG("A Tree Comes With It", 1.2, 3)),
         "Leaf-Fall": _creature("elemental_caster", _SL[1], True, "sk_wind_wyrm",
             DMG("Down the Valley", sch="nature"), DMG("Every Leaf at Once", 1.7, 3, "nature"), DEB("You Can't See the Boards", agility=-14, intellect=-14), DOT("Cold Off the Tops", 0.45, sch="nature", d=4), DMG("Turns at the Falls", 1.2, 4, "nature")),
@@ -6499,10 +6499,10 @@ ZONES["The Sixteen Lakes"] = dict(
         "The Lower Boards": {"Lake-Bottom Crayfish": 4, "Spill": 2},
         "The Beeches": {"Bear in the Beeches": 4, "Leaf-Fall": 0},
         "The Middle Lakes": {"Spill": 4, "Lake-Bottom Crayfish": 2},
-        "The Upper Lake": {"Wolf Off the Ridge": 3, "Spill": 2, "The Sill That Gave Way": 0}}),
+        "The Upper Lake": {"Wolf Off the Ridge": 3, "Spill": 2, "The Broken Sill": 0}}),
     weights={},
     loot={
-        "The Sill That Gave Way": [
+        "The Broken Sill": [
             ("Travertine Wall", "off_hand", "of the Defender", "It's a leaf, and then it's a leaf with lime on it, and then it's a dam. It takes about a year to a finger's width.", None, "shield"),
             ("Moss-Grown Hauberk", "chest", "of the Hunt", "It's still growing.", "mail", None),
             ("Board-Walker's Boots", "feet", "of the Monkey", "The boards don't have a rail. You get to like it.", "leather", None),
@@ -6564,7 +6564,7 @@ ZONES["The Skeleton Coast"] = dict(
         "Fog Off the Benguela": _creature("elemental_caster", _SC[1], False, "sk_cloud_elemental", DMG("Cold and Wet", sch="frost"), DEB("You've Lost the Sea", agility=-13, intellect=-12), DOT("Salt on Everything", 0.4, sch="frost")),
         "The Master of the Eduard": _creature("undead_caster", _SC[1], True, "cv_drowned_keeper",
             DMG("Rings the Bell", sch="shadow"), DMG("Four Hundred Yards of Sand", 1.8, 4, "shadow"), DEB("Nobody's Coming", strength=-18, spirit=-18), DOT("Fog in the Lungs", 0.5, sch="shadow", d=4), DMG("Fires a Rocket", 1.3, 3, "fire")),
-        "The Iron That Fell": _creature("elemental_bruiser", _SC[1], True, "ab_slag_colossus",
+        "The Fallen Iron": _creature("elemental_bruiser", _SC[1], True, "ab_slag_colossus",
             DMG("Sixty Tons"), DMG("Comes Down Again", 1.9, 4, "fire"), BUF("Hasn't Got a Scratch on It", armor=90, magic_resistance=50), DEB("Pulls at Your Buckles", agility=-18), DMG("Still Hot in the Middle", 1.3, 3, "fire")),
     },
     encounters=_skull_table("The Skeleton Coast", {"Strandwolf": 3, "Black-Backed Jackal": 3}, {
@@ -6572,7 +6572,7 @@ ZONES["The Skeleton Coast"] = dict(
         "The Gravel Plain": {"Black-Backed Jackal": 4},
         "The Fog Line": {"Hand Off the Eduard": 3, "Fog Off the Benguela": 3, "The Master of the Eduard": 0},
         "The Colony": {"Strandwolf": 4, "Black-Backed Jackal": 3},
-        "The Iron That Fell": {"Black-Backed Jackal": 2, "The Iron That Fell": 0},
+        "The Fallen Iron": {"Black-Backed Jackal": 2, "The Fallen Iron": 0},
         "The Roaring Dunes": {"Fog Off the Benguela": 3, "Strandwolf": 2}}),
     weights={},
     loot={
@@ -6583,7 +6583,7 @@ ZONES["The Skeleton Coast"] = dict(
             ("Middle Watch Oilskin", "back", "of the Monkey", "He'd felt her touch at ten past four, and he'd thought that it was a whale.", None, None),
             ("Last Signal Rocket", "ranged", "of the Invoker", "He kept one back. They always keep one back.", None, "wand"),
         ],
-        "The Iron That Fell": [
+        "The Fallen Iron": [
             ("Star-Iron Breastplate", "chest", "of the Champion", "A farmer found it with his plow. It was eighty thousand years after it landed, and nobody had moved it since.", "mail", None),
             ("Sky-Metal Gauntlets", "hands", "of the Defender", "There isn't any crater. It must have come in very low and very flat, like a stone off a pond.", "mail", None),
             ("Meteorite Splitter", "two_hand", "of the Bear", "People have tried to cut a piece off to take home. You can see where they gave up.", None, "axe_2h"),
@@ -6597,21 +6597,21 @@ ZONES["The Tsingy"] = dict(
     creatures={
         "Sifaka on the Points": _creature("beast_fast", _TS[0], False, "wt_powder_monkey", DMG("Kicks Off You", 0.95), DEB("Throws Fruit", agility=-14), DMG("Jumps Thirty Feet", 1.5, 3)),
         "Leaf-Tailed Gecko": _creature("beast_fast", _TS[0], False, "wt_bark_lizard", DMG("Bites"), DMG("Was the Tree All Along", 1.6, 3), DEB("Red Mouth", spirit=-12, strength=-12)),
-        "Blade That Snapped": _creature("elemental_bruiser", _TS[0], False, "golem_stone_4", DMG("Edge"), DOT("Cuts Through the Boot", 0.45, sch="physical"), BUF("Limestone Teeth", armor=60)),
+        "Snapped Blade": _creature("elemental_bruiser", _TS[0], False, "golem_stone_4", DMG("Edge"), DOT("Cuts Through the Boot", 0.45, sch="physical"), BUF("Limestone Teeth", armor=60)),
         "Crocodile in the Cave River": _creature("beast_large", _TS[1], False, "crocolisk_2", DMG("Clamps"), DMG("Rolls", 1.6, 3), DEB("Two Eyes in the Dark", agility=-15)),
         "Fossa": _creature("beast_fast", _TS[1], False, "panther_1", DMG("Claws", 1.05), DMG("Head First Down the Trunk", 1.6, 3), DOT("By the Scruff", 0.4, sch="physical")),
         "The Vorompatra": _creature("beast_large", _TS[1], True, "cv_running_bird",
             DMG("Kick"), DMG("Ten Feet Tall", 1.9, 4), BUF("Sitting on an Egg", attack_power=26, armor=50), DEB("Booms", intellect=-20, strength=-20), DMG("Runs Straight Over You", 1.3, 3)),
-        "The Stone You Walk on Tiptoe": _creature("elemental_bruiser", _TS[1], True, "mar_deepstone_behemoth",
+        "The Balancing Stone": _creature("elemental_bruiser", _TS[1], True, "mar_deepstone_behemoth",
             DMG("A Thousand Points"), DMG("The Whole Row of Them", 1.8, 4), DOT("Through the Sole", 0.55, sch="physical", d=4), BUF("Rings When It's Hit", armor=85, magic_resistance=55), DMG("The Gap Closes", 1.3, 3)),
     },
-    encounters=_skull_table("The Tsingy", {"Blade That Snapped": 3, "Leaf-Tailed Gecko": 3}, {
-        "The Tsingy": {"Blade That Snapped": 3, "Leaf-Tailed Gecko": 3},
+    encounters=_skull_table("The Tsingy", {"Snapped Blade": 3, "Leaf-Tailed Gecko": 3}, {
+        "The Tsingy": {"Snapped Blade": 3, "Leaf-Tailed Gecko": 3},
         "The Foot of the Blades": {"Leaf-Tailed Gecko": 4},
         "The Lower Cracks": {"Fossa": 3, "Leaf-Tailed Gecko": 3},
         "The Hanging Forest": {"Sifaka on the Points": 5, "Fossa": 2, "The Vorompatra": 0},
         "The Blue Hole": {"Crocodile in the Cave River": 4},
-        "The High Points": {"Blade That Snapped": 4, "Sifaka on the Points": 2, "The Stone You Walk on Tiptoe": 0}}),
+        "The High Points": {"Snapped Blade": 4, "Sifaka on the Points": 2, "The Balancing Stone": 0}}),
     weights={},
     loot={
         "The Vorompatra": [
@@ -6621,7 +6621,7 @@ ZONES["The Tsingy"] = dict(
             ("Runner's Leggings", "legs", "of the Tiger", "She was only seen off a few hundred years ago, and that's hardly any time.", "leather", None),
             ("Nest-Straw Girdle", "waist", "of the Prophet", "It's still warm on the one side.", "cloth", None),
         ],
-        "The Stone You Walk on Tiptoe": [
+        "The Balancing Stone": [
             ("Tiptoe Boots", "feet", "of the Assassin", "That's what the name means. It's the only way that you can walk on it.", "leather", None),
             ("Karst-Blade Glaive", "two_hand", "of the Hunt", "The rain did it. Rain did all of it.", None, "polearm"),
             ("Ringing-Stone Helm", "head", "of the Champion", "If you knock on it, it gives you a note, and it's an A.", "mail", None, "epic"),
@@ -6700,7 +6700,7 @@ def homebrew_hidden_quests_4():
           "Hold a stick up above your head. The skua goes for the highest thing, and you'd sooner it was the stick.",
           "Let me see. That's a thumb, and that's a cuff, and that's most of a left hand. I can work with that.\n\nI've counted the sheep through the gate, and there are eighty-three. There weren't eighty-three. I'm not going to argue with it.\n\nYou'll take a pair, when they're done. They won't match.",
           R(_BB[0], ("Mismatched Mittens", "hands", "of the Prophet", "cloth", None, "Cloth Gloves (Int/Spi/Healing)"), ("Sheep Gate Latch", "main_hand", "of the Champion", None, "mace_1h", "Mace (Str/Sta)"), ("Round-Up Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)")), nxt="hz_blackbeach_wave"),
-        Q("hz_blackbeach_wave", "Don't Turn Your Back", "hz_blackbeach_gudrun", b, _BB[1], [_K("The Wave Nobody Counted", 1), _K("White Water", 5)],
+        Q("hz_blackbeach_wave", "Don't Turn Your Back", "hz_blackbeach_gudrun", b, _BB[1], [_K("The Uncounted Wave", 1), _K("White Water", 5)],
           "People come here to take pictures. They come in a bus, and they've got the wrong shoes on, and they walk down to the edge with their backs to it so as to be in the picture. I've told them. There's a sign. You get six ordinary ones, and they come up to there, and you think that you've got the measure of it. Then there's one that nobody counted, and it comes all the way to the cliff. "
           "It took my brother's dog, and it very nearly had my brother. We were lucky. Since we came down here that one's stopped going back out again. It stays on the sands, and it goes up and down, and it's looking for somebody who isn't paying attention. I can't bring the sheep along the beach road while it's there. You look as though you'd pay attention.",
           "Watch it the whole time. When it goes out a long way, that's when it's coming.",
@@ -6725,7 +6725,7 @@ def homebrew_hidden_quests_4():
           "It comes down the valley, and it turns when it gets to the falls. Be standing somewhere else by then.",
           "Do you hear how quiet it is? It's only one or two of them coming down, one at a time, the way that they should.\n\nI'm going to put the chain on the gate. I haven't got a sister to go to, not down here, but I'm going to put it on anyway.\n\nThen it'll snow. I'd forgotten that it did that. The falls freeze, and you can walk behind them.",
           R(_SL[1], ("Chain Across the Gate", "neck", "of the Champion", None, None, "Necklace (Str/Sta)"), ("End-of-October Cloak", "back", "of the Sorcerer", None, None, "Cloak (Int/SP/Crit)"), ("Bear-Asleep Mantle", "shoulder", "of the Monkey", "leather", None, "Leather Shoulders (Agi/Sta)")), nxt="hz_lakes_sill", elite=True),
-        Q("hz_lakes_sill", "The Black Queen's Rain", "hz_lakes_dragica", l, _SL[1], [_K("The Sill That Gave Way", 1), _K("Wolf Off the Ridge", 5)],
+        Q("hz_lakes_sill", "The Black Queen's Rain", "hz_lakes_dragica", l, _SL[1], [_K("The Broken Sill", 1), _K("Wolf Off the Ridge", 5)],
           "There weren't always lakes. My grandmother told it like this. There was a river, and it dried up, and the animals were dying, and everybody prayed for rain. The Black Queen came down off the mountain with all of her people. She took pity on them, and there was thunder, and it rained for days, and when it had finished there were sixteen lakes. She'd left them behind her, like a present. "
           "The top one holds up all the rest of them. If its dam goes, then it takes the next, and that one takes the next. And I went up there this morning, and the dam had got up. It's four thousand years of moss and stone, and it's standing on the bank, and it's got the lake leaning on its back. It's not a wicked thing. I think that it's worn out with holding. The wolves have gone up there as well, for the fish that it's spilling.",
           "Don't get below it. Whatever you do to it, you do it from the side.",
@@ -6763,14 +6763,14 @@ def homebrew_hidden_quests_4():
           "He'll put a rocket up. Look at the ground when he does it, or you'll not see anything else for a minute.",
           "'Four in the morning. Fog, and no soundings. I believe we are well clear of the land.' That's in a very neat hand.\n\nI've read out all of the names. There were nineteen, and I read them twice, and I gave the position. I said that it was a long way from anywhere, but that there's a road now.\n\nThey went past me at sundown, all of them together. They were walking along it. One of the young ones said that it was a good road.",
           R(_SC[1], ("Master's Copybook", "off_hand", "of the Invoker", None, "tome", "Off-Hand (Int/SP)"), ("Wheelhouse Mantle", "shoulder", "of the Prophet", "cloth", None, "Cloth Shoulders (Int/Spi/Healing)"), ("Nineteen Names Pendant", "neck", "of the Champion", None, None, "Necklace (Str/Sta)")), nxt="hz_skeleton_iron", elite=True),
-        Q("hz_skeleton_iron", "The Heaviest Thing There Is", "hz_skeleton_petrus", s, _SC[1], [_K("The Iron That Fell", 1), _K("Fog Off the Benguela", 4)],
+        Q("hz_skeleton_iron", "The Heaviest Thing There Is", "hz_skeleton_petrus", s, _SC[1], [_K("The Fallen Iron", 1), _K("Fog Off the Benguela", 4)],
           "My uncle was a guide at the farm where they found the big one. You know, the meteorite. It's the largest in the world, and it's as big as a van, and it's flat on the top. It's solid iron. A man was plowing with an ox, and the plow stopped dead with a screech. He'd have been cross! It'd been lying there for eighty thousand years, and it was one hand below the grass. My uncle used to let the children climb up on it. "
           "Well, it's here. I don't know how. I'd say that when they were picking us up it was simply too heavy to put anywhere on purpose. It's at the end of my road, and it's hot, and it lifts up and it drops, and each time it drops I lose fifty meters. The grader's compass points straight at it. I've nothing big enough to move it, and nor did anybody else, ever. Will you go and have a word?",
           "Take off anything loose that's made of iron, and put it in your pack. Then sit on your pack.",
           "It's sitting down. I put my hand flat on it, and it's gone cold, and you can see your face.\n\nI've finished the road off there. I've made a bit of a circle, so that you can turn a car, and I've put a bench. It isn't Terrace Bay. But a road's got to go to something.\n\nI climbed up on it. My uncle never let me do that. He said that I was too big.",
           R(_SC[1], ("Dead End Sign", "off_hand", "of the Defender", None, "shield", "Shield (Str/Sta)"), ("Homing Compass Ring", "ring", "of the Sorcerer", None, None, "Ring (Int/SP/Crit)"), ("Turning-Circle Greaves", "legs", "of the Bear", "mail", None, "Mail Legs (Str/Sta)")), elite=True),
         # ------------------------------------------------------------------------------------- the Tsingy
-        Q("hz_tsingy_rope", "Slowly, Slowly", "hz_tsingy_hery", t, _TS[0], [_F("tsingy_rope", 6), _K("Blade That Snapped", 5)],
+        Q("hz_tsingy_rope", "Slowly, Slowly", "hz_tsingy_hery", t, _TS[0], [_F("tsingy_rope", 6), _K("Snapped Blade", 5)],
           "I was a guide. You put a harness on people, and you clip them to the wire, and you take them through the middle of it. There are ladders, and there are bridges, and there's one place where you've got to take off your pack and breathe out. They all say the same thing when they get to the top. They don't say anything. It was the sea floor once, and the rain's been sharpening it ever since. "
           "The night that it happened, I'd left my harness on a hook, and in the morning I'd still got the hook. The bridges have come down. I want to put them back, for the ones who live on the top. There's a whole forest up there, and it can't get to the other half. The sifakas have been cutting up my rope to play with. They don't mean anything by it. The rock does, though. There's pieces that have snapped off, and they've gone looking for people to stand on.",
           "You put the whole foot down flat, and then you put the weight on it. Don't ever grab. You'd open your hand.",
@@ -6788,7 +6788,7 @@ def homebrew_hidden_quests_4():
           "She'll give you one warning. It's very low, and you'll feel it in your stomach.",
           "She's sat back down on it? And she let you walk away? Then I'll not go near her, and I'll not tell a soul.\n\nI've been thinking about that shop. He wanted four hundred thousand for it, and it was empty. I used to stand and look at it on my way to work.\n\nThis one isn't empty. I put my ear to the ground, over behind the big tree. You can hear it tapping.",
           R(_TS[1], ("Tapping Pendant", "neck", "of the Physician", None, None, "Necklace (Int/Spi/Healing)"), ("Fossa-Claw", "main_hand", "of the Tiger", None, "fist_weapon", "Fist (Str/Agi)"), ("Seat of Hery's Trousers", "legs", "of the Champion", "mail", None, "Mail Legs (Str/Sta)")), nxt="hz_tsingy_stone", elite=True),
-        Q("hz_tsingy_stone", "Where You Walk on Tiptoe", "hz_tsingy_hery", t, _TS[1], [_K("The Stone You Walk on Tiptoe", 1)],
+        Q("hz_tsingy_stone", "Where You Walk on Tiptoe", "hz_tsingy_hery", t, _TS[1], [_K("The Balancing Stone", 1)],
           "If you hit it, it rings. Go on, that one there, with your knuckle. Every blade's got a different note, and if you know them you can find your way in the dark. My father taught it to me. He'd stand at the bottom, and he'd say, 'Where are you?' and I'd knock, and he'd know. "
           "There's one up on the high points that's wrong. It's a whole row of them, all joined together at the root, and it's been moving over at night and shutting the cracks. It shut the one that goes to the hanging forest. If it shuts the rest, then that's the sifakas on one side and their fruit on the other. I've knocked on it, and it doesn't ring, it growls. I'd put the last bridge up tomorrow, if I could be sure that there'd be another side to tie it to.",
           "Don't go in between two of them, not even for a second. You'll hear it change its note before it closes.",
@@ -6829,7 +6829,7 @@ ZONES["The Valley of Doves"] = dict(
     kind="skull", parent="The Red Lagoon", levels=_VD,
     creatures={
         "Kite Over the Orchard": _creature("beast_fast", _VD[0], False, "vulture_3", DMG("Rakes", 0.95), DMG("Folds Up and Falls", 1.6, 3), DEB("Between You and the Sun", agility=-15)),
-        "Shepherd's Dog, Alone": _creature("beast_fast", _VD[0], False, "sdb_kennel_hound", DMG("Bites", 1.05), BUF("Spiked Collar", armor=55), DMG("Has You Down", 1.5, 3)),
+        "Lost Sheepdog": _creature("beast_fast", _VD[0], False, "sdb_kennel_hound", DMG("Bites", 1.05), BUF("Spiked Collar", armor=55), DMG("Has You Down", 1.5, 3)),
         "Tufa Walker": _creature("elemental_bruiser", _VD[0], False, "golem_stone_3", DMG("Soft Stone"), DMG("The Hat Comes Off", 1.6, 3), BUF("Ash and Rain", armor=65)),
         "Nose-Horned Viper": _creature("beast_fast", _VD[1], False, "serpent_2", DMG("Strikes"), DOT("Venom in the Heel", 0.45, sch="nature"), DEB("Under the Vine", agility=-16)),
         "The Oldest Chimney": _creature("elemental_bruiser", _VD[1], True, "mountain_giant_sandstone",
@@ -6839,10 +6839,10 @@ ZONES["The Valley of Doves"] = dict(
     },
     encounters=_skull_table("The Valley of Doves", {"Tufa Walker": 3, "Kite Over the Orchard": 3}, {
         "The Valley of Doves": {"Tufa Walker": 3, "Kite Over the Orchard": 3},
-        "The Orchard": {"Kite Over the Orchard": 4, "Shepherd's Dog, Alone": 2},
+        "The Orchard": {"Kite Over the Orchard": 4, "Lost Sheepdog": 2},
         "The Pigeon Houses": {"Nose-Horned Viper": 5},
         "The Leaning Chimneys": {"Tufa Walker": 4, "The Oldest Chimney": 0},
-        "The Painted Room": {"Shepherd's Dog, Alone": 3, "Nose-Horned Viper": 2},
+        "The Painted Room": {"Lost Sheepdog": 3, "Nose-Horned Viper": 2},
         "The High Bowl": {"Tufa Walker": 3, "Kite Over the Orchard": 2, "The Rain That Cut the Valley": 0}}),
     weights={},
     loot={
@@ -6865,36 +6865,36 @@ ZONES["The Valley of Doves"] = dict(
 ZONES["Eighteen Floors Down"] = dict(
     kind="frontier", frontier_type="open", parent="The Valley of Doves", region="The Red Lagoon", levels=_EF,
     creatures={
-        "Cellar Spider, Eleventh Floor": _creature("beast_fast", _EF[0], False, "spider_4", DMG("Fangs"), DOT("Very Old Venom", 0.45, sch="nature"), DEB("Web Over the Stair", agility=-18)),
+        "Deep Cellar Spider": _creature("beast_fast", _EF[0], False, "spider_4", DMG("Fangs"), DOT("Very Old Venom", 0.45, sch="nature"), DEB("Web Over the Stair", agility=-18)),
         "Granary Rat": _creature("beast_fast", _EF[0], False, "rat_plague_2", DMG("Gnaws", 0.95), DMG("There's Always Another One", 1.5, 3), BUF("Fat on Barley", armor=50)),
-        "Oil Lamp, Still Going": _creature("elemental_caster", _EF[0], False, "tf_cold_store_wisp", DMG("Spits", sch="fire"), DOT("Hot Oil", 0.45, sch="fire"), DEB("Smoke With Nowhere to Go", intellect=-18, spirit=-18)),
-        "Knock From the Other Side": _creature("undead_caster", _EF[1], False, "cs_hollow_shade", DMG("Three Knocks", sch="shadow"), DMG("Says It's Your Brother", 1.6, 3, "shadow"), DEB("Don't Open It", spirit=-20, strength=-18)),
+        "Undying Oil Lamp": _creature("elemental_caster", _EF[0], False, "tf_cold_store_wisp", DMG("Spits", sch="fire"), DOT("Hot Oil", 0.45, sch="fire"), DEB("Smoke With Nowhere to Go", intellect=-18, spirit=-18)),
+        "Ghostly Knock": _creature("undead_caster", _EF[1], False, "cs_hollow_shade", DMG("Three Knocks", sch="shadow"), DMG("Says It's Your Brother", 1.6, 3, "shadow"), DEB("Don't Open It", spirit=-20, strength=-18)),
         "Outrider in the Air Shaft": _creature("undead_warrior", _EF[1], False, "hb_unburied_rider", DMG("Lance"), DMG("Finds the Way In", 1.6, 3), DEB("Hoofbeats Overhead", agility=-20)),
-        "The Stone That Shuts": _creature("elemental_bruiser", _EF[1], True, "sr_boss_root_sentinel",
+        "The Closing Stone": _creature("elemental_bruiser", _EF[1], True, "sr_boss_root_sentinel",
             DMG("Half a Ton"), DMG("Rolls Across", 1.9, 4), BUF("Only Opens From the Inside", armor=110, magic_resistance=70), DEB("Your Hand's in the Slot", agility=-24, strength=-24), DMG("Grinds in the Groove", 1.3, 3)),
-        "What They Went Down There to Get Away From": _creature("undead_warrior", _EF[1], True, "strat_deathcharger",
+        "The Pale Horseman": _creature("undead_warrior", _EF[1], True, "strat_deathcharger",
             DMG("Dust on the Road"), DMG("All of Them at a Gallop", 1.9, 4, "shadow"), DEB("They've Seen Your Smoke", agility=-24, spirit=-24), DOT("Burns the Orchard First", 0.55, sch="fire", d=4), DMG("Comes Back Every Summer", 1.3, 3)),
     },
-    encounters=_skull_table("Eighteen Floors Down", {"Granary Rat": 3, "Cellar Spider, Eleventh Floor": 3}, {
-        "Eighteen Floors Down": {"Granary Rat": 3, "Cellar Spider, Eleventh Floor": 3},
-        "The First Kitchen": {"Granary Rat": 4, "Oil Lamp, Still Going": 2},
+    encounters=_skull_table("Eighteen Floors Down", {"Granary Rat": 3, "Deep Cellar Spider": 3}, {
+        "Eighteen Floors Down": {"Granary Rat": 3, "Deep Cellar Spider": 3},
+        "The First Kitchen": {"Granary Rat": 4, "Undying Oil Lamp": 2},
         "The Stables": {"Outrider in the Air Shaft": 4},
         "The Wine Press": {"Granary Rat": 5},
-        "The Schoolroom": {"Oil Lamp, Still Going": 5},
-        "The Crossways": {"Knock From the Other Side": 3, "Cellar Spider, Eleventh Floor": 2, "The Stone That Shuts": 0},
-        "The Well": {"Cellar Spider, Eleventh Floor": 5},
-        "The Chapel": {"Knock From the Other Side": 4},
-        "The Eighteenth Floor": {"Outrider in the Air Shaft": 3, "Knock From the Other Side": 2, "What They Went Down There to Get Away From": 0}}),
+        "The Schoolroom": {"Undying Oil Lamp": 5},
+        "The Crossways": {"Ghostly Knock": 3, "Deep Cellar Spider": 2, "The Closing Stone": 0},
+        "The Well": {"Deep Cellar Spider": 5},
+        "The Chapel": {"Ghostly Knock": 4},
+        "The Eighteenth Floor": {"Outrider in the Air Shaft": 3, "Ghostly Knock": 2, "The Pale Horseman": 0}}),
     weights={},
     loot={
-        "The Stone That Shuts": [
+        "The Closing Stone": [
             ("Vault Door Shield", "off_hand", "of the Defender", "There's a hole in the middle for a spear, and for having a look.", None, "shield", "epic"),
             ("Groove-Worn Greaves", "legs", "of the Champion", "They only bend the one way.", "plate", None),
             ("Doorkeeper's Belt", "waist", "of the Bear", "It took four people to shut it, and she was one of them.", "plate", None),
             ("Miller's Gloves", "hands", "of the Hunt", "It was the same men who did the millstones.", "mail", None),
             ("Peephole Lens Pendant", "neck", "of the Owl", "You hold it up, and you wait until they've gone by.", None, None),
         ],
-        "What They Went Down There to Get Away From": [
+        "The Pale Horseman": [
             ("Horseless Bridle Ring", "ring", "of the Assassin", "It still jingles, about an hour before dark.", None, None),
             ("Raider's Long Coat", "chest", "of the Tiger", "It's got pockets for other people's spoons.", "leather", None),
             ("Lance of the Next Summer", "two_hand", "of the Hunt", "There was always one.", None, "polearm", "epic"),
@@ -6908,7 +6908,7 @@ NPCS["hz_doves_zeynep"] = dict(name="Zeynep Kaya, Dove-Keeper", zone="The Valley
 NPCS["hz_eighteen_eleni"] = dict(name="Eleni Sarafoglou", zone="Eighteen Floors Down", race="human", gender="female", variant=60,
                                  greeting="Mind your head. They were all much smaller than you are. My mother said that you could tell who'd been born down here, because they'd duck when they came into a cathedral.")
 DROPS["Kite Over the Orchard"] = ("doves_ring", "Leg Ring", "It's a small brass one, off a pigeon, and it's got a number on it and a very tiny tulip.", 0.75)
-DROPS["Oil Lamp, Still Going"] = ("eighteen_slate", "School Slate", "Somebody's done the alphabet on it, twice, and the second go's a lot better.", 0.75)
+DROPS["Undying Oil Lamp"] = ("eighteen_slate", "School Slate", "Somebody's done the alphabet on it, twice, and the second go's a lot better.", 0.75)
 NODE_PARENT.update({"The Valley of Doves": "red_lagoon", "Eighteen Floors Down": "red_lagoon"})
 HOMEBREW_LEVELS.update({"The Valley of Doves": list(_VD), "Eighteen Floors Down": list(_EF)})
 
@@ -6940,19 +6940,19 @@ def homebrew_hidden_quests_5():
           "They'll flare up when they see you. I think it's only that they're pleased to have somebody to be a light for.",
           "Alpha, beta, gamma. She's done her deltas backward. This one's in Turkish, that'd be the baker's girl.\n\nAnd that one's *hers*. She always put a bird in the corner. She put one in the corner of my school reports.\n\nI'm going to sit down for a minute.\n\nShe told me that she'd left it on the desk, because she was coming back on the Monday.",
           R(_EF[0], ("Caged Songbird", "off_hand", "of the Physician", None, "tome", "Off-Hand (Int/Spi/Healing)"), ("Schoolroom Slippers", "feet", "of the Sorcerer", "cloth", None, "Cloth Boots (Int/SP/Crit)"), ("Goat-Bell Collar", "neck", "of the Defender", None, None, "Necklace (Sta/Def)")), nxt="hz_eighteen_well"),
-        Q("hz_eighteen_well", "The Wells at the Bottom", "hz_eighteen_eleni", e, _EF[0] + 1, [_K("Cellar Spider, Eleventh Floor", 6), _K("Oil Lamp, Still Going", 4)],
+        Q("hz_eighteen_well", "The Wells at the Bottom", "hz_eighteen_eleni", e, _EF[0] + 1, [_K("Deep Cellar Spider", 6), _K("Undying Oil Lamp", 4)],
           "They were clever, you know. They'd got fifty air shafts, and they'd dug wells at the bottom that didn't go up to the top, so that nobody could put anything in the water. If you came from outside and you found the well up in the village, then you'd only found the one that they wanted you to find. My mother's job was the bucket. She was seven. "
           "I've come over thirsty. I've had half a bottle of water since Tuesday, and I've been saving it. The well's over to the east, past the wine press, and I can hear it. But there's webs right across the stair. They're so old that they've gone gray, and there's something that keeps mending them. I'm not frightened of a spider. I'm frightened of the stairs, and I'd like to have both of my hands for the wall.",
           "Knock on the wall as you go. They'd do that, so that everybody'd know that it was a neighbor.",
           "Give me your arm. How many's that? That's thirty-one, and I counted them all.\n\nIt's so cold! It tastes of pennies. She always said that the water in Thessaloniki tasted of nothing.\n\nThere's a groove in the stone here, right along the lip. That's from the rope. You put your finger in. That'll be hers, and it's everybody else's. It's about two thousand years of somebody's turn to do the bucket.",
           R(_EF[0] + 1, ("Rope-Worn Bracers", "wrist", "of the Champion", "plate", None, "Plate Bracers (Str/Sta)"), ("Turn-Taker's Ring", "ring", "of the Owl", None, None, "Ring (Int/Spi)"), ("Thirty-One Step Leggings", "legs", "of the Hunt", "mail", None, "Mail Legs (Agi/Int/AP)")), nxt="hz_eighteen_stone"),
-        Q("hz_eighteen_stone", "Only From the Inside", "hz_eighteen_eleni", e, _EF[1], [_K("The Stone That Shuts", 1), _K("Knock From the Other Side", 5)],
+        Q("hz_eighteen_stone", "Only From the Inside", "hz_eighteen_eleni", e, _EF[1], [_K("The Closing Stone", 1), _K("Ghostly Knock", 5)],
           "That's the door. It's a millstone, really. It's half a ton, and it stands in a slot, and you put your shoulder to it and it rolls across. You can't shift it from out there, there's nothing to get hold of. There's one on every floor. If they got through the first then you'd go down to the next and you'd shut that. "
           "It's shut now, it's rolled right across the middle of the crossways, and it won't let anybody by, and I think I know why. There are people knocking. I've heard them. They're on the other side, and they say that they're cousins, and that it's quite safe, and won't you come up. My mother told me about that. You never opened to a voice. You'd ask them for the name of the priest's dog. You'll need to send off the knockers, and then somebody's got to tell that stone that it can stand down.",
           "It's not stupid, it's only careful. Don't get between it and the wall.",
           "It rolled back by itself? It went right into its slot?\n\nIt'll have been waiting for somebody to say that it was over. Nobody'd told it. They'd gone up the last time, and everybody was so happy to see the sky, and they'd have run straight past.\n\nI asked them for the name of the dog. I couldn't help it. I put my mouth up to the hole in the middle, and I asked.\n\nThere was one who knew. It was very quiet, and it said, 'Karabas.' I've left that one alone.",
           R(_EF[1], ("Priest's Dog Tag", "neck", "of the Assassin", None, None, "Necklace (Agi/Hit/Crit)"), ("Stone Pusher's Shoulderpads", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def)"), ("Millstone Hammer", "main_hand", "of the Bear", None, "mace_2h", "Two-Hand Mace (Str/Sta)")), nxt="hz_eighteen_riders", elite=True),
-        Q("hz_eighteen_riders", "Every Summer", "hz_eighteen_eleni", e, _EF[1], [_K("What They Went Down There to Get Away From", 1), _K("Outrider in the Air Shaft", 4)],
+        Q("hz_eighteen_riders", "Every Summer", "hz_eighteen_eleni", e, _EF[1], [_K("The Pale Horseman", 1), _K("Outrider in the Air Shaft", 4)],
           "I used to ask her who it was that they were hiding from. She'd say, 'It depends which year.' There was always somebody. It'd be horses, and dust on the road, and they'd burn the orchard, and they'd stop for a week and then they'd go. They had different flags. She said that you never saw the flag, you only saw the dust. After a while it's not even an army anymore. It's just the thing that comes in the summer. "
           "It's got in. It's on the eighteenth floor. In two thousand years it hadn't got past the fifth! It's down there in the dark, with its horses, and there's nobody left for it to be after, and it's still looking. I'm the last one. I'm the last person alive who was ever told how to shut that door. I'd very much like to go home on the bus, and to be able to say that it's gone.",
           "It'll light something, and it'll wait for you to come out and look. Don't come out. Make it come in to you.",
@@ -6970,7 +6970,7 @@ ZONES["The Painted Dark"] = dict(
         "Miner in Red Ochre": _creature("humanoid_warrior", 45, False, "pd_red_miner", DMG("Painted Pick"), DMG("Steps Off the Wall", 1.5, 3), DEB("Wet Red Hand", sch="physical", armor=-45)),
         "Yellow Ram": _creature("beast_large", 45, False, "pd_ochre_ram", DMG("Six Legs of Kicking"), DMG("Comes Down the Hillside", 1.5, 3, "physical"), BUF("Another Coat", armor=80)),
         "Moth in Lamp Blue": _creature("elemental_caster", 45, False, "pd_blue_moth", DMG("Blue Dust", sch="magic"), DOT("In Your Eyes", 0.4), DEB("Around and Around", intellect=-22, agility=-18)),
-        "The First Thing She Drew": _creature("beast_fast", 46, True, "pd_first_drawing",
+        "The First Drawing": _creature("beast_fast", 46, True, "pd_first_drawing",
             DMG("Teeth, From Memory"), DMG("Runs Along the Wall", 1.9, 3), DOT("Drags You Down the Stone", 0.5, sch="physical", d=4),
             DEB("Smudged", sch="physical", agility=-26, attack_power=-30), BUF("Goes Back Over the Lines", armor=100)),
         "The Second Light": _creature("elemental_caster", 47, True, "pd_second_light",
@@ -6979,7 +6979,7 @@ ZONES["The Painted Dark"] = dict(
     },
     weights={"Miner in Red Ochre": 3, "Yellow Ram": 2, "Moth in Lamp Blue": 2},
     loot={
-        "The First Thing She Drew": [
+        "The First Drawing": [
             ("Spirit Hair Brush", "main_hand", "of the Invoker", "It's red as far as the handle, and there's a thumbprint.", None, "wand", "epic"),
             ("Ochre-Handed Gauntlets", "hands", "of the Champion", "She'd put her hand flat on the wall, and blow the red over it.", "plate", None),
             ("Dog Hair Coat", "chest", "of the Tiger", "It's the wrong color. She'd only ever felt it, after the lamps went.", "leather", None),

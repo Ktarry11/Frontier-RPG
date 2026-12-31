@@ -802,13 +802,13 @@ def drywhisker():
         "something has been keeping it warm since before there were kobolds in this mine.",
         requires_quests=["arc_dry_the_shift"], nxt="arc_dry_below"))
 
-    A.append(Q("arc_dry_below", "What They Dug Into", GATHROK, AC, 40, 40, "mine",
+    A.append(Q("arc_dry_below", "The Buried Flame", GATHROK, AC, 40, 40, "mine",
         "Overlord Gath'rok has the prospector's seam report, the Deathguard's whistle and the "
         "apothecary's shell temperatures on the same table, and the three of them say one "
         "thing.\n\nThe kobolds of Drywhisker walked past a decade of iron, every day, for three "
         "years, to keep digging toward something below the sump. They found it. Nothing that has "
         "come up out of that mine since is behaving like a kobold.",
-        [boss("What They Dug Into", DRY), k("Deep Seep", 8, DRY),
+        [boss("The Buried Flame", DRY), k("Deep Seep", 8, DRY),
          fetch("sump_floor_offering", 3)],
         "I am not going to dress this up. Three of my people have been down to the sump and one "
         "came back, and what he said when he got here was that the water is not the bottom.\n\n"

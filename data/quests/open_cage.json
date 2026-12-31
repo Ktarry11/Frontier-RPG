@@ -919,17 +919,17 @@
       "zone": "open_cage",
       "level_min": 16,
       "level_max": 18,
-      "description": "You needn't say it, Lettice came down and told me. I didn't believe her, and then I went up there without a basket, for the first time in eleven years, and I saw how it looked at me. My wife's name was Annis. She gave up her dinners for it, the winter before last. She said that it was only a baby. I'd like you to go into The Clutch, with as many friends as you can find, and I'd like you to put The Cuckoo, Who's Been Fed out of that nest. There's something else in there, by the yolk, and we've always called it What Was Going to Be a Bird. Be quick with that one, and don't be rough.",
+      "description": "You needn't say it, Lettice came down and told me. I didn't believe her, and then I went up there without a basket, for the first time in eleven years, and I saw how it looked at me. My wife's name was Annis. She gave up her dinners for it, the winter before last. She said that it was only a baby. I'd like you to go into The Clutch, with as many friends as you can find, and I'd like you to put The Cuckoo out of that nest. There's something else in there, by the yolk, and we've always called it the Half-Made Bird. Be quick with that one, and don't be rough.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "What Was Going to Be a Bird",
+          "target": "Half-Made Bird",
           "count": 1,
           "zone": "clutch"
         },
         {
           "type": "kill_boss",
-          "target": "The Cuckoo, Who's Been Fed",
+          "target": "The Cuckoo",
           "count": 1,
           "zone": "clutch"
         }
@@ -1699,7 +1699,7 @@
       "zone": "open_cage",
       "level_min": 14,
       "level_max": 16,
-      "description": "D'you hear that? It's that door. It swings a bit in the wind, and there's three hinges on it, and they've not had a drop of oil since it was hung. I can't sleep. Nobody can sleep, they've just stopped saying so. Now, there's an order to it, and folk always get it wrong. You start at the bottom one, because that's got the weight on it. Then it's the top, and then the middle. If you start at the top then it'll all drop an inch, and you'll be wearing it. And you'll want to clear out a Draught Under the Door or two, or they'll blow the oil straight back at you.",
+      "description": "D'you hear that? It's that door. It swings a bit in the wind, and there's three hinges on it, and they've not had a drop of oil since it was hung. I can't sleep. Nobody can sleep, they've just stopped saying so. Now, there's an order to it, and folk always get it wrong. You start at the bottom one, because that's got the weight on it. Then it's the top, and then the middle. If you start at the top then it'll all drop an inch, and you'll be wearing it. And you'll want to clear out a Chilly Draught or two, or they'll blow the oil straight back at you.",
       "objectives": [
         {
           "type": "steps",
@@ -1729,7 +1729,7 @@
         },
         {
           "type": "kill",
-          "target": "Draught Under the Door",
+          "target": "Chilly Draught",
           "count": 4,
           "zone": "open_cage"
         }
@@ -2560,11 +2560,11 @@
       "zone": "clutch",
       "level_min": 16,
       "level_max": 18,
-      "description": "I get asked about eggs, and I had a good look at the ones in that nest, back when it was new. There's one that I couldn't place. It isn't hers, and I don't think it's the cuckoo's. It's as round as a ball, and it's grey, and it rocks. I put my ear on it, and it was saying a word. I'm not going to tell you what the word was. It's been rolling round that side room for eleven years now, and it's flattened two of my nieces' husbands. I don't want it hatched, dear. Go in and see to Somebody Else's Egg before it does it by itself. There are Egg-Tippers in there as well, who learned it off the cuckoo. They've got nothing left to push, so they push each other. I'd see to a few of those.",
+      "description": "I get asked about eggs, and I had a good look at the ones in that nest, back when it was new. There's one that I couldn't place. It isn't hers, and I don't think it's the cuckoo's. It's as round as a ball, and it's grey, and it rocks. I put my ear on it, and it was saying a word. I'm not going to tell you what the word was. It's been rolling round that side room for eleven years now, and it's flattened two of my nieces' husbands. I don't want it hatched, dear. Go in and see to the Strange Egg before it does it by itself. There are Egg-Tippers in there as well, who learned it off the cuckoo. They've got nothing left to push, so they push each other. I'd see to a few of those.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "Somebody Else's Egg",
+          "target": "Strange Egg",
           "count": 1,
           "zone": "clutch"
         },
@@ -2877,11 +2877,11 @@
       "zone": "open_cage",
       "level_min": 16,
       "level_max": 18,
-      "description": "The Mayor had another meeting. I said 'cats', and this time they wrote it down. They've given me a budget. It's a ball of wool. I've thought about it, and what I think is that cats don't mind being shouted at, but they do mind being looked at by somebody who's bigger than they are, and I'm not. You've got a sword, or whatever that is, and you've got a way of standing. Would you go along the Perch, and up round the Hook, and see off every Cat That Got In that you come across?",
+      "description": "The Mayor had another meeting. I said 'cats', and this time they wrote it down. They've given me a budget. It's a ball of wool. I've thought about it, and what I think is that cats don't mind being shouted at, but they do mind being looked at by somebody who's bigger than they are, and I'm not. You've got a sword, or whatever that is, and you've got a way of standing. Would you go along the Perch, and up round the Hook, and see off every Stray Cat that you come across?",
       "objectives": [
         {
           "type": "kill",
-          "target": "Cat That Got In",
+          "target": "Stray Cat",
           "count": 5,
           "zone": "open_cage"
         }
@@ -3053,11 +3053,11 @@
       "zone": "open_cage",
       "level_min": 14,
       "level_max": 16,
-      "description": "Don't sit on that one. I've had to take back nine quilts this week, and it's the same every time. They get into bed, and it's lovely, and then they start to itch, and it's mites. They came in with her feathers, and they've been living on what's left, and they're big enough to have opinions. A hungry one's no trouble. It's when you meet a Red Mite, Full, that you want to worry. They go round, and they go shiny, and they lie in wait. Have a go at the ones by the big feather, before I run out of people who'll speak to me.",
+      "description": "Don't sit on that one. I've had to take back nine quilts this week, and it's the same every time. They get into bed, and it's lovely, and then they start to itch, and it's mites. They came in with her feathers, and they've been living on what's left, and they're big enough to have opinions. A hungry one's no trouble. It's when you meet a Fat Red Mite, that you want to worry. They go round, and they go shiny, and they lie in wait. Have a go at the ones by the big feather, before I run out of people who'll speak to me.",
       "objectives": [
         {
           "type": "kill",
-          "target": "Red Mite, Full",
+          "target": "Fat Red Mite",
           "count": 7,
           "zone": "open_cage"
         }
