@@ -1,165 +1,645 @@
 {
  "_comment": "What each recruit already knows when they join (Kyle, 31 Dec 2026: \"they can arrive with 1 main profession and maybe 1 secondary profession ... they'll never discard their main profession\"). [main, secondary or null], out of who they were on Earth. world/recruit_trades.py reads it. Asher isn't here: his kit's fixed.",
  "trades": {
-  "dan_warrior": ["blacksmithing", null],
-  "ama_priest": ["tailoring", "first_aid"],
-  "silas_rogue": ["leatherworking", null],
-  "rosa_hunter": ["skinning", "first_aid"],
-  "marco_paladin": ["engineering", null],
-  "sophia_mage": ["runecrafting", null],
-  "ryan_warlock": ["jewelcrafting", null],
-  "carolina_shaman": ["woodworking", "fishing"],
-  "amber_druid": ["herbalism", "first_aid"],
-  "marcus_stormbringer": ["engineering", null],
-  "ivan_warrior": ["blacksmithing", "cooking"],
-  "owen_cultist": ["leatherworking", null],
-  "mateo_starcaller": ["engineering", null],
-  "pasang_primalist": ["leatherworking", "first_aid"],
-  "haruto_runemaster": ["runecrafting", null],
-  "liam_suncleric": ["alchemy", "first_aid"],
-  "marta_tinker": ["engineering", "cooking"],
-  "callum_venomancer": ["alchemy", null],
-  "emre_rogue": ["engineering", null],
-  "bakyt_hunter": ["leatherworking", "first_aid"],
-  "henrik_mage": ["blacksmithing", null],
-  "anjali_druid": ["herbalism", "cooking"],
-  "hana_shaman": ["woodworking", "fishing"],
-  "kesten_the_catalogued": ["enchanting", null],
-  "tarek_templar": ["engineering", null],
-  "fiona_witchhunter": ["jewelcrafting", null],
-  "pavlo_knight": ["runecrafting", null],
-  "junseo_reaper": ["blacksmithing", null],
-  "minh_chronomancer": ["enchanting", null],
-  "alonso_pyromancer": ["alchemy", null],
-  "delroy_witchdoctor": ["herbalism", "cooking"],
-  "imelda_primalist": ["leatherworking", "fishing"],
-  "tomas_warrior": ["woodworking", null],
-  "eino_barbarian": ["woodcutting", "first_aid"],
-  "ziad_felsworn": ["alchemy", "first_aid"],
-  "pieter_guardian": ["leatherworking", "first_aid"],
-  "esteban_bloodmage": ["tailoring", "first_aid"],
-  "kiet_rogue": ["tailoring", "cooking"],
-  "stelios_necromancer": ["tailoring", null],
-  "ratih_ranger": ["herbalism", "first_aid"],
-  "kourosh_mage": ["runecrafting", null],
-  "driss_shaman": ["leatherworking", "first_aid"],
-  "marisol_priest": ["alchemy", "first_aid"],
-  "diego_tinker": ["engineering", null],
-  "freja_priest": ["herbalism", "first_aid"],
-  "sondre_stormbringer": ["woodworking", "fishing"],
-  "berat_tinker": ["jewelcrafting", null],
-  "matias_reaper": ["leatherworking", null],
-  "giorgi_primalist": ["skinning", "cooking"],
-  "camille_ranger": ["engineering", null],
-  "orlando_witchdoctor": ["alchemy", null],
-  "adrian_templar": ["tailoring", null],
-  "saoirse_starcaller": ["woodworking", null],
-  "nicolas_bloodmage": ["alchemy", "first_aid"],
-  "ileana_necromancer": ["woodworking", null],
-  "thiago_paladin": ["alchemy", "first_aid"],
-  "skye_pyromancer": ["woodcutting", "first_aid"],
-  "vuk_knight": ["alchemy", "cooking"],
-  "khalid_hunter": ["leatherworking", null],
-  "karim_felsworn": ["mining", "first_aid"],
-  "osvaldo_warlock": ["blacksmithing", null],
-  "bashir_witchhunter": ["mining", null],
-  "gianluca_guardian": ["engineering", "cooking"],
-  "elias_suncleric": ["blacksmithing", null],
-  "rui_cultist": ["tailoring", "fishing"],
-  "nizar_chronomancer": ["runecrafting", null],
-  "yusuf_venomancer": ["alchemy", null],
-  "rhys_ranger": ["leatherworking", null],
-  "gunnar_barbarian": ["alchemy", "cooking"],
-  "reka_necromancer": ["tailoring", null],
-  "ramiro_primalist": ["mining", null],
-  "graham_warlock": ["herbalism", "first_aid"],
-  "elie_bloodmage": ["alchemy", "first_aid"],
-  "bruno_templar": ["leatherworking", null],
-  "joaquin_suncleric": ["woodworking", null],
-  "astrid_starcaller": ["enchanting", "first_aid"],
-  "luka_stormbringer": ["woodworking", "fishing"],
-  "zofia_cultist": ["tailoring", null],
-  "omar_venomancer": ["alchemy", null],
-  "santiago_runemaster": ["runecrafting", null],
-  "emiliano_pyromancer": ["engineering", null],
-  "isla_witchhunter": ["skinning", "first_aid"],
-  "dale_reaper": ["blacksmithing", "cooking"],
-  "mohammed_chronomancer": ["herbalism", "cooking"],
-  "lucia_suncleric": ["enchanting", null],
-  "cristobal_knight": ["woodcutting", "first_aid"],
-  "iker_guardian": ["woodworking", "cooking"],
-  "hector_witchdoctor": ["tailoring", null],
-  "tobias_paladin": ["mining", null],
-  "camila_venomancer": ["alchemy", null],
-  "sebastian_bloodmage": ["skinning", "cooking"],
-  "enzo_cultist": ["blacksmithing", null],
-  "taras_witchhunter": ["mining", "first_aid"],
-  "wes_warrior": ["engineering", "fishing"],
-  "mariana_priest": ["enchanting", null],
-  "neil_felsworn": ["blacksmithing", null],
-  "valentina_starcaller": ["jewelcrafting", null],
-  "faris_shaman": ["herbalism", "cooking"],
-  "alvaro_venomancer": ["herbalism", "cooking"],
-  "clara_primalist": ["woodcutting", null],
-  "federico_templar": ["runecrafting", null],
-  "connor_shaman": ["tailoring", "fishing"],
-  "mauricio_reaper": ["woodworking", null],
-  "etienne_mage": ["leatherworking", null],
-  "oliver_suncleric": ["jewelcrafting", null],
-  "tariq_bloodmage": ["blacksmithing", null],
-  "isabela_mage": ["jewelcrafting", null],
-  "renata_rogue": ["leatherworking", null],
-  "raul_barbarian": ["leatherworking", null],
-  "facundo_chronomancer": ["jewelcrafting", null],
-  "rhodri_knight": ["blacksmithing", null],
-  "yiannis_paladin": ["woodworking", "fishing"],
-  "leif_primalist": ["woodcutting", "first_aid"],
-  "pedro_witchdoctor": ["herbalism", null],
-  "marcelo_barbarian": ["mining", null],
-  "hugo_guardian": ["leatherworking", null],
-  "matthias_necromancer": ["skinning", null],
-  "andres_felsworn": ["blacksmithing", null],
-  "nadim_pyromancer": ["alchemy", "first_aid"],
-  "florian_runemaster": ["engineering", null],
-  "valeria_cultist": ["enchanting", null],
-  "ines_druid": ["herbalism", null],
-  "lukas_starcaller": ["engineering", "first_aid"],
-  "rafael_tinker": ["engineering", "cooking"],
-  "samir_stormbringer": ["enchanting", null],
-  "wade_barbarian": ["skinning", "first_aid"],
-  "ximena_primalist": ["leatherworking", "first_aid"],
-  "rafa_guardian": ["woodworking", null],
-  "beau_druid": ["tailoring", "fishing"],
-  "ulises_druid": ["herbalism", "fishing"],
-  "wyatt_ranger": ["mining", "first_aid"],
-  "gilberto_paladin": ["woodworking", null],
-  "mathieu_primalist": ["mining", null],
-  "einar_tinker": ["engineering", null],
-  "jack_warrior": ["skinning", "cooking"],
-  "saif_hunter": ["skinning", "first_aid"],
-  "sjoerd_hunter": ["leatherworking", "cooking"],
-  "doina_starcaller": ["herbalism", "cooking"],
-  "urska_chronomancer": ["mining", "first_aid"],
-  "tibor_reaper": ["mining", null],
-  "karmenu_runemaster": ["mining", "fishing"],
-  "stoyan_warlock": ["engineering", null],
-  "reto_priest": ["alchemy", "first_aid"],
-  "edgars_cultist": ["blacksmithing", null],
-  "arben_rogue": ["herbalism", "cooking"],
-  "markus_warlock": ["engineering", null],
-  "mantas_witchhunter": ["blacksmithing", null],
-  "andreas_venomancer": ["alchemy", null],
-  "djeni_tideweaver": ["tailoring", "fishing"],
-  "nuwan_tideweaver": ["woodworking", "cooking"],
-  "jogvan_tideweaver": ["leatherworking", "fishing"],
-  "sione_tideweaver": ["woodworking", "fishing"],
-  "kit_tideweaver": ["engineering", "fishing"],
-  "mizan_tideweaver": ["tailoring", "first_aid"],
-  "davit_legionnaire": ["mining", "first_aid"],
-  "brody_legionnaire": ["leatherworking", null],
-  "amadou_legionnaire": ["enchanting", null],
-  "adnan_legionnaire": ["blacksmithing", null],
-  "vikram_legionnaire": ["woodworking", "cooking"],
-  "itzel_legionnaire": ["tailoring", "first_aid"]
+  "dan_warrior": [
+   "blacksmithing",
+   null
+  ],
+  "ama_priest": [
+   "tailoring",
+   "first_aid"
+  ],
+  "silas_rogue": [
+   "leatherworking",
+   null
+  ],
+  "rosa_hunter": [
+   "skinning",
+   "first_aid"
+  ],
+  "marco_paladin": [
+   "engineering",
+   null
+  ],
+  "sophia_mage": [
+   "runecrafting",
+   null
+  ],
+  "ryan_warlock": [
+   "jewelcrafting",
+   null
+  ],
+  "carolina_shaman": [
+   "woodworking",
+   "fishing"
+  ],
+  "amber_druid": [
+   "herbalism",
+   "first_aid"
+  ],
+  "marcus_stormbringer": [
+   "engineering",
+   null
+  ],
+  "ivan_warrior": [
+   "blacksmithing",
+   "cooking"
+  ],
+  "owen_cultist": [
+   "leatherworking",
+   null
+  ],
+  "mateo_starcaller": [
+   "engineering",
+   null
+  ],
+  "pasang_primalist": [
+   "leatherworking",
+   "first_aid"
+  ],
+  "haruto_runemaster": [
+   "runecrafting",
+   null
+  ],
+  "liam_suncleric": [
+   "alchemy",
+   "first_aid"
+  ],
+  "marta_tinker": [
+   "engineering",
+   "cooking"
+  ],
+  "callum_venomancer": [
+   "alchemy",
+   null
+  ],
+  "emre_rogue": [
+   "engineering",
+   null
+  ],
+  "bakyt_hunter": [
+   "leatherworking",
+   "first_aid"
+  ],
+  "henrik_mage": [
+   "blacksmithing",
+   null
+  ],
+  "anjali_druid": [
+   "herbalism",
+   "cooking"
+  ],
+  "hana_shaman": [
+   "woodworking",
+   "fishing"
+  ],
+  "kesten_the_catalogued": [
+   "enchanting",
+   null
+  ],
+  "tarek_templar": [
+   "engineering",
+   null
+  ],
+  "fiona_witchhunter": [
+   "jewelcrafting",
+   null
+  ],
+  "pavlo_knight": [
+   "runecrafting",
+   null
+  ],
+  "junseo_reaper": [
+   "blacksmithing",
+   null
+  ],
+  "minh_chronomancer": [
+   "enchanting",
+   null
+  ],
+  "alonso_pyromancer": [
+   "alchemy",
+   null
+  ],
+  "delroy_witchdoctor": [
+   "herbalism",
+   "cooking"
+  ],
+  "imelda_primalist": [
+   "leatherworking",
+   "fishing"
+  ],
+  "tomas_warrior": [
+   "woodworking",
+   null
+  ],
+  "eino_barbarian": [
+   "woodcutting",
+   "first_aid"
+  ],
+  "ziad_felsworn": [
+   "alchemy",
+   "first_aid"
+  ],
+  "pieter_guardian": [
+   "leatherworking",
+   "first_aid"
+  ],
+  "esteban_bloodmage": [
+   "tailoring",
+   "first_aid"
+  ],
+  "kiet_rogue": [
+   "tailoring",
+   "cooking"
+  ],
+  "stelios_necromancer": [
+   "tailoring",
+   null
+  ],
+  "ratih_ranger": [
+   "herbalism",
+   "first_aid"
+  ],
+  "kourosh_mage": [
+   "runecrafting",
+   null
+  ],
+  "driss_shaman": [
+   "leatherworking",
+   "first_aid"
+  ],
+  "marisol_priest": [
+   "alchemy",
+   "first_aid"
+  ],
+  "diego_tinker": [
+   "engineering",
+   null
+  ],
+  "freja_priest": [
+   "herbalism",
+   "first_aid"
+  ],
+  "sondre_stormbringer": [
+   "woodworking",
+   "fishing"
+  ],
+  "berat_tinker": [
+   "jewelcrafting",
+   null
+  ],
+  "matias_reaper": [
+   "leatherworking",
+   null
+  ],
+  "giorgi_primalist": [
+   "skinning",
+   "cooking"
+  ],
+  "camille_ranger": [
+   "engineering",
+   null
+  ],
+  "orlando_witchdoctor": [
+   "alchemy",
+   null
+  ],
+  "adrian_templar": [
+   "tailoring",
+   null
+  ],
+  "saoirse_starcaller": [
+   "woodworking",
+   null
+  ],
+  "nicolas_bloodmage": [
+   "alchemy",
+   "first_aid"
+  ],
+  "ileana_necromancer": [
+   "woodworking",
+   null
+  ],
+  "thiago_paladin": [
+   "alchemy",
+   "first_aid"
+  ],
+  "skye_pyromancer": [
+   "woodcutting",
+   "first_aid"
+  ],
+  "vuk_knight": [
+   "alchemy",
+   "cooking"
+  ],
+  "khalid_hunter": [
+   "leatherworking",
+   null
+  ],
+  "karim_felsworn": [
+   "mining",
+   "first_aid"
+  ],
+  "osvaldo_warlock": [
+   "blacksmithing",
+   null
+  ],
+  "bashir_witchhunter": [
+   "mining",
+   "first_aid"
+  ],
+  "gianluca_guardian": [
+   "engineering",
+   "cooking"
+  ],
+  "elias_suncleric": [
+   "blacksmithing",
+   null
+  ],
+  "rui_cultist": [
+   "tailoring",
+   "fishing"
+  ],
+  "nizar_chronomancer": [
+   "runecrafting",
+   null
+  ],
+  "yusuf_venomancer": [
+   "alchemy",
+   null
+  ],
+  "rhys_ranger": [
+   "leatherworking",
+   null
+  ],
+  "gunnar_barbarian": [
+   "alchemy",
+   "cooking"
+  ],
+  "reka_necromancer": [
+   "tailoring",
+   null
+  ],
+  "ramiro_primalist": [
+   "mining",
+   "first_aid"
+  ],
+  "graham_warlock": [
+   "herbalism",
+   "first_aid"
+  ],
+  "elie_bloodmage": [
+   "alchemy",
+   "first_aid"
+  ],
+  "bruno_templar": [
+   "leatherworking",
+   null
+  ],
+  "joaquin_suncleric": [
+   "woodworking",
+   null
+  ],
+  "astrid_starcaller": [
+   "enchanting",
+   "first_aid"
+  ],
+  "luka_stormbringer": [
+   "woodworking",
+   "fishing"
+  ],
+  "zofia_cultist": [
+   "tailoring",
+   null
+  ],
+  "omar_venomancer": [
+   "alchemy",
+   null
+  ],
+  "santiago_runemaster": [
+   "runecrafting",
+   null
+  ],
+  "emiliano_pyromancer": [
+   "engineering",
+   null
+  ],
+  "isla_witchhunter": [
+   "skinning",
+   "first_aid"
+  ],
+  "dale_reaper": [
+   "blacksmithing",
+   "cooking"
+  ],
+  "mohammed_chronomancer": [
+   "herbalism",
+   "cooking"
+  ],
+  "lucia_suncleric": [
+   "enchanting",
+   null
+  ],
+  "cristobal_knight": [
+   "woodcutting",
+   "first_aid"
+  ],
+  "iker_guardian": [
+   "woodworking",
+   "cooking"
+  ],
+  "hector_witchdoctor": [
+   "tailoring",
+   null
+  ],
+  "tobias_paladin": [
+   "mining",
+   "first_aid"
+  ],
+  "camila_venomancer": [
+   "alchemy",
+   null
+  ],
+  "sebastian_bloodmage": [
+   "skinning",
+   "cooking"
+  ],
+  "enzo_cultist": [
+   "blacksmithing",
+   null
+  ],
+  "taras_witchhunter": [
+   "mining",
+   "first_aid"
+  ],
+  "wes_warrior": [
+   "engineering",
+   "fishing"
+  ],
+  "mariana_priest": [
+   "enchanting",
+   null
+  ],
+  "neil_felsworn": [
+   "blacksmithing",
+   null
+  ],
+  "valentina_starcaller": [
+   "jewelcrafting",
+   null
+  ],
+  "faris_shaman": [
+   "herbalism",
+   "cooking"
+  ],
+  "alvaro_venomancer": [
+   "herbalism",
+   "cooking"
+  ],
+  "clara_primalist": [
+   "woodcutting",
+   "first_aid"
+  ],
+  "federico_templar": [
+   "runecrafting",
+   null
+  ],
+  "connor_shaman": [
+   "tailoring",
+   "fishing"
+  ],
+  "mauricio_reaper": [
+   "woodworking",
+   null
+  ],
+  "etienne_mage": [
+   "leatherworking",
+   null
+  ],
+  "oliver_suncleric": [
+   "jewelcrafting",
+   null
+  ],
+  "tariq_bloodmage": [
+   "blacksmithing",
+   null
+  ],
+  "isabela_mage": [
+   "jewelcrafting",
+   null
+  ],
+  "renata_rogue": [
+   "leatherworking",
+   null
+  ],
+  "raul_barbarian": [
+   "leatherworking",
+   null
+  ],
+  "facundo_chronomancer": [
+   "jewelcrafting",
+   null
+  ],
+  "rhodri_knight": [
+   "blacksmithing",
+   null
+  ],
+  "yiannis_paladin": [
+   "woodworking",
+   "fishing"
+  ],
+  "leif_primalist": [
+   "woodcutting",
+   "first_aid"
+  ],
+  "pedro_witchdoctor": [
+   "herbalism",
+   "first_aid"
+  ],
+  "marcelo_barbarian": [
+   "mining",
+   "first_aid"
+  ],
+  "hugo_guardian": [
+   "leatherworking",
+   null
+  ],
+  "matthias_necromancer": [
+   "skinning",
+   "first_aid"
+  ],
+  "andres_felsworn": [
+   "blacksmithing",
+   null
+  ],
+  "nadim_pyromancer": [
+   "alchemy",
+   "first_aid"
+  ],
+  "florian_runemaster": [
+   "engineering",
+   null
+  ],
+  "valeria_cultist": [
+   "enchanting",
+   null
+  ],
+  "ines_druid": [
+   "herbalism",
+   "first_aid"
+  ],
+  "lukas_starcaller": [
+   "engineering",
+   "first_aid"
+  ],
+  "rafael_tinker": [
+   "engineering",
+   "cooking"
+  ],
+  "samir_stormbringer": [
+   "enchanting",
+   null
+  ],
+  "wade_barbarian": [
+   "skinning",
+   "first_aid"
+  ],
+  "ximena_primalist": [
+   "leatherworking",
+   "first_aid"
+  ],
+  "rafa_guardian": [
+   "woodworking",
+   null
+  ],
+  "beau_druid": [
+   "tailoring",
+   "fishing"
+  ],
+  "ulises_druid": [
+   "herbalism",
+   "first_aid"
+  ],
+  "wyatt_ranger": [
+   "mining",
+   "first_aid"
+  ],
+  "gilberto_paladin": [
+   "woodworking",
+   null
+  ],
+  "mathieu_primalist": [
+   "mining",
+   "first_aid"
+  ],
+  "einar_tinker": [
+   "engineering",
+   null
+  ],
+  "jack_warrior": [
+   "skinning",
+   "cooking"
+  ],
+  "saif_hunter": [
+   "skinning",
+   "first_aid"
+  ],
+  "sjoerd_hunter": [
+   "leatherworking",
+   "cooking"
+  ],
+  "doina_starcaller": [
+   "herbalism",
+   "cooking"
+  ],
+  "urska_chronomancer": [
+   "mining",
+   "first_aid"
+  ],
+  "tibor_reaper": [
+   "mining",
+   "first_aid"
+  ],
+  "karmenu_runemaster": [
+   "mining",
+   "first_aid"
+  ],
+  "stoyan_warlock": [
+   "engineering",
+   null
+  ],
+  "reto_priest": [
+   "alchemy",
+   "first_aid"
+  ],
+  "edgars_cultist": [
+   "blacksmithing",
+   null
+  ],
+  "arben_rogue": [
+   "herbalism",
+   "cooking"
+  ],
+  "markus_warlock": [
+   "engineering",
+   null
+  ],
+  "mantas_witchhunter": [
+   "blacksmithing",
+   null
+  ],
+  "andreas_venomancer": [
+   "alchemy",
+   null
+  ],
+  "djeni_tideweaver": [
+   "tailoring",
+   "fishing"
+  ],
+  "nuwan_tideweaver": [
+   "woodworking",
+   "cooking"
+  ],
+  "jogvan_tideweaver": [
+   "leatherworking",
+   "fishing"
+  ],
+  "sione_tideweaver": [
+   "woodworking",
+   "fishing"
+  ],
+  "kit_tideweaver": [
+   "engineering",
+   "fishing"
+  ],
+  "mizan_tideweaver": [
+   "tailoring",
+   "first_aid"
+  ],
+  "davit_legionnaire": [
+   "mining",
+   "first_aid"
+  ],
+  "brody_legionnaire": [
+   "leatherworking",
+   null
+  ],
+  "amadou_legionnaire": [
+   "enchanting",
+   null
+  ],
+  "adnan_legionnaire": [
+   "blacksmithing",
+   null
+  ],
+  "vikram_legionnaire": [
+   "woodworking",
+   "cooking"
+  ],
+  "itzel_legionnaire": [
+   "tailoring",
+   "first_aid"
+  ]
  }
 }

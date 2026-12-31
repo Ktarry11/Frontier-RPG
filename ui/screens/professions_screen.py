@@ -74,6 +74,7 @@ CRAFT_TABS = {
     "jewelcrafting": ("jewelcrafting", "Jewelcrafting", None),
     "enchanting": ("enchanting", "Enchanting", None),
     "runecrafting": ("runecrafting", "Runecrafting", None),
+    "signature": ("signature", "Signature", None),              # what only the recruit whose face is picked can make (world/signatures.py)
 }
 
 #: THE TRADES RUN DOWN THE LEFT. They were a row of tabs right-aligned beside Close, and with all 15
@@ -402,8 +403,8 @@ class ProfessionsScreen(BaseScreen):
         reasoning as _attempt_smelt). Blacksmithing keeps its own manager; everything else goes through
         CraftingManager. -> (ok, message)."""
         player = self._crafter()
-        profession, _, station = CRAFT_TABS[self.active_tab]
-        if profession in self.own_managers:
+        profession, _, station = self._tab(player)
+        if profession in self.own_managers and self.active_tab != "signature":
             if not player.knows_profession(profession):
                 ok, msg = False, f"You haven't learned {_trade_label(profession)}."
             elif not player.knows_recipe(recipe_id):
@@ -518,6 +519,9 @@ class ProfessionsScreen(BaseScreen):
                     "jewelcrafting", "enchanting", "runecrafting"):
             if player.knows_profession(key):
                 tabs.append((key, CRAFT_TABS[key][1]))
+        from world import signatures
+        if signatures.of(player):
+            tabs.append((signatures.TAB, "Signature"))
         tabs.append(("upgrade", "Upgrade"))
         from world.rework import TRADES
         if any(player.knows_profession(t) for t in TRADES):
@@ -732,8 +736,19 @@ class ProfessionsScreen(BaseScreen):
     def _pill(self, screen, rect, text, on, colour=None):
         kit.leather(self.renderer, screen, rect, text, on, size=13)
 
+    def _tab(self, player):
+        """(trade, label, station) for the open tab. The Signature page goes by the recruit's main trade."""
+        trade, label, station = CRAFT_TABS[self.active_tab]
+        if trade == "signature":
+            from world.signatures import trade_of
+            return trade_of(player), _trade_label(trade_of(player)), None
+        return trade, label, station
+
     def _craft_recipes(self, profession):
-        if profession in self.own_managers:
+        if self.active_tab == "signature":
+            from world.signatures import of as _theirs
+            return sorted(_theirs(self._crafter()).items(), key=lambda kv: kv[1]["skill_required"])
+        if profession in self.own_managers and self.active_tab != "signature":
             recipes = self.own_managers[profession].recipes
         else:
             recipes = self.crafting_manager.all_recipes(profession)
@@ -835,7 +850,7 @@ class ProfessionsScreen(BaseScreen):
         """One scrolling recipe list for Blacksmithing / Alchemy / Tailoring / Woodworking / the Sawmill. Every recipe is
         listed that the character has LEARNED (3 Dec 2026); the trainer shows what comes next."""
         player = self._crafter()
-        profession, label, station = CRAFT_TABS[self.active_tab]
+        profession, label, station = self._tab(player)
         self.craft_recipe_rects = []
         self.ask_rects = []           # "Ask Marco" on a friend's recipe (coop/crafting.py)
 
@@ -848,7 +863,7 @@ class ProfessionsScreen(BaseScreen):
         skill = player.profession_skills.get(profession, 0)
         cap = player.profession_cap(profession)
         tier = profession_manager.tier_name(player.profession_tiers.get(profession, 0))
-        self.renderer.draw_text(screen, f"{tier} {label if profession != 'woodcutting' else 'Woodcutting'}:  skill {skill} / {cap}",
+        self.renderer.draw_text(screen, f"{tier} {label if profession != 'woodcutting' and self.active_tab != 'signature' else _trade_label(profession)}:  skill {skill} / {cap}",
                                 (PANEL_X, PANEL_Y), color=COLOR_WHITE)
         y = PANEL_Y + 30
         view = self.view_only
@@ -887,6 +902,15 @@ class ProfessionsScreen(BaseScreen):
         # unless its by a trainer"). The trainer's window is where the next recipes are shown; a pattern
         # still to be found stays a surprise.
         recipes = [(rid, r) for rid, r in self._craft_recipes(profession) if player.knows_recipe(rid)]
+        if self.active_tab == "signature":
+            coming = next((r["skill_required"] for rid, r in self._craft_recipes(profession) if not player.knows_recipe(rid)), None)
+            who = str(player.name).split()[0]
+            line = f"Only {who} can make these." + (f" The {'next' if recipes else 'first'} one comes at {coming} {_trade_label(profession)}." if coming else "")
+            self.renderer.draw_text(screen, line, (PANEL_X, y), color=(214, 190, 130))
+            y += 30
+            if not recipes:
+                self._draw_craft_message(screen)
+                return
         if not recipes:
             _who = _trade_label(profession)
             self.renderer.draw_text(screen, f"No {label} recipes were linked." if view else
@@ -924,7 +948,7 @@ class ProfessionsScreen(BaseScreen):
         if chosen != "All":
             recipes = [(rid, r) for rid, r in recipes if cats[rid] == chosen]
         if self.only_craftable:
-            if profession in self.own_managers:
+            if profession in self.own_managers and self.active_tab != "signature":
                 recipes = [(rid, r) for rid, r in recipes if self.own_managers[profession].can_craft(player, rid)]
             else:
                 recipes = [(rid, r) for rid, r in recipes if self.crafting_manager.can_craft(player, profession, rid)]
@@ -951,7 +975,7 @@ class ProfessionsScreen(BaseScreen):
             rect = pygame.Rect(PANEL_X, y, PANEL_WIDTH - GUTTER, row_h - 6)
             req = recipe.get("skill_required", 0)
             unlocked = skill >= req
-            if profession in self.own_managers:
+            if profession in self.own_managers and self.active_tab != "signature":
                 can_craft = self.own_managers[profession].can_craft(player, recipe_id)
                 name = recipe["name"]
             else:

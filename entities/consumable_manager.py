@@ -7,12 +7,32 @@ from pathlib import Path
 from entities.consumable import Consumable
 
 
+class _Shelf(dict):
+    """Every consumable by its id. The recruits' own things (world/signatures.py) can be looked up here too, and they're not on the list when something goes through all of it, so no shop or chest ever has one."""
+
+    def __missing__(self, key):
+        from world.signatures import consumable
+        got = consumable(key)
+        if got is None:
+            raise KeyError(key)
+        return got
+
+    def get(self, key, default=None):
+        try:
+            return self[key]
+        except KeyError:
+            return default
+
+    def __contains__(self, key):
+        return self.get(key) is not None
+
+
 class ConsumableManager:
     """Manages consumable types and instance creation."""
     
     def __init__(self):
         """Load all consumable definitions from JSON."""
-        self.consumables_db = {}  # consumable_id -> consumable_data dict
+        self.consumables_db = _Shelf()  # consumable_id -> consumable_data dict
         self._load_consumables()
     
     def _load_consumables(self):

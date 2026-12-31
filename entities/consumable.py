@@ -259,7 +259,7 @@ class Consumable:
             character.apply_consumable_buff(self.buff_category, self)
             bonus_str = bonus_text(self.stat_bonuses)
             # weapon oils (Enchanting) share the elixir path with their own slot, "oil"
-            verb = "Rubbed on" if self.buff_category == "oil" else "Drank"
+            verb = self._data().get("verb") or ("Rubbed on" if self.buff_category == "oil" else "Drank")
             log_msg = f"{verb} {self.name}: {bonus_str}"
         
         elif self.consumable_type == "food":

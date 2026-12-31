@@ -5658,6 +5658,9 @@ class Character(StatusEffectMixin):
     # ------------------------------------------------------------------ recipe discovery
     def knows_recipe(self, recipe_id):
         """True if this recipe has been explicitly learned (trainer, drop, vendor, or quest)."""
+        if str(recipe_id).startswith("sig_"):                 # only the one person can make it (world/signatures.py)
+            from world.signatures import knows
+            return knows(self, recipe_id)
         return recipe_id in self.known_recipes
 
     def learn_recipe(self, recipe_id, profession, skill_required=0):
@@ -5781,6 +5784,9 @@ class Character(StatusEffectMixin):
         cap = tier_cap if cap is None else min(cap, tier_cap)
         new_value = self.profession_skills[profession] + amount
         new_value = min(new_value, max(cap, self.profession_skills[profession]))
+        if getattr(self, "recruit_id", None):
+            from world.signatures import reached
+            reached(self, profession, self.profession_skills[profession], new_value)
         self.profession_skills[profession] = new_value
         return False
     

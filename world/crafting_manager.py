@@ -83,8 +83,12 @@ class CraftingManager:
             if skill >= r.get("skill_required", 0) and character.knows_recipe(rid)
         }
 
+    def recipe(self, profession, recipe_id):
+        from world import signatures
+        return self.all_recipes(profession).get(recipe_id) or signatures.recipe(recipe_id)
+
     def can_craft(self, character, profession, recipe_id):
-        r = self.all_recipes(profession).get(recipe_id)
+        r = self.recipe(profession, recipe_id)
         if r is None or not character.knows_profession(profession):
             return False
         if not character.knows_recipe(recipe_id):
@@ -120,7 +124,7 @@ class CraftingManager:
     # ------------------------------------------------------------------ crafting
     def craft(self, character, profession, recipe_id, at_station=True):
         """-> (ok, message, output).  Output is the Item / Material / Consumable produced (None on failure)."""
-        r = self.all_recipes(profession).get(recipe_id)
+        r = self.recipe(profession, recipe_id)
         if r is None:
             return False, "Unknown recipe.", None
         if not character.knows_profession(profession):

@@ -91,7 +91,8 @@ class GatheringNodeManager:
         materials_file = data_dir / "materials.json"
         if materials_file.exists():
             with open(materials_file, 'r', encoding="utf-8") as f:
-                self.materials = json.load(f).get("materials", {})
+                from world.signatures import Shelf
+                self.materials = Shelf(json.load(f).get("materials", {}))
         # your town's goods and the Charted Fragment live in code (world/town/economy.py), not in materials.json
         from world.town.economy import material_records
         for mid, rec in material_records().items():

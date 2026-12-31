@@ -2423,6 +2423,9 @@ class OverworldScreen(BaseScreen):
         # regen isn't just a player perk, every party member benefits while
         # out of combat, same as buffs already do.
         self.seconds_since_last_move += dt
+        from world.signatures import NEWS as _thought_up
+        while _thought_up:
+            self._notify(_thought_up.pop(0), (240, 214, 140), duration=6.0)
         from combat.status_effects import StatusEffectMixin
         is_standing_still = self.seconds_since_last_move >= StatusEffectMixin.STANDING_STILL_THRESHOLD
         party = self.state_manager.get_party()

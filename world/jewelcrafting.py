@@ -31,6 +31,8 @@ import random
 from functools import lru_cache
 from pathlib import Path
 
+from world import signatures
+
 ROOT = Path(__file__).resolve().parent.parent
 GEMS = ROOT / "data" / "jewelcrafting" / "gems.json"
 
@@ -116,11 +118,11 @@ def stat_text(stats):
 
 
 def cut(cut_id):
-    return data()["cut_gems"].get(cut_id)
+    return data()["cut_gems"].get(cut_id) or signatures.gem(cut_id)
 
 
 def is_cut_gem(material_id):
-    return material_id in data()["cut_gems"]
+    return material_id in data()["cut_gems"] or signatures.gem(material_id) is not None
 
 
 def fits(gem_colour, socket_colour):

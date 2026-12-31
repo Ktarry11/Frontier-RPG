@@ -27,6 +27,8 @@ import random
 from functools import lru_cache
 from pathlib import Path
 
+from world import signatures
+
 ROOT = Path(__file__).resolve().parent.parent
 
 #: equipment slot -> enchantment group
@@ -68,11 +70,11 @@ def data():
 
 
 def enchant(enchant_id):
-    return data()["enchants"].get(enchant_id) if enchant_id else None
+    return (data()["enchants"].get(enchant_id) or signatures.enchant(enchant_id)) if enchant_id else None
 
 
 def is_scroll(material_id):
-    return material_id in data()["enchants"]
+    return material_id in data()["enchants"] or signatures.enchant(material_id) is not None
 
 
 def _hand(weapon_type):

@@ -26,6 +26,8 @@ import random
 from functools import lru_cache
 from pathlib import Path
 
+from world import signatures
+
 ROOT = Path(__file__).resolve().parent.parent
 SLOTS = 4
 CAPSTONE_SLOT = 3
@@ -41,11 +43,11 @@ def data():
 
 
 def rune(rune_id):
-    return data()["runes"].get(rune_id) if rune_id else None
+    return (data()["runes"].get(rune_id) or signatures.rune(rune_id)) if rune_id else None
 
 
 def is_rune(material_id):
-    return material_id in data()["runes"]
+    return material_id in data()["runes"] or signatures.rune(material_id) is not None
 
 
 def soul(character):
@@ -113,7 +115,7 @@ def _grown(rn, rid, character):
     procs_ = [dict(p) for p in (rn.get("procs") or [])]
     _name, bonus = growth_step(character, rid)
     if bonus and not rn.get("capstone"):
-        up = set(resonance_data().get("upside", {}).get(rn["family"], []))
+        up = set(resonance_data().get("upside", {}).get(rn["family"], []) or rn.get("upside", ()))
         for k in up:
             if k in eff and isinstance(eff[k], (int, float)):
                 eff[k] = round(eff[k] * (1 + bonus), 4)      # +4 crit grows to +4.4, not back to 4
