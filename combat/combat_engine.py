@@ -2385,27 +2385,30 @@ class CombatEngine:
             from world.gathering_manager import get_gathering_node_manager, TIER_SKILL_CAPS
             gm = get_gathering_node_manager()
             from entities.skinning_drops import skill_to_skin, SKINNABLE, classify as _skin_class
+            from world.party_trades import doing, name as _who
             for enemy in real:
                 _need = skill_to_skin(getattr(enemy, "level", 1))
-                if (self.player.knows_profession("skinning") and _skin_class(getattr(enemy, "name", ""))[0] in SKINNABLE
-                        and self.player.profession_skills.get("skinning", 0) < _need):
+                _skinner = doing(self.player, self.party, "skinning", _need)
+                _by = _who(_skinner, self.player)
+                if (_skinner.knows_profession("skinning") and _skin_class(getattr(enemy, "name", ""))[0] in SKINNABLE
+                        and _skinner.profession_skills.get("skinning", 0) < _need):
                     self.combat_log.append(f"Requires Skinning ({_need}) to skin {enemy.name}.")
                     continue
-                for material_id, qty in roll_leather(enemy, player=self.player):
+                for material_id, qty in roll_leather(enemy, player=_skinner):
                     mat = gm.make_material_instance(material_id)
                     if mat is None:
                         continue
                     mat.quantity = qty
-                    self.player.add_material(mat)
+                    _skinner.add_material(mat)
                     # The victory panel reads loot_gained, not the log - see the note on
                     # the quest-drop path above. Materials were log-only, so every cloth,
                     # meat and leather drop was silent on the results screen.
                     self.loot_gained.append(mat)
-                    self.combat_log.append(f"You skinned {enemy.name}: {mat.name}{' x%d' % qty if qty > 1 else ''}.")
+                    self.combat_log.append(f"{_by or 'You'} skinned {enemy.name}: {mat.name}{' x%d' % qty if qty > 1 else ''}.")
                     # a strange hide now and then (world/harvest_finds.py), by the beast's level
                     try:
                         from world import harvest_finds as HF
-                        for line in HF.on_gather(self.player, "skinning", level=getattr(enemy, "level", None)):
+                        for line in HF.on_gather(_skinner, "skinning", level=getattr(enemy, "level", None)):
                             self.combat_log.append(line)
                         self.loot_gained.extend(HF.LAST_ITEMS)
                     except Exception as exc:
@@ -2419,16 +2422,16 @@ class CombatEngine:
                     # roll against the material's own orange/yellow/green/grey
                     # skill_range, then award 1 point capped to the material's
                     # tier, and say so rather than leaving it silent.
-                    current = self.player.profession_skills.get("skinning", 0)
+                    current = _skinner.profession_skills.get("skinning", 0)
                     if not gm.roll_skill_up(material_id, current):
                         continue
-                    if current >= self.player.profession_cap("skinning"):
+                    if current >= _skinner.profession_cap("skinning"):
                         self.combat_log.append(
-                            "Skinning is at its cap - visit your trainer to advance.")
+                            f"{_by + chr(39) + 's ' if _by else ''}Skinning is at its cap. See {'a' if _by else 'your'} trainer to go further.")
                     else:
-                        self.player.gain_profession_skill(
+                        _skinner.gain_profession_skill(
                             "skinning", 1, cap=TIER_SKILL_CAPS.get(mat.tier))
-                        self.combat_log.append("Skinning skill up!")
+                        self.combat_log.append(f"{_by + chr(39) + 's ' if _by else ''}Skinning skill up!")
         except Exception as exc:  # skinning is a bonus; never let it break victory
             print(f"WARNING: skinning drop failed: {exc}")
         for enemy in self.enemies:                 # the Unmapped's enemies get their own level back

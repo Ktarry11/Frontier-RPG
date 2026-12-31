@@ -178,7 +178,7 @@ class EnchantScreen(BaseScreen):
 
     def _disenchant(self):
         from world import enchanting as E
-        ok, msg, _got = E.disenchant(self.state_manager.player, self.selected_item)
+        ok, msg, _got = E.disenchant(self._breaker(self.selected_item), self.selected_item)
         if ok:
             self.selected_item = None
         self._say(ok, msg)
@@ -401,13 +401,23 @@ class EnchantScreen(BaseScreen):
         order = list(E.data()["groups"])
         return [g for g in order if g in have] + sorted(g for g in have if g and g not in order)
 
+    def _breaker(self, item):
+        """Who breaks it down: you if you can, or whoever with you is best at it (world/party_trades.py)."""
+        from world import enchanting as E
+        from world.party_trades import doing
+        return doing(self.state_manager.player, self.state_manager.get_party(), "enchanting", E.skill_needed(item))
+
     def _render_disenchant_panel(self, screen):
         from world import enchanting as E
         item = self.selected_item
         py = LIST_Y
         if item is None:
-            skill = self.state_manager.player.profession_skills.get("enchanting", 0)
-            self.renderer.draw_text(screen, f"Your Enchanting skill: {skill}", (PANEL_X, py), color=COLOR_WHITE)
+            from world.party_trades import people
+            for m in people(self.state_manager.player, self.state_manager.get_party(), bench=False):
+                if m is self.state_manager.player or m.knows_profession("enchanting"):
+                    whose = "Your" if m is self.state_manager.player else f"{str(m.name).split()[0]}'s"
+                    self.renderer.draw_text(screen, f"{whose} Enchanting skill: {m.profession_skills.get('enchanting', 0)}", (PANEL_X, py), color=COLOR_WHITE)
+                    py += 26
             return
         self.renderer.draw_text(screen, self._fit(item.name, PANEL_W), (PANEL_X, py), color=item.get_rarity_color())
         py += 30
@@ -417,7 +427,7 @@ class EnchantScreen(BaseScreen):
             self.renderer.draw_text(screen, w, (PANEL_X, py), color=COLOR_WHITE)
             py += 22
         py += 10
-        ok, why = E.can_disenchant(self.state_manager.player, item)
+        ok, why = E.can_disenchant(self._breaker(item), item)
         if not ok:
             for w in self.renderer.wrap_text(why, PANEL_W):
                 self.renderer.draw_text(screen, w, (PANEL_X, py), color=(240, 160, 120))

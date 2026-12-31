@@ -97,7 +97,7 @@ LORE = {
     "The Eel Who Knows Where Everybody Went": "There are people who came looking, and there are people who came to hide, and they've all of them gone by under the bank. She knows which was which. She's got a drawer's worth of buttons. If you could get her to talk, then she'd tell you that the ones who were hiding always went by quicker, and that they cried more, and that they mostly slept after.",
 }
 TOWN = dict(
-    map=TW, inn="myr_innkeeper", trainers={"myr_tauren": ["leatherworking", "herbalism", "cooking"]},
+    map=TW, inn="myr_innkeeper", trainers={"myr_tauren": ["leatherworking", "herbalism", "cooking", "fishing"]},
     box=("mailbox_myr_innkeeper", (139, 142), "assets/tiles/market/props/mailbox_orc.png", "It's a mailbox. There's a card on it, in very nice writing, and it says, 'THERE IS NO POST. THERE IS NOBODY HERE. PLEASE LEAVE IT WITH THE NOBODY AT THE BAR.'"),
     vendors={
         "myr_innkeeper": ("Alfhild Never-Shuts", "kharad", "female", 26, "down", 60, False, ["meal_ember_glazed_ribs", "drink_starfall_wine", "high_table_feast", "cook_flour", "cook_honey", "cook_water", "salt"],

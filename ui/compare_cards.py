@@ -101,13 +101,14 @@ def reward(renderer, screen, sm, item, box=None):
         cards(renderer, screen, who, item, box, lead=changes(who, item))
 
 
-def picker(renderer, screen, sm, right, y, label="Compare with"):
-    """A face for everybody in the party, right-aligned. The picked one has a gold frame. -> [(rect, member)], for pick()"""
+def faces(renderer, screen, members, picked, right, y, label=""):
+    """A face for each of them, right-aligned, and the picked one has a gold frame. -> [(rect, member)]"""
     from ui.class_portrait import get_class_icon
     from ui.recruit_portrait import get_recruit_face
-    members, picked, out = list(sm.get_party().members), comparing(sm), []
+    out = []
     x = right - len(members) * (FACE + 6) + 6
-    renderer.draw_text(screen, label, (x - 10 - renderer._get_font("small").size(label)[0], y + 7), size="small", color=theme.TEXT_DIM)
+    if label:
+        renderer.draw_text(screen, label, (x - 10 - renderer._get_font("small").size(label)[0], y + 7), size="small", color=theme.TEXT_DIM)
     for m in members:
         r = pygame.Rect(x, y, FACE, FACE)
         face = get_recruit_face(getattr(m, "recruit_id", None), FACE) or get_class_icon(getattr(m, "char_class", None), FACE)
@@ -118,3 +119,8 @@ def picker(renderer, screen, sm, right, y, label="Compare with"):
         out.append((r, m))
         x += FACE + 6
     return out
+
+
+def picker(renderer, screen, sm, right, y, label="Compare with"):
+    """A face for everybody in the party, right-aligned. The picked one has a gold frame. -> [(rect, member)], for pick()"""
+    return faces(renderer, screen, list(sm.get_party().members), comparing(sm), right, y, label)

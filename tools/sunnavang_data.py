@@ -100,7 +100,7 @@ LORE = {
     "The Turnip That Got Up": "It's only a turnip. It's had a drop a day for a year, and it's got to thinking. It's thought, 'It's dark.' It's thought, 'There's a lid.' It took until last Tuesday for it to think of the next thing. It's sitting on the stairs now, and it's trying to work out what stairs are for.",
 }
 TOWN = dict(
-    map=TW, inn="snv_innkeeper", trainers={"snv_cook": ["cooking"], "snv_mate": ["engineering"], "snv_captain": ["skinning"]},
+    map=TW, inn="snv_innkeeper", trainers={"snv_cook": ["cooking", "fishing"], "snv_mate": ["engineering"], "snv_captain": ["skinning"]},
     box=("mailbox_snv_innkeeper", (112, 54), "assets/tiles/market/props/mailbox_orc.png", "It's a mailbox, and it's nailed to a gatepost, at about the height of a giant's bootlace."),
     vendors={
         "snv_innkeeper": ("Gudrun Barn-Warm", "kharad", "female", 26, "down", 60, False, ["meal_ember_glazed_ribs", "drink_starfall_wine", "high_table_feast", "cook_flour", "cook_honey", "cook_water", "salt"],

@@ -123,6 +123,7 @@ def screen_for(player):
         pass
     sm = SM()
     sm.player = player
+    sm.get_party = lambda: None
     return InventoryScreen(sm), surface
 
 

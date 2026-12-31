@@ -177,6 +177,25 @@ class ProfessionsScreen(BaseScreen):
     def _get_subject(self):
         return self.subject or self.state_manager.player
 
+    def _crafter(self):
+        """Whose skill it is: yours, or the skill of whoever's face you've picked, with your bags (world/party_trades.py)."""
+        me = self.state_manager.player
+        if self.view_only or self.subject is None or self.subject is me:
+            return me
+        from world.party_trades import of
+        return of(self.subject, me)
+
+    def _draw_faces(self, screen):
+        """Who's working: a face for you, your party and your bench, once there's anybody but you."""
+        self.face_rects = []
+        if self.view_only:
+            return
+        from ui.compare_cards import faces
+        from world.party_trades import people
+        folk = people(self.state_manager.player, self.state_manager.get_party())
+        if len(folk) > 1:
+            self.face_rects = faces(self.renderer, screen, folk, self._get_subject(), self.close_button.x - 16, 20)
+
     def _close(self):
         destination = self.return_state or GameState.OVERWORLD
         self.subject = None
@@ -250,6 +269,11 @@ class ProfessionsScreen(BaseScreen):
             if self.close_button.collidepoint(event.pos):
                 self._close()
                 return
+            for rect, member in getattr(self, "face_rects", ()):
+                if rect.collidepoint(event.pos):
+                    self.subject = None if member is self.state_manager.player else member
+                    self.craft_scroll, self.selected_upgrade_item, self.selected_rework_item = 0, None, None
+                    return
             for key, rect in self.tab_rects.items():
                 if rect.collidepoint(event.pos):
                     self.active_tab = key
@@ -315,7 +339,7 @@ class ProfessionsScreen(BaseScreen):
         a player action, not a viewed-subject action" reasoning as
         _at_forge above - viewing a companion's Overview tab should never
         let you smelt using the companion's inventory."""
-        player = self.state_manager.player
+        player = self._crafter()
         if not self._at_forge():
             self.smelt_message = "You must be at a Forge to smelt."
             self.smelt_message_color = (240, 140, 140)
@@ -375,7 +399,7 @@ class ProfessionsScreen(BaseScreen):
         """Craft one recipe on the active generic crafting tab. Always the PLAYER's own materials and skill (same
         reasoning as _attempt_smelt). Blacksmithing keeps its own manager; everything else goes through
         CraftingManager. -> (ok, message)."""
-        player = self.state_manager.player
+        player = self._crafter()
         profession, _, station = CRAFT_TABS[self.active_tab]
         if profession in self.own_managers:
             if not player.knows_profession(profession):
@@ -411,7 +435,7 @@ class ProfessionsScreen(BaseScreen):
         kit is never consumed on failure, so this method doesn't need to
         duplicate that check - it only needs to turn the result into a
         message, same division of responsibility as _attempt_craft."""
-        player = self.state_manager.player
+        player = self._crafter()
         item = self.selected_upgrade_item
         if item is None:
             return
@@ -449,7 +473,7 @@ class ProfessionsScreen(BaseScreen):
         permanent and single - the weapon has nothing left to offer, and a
         stale selection would keep rendering buttons attach() would refuse.
         """
-        player = self.state_manager.player
+        player = self._crafter()
         item = self.selected_upgrade_item
         if item is None:
             return
@@ -480,7 +504,7 @@ class ProfessionsScreen(BaseScreen):
     def _tab_list(self):
         """[(key, label)] - Overview, then one tab per learned crafting profession (plus Smelting / Sawmill for the
         gathering professions that have a station), then Upgrade."""
-        player = self.state_manager.player
+        player = self._crafter()
         if self.view_only:
             return [(k, v[1]) for k, v in CRAFT_TABS.items() if player.knows_profession(v[0])]
         tabs = [("overview", "Overview")]
@@ -503,18 +527,19 @@ class ProfessionsScreen(BaseScreen):
         kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=64)
         subject = self._get_subject()
 
-        player = self.state_manager.player
+        player = self._crafter()
         tabs = self._tab_list()
         if self.active_tab not in {k for k, _ in tabs}:
             self.active_tab = tabs[0][0] if self.view_only and tabs else "overview"
         base_title = {"overview": "Professions", "smelting": "Smelting", "upgrade": "Upgrade Gear",
                       "rework": "Rework Found Gear"}.get(
             self.active_tab, (CRAFT_TABS.get(self.active_tab, ("", "Professions"))[1]).title())
-        if subject is player and not self.view_only:
+        if subject is self.state_manager.player and not self.view_only:
             title = base_title
         else:
-            title = f"{subject.name}'s {base_title}"
+            title = f"{str(subject.name).split()[0] if not self.view_only else subject.name}'s {base_title}"
         kit.heading(self.renderer, screen, title, (34, 18))
+        self._draw_faces(screen)
 
         # ---- The trades, down the left, each with its skill ----
         self.tab_rects = {}
@@ -623,7 +648,7 @@ class ProfessionsScreen(BaseScreen):
         "you need a Forge" / "missing materials" message rather than
         silently doing nothing) when out of range of a Forge or short on
         materials."""
-        player = self.state_manager.player
+        player = self._crafter()
         at_forge = self._at_forge()
 
         if not at_forge:
@@ -711,7 +736,7 @@ class ProfessionsScreen(BaseScreen):
         else:
             recipes = self.crafting_manager.all_recipes(profession)
         from world.recipe_manager import shut
-        known = getattr(self.state_manager.player, "known_recipes", ())
+        known = getattr(self._crafter(), "known_recipes", ())
         return sorted(((k, r) for k, r in recipes.items() if k in known or not shut(r)), key=lambda kv: kv[1].get("skill_required", 0))
 
     def _what_it_makes(self, out):
@@ -786,7 +811,7 @@ class ProfessionsScreen(BaseScreen):
     def _render_craft_tab(self, screen):
         """One scrolling recipe list for Blacksmithing / Alchemy / Tailoring / Woodworking / the Sawmill. Every recipe is
         listed that the character has LEARNED (3 Dec 2026); the trainer shows what comes next."""
-        player = self.state_manager.player
+        player = self._crafter()
         profession, label, station = CRAFT_TABS[self.active_tab]
         self.craft_recipe_rects = []
         self.ask_rects = []           # "Ask Marco" on a friend's recipe (coop/crafting.py)
@@ -1052,7 +1077,7 @@ class ProfessionsScreen(BaseScreen):
         """Each ingredient of a recipe and where it comes from. Never a hidden zone or seller."""
         from ui.hover_text import draw_hover
         from world.material_sources import lines as source_lines
-        player = self.state_manager.player
+        player = self._crafter()
         rows = []
         for mid, qty in recipe.get("inputs", {}).items():
             mdef = self.gathering_manager.get_material_def(mid) or {}
@@ -1115,7 +1140,7 @@ class ProfessionsScreen(BaseScreen):
         (get_kit_for_item already returns at most one match - there's
         never a choice to make between competing kits, so this never
         needs to show kits that don't apply)."""
-        player = self.state_manager.player
+        player = self._crafter()
         self.upgrade_item_rects = []
         self.upgrade_kit_button_rects = []
         self.attachment_button_rects = []
@@ -1304,7 +1329,7 @@ class ProfessionsScreen(BaseScreen):
         from world import mythic_raise as MR, raid_craft as RC
         if MR.can_be_raised(self.selected_upgrade_item):
             RC = MR
-        ok, msg = RC.raise_piece(self.state_manager.player, self.selected_upgrade_item)
+        ok, msg = RC.raise_piece(self._crafter(), self.selected_upgrade_item)
         self.upgrade_message, self.upgrade_message_color, self.upgrade_message_timer = msg, (140, 220, 160) if ok else (240, 140, 140), 4.0
         if ok and not RC.can_be_raised(self.selected_upgrade_item):
             self.selected_upgrade_item = None
@@ -1340,7 +1365,7 @@ class ProfessionsScreen(BaseScreen):
     def _attempt_rework(self, action, payload):
         """Research a copy, spend a rework on a stat, or reroll (world/rework.py). Always the player's own."""
         from world import rework as RW
-        player = self.state_manager.player
+        player = self._crafter()
         item = self.selected_rework_item
         if item is None:
             return
@@ -1360,7 +1385,7 @@ class ProfessionsScreen(BaseScreen):
         reworks on the stats they pick, or reroll (Kyle, 2 Dec 2026)."""
         from world import rework as RW
         from world.upgrade_manager import MAX_UPGRADE_COUNT  # noqa: F401  (the Upgrade tab's sibling)
-        player = self.state_manager.player
+        player = self._crafter()
         self.rework_item_rects = []
         self.rework_action_rects = []
         worn = [i for i in player.equipment.get_all_equipped()]

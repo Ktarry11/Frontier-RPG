@@ -1944,7 +1944,8 @@ class OverworldScreen(BaseScreen):
         pool is tracked at the pool on the water, which is where it is drawn.
         """
         player = getattr(self.state_manager, "player", None)
-        known = set(getattr(player, "known_professions", []) or []) if player is not None else set()
+        from world.party_trades import known as _party_knows
+        known = _party_knows(player, getattr(self.state_manager, "get_party", lambda: None)()) if player is not None else set()
         gm = self.zone_manager.gathering_manager
         out = []
         for node in getattr(gm, "active_nodes", []) or []:
@@ -2009,7 +2010,8 @@ class OverworldScreen(BaseScreen):
         """Throw a line at a pool. The fish arrives when the animation ends (_update_cast)."""
         if getattr(self, "_cast", None):
             return
-        player = self.state_manager.player
+        from world.party_trades import doing
+        player = doing(self.state_manager.player, self.state_manager.get_party(), "fishing", self.zone_manager.gathering_manager.skill_needed(node.material_id))
         if not player.knows_profession("fishing"):
             self._gather_node(node)          # says "you need to learn Fishing first"
             return
@@ -2035,7 +2037,7 @@ class OverworldScreen(BaseScreen):
         node = cast["node"]
         self._cast = None
         self._gather_node(node)
-        if self.recruit_message and self.recruit_message.startswith("Gathered"):
+        if self.recruit_message and "athered " in self.recruit_message[:40]:
             self.recruit_message += (" The pool is fished out." if node.gathered
                                      else " Something is still moving in the pool.")
 
@@ -2147,7 +2149,8 @@ class OverworldScreen(BaseScreen):
         mat_def = gathering_manager.get_material_def(node.material_id)
         if mat_def is not None:
             prof = mat_def.get("profession", "")
-            player = self.state_manager.player
+            from world.party_trades import doing
+            player = doing(self.state_manager.player, self.state_manager.get_party(), prof, gathering_manager.skill_needed(node.material_id))
             if prof and not player.knows_profession(prof):
                 label = prof.title()
                 self._notify(f"You need to learn {label} first. A trainer can teach you.", (220, 160, 80))
@@ -2167,7 +2170,11 @@ class OverworldScreen(BaseScreen):
         if material is None:
             return
 
-        player = self.state_manager.player
+        # you, or whoever's with you who can (world/party_trades.py)
+        from world.party_trades import doing, name as _who
+        player = doing(self.state_manager.player, self.state_manager.get_party(), material.profession, gathering_manager.skill_needed(material_id))
+        by = _who(player, self.state_manager.player)
+        got, theirs = (f"{by} gathered", f"{by}'s ") if by else ("Gathered", "")
         added = player.add_material(material)
         if not added:
             self._notify(f"Your bags are full, so you couldn't gather {material.name}.", (240, 140, 140))
@@ -2178,15 +2185,15 @@ class OverworldScreen(BaseScreen):
         skilled_up = gathering_manager.roll_skill_up(material_id, current_skill)
         label = material.profession.title()
         if skilled_up and current_skill >= player.profession_cap(material.profession):
-            self._notify(f"Gathered {material.name}. {label} is at its cap, so see your trainer to go further.", (220, 190, 120))
+            self._notify(f"{got} {material.name}. {theirs}{label} is at its cap, so see {'a' if by else 'your'} trainer to go further.", (220, 190, 120))
         elif skilled_up:
             cap = TIER_SKILL_CAPS.get(material.tier)
             if ((getattr(material, "skill_range", None) or [0])[0] or 0) > 300:
                 cap = None          # a level-60 node: the trade's own cap (Master, 325) is the limit
             player.gain_profession_skill(material.profession, 1, cap=cap)
-            self._notify(f"Gathered {material.name}. ({material.profession.title()} skill up!)", (140, 220, 160))
+            self._notify(f"{got} {material.name}. ({theirs}{material.profession.title()} skill up!)", (140, 220, 160))
         else:
-            self._notify(f"Gathered {material.name}.", (140, 220, 160))
+            self._notify(f"{got} {material.name}.", (140, 220, 160))
 
         # A vein sometimes has a crystal in it. Kyle, 2026-10-31: "Crystals can be
         # found in ore veins." roll_vein_crystal returns None for everything that

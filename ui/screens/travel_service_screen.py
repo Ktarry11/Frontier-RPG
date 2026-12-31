@@ -111,7 +111,7 @@ class TravelServiceScreen(BaseScreen):
         elif self.kind == "train_class":
             rows = self._train_rows(player, copper)
         elif self.kind == "train_prof":
-            rows = self._prof_rows(player, copper)
+            rows = self._prof_rows(self._learner(), copper)
         elif self.kind == "set_exchange":
             # One row per exchange on offer: a set piece somebody is wearing or carrying, and
             # another spec's version of it. Free (Kyle, 12 Nov) - respeccing must never mean
@@ -171,6 +171,13 @@ class TravelServiceScreen(BaseScreen):
             return None
         from world.training_manager import zone_cap
         return zone_cap(getattr(self.npc, "zone", None))
+
+    def _learner(self):
+        """Who the profession trainer's teaching: the face that's picked, or you."""
+        from world.party_trades import people
+        me = self.state_manager.player
+        who = getattr(self, "learner", None)
+        return who if any(who is m for m in people(me, self._party())) else me
 
     def _trainer_profession(self):
         if getattr(self.npc, "portable_professions", None):
@@ -307,7 +314,7 @@ class TravelServiceScreen(BaseScreen):
                              else "You can't afford anything.", GREEN if learned else RED)
         if action in ("prof_recipe", "prof_recipe_all"):
             from world import profession_manager as pm
-            player = self.state_manager.player
+            player = self._learner()
             if action == "prof_recipe":
                 ok, msg = pm.buy_recipe(player, party, *arg)
             else:
@@ -315,7 +322,7 @@ class TravelServiceScreen(BaseScreen):
             return self._say(msg, GREEN if ok else RED)
         if action in ("prof_learn", "prof_advance", "prof_unlearn"):
             from world import profession_manager as pm
-            player = self.state_manager.player
+            player = self._learner()
             if action == "prof_unlearn":
                 if not self._unlearn_armed:
                     self._unlearn_armed = True
@@ -412,6 +419,10 @@ class TravelServiceScreen(BaseScreen):
         if self.close_button.collidepoint(event.pos):
             self.state_manager.transition_to(GameState.OVERWORLD)
             return
+        for rect, member in getattr(self, "face_rects", ()) if self.kind == "train_prof" else ():
+            if rect.collidepoint(event.pos):
+                self.learner, self.scroll, self._unlearn_armed = member, 0, False
+                return
         for rect, action, arg, enabled, reason in self._row_buttons:
             if rect.collidepoint(event.pos):
                 if enabled:
@@ -469,7 +480,7 @@ class TravelServiceScreen(BaseScreen):
         elif self.kind == "train_prof":
             from world import profession_manager as pm
             prof = self._trainer_profession()
-            player = self.state_manager.player
+            player = self._learner()
             got = self._trainer_professions()
             names = [pm.professions()[k]["name"] for k in got if k in pm.professions()]
             if not names:
@@ -481,8 +492,8 @@ class TravelServiceScreen(BaseScreen):
             # Count only the professions that actually occupy a slot - a secondary trade
             # (Cooking) is free, and counting it here would tell the player they had one
             # fewer slot than they really do.
-            hint = (f"I teach {shown}. You know {pm.primary_count(player)} of "
-                    f"{pm.max_primary(player)} professions.")
+            who = "You know" if player is self.state_manager.player else f"{str(player.name).split()[0]} knows"
+            hint = f"I teach {shown}. {who} {pm.primary_count(player)} of {pm.max_primary(player)} professions."
         elif self.kind == "set_exchange":
             hint = ("Bring me a set token and I'll trade it for your class's piece. I'll also swap a "
                     "set piece for another spec's version of it. There's no charge for either.")
@@ -494,6 +505,13 @@ class TravelServiceScreen(BaseScreen):
             hint = (f"Riding skill: {travel.riding_skill(travel.riding_rank)['name']}" if travel.riding_rank
                     else "You need to learn riding first (level 20, any riding trainer).")
         self.renderer.draw_text(screen, hint, (40, 92), color=GREY)
+        self.face_rects = []
+        if self.kind == "train_prof":
+            from ui.compare_cards import faces
+            from world.party_trades import people
+            folk = people(self.state_manager.player, self._party())
+            if len(folk) > 1:
+                self.face_rects = faces(self.renderer, screen, folk, self._learner(), SCREEN_WIDTH - 40, 84)
 
         # THE FLIGHT MAP (Kyle, 3 Dec 2026: "need a better flight path style rather than scrolling")
         if self.kind == "flight":
