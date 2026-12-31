@@ -526,7 +526,7 @@ def build():
                "walked across a volcano for it.\n\nYour name's on the board, "
                "and this is for you from behind the bar."))
 
-    q.append(Q("tmp_no_questions_about_the_powder", "No Questions About the Powder", GEX,
+    q.append(Q("tmp_no_questions_about_the_powder", "An Unmarked Keg", GEX,
                56, 56, "ashclaim",
                "Carry Trader Gex's unmarked keg to Blaster Orrin at the Ashclaim Works.",
                [deliver("tmp_unmarked_keg", "the unmarked keg, to Blaster Orrin at the "
@@ -680,7 +680,7 @@ def build():
                zone=CW, requires_quests=["tmp_geyser_rights", "tmp_the_mountains_heart"]))
 
     # ================= OUT OF THE ZONE =================
-    q.append(Q("tmp_kin_under_another_roof", "Kin Under Another Roof", MORN, 58, 58,
+    q.append(Q("tmp_kin_under_another_roof", "A Letter to Thane Morgrim", MORN, 58, 58,
                "khazvarun",
                "Carry Keeper Morn's letter to Thane Morgrim in Onyxhollow, under the Black "
                "Strand.",

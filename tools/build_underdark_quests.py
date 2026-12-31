@@ -305,7 +305,7 @@ def underdark():
         "looking for one.",
         "Twelve, weighed, and I will weigh them again at the gate.\n\nIf they come out lighter up there, "
         "it is not you. It has been happening for a year and the Codex's explanation is the scales."))
-    A.append(Q("ud_silver_bars", "What the Field Owes the Forge", HARV, UD, 34, 36, "codex",
+    A.append(Q("ud_silver_bars", "Silver for the Forge", HARV, UD, 34, 36, "codex",
         "Harvald Emberlock has no coal worth the name and burns what the Codex rules expendable, which the "
         "Codex rules often and reluctantly. The Shardfields sit on silver, the Bastion needs bar stock, and "
         "the only thing standing between the two is somebody willing to do both halves of the job.",
@@ -394,7 +394,7 @@ def underdark():
         "Six, and every one of them cut rather than broken.\n\nThe Codex's official position is that the "
         "masonry fell. Stone that falls two hundred spans does not land in courses. I have said this at "
         "three briefings and I will say it at a fourth."))
-    A.append(Q("ud_colonnade_dissidents", "The Ones Who Stopped Filing", VERI, UD, 35, 37, "codex",
+    A.append(Q("ud_colonnade_dissidents", "The Missing Reports", VERI, UD, 35, 37, "codex",
         "Eleven Codex members have stopped submitting reports in three years. Four went home. Two died, "
         "properly and with paperwork. The other five are in the Colonnade, and the Codex have stopped using "
         "their names.",
@@ -407,7 +407,7 @@ def underdark():
         "same hand they always were. That is the part the Codex will not look at: they are not mad. They are "
         "writing clearly, and what they are writing is wrong."))
     # ---- The Sunken Archive
-    A.append(Q("ud_archive_interlopers", "They Followed Us Down", THAL, UD, 35, 36, "archive",
+    A.append(Q("ud_archive_interlopers", "The Syndicate Followed Us", THAL, UD, 35, 36, "archive",
         "The Syndicate are Alterac's nobility with the titles filed off, and they have been working the "
         "Hillsbrad road for a generation. When blood elves started using a fissure on that road as a supply "
         "route, it took the Syndicate about four months to work out that the far end was worth seeing.",
@@ -419,7 +419,7 @@ def underdark():
         "that is a large difference. It is the one I have.",
         "Eight. Good.\n\nWe arrived three years ago with no more claim than they have and everybody here knows "
         "it. We write things down. It is a thin moral position and I would thank you not to test it."))
-    A.append(Q("ud_archive_unissued", "A Number We Have Not Issued", "item:unissued_slip", UD, 36, 37,
+    A.append(Q("ud_archive_unissued", "A Fake Catalogue Number", "item:unissued_slip", UD, 36, 37,
         "archive",
         "The slip is Codex stock - their paper, their ink, their hand. It carries a catalogue number in the "
         "Codex's own sequence and a one-line description of an object you are fairly sure does not exist. "
@@ -483,7 +483,7 @@ def underdark():
         "Ten off the line.\n\nIt will be quiet for about a week. It always is. Then there will be one "
         "standing out there again at the start of a shift, and I will not have seen it arrive."))
     # ---- The Riftward
-    A.append(Q("ud_riftward_unfinished", "Not Finished Being Written", PELO, UD, 36, 37, "riftward",
+    A.append(Q("ud_riftward_unfinished", "The Unfinished", PELO, UD, 36, 37, "riftward",
         "The Riftward is the newest part of a three-year-old cavern. Geometry that does not close, edges "
         "that are specified in one direction and not the other, and things walking in it that are built the "
         "same way - precise in places, and in other places simply not there.",
@@ -544,7 +544,7 @@ def bastion():
         "wrote all of them down.",
         "Four hundred and ten.\n\nYou will find that the Codex offers you a chair. Do not mistake it for welcome - we arrived "
         "the same year you did and nobody here has worked out what that makes us to each other."))
-    A.append(Q("kb_index_failing", "Columns We Do Not Have", NESS, KB, 34, 35, "archive",
+    A.append(Q("kb_index_failing", "Things We Can't Catalogue", NESS, KB, 34, 35, "archive",
         "Eleven thousand entries in three years, and the Codex's index is a good one: every object down here "
         "has a number, a provenance and a column. Archivist Nessaly's problem is the forty-one entries that "
         "have a number and a provenance and no column that fits, and the fact that the number of them is "
@@ -585,7 +585,7 @@ def bastion():
         "Full strength. All four, and one of them over.\n\nThere is an argument in the Hall that this cavern "
         "is simply rich. Rich ground does not make a fussy elixir MORE forgiving. Something down here is "
         "doing half my work and I have never been asked for anything in return."))
-    A.append(Q("kb_naturalist_funding", "The Largest Living Thing Any of Us Has Stood On", ORIE, KB, 34, 35,
+    A.append(Q("kb_naturalist_funding", "The Giant Mushroom", ORIE, KB, 34, 35,
         "sporefall",
         "Naturalist Orienne has applied for a survey of the mycelial network four times in three years. The "
         "Codex have refused four times, on the grounds that the fungus is scenery. Her position is that the "
@@ -625,7 +625,7 @@ def bastion():
         "Cold. Same as the floor, same pattern, in a jar, in a warm room, three days later.\n\nI do not care "
         "what the crystal says. I care that a piece of rock in my hand is keeping company with a quarry a "
         "mile off, and nobody in that Hall will take the jar off me."))
-    A.append(Q("kb_the_question", "Three Years and Eleven Thousand Entries", ILAR, KB, 35, 36, "codex",
+    A.append(Q("kb_the_question", "Welcome to the Codex", ILAR, KB, 35, 36, "codex",
         "Codex-Master Ilarien Duskwaking receives every arrival personally and has done for three years, "
         "which the Bastion reads as courtesy and the Adjutant's filing suggests is something closer to "
         "intake. She has one question for people who come down the fissure, and she asks it last.",
@@ -743,7 +743,7 @@ def geode():
 # =========================================================================================================
 def bloom():
     A = []
-    A.append(Q("db_portico", "It Built a Portico", YSOL, DB, 36, 37, "bloom",
+    A.append(Q("db_portico", "The Mushroom Built a Porch", YSOL, DB, 36, 37, "bloom",
         "The mycelium under the Sporefall has spent three years in a mana-saturated cavern underneath a "
         "library, and it has started building. Not nesting, not spreading - building, in courses, with "
         "columns, in a plan that anyone who has stood in a reading room will recognise within about four "
@@ -780,7 +780,7 @@ def bloom():
         "It had an entry for you.\n\nThat is not a figure of speech and I am not going to soften it. It had "
         "an entry, it was recent, and the hand it was written in is a hand I have been filing for three "
         "years."))
-    A.append(Q("db_grown_page", "Grown, Not Written", "item:grown_page", DB, 38, 38, "bloom",
+    A.append(Q("db_grown_page", "A Page That Grew", "item:grown_page", DB, 38, 38, "bloom",
         "It is a page. It has the weight of a page and the give of a page and a margin, and down the recto "
         "there is writing in close ranked lines. It was not written. The fibres run through the letters - "
         "the marks are part of the sheet, grown in place, the way a leaf grows its veins. It is warm, and "
@@ -804,7 +804,7 @@ def bloom():
         "correcting. Do not wait to see the pattern. The pattern is the weapon.",
         "It duplicated the error.\n\nThat is what a bad copyist does and it is the first thing in that "
         "place I have been able to name from my own training. I find I take no comfort from it at all."))
-    A.append(Q("db_errata", "Everything It Got Wrong and Kept", YSOL, DB, 39, 39, "bloom",
+    A.append(Q("db_errata", "The Scriptor", YSOL, DB, 39, 39, "bloom",
         "Below the scriptorium the architecture gives out. The rooms remember being rooms and fail at it, "
         "and what is standing in them is assembled out of the parts the Bloom got wrong somewhere above and "
         "did not discard - because it does not discard. It files.",

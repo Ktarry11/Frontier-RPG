@@ -23,7 +23,7 @@ FETCH_DROPS = {
 }
 CALLED = {"Lamp Eel": "eels", "Blackwater Clinger": "clingers", "Causeway Owl": "owls", "Wick-Snatcher": "wick-snatchers", "Dripstone Walker": "dripstone", "Roof-Dropper": "roof-droppers", "Bailiff of the Count": "bailiffs", "Star-Taker": "star-takers", "Dust Moth": "dust moths", "Silk-Mite": "silk-mites",
           "Dry-Lake Digger": "diggers", "Patch of Dark": "patch of dark", "Soot Bat": "bats", "Chimney Crawler": "crawlers", "Nursery Grub": "grubs", "Something Half Done": "half done", "Miss Pinn, Who Does the Labels": "Miss Pinn", "The Astronomer Royal, Still Counting": "the Astronomer Royal",
-          "Auntie, Who's Nearly Done": "Auntie", "Bailiff Morrow, With the Big Net": "Bailiff Morrow", "The One That Wouldn't Keep Still": "wouldn't keep still", "The Night Porter": "Night Porter", "The Jar That Was Left Open": "jar", "Whoever Put the Cork In": "put the cork in"}
+          "Auntie, Who's Nearly Done": "Auntie", "Bailiff Morrow, With the Big Net": "Bailiff Morrow", "The Moth That Wouldn't Keep Still": "wouldn't keep still", "The Night Porter": "Night Porter", "The Jar That Was Left Open": "jar", "Whoever Put the Cork In": "put the cork in"}
 
 FIGHTS = {
     "lsk_lids_on": dict(zone=SKY, at=[134, 100], radius=5, level=45, waves=[["Wick-Snatcher", "Wick-Snatcher"], ["Wick-Snatcher", "Wick-Snatcher", "Causeway Owl"], ["Wick-Snatcher", "Wick-Snatcher", "Wick-Snatcher"]], where="the east side of Lampblack, by the winch",
@@ -96,7 +96,7 @@ QUESTS = [
       "There's no hurry. It took me nineteen years to ask.",
       "The oldest went first, and they got brighter before they did. I never told him that. I thought that I'd made a mistake.\n\nHe thinks that they're burning out. He can't stand it. That's when he gave us the nets. He said, 'If I'm to lose them, then I'll have them where I can see them.' I put my net down on his desk, and I walked home in the dark.",
       L, nxt="lsk_the_bottom_of_it"),
-    Q("lsk_forty_thousand_and_twelve", "Forty Thousand and Twelve", "item:lskq_label", "Miscounted", 45, 48,
+    Q("lsk_forty_thousand_and_twelve", "A Label With No Case", "item:lskq_label", "Miscounted", 45, 48,
       "It's a label for one of the Company's cases, and there's nothing on the other end of the string. It says '40,012'. Emmet Slate told you that there were only ever forty thousand and eleven. There's one more than there ought to be. "
       "He'll want to see this, and he's going to say that it's wrong.",
       [deliver("lskq_label", "Take the label to Emmet Slate, in Lampblack")],
@@ -147,10 +147,10 @@ QUESTS = [
       "She'll be very nice to you. Don't let her measure you.",
       "That's her best pin. She used to let us sharpen it, if we'd been good.\n\nI've sent Perrin round to start on the cases. He was on his break outside, and he's a decent lad, he's only slow to make up his mind. There's one in the Pinning Room that's been making a noise. I'd leave that one till last.",
       L, nxt="lsk_keep_still"),
-    Q("lsk_keep_still", "The One That Wouldn't Keep Still", PERRIN, "Unpinned", 48, 50,
+    Q("lsk_keep_still", "The Moth That Wouldn't Keep Still", PERRIN, "Unpinned", 48, 50,
       "I've got the first gallery open! They're just sitting on the tops of the cases, drying off. It's like being in a cloud. But there's the big one. He hatched with a pin through him, and he wouldn't keep still, and he won't let me near him. He's broken eleven cases, and there's things in the other ones. And somebody's left the lid off a jar in the Killing Jars, and it's got up and it's walking around. "
       "He's in such a lot of pain. I don't think that you can help him. I think that you'd better stop him, and I'm sorry, I can't do it.",
-      [boss("The One That Wouldn't Keep Still", CB), boss("The Jar That Was Left Open", CB)],
+      [boss("The Moth That Wouldn't Keep Still", CB), boss("The Jar That Was Left Open", CB)],
       "I held the net for that one. I'd like you to know that.",
       "Was it quick? You can say that it was quick.\n\nI've written him a label. I didn't put a number on it. It only says that he was a very good flier. I'm going to hang it up outside, somewhere high.",
       D, nxt="lsk_still_counting"),
@@ -233,7 +233,7 @@ QUESTS = [
       "If you see a hat with a buckle on, then that's mine.",
       "You're a prince, and I'd give you a discount if it didn't hurt so much.\n\nI went out after you'd gone, and I had a look in their shed. They'd got every lamp in the place, all cleaned up, all in rows. There was a sign over them that said, 'For When It's Dark, Please Take One.' What sort of thieves are they? I've put forty lids in there. They were only taking up room.",
       L),
-    Q("lsk_the_one_that_wasnt_there", "One That She'd Never Seen", NAN, "Widow's", 44, 47,
+    Q("lsk_the_one_that_wasnt_there", "A Moth She'd Never Seen", NAN, "Widow's", 44, 47,
       "He went over the side, eleven years ago this month. I was on the quay. They all said that he'd gone, and I looked up, because I couldn't look at the water, and there was a new one. It was right there over the Heron's eye. It hadn't been there before. So I know what I know. I come up here and tell him about my day. But there's roof-droppers in it now, they hang on right next to him, and I can't see him for their great backsides. "
       "It's a silly thing to ask somebody. They come down on the Kettle to feed. If there were fewer of them then I think that I'd get him back.",
       [kill("Roof-Dropper", 7, zone=L), gather("herb_purple_lotus", 2)],

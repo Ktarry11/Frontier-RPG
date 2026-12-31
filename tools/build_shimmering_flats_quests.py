@@ -266,7 +266,7 @@ FW_WATER = "fw_where_the_water_goes"        # Southern Thousand Needles 33-34
 # Both hooks turned out to be sitting in Southern Thousand Needles already, dangling with no
 # next_quest_id:
 #
-#   fw_the_glass_pan    33-34  "The Pan You Can See Yourself In" - a salt crew came back from the far
+#   fw_the_glass_pan    33-34  "The Glass Pan" - a salt crew came back from the far
 #                              side of Dryhollow talking about a pan fused to glass. That IS this
 #                              zone, described by somebody who has only heard about it.
 #   fw_the_road_is_open 34-35  "The Road Is Open" - Namka finally has a road and somebody to talk to
@@ -347,7 +347,7 @@ def build():
     # movement is NOT "it gets harder" - it is that each station makes it clearer the race cannot
     # really happen, and he proceeds anyway. The finale is a time worse than the record, posted.
     # ===============================================================================================
-    A.append(Q("swf_open_date", "Somebody Has to Hold the Date", TOZZIK, SW, 35, 36, "raceday",
+    A.append(Q("swf_open_date", "A Date for the Race", TOZZIK, SW, 35, 36, "raceday",
         "Race-Marshal Tozzik Brasswheel posts the times for the Saltwheel Open on the first clear day "
         "after the winter wet. Entries at the gantry, scrutineering at noon, flag at two.\n\nNobody "
         "has entered for three seasons. He posts them anyway, in a clean hand, and stands under the "
@@ -659,7 +659,7 @@ def build():
         "pretend otherwise just to be sociable.",
         nxt="swf_salt_graded"))
 
-    A.append(Q("swf_salt_graded", "Pan Salt, Graded", JIXA, SF, 36, 37, "saltline",
+    A.append(Q("swf_salt_graded", "Clean Salt and Dirty Salt", JIXA, SF, 36, 37, "saltline",
         "Salt from the shore is clean and salt from the crust is not, and the difference is money.\n\n"
         "Jixa grades it herself, by eye, with a vulture quill, and has never been wrong in a way "
         "the buyer noticed.",
@@ -735,7 +735,7 @@ def build():
     # Both are given in Freewind Post at the top of the mesas' band and both land you on the Shore,
     # which is the gentlest ground on the pan, so the handover is 35 into 35 rather than a cliff.
     # ===============================================================================================
-    A.append(Q("swf_in_glass_pan", "The Far Side of Dryhollow", DUN, SF, 34, 35, "saltline",
+    A.append(Q("swf_in_glass_pan", "The Shard From Dryhollow", DUN, SF, 34, 35, "saltline",
         "Relic-Keeper Dun can tell you whether a thing came up out of the mesas or down off the "
         "mountain. The shard the salt crew brought him did neither.\n\nIt is pan fused to glass, and "
         "the only pan big enough to do that to itself is four days east of anywhere he has been.",
@@ -750,7 +750,7 @@ def build():
         "them ever walked past their own cart.\n\nI have spent eleven years treating that pan as "
         "weather. Go back. Find out what they call it.", requires_quests=[FW_GLASS], salt="g"))
 
-    A.append(Q("swf_in_other_end", "The Third End of the Road", BOHL, SW, 35, 36, "saltline",
+    A.append(Q("swf_in_other_end", "The Road to the Shore", BOHL, SW, 35, 36, "saltline",
         "Namka has a road and somebody to talk to at both ends of it, which she has not had in three "
         "years.\n\nCaravan-Master Bohl has been looking at the same map and has noticed there is a "
         "third end, and that nobody in Freewind Post has ever walked it.",
@@ -779,7 +779,7 @@ def build():
     # (Southern Thousand Needles 33-34) - two finished quests in two other zones, by other authors,
     # three and four levels below this one. Skip either and the last one is never offered.
     # ===============================================================================================
-    A.append(Q("swf_water_waterline", "The Watermark Is in the Wrong Place", OYLA, SF, 37, 38, "water",
+    A.append(Q("swf_water_waterline", "The Watermark Is Too High", OYLA, SF, 37, 38, "water",
         "There are shore stacks out on the western pan - lumps of rock the salt has not finished "
         "eating - and every one of them carries a waterline.\n\nOyla noticed it with a gauge in her "
         "hand, looking for something else entirely.",
@@ -842,7 +842,7 @@ def build():
     # ===============================================================================================
     # THREAD 6 - THE INN (4). Four quiet ones about a building with beds in it.
     # ===============================================================================================
-    A.append(Q("swf_inn_no_bird", "There Has Never Been a Bird On It", VOZZI, SW, 35, 36, "inn",
+    A.append(Q("swf_inn_no_bird", "A Perch With No Wind Rider", VOZZI, SW, 35, 36, "inn",
         "There is a post outside Saltwheel's inn of exactly the kind a wind rider perches on.\n\nThere "
         "has never been a wind rider on it. Innkeeper Vozzi Rimehand has explained this to every "
         "arrival for eleven years and has a particular flatness she keeps for the purpose.",
@@ -874,7 +874,7 @@ def build():
         "be the cruellest thing in this building.\n\nShe took the mandibles. I watched her take them. "
         "Go on, get out of my bar."))
 
-    A.append(Q("swf_inn_hinges", "Salt Gets Into a Hinge", HETT, SW, 36, 37, "inn",
+    A.append(Q("swf_inn_hinges", "Salt in the Hinges", HETT, SW, 36, 37, "inn",
         "Armourer Hett Grindle can slow salt. He cannot stop it, and anyone who tells you they can "
         "stop it is selling you grease.\n\nThe inn's shutters have not latched properly in a year and "
         "Vozzi has stopped mentioning it.",
@@ -907,7 +907,7 @@ def build():
     # ===============================================================================================
     # STANDALONES (5) + TWO ITEM-STARTERS. Nobody gives you the last two: you pick something up.
     # ===============================================================================================
-    A.append(Q("swf_solo_prices", "It Was Always the Wheels", GREBBIT, SW, 35, 36, "saltline",
+    A.append(Q("swf_solo_prices", "Four Bad Wheels", GREBBIT, SW, 35, 36, "saltline",
         "Everything on Trader Grebbit Maul's table came across the pan on a cart with four bad "
         "wheels.\n\nHe will tell you the price is the wheels. It is partly the wheels.",
         [k("Saltcrust Skitterer", 10), gather("sf_crust_mandible", 5)],
@@ -963,7 +963,7 @@ def build():
         "about it, in the shed, where he thought I could not see, and I let him, and then I handed him "
         "the second one.\n\nThat is my whole management philosophy and it has never failed me."))
 
-    A.append(Q("swf_solo_shrinking", "By How Much, Exactly", WINNOW, SW, 38, 39, "saltline",
+    A.append(Q("swf_solo_shrinking", "How Fast Is It Shrinking?", WINNOW, SW, 38, 39, "saltline",
         "Every cart in, every cart out, every barrel of salt, written down twice.\n\nTally-Clerk "
         "Winnow is the least popular person in Saltwheel because she is the only one who can answer "
         "the question the town asks itself at night.",
@@ -979,7 +979,7 @@ def build():
         "Nobody asks."))
 
     # ---- ITEM-STARTERS. Second-person narration: you picked it up and turned it over. ---------------
-    A.append(Q("swf_item_entry_slip", "The Name Has Been Rewritten Twice", "item:sf_entry_slip", SW,
+    A.append(Q("swf_item_entry_slip", "A Forged Race Entry", "item:sf_entry_slip", SW,
         36, 37, "raceday",
         "You turn the slip over. An entry for the Saltwheel Open, three seasons out of date, with the "
         "name scratched out and written in again twice - the same hand each time, pressing harder "
@@ -996,7 +996,7 @@ def build():
         "him on the line.\n\nNazzik is in the inn. I am not going over there tonight. Tomorrow. I will "
         "go tomorrow and that is not a thing I am saying to get out of it.", salt="b"))
 
-    A.append(Q("swf_item_sealed_tin", "Something Is Still Dry Inside", "item:sf_sealed_tin", SF,
+    A.append(Q("swf_item_sealed_tin", "The Sealed Tin", "item:sf_sealed_tin", SF,
         38, 39, "water",
         "You turn the tin over. Lead-sealed at every seam, dug up out of pan that has been bone dry "
         "for longer than anyone has been counting.\n\nIt rattles. Whatever is in it has never "

@@ -28,7 +28,7 @@ def build(Q):
         "And if you'd see to the kiln, while you're in there. That's the second thing you're taught.",
         "Has it stopped? You can hear that it's stopped, can't you? It's as though the hill had put something down.\n\nThey'll be cross when they get back. I'll leave a note. I'll say that it was me, I'm old, what can they do? I got my glove back, look. It's got six fingers now. It's lovely work.",
         C.HILLS, nxt="cv_the_first_attempt", requires_quests=["cv_the_only_mistake"]))
-    A(Q("cv_the_first_attempt", "Nobody Told It Either", TIDY, "Tidy-Hand's",
+    A(Q("cv_the_first_attempt", "The First Attempt", TIDY, "Tidy-Hand's",
         "THERE IS ONE THAT I DO NOT DUST. It is at the end of the thumb, on the shelf by itself. It is their first attempt. They made it before all of the others, and it was meant to be somebody. Then they said, 'That is not it,' and they put it on the shelf, and they made you. It was listening. It has been learning how to be you ever since. It copies everything that comes in. It takes them "
         "apart so that it can see. I HAVE TOLD IT THAT THEY WILL COME BACK AND FINISH IT. I do not know that. I said it because it was sad. I should not have said it.",
         [boss("The First Attempt", D.YARD)],
@@ -88,7 +88,7 @@ def build(Q):
         "There's a bank as well. I'd leave the bank be. It's got something in one of the boxes, and it knocks.",
         "He'd still got his broom? That's Old Hakk, that is. He's in the story, he's the one who wouldn't leave. My nan used to say, 'Tidy up, or you'll end up like Hakk,' and I always thought that I wouldn't have minded.\n\nI went down after you, five steps. It's the furthest that I've ever been. It's very clean.",
         L.UNDER, nxt="cv_what_it_sat_on", requires_quests=["cv_the_top_step"]))
-    A(Q("cv_what_it_sat_on", "What It's Standing On", HALKA, "Halka's",
+    A(Q("cv_what_it_sat_on", "My Bowls Keep Walking", HALKA, "Halka's",
         "My bowls have been walking. I put them on the shelf at night, and they're at the other end by the morning. The baker says it's the diggers, but I know a thing breathing when I feel it. There's a story that's older than the street. They'd walked for a year, and they'd got a man dying, and they came to a red valley that hadn't been there the summer before. It was warm to lie on. So they stopped. They built a "
         "city on it, and it never moved, not once, not for all of the forges and the feet. I think that it liked the noise. It's been so quiet up there since. It's going to turn over, and there are four hundred of us in here.",
         [boss("The First One They Buried", D.CAMP), boss("What the City Sat On", D.CAMP)],

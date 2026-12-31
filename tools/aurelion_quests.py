@@ -171,7 +171,7 @@ def build():
         turn_in_npc_id=SPEAKER, requires_quests=["auq_up_the_grand_avenue"],
         grant_items=carry("au_q_proclamation", "The Herald's Copy", "A long strip of white vellum, nearly all of it "
                           "empty, with eleven words in gold ink at the top and the council's seal below.")))
-    A(Q("auq_how_far_it_has_gone", "How Far It Has Gone", SPEAKER, 54, 55, "Speaker's",
+    A(Q("auq_how_far_it_has_gone", "Forged Marching Orders", SPEAKER, 54, 55, "Speaker's",
         "The Ascendancy says it holds the Second Anchor on the council's orders. First Speaker Aldren Sorvaine never "
         "gave them. He wants the orders the Ascendancy Warden there actually carries.",
         [fetch("au_q_marching_orders", 6)],
@@ -205,7 +205,7 @@ def build():
         "Look through that one. You can count the leaves on the tree from here.\n\nThe Patient Lens has watched your "
         "tree for sixty years through glass half this clear. The other houses called it a waste of crystal. I'll grind "
         "these into the survey's new glass, and then I'll invite them to look."))
-    A(Q("auq_does_the_ground_have_scholars", "Does the Ground Have Scholars", THALOS, 55, 55, "Scholar's",
+    A(Q("auq_does_the_ground_have_scholars", "The Students Have a Question", THALOS, 55, 55, "Scholar's",
         "The Academy's students have been asking whether the ground has scholars. Councillor Thalos Wren has the "
         "survey's notes that answer it, and he wants them in the Master of the Academy's hands.",
         [deliver("au_q_survey_notes", "Take the survey's notes to the Master of the Academy")],
@@ -299,7 +299,7 @@ def build():
         "Look at the size of these. I'll have the pot going by sundown.\n\nThe Eighth used to keep goats, you know. "
         "We had pasture on the outermost ring, and the herds went down with it. Half of the Rest will taste this "
         "and cry, and the other half will ask for more. Both are fine."))
-    A(Q("auq_what_the_eighth_remembers", "What the Eighth Remembers", CORRIN, 55, 55, "Eighthsworn",
+    A(Q("auq_what_the_eighth_remembers", "The Fall of the Eighth Ring", CORRIN, 55, 55, "Eighthsworn",
         "Elder Corrin Ashlane watched the Eighth Ring fall. He wants a guest from the ground to stand at the memorial, "
         "then walk out to where the last stub of the ring breaks off.",
         [explore(*MEMORIAL, "Stand at the crystal memorial"),

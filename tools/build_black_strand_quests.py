@@ -332,7 +332,7 @@ def build():
                "season after season.\n\nThe dwarves think the iron was always in the sand. It "
                "wasn't. It came from somewhere, and I'd love to know where."))
 
-    q.append(Q("bst_whose_shore", "Made, Not Grown", INGRID, 51, 51, "lantern",
+    q.append(Q("bst_whose_shore", "Shells With Tool Marks", INGRID, 51, 51, "lantern",
                "Collect Worked Shells from Blindwater Lurkers at the Last Water.",
                [fetch("bst_worked_shell", 6)],
                "A carter brought me a shell last month. It had a hole drilled in it, clean "
@@ -703,7 +703,7 @@ def build():
                                  "A thick roll of rubbings and figures. Three years of a "
                                  "geomancer listening to the roof of Onyxhollow.")))
 
-    q.append(Q("bst_what_peska_sent_back", "What Peska Sent Back", PESKA, 53, 53, "onyxhollow",
+    q.append(Q("bst_what_peska_sent_back", "Peska's Survey", PESKA, 53, 53, "onyxhollow",
                "Carry Peska's survey down to Thane Morgrim in Onyxhollow.",
                [deliver("bst_pillar_survey", "Peska's survey, to Thane Morgrim in Onyxhollow")],
                "Right. I've put her numbers and mine together.\n\nIt isn't good, but it's "

@@ -379,7 +379,7 @@ def build():
         "That's the digging stopped for tonight, and I can hear the crickets again.\n\nWhile you were down there I watched a drone "
         "go over. It stopped, and it measured the ones you'd killed, and it still didn't write anything down.",
         zone=RIDGE, nxt="ugx_where_the_dirt_goes"))
-    A(Q("ugx_where_the_dirt_goes", "Where the Dirt Goes", QUINTIS, 54, 54, "Cenarion",
+    A(Q("ugx_where_the_dirt_goes", "Where Do the Bugs Put the Dirt?", QUINTIS, 54, 54, "Cenarion",
         "When you dig a hole you get a heap, and I've been round the whole of the Slithering Scar looking for theirs. There isn't "
         "one. Everything they've dug out has gone down instead of up, which means there's somewhere for it to go. There's a large "
         "mound in the middle of the Scar with a way into it, and warm air comes up out of it that smells of ferns. Go to the mouth "
@@ -392,7 +392,7 @@ def build():
         "puts a different face on things. I came down here to count lamps, and I've got a hive at the end of the corridor.",
         zone=RIDGE, turn_in_npc_id=ODDA, grant_items=carry("ugq_quintis_warning", "Quintis's Warning", "A note on birch bark in a "
                                                            "very elegant hand. It says 'you have neighbours'.")))
-    A(Q("ugx_the_one_that_went_dark", "The One That Went Dark", BRUNNA, 53, 53, "Dark-Pylon",
+    A(Q("ugx_the_one_that_went_dark", "The Third Pylon Went Out", BRUNNA, 53, 53, "Dark-Pylon",
         "There are three pylons in this crater, and the third one's gone out. It lit up along with the others and it burned for a "
         "week, and then it stopped in the middle of a line. I've never heard of a Titan machine giving up. The Third Pylon's on the "
         "east side of Fire Plume Ridge, off the road by the cliff. If it was writing when it stopped, then the last thing it wrote "
@@ -451,7 +451,7 @@ def build():
         turn_in_npc_id=ODDA, nxt="ugx_both", grant_items=carry("ugq_three_rubbings", "Three Rubbings", "Three long sheets of charcoal "
                                                                "rubbings, tied with a bootlace. The last one stops halfway "
                                                                "down.")))
-    A(Q("ugx_somebody_rubs_them_out", "Somebody Rubs Them Out", ODDA, 53, 54, "Lampwright's",
+    A(Q("ugx_somebody_rubs_them_out", "Who's Rubbing Out My Marks?", ODDA, 53, 54, "Lampwright's",
         "I put a chalk mark on each lamp when I've counted it, and somebody keeps rubbing them out. I sat up last night to catch "
         "them at it. It's the drones. They come along the garden with a little cloth, they wipe off my chalk, and then they stand "
         "there looking at the lamp as if they're proud of it. I'd find it sweet if they hadn't started on my tent. The Garden "

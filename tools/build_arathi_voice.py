@@ -126,7 +126,7 @@ def new_quests():
         turn_in_npc_id=KESKA,
         grant_items=B.carry("molg_boots_parcel", "Molg's Parcel",
                             "A pair of new boots, wrapped in sacking and tied with more knots than it needs."))
-    add("hf_by_the_measure", "By the Measure", SHELNA, 35, 35, "witherbark",
+    add("hf_by_the_measure", "Venom for Hammerfall", SHELNA, 35, 35, "witherbark",
         [fetch("venomweaver_venom_sac", 6)])
     for q in out:
         for o in q["objectives"]:

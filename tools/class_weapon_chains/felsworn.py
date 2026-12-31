@@ -46,7 +46,7 @@ QUESTS = [
          [boss_down("Immol'thar", "Dire Maul: The Capital Gardens", heroic=True), fetch("clwq_azkarath")],
          "Take it straight to them. And tell them that it's from me, and that I'm putting the name back in the book.",
          "That one's ours! Look, there's my side. It's got the big grip.\n\nShe's putting him back in? She said that? He's going to be unbearable.\n\nIt's gone cold, though. It wants the two of us and something to hold us together. It used to be easier when nobody was trying to eat the world."),
-    step(ID, 5, "What Holds Two Things Together", "Gallery Zero", "nhaz", "nhaz",
+    step(ID, 5, "A Clasp for the Chain", "Gallery Zero", "nhaz", "nhaz",
          "I've been thinking about it. You can't use a chain, because that's what went wrong with Soreth. It's got to be something that lets go.\n\nThere's an overseer down in Gallery Zero, Sannoreth. She's got a clasp on her belt that they use for the things in the tanks, the ones who'd die if they were tied and fall apart if they weren't. It only holds on for as long as both sides want it to. I was in one of those tanks. I'd like you to be quite rough with her.",
          [boss_down("Overseer Sannoreth", "Gallery Zero"), fetch("clwq_willing_clasp")],
          "She'll have a clipboard. If it burns, I won't be sorry.",

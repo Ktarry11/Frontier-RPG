@@ -23,7 +23,7 @@ FETCH_DROPS = {
     "Slab-Cutter": [("ptsq_wedge", "Company Wedge", "It's got a number on it, and a stamp that says 'PROPERTY OF.'")],
 }
 CALLED = {"Fin in the Road": "fins", "Malachite Ray": "rays", "White Gull, Very Heavy": "gulls", "Hermit in a Cannon": "hermits", "Crewman, Set to the Waist": "crew", "Hammerhead, Living Up to It": "hammerheads", "Serpentine Eel": "eels", "Kelp-Stand Snapper": "snappers", "Carnelian Octopus": "octopus", "Rose-Quartz Polyp": "polyps",
-          "Spined Gurnard": "gurnards", "Quartz Jelly": "jellies", "Slab-Cutter": "cutters", "Company Ganger": "gangers", "Breaker, Mid-Fall": "breakers", "Old Topaz": "Topaz", "The Amethyst Widow": "Widow", "The One They Don't Fish For": "don't fish for", "Shaft Hand": "hands",
+          "Spined Gurnard": "gurnards", "Quartz Jelly": "jellies", "Slab-Cutter": "cutters", "Company Ganger": "gangers", "Breaker, Mid-Fall": "breakers", "Old Topaz": "Topaz", "The Amethyst Widow": "Widow", "The Hole in the Calm": "don't fish for", "Shaft Hand": "hands",
           "The Grouper in the Shaft": "grouper", "Ganger Holt Slade": "Slade", "Ninety-One Needles": "needles", "The Anchor Nobody Weighed": "anchor", "The Last Wet Fathom": "fathom", "What's Been Breathing In Here": "breathing", "Bumphead, Dripping": "bumpheads", "The Moon That Swam In": "moon", "Tunnel Gurnard": "gurnards"}
 
 FIGHTS = {
@@ -108,7 +108,7 @@ QUESTS = [
       "Hold on to the rail. The green's slippery when it's been cut.",
       "He gave you the keys? He just gave you them?\n\nI've got him in the cabin. He's been telling Fergal about the unit price. Fergal gave him a bowl of soup, and it slid off, and it went in his lap.\n\nI've put it in the log that there isn't any Company. But I can still hear it. It's still going, isn't it? He's told us that he can't turn it off from up here.",
       V, nxt="pts_the_last_of_it"),
-    Q("pts_the_last_of_it", "One Fathom, Wet", TAHOMA, "Deep Listener's", 54, 54,
+    Q("pts_the_last_of_it", "The Last Wet Fathom", TAHOMA, "Deep Listener's", 54, 54,
       "Sit with me before you go. It won't take long. Put your hand flat. You can feel the pump, everybody can feel that. Now wait until it stops, in between. "
       "There's something frightened under it. I've been listening to that for two years, and I'd thought it was only the stone settling. There's an anchor on its way down through the black, it's been falling since the day of the storm, and it's got their chain caught round it now. There's something with needles that walks round and round in the blue. They're all of them in your road. And at the bottom there's one fathom that never turned. It's got every egg in the sea behind its back. It doesn't know that you're not one of them. You'll have to break the pump, and it'll have to be let wear itself out, like a child that won't be held. I'm sorry, but I don't know another way to do it.",
       [boss("Ninety-One Needles", V), boss("The Anchor Nobody Weighed", V), boss("The Last Wet Fathom", V)],
@@ -199,17 +199,17 @@ QUESTS = [
       "The bumpheads won't hurt you if you go slowly. He used to say that they were like cows.",
       "It was in the rowboat? That's his cap. That's his *pencil*.\n\nHe'd been doing the name on the little boat, for a surprise. He's got as far as 'I, N,' and he's done the hat. He's got it the right way round.\n\nHe'd been practicing.",
       R),
-    Q("pts_dare", "Right Through and Out the Other Side", GHARZUL, "Reef-Runner's", 52, 53,
+    Q("pts_dare", "Swim Through the Reef", GHARZUL, "Reef-Runner's", 52, 53,
       "The children here have got a dare. You go in one end of the reef, and you come out of the other, and you've got to touch the window. I'm a warrior of forty years. I've broken the gate of Theramore. A girl of seven asked me if I was scared. "
       "I said that I was busy. I've been busy for a week. I'm too *wide*. I got as far as the red part and I stuck, and I had to be pulled out by the boots, and they were all very nice about it. That's what I can't bear, everybody here's always so nice. But I saw something. There's a light in there that goes up and down. It's big, and it's pale. The gurnards were all running from it. If those children go in there now, then it'll have them. You're thinner than I am. Go and clear it out. And touch the window for me.",
       [boss("The Moon That Swam In", T), kill("Tunnel Gurnard", 4, zone=T)],
       "You'll want to breathe in at the red part. I didn't think of it.",
       "It was the *moon*? You're telling me that you fought the moon, in a tunnel, for some children's game?\n\nI told the girl. I said that you'd touched the window. She said, 'That's them. What about you?'\n\nI've had an idea. I've been to see the chisel-woman. I'm not going to make it any wider, that'd be cheating. I'm going to stop having seconds.",
       R),
-    Q("pts_dont_fish", "The One They Don't Fish For", TOMASZ, "Line-Cutter's", 54, 54,
+    Q("pts_dont_fish", "The Hole in the Calm", TOMASZ, "Line-Cutter's", 54, 54,
       "There's one hole that I didn't tell you about. It's out in the Calm, and it's my father's. I said that he sat for nineteen days, and he let a grouper go. That's what he told my mother. "
       "It wasn't a grouper. It's white, and it's as long as this ship. He'd got the line in his hand, and it came up under him, and it looked at him out of the one eye, and he said that it was like being read. He cut the line. He told me, 'There's one that we don't fish for, Tomek, and you leave it alone, and it'll leave us.' And it always has. But it's come in. It's followed the thumping, and it's gone wrong with it, it took a boat off the ice last night with two of the Company in it. I liked it better when I was scared of it and it was *out there*. I'm too old for this one. I've still got his knife.",
-      [boss("The One They Don't Fish For", R)],
+      [boss("The Hole in the Calm", R)],
       "If it looks at you, then look back. He said that he'd wished he had.",
       "It's gone down? It turned over, and it went straight down?\n\nThen it was only old. It was on its way, and the noise had got it lost. They all go down there at the end, that Brother told me. He says that they're the ones who come up again in the spring, about as long as your thumb.\n\nI've filled in the hole. I put the knife in it first. I don't think he let it go because he was frightened. I think that it *asked* him.",
       R),

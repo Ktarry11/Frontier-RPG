@@ -213,7 +213,7 @@ def build():
         "never made.", requires_quests=IN))
 
     # =================================================================== THE CORAL GARDENS
-    a(Q("cw_good_morning_in_light", "Good Morning in Light", HALIA, "Lightreader's",
+    a(Q("cw_good_morning_in_light", "The Lantern Grove", HALIA, "Lightreader's",
         "East along the foot of the wall there's a reef that someone planted, with the coral in rows and the brain "
         "coral set out in rings. It's the Oaren's, and they tend it like my grandmother tended her taro. They're old "
         "and slow, and they speak in light, and they don't trust anybody who rushes. Go to their Lantern Grove in "
@@ -460,7 +460,7 @@ def build():
         "Three clams opened for me this morning, just a little, like they were checking. I sang them the oldest "
         "song I know, and they stayed open till noon. That's the start of a pearl, a hundred years from now.",
         zone=GARD))
-    a(Q("cw_a_grammar_of_light", "A Grammar of Light", OWUSU, "Grammarian's",
+    a(Q("cw_a_grammar_of_light", "A Language Made of Light", OWUSU, "Grammarian's",
         "I taught linguistics in Accra, and now I'm writing down a language made of light, and Halia's beating me "
         "at it. I've worked out that the Oaren glow differently in different places, the way a person speaks "
         "differently at a funeral and a market. The grove, the beds and the terraces each have their own manner. "

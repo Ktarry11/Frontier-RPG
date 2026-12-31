@@ -32,7 +32,7 @@ QUESTS = [
          "It's the hand off a sundial, and it's sunmetal, and it's telling the time in a dark room. It's been stopped at a quarter to six. You've checked it at noon, and it doesn't care about noon.\n\nThere's a maker's mark, \"For the parish of Little Ammer.\" It's in Silverpine. There's a man there who's written to every sun temple in the world, once a month, for as long as anybody can remember. He's always asked the same thing. \"Have you got our morning?\"",
          [talk("clwq_sundial_hand", "Take the sundial's hand to Bellamy Ott by the Dead Field, in Silverpine North")], "It's a little warm on one side.",
          "Oh, that's ours! Wherever did you get it?\n\nI'm the bell-ringer. It goes night, and then it's getting on for morning, and it's all gray, and the birds start, and I ring the bell. And then it doesn't come up. It goes back to being night. It's done it every day for sixty years. The rest of the woods get theirs, more or less. It's only us, down in the dip.\n\nI was nine. I'd rung it a bit early that day, because I wanted my breakfast. I've often wondered if it was that."),
-    step(ID, 2, "The One That Never Arrived", ES, "bellamy", "aurenne",
+    step(ID, 2, "The Lost Sunrise", ES, "bellamy", "aurenne",
          "I had an answer once. It was from a lady in the sky, a Dawnkeeper. She said that she'd look into it. That was before my hair went.\n\nWould you go and ask her? I don't like to be a nuisance. And you might look in at Sunfold, up in the White Expanse, on your way by. They say that's where they're sent out from. Somebody might have seen it go.",
          [look(SI, "Ask after a lost sunrise at Sunfold Isle, in the White Expanse", [
              (20, 20, 6, "There's a shelf here with a groove for every village there is, and a label on each. They're all worn bright, except the one for Little Ammer. There's dust in it. There's a claw mark, too, right across the label."),
@@ -51,7 +51,7 @@ QUESTS = [
          [boss_down("Grand Crusader Victor Hale", "Hearthglen", heroic=True), fetch("clwq_solmiraths_mace")],
          "I'd be obliged if you didn't mention my name.",
          "There's a dent in the handle, on the side. That's from her thumb. She held it for nine nights.\n\nIt's gone out. He's been waving it at people, and it's a thing for sitting still with. I can polish it, but I can't light it. I've only got other people's mornings."),
-    step(ID, 5, "A Light That's Been in the Dark", "The Fallen Bluff", "aurenne", "bellamy",
+    step(ID, 5, "Nahari's Spark", "The Fallen Bluff", "aurenne", "bellamy",
          "It wants a light that knows what the dark's like. If you use a bright new one, the poor thing will only be frightened.\n\nThere's a huntress up on the Fallen Bluff, called Nahari. They killed her, and she got up again, and they killed her, and she got up again. Every time she's come back there's been a spark, and it's been a bit stronger. When you've let her rest for good, she won't need the last of them. I think she'd like it to go to a village.",
          [boss_down("Nahari, the Huntress Who Rises", "The Fallen Bluff"), fetch("clwq_rising_spark")],
          "Say good morning to her, from me. She's earned one.",

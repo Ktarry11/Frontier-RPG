@@ -554,7 +554,7 @@ def build():
         "Interrupt him when he starts to mutter, and stand clear of his front legs. You won't hurt him. I'm nearly sure that you won't hurt him.",
         "He looked straight at me ten minutes ago, and he said \"Doctor, have I been rude to anybody?\" So that's him back.\n\nI've written it all down. In Trondheim I'd have had a paper out of this, and here I'll have "
         "a very embarrassed demigod, and I think I've got the better of it.", requires_quests=["mg_what_is_waking"]))
-    A(Q("mg_the_summer_they_all_came_down", "The Summer They All Came Down", LETHIEL, 60, 60, "Silver Summer",
+    A(Q("mg_the_summer_they_all_came_down", "The Summer Everybody Went to the Water", LETHIEL, 60, 60, "Silver Summer",
         "There's a song that my grandmother wouldn't finish. It's about a summer when everybody went down to the water at night, and the moon in the lake was brighter than the one in the sky. She'd get "
         "to the end of the third verse and she'd say it was bedtime. I think I know what's behind my arch now. It's lying at the north end of the Empty Glade, going over that summer again and again, and "
         "everybody who's asleep for ten miles is in it. You've got to wake the Moon's Dream of Itself, or none of them will ever get out.",

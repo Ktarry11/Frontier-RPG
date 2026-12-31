@@ -331,7 +331,7 @@ def add_long(CHAINS, T):
                      "tell people what it's for before I start. The orc was in Arathi. Hammerfall, I'd say."),
                prefix="Drummer's", rewards=[("shoulder", "armor", "cloth", "caster_crit"), ("feet", "armor", "leather", "assassin"),
                                              ("wrist", "armor", "plate", "strength_crit")]),
-            _q("wc_lc_krug", "Three for Drill, Five for Battle", "hmf_tf_muster_drummer", "kg_tf_troll_drummer", "Hammerfall",
+            _q("wc_lc_krug", "Krug Only Knows Two Rhythms", "hmf_tf_muster_drummer", "kg_tf_troll_drummer", "Hammerfall",
                desc=("Drummer Krug only knows two rhythms. It's three beats for drill and five for battle, and he's never "
                      "been asked for another. He was on the cliff that night because he couldn't sleep, and a ship went "
                      "by playing something that was neither. He played it back until it was out of hearing. In the "
@@ -518,7 +518,7 @@ def add_long(CHAINS, T):
                done=("Shh, not so loud. They'll all want one. I had a ship and I lost her, and I lost what she was called along "
                      "with her, and there's nothing so low as a captain who can't say the name of his ship. That old man "
                      "sold me another for a silver. She's the Second Tuesday. Isn't that lovely?")),
-            _q("wc_mm_wind", "The Wind Between the Gate and the Tower", "bb_tf_ring_drunk", "ev_flightmaster", "Booty Bay",
+            _q("wc_mm_wind", "A Ribbon for the Wind", "bb_tf_ring_drunk", "ev_flightmaster", "Booty Bay",
                grant=["wc_mm_sash"],
                desc=("The captain's been sober for a year, near enough. He says that you can't go round being drunk when "
                      "you've got a ship's name to look after. He's hidden his deed in a place that he won't tell you about. "

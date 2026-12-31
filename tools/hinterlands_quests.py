@@ -19,7 +19,7 @@ FETCH_DROPS = {
 }
 CALLED = {"Silvermane Howler": "silvermanes", "Grounded Razorbeak": "gryphons", "Vilebranch Scout": "scouts", "Shadra's Broodling": "spiders", "Granite Bear": "bears", "Ravine Shrieker": "shriekers", "Queen of the Roost": "Queen", "The Grey Who Walks Behind": "Grey",
           "Saltwater Snapjaw": "snapjaws", "Vilebranch Headhunter": "headhunters", "Vilebranch Soul-Drummer": "drummers", "Cliff Gryphon": "gryphons", "Jade Ooze of the Rock": "oozes", "Seradane Sleepwalker": "sleepwalkers", "Grandfather Snapjaw": "Grandfather", "The One Who Fell Off": "fell",
-          "Step-Layer, Long Dead": "dead", "Vilebranch Kennel Dog": "dogs", "Gust That Can't Get Out": "gusts", "Toll-Keeper Mazj'in": "Mazj'in", "Old Gnasher": "Gnasher", "Vile Priestess Hexx": "Hexx", "The Wind Under the Stair": "wind", "Step Nine Thousand and One": "step", "What They Thought Was Up There": "chair",
+          "Step-Layer, Long Dead": "dead", "Vilebranch Kennel Dog": "dogs", "Gust That Can't Get Out": "gusts", "Toll-Keeper Mazj'in": "Mazj'in", "Old Gnasher": "Gnasher", "Vile Priestess Hexx": "Hexx", "The Wind Under the Stair": "wind", "The Newest Step": "step", "What They Thought Was Up There": "chair",
           "Fallen Axe-Bearer": "axe-bearers", "Fallen Headhunter": "headhunters", "Fallen Witch Doctor": "doctors", "Landing Ghost": "ghosts", "The First One Over": "first", "Ix'wani, Who Pairs the Sandals": "Ix'wani", "Everybody Who Landed": "landed", "High Priest Mal'kiri, Who Did the Pushing": "Mal'kiri", "Somebody Who's Still Falling": "falling", "The Hand in Your Back": "hand",
           "Web-Hung Broodmother": "broodmothers", "Thread-Runner": "runners", "The Last of Shadra's Daughters": "daughters", "Green That Got In": "green", "Rock-Sick Bat": "bats", "The Slow Green": "green"}
 
@@ -53,7 +53,7 @@ TOPICS = {
 
 QUESTS = [
     # ================================================================ one more than yesterday
-    Q("hin_one_more", "One More Than Yesterday", ANGUS, "Bothy-Keeper's", 48, 50,
+    Q("hin_one_more", "Somebody's Adding Steps", ANGUS, "Bothy-Keeper's", 48, 50,
       "You'll have seen it if you came over the top. It's off to the east, there's a mountain with a stair up the side of it. I'm a man who likes to keep a log, so I count the steps. I do it with the glasses, first thing, when it's clear. It was eight thousand, nine hundred and ninety-five yesterday. "
       "I've counted it three times this morning, and I've got one more than that, and I always have. It's every day. Nobody's ever seen anybody up there with a trowel. Now, I'm sixty-one, and my eyes water. Would you take the glasses, and count it for me from three places? You'd go to the lakeside, then the old ruin, and then the ridge over by the lodge road. If you get the same as me all three times, then I'm not going daft.",
       [steps([(74, 116, "You rest your elbows on a log, and you count. You lose your place at four thousand, and you start again. It's eight thousand, nine hundred and ninety-six."), (112, 98, "It's nearer from here. You can see that the bottom ones are green, and the top ones are nearly white. It's eight thousand, nine hundred and ninety-six."), (158, 66, "There's some cloud on it now, and you've got to wait. It's eight thousand, nine hundred and ninety-six. There's a bit of dust blowing off the last one, and there isn't any wind.")],
@@ -125,10 +125,10 @@ QUESTS = [
       "Take your time. There's a whole sack of them.",
       "I never told these ones. They came down with their boats on their heads, those nineteen, and they were so frightened, and I thought, 'Well, there's some who looked where they were going.' So I sat down here with them. I've been so happy. I've got a stool.\n\nBut I hear them at night. I hear every stone go down. They're doing it for me, and I'm down here doing beans.\n\nThere's something up there in my chair, isn't there? I can feel it, in the back of my neck. If you look at an empty chair for long enough, then something'll come and sit in it.\n\nYou'd better go up and see to that last step. It isn't one of mine. It isn't anybody's.",
       V, nxt="hin_the_top_step"),
-    Q("hin_the_top_step", "Step Nine Thousand and One", GRANNY, "Last Step's", 50, 52,
+    Q("hin_the_top_step", "The Newest Step", GRANNY, "Last Step's", 50, 52,
       "It's been one each. It's a good rule, that, and it's fair. It's one stone, and it's yours, and you cut it as best you can. This one's different. It's everybody's hands at once, and nobody's in particular. It's what happens when you want a thing so much that you've forgotten what it was. It'll never let them stop, that one. "
       "It'll go on laying itself down in front of them until they've gone right out through the sky. You break that, and they'll have a minute. It'll only be a minute, when there's nothing in front of them to put a foot on. It's all that you need, really, for somebody to turn around.",
-      [boss("Step Nine Thousand and One", J)],
+      [boss("The Newest Step", J)],
       "Mind the edge. I used to say that to everybody, and it's still good advice.",
       "I felt that in my hip.\n\nThey've all stopped. They're just stood there on the stair, in the dark, with their stones in their arms. They don't know what to do.\n\nThat's my fault, that is. I ought to have said something on the way down. I said 'Good morning', but I ought to have stopped, and taken hold of somebody's face.\n\nNow, the mason's got an idea, and I've got one too, and they're not the same. You'd better hear the both of them.",
       V),
@@ -140,7 +140,7 @@ QUESTS = [
       "It's this, or it's Wilfredo's way, and it can't be both. You carry the bowl.",
       "I got to the four hundredth before I had to come down for my supper. I'll do some more tomorrow.\n\nThere was a man there who'd been carrying the same stone for six hundred years, because he didn't think that it was good enough. I said, 'Let me see it.' It was a lovely stone. He'd put a fish on it.\n\nThey put them down when I've looked at them. Then they come and sit by me for a bit, and then they aren't there.\n\nThe Elder's brought me a better stool. He can't look at me. He keeps on calling me 'ma'am'. I've given him a bowl of beans to do.",
       V, requires_quests=["hin_the_top_step"], excludes_quests=["hin_take_out_the_first_one"], nxt="hin_somebody_waved"),
-    Q("hin_take_out_the_first_one", "Take Out the First One", WILF, "First Stone's", 50, 52,
+    Q("hin_take_out_the_first_one", "Take a Step Out", WILF, "First Stone's", 50, 52,
       "She's nine hundred years old, and she's got a bad hip! Nobody's sending her up nine thousand steps. I'm a mason. I know how you take down a wall. You don't knock it down, that's for idiots. You find the first stone that went in, and you take it out, and you say thank you to it. Then you take the next one. "
       "They came down here for the stone, so they can come down for this. Every one of them will come and get his own, and he'll bring it down to the beach, past her stool. She can look at him then, and she needn't get up. I've found it. I've found the first step! It's at the bottom, under four feet of moss. The Vilebranch have gone mad, though, they're all around the foot of it, with their headhunters and their drummers. Clear me a space, and I'll bring my crowbar.",
       [kill("Vilebranch Headhunter", 5, zone=V), kill("Vilebranch Soul-Drummer", 3, zone=V)],

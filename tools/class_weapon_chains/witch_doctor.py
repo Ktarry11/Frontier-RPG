@@ -24,7 +24,7 @@ FORMS = [
          "She only ever does it to people who deserve it. She keeps a list, and there's a ribbon in it."),
 ]
 QUESTS = [
-    step(ID, 1, "It Clears Its Throat", HE, None, "zalamae",
+    step(ID, 1, "The Little Mask", HE, None, "zalamae",
          "You know your loa. There's the panther, and the hawk, and the big snake, and you know what each of them likes for dinner. You put this one on your thumb, and it coughed, and a very small voice said, \"Hello. I don't suppose that you've got anybody?\"\n\nShe's not in any of the songs. But she did tell you where she came from. There's a grave on the hill above Revantusk, with fresh flowers on it.",
          [talk("clwq_thumb_mask", "Take the little mask to the grave above Revantusk, in Hinterlands East")], "\"Oh, good,\" says your thumb. \"I like a walk.\"",
          "You've brought her back! Hello, my love. I'm sorry about all that. I didn't mean to go off without you.\n\nThis is Jin'thala. She's a loa. She's the loa of about that much. If you've lost a needle, she'll find it. If the baby won't settle, she'll go in and hum. She's only ever had one person at a time to believe in her, and for seventy years it was me.\n\nAnd I've died. I went very comfortably. But I hadn't got anybody to hand her on to. A loa with nobody goes out in nine days, and it's been six."),
@@ -35,7 +35,7 @@ QUESTS = [
              (138, 40, 6, "There's one big mask at the end, where the wall's been cleared for it. It's got gold on it. The offerings are piled up as high as your waist. When you look away from it, you hear it swallow.")])],
          "Hum to her if it gets dark. She'd never tell you, but she likes it.",
          "I said I don't do small ones. Oh, is that Zalamae's? She did that with a butter knife. That's a better bit of work than anything on this wall.\n\nI know the big mask. I cut it. A fellow came in with gold, and he wanted something that'd make folk look at it and at nothing else. His name's Vol'zerak. He's a witch doctor, he said. He said that there were too many loa, and that folk didn't know who to give their dinner to.\n\nI thought it was a joke. It was a lot of gold."),
-    step(ID, 3, "What He Puts Behind It", FC, "roko", "zalamae",
+    step(ID, 3, "What Vol'zerak Collects", FC, "roko", "zalamae",
          "There's nothing behind that mask, is there? I made it. I ought to know. It's only wood.\n\nSo who's eating? He said that he was off to the ruins of Isildien, to do some collecting. I didn't ask what. I've got a bad feeling, and I've got a bag of gold, and I'd swap the two of them for a decent night's sleep.",
          [look(FC, "See what Vol'zerak's been collecting at the Ruins of Isildien, on the Forgotten Coast", [
              (106, 54, 6, "He's had a fire here. There are hundreds of little masks in it, thimbles and acorns and bits of shell. He's burned them, and he's caught what came out, and there's a funnel."),

@@ -88,7 +88,7 @@ STARTERS = [
                  done="Hold it up, higher than that. Do you hear that? The circle's answering it. I've measured these "
                       "stones for nine years and I've never heard them make a sound. This shard was cut from "
                       "the vein the builders used, I'd bet my notes on it."),
-         q2=dict(title="Ring the Circle", obj=("explore", "Arathi Central", "The Ring Road"), lvl=(37, 41),
+         q2=dict(title="Walk the Ring Road", obj=("explore", "Arathi Central", "The Ring Road"), lvl=(37, 41),
                  desc="Scholar Innik wants the shard carried round the circle on the Ring Road while you listen for "
                       "where its note changes.",
                  accept="I need you to carry it round the circle on the Ring Road, slowly, and listen for where the "
@@ -136,7 +136,7 @@ STARTERS = [
                  done="Let me look. That's not a sport, that's something in the ground. Purple runs in a plant when "
                       "it's drinking what it shouldn't. I've seen it once before, in a crate of herbs off a Forsaken "
                       "ship."),
-         q2=dict(title="What the Roots Drink", obj=("deliver", ZURM), lvl=(8, 12),
+         q2=dict(title="Take the Sprig to Zurm", obj=("deliver", ZURM), lvl=(8, 12),
                  desc="Shazra wants Apothecary Zurm in Orgrimmar to taste the sprig and say what it's been drinking.",
                  accept="Zurm brews in the Drag, and he's tasted more bad water than anyone in this city. Take him the "
                         "sprig and ask him what it's been drinking. Don't let him eat it, because he'll try.",
@@ -177,7 +177,7 @@ STARTERS = [
                  done="It's stuck halfway, and I've never seen that. A fadeleaf that won't finish fading would make a potion "
                       "that hides half of you, which is worse than useless. Dellwyn's been writing about something "
                       "like this for months."),
-         q2=dict(title="Halfway Down the Jar", obj=("deliver", DELLWYN), lvl=(37, 41),
+         q2=dict(title="Compare the Water", obj=("deliver", DELLWYN), lvl=(37, 41),
                  desc="Mirsha wants Apothecary Dellwyn Voss to set the leaf beside his jars of water from the Sunken "
                       "Mere.",
                  accept="Dellwyn Voss, our apothecary, has been writing about the Sunken Mere for months, because his "
@@ -199,7 +199,7 @@ STARTERS = [
                  done="It's dreaming, that's what this is. I've grown dreamfoil all my life, and it was always named for what it does to "
                       "you, never for what it does itself. Since the Integration, half the beds in my garden curl "
                       "shut at night. I didn't want it to be true until somebody else brought me one."),
-         q2=dict(title="Eight Breaths a Minute", obj=("deliver", SANDVIK), lvl=(55, 59),
+         q2=dict(title="Measure the Sleeping Dreamfoil", obj=("deliver", SANDVIK), lvl=(55, 59),
                  desc="Mylla wants Dr. Ingrid Sandvik of the Wakened to measure the sleeping dreamfoil.",
                  accept="Take it to Dr. Sandvik on the west shore. She studies sleepers, and she's the only one in "
                         "the glade who'll measure it rather than pray over it. I'd rather know than wonder, and so "

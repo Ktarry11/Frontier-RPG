@@ -566,7 +566,7 @@ def kundaraz():
         "anyway. I said that is a lie and they would not say how.",
         nxt="bb_three_generations"))
 
-    A.append(Q("bb_three_generations", "Three Hands, One Grammar", ZEKKI, BB, 41, 42, "kundaraz",
+    A.append(Q("bb_three_generations", "Three Kinds of Carving", ZEKKI, BB, 41, 42, "kundaraz",
         "Wind-Rider Zekki flies the only other roost worth flying to, which means she has seen all "
         "three of the jungle's troll cities from above in one afternoon: the abandoned one in the north "
         "that nobody can read, the arena in the middle that is still in use, and this one.\n\nFrom the "
@@ -635,7 +635,7 @@ def drowned():
         "a plan.",
         nxt="bb_the_water_came_further"))
 
-    A.append(Q("bb_the_water_came_further", "A Hand and a Half", MINZI, BB, 40, 41, "tidewrack",
+    A.append(Q("bb_the_water_came_further", "The Tide Board Is Wrong", MINZI, BB, 40, 41, "tidewrack",
         "Lookout Minzi keeps the tide board at the clifftop gate, and she keeps it properly, because "
         "the one thing a lookout can do about weather is write it down before it arrives.\n\nHer "
         "numbers say the high water on the drowned coast stands above the mark the troll masons cut for "
@@ -753,7 +753,7 @@ def spit():
 # =========================================================================================================
 def millrace():
     A = []
-    A.append(Q("bb_weir_pins", "The Rate, Not the Water", ZEKKI, BB, 40, 41, "tidewrack",
+    A.append(Q("bb_weir_pins", "Pins From the Drowned Terrace", ZEKKI, BB, 40, 41, "tidewrack",
         "Wind-Rider Zekki filed what she was told about the drowned terrace and expected it to sit in a "
         "box until the box rotted. Instead a question came back down the relay from a roost she has "
         "never stood on, asked on behalf of a man who keeps a sluice over a millrace in Hillsbrad and "
@@ -796,7 +796,7 @@ def millrace():
                           "Five pins in a crate, no two to the same taper, packed in dry sacking by a "
                           "wind-rider who does not trust the weather between here and Hillsbrad.")))
 
-    A.append(Q("bb_pates_measure", "By Ear and By Rule", PATE, TM, 41, 42, "kundaraz",
+    A.append(Q("bb_pates_measure", "Stone Rulers", PATE, TM, 41, 42, "kundaraz",
         "Sluice-Keeper Pate has a set of stone pins on his windowsill and no idea what measure they "
         "were cut to, which makes them ornaments on a windowsill. What he wants is the measure itself - "
         "the thing the mason who cut them was working from.\n\nThere is a crew still cutting in the "
@@ -887,7 +887,7 @@ def boards():
         "asked.",
         requires_quests=["bb_cannon_count"]))
 
-    A.append(Q("bb_thirty_one", "Thirty-One Off the Hull", KOLK, BB, 41, 42, "spit",
+    A.append(Q("bb_thirty_one", "Thirty-One Raptors", KOLK, BB, 41, 42, "spit",
         "Bruiser Kolk was paid by the head to walk arena stock off a hull and out onto the sand, and he "
         "counted thirty-one. The spit has never held more than twenty-eight. He has been standing at "
         "the gate with that for a long while and has stopped being able to put it down.\n\nEvery head "
@@ -929,7 +929,7 @@ def boards():
         "be audited and I can. Keep them. Sell them to the fence if you want - he will know the year.",
         requires_quests=["bb_three_wrecks"], turn_in_npc_id=WEEZEL))
 
-    A.append(Q("bb_quiet_mans_ledger", "Which Boat, Which Year", QUIET, BB, 41, 42, "harbour",
+    A.append(Q("bb_quiet_mans_ledger", "The Quiet Man's Book", QUIET, BB, 41, 42, "harbour",
         "The Quiet Man told you once that he knows which boat and which year, and in the same breath "
         "told you he had not seen you, and the two have been sitting badly together ever since.\n\nHe "
         "has decided to explain himself. Not to apologise, which he is clear there is no call for, but "

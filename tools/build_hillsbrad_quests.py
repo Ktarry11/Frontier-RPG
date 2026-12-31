@@ -295,7 +295,7 @@ def western():
         "off, because he was the only one of us with fingers fat enough to need it cut.\n\nKeep it. I've looked "
         "at that water for a month. I don't need something to hold while I do it.",
         turn_in_npc_id=CASTAWAY))
-    A.append(Q("hbw_drowned", "They Came Up Wrong", CASTAWAY, HBW, 23, 25, "purgation",
+    A.append(Q("hbw_drowned", "The Drowned Crew", CASTAWAY, HBW, 23, 25, "purgation",
         "Ilsa Roane swam ashore from the Maiden's Grace and sat on the shingle all night waiting for the rest of "
         "the crew. They did come up. Over the following week, one at a time, with the tide - and not one of them "
         "came up as themselves.",
@@ -696,7 +696,7 @@ TM_SCOUT, TM_WATCH = "tarren_mill_scout", "tarren_mill_watchman"
 
 def tarren_mill():
     A = []
-    A.append(Q("tm_two_banks", "Three Bridges and No Fourth", TM_GUARD, TM, 23, 24, "millrace",
+    A.append(Q("tm_two_banks", "The Missing Bridge", TM_GUARD, TM, 23, 24, "millrace",
         "Hollis has the south gate, which means he gives the same speech eight or nine times a day and has "
         "pared it down to its working parts. The town is cut in half by a millrace. The west bank is the "
         "village. The east bank is the Royal Apothecary Society. People manage this badly.",

@@ -49,7 +49,7 @@ QUESTS = [
       [fight("the_count", "Meet Orrag, Who Kept Count, on the road outside the Crossroads")],
       "I tore the bottom off it, so nobody else can claim it. That's a crime, by the way.",
       "He'd a string of beads with him. One for each of them. I've got it here, somebody picked it up. It's as long as this table.\n\nI don't know what you do with a thing like that. I'd thought of putting it up on the board. It'd be a bounty that nobody could take.", None, POOL="count"),
-    q("somebody_elses_hero", "Somebody Else Did It", "farwatch_officer", "northern_barrens", 16, 4,
+    q("somebody_elses_hero", "Who Saved Far Watch?", "farwatch_officer", "northern_barrens", 16, 4,
       "They tell a story in the guardroom about the night that Far Watch nearly went. You'll have heard it. There's a stranger in it who holds the gate by themselves, with a broken door for a shield. I was here. I know who it was. It was you, and it wasn't a door, it was a table.\n\n"
       "They've got it that it was Kragg's own brother who did it. A tall orc, very handsome. I let it go for years. Now there's a lad here who's going to stand on that same spot tomorrow, all by himself, because of the tall orc. I want you to tell me what I ought to say to him.",
       [say("truth", "leave", "table")],
@@ -87,7 +87,7 @@ QUESTS = [
       "I'll ship the oars. It doesn't like being talked over.",
       "There we are, that's off the tally. I felt the boat come up a bit.\n\nI've got one down there too, you know. I've never told anybody. I'd like to have it wiped off one of these days, but I'd have to see her first."),
     # ------------------------------------------------------------------------------------------------ Darkshore
-    q("the_horn_answers", "Three Short and One Long", "dsh_horn", "auberdine", 13, 1,
+    q("the_horn_answers", "Three Short Blasts and One Long", "dsh_horn", "auberdine", 13, 1,
       "Hold your ears. There she goes. Four minutes, and then again. You were here when she was only a boiler and a bad idea, so you'll appreciate this.\n\nI've been getting something back. It isn't the echo. I know the echo, I'm on first-name terms with the echo. This is three short ones and a long one, and it's coming from the Long Strand, on the days when the fog's right down. It's a ship's answer. There's no ship. "
       "It's thick with shingle crawlers along there, and I'm no fighter, I'm a boilermaker. Would you go along it and listen for me? If there's somebody out there who's been answering us all this time then I want to know who I've been waking up.",
       [kill("Shingle Crawler", 9, "darkshore_north")],

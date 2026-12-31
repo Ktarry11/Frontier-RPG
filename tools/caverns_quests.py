@@ -291,7 +291,7 @@ def build():
         "don't want the leaf.",
         SHORE, turn_in_npc_id=ORYON,
         grant_items=carry("cvq_wrapped_thread", "Thread in a Leaf", "Three scraps of red silk, folded up in a leaf that hasn't got a name yet.")))
-    A(Q("cv_that_ones_called_kevin", "That One's Called Something", PIP, "Thistledew",
+    A(Q("cv_that_ones_called_kevin", "Name Every Bird", PIP, "Thistledew",
         "I've got two hundred and eleven names down already! You can't do it any old how, you have to have a good look at it first, and then ask it. The trouble's the wing feathers. I've done the Wadewing four times, and every single one of them's got its white bar in a different place, and I've got it down as four "
         "birds, and it can't be four birds, can it? Bring me a good handful of feathers and I'll lay them out in a row. I think that somebody's still making up their mind. I think it's the bird!",
         [fetch("cvq_wade_feather", 6)],
@@ -299,7 +299,7 @@ def build():
         "Look at that, look, if you put them in order it moves! It's going down the feather a little bit at a time, and this one's nearly at the end.\n\nThey're still deciding! They're doing it now, while we're standing here. I'm not going to write any of them down until they've finished. It'd be rude. Oh, I'm going to have to cross out so much of "
         "this.",
         SHORE, nxt="cv_no_name_for_it"))
-    A(Q("cv_no_name_for_it", "No Name for It", PIP, "Name-Giver's",
+    A(Q("cv_no_name_for_it", "Name Every Place", PIP, "Name-Giver's",
         "There are places here as well, you know, not just animals, and nobody's done the places. You ought to go and look at them before you write anything down. I've got it down to three that really need one. There's the warm water where all the crabs are, and there's the ferns, the enormous ones, and there's that big round lake in the middle that "
         "Deoh gets so funny about. Go and stand in each of them for a minute. Then come and tell me the first word that comes into your head, and I'll put that.",
         [explore(80, 158, "Stand in the warm water in the south", SHORE), explore(38, 44, "Stand under the tallest ferns", SHORE), explore(104, 124, "Stand beside the round lake", SHORE)],
@@ -314,7 +314,7 @@ def build():
         "Don't stand in front of dem, dey don't stop, and don't stand behind dem either, I ain't sayin' why.",
         "Oh, smell dat! Dat's de first pie in de world, dat is. I'm gonna cut it in nine, and one of dem's for de big fella dat keep lookin' in de pot.\n\nYou see him over dere? He brought me a stick dis mornin'. I didn't ask him for no stick. He just t'ought I'd like it.",
         SHORE))
-    A(Q("cv_the_big_claw", "Which Claw Is It", ODA, "Netmaker's",
+    A(Q("cv_the_big_claw", "The Crabs Are Ready", ODA, "Netmaker's",
         "I don't fish here any more, I just mend the net and put things back. The fish aren't ready. The crabs, though, they were ready before anybody. Every Tidepool Clatter comes up the sand with one great claw out in front, and they've worked out nets, and they've worked out ankles, and I'd swear that they're "
         "working on rope. There's a place in the south where the little half-made things come in to finish off, and the crabs stand round it and wait. Somebody should make them stand somewhere else.",
         [k("Tidepool Clatter", 8, SHORE)],
@@ -471,7 +471,7 @@ def build():
         "robe, and I'll go on with the service. I don't know what else to do.",
         LANTERN, turn_in_npc_id=ORIVEL,
         grant_items=carry("cvq_star_letter", "The Fourth Letter", "Two pages of sums and one line of writing. The line says: 'Tell me that I'm wrong.'")))
-    A(Q("cv_ask_me_nothing", "Asked Not to Ask", ITHRIEL, "Moonward",
+    A(Q("cv_ask_me_nothing", "Fever at the Festival", ITHRIEL, "Moonward",
         "The light's for the festival. There, I've said it, and that's my duty done. Now I'm going to tell you something that isn't my duty. There are people coming down from the big house, through my gate, dressed for a ball, and they haven't slept in nine days. I've had to stop one of them walking into the lake. She said that she felt wonderful. She broke my "
         "sergeant's arm. I've been ordered to let them by, because they're guests of the crown. Nobody's ordered you to do anything, though, have they? Every Fever-Bright Guest has to come by the rose walk, and there's always a Rosewalk Saber or two in among the roses.",
         [k("Fever-Bright Guest", 8, LANTERN), k("Rosewalk Saber", 4, LANTERN)],
@@ -505,7 +505,7 @@ def build():
         "You were a good long time, so that's all right.\n\nI could hear the bells from here. Did you put something down? You look lighter. He'd have liked you, he'd have shown you the shop. I'm going to stay here for the night, I think, and go home in the morning, and open up. The clocks'll want "
         "winding.",
         ROAD))
-    A(Q("cv_the_ninth_stone_cracked", "It Cracked on Tuesday", ORIVEL, "Moonpriest's",
+    A(Q("cv_the_ninth_stone_cracked", "A Crack in the Road", ORIVEL, "Moonpriest's",
         "I've swept this road for six hundred years. I know every stone of it, and there isn't a mark on one of them, because I wouldn't have it. On Tuesday the ninth stone cracked, right across, and it's warm to the touch, and at night there's a light in it. They told me it was the frost. Then the shadows began to get up and walk about, off the dark side of the "
         "plazas. The Eclipse Shades, I call them, and they've each got a bit of my stone in them. I want them off my road, and I want the pieces back. I'll mend it. I don't care what it is, I'll mend it.",
         [k("Eclipse Shade", 8, ROAD), fetch("cvq_moon_chip", 5)],

@@ -123,7 +123,7 @@ def build():
     A = out.append
 
     # =================================================================================== 1. KEELSTONE
-    A(Q("afq_walk_the_anchors", "Walk the Anchors", PRIME, 51, 51, "Anchorwalker's",
+    A(Q("afq_walk_the_anchors", "Walk to the Anchors", PRIME, 51, 51, "Anchorwalker's",
         "Warden-Prime Aldric Sorne wants the council's help to see what the wardens see. He's asked you to walk to all "
         "three anchors before he tells you anything else.",
         [explore(*FIRST_FOOT, "Stand at the foot of the First Anchor"),
@@ -209,7 +209,7 @@ def build():
         "It's out, and it's just a lump of black glass now.\n\nThe House of Measures says things have been falling out "
         "of the sky more often since the change. I don't know what's up there, and I don't think they do either.",
         requires_quests=["afq_anchorlight"]))
-    A(Q("afq_reading_the_third", "Reading the Third", ENGINEER, 52, 53, "Keelreader's",
+    A(Q("afq_reading_the_third", "Reading the Third Anchor", ENGINEER, 52, 53, "Keelreader's",
         "Engineer Pell Oravane reads the anchors the way a healer reads a pulse. He wants the Slipstone Elemental round "
         "the Third Anchor cleared so he can hear it properly.",
         [k("Slipstone Elemental", 7)],
@@ -306,7 +306,7 @@ def build():
         "seat on one of mine. That's not a favour, it's a debt."))
 
     # =================================================================================== 2. THE OBSERVATORY
-    A(Q("afq_a_bigger_ledger", "A Bigger Ledger", MEASURER, 51, 52, "Measurer's",
+    A(Q("afq_a_bigger_ledger", "A Thousand Years of Measurements", MEASURER, 51, 52, "Measurer's",
         "The House of Measures has written down the shelf's lean every night for a thousand years. Master Ivo Kestrel "
         "wants this year's figures taken to the Warden-Prime by hand.",
         [deliver("af_q_lean_figures", "Take the house's figures to Warden-Prime Aldric Sorne at Keelstone")],

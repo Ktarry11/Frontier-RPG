@@ -48,7 +48,7 @@ QUESTS = [
          [boss_down("Exarch Lucan Thessaly", "The Ascendant Spire", heroic=True), fetch("clwq_captains_mace")],
          "If he starts on about duty, you've got my permission to interrupt.",
          "That's my uncle's. That's got my tooth marks on it, I was two.\n\nYou're certain that it was eleven pairs? And there was a door?\n\nI've got the drawings of that quarter. I've had them for thirty years. There's a cellar marked, right there on the landing, and I never thought to ask who was minding it. I hung up ten shields, and I left a hook empty, and I told people it was because he didn't deserve it."),
-    step(ID, 5, "Something That Doesn't Give", "The Underforge of the First House", "oswin", "perrin",
+    step(ID, 5, "The Gate-Thane's Rivet", "The Underforge of the First House", "oswin", "perrin",
          "It's cracked, down the middle. I could rivet it, but he'd want it done right.\n\nThere's a gate thane in the Underforge called Skarnvald. He's been standing in front of the same door for longer than there's been a Caelora, and nobody's ever got past him who didn't go through him. He's got a rivet in his breastplate that they say was the first one that anybody ever made. You put that through this, and it'll stay put.\n\nThen take it to Perrin. And would you ask him if he'd come down here? I've got to fill in a form, and I can't do it by myself.",
          [boss_down("Skarnvald, the Gate-Thane", "The Underforge of the First House"), fetch("clwq_first_rivet")],
          "Salute him, before and after. He's one of ours, in a way.",

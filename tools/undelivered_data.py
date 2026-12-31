@@ -237,7 +237,7 @@ QUESTS = [
       "I'd like to have it back after, if it's no trouble. I've got a place for it.",
       "I can feel what's under it, you know. He pressed hard, but Tom pressed first. It says, 'My chest's bad again, but don't you fret.'\n\nThat's the line that he took out. So there's a man up there with a red pen who's reading every letter in the world, and he's taking out the bits that hurt. I don't think that he's wicked. I think that something happened to him.",
       U, turn_in_npc_id=ESME, nxt="un_red_ink", grant_items=carry("unq_crossed_line", "Tom Finch's Letter", "There's one line crossed out at the bottom, in red. The rest of it's about a gate.")),
-    Q("un_red_ink", "The Red and the Black", ESME, "Fingertip", 25, 27,
+    Q("un_red_ink", "Red Ink and Black Ink", ESME, "Fingertip", 25, 27,
       "If he's got no ink, then he can't cross anything out. It all comes up from the same place, the red and the black. It's in the corner where the big blot is. Ned Soames is supposed to be mopping it up, poor man, and he's losing. He says that there's something at the bottom of the Inkwell that writes. It writes the same word, over and over again, and it can't ever get to the end of it. Go down there and find The Last Drop, and let it rest. "
       "If you can see what the word is, then I'd dearly like to know.",
       [boss("The Last Drop", I_)],
@@ -387,7 +387,7 @@ QUESTS = [
       "If they offer you a pen, don't take it.",
       "They've gone, and they've left their paperwork! I'm going to keep that. It's lovely and thick, it'll do for the draught.\n\nD'you know, I've stood at this gate for nine years, and I've never said 'no' to anybody? I might do it again. It's a marvellous feeling.",
       U),
-    Q("un_blue_all_through", "Blue All the Way Through", NED, "Blotter's", 25, 27,
+    Q("un_blue_all_through", "How Far Has the Blue Spread?", NED, "Blotter's", 25, 27,
       "I'd like to know how far it's got. You can't see it from in here. I mop, and I look up, and I'm in the middle of it again. Would you have a walk round the edge for me, and tell me if I'm winning? There's a chair on the north side where I used to have my dinner, and that was dry, in the spring. And there's a big old heap of bones over on the east side, by the bank, and that was dry too. "
       "I left my sandwiches there.",
       [ex(46, 129, "See if Ned's chair's still dry, on the north side of the Blot", 4, L_), ex(60, 150, "See if the bones are still dry, on the east side of the Blot", 4, L_)],

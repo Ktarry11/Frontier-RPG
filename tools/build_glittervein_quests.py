@@ -317,7 +317,7 @@ def build():
                nxt="gv_same_book", grant_items=carry("gv_tally_book", "Oss Pinch's Water-Level Book",
                                            "Nine hundred and forty-one dawns, in a very small hand.")))
 
-    q.append(Q("gv_same_book", "Both of Them Are Reading It Right", CLERK, GV, 48, 48, "lastwater",
+    q.append(Q("gv_same_book", "Hear Both Sides", CLERK, GV, 48, 48, "lastwater",
                "Get the argument stated plainly by both sides, in order, in one afternoon.",
                [talk("gv_the_company", "gv_the_survey", "gv_the_book_topic")],
                "I have started to suspect a number is only ever worth what the person reading it "
@@ -368,7 +368,7 @@ def build():
                        "on the page.")))
 
     # ================= THE WATER CHAIN (6) =================
-    q.append(Q("gv_five_places", "Five Places, In Order", ULLA, GV, 48, 49, "cenote",
+    q.append(Q("gv_five_places", "Compare Your Journeys", ULLA, GV, 48, 49, "cenote",
                "The tauren with the notebook has walked where you have walked, four years ahead.",
                [talk("gv_the_chain", "gv_the_melt")],
                "You came here through the Sands. Before that, Tanaris. Before that the pan, and "
@@ -381,7 +381,7 @@ def build():
                "wrong about their own valley.\n\nIt is one problem. You are standing in it.",
                nxt="gv_the_marks", requires_quests=[TANARIS_WATER]))
 
-    q.append(Q("gv_the_marks", "Nine Hundred and Forty-One Dawns", ULLA, GV, 49, 49, "cenote",
+    q.append(Q("gv_the_marks", "The Old Waterlines", ULLA, GV, 49, 49, "cenote",
                "Read the old waterlines off the rock, where nobody has written anything down.",
                [explore(GV, 56, 94, 7), explore(GV, 112, 96, 7), k("Waterline Serpent", 8)],
                "Oss's book goes back nine hundred and forty-one days. The ROCK goes back further "
@@ -393,7 +393,7 @@ def build():
                "before. Everyone who came across has.",
                nxt="gv_does_not_choose"))
 
-    q.append(Q("gv_does_not_choose", "Water Does Not Choose", ULLA, GV, 49, 50, "cenote",
+    q.append(Q("gv_does_not_choose", "What's Filling the Pool?", ULLA, GV, 49, 50, "cenote",
                "Prove the pool is being fed rather than filling.",
                [k("Waterline Serpent", 7), fetch("gv_tideglass_core", 4)],
                "A pool that is filling is a pool with a level. A pool that is being FED has a "
@@ -420,7 +420,7 @@ def build():
                "last week and can say now.",
                nxt="gv_it_is_being_pulled"))
 
-    q.append(Q("gv_it_is_being_pulled", "It Is Being Pulled", ULLA, GV, 50, 50, "cenote",
+    q.append(Q("gv_it_is_being_pulled", "Tell the Dig-Boss", ULLA, GV, 50, 50, "cenote",
                "Say the sentence out loud, to the man who has to act on it.",
                [talk("gv_the_argument"),
                 deliver("gv_ullas_finding", "Ulla's finding, to Dig-Boss Marn Cobble")],
@@ -485,7 +485,7 @@ def build():
                "greaves. Not a hat.",
                nxt="gv_backed_and_set"))
 
-    q.append(Q("gv_backed_and_set", "Backed, and Set", CUTTER, GV, 49, 50, "seam",
+    q.append(Q("gv_backed_and_set", "A Glass Fitting", CUTTER, GV, 49, 50, "seam",
                "She will set the glass into something you already wear.",
                [fetch("gv_spun_glass", 4), deliver("gv_cut_plate", "the cut plate, back to Vessa Quill")],
                "The weavers in the dig spin it into thread. I have never worked out how and I "

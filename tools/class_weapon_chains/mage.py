@@ -59,7 +59,7 @@ QUESTS = [
          [boss_down("Prince Tortheldrin", "Dire Maul: The Capital Gardens", None, heroic=True), fetch("clwq_staff_of_aethrys")],
          "He'll tell you that it's his. He tells everybody that everything's his.",
          "There it is. She used to bang on the ceiling with it when we were laughing.\n\nIt's empty, and it's thirsty. It wants a light in the top. She used a piece of a star, but I don't know where you'd find one that hasn't already been read about."),
-    step(ID, 6, "Nothing Behind the Glass", "Gallery Zero", "isenvar", "orsolya",
+    step(ID, 6, "The Hinge", "Gallery Zero", "isenvar", "orsolya",
          "Orsolya's written to me. She says that there's a place called Gallery Zero, underneath the Crystalline Underdark, where they've been cataloging things that don't exist yet. There's a hinge down there, and on the other side of it there isn't anything at all. No light's ever touched it. Nobody's ever described it.\n\nA light from there won't have a single word stuck to it. He couldn't read that if he tried.",
          [boss_down("The Hinge", "Gallery Zero"), fetch("clwq_undescribed_light")],
          "Please don't tell me what it looks like. Not even afterward.",

@@ -939,7 +939,7 @@ ERRANDS = [
     ("pq_woodworking_e2", "pt_gs_wood", "woodworking", 50, ("wwx_frostheart_bow", 1, "Frostheart Longbow"),
      ("pqi_rotheart_wood", "Rotheart Deadwood", "A length of hard dead wood from a treant the blight finally "
       "killed. The rot's gone, and what's left is iron hard.", "The Middle Boughs", ["Rotheart Treant"], 5),
-     "Wood the Blight Left",
+     "A Bow From a Dead Treant",
      "The Rotheart Treants of the Middle Boughs are dying of the blight, and Carver Hekta says it's a mercy to "
      "finish them. What's left once the rot's burned out is deadwood as hard as iron, and Hekta never cuts the "
      "living tree, only what it drops. Take Rotheart Deadwood from the treants, and carve a Frostheart Longbow at "

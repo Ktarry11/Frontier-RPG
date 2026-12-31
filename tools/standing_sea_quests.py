@@ -65,7 +65,7 @@ QUESTS = [
       "If you catch yourself humming it then don't worry. You'll do that for the rest of your life.",
       "Oh, that's lovely. I could hear the back row.\n\nCome here, and don't look up. Look at my feet. There's a drip.\n\nThere's never been a drip. It landed right there on the Tuesday, and there was another one on the Wednesday. I've kept my foot on it. Would you ask Ignatz to go and measure it? Don't let the Mayor hear you.",
       T, nxt="wav_an_inch"),
-    Q("wav_an_inch", "About an Inch", IGNATZ, "Inch-Taker's", 34, 37,
+    Q("wav_an_inch", "The Wave Is Moving", IGNATZ, "Inch-Taker's", 34, 37,
       "There's a drip? No, no, that's quite impossible. I've been measuring that wave since I was forty, and it's never moved by the width of a hair. I've got brass pins. I put them in the ground, all along the High Green, exactly under the front edge of it, and I go up every spring, and I look at the pins, and then I eat a sandwich. "
       "I'm not going up there now. My hands have gone all funny. You go up, and you stand on each of the pins, and you look straight up, and you come and tell me what you see. I'm hoping that you'll tell me that you see the edge.",
       [steps([(92, 68, "You're standing on a brass pin. You look up, and you're looking at the sky, and there's a green edge to it, and it's right over your head."), (110, 72, "You look up. There isn't any sky. There's a fish, and it's about forty feet up, and it's looking down at the pin."), (126, 68, "The edge has gone past you. You have to turn round to find it. A drop of water lands on your nose, and it's cold."), (138, 80, "There's a chair here, and a crust. This is where he has his sandwich. It's in the shade, and the grass under it's still yellow from the sun.")],
@@ -73,7 +73,7 @@ QUESTS = [
       "Take my hat. It won't help at all, but I'd feel better.",
       "The chair was in the shade?\n\nI chose that spot for the sun. That's not an inch, then. That's more like four feet.\n\nIt's leaning in. It's been as still as a church for sixty years, and it's leaning in. You mustn't tell anybody! No, that's wrong, you must tell somebody. Tell Barnaby, he plays the squeezebox. He'll know if it's something that we've done.",
       T, nxt="wav_the_bit_you_leave_out"),
-    Q("wav_the_bit_you_leave_out", "The Bit You Leave Out", BARNABY, "Squeezebox", 34, 37,
+    Q("wav_the_bit_you_leave_out", "The Part They Leave Out", BARNABY, "Squeezebox", 34, 37,
       "Four feet, was it? Keep your voice down, I'm on in ten minutes. I knew it. I've been feeling it on the back of my neck. Well, it isn't me. I've not dropped a note since the winter of the big cold, and that was because my nose was running. It's the same tune. It's the same tune that it's always been, we go to the end, and we go back to the start, and off we go again. It's always liked it. "
       "So what's changed? You've got fresh ears, and I've not. I couldn't tell you what this tune sounds like. It'd be like asking me what my own tongue tastes of. You have a good listen, and you tell me what's wrong with it.",
       [ask("end")],
@@ -144,7 +144,7 @@ QUESTS = [
       "You'll have to be quick. He's stopped to put his boots on. He's always been so slow with his boots.",
       "He only laughed! He stood there on my step, and he'd got his mouth open, and I had my hands on my hips, and I said, 'You're late.' And he laughed until he had to hold on to the door.\n\nThen he looked at me properly. He didn't say anything about it. He held out the flowers. They were still wet.\n\nWe're not daft. He's a boy, and he's got his whole life. But we've told Elspeth to get that fiddle out again. I've got one good hip, and I was promised a dance.",
       T, nxt="wav_five_beats"),
-    Q("wav_five_beats", "Three Beats for a Month", TIKK, "Spoon-Player's", 37, 39,
+    Q("wav_five_beats", "A Drum Part for Krug", TIKK, "Spoon-Player's", 37, 39,
       "I've been on the spoons for twenty-two years, and I'm the only goblin in the band. I've been a bit lost since it all got sorted. I keep on waking up for my shift. So I thought that I'd write it out. I've done the drum part, on some proper paper. It's a good part. It shouldn't be left in a drawer, look what happens. There's an orc in Hammerfall, over in Arathi, and he drums for the garrison. "
       "I heard him from the top of the wave, when the wind was right. He's only ever got the two tunes. He's got three beats for drill, and he's got five for a war. Somebody ought to give the man something that he can dance to.",
       [deliver("wavq_drum_part", "Take the drum part to Drummer Krug, in Hammerfall")],

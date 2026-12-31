@@ -251,7 +251,7 @@ def build():
                "afternoon and have a conversation, and whatever else happens, they are going to "
                "know that I know."))
 
-    q.append(Q("lsh_the_articles", "Signed With a Cross", "item:lsh_chewed_articles", LS, 46, 47,
+    q.append(Q("lsh_the_articles", "The Chewed Crew List", "item:lsh_chewed_articles", LS, 46, 47,
                "prize",
                "A crew agreement for a ship that is not a ship any more.",
                [deliver("lsh_chewed_articles", "the chewed articles, to Tally-Clerk Hesper Dunn")],
@@ -264,7 +264,7 @@ def build():
                "for three years.\n\nI am going to file this. I am not going to say where under.",
                salt="d"))
 
-    q.append(Q("lsh_rake", "The One Who Is Good At It", SENNA, LS, 48, 48, "lashed",
+    q.append(Q("lsh_rake", "Captain Ardessa Rake", SENNA, LS, 48, 48, "lashed",
                "Captain Ardessa Rake, aboard the only hull in that cove still kept like a ship.",
                [boss("Captain Ardessa Rake")],
                "Ardessa Rake has run that cove for twenty-two years and I want to tell you the "

@@ -88,7 +88,7 @@ QUESTS = [
       "Say 'Good evening' to him. He'll say it back. Whatever else he's forgotten, he's kept hold of that.",
       "He told you? What did he say?\n\n'The little ones are carrying for the Bishop, sir, and very good they are at it.' They've got them on the *hods*.\n\nI've never been angry with one of them before. I didn't know you could be. I'm going to go and hit something with a brush.",
       R),
-    Q("dnc_tick_and_tock", "Tick, and Tock", MIRIAM, "Tiler's", 57, 58,
+    Q("dnc_tick_and_tock", "A Loose Gargoyle", MIRIAM, "Tiler's", 57, 58,
       "Walk across there for me, that's the way. Do you hear that? Tick, tick, tick, and there, that was a *tunk*. That's a gargoyle that's come off. They used to sit on the nave, all along the edge, and they'd spit when it rained. "
       "The nave's shaking. It's so slight that you'd have to be a tiler. It's that chipping noise, underneath, and it's shaken them loose, and they've got down and they're walking about, and they've been sitting so long that they're in a vile temper. They're heavy, too! There's one gone clean through a skylight. The people were at breakfast. I had to put a tarpaulin over it, and they thought that it was the end of the world, and they all got under the table.",
       [kill("Gargoyle Come Loose", 8, zone=R)],
@@ -123,7 +123,7 @@ QUESTS = [
       "You mustn't read them yourself. Well, you may read the one on the top.",
       "That's all but one. That's the widow's. We'll send it down with a honeycomb.\n\nI ought to tell you, there's one in here that we didn't write. I don't know this hand at all. It's very beautiful. It's signed, 'An Angel.' It says, 'Come down to the river stairs after dark, my dear, and don't tell anybody.'\n\nThere's somebody else answering.",
       R, nxt="dnc_a_very_long_way_down"),
-    Q("dnc_a_very_long_way_down", "A Very, Very Long Way Down", ABBOT, "Wish-Keeper's", 58, 58,
+    Q("dnc_a_very_long_way_down", "The Pike in the Font", ABBOT, "Wish-Keeper's", 58, 58,
       "It wasn't ours, the font. They built it up through the roof, so that it'd be nearer. They throw a penny in from underneath, and it falls *up*, and it lands in our basin, and we send them down a blessing. It's worked very well. "
       "They've stopped landing. I've had nothing for a month. Brother Osric leaned in to have a look, and there's a pike in there, as long as a pew. It's been catching them. It must've had thousands. And it spoke to him! It said, 'She only wanted him to look up from his paper.' He's not been right since. I don't know whose that was. I don't know if I ought to. They aren't meant to be heard by just *anybody*. You'd better go down the ladder, and let it out of there, and bring back what it's got.",
       [boss("The Pike Who's Had Every Wish", F), kill("Font Eel", 4, zone=F)],
@@ -172,7 +172,7 @@ QUESTS = [
       "Keep it dry. It's done very well so far.",
       "He's the *eighth*? Then the baby got out. Somebody carried the baby out!\n\nI've got to tell them. I've got to tell her, she's at number twenty, she's been setting two places.\n\nHe's sent one back? Give it here. It says, 'Dear Great-Great-Whatever-You-Are, we've all still got the ears.'",
       R),
-    Q("dnc_a_different_lesson", "He Was Saying a Different One", CANON, "Canon's", 58, 59,
+    Q("dnc_a_different_lesson", "What the Gargoyle Said", CANON, "Canon's", 58, 59,
       "I'll tell you what he was saying. I had to lie down on the slates to hear it. It ought to have been, 'Wait, and I say again, wait.' And it was, 'And they said, Go to, let us build.' "
       "It's the one about the tower. He knows how that ends, he's a doctor of divinity! They're coming up on the Leads tonight, the ones who've finished their shift. He's told them that the first course is laid, and that they may go and look. They'll think they're in Heaven. They'll be standing there in the wind with water running out of their ears, and there'll be nobody to meet them but Drogath. I'd like to be there. I'd like you there as well, because some of them have been told to bring back stone, and they've got crowbars.",
       [stand("dnc_top_of_the_ladder", "Stand on the Bishop's Leads when the first of them come up")],

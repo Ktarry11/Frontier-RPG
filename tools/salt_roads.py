@@ -118,7 +118,7 @@ QUESTS = [
       [fetch("sheet_music", 8), kill("Tide-Hound Off the Lead", 4, "under_the_wave")],
       "I might not be any good at it. It's a different elbow.",
       "Hush for a minute, and listen to this one.\n\nThere, and you can hear all the way down to the bottom of it, can't you? There was a couple stopped on the front, and they weren't dancing. They'd only got hold of each other's sleeves. I'm never going to play anything fast again until Thursday.", None, POOL="slowtune"),
-    q("barnaby_wrong", "A Wrong Note", "wav_squeeze", "under_the_wave", 37, 2,
+    q("barnaby_wrong", "I Played a Wrong Note", "wav_squeeze", "under_the_wave", 37, 2,
       "I played a wrong note. It was the first one in my life. I was doing the evening bit, nobody'd asked me to, I do it because I like it now, and my thumb slipped, and out it came. Everybody stopped where they were. I thought that they were going to throw something.\n\n"
       "Old Elspeth said, 'Do that again.' So I did it on purpose! It was *horrible*. It was lovely. I've been trying them all out since, and there's hundreds of them, there's one down here at the end that sounds like a goat in a well. I'd never have known. Only it's got the crabs worked up. They'd learned the old one, and they're very set in their ways, and there's a dozen of them out there on the sand clacking at me in three-four.",
       [kill("Crab in Three-Four Time", 7, "under_the_wave"), kill("Drip Off the Wave", 5, "under_the_wave")],
@@ -136,7 +136,7 @@ QUESTS = [
       [kill("Nearly a Pony", 6, "sunken_queen"), kill("Wish That It'd Stop Raining", 5, "sunken_queen")],
       "If I'm not back by supper, it's because I've stopped to look at something.",
       "There's a *market*. There's a man up there who sells nothing but buttons. I bought a bun. I leaned over the edge of the well, and I looked down, and it went all dark at the bottom, and I thought, that's me doing that.\n\nI came back. It's my job, isn't it? I've a view of the whole thing now, though.", None, POOL="rung"),
-    q("ishaan_four", "The Empty Ring on the Chart", "wbw_mayor", "nadir", 39, 1,
+    q("ishaan_four", "One Campfire Missing", "wbw_mayor", "nadir", 39, 1,
       "You'll remember that there's one short. It's four hundred and five fires in the west, and there ought to be one more. I said that nobody's ever lit it, because it's the khan's own. I've had it on the wall here, a little empty ring in pencil.\n\n"
       "There was a boy who came up to me with his hat off. He's one of the ones who got let go. He was a soldier, over there. He said, 'I know where it goes, sir. I carried the wood for it.' He'd like to put it back. He can't do it by himself, because he'd need a light from all the rest of them, that's how it's done, you take a bit from everybody's. There's some that would sooner have it dark. They go round with wet sacks.",
       [fetch("small_fire", 9), kill("Kolkar, Let Go", 4, "nadir")],
@@ -196,13 +196,13 @@ QUESTS = [
       [kill("Moth at the Candle", 6, "giants_hall"), boss("The Cuckoo Who's Never Been Let Out", "giants_hall")],
       "Be nice about it, with the cuckoo. She's had a very long wait.",
       "I let her have a turn. I opened the door and I said, 'Go on, then, my lad,' and she came out and she did it, just the one 'cuckoo'. She'd got ever such a small voice.\n\nThen she looked at the two of them dancing, and she shuffled up, and she made room. They all come out together now.", None, POOL="fortyone"),
-    q("ryosen_nearly", "All of Them Left Ones", "rnd_gate", "wendway", 25, 1,
+    q("ryosen_nearly", "A Lost Left Sandal", "rnd_gate", "wendway", 25, 1,
       "I say, 'Nearly there.' They say, 'Nearly there!' and off they go down the road to the last one, and that's the end of them. I never get to hear how it was. I've sent off eight thousand people since the road was mended, and I've never seen a single one of them arrive.\n\n"
       "So I've asked the ones who come back past to tell me. Do you know what they say? They all tell me about something that happened at number twelve, or in a ditch. They've forgotten the last one altogether! There was a man who lost a sandal, and somebody gave him one of theirs, and they both went on hopping. I'd like to find those sandals. I want them for the altar. The monkeys have got a good many of them, and the rest go about by themselves.",
       [fetch("wet_sandal", 7), kill("Raccoon Dog in a Hat", 5, "wendway")],
       "Take the long way. You're nearly there either way.",
       "They're all left ones. I've stood them in a row, from the smallest to the biggest, and I've put some rice in front of them.\n\nI've changed what I say. I tell them, 'You're nearly there, so go slowly.' Mrs. Kondo hit me with her hat. She said that I might have told her that at number *six*.", None, POOL="sandals"),
-    q("shigeru_blank", "The Page With Nothing on It", "rnd_stamps", "wendway", 25, 2,
+    q("shigeru_blank", "The Last Two Stamps", "rnd_stamps", "wendway", 25, 2,
       "There's eighty-eight stamps, and there's ninety pages in the book. People always think that it's a mistake. They bring it up to the desk and they say, 'You've left some blank.' I've told them for forty years that it's how the paper folds.\n\n"
       "That isn't true. My teacher told me what it's for, and he said that I shouldn't say until somebody came round a second time. You've come round a second time. It's for the walk *home*. Nobody stamps it. You've got to do that one yourself. I should like to see yours, when it's done. Go down the gorge and back, by yourself, and see to that three-legged crow and the serow with the bad temper on the way, they've been knocking the little statues over.",
       [kill("Three-Legged Crow", 6, "wendway"), kill("Cliff Serow", 5, "wendway")],
@@ -244,7 +244,7 @@ QUESTS = [
       [fetch("salt_block", 9), kill("Borrowed Watchman", 4, "drowned_dunes")],
       "If it takes you two days, it'll be better salt.",
       "This is it. Put a bit on your tongue, go on. Do you see? You don't taste that it's salty, you taste that the *bread's* bread.\n\nI'm going to take it up there myself. It'll be six weeks, on the old camel. My grandson says that there's a wind rider. I've told him to get down off the wall and hold the bridle.", None, POOL="whitesalt"),
-    q("zeinabou_count", "Ninety, and One", "sis_caravan_leader", "drowned_dunes", 59, 2,
+    q("zeinabou_count", "An Extra Traveler", "sis_caravan_leader", "drowned_dunes", 59, 2,
       "I left Agadez with ninety people, and I haven't lost one. I count them every night. I've done it for so long that I do it with my lips shut. Last night I got to ninety, and I heard somebody crying, and it was a very *small* somebody.\n\n"
       "It's a boy. Tinhinan had him at about four in the morning, behind the water skins, and she never said a word because she didn't want to stop the march. That makes ninety-one! I've had to sit down. We'll have to give him a proper naming, it's a week from today, with a goat, and everybody dancing, and I want it to be loud. I won't have anything coming up out of the sand and *borrowing* it.",
       [kill("Borrowed Neighbour", 6, "drowned_dunes"), kill("Haboob", 5, "drowned_dunes"), boss("The Lodger", "drowned_dunes")],
@@ -256,7 +256,7 @@ QUESTS = [
       [fetch("word_shell", 8), kill("Hive Shieldhead", 5, "hivelands")],
       "Bring it wrapped up. I do not want to hear it until I am ready.",
       "Give it to me. I will turn round first, so that you are somebody who has just come.\n\nHello, whoever you are.\n\nOh, that is very good. That is as good as the other one. I am going to stand here, and I am going to say it to everybody who comes, and then I will find out if I need the other one at all.", None, POOL="hello"),
-    q("jorunn_deliveries", "The Same Round, With Different Tins", "ery_runner", "erythra", 30, 1,
+    q("jorunn_deliveries", "Delivering the Tins Again", "ery_runner", "erythra", 30, 1,
       "I did the company's deliveries. I've got the sledge still, and I've got nine dogs who don't understand why we've stopped. They stand there in the harness every morning, all lined up, looking at me.\n\n"
       "So I went to see Leocadia, and she's given me soup. There's forty tins of it. We've soldered the company's name off them. I'm going to do the same round, down through the hill and out at Postmark, and I'm going to knock at every door that I ever knocked at, and I'll say, 'This one's only soup.' I don't know that they'll open it. I wouldn't if I were them. The wolves have come down on to the road since the works went quiet, and the dogs are brave, but they aren't *clever*.",
       [kill("Madder Wolf", 6, "erythra"), kill("White-Edge Wolf", 5, "erythra")],
@@ -281,7 +281,7 @@ QUESTS = [
       [fetch("driftwood", 9), kill("Wreck Lurker", 5, "outer_reef")],
       "If it's yellow, it's him.",
       "That's the 'T', and that's most of the 'V'. That's all of him that matters. Give me a week, some pitch, and a bit of quiet.\n\nI've promised the first ride to one of the little Oaren. She wants to sit in the front. She asked me what chips are, and I've been thinking about how to put it ever since.", None, POOL="trevor"),
-    q("pocket_quiet", "A Rivet for the Next One", "bm_tf_goblin_riveter", "bellmoor", 60, 1,
+    q("pocket_quiet", "One More Bell Rivet", "bm_tf_goblin_riveter", "bellmoor", 60, 1,
       "I'm building another bell. It's not because we need one! It's because I had some brass left over, and I lay there looking at it, and I thought, Pocket, you've only ever built things in a hurry with water coming in. What would you do if you had all the time in the world?\n\n"
       "It's going to have a *window seat*. It's going to have a shelf. The Oaren keep swimming by, and they glow at it. I'm doing every rivet twice. I've lost a couple of dozen, though, they go off down the holdfast in the night, there's crawlers that chew on them. I don't know why. I had a go at chewing one myself, and I couldn't see it.",
       [fetch("bell_rivet", 9), kill("Brine Court Myrmidon", 5, "holdfasts")],

@@ -11,6 +11,7 @@ For every class's every buff, at every rank:
   2. a long buff (thirty minutes, kept between fights) says "lasts 30 minutes", never "lasts N turns".
 And for the classic healers, every heal, heal over time and revive lands in a spec tab, not in Class.
 """
+import re
 import json
 import os
 import sys
@@ -39,8 +40,8 @@ def main():
                         if want not in lines:
                             bad.append(f"{c} {a.name} rank {i + 1}: tooltip doesn't say '{want}'")
                         checked += 1
-                    if a.buff_scope == "raid" and "turn" in text.split(";")[-1] and "lasts" in text \
-                            and "lasts until you log out" not in text:
+                    if a.buff_scope == "raid" and re.search(r"lasts \d+ turn", text, re.I) \
+                            and "lasts until you log out" not in text.lower():
                         bad.append(f"{c} {a.name}: a thirty-minute buff whose tooltip counts turns")
                 a.current_rank_index = 0
             if c in HEALING_TREE and a.effect_type in ("heal", "hot", "revive") and not a.requires_talent:

@@ -81,7 +81,7 @@ def build(Q, k, explore, fetch, deliver, carry):
         "That's her, with the corner off. I'll take her down to him.\n\nHe laid her on the barrel, and he said, 'There,' and they all looked at it, and he'd won. Then he picked them up and dealt again. I don't know what I thought would happen. I'm going to stand here at the wheel for a while. We'll "
         "be in by supper.",
         SEA))
-    A(Q("cv_a_bit_closer", "A Bit Closer", NETTA, "Netta's",
+    A(Q("cv_a_bit_closer", "A Handkerchief for Captain Fallow", NETTA, "Netta's",
         "That's his ship, with the brown sails. He's the first mate, so he's always the last one off. I've been waving this handkerchief, and I thought, he can't see it, not with the sun behind me. He'll think that I haven't come. I always come. I haven't missed one, not in nineteen years. You look as though you can walk on it. Would you take this out to the captain, "
         "and ask him to give it to Mister Corrigan? Tell him that I've got the kettle on. I left it on, I'm sure that I did.",
         [C.deliver("cvq_nettas_handkerchief", "Take Netta's handkerchief out to Captain Idris Fallow, on the ship")],
@@ -149,7 +149,7 @@ def build(Q, k, explore, fetch, deliver, carry):
         "Come and see. Put your hand there, no, under it. That's a bud. It's got a tiny bit of white in the end of it.\n\nMy great-grandmother carried it here in her skirt, with the sky coming down. She had two children, and she'd got a hand for each of them, and she held the tree in her teeth. That's how we tell it. I "
         "used to think that it was only a story.",
         BURN))
-    A(Q("cv_cold_and_on_purpose", "Cold, and On Purpose", ELLANDOR, "Lakewater",
+    A(Q("cv_cold_and_on_purpose", "Is the Lake Still Cold?", ELLANDOR, "Lakewater",
         "I'm the last one who heard it from somebody that swam in it. It was my grandmother, and she'd got it from hers. You took off your shoes, and you ran at it, and you shouted. And it was so cold that you couldn't breathe, and then you laughed. I tell the little ones, and they look at that green muck and they think that the old man's cracked. You're not from here. You come in and "
         "out by a door. They say that where you come from it's the night before. Is it still there? I only want to know whether she was telling the truth. If you could get your hand in it, and then come and put it on my face.",
         [explore(62, 100, "Put your hand in the lake, in the Lantern Provinces", LA)],
@@ -165,7 +165,7 @@ def build(Q, k, explore, fetch, deliver, carry):
         "Now, you hold that end. It goes round like so, and like so. Have you got a flint? You'd better stand back.\n\nLook, it's gold. It's gold, and it doesn't hurt at all. Look at them, they've all come out on their steps. Nobody's saying anything. I've not written on it. I didn't know what you're supposed to put. What did they put, back "
         "then? Did they ask for dry weather? Well, that's a good one. We've had plenty of that.",
         BURN))
-    A(Q("cv_the_page_that_isnt_printed", "The Page That Isn't Printed", SATHRELLE, "Chalk-Dust",
+    A(Q("cv_the_page_that_isnt_printed", "What the Schoolbook Left Out", SATHRELLE, "Chalk-Dust",
         "This is volume nine, and it's three hundred pages, and there isn't a word in it that's untrue. That's the clever part. It's only that there's something left out, and they've left it out so neatly that you'd never think to ask. I've got the words. My teacher gave them to me, and hers gave them to her, and that's forty one teachers. I can't write it down on a clean page, they count the paper. But if I'd got some of the "
         "books that the cadets carry, I could write it in the margins, very small, and put them back. It's the ninth generation of them up there, and a Cadet of the Ninth won't miss a book or two. They don't read them, they only learn them.",
         [k("Cadet of the Ninth", 6, BURN), C.fetch("cvq_school_book", 6)],
@@ -241,7 +241,7 @@ def build(Q, k, explore, fetch, deliver, carry):
         "It's a buckle. Look, somebody let it out one hole. He got fat! He got fat, and he let it out, and he went on flyin'.\n\nI been t'inkin' about dis since you went. I'm gonna make a strap. I got de buckle, and I got a young one up dere who like me, I scratch her ears. I'm sixty four. Somebody had to be de first one to try. I don' see why dere can't be a "
         "second.",
         GROWN))
-    A(Q("cv_eleven_warchiefs", "Eleven, and Then Nobody", PERRIN, "Quillfeather",
+    A(Q("cv_eleven_warchiefs", "The Eleven Guards", PERRIN, "Quillfeather",
         "I want to do this right, because I don't think that anybody else is going to. There were eleven of them. I've got nine names. The last one is the one that troubles me. She called an election, and nobody stood. She stayed on for a year in case somebody changed their mind, and then she swept out the hall, and she put the key under the mat. She put it under the mat! There'll be a record of it on the guards' badges, they'd scratch the "
         "Warchief's name on the back when they swore in. Get me some of those off the Ivy Guard. And do go and see the mat. It's outside the hall, on the road up.",
         [C.fetch("cvq_guard_badge", 6), explore(140, 62, "Look for the mat, on the road up to the Hall", GROWN)],
@@ -350,7 +350,7 @@ def build(Q, k, explore, fetch, deliver, carry):
         "They went down without a sound. They always do. There's nobody inside, you know, it's only the manners that are left.\n\nI had a big mouth when I was young. I was thrown out of every inn on the coast. He sent me here for a week, to look round, and I haven't raised my voice since. I say 'excuse me' to chairs. I hope that you never have to find out what "
         "I mean.",
         COURT))
-    A(Q("cv_it_doesnt_come_out", "It Doesn't Come Out", PERPETUA, "Laundress's",
+    A(Q("cv_it_doesnt_come_out", "Mosquitoes in the Laundry", PERPETUA, "Laundress's",
         "I've tried salt, and I've tried milk. I've tried a paste that my mother swore by. I'll have a tablecloth out on the line, and it's white, it's nearly white, and then along come those things with the collars on, and they settle on it. They've been in the basin, you see. They've got it all over their feet. She breeds them. She's got a name for each. I'm not allowed to flap at them. "
         "You could, though. You don't work here. If something were to happen to the Collared Mosquitoes on a Tuesday, then I could have one clean cloth, just the one, before I've got to start again.",
         [k("Collared Mosquito", 10, COURT)],
@@ -366,7 +366,7 @@ def build(Q, k, explore, fetch, deliver, carry):
         "'He yawned at supper.' 'They'd run out of the good plates.' 'She said that red was a brave choice.' That last one was a street of four hundred houses.\n\nI've got it all in here. There isn't one entry that's longer than a line. I used to be a clerk of births, you know. It's the same ledger. You just turn it over, and you start "
         "from the back.",
         COURT))
-    A(Q("cv_one_tree_to_a_family", "One Tree to a Family", EMMERICH, "Rosarian's",
+    A(Q("cv_one_tree_to_a_family", "Labels for the Roses", EMMERICH, "Rosarian's",
         "I've got to get it done before they flower again, or I shan't be able to read them. There's a label on every tree, with the family's name on it, and the wall's been creeping. It takes them. The roses grow out in the night, and they fold themselves round one, and in the morning it's just more wall. There were two hundred trees when I started, and I know that there were, because I planted them. If a label goes, "
         "then that's it, there isn't anybody who'd know. Go in with something sharp, and get the labels back out of the Rose Walls. I'll tie them all on again. I'll use wire this time.",
         [k("Rose Wall", 8, COURT), C.fetch("cvq_name_tag", 6)],
@@ -406,7 +406,7 @@ def build(Q, k, explore, fetch, deliver, carry):
         "You've seen her, haven't you? Sit down here, and put your head between your knees.\n\nShe was only sitting there. That's what they all say. She'd got her back to you, and a glass in her hand, and her feet up on a chair, and she was humming. It's nothing at all, is it? And then you noticed that you'd stopped breathing. She knew that you were there. She'll have "
         "known since the gate. She just didn't think that you were worth turning round for. You want to stay that way for as long as you can.",
         COURT, requires_quests=["cv_say_please_to_the_doors"], nxt="cv_worth_turning_round_for"))
-    A(Q("cv_worth_turning_round_for", "Worth Turning Round For", ORYON, "Worth-the-Hunt",
+    A(Q("cv_worth_turning_round_for", "What Was She Humming?", ORYON, "Worth-the-Hunt",
         "She was humming! What was she humming? No, don't tell me, I'll only have it in my head all day. She didn't turn round for you, then. I'm quite offended, on your behalf. I've been hunting that woman since before there was a word for it, and I'll tell you something about her that I shouldn't. She can't abide a mess. She'll put up with being hated, she's fond of it. But you go through that nice clean court of hers "
         "with your boots on, and you leave the doors open, and you break the good glasses. Start with every Lady-in-Waiting that you see, and then a Red Glass Hound or six, and then that lovely polished Lacquered Guard. Leave it untidy, and see if she doesn't look up.",
         [k("Lady-in-Waiting", 8, COURT), k("Red Glass Hound", 6, COURT), k("Lacquered Guard", 6, COURT)],

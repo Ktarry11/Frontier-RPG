@@ -264,7 +264,7 @@ def build():
                "about it more than I should.",
                salt="c"))
 
-    q.append(Q("ab_is_it_possible", "Whether, Not How", PESKA, AB, 46, 46, "survey",
+    q.append(Q("ab_is_it_possible", "The Long Collapse Will Spread", PESKA, AB, 46, 46, "survey",
                "Enough readings to say something careful, finally.",
                [talk("ab_the_answer"), fetch("ab_ooze_residue", 6), k("Saltbone Revenant", 7)],
                "I have two years of pairs and I am close to being able to say a sentence I can "
@@ -342,7 +342,7 @@ def build():
                "down there for a year.",
                salt="f"))
 
-    q.append(Q("ab_the_long_collapse", "Twenty-Two Tiles in an Afternoon", PESKA, AB, 46, 46,
+    q.append(Q("ab_the_long_collapse", "Watch the North Rim", PESKA, AB, 46, 46,
                "fallen",
                "The newest hole on the map, and the longest.",
                [explore(AB, 84, 85, 9), k("Sinkhole Lurker", 8), fetch("ab_lurker_spur", 4)],
@@ -380,7 +380,7 @@ def build():
                "I have stopped pretending this is a problem that gets solved. It is a problem that "
                "gets managed by people who are still here, and that is me."))
 
-    q.append(Q("ab_what_the_salt_cured", "Four Days From the Nearest Brine", SEPP, AB, 45, 46,
+    q.append(Q("ab_what_the_salt_cured", "Where Is the Salt Coming From?", SEPP, AB, 45, 46,
                "cameup",
                "The revenants are salt-cured and there is no salt out here.",
                [k("Saltbone Revenant", 9), fetch("ab_salt_knuckle", 5)],
@@ -419,7 +419,7 @@ def build():
                "animals in it. That is a cave bestiary that has had its roof taken off.",
                salt="h"))
 
-    q.append(Q("ab_managed_not_solved", "Managed, Not Solved", VIZZI, AB, 47, 47, "cameup",
+    q.append(Q("ab_managed_not_solved", "Lurkers and Crawlers", VIZZI, AB, 47, 47, "cameup",
                "Buy the camp another week, properly this time.",
                [k("Sinkhole Lurker", 9), k("Limestone Crawler", 9), fetch("ab_lurker_spur", 5)],
                "Peska wants the readings. Hask wants his method. Odd wants the scavengers off the "
@@ -430,7 +430,7 @@ def build():
                "has not been here two years."))
 
     # ================= THE GLASSWALL (4) =================
-    q.append(Q("ab_the_fused_face", "One Face of It Is Glass", HASK, AB, 45, 46, "glasswall",
+    q.append(Q("ab_the_fused_face", "The Glasswall", HASK, AB, 45, 46, "glasswall",
                "The south face of one pit is fused, and nothing out here is hot enough.",
                [explore(AB, 134, 69, 9), k("Glasswall Elemental", 7)],
                "The Glasswall. South face, about sixty feet of it, fused solid - proper glass, you "
@@ -454,7 +454,7 @@ def build():
                "in that glass is not being heated. It is heating.",
                salt="i"))
 
-    q.append(Q("ab_the_south_facing", "It Throws the Afternoon Back", MARDA, AB, 46, 46,
+    q.append(Q("ab_the_south_facing", "Glass Elementals on the Slope", MARDA, AB, 46, 46,
                "glasswall",
                "You can see the Glasswall from the camp at the right hour, and the camp "
                "has opinions.",
@@ -467,7 +467,7 @@ def build():
                "There. Now I can stand and watch it without something coming up the rise at me, "
                "which is all I have ever wanted out of that wall."))
 
-    q.append(Q("ab_nothing_is_hot_enough", "Nothing Out Here Is Hot Enough", PESKA, AB, 47, 47,
+    q.append(Q("ab_nothing_is_hot_enough", "What Melted the Sand?", PESKA, AB, 47, 47,
                "glasswall",
                "Put the Glasswall in the book properly, with the thing nobody wants to write.",
                [fetch("ab_fused_shard", 6), k("Glasswall Elemental", 9), talk("ab_the_glass")],
@@ -482,7 +482,7 @@ def build():
                salt="j"))
 
     # ================= UNDERLIGHT (4) =================
-    q.append(Q("ab_the_wrong_direction", "The Wrong Direction for a Hole", VIZZI, AB, 46, 46,
+    q.append(Q("ab_the_wrong_direction", "The Hole at Underlight", VIZZI, AB, 46, 46,
                "underlight",
                "The easternmost pit has light coming up out of it.",
                [explore(AB, 153, 140, 9), k("Deepwater Horror", 6)],
@@ -604,7 +604,7 @@ def build():
                                  "Eleven holes, four years, every date and bearing, in a very "
                                  "small hand.")))
 
-    q.append(Q("ab_the_answer_comes_back", "What She Said Back", ULLA, AB, 47, 47, "underlight",
+    q.append(Q("ab_the_answer_comes_back", "Ulla's Reply", ULLA, AB, 47, 47, "underlight",
                "Carry the reply west, and the Sands finally get told what happened to them.",
                [deliver("ab_ullas_reply", "Ulla's reply, to Chief Surveyor Vane"),
                 talk("ab_the_reply")],

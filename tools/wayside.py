@@ -182,13 +182,13 @@ QUESTS = [
       [fetch("survey_tag", 7), kill("Giant Spider", 5, "western_hillsbrad")],
       "Mine's got a dent in it. I sat on it.",
       "That's Joris, and that's Little Pell, she was no relation. Here's the dent.\n\n[He hangs them on the hook, one at a time, and he reads each name out, and he looks at the last one for a moment.]\n\nEverybody's up. I can sign the shift off. It's eleven years late, but I've put the right time on it.", None, POOL="shiftoff"),
-    q("maudie_slack", "A Bit of Slack", "bw_ropewright", "bracewell", 28, 1,
+    q("maudie_slack", "The Ropes Are Too Tight", "bw_ropewright", "bracewell", 28, 1,
       "I doubled them twice, and then I doubled them again, and I'd have doubled them until this whole town was a ball of string. Then the pulling stopped. I went round with my thumb on every rope, and they were all just hanging there, easy, like washing.\n\n"
       "I've nothing to be frightened of, and I don't care for it. My sister says that I should take up something. I've made a swing. It's off the end of the Stilts, it's got ninety feet of the best rope in the sky, and it goes *out*. I've not let anybody on it yet, because there's still blades turning up in the furrows, and I won't have a cut rope on a swing.",
       [fetch("saw_blade", 7), kill("Slipped Root", 5, "tilting_fields")],
       "I've tested it with a sheep. She's asked to go again.",
       "That's the last one, and I've had my thumb on every inch. Now, who's going to go first?\n\nIt was the Reeve! There's six hundred years of grain books in that family, and she kicked her shoes off. You could hear her all the way to the anchor. She's been told that there's a line.", None, POOL="swing"),
-    q("tamsin_dark", "Three Hundred and Thirteen", "lh_lamplighter", "lanternhang", 27, 2,
+    q("tamsin_dark", "Somebody's Cutting the Ropes", "lh_lamplighter", "lanternhang", 27, 2,
       "Three hundred and twelve, every night, and none of them goes out. I had a girl stop me on the Long Bridge, and she asked me which one was mine. I said that they're all mine. She said, 'No, but which one's *for* you?'\n\n"
       "I went home and I sat in the dark. I do sit in the dark. I'd never noticed. I light the whole town, and I've been going up my own stairs by feel for nineteen years. So I'm hanging one more. It's going to be green. There's a place on the Shelves where the good glass moss grows, and it's got lookouts on it, and the pickers aren't going to let me up there for the asking.",
       [kill("Cut-Rope Lookout", 5, "rootdark"), kill("Cut-Rope Picker", 6, "rootdark")],

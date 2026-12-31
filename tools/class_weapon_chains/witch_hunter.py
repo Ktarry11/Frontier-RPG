@@ -28,7 +28,7 @@ FORMS = [
          "It isn't \"Are you a witch?\" It's \"Who told you to ask?\""),
 ]
 QUESTS = [
-    step(ID, 1, "Please Don't Use It on Me", DW, None, "gessner",
+    step(ID, 1, "A Love Letter in the Lining", DW, None, "gessner",
          "It's a love letter. It was sewn into the coat on purpose, right over the heart. It's signed with an R, and there's a pressed flower in it, and it's got a hex on it that keeps it from fading. So a witch wrote it.\n\nEverybody in your order knows Hexenbane. It's the first sword, it's the one that killed more witches than the plague. They made you kiss a picture of it. And here's somebody saying that she made it.\n\nThere's an archivist who lives by himself at Deadman's Crossing. They sent him there for asking questions.",
          [talk("clwq_love_letter", "Take the letter to the archivist at Deadman's Crossing, in Deadwind West")], "You sew the lining up again. It doesn't feel right to leave it open.",
          "Shut the door. Were you followed?\n\nI found one just like it, eleven years ago. I put it in my report. I was told that there wasn't a letter, and that there'd never been an archivist, and I was given this hut.\n\nThe founder of our order was Aldric Thorne. He had a sword that could tell a witch from a woman who's only got a cat. It'd go cold for a real one. That's what it's for. It isn't to kill them. It's to stop us killing the wrong people. And who do you suppose could make a thing like that?"),
@@ -51,7 +51,7 @@ QUESTS = [
          [boss_down("High General Abbendis", "Hearthglen", "hearthglen", heroic=True), fetch("clwq_hexenbane_cold")],
          "I'd wear gloves, because it'll be freezing.",
          "Hello, old thing. Oh, look at the state of you. They've painted you red.\n\nPut your hand on it. No, on mine as well. There, do you feel that? It's gone cold, and that's because of me. Now you let go, and you put it next to the dog. It's warm as toast.\n\nIt still knows. But they've filed off the bit on the hilt that I wrote for him. I'd better do it again. It needs doing in something that can't tell a lie."),
-    step(ID, 5, "What I Wrote on It", "The Sunless Call", "rowena", "gessner",
+    step(ID, 5, "Ink From a Shadow", "The Sunless Call", "rowena", "gessner",
          "There's a thing down in the Sunless Call that's called the Shadow of Tethys. It's nothing but the truth about something very big. You can't see it, only where it isn't. If you cut a piece off, it's the blackest ink there is, and it won't write a word that isn't so. I once tried to put \"I'm over him.\" It broke the pen.\n\nI'm too old to go swimming. You bring it to Emeric, and I'll come down to him. I'll leave the bread to cool.",
          [boss_down("Shadow of Tethys", "The Sunless Call"), fetch("clwq_true_ink")],
          "It'll want to follow you home. Don't let it.",

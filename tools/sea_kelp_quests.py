@@ -379,7 +379,7 @@ def build():
         "It rose like a little sun. It's lopsided and it's mostly gas, and Marta laughed so hard she had to sit down. She ate the "
         "whole slice anyway, and then she glowed at me, which surface folk can't do, so she did it with her face.",
         zone=CAN, nxt="kf_too_bright_to_whisper"))
-    a(Q("kf_too_bright_to_whisper", "Too Bright to Whisper", GLIMMER, "Brightling",
+    a(Q("kf_too_bright_to_whisper", "My Light's Too Bright", GLIMMER, "Brightling",
         "Everybody says my light's too bright, and my mother says it's because I was born in the Sunshafts, where "
         "the light comes all the way down from the top. I've never been back to see them. The Frond Rays dive at "
         "anything small that glows up there, and I'm small, and I glow a lot. Could you clear the rays out of the "

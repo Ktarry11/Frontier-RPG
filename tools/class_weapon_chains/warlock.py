@@ -51,7 +51,7 @@ QUESTS = [
          [boss_down("Calyx, the Living Crucible", "The Underforge of the First House"), fetch("clwq_hungry_ink")],
          "Don't get it on your sleeves. You won't have sleeves.",
          "Now, here's the line, and here's the pen. Read it all first. She'd haunt me if I let you sign something that you hadn't read.\n\nYou've read all of it? Then sign it.\n\nThere, did you hear that? Somewhere out there he's just dropped his fork."),
-    step(ID, 6, "Is He Full?", TS, "vessik", "harrow",
+    step(ID, 6, "Feed Him a Dragon Eater", TS, "vessik", "harrow",
          "He's in the Scorch, in the bone fields. He's been eating dragons. He's nearly big enough that it might work, and if he ever says that he's full, and he means it, then he's nobody's, and he'll start with that town.\n\nHe keeps his dinner next to him while he fights. Every few turns he'll pick up whichever of them's closest to dead, and swallow it, and he'll be bigger and he'll be stronger. So don't leave him anything on the plate. Kill what he's brought, all of it, before he can reach for it. If there's nothing there then he'll bite himself. She taught me that.\n\nTake your friends. Tell them not to look delicious.",
          [fight("clw_the_hungry_one", "Defeat Zhul'gorath with your party at the Bone Field, in the Scorch")],
          "When he's down, ask him. You know what to ask him.",

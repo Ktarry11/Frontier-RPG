@@ -106,7 +106,7 @@ QUESTS = [
       "Steamwheedle Port's on the coast in the north of Tanaris. She'll be at her desk.",
       "I see that it's you. You're quite certain?\n\nThen I've got a man in the ground that I don't have a name for, and I don't like that at all. He came through in the autumn, on foot, and he was helping at the ferry for his keep. He didn't tell anybody what he was called. We only had it from the last thing that he said.\n\n"
       "I wrote down what I was told. I'd like you to go and look at it all with your own eyes, and I'll get a clean page.", "what_the_rope_did", to="stw_tally_clerk"),
-    q("what_the_rope_did", "What the Rope Did", "stw_tally_clerk", "steamwheedle_port", 42, 3,
+    q("what_the_rope_did", "The Night of the Ferry", "stw_tally_clerk", "steamwheedle_port", 42, 3,
       "It was the night that the Drownbell came in close and put two shots into the ferry. There were thirty-one people on it, and it was going down by the front, forty yards out, in the dark. Somebody ran the length of the quay with a line round his waist and jumped. The line's still on the post, because nobody's wanted to take it off. The ferry's pulled up on the stones, what's left of it. "
       "The grave's at the end, where you can see the water from. I'd like you to look at them in that order, please, because that's the order that it happened in, and I've got it wrong once already.",
       [look("ROPE", "Look at the line on the post, then the ferry, then the grave at the end of the quay")],
@@ -120,7 +120,7 @@ QUESTS = [
       "I've put a mark on the map. It's accurate to about ten yards.",
       "Thank you. I've written it down. I pressed so hard that it's gone through to the next page.\n\nThere's only the stone left, now. The mason's here until tomorrow. I can have him cut the right name on it, or I can have him leave it as it is. I've thought about it all day, and I can make it come out right either way, and I've never been able to say that about anything before. "
       "I think that it ought to be up to you.", POOL="gunner"),
-    q("whose_name", "Whose Name It Is", "stw_tally_clerk", "steamwheedle_port", 43, 3,
+    q("whose_name", "A Name for the Gravestone", "stw_tally_clerk", "steamwheedle_port", 43, 3,
       "I'll tell you what I've got on both sides. If we cut his own name on it, then it's true, and anybody who knew him can find him, and the boy will know what to call him. If we leave it, then it says what he chose to say, with nobody making him, when it was the last thing that he was going to say to anybody. I've got a line for each of them and they're the same length. "
       "I'd be glad if you'd go and stand there for a minute before you tell me. It's what I did. It didn't help, but I was glad that I'd done it.",
       [{"type": "dialogue", "target": "stw_tally_clerk", "count": 1, "topics": ["his", "yours", "both"], "need_any": True, "label": "Tell Hesper Dunn what should be on the stone"}],
@@ -178,7 +178,7 @@ QUESTS = [
       "She's guessed it to the inch. Who is this woman, and does she want a job?\n\nI've put the first row up already. There was a tauren in here just now with a pair of very small gloves in his belt, and he stood in front of the third one along for a long time. Then he bought a stamp and he went out. He didn't have a letter with him.\n\n"
       "I've kept one back for you. It isn't from anybody. I wrote it, and it says thank you for the name.", POOL="letters", to="ev_postmaster", grant_items={"on_accept": [{"item_id": "snq_measurements", "name": "Measurements for a Wall", "category": "quest", "description": "There's a drawing of a nail, with its length.", "icon_id": "qi_papers"}]}),
     # ------------------------------------------------------------------------------------------------ prestige 20: Light's Hope, 60
-    q("the_wrong_sort", "The Wrong Sort of You", "item:snq_letter_6", "lights_hope_chapel", 60, 20, LETTERS[5]["body"], take(6, "Marisol Reyes's note answered, at Light's Hope Chapel"),
+    q("the_wrong_sort", "Marisol's Note", "item:snq_letter_6", "lights_hope_chapel", 60, 20, LETTERS[5]["body"], take(6, "Marisol Reyes's note answered, at Light's Hope Chapel"),
       "She's at Light's Hope, and so's everybody else, by the sound of it.",
       "I told them that you'd come. I've had two hundred people ask me if I was sure, and I said yes every time, and I was very nearly telling the truth.\n\nIt's a man called Garrick Sloane. He heard about it in a tavern, the same as anybody. He heard that there was a name that opens doors, and he didn't stay for the rest.", "give_it_back", to="epl_lh_volunteer"),
     q("give_it_back", "Give It Back", "epl_lh_volunteer", "eastern_plaguelands_east", 60, 20,

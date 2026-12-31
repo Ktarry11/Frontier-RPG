@@ -721,7 +721,7 @@ HEROIC_ONLY = {
                                "You point it, and everybody leans in.", "gear_epic_second_to_last_note"),
     "Somebody Who's Still Falling": ("hl_caught_him", "Rescuer's Catching Mitts", "hands", "armor", "cloth", "healer",
                                       "All that you had to do was put your arms out. In nine hundred years, nobody had.", "gear_epic_caught_him"),
-    "Step Nine Thousand and One": ("hl_fish_cut_stone", "Belt of the Fish-Cut Stone", "waist", "armor", "plate", "strength_hit",
+    "The Newest Step": ("hl_fish_cut_stone", "Belt of the Fish-Cut Stone", "waist", "armor", "plate", "strength_hit",
                                    "It's a belt with a stone set in it, and there's a fish on the stone. He never thought that it would. She did.", "gear_epic_fish_cut_stone"),
     "The Held Breath": ("ds_the_last_thing_they_all_said", "Memorial Locket", "neck", "armor", None, "spirit_healer",
                         "It's a small round bottle on a chain, with the cork in. It fogs up when you hold it. If you put it to your ear, somebody's just about to speak.", "gear_epic_the_last_thing_they_all_said"),

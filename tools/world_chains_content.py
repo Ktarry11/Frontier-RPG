@@ -633,7 +633,7 @@ CHAINS["one_roll"] = dict(
              accept=("Sit by the totem with me. I haven't slept, and I don't want to yet. Ask me anything."),
              done=("The book's bound, with the red lines kept in, because they matter. Carry it to Freewind for me. It's his "
                    "roll before it's anybody's, and he should be the first to hold all of it.")),
-        dict(id="wc_one_freewind", title="Every Name of the City", giver="mg_tauren_elder", turn_in="fw_rememberer",
+        dict(id="wc_one_freewind", title="One Book for Every Name", giver="mg_tauren_elder", turn_in="fw_rememberer",
              zone="Moonglade", level=57, grant=["wc_one_roll"],
              desc=("Elder Mahala has had the joined roll of Thunder Bluff bound into one book, the living and the dead together, "
                    "with fifty-five red lines drawn through names the Rememberer has been saying through as dead. She kept the red lines in on purpose. It's his roll "
@@ -645,7 +645,7 @@ CHAINS["one_roll"] = dict(
              done=("I said fifty-five living people through as dead, every season, for three years, and every "
                    "one of them was somewhere, eating and sleeping and missing someone. Give me a little while. I'd like to "
                    "read their names as living before I do anything else.")),
-        dict(id="wc_one_season", title="Said Through as Living", giver="fw_rememberer", turn_in="fw_rememberer",
+        dict(id="wc_one_season", title="How to Say the Names", giver="fw_rememberer", turn_in="fw_rememberer",
              zone="Freewind Post", level=58,
              desc=("The Rememberer has read every red line in the one roll, slowly, the way he does everything. Fifty-five people "
                    "he's mourned for three years are alive. He's been sitting with the book in his lap since, and he's decided "

@@ -44,7 +44,7 @@ QUESTS = [
       [look("VOT_THREE", "Say one thing each to Grosk, Torgak and Rhaka, in the Valley of Trials")],
       "Try to keep off the glory. They get plenty of that from the grunts.",
       "Grosk's sharpening his knife the right way round. I've been telling him that for a month.\n\nWhat did you say to Rhaka? No, don't tell me. She's gone in and she's singing.", "vot_the_nest_again"),
-    q("vot_the_nest_again", "What You'd Have Wanted to Know", "vot_elder", "valley_of_trials", 3, 1,
+    q("vot_the_nest_again", "Welcome Back to the Barrens", "vot_elder", "valley_of_trials", 3, 1,
       "The Farseer thinks that you've come back to be tested. I don't believe it. I think that you came back because nobody remembers the beginning of anything properly, and you wanted another look at it. I'd like one myself. I'm too old to go down the hill. "
       "So go down for me. The Scorpid Nest's as bad as it was when I was a boy. Clear the big ones out of it, and pay attention this time, and then come and tell me what it was like.",
       [kill("Venomtail Scorpid", 5, "valley_of_trials"), kill("Sandpincer Crawler", 5, "valley_of_trials")],
@@ -63,7 +63,7 @@ QUESTS = [
       "The jaw's a little bit open. You're nearly sure that it wasn't, a moment ago.",
       "Both of its hands are at its sides again.\n\nThere's something in the left one. You have to bend back the fingers to get at it, and they let you."),
     # ------------------------------------------------------------------------------------------------ Deathknell
-    q("dk_kept_it_open", "I Kept It Open", "dk_sexton_marrow", "deathknell", 1, 1,
+    q("dk_kept_it_open", "Marrow Kept Your Grave Open", "dk_sexton_marrow", "deathknell", 1, 1,
       "Oh, it's you! I did wonder. I've kept yours open. People said, Marrow, fill it in, they've gone, they've made something of themselves. I said that you never know. It's a nice one, too, it's got the view. "
       "You'll be wanting to stretch, I expect. The Graves are lively this week. There's a good many up who've no business being up, and the rats have been at the ones who are still lying down. If you'd settle some of them for me, then I can get on with the edges. I like a clean edge on a grave.",
       [kill("Restless Grave-Dweller", 6, "deathknell"), kill("Grave Rat", 4, "deathknell")],
@@ -94,7 +94,7 @@ QUESTS = [
       "Speak up a bit. A good many of them have still got earth in their ears.",
       "They listened to all of it. There was one at the front who laughed, and I've never had a laugh.\n\nI've written it down. I'm going to have to learn a new one, at my age."),
     # ------------------------------------------------------------------------------------------------ Caelora
-    q("lr_page_one", "Page One, Again", "lr_pell", "lumen_reach", 1, 1,
+    q("lr_page_one", "Where They Found You", "lr_pell", "lumen_reach", 1, 1,
       "I'm so sorry, would you say that again, and more slowly? You came in at the gate, and not off the terraces. Nobody found you, because you walked here. I've got a page for everybody who's ever woken up on those stones, and I've already got one for you, and I don't have a column for coming back. "
       "I'll have to do it properly. Would you go out to the White Expanse, and stand in the three places where you stood on that first day, and tell me what's different? I know that it's silly. It's only that nobody's ever been able to do it before.",
       [look("WE_THREE", "Go back to where you were found, where you were spoken to, and the first field you walked through, on the White Expanse")],
@@ -112,7 +112,7 @@ QUESTS = [
       [say("stubborn", "home", "again")],
       "It doesn't have to be a good one. The good ones are generally accidents.",
       "Oh, I like that. I'm going to put it between the bread and the grudge.\n\nHere, please take this. One of my students made it, and she said that it was for somebody who was going a long way. I'd say that you qualify.", None, POOL="reach"),
-    q("lr_the_edge_again", "The Edge, Again", "lr_hesper", "lumen_reach", 4, 3,
+    q("lr_the_edge_again", "Back at the Edge of the Chasm", "lr_hesper", "lumen_reach", 4, 3,
       "I remember you. You were in the third rank, you dropped your sword, and you apologized to it. Now you're standing there with your weight on the right foot, and you've checked both doors since you came in. I don't know what you've been doing, and I don't ask questions. "
       "I've got nine cadets who think that the Mistrim's a view. There are crawlers coming up over the lip of it every night, and skitters behind them. I'd like the cadets to see it done by somebody who isn't showing off. Will you do it slowly?",
       [kill("Cloud Crawler", 7, "white_expanse"), kill("Chasm Skitter", 5, "white_expanse")],

@@ -47,7 +47,7 @@ QUESTS = [
          [boss_down("Arslan the Black Bow", "The Black Ordu", "black_ordu", heroic=True), fetch("clwq_xorgrath")],
          "Take it to Hestra. I'm going to see if I can still get my boots on.",
          "That's the one. The old man was right.\n\nCinder saw it. He put his nose on the blade, and then he let me have the arrows out, all eleven. He never made a sound.\n\nIt wants fire, though. It's gone out."),
-    step(ID, 5, "Fire That Doesn't Kneel", "The Underforge of the First House", "harnmaster", "harnmaster",
+    step(ID, 5, "A Fire That Serves Nobody", "The Underforge of the First House", "harnmaster", "harnmaster",
          "It can't be hellfire. He's got all of that he wants. It's got to be a fire that's never served anybody.\n\nThere's a lancer in the Underforge, Kaedris, Lancer Prime of the Ascendancy. She's got a lance with a white flame on the end of it that they found down there, burning by itself. They put it on a stick. It's never forgiven them. Take it off the stick.",
          [boss_down("Lancer Prime Kaedris", "The Underforge of the First House"), fetch("clwq_unserving_flame")],
          "She'll be mounted, in a manner of speaking. You know what to do about that.",

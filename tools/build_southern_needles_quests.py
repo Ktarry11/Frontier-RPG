@@ -211,7 +211,7 @@ def inbound():
 # =========================================================================================================
 def landing():
     A = []
-    A.append(Q("fw_light_caravans", "Four a Week, All of Them Light", BOHL, FW, 29, 30, "galak",
+    A.append(Q("fw_light_caravans", "Light Crates on the Ramp", BOHL, FW, 29, 30, "galak",
         "Caravan-Master Bohl has been complaining about the ramp for three years because the ramp is "
         "safe to complain about.\n\nThe actual problem is on his tally sheet. Four caravans a week come "
         "up and every one of them arrives lighter than it left, by an amount that is too consistent to "
@@ -421,7 +421,7 @@ def dry_east():
         "like a held breath. Dryhollow feels like a room nobody has been in. It is simply old, and I "
         "needed one thing in this country to be simply old."))
 
-    A.append(Q("fw_the_glass_pan", "The Pan You Can See Yourself In", DUN, FW, 33, 34, "saltpan",
+    A.append(Q("fw_the_glass_pan", "The Glass Pan", DUN, FW, 33, 34, "saltpan",
         "Relic-Keeper Dun can tell you whether a thing came up out of the mesas or down off the "
         "mountain. He cannot always tell you what either one is, and he is honest about the gap, which "
         "is rarer in his trade than it should be.\n\nA salt crew came back from the far side of "

@@ -206,7 +206,7 @@ def build():
         zone=CR))
 
     # ============================================================================== THE GNAWED RIM (19-20)
-    A(Q("crx_thinner_than_it_looks", "Thinner Than It Looks", WATCHER, 19, 20, "Rim-Watcher's",
+    A(Q("crx_thinner_than_it_looks", "The Rim Is Giving Way", WATCHER, 19, 20, "Rim-Watcher's",
         "The west rim's being eaten from underneath, and you can feel it go soft under your boots. The Gnawer "
         "Rimclimber comes up over the edge, and the Rim Gnawer Drone follows it, grinding the rock to dust. The crews "
         "in the Reaches said these things eat anchors, and the Ring hasn't got any, so I'd like to know what they're "
@@ -263,7 +263,7 @@ def build():
         "The crates the lifters kept carrying back were all from the same skiffs, the ones off the Lenswold. Whatever's "
         "in them wanted to stay here. I've stopped asking what's in them, but I've started wondering.",
         zone=CR))
-    A(Q("crx_their_count_and_mine", "Their Count and Mine", LAMPKEEPER, 20, 21, "Lightkeeper's",
+    A(Q("crx_their_count_and_mine", "The Crates Don't Add Up", LAMPKEEPER, 20, 21, "Lightkeeper's",
         "For a year I've counted every crate off every skiff, and the depot keeps its own count in the manifests. The "
         "Tithe Yard Inquisitor carries the manifests, sealed under the sunburst. If their count matches mine, I'm a "
         "suspicious old woman and I'll say so. If it doesn't, then the dark skiffs are carrying something the "

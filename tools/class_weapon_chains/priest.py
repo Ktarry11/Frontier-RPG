@@ -51,7 +51,7 @@ QUESTS = [
          do=[talk("clwq_dark_staff", "Take the darkened staff to the infirmary at Light's Hope Chapel")],
          yes="It's lighter than it looks, and it's cold on the one side.",
          done="Where did you find this?\n\nThat belonged to Solenne, and she trained me. She kept the night ward before I did, and she stayed at Darrowshire when the plague came, when all of the rest of us ran.\n\nThe white half's Solenne. The black half's her sister, Nocturne, and you won't hear anybody say that name in here. They found her kneeling over Solenne's body with her hands around that staff. She'd killed forty people in their beds that winter. That's what the Church said, and so they hunted her, and they cut her name out of the stone."),
-    dict(id="clw_priest_2", title="A Name Cut Out", zone=ET, frm="clw_corisande", to="clw_caddoc",
+    dict(id="clw_priest_2", title="A Name Scratched Off a Grave", zone=ET, frm="clw_corisande", to="clw_caddoc",
          asks="I'll tell you what's always bothered me. I knew them both. Solenne sat with the dying and kept them warm. Nocturne sat on the other side of the bed, and she'd close her eyes and go in after them, down into the bad dreams, and lead them back up. I saw her do it. She'd come out shaking. Why would somebody like that start killing people?\n\nThey were raised at a chapel at Faol's Rest, in Tirisfal. Go and see what's left of it. There might be somebody there who remembers.",
          do=[look(ET, "Search the graves at Faol's Rest, in Eastern Tirisfal", [
              (61, 57, 4, "There's a roll of names cut in the chapel wall, everybody who took their vows here. Under Solenne's there's a deep square hole where somebody's taken a chisel to the stone."),

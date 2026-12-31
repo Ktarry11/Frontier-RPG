@@ -306,7 +306,7 @@ def build():
         "don't ask. The Horn takes anyone who'll stand. You'll stand, so you're the Horn's now, for as long as you want "
         "to be.",
         nxt="mq2_marked_with_a_broken_horn", requires_quests=["mq2_torvah_gloomwalker"]))
-    A(Q("mq2_marked_with_a_broken_horn", "Marked With a Broken Horn", TORVAH,
+    A(Q("mq2_marked_with_a_broken_horn", "The Broken Horn Brand", TORVAH,
         "There's gear out on these plains with a broken horn burned into it, bracers and buckles and spear heads, and "
         "the quillboar have taken most of it for their own. The Palemane Husks wear it for luck, and the Brambleblade "
         "Ravagers wear it because it's hard and it fits. Every piece belongs to the Horn, and the Horn wants it back. "

@@ -187,7 +187,7 @@ QUESTS = [
       "I've got my good sandals on. I've been saving them.",
       "I'm on the ninth one. I'm on the *ninth one*, and I've got one foot on nothing, and it's as solid as my own floor!\n\nWe've had to stop. It's the gate. It's shut, and there are two of them standing at it, and they're as tall as trees, and they don't know who we are.\n\nWell, that's quite right. That's what they're for. I think that it's got to be you.",
       R, nxt="rnd_ah_and_um"),
-    Q("rnd_ah_and_um", "Ah and Um", RYOSEN, "Gate-Opener's", 25, 26,
+    Q("rnd_ah_and_um", "The Two Gate Statues", RYOSEN, "Gate-Opener's", 25, 26,
       "There's one on each side. There's one at every gate on the road, and I've walked past mine every morning for thirty years, and I say good morning to them. The one with his mouth open, he's saying the first sound that there is. The other one's saying the last. It's everything, between the two of them. Nothing gets by. "
       "They were left up there on their own. Nobody's told them good morning for four years. They were made to frighten off whatever's wicked, and I think they've been so frightened themselves that they can't tell any more. You'll have to go through them. I'm sorry for it. They were very fine work. When you've done it, there's a bell, just inside, on the left. You ring it. It's how you say that you've come.",
       [boss("The One Who Says Ah", E88), boss("The One Who Says Um", E88), boss("The Bell Nobody's Rung", E88)],

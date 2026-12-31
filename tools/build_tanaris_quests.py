@@ -226,7 +226,7 @@ def build():
     # ===============================================================================================
     # THREAD 1 - THE TWO TOWNS (6). Resolves in a works order, not a fight.
     # ===============================================================================================
-    A.append(Q("tan_berth_turned_away", "Four Berths and a Queue", HARBOUR, SP, 41, 41, "quay",
+    A.append(Q("tan_berth_turned_away", "The Harbor Is Full", HARBOUR, SP, 41, 41, "quay",
         "Harbourmaster Senna Coil has four berths and has been turning ships away since the second "
         "winter.\n\nShe can tell you to the day when the queue started, because she started the "
         "queue, and she has never got to the bottom of it.",
@@ -305,7 +305,7 @@ def build():
         "complaining. I want that on a record somewhere.",
         nxt="tan_berth_done"))
 
-    A.append(Q("tan_berth_done", "Five and Six", HARBOUR, SP, 43, 44, "quay",
+    A.append(Q("tan_berth_done", "Berths Five and Six", HARBOUR, SP, 43, 44, "quay",
         "Berth five took eleven days. Berth six took nine, because by then the quay crews had "
         "stopped standing at the top of the hill watching.\n\nSenna Coil has got to the bottom of "
         "her queue for the first time since the second winter and does not know what to do with the "
@@ -337,7 +337,7 @@ def build():
         "and see Mazzic. He will not ask you to go back, he will just want to know what the street "
         "looked like.", nxt="tan_gad_mazzic"))
 
-    A.append(Q("tan_gad_mazzic", "Carried Out on a Door", MAZZIC, SP, 41, 42, "dustdead",
+    A.append(Q("tan_gad_mazzic", "How Mazzic Left Gadgetzan", MAZZIC, SP, 41, 42, "dustdead",
         "Old Mazzic did not leave Gadgetzan. He was carried out on a door by two people whose names "
         "he never got.\n\nHe would like that distinction kept, and he is the only one in this town "
         "who insists on it.",
@@ -371,7 +371,7 @@ def build():
 
     # THE GATE. Three zones and six levels below: the Flats' water chain. A player who did not finish
     # it never sees this offered, and is told nothing about it.
-    A.append(Q("tan_gad_the_answer", "The Far End of Somebody Else's Question", CLERK, NT, 43, 44,
+    A.append(Q("tan_gad_the_answer", "Where Gadgetzan's Water Went", CLERK, NT, 43, 44,
         "dustdead",
         "A mountain came down in the north three years ago and the water under this region tipped "
         "with it. On the pan they worked out where it all goes.\n\nNobody on the pan worked out what "
@@ -392,7 +392,7 @@ def build():
         "somebody can be angry about it with the facts in front of them.",
         requires_quests=[FLATS_WATER], nxt="tan_gad_the_press_again"))
 
-    A.append(Q("tan_gad_the_press_again", "Three Carts and a Fourth", ENGINEER, NT, 44, 44,
+    A.append(Q("tan_gad_the_press_again", "Parts for a New Press", ENGINEER, NT, 44, 44,
         "dustdead",
         "Faz Quill has known for three years that the press is immovable.\n\nHe has just been told "
         "why the town died, and has spent one evening with that and come out the other side wanting "
@@ -469,7 +469,7 @@ def build():
         "nine wells and a rates ledger. They have eleven marks and a stone.",
         nxt="tan_zf_the_offer"))
 
-    A.append(Q("tan_zf_the_offer", "Somebody Should Go and Ask Them", SURGEON, NT, 43, 44, "sandfury",
+    A.append(Q("tan_zf_the_offer", "Ask the Sandfury", SURGEON, NT, 43, 44, "sandfury",
         "Nobody in Steamwheedle has ever gone to Zul'Farrak to ask a question. Three years, four "
         "stories, eleven marks, and not one conversation.\n\nSurgeon Wick Ambrose points this out at "
         "the bar and is told he does not understand trolls, by people who have never met one.",
@@ -547,7 +547,7 @@ def build():
         "to have to decide what I think about a crew that keeps working a hole they have a retreat "
         "signal for.", nxt="tan_cove_the_warden"))
 
-    A.append(Q("tan_cove_the_warden", "Something Is Still Guarding It", KEEL, DB, 44, 44, "cove",
+    A.append(Q("tan_cove_the_warden", "The Drownbell's Guard", KEEL, DB, 44, 44, "cove",
         "Shipwright Hald Keelmaker has worked out what is between the pirates and the bell, and it "
         "is not the water.\n\nSomebody left a watch on that salvage and the watch has not been told "
         "to stop.",
@@ -596,7 +596,7 @@ def build():
         "cannot fix by not running carts on it. I have been standing on the wrong side of that for "
         "a year.", nxt="tan_road_the_bones"))
 
-    A.append(Q("tan_road_the_bones", "Everything That Stops Is Theirs", SURGEON, NT, 42, 43,
+    A.append(Q("tan_road_the_bones", "Don't Stop in the Bonefields", SURGEON, NT, 42, 43,
         "roadwest",
         "The bonefields either side of the caravan road are not a graveyard. They are a feeding "
         "ground with a very long history and a very regular supply.\n\nWick Ambrose would like to "
@@ -712,7 +712,7 @@ def build():
         "and he would have sold to them and he would have been rude about it for forty years, and I "
         "have decided to skip the rude part."))
 
-    A.append(Q("tan_item_well_token", "A Number Too High for Three Years",
+    A.append(Q("tan_item_well_token", "An Old Well Token",
         "item:tan_well_token", NT, 42, 43, "dustdead",
         "You turn the token over. Stamped brass from Gadgetzan's public well, dated three years ago "
         "and numbered in the eleven thousands.\n\nEleven thousand draws from a public well in a town "

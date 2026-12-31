@@ -52,7 +52,7 @@ QUESTS = [
       [kill("Hearthglen Inquisitor", 6, "western_plaguelands_north"), kill("Scarlet Sentry", 5, "western_plaguelands_north")],
       "If he wakes up, I'll tell him that you've gone for a walk.",
       "He slept right through it. He's had some soup, and he asked if he could see the book.\n\nHe read it standing up. Then he asked me for the pen, and he wrote for an hour and a half, and he never had to stop to think. He'd remembered all of them.", "bernat_file"),
-    q("bernat_file", "A Trade That Isn't That One", "wpln_pf_watch_captain", "pale_watch", 56, 1,
+    q("bernat_file", "Work for a Deserter", "wpln_pf_watch_captain", "pale_watch", 56, 1,
       "Sister Amalie wants me to find work for a deserter. I said that I've got a wall to mend and a stove that wants wood, and does he know which end of a saw to hold? He does, as it happens. He was four years in the lumber camp before they gave him the coat, and he liked it there. It's the only thing that I've heard him say without looking at the floor.\n\n"
       "He says that you can't do anything with the saws that we've got. They've been sharpened by somebody who hated them. The camp's got good files. They won't be missed, seeing that nobody up there's cutting anything that needs cutting. Mind the foreman, too. He's the one who picked out the boys for the Inquisitors, and he used to choose the ones who worked well.",
       [fetch("saw_file", 7), boss("Foreman Harrow", "western_plaguelands_north")],
@@ -95,7 +95,7 @@ QUESTS = [
       [kill("Vile Fin Puddlejumper", 6, "western_tirisfal"), kill("Vile Fin Minor Oracle", 4, "western_tirisfal"), kill("Stillwater Lurker", 3, "western_tirisfal")],
       "I've borrowed a clean shirt. Don't say anything about it.",
       "There were three of them in the bucket by noon, and I walked up to Brill with a cloth over it, and I was that nervous that I went past the door.\n\nNeither of us can taste a thing, you know. We ate every scrap. She got out the good plates.", None),
-    q("ysolde_ends", "What Comes After Counting", "et_cult_warden", "undercity", 11, 1,
+    q("ysolde_ends", "The Scarlets on the Hill", "et_cult_warden", "undercity", 11, 1,
       "I was sent up that hill to watch, and then I counted, and I counted them for so long that I got to know them. There's one who's late every morning. There's one who hums. I knew which of them had a bad knee.\n\n"
       "Last night there were thirty-one lamps up there, and I found that I'd been hoping for thirty-two, because the one with the knee was missing. I'd been worried about him. I put my pencil down after that. I've come back down here to the city, and I'm no good for this any more. You'd better do it, and I'm going to find somewhere to sit where I can't see that hill.",
       [kill("Scarlet Zealot", 5, "eastern_tirisfal"), kill("Scarlet Bowman", 5, "eastern_tirisfal"), boss("Cult Overseer Thaddeus", "eastern_tirisfal")],
@@ -126,7 +126,7 @@ QUESTS = [
       [kill("Tumour Wolf", 6, "deadwind_west"), kill("Fused Bat", 5, "deadwind_west")],
       "Take Kashtan with you, he likes to feel useful. Don't let him eat anything.",
       "They've come up, all of them but two. She always said that you put in two for the crow.\n\nThe Corporal came to look. He took his cap off. He told me that his grandmother had a garden as well, and then he went and he got a stick, and he put it in for them to climb.", None, POOL="potato", requires_quests=["dw_hannas_potatoes"]),
-    q("grull_song", "What Comes After the Second Verse", "dw_grull", "deadwind_west", 57, 2,
+    q("grull_song", "The Rest of the Song", "dw_grull", "deadwind_west", 57, 2,
       "The little one in me's remembered some of it. It came to him while we were washing. He sang it straight out, two whole verses, and I'd got soap in both of my eyes, and I stood there and I cried like a calf. The big one didn't say a word. He only wanted to know what comes next.\n\n"
       "We don't know. The clan kept its songs on cords, you tie a knot for every word. After the singing stopped, they used them to hold up their trousers. I've seen them, they're all still wearing it, and not a one of them can read it. I want to put it back together. It's got a third verse, I'm *sure* that it has.",
       [fetch("clan_verse", 8), kill("Chained Mauler", 5, "deadwind_west")],
@@ -145,7 +145,7 @@ QUESTS = [
       "Tell them, 'That'll do, lads.' That's what the old groom used to say, and then they'd all go in for their tea.",
       "I heard it from up here. It went quiet, and then somebody laughed, and then a door shut.\n\nI've had my breakfast twice, I enjoyed it so much. What day would this be? Is it Thursday? I've always wanted to see a Thursday.", None, POOL="thursday"),
     # ------------------------------------------------------------------------------------------------ Felwood, Winterspring, Azshara
-    q("clean_circle", "One Stake Further Out", "fn_talonbranch_druid", "north_felwood", 55, 1,
+    q("clean_circle", "I Moved the Stakes", "fn_talonbranch_druid", "north_felwood", 55, 1,
       "You'll see that I've moved the stakes. Go on, have a look, it's one pace on every side. I cleaned the same bit of ground every morning for eleven years, and every night it crept back in, and I'd got it into my head that this was the job. Then after you'd been, I got up one morning and there wasn't anything to clean.\n\n"
       "I didn't know what to do with myself. I stood there with my rake. So I moved the stakes. I'm going to do it again tomorrow, and the day after that, and I've worked it out, it'll take two thousand years to get to the edge of the forest. I've *got* two thousand years. Only there's ooze lying just where I'd like to put the next one.",
       [kill("Seepage Ooze", 6, "north_felwood"), kill("Jadefire Rogue", 5, "north_felwood")],
@@ -213,7 +213,7 @@ QUESTS = [
       [fetch("silk_rung", 9), kill("Bloodscalp Ropecutter", 5, "lower_boughs")],
       "Have a look at it for me while you're there. Look *up*, I mean. Is it a long way?",
       "It's a long way! I had my eyes shut for most of it. She talked to me the whole time, she said, 'Left hand, Ozzu, now the right one,' like you'd talk to a horse.\n\nYou can see the sea from up there. Did you know that? You can see it on both sides. I'm fifty-one, and I thought that it was a big tree in the middle of the world, and it's an *island*.", None, POOL="upward"),
-    q("ganjo_hum", "It's Trying to Remember the Tune", "mb_loa_speaker", "heartwatch", 47, 1,
+    q("ganjo_hum", "The Tree Is Humming", "mb_loa_speaker", "heartwatch", 47, 1,
       "Put your ear here, on the bark, and hold your breath. You've got to wait for it. There it goes. It isn't a groan, is it? It goes up at the end.\n\n"
       "It started after you'd been. I've listened to this tree every night of my life, and my mother listened to it before me, and she taught me the song that it used to sing, so that somebody'd have it. I never thought I'd need it. I hummed it last night, very quietly, because I felt silly, and it *stopped*. It was listening to me! I think that it's lost its place. If I can sit here and sing it the beginning, then it might find the rest. But I can't hear myself think for the rot chewing away on the terrace.",
       [kill("Blightgrub", 7, "middle_boughs"), kill("Rotheart Treant", 4, "middle_boughs"), boss("Old Barkrot", "middle_boughs")],
@@ -231,7 +231,7 @@ QUESTS = [
       [kill("Ascendancy Sky Lancer", 6, "sunward_crown"), kill("Ascendancy Storm-Caller", 5, "sunward_crown")],
       "If you hear screaming, it's all right, that'll be me. They're very good at it.",
       "All *nine* of them! They went over that gap like a string of washing. The little one shut his eyes, I saw him, and he got there anyhow.\n\nI've got nine fish. I don't even like fish. I ate every one of them.", None, POOL="ninefish"),
-    q("ilaren_sentence", "The Second Half of the Sentence", "sc_parley_scholar", "lenswatch", 49, 2,
+    q("ilaren_sentence", "Finish My Speech", "sc_parley_scholar", "lenswatch", 49, 2,
       "I was halfway through my first sentence when they shot at me. I've had a long time to think about how it would've ended. I've got eleven versions. I wrote them all out, and I read them to the goats.\n\n"
       "Then one of theirs came down here on foot. He's a legionary, he's hardly shaving, and he'd left his spear up on the ridge. He said, 'You were going to say something.' He'd been on that ship! He'd been wondering about it. I got so flustered that I couldn't remember any of them, and I asked him if he'd like some cheese. He's coming back on Friday, and he thinks that there's others. There's a Centurion who's sworn to put a stop to it. I'd like to get to the end of my sentence this time.",
       [kill("Ascendancy Legionary", 6, "sunward_crown"), boss("Centurion Valeth Krane", "sunward_crown")],
@@ -274,7 +274,7 @@ QUESTS = [
       [fetch("lost_mail", 8), fetch("gull_ring", 4)],
       "If you've got to put one in your pocket, then put it face down. It's only manners.",
       "That makes sixty-one that I can send back. I've been writing a bit on the bottom of each one, it's only a line or two. I say what street it was, and what they had in the window boxes.\n\nI've had an answer. She thanked me for the window boxes. She'd forgotten, and she'd like to know if they were red.", None, POOL="windowbox"),
-    q("walt_plant", "Ten Thousand, Less One", "fe_settler_walt", "forgotten_coast", 47, 1,
+    q("walt_plant", "Plant a Tree for Me", "fe_settler_walt", "forgotten_coast", 47, 1,
       "I worked it out, one night when I couldn't sleep. It was about ten thousand trees, give or take. So I figured, okay, Walt, you've got two hands, and you're not dead. I've been putting them back in. I do a dozen a day if my knee's good. I got the seed off the ground, I didn't take any that weren't already down.\n\n"
       "I'm at six hundred and forty. The elk come along behind me and they eat the tops off. I don't blame an elk for that. I'd do it, if I was an elk. But there's ogres digging up the whole hillside looking for old crockery, and there's bears that got a taste for the root balls, and I lost a whole week's worth on Sunday. I sat down in the mud and I said some words that my wife wouldn't have liked.",
       [kill("Isildien Digger", 6, "forgotten_coast"), kill("Fog Grove Ironfur", 5, "forgotten_coast")],

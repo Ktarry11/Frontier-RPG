@@ -58,7 +58,7 @@ QUESTS = [
       [kill("Wrackline Cutter", 6, "arathi_east"), kill("Wrackline Gunner", 5, "arathi_east")],
       "He's only nine. He'll want to bring back a crab.",
       "Two days there, and two days back, and he talked for all four of them. He put his feet in, and he shouted at the waves in my voice.\n\nWe've got a crab. It's called Middle. I'm informed that it's the only one that matters.", None, POOL="middle"),
-    q("ulua_sweet", "Where the Line Went", "stvc_marsh_fisher", "central_stranglethorn", 36, 1,
+    q("ulua_sweet", "The Water Turned Again", "stvc_marsh_fisher", "central_stranglethorn", 36, 1,
       "The water kept going sweet. I told you the line had moved, and I told you what I'd do, and I did it. I picked up my mother's nets, and I moved the whole set a mile and a half. She'd have had something to say.\n\n"
       "You know what's living in the old place now? It's nothing but ducks. I'm not used to it. There's ducks, and there's a sort of a pink flower, and children come out from the Bay to swim. I sit there in the evening being angry about it. The crocolisks have come up after the children, though, and I'm not so angry as that. Do that for me, and take the snakes as well.",
       [kill("Snapjaw Crocolisk", 6, "central_stranglethorn"), kill("Greenwater Adder", 6, "central_stranglethorn")],
@@ -106,13 +106,13 @@ QUESTS = [
       [fetch("small_storm", 8), kill("Hail, by the Sack", 5, "thunderhead")],
       "Hold the bag by the top. And if it hums, put it down and walk away.",
       "That's everything up to Michaelmas. There's a gale who's been waiting since before I was born, I've given her a whole Saturday.\n\nThe Director came down to look. She stood in front of the timetable with her umbrella. Then she wrote herself in, at the bottom, in pencil. It says, 'Drizzle, if there's room.'", None, POOL="timetable"),
-    q("odd_team", "Left and Right", "ab_teamster", "fourth_peg", 47, 1,
+    q("odd_team", "The Second Cart", "ab_teamster", "fourth_peg", 47, 1,
       "I went down. You'd cleared the way, and I went down there with a lamp, and I found the second cart, and I found the lead pair. I did what needed doing. It took me four days, on my own, and I didn't want help.\n\n"
       "Their names were Duchess and Bo. I've been driving a new team since the spring and I've not named them. I call them Left and Right. They're good animals. It isn't fair on them. I'd made up my mind to give them the old brasses, the ones off the harness, so there'd be something handed on. But the things that live in that hole had been at the harness before me.",
       [fetch("cart_brass", 7), kill("Pit Shrike", 6, "abyssal_sands")],
       "You'll know Duchess's. She wore through the edge of it, tossing her head.",
       "I put them on this morning. They stood very still for it.\n\nThe left one tossed her head. I'd never seen her do that. So she's Duchess's Girl, for now, until she tells me what she'd like. The other one's Bo. He's nothing like Bo. He bit me.", None, POOL="brasses"),
-    q("brann_added", "The Other End of the List", "moj_brann", "camp_mojache", 46, 1,
+    q("brann_added", "Cross Out Some Names", "moj_brann", "camp_mojache", 46, 1,
       "I keep the list. It's a hard thing to keep. You write a name down, and you wait, and mostly in the end you draw a line through it. I've worn out two pens on lines.\n\n"
       "There was a baby born in the west tents last night, and the father came and stood in front of my table, and he asked if I'd put her on it. I said that it isn't that kind of list. He said, 'She walked in. She did it her own way, but she's here now.' I didn't have an answer to that. So there's a new page. There's going to be a naming, with the whole camp, and the Woodpaw can smell a feast from the other side of the hills.",
       [kill("Woodpaw Brute", 6, "high_wilderness"), kill("Woodpaw Reaver", 6, "high_wilderness")],
@@ -124,7 +124,7 @@ QUESTS = [
       [kill("Blackwater Clinger", 6, "low_sky"), kill("Dripstone Walker", 6, "low_sky")],
       "Three lights, always three. And tell somebody when you'll be back.",
       "It's two hundred metres high, and it's white. We turned off our lamps in the middle and nobody breathed. Then Matjaz sneezed, and it went round and round for nearly a minute.\n\nYou get to name it, if you're first. We've called it Lunch.", None, POOL="lunch"),
-    q("rosalind_bunk", "Six Hundred and One", "rb_bunkmother", "ribhold", 44, 1,
+    q("rosalind_bunk", "The Empty Bunk", "rb_bunkmother", "ribhold", 44, 1,
       "I know who sleeps in every one of those bunks. What I've never told a soul is that I don't sleep in one. I've got a chair. I tell them that I'm doing the books.\n\n"
       "I started it the winter of the drains, when there was somebody who didn't come back to number two hundred and twelve. I thought that I'd wait up. I've waited up ever since. Now the crews have got wind of it, and they've built me a bunk, with a curtain. They want me to pull a token off the hook like anybody else. The trouble's that there aren't any left, the lumber thieves go through the pockets of every coat that's hung up.",
       [fetch("bunk_token", 7), kill("Runaway Log-Hauler", 4, "drydock_reach")],
@@ -202,7 +202,7 @@ QUESTS = [
       [kill("Blighted Wolf", 6, "south_felwood"), kill("Moss-Tusk Boar", 6, "south_felwood")],
       "You may talk to it. I have run out.",
       "It is as tall as a cup. They have put a small fence round it. It is a good fence.\n\nThey have moved the line. It goes round, now. I have been asked if I would like to say anything about that. I said, 'Thank you.' That is three things in one year.", None, POOL="acorn"),
-    q("hollis_name", "Naming a Link", "af_chainwright", "keelstone", 54, 1,
+    q("hollis_name", "A Name for the New Link", "af_chainwright", "keelstone", 54, 1,
       "Every link in the First Anchor has got a name, and it's got a wright. I've been at this for twenty years, and I've mended, and I've patched, and I've never forged a new one. It's not been needed. You can't go adding a link to a chain that's been finished for a thousand years.\n\n"
       "Well, it's three degrees better than it was, and the House of Measures says that the Third wants lengthening by one. It's just the one link! I've got the iron, and I've got the fire. The custom is that you put your own stamp in beside the stamps of the wrights that you learned from, and I learned from all of them, by taking their work apart. I'd like to have as many as you can find.",
       [fetch("wright_mark", 8), kill("Ascendancy Engineer", 5, "anchorfields")],
@@ -232,7 +232,7 @@ QUESTS = [
       [kill("Searing Lava Spider", 6, "gorge_rim"), kill("Fumarole Steamwalker", 6, "gorge_rim")],
       "Bring a towel. It isn't for the work, it's for afterward.",
       "It's forty-one degrees! I have a thermometer, and I'm not ashamed.\n\nThey had the peace talks in there, did you hear? It was only about who'd got whose wheelbarrow. But they'd not spoken for six years, the two of them, and it's very hard to keep up a feud with a duck on your knee.", None, POOL="towel"),
-    q("ray_window", "Which Way It's Blowing", "dw_delgado", "deadwind_west", 57, 1,
+    q("ray_window", "Which Way Is the Wind Blowing?", "dw_delgado", "deadwind_west", 57, 1,
       "My grandmother kept a coffee can. She'd write down what the wind was doing, every single day, on a bit of paper, and she'd put it in the can. She did it for thirty-one years after they told her that there was nothing to worry about. I used to think that it was sad.\n\n"
       "I've got a can now. I started it the week that I got here. I write it down, which way it's blowing, and what the box says. And I'll tell you something, it's going down. It's not much. You'd never see it if you hadn't written it down every day. I need the reading from the bottom of the hollow to be sure of it, and I'm not sending one of my guys in there with those things soaking in it.",
       [kill("Sickwater Leech", 6, "deadwind_west"), kill("Dissolving Stag", 5, "deadwind_west")],

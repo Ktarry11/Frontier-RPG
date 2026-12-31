@@ -79,7 +79,7 @@ QUESTS = [
       "Don' look at it when you go out. It's shy, an' it's proud, an' dat's a bad pair.",
       "You hold still, an' I put it up to your face, just for a breath.\n\nIt got nothin' to say. I never had one do dat. It say dat it's *listenin'*. It say you go an' do de rest of it, an' it'll put de name on after.", None, POOL="mask"),
     # ------------------------------------------------------------------------------------------------ Tirisfal and Silverpine
-    q("widow_field", "What the Fields Are For", "wt_solliden_farmer", "brill", 6, 1,
+    q("widow_field", "Seed for the Empty Fields", "wt_solliden_farmer", "brill", 6, 1,
       "I still walk out to tend them every morning. I told you that I don't know why. You didn't say anything clever about it, and I was obliged to you.\n\nI know why, now. There was a lad came by, one of the new ones, he'd only been up for a day. He was from a farm. He saw me with the hoe, and he took the other one, and he did the next row. He never spoke. He did it right to the end, and his shoulders came down. And I thought, that's what it's for. It's for *that*. "
       "I've got nine of them now, of a morning. I'd like us to put something in that might come up. There's good seed yet in the old barn, if you can get it off the ones who've forgotten what to do with it.",
       [fetch("seed_corn", 7), kill("Agamand Servant", 5, "western_tirisfal")],
@@ -129,7 +129,7 @@ QUESTS = [
       [boss("Wardchief Thulg", "central_barrens"), boss("Sow-Mother Grunka", "central_barrens")],
       "It doesn't matter which one you do first. They'll each say that it should've been the other.",
       "That's the pair of them, and I heard a sort of cheer go up from both sides. The old sow got down off the hedge, and she picked up her stool, and she patted me, just here.\n\nShe's cut a gap in it. It's about as wide as a cart. She's put a gate on, and there isn't any latch.", None, POOL="hedge"),
-    q("village_on_a_tusk", "Now It's Bones, Hyenas and Me", "sb_bonehunter", "southern_barrens", 19, 1,
+    q("village_on_a_tusk", "Old Tusk's Bones", "sb_bonehunter", "southern_barrens", 19, 1,
       "Giants walked this plain once. Now it's bones, and hyenas, and me. I like the company. You're all right as well, in small amounts.\n\nI found something. There was an old bull went down by the Rift, and when I came to do the tusks, there was a picture on one. It's scratched on, ever so small. It's a village, and it's got a fence, and a well, and a dog. I thought, some herder's done that, to pass the time. So I went back and looked at the others, that I've had in my shed for thirty years. It's on *all* of them. It's the same village. The oldest one's from before there were any tauren. "
       "I want to see the really old ones. There's a few of them still up on their feet. Either somebody's been following those herds since the start of the world with a needle, or I don't know what.",
       [fetch("old_tusk", 6), kill("Bone-Dust Wraith", 5, "southern_barrens")],

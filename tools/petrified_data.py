@@ -41,7 +41,7 @@ ROSTER = {
     "Breaker, Mid-Fall": _m("elemental_bruiser", 53, 54, "pt_breaker", "bruiser", "nature", ["Finishes Falling", "White on Top", "Gathers Itself"]),
     "Old Topaz": _m("beast_large", 52, 52, "pt_rare_ray", "rare", "nature", ["Wing Like a Tabletop", "Gold Dust", "Wheels Round", "Goes By Like a Cloud"], mult=1.7),
     "The Amethyst Widow": _m("beast_large", 53, 53, "pt_rare_crab", "rare", "arcane", ["Cut and Polished", "Both Claws", "Sidles", "Won't Be Set in a Ring"], mult=1.7),
-    "The One They Don't Fish For": _m("beast_large", 54, 54, "pt_rare_shark", "rare", "frost", ["White All Over", "Nobody Heard It", "Takes the Line and the Man", "Comes Round Again"], mult=1.8),
+    "The Hole in the Calm": _m("beast_large", 54, 54, "pt_rare_shark", "rare", "frost", ["White All Over", "Nobody Heard It", "Takes the Line and the Man", "Comes Round Again"], mult=1.8),
     # ---------------------------------------------------------------- Full Fathom Five
     "Shaft Hand": _m("humanoid_warrior", 53, 54, "pirate_cutthroat_2", "warrior", "physical", ["Pick", "Pry Bar", "Two More Yards by Friday"], FATHOM),
     "Diver on the Company's Clock": _m("humanoid_warrior", 53, 54, "pt_diver", "warrior", "frost", ["Lead Boots", "Bad Air", "Knocks on Your Helmet"], FATHOM),
@@ -67,7 +67,7 @@ HEAVY = {"The Grouper in the Shaft": "Shuts Its Mouth", "Ganger Holt Slade": "Wh
 HEROIC_ONLY = ("The Light at the Bottom",)
 TABLES = {
     SEA: {"open_zone": {"Fin in the Road": 5, "Malachite Ray": 3, "White Gull, Very Heavy": 2}, "subzones": {
-        "Dead Reckoning": None, "The Long Swell": {"Fin in the Road": 5, "Malachite Ray": 4, "White Gull, Very Heavy": 2, "Old Topaz": 0}, "The Wreck Field": {"Hermit in a Cannon": 5, "Crewman, Set to the Waist": 5}, "The Flat Calm": {"Fin in the Road": 3, "Malachite Ray": 1, "The One They Don't Fish For": 0},
+        "Dead Reckoning": None, "The Long Swell": {"Fin in the Road": 5, "Malachite Ray": 4, "White Gull, Very Heavy": 2, "Old Topaz": 0}, "The Wreck Field": {"Hermit in a Cannon": 5, "Crewman, Set to the Waist": 5}, "The Flat Calm": {"Fin in the Road": 3, "Malachite Ray": 1, "The Hole in the Calm": 0},
         "The Kelp Stand": {"Serpentine Eel": 5, "Kelp-Stand Snapper": 4}, "The High Reef": {"Carnelian Octopus": 4, "Rose-Quartz Polyp": 4, "Spined Gurnard": 4, "The Amethyst Widow": 0}, "The Pod": {"Hammerhead, Living Up to It": 5, "Quartz Jelly": 4}, "The Eye": {"Slab-Cutter": 5, "Company Ganger": 3, "Breaker, Mid-Fall": 3}}},
 }
 _N = {"herb_sungrass": 2, "herb_stranglekelp": 4, "ore_mithril": 3, "ore_thorium": 3, "ore_gold": 2, "ore_truesilver": 1}
@@ -86,7 +86,7 @@ def _w(k):
 POOLS = {
     "Old Topaz": [("Topaz Wingtip", "main_hand", "of the Champion", _w("sword_1h"), S), ("Gold-Dusted Mantle", "shoulder", "of the Prophet", _a("cloth"), H), ("Ray-Leather Bindings", "wrist", "of the Tiger", _a("leather"), A), ("Whip-Tail Girdle", "waist", "of the Eagle", _a("mail"), Y)],
     "The Amethyst Widow": [("Polished Gem Claw", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Violet Carapace", "chest", "of the Defender", _a("plate"), S), ("Unset Stone Ring", "ring", "of the Sorcerer", None, I), ("Hood of a Hundred Facets", "head", "of the Invoker", _a("cloth"), I)],
-    "The One They Don't Fish For": [("White Fin Cloak", "back", "of the Monkey", _a("cloth"), A), ("Line-Caught Jaw Axe", "two_hand", "of the Champion", _w("axe_2h"), S), ("Clear Glass Tooth", "neck", "of the Restorer", None, H), ("Unheard Boots", "feet", "of the Tiger", _a("leather"), A)],
+    "The Hole in the Calm": [("White Fin Cloak", "back", "of the Monkey", _a("cloth"), A), ("Line-Caught Jaw Axe", "two_hand", "of the Champion", _w("axe_2h"), S), ("Clear Glass Tooth", "neck", "of the Restorer", None, H), ("Unheard Boots", "feet", "of the Tiger", _a("leather"), A)],
     "The Grouper in the Shaft": [("Dinner Plate Scale", "off_hand", "of the Defender", _w("shield"), S), ("Thick-Lipped Helm", "head", "of the Eagle", _a("plate"), X), ("Bitten-Through Cord", "waist", "of the Prophet", _a("cloth"), H), ("Wedge-Tail Waders", "legs", "of the Tiger", _a("leather"), A)],
     "Ganger Holt Slade": [("Slade's Good Coat", "chest", "of the Monkey", _a("leather"), A), ("Slab Hook", "main_hand", "of the Champion", _w("mace_1h"), S), ("Paymaster's Spectacles", "head", "of the Sorcerer", _a("cloth"), I), ("Powder-Black Gauntlets", "hands", "of the Champion", _a("plate"), S)],
     "Ninety-One Needles": [("Needle Thirty-Four", "main_hand", "of the Tiger", _w("dagger"), A), ("Lapis Spine Wand", "ranged", "of the Invoker", _w("wand"), I), ("Pincushion Pauldrons", "shoulder", "of the Eagle", _a("mail"), Y), ("Last Charge Ring", "ring", "of the Prophet", None, H)],

@@ -586,7 +586,7 @@ def build():
         "...it leans toward the wheel. It's not flowing, it's being pulled.\n\nI told them. A hole doesn't pull. "
         "Halya, a hole doesn't pull...",
         requires_quests=["dw_tell_halya"], zone=DE))
-    A(Q("dw_its_a_mouth", "It's a Mouth", ECHO, 58, 58, "Mouthward",
+    A(Q("dw_its_a_mouth", "What's Under the Wheel?", ECHO, 58, 58, "Mouthward",
         "Mykola's echo is pointing at the wheel now, at the glow crater at its foot, and he's almost finished his "
         "sentence. He wants someone to go to the edge of the crater and look down.",
         [explore(*CRATER_LIP, "Look down into the glow crater at the foot of the wheel", DE, radius=4)],
@@ -813,7 +813,7 @@ def build():
         "the shelf so he'd remember, and he kept quiet so we wouldn't have to. I'm going to talk about this place "
         "every day until I die.",
         requires_quests=["dw_the_elephants_foot"]))
-    A(Q("dw_let_it_go_out", "Let It Go Out", TOBIAH, 60, 60, "Embers",
+    A(Q("dw_let_it_go_out", "Let the Pyre Go Out", TOBIAH, 60, 60, "Embers",
         "Old Tobiah's pyre hasn't gone out once since Ariden's Watch was built, because anything that died in "
         "Deadwind got up again unless it was burned. Now nothing gets up.\n\nTobiah wants someone to stand with "
         "him while he lets it go out.",

@@ -200,7 +200,7 @@ QUESTS = [
       "Once you've stood there you've picked. I'd rather say it now than after.",
       "Did you see her take it? She was so gentle!\n\nI told her. I went up to the lip, and I felt very silly, and I said, 'It's all right. You have it.' And it rained, only on me, and it was warm. We've put a chair up there. Aldith's going to go up and sit with her on Sundays, and she won't be taking anything, and she won't be asking for anything. She says that it's the oddest job she's ever had. She's bought a new broom.",
       U, requires_quests=["bkw_old_mother_tarn"], excludes_quests=["bkw_thank_you_for_the_loan"], nxt="bkw_ask_a_mill"),
-    Q("bkw_ask_a_mill", "Ask a Mill", CRANK, "Millstone", 21, 24,
+    Q("bkw_ask_a_mill", "Ask Miller Reed", CRANK, "Millstone", 21, 24,
       "So that's what it was. A cup of water! I've been thinking about it all night. I'm a miller. I've taken a river's living off it since I was a boy, and it's never crossed my mind that there was somebody on the other end. There's another mill, in Tarren Mill. It's the biggest wheel in the hills. I know Aldous, we were apprentices, and he's never looked up from his flour in his life. "
       "There's got to be somebody at the top of his as well. Take him this letter, would you? And there's a cup with it. I don't want him to find out the way that we did.",
       [deliver("bkwq_mill_letter", "Take the letter and the cup to Miller Aldous Reed, in Tarren Mill")],
@@ -264,7 +264,7 @@ QUESTS = [
       "Watch the ones by the bank. If it's got legs, then it isn't tin.",
       "That'll do the school, and the inn, and the gate at the harbor. Edwin's asked me twice.\n\nDo you know what I did? I hung the door, and I shut it, and it went 'click'. I opened it again. I did it about forty times. Nell came over to see if I was all right.",
       V),
-    Q("bkw_from_the_top", "It Floods From the Top", NELL, "Cellarer's", 18, 20,
+    Q("bkw_from_the_top", "Boars in the Cider Cellar", NELL, "Cellarer's", 18, 20,
       "I keep the good ale in the cellar. It's cool, and it's dark, and when it rained the water used to come up through the floor, so I had it all on shelves. That was very clever of me. Now it comes in at the ceiling, and it goes along the shelves first, and it's got shrimps in it. The boars at Cider Neck are worse. They've had so much of Rosamund's windfall that they're singing, and three of them came in here last night and one of them sat down. "
       "Go and see to the boars, would you? I'll do the shrimps. I've got a jug.",
       [kill("Cider-Drunk Boar", 7, zone=V)],

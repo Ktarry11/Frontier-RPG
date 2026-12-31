@@ -325,7 +325,7 @@ QUESTS = [
       "Give it here, and mind the fish. Now, you take the cork out, you hold it up as high as you can, and you wait for it to remember which way it goes.\n\nDid you see that? It fell up! Four silver, they wanted. I'd have paid forty to see that again.",
       U, turn_in_npc_id=AHOTE),
     # ================================================================ Keel-Up
-    Q("ub_different_shape", "A Different Shape", COOK, "Galley", 9, 11,
+    Q("ub_different_shape", "Eel for Dinner", COOK, "Galley", 9, 11,
       "I had a menu. I had nine things on it, and there was a pudding. Now it's whatever falls out of the roof. But I was talking to old Tazjin, and he says that there are eels stuck out on the bars that came down with us and never got back up. I could do them in vinegar! I could do them in a pie, and it wouldn't taste of anything we've had since the spring.",
       [fetch("ubq_eel", 6)],
       "Hold them behind the head, and don't let them talk you out of it.",

@@ -51,7 +51,7 @@ TOPICS = {
 }
 
 QUESTS = [
-    Q("upd_an_inch_a_night", "An Inch a Night", PIOTR, "Alderman's", 31, 33,
+    Q("upd_an_inch_a_night", "Which Way Is Up?", PIOTR, "Alderman's", 31, 33,
       "You'll want to know which way's up. It's that way, and it's also that way. You'll pick it up. I'm Alderman Lis, and I do the drains, and the dances, and I do the measuring. "
       "Come and look at this nail. I put it in on the first of the month, and it was level with the sill. We're slipping, my friend. The whole tree is. It hangs from its roots, and the roots hold on to the clouds, and I can't think why there should be fewer clouds. And as if that weren't enough, there are moles. They're digging in the *roots*. They think that it's the ground! They fall out on people, and they weigh as much as a pig. And there are beetles going about on their backs, who think that they're walking. I can't have them loosening what we've got left. Could you clear the ones over the road?",
       [kill("Sky Mole", 7, zone=R), kill("Beetle, Wrong Way Up", 4, zone=R)],
@@ -80,7 +80,7 @@ QUESTS = [
       "I'll drive the wagon. I've got a hat that says 'MAIL,' and nobody ever stops a hat.",
       "They came out to meet me. All of them did, with cups.\n\nI gave them the letter after, when they'd had a drink. The schoolteacher read it out. Nobody said a thing, and then a little girl said, 'Can't we ask one to come and *visit*?'\n\nSo that's what they've done. They've written to a cloud. I've got it here, it's got a stamp on. I don't know who I'm meant to give it to, so I've left it on a high root.",
       R),
-    Q("upd_slowly_now", "Up, and Slowly", KWABENA, "Brakeman's", 33, 34,
+    Q("upd_slowly_now", "Stand by the Big Winch", KWABENA, "Brakeman's", 33, 34,
       "I didn't stand on his foot. I got there, and I saw it, and I forgot. There's one on the big winch. It's the biggest that I've ever seen, and it's got four of my hooks in it, and it's stopped pulling. It's just hanging there. "
       "I've had a look at the winch. I can let it out, but it's got to go slowly, because it's got the whole of the sky pulling on the one end and me on the other. It'll take me ten minutes. They're going to see it go, you can't hide a cloud. All I'm asking you for is ten minutes. I've got strong arms, and I've got a great deal to be sorry for.",
       [stand("upd_hold_the_winch", "Stand by the big winch in the Nettery while Kwabena lets the cloud up")],
@@ -115,7 +115,7 @@ QUESTS = [
       "Hats off, when it comes. I think hats off, don't you?",
       "She caught it! Did you see that? She never even took a step, it came to her like a dog.\n\nI've called a meeting about where it ought to go. We've got a committee, and we've got a map. And the schoolmaster put his hand up, and he said, 'Which way up?'\n\nIt went very quiet. We all of us looked at her, and she looked at her shoes. She says that she'll only talk to you.",
       R, nxt="upd_told_nobody"),
-    Q("upd_told_nobody", "What She's Never Told Anybody", WILHELMINA, "Acorn-Turner's", 34, 34,
+    Q("upd_told_nobody", "An Old Woman's Secret", WILHELMINA, "Acorn-Turner's", 34, 34,
       "Shut the door, dear. Put the cat out. No, she can stay, she's deaf. "
       "They want me to say which way up. They've got a committee! They think that I'd know, because I'm so old. I've had eighty years of people asking me how it all started, and I've said, 'I couldn't tell you.' I *could* tell you. I was there. I was six, and I'd got mud on my pinafore. I've never said it to my husband, God rest him, and he fell in the Red Well twice. I'd like to say it the once. You've got a face like a shut door, I mean that nicely. Would you ask me?",
       [ask("field", "wrong", "sorry")],
@@ -143,7 +143,7 @@ QUESTS = [
       "They'll tell you what they think of you. You mustn't take it to heart.",
       "That's the black one. That's all I was worried about, I'll take that round myself, and I'll take my cap off.\n\nThe love letter's got a bite out of it. It says, 'My dearest, I've wanted to tell you for so long that I,' and then there's a hole. I took it round anyway. She read it, and she looked at the hole, and she said, 'Well, I think that we can guess.'",
       R, nxt="upd_four_thousand"),
-    Q("upd_four_thousand", "Four Thousand and Eleven", FEMI, "Tally-Keeper's", 32, 32,
+    Q("upd_four_thousand", "Somebody's Counting in the Stores", FEMI, "Tally-Keeper's", 32, 32,
       "I put my ear to the door. There's somebody in there *counting*. I knocked, and I said, 'Post!' and it stopped, and there was a dreadful silence, and then it said, 'One.' "
       "I think I've made an enemy. It's a mole. They've got him in to do the stores, he's a professional, and every time that anybody knocks he's got to go back to the beginning. He's thrown a sack of hazels at me through the letterbox. The thing is, he's got two years of the mail in there. He's filed it. He's got it under 'Not Sure.' There's weevils in with it, and they're eating the addresses. You'll have to go in there and have it out with him. Try and let him get to the end of a row first.",
       [boss("The One Who's Been Counting", L), kill("Weevil in the Stores", 4, zone=L)],
@@ -157,7 +157,7 @@ QUESTS = [
       "Duck under them. They've got feelings.",
       "It's got a *frog*! It turned up last night, and it had a look at every one of the others, and it chose the little one. It hardly fits.\n\nI had to move the flag. The pool's gone and grown another three inches, just since this morning. I think that it's pride.",
       R, nxt="upd_other_way_up"),
-    Q("upd_other_way_up", "It Thinks It's You", ZUNJI, "Pool-Jumper's", 32, 33,
+    Q("upd_other_way_up", "The Newt on the Ceiling", ZUNJI, "Pool-Jumper's", 32, 33,
       "You know de big one, by de path, on de west side? I jump in dere every mornin'. You go up t'rough de bottom an' you come out inside, an' it's a whole little world, wit' a sun. "
       "Yesterday I come up, an' dere's a face. It's *dis* big. It's a newt, mon, a great big smilin' newt, an' it's standin' on de ceilin', an' it look at me like I'm de one who's upside down! An' it reach out, very kind, an' it pick me up by de foot, an' it try to put me de right way round. I nearly drown. It mean well. Dat's what make it so bad. It been doin' it to all of dem, de frogs an' de beetles are all standin' on dere heads. You go an' tell it dat we're fine.",
       [boss("The Newt on the Ceiling", P), kill("Diving Beetle", 4, zone=P)],
@@ -192,7 +192,7 @@ QUESTS = [
       "I'm going down myself. I've got a bit of cheese for him.",
       "He *knew* me. He was sitting on the church step, at the bottom, as if somebody'd told him to wait. He's got fat. There's rabbits down there, and there's grass, and there's a bit of a stream. There's a new tree coming up, out of the middle of the font. It's going the right way. Or it's going the wrong way. It's going *up*.\n\nHe'd got my hat. He'd been sleeping in it. I've let him keep it.",
       R),
-    Q("upd_wrong_hole", "Only the Wrong Hole", CUTHBERT, "Clean-Collared", 32, 33,
+    Q("upd_wrong_hole", "What's Down the Hole?", CUTHBERT, "Clean-Collared", 32, 33,
       "May I ask you something? You're alive, so I expect that you'd know. When you look down there, what do you think of? "
       "I'll tell you why I ask. I was down for eleven months. I don't talk about it. One's friends all went through the same thing, and one doesn't like to go on. I'd made up my mind about what there was, under things, and I'd got quite used to it. Then I moved here for the quiet, and I was putting out my rubbish, and I looked over the edge. I've been a bit shaky ever since. I wonder if I could just talk at you for a minute or two?",
       [ask("dark", "leaves", "go")],

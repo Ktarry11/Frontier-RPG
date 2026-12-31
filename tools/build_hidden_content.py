@@ -1381,7 +1381,7 @@ def quests():
             ("Treasure Hunter's Goggles", "head", "of the Eagle", "cloth", None, "Cloth Helm (Int/Sta)"),
             ("Serpent-Scale Girdle", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta/Def)")),
           nxt="hz_idols_jade"),
-        Q("hz_idols_jade", "Small Pieces of God", "hz_idols_fizzle", di, 34,
+        Q("hz_idols_jade", "Pieces of the Jade Idols", "hz_idols_fizzle", di, 34,
           [{"type": "fetch", "target": "jade_idol_shard", "count": 8}],
           "The trolls that drowned with the idols carry bits of them. Shards. Chipped off for luck, "
           "I reckon, and it didn't work, did it?\n\nThe drowned ones on the west and east isles have "
@@ -6134,7 +6134,7 @@ def homebrew_hidden_quests_2():
           "He always rolls to the left, so you'll want to be on the right.",
           "He's in the water, and he's swimming! Look at the face on him, he's having the time of his life!\n\nAnd she's sound. She's as dry as a bone, but she'll take up. There's my jacket. I'd wondered where that was.\n\nNow all I need's a tide, and you don't get one of those until it's a quarter past.",
           R(_NO[1], ("Dory-Oar", "two_hand", "of the Hunt", None, "polearm", "Polearm (Agi/Int/AP)"), ("Rower's Jacket", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)"), ("Tiller Ring", "ring", "of the Owl", None, None, "Ring (Int/Spi)")), nxt="hz_noon_quarter_past", elite=True),
-        Q("hz_noon_quarter_past", "A Quarter Past", "hz_noon_stennis", n, _NO[1], [_K("Eleven Hundred Noons", 1), _K("Crab With a Tan", 4)],
+        Q("hz_noon_quarter_past", "The Shadow of Tethys", "hz_noon_stennis", n, _NO[1], [_K("Eleven Hundred Noons", 1), _K("Crab With a Tan", 4)],
           "I've been working it out, under my awning. It's the fog, isn't it? You've got three years of it out there, and nobody's had a noon in all that time. But you can't stop a noon coming. It's got to go somewhere. So they've all come here, one on top of the other, "
           "and there's no room for them to get by. That's eleven hundred noons, in a heap, and the one at the bottom wants to be one o'clock, and it can't. They're all out on the last bar. You can't look at it. "
           "I'll bet that there's an old fellow back home who's been asking after them, too. If you could break that up for me, then I'd have an afternoon. I'd nearly forgotten that you got those.",
@@ -6940,7 +6940,7 @@ def homebrew_hidden_quests_5():
           "They'll flare up when they see you. I think it's only that they're pleased to have somebody to be a light for.",
           "Alpha, beta, gamma. She's done her deltas backward. This one's in Turkish, that'd be the baker's girl.\n\nAnd that one's *hers*. She always put a bird in the corner. She put one in the corner of my school reports.\n\nI'm going to sit down for a minute.\n\nShe told me that she'd left it on the desk, because she was coming back on the Monday.",
           R(_EF[0], ("Caged Songbird", "off_hand", "of the Physician", None, "tome", "Off-Hand (Int/Spi/Healing)"), ("Schoolroom Slippers", "feet", "of the Sorcerer", "cloth", None, "Cloth Boots (Int/SP/Crit)"), ("Goat-Bell Collar", "neck", "of the Defender", None, None, "Necklace (Sta/Def)")), nxt="hz_eighteen_well"),
-        Q("hz_eighteen_well", "They Never Told Them Where It Came Up", "hz_eighteen_eleni", e, _EF[0] + 1, [_K("Cellar Spider, Eleventh Floor", 6), _K("Oil Lamp, Still Going", 4)],
+        Q("hz_eighteen_well", "The Wells at the Bottom", "hz_eighteen_eleni", e, _EF[0] + 1, [_K("Cellar Spider, Eleventh Floor", 6), _K("Oil Lamp, Still Going", 4)],
           "They were clever, you know. They'd got fifty air shafts, and they'd dug wells at the bottom that didn't go up to the top, so that nobody could put anything in the water. If you came from outside and you found the well up in the village, then you'd only found the one that they wanted you to find. My mother's job was the bucket. She was seven. "
           "I've come over thirsty. I've had half a bottle of water since Tuesday, and I've been saving it. The well's over to the east, past the wine press, and I can hear it. But there's webs right across the stair. They're so old that they've gone gray, and there's something that keeps mending them. I'm not frightened of a spider. I'm frightened of the stairs, and I'd like to have both of my hands for the wall.",
           "Knock on the wall as you go. They'd do that, so that everybody'd know that it was a neighbor.",

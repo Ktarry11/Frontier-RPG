@@ -24,7 +24,7 @@ FORMS = [
          "It's a quarter past, wherever you're standing. It's been a quarter past for forty years."),
 ]
 QUESTS = [
-    step(ID, 1, "Cut by Nothing", NT, None, "quill",
+    step(ID, 1, "An Empty Sheath", NT, None, "quill",
          "There isn't a knife in it. You've turned it upside down and shaken it, and there's definitely nothing in it, and it's drawn blood both times that you put your hand near the top.\n\nThe tailor's label says QUILL OF GADGETZAN. Under that, in pencil, somebody's written, \"If found, no you didn't.\"",
          [talk("clwq_empty_sheath", "Take the empty sheath to Marlowe Quill near the ruins of Gadgetzan, in Northern Tanaris")], "You carry it at arm's length.",
          "I've never seen that before in my life. Close the door. There isn't a door? Then stand in front of me.\n\nThere were three of us. There was me, I did the locks. There was Senna, she did the walls. And there was Nyx. She did the rest of it. We took a job forty years ago, and it was the best job that anybody ever pulled, and it's the only one that I've never told a soul about.\n\nWe stole an hour. I mean it. We stole the last hour of a king's life, and there he is, still lying there, waiting to finish dying. It was in the knife."),
@@ -47,7 +47,7 @@ QUESTS = [
          [boss_down("Lord-Keeper Aubrec Thrane", "The Oubliette", None, heroic=True), fetch("clwq_thrane_key")],
          "In and out. If you can hear yourself, then so can he.",
          "She said that? She said she knows that I didn't?\n\nNo, I'm all right, I've got sand in my eye. It's a desert. Give me the key.\n\nI used to be able to do a Thrane in the dark with a hairpin, you know. Well, I used to say so."),
-    step(ID, 5, "A Quarter Past", "The Sunless Call", "quill", "quill",
+    step(ID, 5, "The Shadow of Tethys", "The Sunless Call", "quill", "quill",
          "There's a catch, and there always is. When we take her out of that wall, time's going to notice. She'll be forty years older, all in one go. She won't live through it.\n\nUnless she's got something to spend. I know where there's time lying about that nobody's using. There's a thing down in the Sunless Call that they call the Shadow of Tethys, and it's swallowed whole cities, and every minute that they'd still got coming to them. Steal a handful. It won't miss it. Well, it'll miss it, so be quick.",
          [boss_down("Shadow of Tethys", "The Sunless Call"), fetch("clwq_unspent_minutes")],
          "I can't believe that I'm saying this, but take the front door.",

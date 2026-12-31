@@ -42,13 +42,13 @@ QUESTS = [
       bosses("meridian_athenaeum:_the_sealed_wing", "The Downward Lens", "Archmagister Solenne"),
       "Ask her for me, if there's time. She never had anybody to tell it to.",
       "She gave you *that*? It's a key. I've got a dean who'd have a good deal to say about it.\n\nI won't use it. I'm going to hang it on the wall behind my desk, where anyone who comes in can see it, and ask. I think that's the part that they all got wrong.", None, POOL="lunchkey"),
-    q("shoal", "They Only Stuck Together", "bkw_scout", "headwaters", 23, 1,
+    q("shoal", "The Shoal, All Together", "bkw_scout", "headwaters", 23, 1,
       "I've checked my levels four times, and they were right, and I've had a whole month of being right, and it was the best month of my working life. On Tuesday the First Spring came up nine inches overnight.\n\n"
       "It's the fish. They've bunched up again at the bottom, the whole shoal, all jammed in the hole with their eyes shut. And behind them there's old Mother Tarn, and she's leaning. I don't believe she's angry. I think that she's got used to having a river, and she doesn't care to share. But there's eleven villages on my chart, and I've drawn little houses on it, and I can't be doing with nine inches.",
       bosses("first_spring", "Old Mother Tarn, Who Wants It Back", "The Shoal, All Together"),
       "Go gently with the fish. They're not a monster, they're a committee.",
       "Down nine inches, and holding. I'd like to frame that.\n\nI've put in a little gate for her. It's only a foot wide, it goes into a pool at the side, and it's all hers. She came and looked at it. Then she got in, and she lay there with her hair floating, and she's been no trouble since.", None, POOL="ninegauge"),
-    q("no_penny", "The One Without a Penny", "wsh_keeper", "falling_star", 24, 2,
+    q("no_penny", "A Wish With No Penny", "wsh_keeper", "falling_star", 24, 2,
       "There's a new one. I don't often say that. They come down with a splash, as a rule, there's a coin and then there's a wish. This one didn't make a splash, because she hadn't got a penny. She'd only leaned over, and she'd said it very quietly, in case it was cheating.\n\n"
       "The old one heard. The Wish With No Penny, over in the Unanswered, he's got up, and he thinks that it's his. He's been waiting so long for somebody to be sorry about him. He'll have her little wish inside of that great gold coat, and it'll never get out. I've got a penny here. It's my own. I'd like to pay for them both.",
       bosses("unanswered", "The Small Print", "The Wish With No Penny"),
@@ -96,7 +96,7 @@ QUESTS = [
       bosses("well_of_embers", "Sergeant Ruk, Still at His Post", "The Khan Underfoot"),
       "You've got to tell him that he's relieved. He won't sit down unless it's an order.",
       "He's sitting down! He's got his helmet off. I'd never seen the top of his head.\n\nI said, 'It's stew, at the Crossroads.' He thought about it. He said, 'With barley?' I said that I'd find out.\n\nI've got to go. It's a long way, and he'll want to know by tonight.", None, POOL="barley"),
-    q("hesper_barrels", "Nine Hundred Barrels, and One", "hsh_elder", "white_fold", 43, 3,
+    q("hesper_barrels", "One More Barrel", "hsh_elder", "white_fold", 43, 3,
       "I'm a hundred and two. I can tell you who's at the door, and I could tell that it was you before you'd got to the wall, you've a stone in your left boot.\n\n"
       "Orrin's lit it again. I can hear the oil. He's gone back down to the Last Lamp, and I expect that he's told himself it'll be only the once, just to look. And I can hear the other thing, too, that learned its name, and it's coming up out of the black after it as it did before. I'm not angry with him. I had a sister who used to talk about the color of things until the day she died, and not one of us ever thought to ask her what it was that she missed. You see to that thing. Then bring him home, and I'll ask him.",
       bosses("last_lamp:_under_the_oil", "The Mouth", "What Learned Its Name"),
@@ -114,7 +114,7 @@ QUESTS = [
       bosses("long_bone", "Doctor Achterberg, Who Set the Leg", "What's Making Him Better"),
       "You might mention that somebody's holding his hand. He'd want that on the chart.",
       "It's stopped, and I've waited a whole hour before saying so.\n\nWe found this on his desk. It's a chart, and it goes all round the wall. It's got 'no change', 'no change', 'no change', thousands of them, and then the very last line's in fresh ink. It says, 'Resting. Has visitors.'", None, POOL="visitors"),
-    q("four_inches", "Nine Hundred and Forty-Three", "gv_tally_clerk", "glittervein", 53, 2,
+    q("four_inches", "The Water's Going Down", "gv_tally_clerk", "glittervein", 53, 2,
       "Nine hundred and forty-one days it went up. On the nine hundred and forty-second it went down four inches. I haven't slept since. I was so *happy*. I kept getting up to look at it.\n\n"
       "It has gone up two. I wrote it down. I wrote it very small. The Boss says that it's seasonal, and Ulla says that it isn't, and it's the SAME BOOK. I know what it is. I can hear it swallowing. There's something sat down there in the Cistern with its mouth open, and there's a wave standing up in the outflow like a dog at a gate. I'm a clerk. I'm asking you, as a clerk, to please make the number go the other way.",
       bosses("cistern", "The Standing Wave", "The Thirst"),
@@ -150,7 +150,7 @@ QUESTS = [
       bosses("ascendant_spire", "Archivist-Censor Mallen Roe", "High Inquisitor Seren Vash"),
       "I'm a doctor, so I won't tell you what I'd like you to do to her. You can imagine it, and so have I.",
       "I told them that she's gone, and I went from bed to bed, and nobody said a thing.\n\nThen I got to the boy. I asked him if he'd like some soup. He looked at me for a long while, and he said, 'No. I hate soup.' I've never been so pleased in all my life. I had to go and hold on to the sink.", None, POOL="hatessoup"),
-    q("orla_students", "I Taught Them Both", "ab_unsworn_scholar", "dawnspear_wreck", 60, 5,
+    q("orla_students", "Two of My Students", "ab_unsworn_scholar", "dawnspear_wreck", 60, 5,
       "I've still got Lucan's essays. I kept them all, you do. He could never spell 'parallax'. I'd put a ring round it every time, and he'd come up to my desk at the end, with his ears red, and he'd say, 'Again, Magister?'\n\n"
       "He's back in that Spire, with two guards on him and a machine at the door, being somebody's right hand. I've written him a letter. It took me a week. It doesn't say that I forgive him, because I don't. It says that I know he was seventeen once, and that I was there, and that somebody ought to remember that as well as the other thing. He'll fight you. He was always so sure. But if you can get it into his hand, before the end, then I'd like him to have it.",
       bosses("ascendant_spire:_the_command_spire", "Warmarshal Dravin Kell", "Exarch Lucan Thessaly"),
@@ -162,7 +162,7 @@ QUESTS = [
       bosses("winterfall_deeps", "Grumbar the Rot-Speaker", "High Chieftain Snowmaw"),
       "If you meet one in a blanket, turn him round. They only need to be pointed.",
       "There were *four* this morning! One of them had brought wood for the fire. That's the first thing that you remember, that you ought to bring something.\n\nMy cousin's son has shown them how to hold the spoon. He was very patient. He'd got it upside down, but he was very patient.", None, POOL="spoon"),
-    q("takoda_herd", "Where the Herd Goes, Twice", "mj_tf_kodo_herder", "camp_mojache", 60, 3,
+    q("takoda_herd", "The Herd Is Back", "mj_tf_kodo_herder", "camp_mojache", 60, 3,
       "They stopped going past. The spirit tender heard them every night, the whole herd, away to the west with my grandmother's kodo in front. You could set your sleep by it. Then on the new moon they got as far as the Burial Grounds, and they stopped, and they've been standing there.\n\n"
       "There's somebody collecting again. I know the name for him, and I don't care to say it. He's got a taste for old bones, and he doesn't ask whose they are. The kodos in the pen have all turned to face that way, and they won't eat. They know their aunties. I can't go down there. I'd only shout.",
       bosses("hollow_below:_the_ancient_burial_grounds", "The Bone Collector", "Spiritcaller Yorga"),

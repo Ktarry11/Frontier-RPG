@@ -74,7 +74,7 @@ QUESTS = [
       [kill("Shade-Cutter", 8, "long_shadow"), kill("Sunstruck Hyena", 5, "long_shadow")],
       "It'll come along behind you. You needn't look round, it's shy.",
       "There, look at it stretch! That's right out over the fourth button. They'll be able to have their hammocks back.\n\nIt wanted me to give you something. We've not worked out the talking yet, but it holds its hand over a thing until I notice. It's been holding it over this for two days.", "two_hundred_and_twelve"),
-    q("two_hundred_and_twelve", "Two Hundred and Twelve", "lsh_nodin", "old_herd", 28, 1,
+    q("two_hundred_and_twelve", "One Kodo Too Many", "lsh_nodin", "old_herd", 28, 1,
       "There's two hundred and eleven of them. I've counted them every night of my life, and so did my father, and it's always been two hundred and eleven. It isn't a number that changes. They're all *dead*.\n\nIt was two hundred and twelve last night.\n\nI did it again. I did it four times, with the lamp right down on the grass. There's a calf. It's about so high, it's only there from the knees up, and it keeps falling over. I don't know how that can happen. I've been sat here all day with my hat in my hands. "
       "I do know that everything out here which likes the taste of a shadow's going to have heard about it. The harpies have been going round and round since sundown. The big ones are standing in a ring with their horns out, and they can't bite anything.",
       [kill("Horn-Ridge Harpy", 8, "old_herd"), kill("Herd-Thief Outrider", 5, "old_herd")],
@@ -87,7 +87,7 @@ QUESTS = [
       [fetch("photo_plate", 8), kill("Salt Crust, Walking", 5, "salt_mirror")],
       "Hold them by the edges, please. If they wave at you, it's all right to wave back.",
       "That's twenty-three, and there's one that isn't mine at all. I never took this. That one's *me*. I'm out on the salt with the tripod, from behind.\n\nSo somebody out there's got a camera, then. It's really very good. They've waited for the light.", None, POOL="salt"),
-    q("float_her", "I Could Float Every One of Them", "wav_carpenter", "standing_sea", 36, 1,
+    q("float_her", "Nails for Forty Ships", "wav_carpenter", "standing_sea", 36, 1,
       "There's forty ships in here. I always said that I could float the lot of them, if somebody'd only give me something to float them on. I said it to everybody. It was my joke.\n\nIt's not a joke now. The thing's moved. You'll have felt it, as you came in, there's a bit of a lean on the floor. That wave's thinking about it. It might be this year, and it might be a hundred, but it's going to come down one day, nice and slow, and there's going to be sea here, and I've got forty ships with holes in them, and there's a family living in every one. "
       "I've done nine. It's nails that I'm short of. It wants to be copper, or it'll go off like a biscuit. Those Hush Boys have got sacks of it that they've pulled out of our own hulls.",
       [fetch("wreck_nail", 8), kill("Shark, Turning Left", 5, "standing_sea")],

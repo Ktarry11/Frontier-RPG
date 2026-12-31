@@ -23,13 +23,13 @@ LETTERS, NPCS = [], []
 
 QUESTS = [
     # ------------------------------------------------------------------------------------------------ Ashenvale
-    q("splinter", "Slow, Like a Splinter", "splintertree_barracks_sergeant", "splintertree_post", 21, 1,
+    q("splinter", "The Satyrs in the North", "splintertree_barracks_sergeant", "splintertree_post", 21, 1,
       "I send warriors north, and they come back changed. I told you that. I said it as if it was the weather. You went north three times for me, and you came back every time, and I never asked you what it was like up there. That's been bothering me.\n\n"
       "I've got eleven of them sitting in the barracks who don't talk. I don't know how to start. I'm a sergeant, I know how to shout. What I do know is that they'd rest better if they heard that the Throne was quiet, for one night. Go and make it quiet. Then I'll go in and tell them so, and I'll sit down when I've said it, and I'll see what happens.",
       [kill("Satyr Ravager", 6, "ashenvale_east"), kill("Satyr Soulstealer", 6, "ashenvale_east")],
       "I've borrowed some cards. I don't know any games. Perhaps one of them does.",
       "I said it, and I sat down. Nobody said anything for about an hour. Then Mokk said that it was the smell that he minded, and somebody else said, oh, the smell, and that was it. They were at it till the sun came up.\n\nI only listened. I've never been so tired.", "stump"),
-    q("stump", "Four Hundred and Six", "warsong_foreman", "ashenvale_east", 22, 1,
+    q("stump", "The Old Tree Stump", "warsong_foreman", "ashenvale_east", 22, 1,
       "You gave me a hard time about that stump. You'll have forgotten. You were about so high, you'd got a sword that was too big for you, and you said, 'How old was it?' I told you to get on with your work.\n\nI went back and counted. Four hundred and six. I've counted all of them since. I can't stop doing it. I've got a crew of thirty who think that I've lost my mind, because I've started leaving the ones over three hundred. "
       "Now I've got the elves shooting at me for cutting, and my own lot grumbling at me for not cutting enough, and the bears are in the camp because nobody's minding the edges. Would you see to the bears? I can manage the rest.",
       [kill("Ashenvale Grizzly", 7, "ashenvale_east"), kill("Timberling", 5, "ashenvale_east")],
@@ -91,7 +91,7 @@ QUESTS = [
       [kill("Risen Tauren", 7, "stonetalon_east"), kill("Rim Carrion Bird", 5, "stonetalon_east")],
       "She's got a blue cloth tied on the left horn. If you see that, then you go round.",
       "She's sitting down. Look, there, right where the light stops. I've never seen one of them sit.\n\nI've put a cup out, on this side. I'll put another one there tomorrow. I'm not in any hurry.", None, POOL="rim"),
-    q("everyone_who_was", "One Name Too Many", "fw_rememberer", "freewind_post", 31, 1,
+    q("everyone_who_was", "Names Missing From the Roll", "fw_rememberer", "freewind_post", 31, 1,
       "I hold the names. Everyone who was in the city when the ground took it, in order. I say them through once a season, and it takes most of a night. I've been doing it since before you first came up that ramp.\n\nI said them last night. There was one more at the end than there's ever been. I didn't put it there. I opened my mouth, and it was the next one, as if it'd been there all the time, and it was yours. "
       "I don't make mistakes about this. It's the only thing that I do. So I'd like you to go about and do something, please. Go out on the mesa and knock some of the Galak off it. Make a noise. I want to be able to stand here and hear that you're alive.",
       [kill("Galak Outrider", 7, "southern_thousand_needles"), kill("Galak Windcatcher", 5, "southern_thousand_needles")],
@@ -129,7 +129,7 @@ QUESTS = [
       [kill("Boulderfist Ogre", 6, "arathi_west"), kill("Carrion Kite", 6, "arathi_west")],
       "If you hear somebody talking up there, then that's only me.",
       "I said it. It took hardly any time. I'd thought that it'd take all night.\n\nThey all looked up, at the end, the whole herd. Then they went on eating.\n\nI've still got the axe. It's been in the bottom of my bag. I don't want to throw it at anybody, and it's a good axe, and I thought of you.", "ninety_names"),
-    q("ninety_names", "Ninety and One", "arathi_wall_warden", "arathi_west", 31, 1,
+    q("ninety_names", "The Syndicate at the Gap Again", "arathi_wall_warden", "arathi_west", 31, 1,
       "I stood at this gap for a year and a half before anybody came through it, and then it was you. I've told that story so often that people do my voice.\n\nI kept a list, do you remember? It had ninety names on it. They were all the people who'd gone out through that gap before I got here, and who hadn't come back. I'd given up on it. I only read it at night to keep my hand in. Well, one of them's walked in. She's about sixty. She went out when she was nineteen, to look at the sea, and she liked it. "
       "She says that there are others, on the road behind her, and that they're slow. There are Syndicate on that road.",
       [kill("Syndicate Footpad", 7, "arathi_west"), kill("Syndicate Prowler", 5, "arathi_west")],

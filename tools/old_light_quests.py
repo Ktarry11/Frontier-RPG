@@ -80,7 +80,7 @@ QUESTS = [
       "They'll do whatever you do, and a bit late. So don't stand still. They like it when you stand still.",
       "She wasn't there. You looked at all of them, and there wasn't one with a tusk gone on the left.\n\nThen she's gone in, and I'm glad of it. She'd always say, 'Mokra, it's late, come in.'\n\nI wrote it down. I write everything down, I've got it here. It was the ninth night after the first frost. I don't suppose that it's of any use to anybody. But there's a clever woman up at the Red Lagoon with a telescope, and I've thought, for a while now, that somebody ought to show it to her.",
       M, nxt="oll_the_ninth_night"),
-    Q("oll_the_ninth_night", "The Ninth Night After the First Frost", MOKRA, "Date-Keeper's", 34, 36,
+    Q("oll_the_ninth_night", "Mokra's Supper Diary", MOKRA, "Date-Keeper's", 34, 36,
       "It's only a book. It's got my suppers in it, mostly. But I've put a mark on every night that I went out, and what I could see, and there's a page where the marks stop. You'll go out by the Long White, and it's down at the far end in the south-west. You go through, and it's all different, and it's red. "
       "She came down here from a mountain, with her telescopes, and she's by herself with it. Dr. Villca, they call her. She came in here to buy bread in the autumn, and she stood next to me on the water for a time. She asked me what I'd got, and I told her. She asked me if it had been getting any fainter. I thought that it was an odd sort of question. I've been thinking about it since the winter.",
       [deliver("ollq_book", "Take Mokra's book to Dr. Amparo Villca, at the Dishes above the Red Lagoon")],
@@ -94,7 +94,7 @@ QUESTS = [
       "It's gold on the inside, and it'll be cold. They'll have it in with the scrap.",
       "Listen to that, it's turning! It's like a big slow door.\n\nIt's forty, it isn't forty-one. I've asked it every way that I know.\n\nIn forty nights that girl's going to go out at ten o'clock and look down, and she'll see her own face. And there's a man on the Hard Pan who's got fifty people digging. He thinks that it's a hole. He thinks that there's somewhere on the other side of it. Kwame told me, he comes up here when he can't sleep.\n\nI know what I've got to do. I'd just like somebody to go and stop that man first.",
       L, nxt="oll_a_hundred_and_twelve"),
-    Q("oll_a_hundred_and_twelve", "A Hundred and Twelve", KWAME, "Purser's", 34, 36,
+    Q("oll_a_hundred_and_twelve", "A Hundred and Twelve Passengers", KWAME, "Purser's", 34, 36,
       "You've been up to the doctor. She's told you, then. She told me a month ago, and I've been carrying it about like a hot plate. I was the purser. We'd left Lima at eleven at night, and we were half full, and I'd just got the coffee on. Then there wasn't any ground. The captain put her down on this, in the dark, with no lights, on a floor that he'd never seen. We didn't lose anyone. "
       "He stood at the bottom of the slide and he counted them off. A hundred and twelve. He told every one of them, 'I'm going to get you home.' He said it to their faces. I was there. In the morning the plane had gone through, and the salt had healed over it, and he looked down, and he saw the stars. He's a good man, and I don't know what to do. They've still got their boarding passes. The cutters keep them in their top pockets. Bring me what you can of them. I've a list, and I'd like to be able to cross people off it.",
       [fetch("ollq_pass", 6), kill("Salt-Cutter", 6, zone=M)],
@@ -259,7 +259,7 @@ QUESTS = [
       "It goes quiet, and then it sucks in. When your ears pop, you've got about as long as it takes to say it.",
       "I saw it! I saw it from the bath! It came right up through the hill, as high as a steeple, and there was a rainbow in it, and it came down as warm as tea! There wasn't a bird on that lake that kept its feet.\n\nThe lass with the llamas came running. She said, 'What time is it?' and I hadn't a clock, so I said, 'It's *morning*.'\n\nIt's gone off again since. It's every day now. It's decided for itself. We've all started setting our watches by it, and I don't think that it's right, and nobody minds.",
       L),
-    Q("oll_borax", "White Under the Fingernails", ILSE, "Glass-Coater's", 35, 37,
+    Q("oll_borax", "Salt and Silver", ILSE, "Glass-Coater's", 35, 37,
       "You've got to coat the plate yourself. It's silver, and it's salt, and there's a fixer. I had everything in one bag, and I've been eking it out. I'm down to the last inch of the fixer. If I don't have that then the picture comes up, and it's lovely, and you've got about a minute, and it goes black. "
       "You can make it from borax. There are islands of it in the red lake, and there's a whole white shore. It looks like the salt, but it isn't, and you'll know because it gets under your fingernails and it won't come out. Only it's got big, and it's got fists. I went down with a bucket, and it stood up. I took its picture, and I ran. It's quite a good picture. Would you break me up some of it? I've got ninety people who've asked me for a plate, and I can't tell them why I'm in a hurry.",
       [kill("Borax Hulk", 7, zone=L)],

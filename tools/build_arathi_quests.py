@@ -228,7 +228,7 @@ def inbound():
         "and tell their commander the wall works both ways now.",
         turn_in_npc_id=RASKAL))
 
-    A.append(Q("arw_what_killed_the_scout", "What Killed Pria's Runner", WREN, HBE, 29, 30, "moor",
+    A.append(Q("arw_what_killed_the_scout", "What Killed the Runner?", WREN, HBE, 29, 30, "moor",
         "Field Apothecary Wren has a body and no answer. One of Scout Halm's runners went north "
         "to look at the wall and came back over a horse, and the wounds on him are from an "
         "animal she cannot name.\n\nShe has a professional objection to not being able to name "
@@ -684,7 +684,7 @@ def central():
         "am going to write a fifth report.",
         nxt="arc_the_silt_mother"))
 
-    A.append(Q("arc_the_silt_mother", "The Shallow Warm Full Place", VOSS, AC, 35, 36, "mere",
+    A.append(Q("arc_the_silt_mother", "Pearls From the Sunken Mere", VOSS, AC, 35, 36, "mere",
         "The fifth report needs the middle of the mere, and the middle of the mere is where "
         "whatever is doing the breeding sits.\n\nVoss is explicit that he does not want it "
         "killed. He wants it LOOKED at, from close enough to count, which he concedes is a "
@@ -770,7 +770,7 @@ def drywhisker():
         "to find out what the second gallery has been doing in the dark.",
         requires_quests=["arc_the_gorge"], nxt="arc_dry_the_shift"))
 
-    A.append(Q("arc_dry_the_shift", "The Shift Does Not End", OLEN, AC, 38, 39, "mine",
+    A.append(Q("arc_dry_the_shift", "Overseer Ratch's Whistle", OLEN, AC, 38, 39, "mine",
         "Deathguard Olen has read Thugg's report and found the part Thugg skipped over.\n\nThe "
         "kobold shift in Drywhisker is still being worked. There is an overseer down there "
         "blowing a whistle and diggers are still coming when it blows, three years into a mine "
@@ -963,7 +963,7 @@ def east_interiors():
         "officer, which means I am about to be either promoted or arrested.",
         requires_quests=["are_gallowmast"], nxt="are_mory_vane"))
 
-    A.append(Q("are_mory_vane", "She Took It From the Sea Side", KAZ, AE, 39, 40, "bloodsail",
+    A.append(Q("are_mory_vane", "Retake Wrackline Hold", KAZ, AE, 39, 40, "bloodsail",
         "Captain Mory Vane took Wrackline Hold from the sea side, which nobody had thought was a "
         "side.\n\nThe Bloodsail gave her a ring instead of a ship. She took a cave instead of a "
         "command, fortified it, and has held the best anchorage on the archipelago for three "
@@ -978,7 +978,7 @@ def east_interiors():
         "years. I am going to leave the page open on the table for a while.",
         requires_quests=["are_the_ledger_keeper"]))
 
-    A.append(Q("are_the_tidewrack", "Nothing Built At All", OONA, AE, 39, 40, "tide",
+    A.append(Q("are_the_tidewrack", "Clear the Tidewrack", OONA, AE, 39, 40, "tide",
         "The Tidewrack is the only place on this archipelago with nothing built in it. No "
         "shelf, no planking, no lamp. Sand, pearl floor and an open sump that goes down further "
         "than the cave does.\n\nOona wants it cleared because it is the one sheltered water on "

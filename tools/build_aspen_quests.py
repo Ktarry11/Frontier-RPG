@@ -289,7 +289,7 @@ def rim():
         "mountain."))
 
     # ---- STARTER DROP 1: the cable end
-    A.append(Q("asp_the_load", "What Was On The Cable", "item:wound_cable_end", ASP, 27, 28, "rim",
+    A.append(Q("asp_the_load", "A Harpy Nest Full of Cable", "item:wound_cable_end", ASP, 27, 28, "rim",
         "You turn the wire over. It is Lift cable, the heavy stuff, and it has been wound into the base "
         "of a harpy nest with the patience of something that liked the shape of it.\n\nThe end is not "
         "cut. It is stretched - drawn out thin and snapped, the way wire goes when it has been pulled "

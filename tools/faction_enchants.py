@@ -356,7 +356,14 @@ def stats_for(slot, weights, purple, quality, costs=None, up=1.0):
     return grown
 
 
+#: titles that got plainer ones on 31 Dec 2026. The ids (and so every save and recipe) are still made from the first title.
+FIRST = {'Arcane Fire': 'Margin of Error',
+         'Grommash': "Grommash's Due",
+         'the Bluff Climber': 'Up the Bluff'}
+
+
 def slug(title):
+    title = FIRST.get(title, FIRST.get("the " + title, title))
     return re.sub(r"[^a-z0-9]+", "_", title.lower().replace("the ", "", 1).replace("'", "")).strip("_")
 
 

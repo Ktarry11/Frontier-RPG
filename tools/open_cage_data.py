@@ -220,7 +220,7 @@ QUESTS = [
       "Don't lean on anything until you know what it is.",
       "Oh, that's very good! She's got the swing in, and everything. Yes, it's a birdcage. We don't mention it much, it upsets the visitors.\n\nWelcome to Husk! You've come at a wonderful time. It's nearly dinner. It isn't ours, I'm afraid.",
       U, turn_in_npc_id=MAYOR, nxt="oc_dinner_time", grant_items=carry("ocq_drawing", "Elowen's Drawing", "It's four gold lines that meet at a hook. She's written 'NO' in the corner, and underlined it.")),
-    Q("oc_overdue_window", "What's Outside Window Nine", "lz_platform_reader", "Reader's", 14, 16,
+    Q("oc_overdue_window", "The Eye Outside Window Nine", "lz_platform_reader", "Reader's", 14, 16,
       "They've moved my desk away from window nine. I didn't ask them to. I'd only said that I could see an eye in it. Not now, it was years ago, when I was a junior. I looked up from my book and there was an eye, and it filled the whole window, and it looked at my sandwich. I've never got over it. There's a marble gate on the landing terrace that goes across to something, and they keep the key in the lost property. "
       "Would you go and ask if anybody's missing a bird?",
       [deliver("ocq_window_report", "Take Selka's report through the gate on the Lenswold's landing terrace, down to Mayor Ondry Petch in Husk")],

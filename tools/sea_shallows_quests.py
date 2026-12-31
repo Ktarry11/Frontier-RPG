@@ -393,7 +393,7 @@ def build():
         "Leave da old crab in da bommies alone, mon. Da pups can learn about him on deir own, an' learn it da hard way.",
         "Dey caught a trevally between dem dis mornin' and fought over it all da way home. I've never been so "
         "proud of somet'ing wit' dat many teeth.", zone=LAGOON, requires_quests=["pw_pups_on_the_spurs"]))
-    a(Q("pw_five_minutes", "Five Minutes Without a Pearl", IKA, "Breathheld",
+    a(Q("pw_five_minutes", "I Can Hold My Breath Too", IKA, "Breathheld",
         "Nenek held her breath for five whole minutes when she was my age, with no pearl at all, and she won't stop "
         "mentioning it. So I'm going to do six, at the Blue Holes, where the water's deepest and the light's "
         "prettiest. The trouble is that the Blue Hole Morays come up out of the holes whenever anyone sits still on "

@@ -118,7 +118,7 @@ def build():
         zone=EAST, turn_in_npc_id=ZEINABOU, nxt="six_somebody_elses_clothes",
         grant_items=carry("siq_indigo_sash", "Indigo Sash", "A long blue sash that's been worn soft. It's been tied in a knot that "
                           "no person would ever tie.")))
-    A(Q("six_dont_say_it_back", "Don't Say It Back", MYRRHIN, 55, 56, "Listener's",
+    A(Q("six_dont_say_it_back", "Don't Say Hello Back", MYRRHIN, 55, 56, "Listener's",
         "There are nine mounds past this post and they've all got the same word, and the word's hello. They say it to the rocks, they say it "
         "to each other, and at night they all say it at once, and I've ended up with my head under a blanket. I thought it was rather "
         "sweet for the first week. Then one of the trainees said it back. They followed her home. The Post Scuttler does most of "

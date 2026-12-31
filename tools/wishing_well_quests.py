@@ -80,7 +80,7 @@ QUESTS = [
       "Think about it. There's a cup of tea in that, and I've not made one for anybody in years.",
       "We've all got to go to work in the morning, you see, and it's somebody else's birthday. It's always somebody else's birthday. You'd have to be made of wood.\n\nIt isn't anybody's fault, then. I'll have to write that down. I've not got a column for it.\n\nIt's gone up on the star. That's where they put the ones that can't be done. They'll have to be told what it is. They think it's just a big one.",
       T, nxt="wsh_up_to_the_star"),
-    Q("wsh_up_to_the_star", "Where They Put Them", PHILIPPA, "Wishwarden's", 21, 23,
+    Q("wsh_up_to_the_star", "Philippa's Note", PHILIPPA, "Wishwarden's", 21, 23,
       "So it was us. I've been stood here for ten minutes with the kettle in my hand. I'd thought that it was only me. There's a star, and it fell in after somebody, a long time ago. They'd wished on it, and it'd taken it personally. We use it for the ones that we can't do anything with. There's a man called Josiah Lull who looks after it. He's very gentle. I've not been up there in years, because I don't like to see them. "
       "You go out by the Penny Shore, at the top of the island, and you'll come out at the end of the tail. Take him this. It's only a note. It says what it is, and it says that we're sorry.",
       [deliver("wshq_note", "Take Philippa's note to Keeper Josiah Lull, at Last Resort on the Falling Star")],
@@ -123,7 +123,7 @@ QUESTS = [
       "It likes to be held against your chest. It's so that it can feel somebody walking.",
       "Is that it? Oh, it's *little*!\n\nIt's looking at me. It's got my nan's voice. She did this for sixty years, and she used to stand at that window on her birthday, and she never said a word, and I thought she was looking at the weather.\n\nEverybody's come out. Nobody's saying anything. Bertram's taken his glasses off.\n\nWe've got to do it properly. We've got to get it right. It's the only one that's ever been ours.",
       U, turn_in_npc_id=POSY, grant_items=carry("wshq_wish", "The Wish With No Penny", "It's warm, and it's about as big as a cat. It's gone to sleep.")),
-    Q("wsh_a_turn_each_quest", "A Turn Each", PHILIPPA, "Ha'penny Bright", 23, 25,
+    Q("wsh_a_turn_each_quest", "Everybody Gets a Wish", PHILIPPA, "Ha'penny Bright", 23, 25,
       "I've been Wishwarden for thirty years, and I've said it every morning, over the door. 'You don't get one.' My mother said it before me. I never asked her why. I took it down last night. I got up on a chair, and I took it down, and there wasn't anything written on the back. There wasn't a reason. So we'll shut the well for one day. There's a sign up at the top. And everybody in this town's going to have a penny, and a turn. "
       "It won't be easy. It'll take all that we've got, and there's no granting for anybody else until it's done. And Longshanks Grubb's heard that we'll be standing in a line with our eyes shut, and he's coming with his ladders and his take-backs. I want you to stand by the well.",
       [stand("wsh_a_turn_each", "Stand by the well in Ha'penny while everybody has a turn")],
@@ -216,14 +216,14 @@ QUESTS = [
       "Take your time. I've got until I die. I don't mean that to sound sad.",
       "It's nought, nought, nought, nought. It's the year dot! I'd always thought that it was just something that people say!\n\nThere wasn't a year before it. Somebody carved a queen, and there wasn't anybody for her to be queen of. There weren't any towns. So what did they want with her?\n\nI suppose that they'd wanted somebody to ask. And they'd stood there, and they'd thought about how nice it'd be if there were other people.\n\nI believe that I know what the first wish was. I think that we're all living in it.",
       T),
-    Q("wsh_million", "Careful What You Count", LINUS, "Crown-Sweeper's", 22, 23,
+    Q("wsh_million", "A Wish for a Million Gold", LINUS, "Crown-Sweeper's", 22, 23,
       "I sweep the crown. It's gold, so it shows everything. There's a wish that comes in all day long, from everywhere, it's got no imagination. 'I wish I had a million gold.' We never do those. You'd ruin the economy. So they pile up in the points up here, and I sweep them into a corner. Well, they've stuck together. There's a great big one, and it's made of bricks and money, and it's got a front door in it. "
       "I don't know if it's meant to be the house that they'd buy. It's stamping up and down on her head, and it's counting out loud. It's stamped so hard that it's shaken the green off the copper, and that's up here as well. I want that Million off my crown.",
       [kill("The Wish for a Million Gold", 1, zone=T), kill("Green on the Copper", 4, zone=T)],
       "If it asks you what you'd spend it on, don't tell it. It only makes it bigger.",
       "It's all come apart! There's nothing in it! There was the one gold piece, right in the middle, and all the rest of it was just people saying it.\n\nI've been sweeping them up, and I had a listen to a few. Do you know what they say, after the 'million gold'? They nearly all go on a bit. It's 'so that she could stop working.' It's 'so that I could sleep.'\n\nI've sorted those out. I've put them in Bertram's tray. We can do those.",
       T),
-    Q("wsh_letter_by_letter", "What It Says Round the Edge", MABEL, "Letter-Cutter's", 21, 23,
+    Q("wsh_letter_by_letter", "Read the Plinth", MABEL, "Letter-Cutter's", 21, 23,
       "There's writing all round the plinth. It'll be her name, and what she's queen of, and something in a dead language about how it's by the grace of somebody. I cut letters. I've been going round it with a chisel, very gently, and I'm freshening them up. I can't read a word, but I know an 'S' when I see one. It's been peaceful work. Only the rain ones have come over here, a whole crowd of them, and it's getting into the cuts. "
       "It freezes at night, and it lifts the letters clean off. I've lost a 'Q'. You can't get those. If you'd see off that rain, I could get the last few done before the frost.",
       [kill("Wish That It'd Stop Raining", 7, zone=T)],
@@ -252,7 +252,7 @@ QUESTS = [
       "Don't look straight at them, and don't make a wish. I did it without thinking. I've got a goat now.",
       "I've got it! I've got the number. It isn't falling by itself.\n\nEvery time that there's a plink, up there, it drops by the width of a hair. It's coming down to meet them. Somebody wished on it, and it couldn't do anything for them, so it fell in after the penny. It's been trying to catch up with it ever since.\n\nThat isn't physics. I'll have to publish it somewhere else.\n\nThe goat's called Isaac.",
       U),
-    Q("wsh_moths", "They Followed It Down", KWABENA, "Star-Gazer's", 22, 24,
+    Q("wsh_moths", "Lead the Moths Home", KWABENA, "Star-Gazer's", 22, 24,
       "They came down with it. They're moths, and they thought that it was a lamp, I suppose, and they've been going round it since before there were people. You can't blame them. I'm the same. It's just that they lay their eggs in my notebooks. I had forty pages on the spectral lines, and I opened it, and it flew off. There's far too many of them, there's nothing to eat them. "
       "I've got one book left. It's got everything in it. I don't want them hurt. But if somebody took my lamp for a walk, right the way round the Star, then I think that they'd go along behind it, and I could get an hour's work done.",
       [steps([(77, 83, "You hold the lamp up on the north side of the crater. There's nothing, and then there's a sort of soft bump, and there's a moth on your sleeve."), (118, 128, "There's about forty of them now. They've made a line. They're being very good about it."), (104, 185, "It's more than you can count. It's like being followed by a curtain. One of them's asleep on your hat."), (24, 122, "This is far enough. You hang the lamp on a spike, and they all settle round it, and they fold up. You can hear them breathing.")],

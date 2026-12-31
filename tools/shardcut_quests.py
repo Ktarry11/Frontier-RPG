@@ -650,7 +650,7 @@ def build():
         "Empty, and the mirrors gone. They've pulled back to the sheds.\n\nThat's the first time in months they've "
         "given up ground without being pushed. Something's frightened them, and I don't think it's us.",
         zone=SOUTH, nxt="scx_a_shorter_list"))
-    A(Q("scx_a_shorter_list", "A Shorter List", KASIA, 13, 14, "Scout's",
+    A(Q("scx_a_shorter_list", "Thin Out the Sentries", KASIA, 13, 14, "Scout's",
         "The tower's empty, but the Splitstone Sentry still holds the paths below it, and they've doubled up since "
         "the crews pulled back. My list's longer than it was a week ago. I'd be glad of anyone who'd like to shorten "
         "it. Clear the sentries off the South Rim, from the tower down to the bend.",

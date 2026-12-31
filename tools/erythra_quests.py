@@ -110,7 +110,7 @@ QUESTS = [
       "Get the hands out, if they'll come. Half of them are from Hillsbrad. They only wanted the wages.",
       "Has it stopped? I thought that something was wrong. I've had that thump in my teeth for eight months, and I've just heard a bird.\n\nTwenty of the hands have come down. Leocadia's feeding them. One of them's brought the tally book, and he's put it on my desk, and he won't look at me.\n\nThere's a page at the back with nothing on the top of it. He'd added it all up. He knew to the *day*.",
       W, nxt="ery_who_owns_the_warm"),
-    Q("ery_who_owns_the_warm", "Who Owns the Warm", BARNABY, "Vat-Opener's", 29, 30,
+    Q("ery_who_owns_the_warm", "Madam Merrick's Dye Works", BARNABY, "Vat-Opener's", 29, 30,
       "The shovel's stopped, and the press hasn't. I can hear it from the bench. There's nobody feeding it, so I'd like to know what it's got hold of. "
       "I've had a look through the tally. They've put a whole winter through there. There's an eighth part of it gone out in tins, and the rest is all still in the vat. She wouldn't sell it. She's been *keeping* it. You can't keep a thing like that in the one place, I shouldn't think, any more than you could keep a year's dinners in the one stomach. It'll want to get out. You've got the white to go through first, it's broken into their store. Then there's Merrick, and I don't envy you that. And then you'll have to lift the lid. Do it from the side, and don't lean over, and if anybody asks you afterward what it felt like, then come and tell me first. I'm curious about it.",
       [boss("The White That Got In", W), boss("Madam Merrick, Who Owns the Warm", W), boss("What They Pressed", W)],
@@ -196,7 +196,7 @@ QUESTS = [
       "Turn them over, and they can't do a thing. It's getting them turned over.",
       "Stand back, would you? I've not tried this before.\n\nIt went in! It's gone in by the width of a hair! That'll be, let me see, if I keep it up for eight hours a day, then I'll have a foot of it off in a hundred and ninety years.\n\nWell, I've got nothing on. I might just polish it.",
       R, nxt="ery_the_other_half"),
-    Q("ery_the_other_half", "Where It Goes Under", GORRIM, "Scrap-Dealer's", 28, 29,
+    Q("ery_the_other_half", "Walk Around the Iron", GORRIM, "Scrap-Dealer's", 28, 29,
       "I've been thinking about this all wrong. I've been looking at it as a *lump*. It's got a hole in the middle. What's got a hole in the middle? "
       "I'm not saying it out loud. I've been laughed at in four languages. I only want somebody else to walk it with me, with a clear head, and tell me what they see. There are marks along the one side, where it's been rubbed. It's been rubbed smooth, by something that's just as hard as it is, and just as big. It must have taken years. Go in at the open end, and have a look at the marks, and then go and stand in the middle and look at the whole of it. Then come back here, and don't say anything, and draw me what you'd put on either side.",
       [steps([(*AT["link_b"], "There's a groove worn into the inside of the curve. It's as deep as a bath, and it's as smooth as a spoon. You lie down in it, and there's room for somebody on either side of you."), (*AT["link"], "You stand in the middle, and you turn right round. It goes all the way. There's a seam in the iron, on the one side, and it's been shut up tight. Somebody had made this open, and they'd put it through something, and then they'd closed it.")], "Walk round the iron with a clear head", R)],

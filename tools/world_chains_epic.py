@@ -108,7 +108,7 @@ def add_epic(CHAINS, T):
                 where="the third slipway"),
         },
         quests=[
-            dict(id="wc_l7_orders", title="A Seven in Chalk", giver="item:wc_l7_orders",
+            dict(id="wc_l7_orders", title="Chalk on the Back", giver="item:wc_l7_orders",
                  turn_in="wpl_pf_flamekeeper", zone="Western Plaguelands South", level=55,
                  requires=["pln_high_inquisitor_faulk", "pls_the_magistrate"],
                  starter=dict(item="wc_l7_orders", drops={"Scarlet Outrider": 0.07, "Scarlet Field Chaplain": 0.05}),
@@ -790,7 +790,7 @@ def add_epic(CHAINS, T):
                          "the Firmament's colder than here, and it's a sadder sort of cold."),
                  done=("Take my copy of the postmark and go, please, go now. Whatever it is, it's finished collecting. "
                        "It's going to deliver.")),
-            dict(id="wc_rts_warning", title="Three Days From Now", giver="ll_tf_clerk", turn_in="br_tf_grave_visitor",
+            dict(id="wc_rts_warning", title="A Letter Dated Three Days From Now", giver="ll_tf_clerk", turn_in="br_tf_grave_visitor",
                  zone="Lastlight", level=58, grant=["wc_rts_warning"],
                  desc=("Something grey with a satchel has been reading the dead column of Lastlight's rolls by night, "
                        "and this morning it left a postmark inked inside the book's cover: Brill, and a date three days "
@@ -1700,7 +1700,7 @@ def add_epic(CHAINS, T):
                          "and don't let them get between you and the stair."),
                  done=("You came up through the Late Light, for me? Nobody comes up through that. Mind the third step, "
                        "please, don't touch her, and don't stand in her light. Are those chillies?")),
-            dict(id="wc_31_paz", title="One Second a Day", giver="wc_ignacio_valdivia",
+            dict(id="wc_31_paz", title="Sit With Ignacio", giver="wc_ignacio_valdivia",
                  turn_in="wc_ignacio_valdivia", zone="Deadwind East", level=58,
                  desc=("Ignacio Valdivia has sat on the third step of Karazhan's stair for most of a year, beside his wife, "
                        "Paz, who walked into the Stopped Places mid-stride and laughing. He's put one of Mei-Lin's chillies "
@@ -1731,7 +1731,7 @@ def add_epic(CHAINS, T):
                          "I've decided she can, the same way I've decided about the hundred and six."),
                  done=("Take a letter to Kaisa for me, she'll want it for her tally. And thank Mei-Lin, from both of us. "
                        "Paz will taste one of these in forty-one years, and I'm going to be there to see her face.")),
-            dict(id="wc_31_tally", title="Thirty and Thirty-One", giver="wc_ignacio_valdivia",
+            dict(id="wc_31_tally", title="Ignacio's Letter to Kaisa", giver="wc_ignacio_valdivia",
                  turn_in="ce_tether_lead", zone="Deadwind East", level=58, grant=["wc_31_letter"],
                  desc=("Ignacio Valdivia isn't leaving Karazhan's stair, and Paz can't, for another forty-one years. He's "
                        "written to Kaisa Lehtonen so that her tally can be finished, and he's drawn the thirty-one strokes "
@@ -2178,7 +2178,7 @@ def add_epic(CHAINS, T):
                  done=("The drowned come back, you know. The ones that walk off the side. The crews on the night run say "
                        "they've seen them standing in the shallows on the Tempest Shallows after dark, in their oilskins, "
                        "singing along. Go down there at night. If you see Gorrik, he still owes me a fee.")),
-            dict(id="wc_dc_shallows", title="They Walk Back Up the Beach", giver="cw_harbourmaster",
+            dict(id="wc_dc_shallows", title="The Singing in the Shallows", giver="cw_harbourmaster",
                  turn_in="mh_harbourmaster", zone="Cinderwharf", level=58,
                  desc=("The sailors who walk off the side don't stay drowned. The night crews say they've seen them standing "
                        "in the shallows off Tempest Isle after midnight, in their oilskins and their harbour caps, singing "

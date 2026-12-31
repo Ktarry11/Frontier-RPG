@@ -24,7 +24,7 @@ FORMS = [
          "There's a whole other side to everything. Hold it up to the light and look."),
 ]
 QUESTS = [
-    step(ID, 1, "The One You Can't Remember", SF, None, "hakon",
+    step(ID, 1, "The Rune Nobody Remembers", SF, None, "hakon",
          "You learned your runes in order. Everybody does, there's a tune to it. And there's a place toward the end where the tune's got one beat more than there are runes. You asked about it once. You were told that it's just how the tune goes.\n\nThis stone's got a rune on it. You've looked at it eleven times now, and you've forgotten it eleven times. There's an old dwarf in the Stonefallen who teaches the tune.",
          [talk("clwq_blank_runestone", "Take the stone to Hakon Greywhistle at Kindlewatch Isle, in the Stonefallen")], "You hum it all the way there, and it still doesn't fit.",
          "Give me that. Now, where did you put it? You were holding something. No, you've still got it. What is it?\n\nOh, lad, or lass, I've taught that tune for a hundred and ten years. I've told every child who asked me that the extra beat's for breathing. I believed it. And I've just turned that over in my hand, and I've gone cold right down to my boots. There were twenty-five.\n\nSomebody's taken one out. And they didn't just take it off the stones, they've taken it out of us."),

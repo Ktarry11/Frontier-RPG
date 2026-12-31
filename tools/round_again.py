@@ -45,7 +45,7 @@ ITEMS = {
 }
 
 QUESTS = [
-    q("kravel_kidding", "Even the Conversation", "razorhill_goblin_trader", "razor_hill", 8, 1,
+    q("kravel_kidding", "Free Conversation", "razorhill_goblin_trader", "razor_hill", 8, 1,
       "I put up a sign. 'CONVERSATION, TWO COPPER.' It was a joke! I've made that joke to everybody who's ever stood where you're standing. Then a peon came up, a big fellow, and he put down two copper, and he looked at me, and he waited.\n\n"
       "I didn't know what to do. I'm a professional, so I conversed. We did forty minutes. He's got views on pigs. There were *six* of them out there this morning, and there's a line, and I'm making more on it than I do on axes. I've no time to go after my own stock. The Kolkar have been back through the crates.",
       [kill("Dustwind Jackal", 5, "valley_of_trials"), kill("Ashback Basilisk", 4, "valley_of_trials")],
@@ -56,13 +56,13 @@ QUESTS = [
       [kill("Drowned Wretch", 5, "deathknell"), kill("Plagued Stray", 5, "deathknell")],
       "Do not watch me do it. You may look at the willow.",
       "[She's under the tree. It's about forty paces. She has one hand flat on the trunk.]\n\nIt is a different bit of water, from here.\n\nIt's still cold. I put my hand in. But there is a fish in it, and I had been sitting forty paces away from a fish.", None, POOL="willow"),
-    q("stirrat_gray", "What Isn't Coming Back", "sc_quarrymaster", "low_hoist", 16, 1,
+    q("stirrat_gray", "The Gray Stone Won't Heal", "sc_quarrymaster", "low_hoist", 16, 1,
       "The reader told me that the gray stuff won't come back. It's dead, he says, and you can't sell it, and you can't hang an island off it. So I've had it carted out and tipped, and there's a heap of it behind the bunkhouse as high as the roof.\n\n"
       "I went out there last night for a smoke, and I breathed on it. That's all I did. It went blue, for about as long as the breath lasted. I've not told the reader. I've not told the crews either, because they'd all be out there *breathing* on it, and I need them on the wall. Get me a bag of it from deeper down, from where it went first. I want to know if it's only cold.",
       [fetch("gray_chip", 8), kill("Fallen Anchor-Stone", 4, "south_shardcut")],
       "Keep it out of your pocket. I'd rather you didn't warm it up without me.",
       "I put it by the stove. That's my whole experiment. I'm a quarrymaster.\n\nIt's been going for six hours now. It's not bright. You couldn't sell it. But I've got a lamp on my desk that I don't have to feed, and I've asked the bunkhouse if anybody'd like one for by their bed.", None, POOL="grayglow"),
-    q("sylvane_sorry", "She Said It Back", "lw_sylvane", "loftwood", 13, 2,
+    q("sylvane_sorry", "Ivy for Halden's Wall", "lw_sylvane", "loftwood", 13, 2,
       "Halden told me that he was sorry, and I said that it was the kindest thing he'd said to me in a year. I've been thinking about that. I'd had my nose in the air, child. I never told him that I might've been wrong as well.\n\n"
       "I still think that the trees are how it mends! I only wonder if they know when to *stop*. I found a pod on the ivy yesterday, and it was ticking. He'd want to burn it, and I'd want to plant it. So I'm going to do a thing that I've never done, and put a dozen of them on the table between us, and open them up, the two of us, and look.",
       [fetch("ivy_seed", 7), kill("Canopy Lynx", 5, "gilded_canopy")],
@@ -104,7 +104,7 @@ QUESTS = [
       [fetch("rod_cable", 7), kill("Rod Forest Thunderbird", 5, "stormbelt")],
       "Copper, mind, and not the shiny sort. The shiny sort's got brass in it.",
       "Did you hear that? It went *ding*! You could hear it all down the hill.\n\nThey came in at a run, and they were soaked, and there wasn't one of them who knew why they were running. I've added it to the drawing. I've had to draw it very small, so it looks as if I'd always known.", None, POOL="thirteenth"),
-    q("ilarien_sealed", "An Entry That Will Not Close", "kb_codex_master", "kaels_bastion", 40, 5,
+    q("ilarien_sealed", "Reopen My Entry", "kb_codex_master", "kaels_bastion", 40, 5,
       "I sealed your entry. I told you what it would cost me. A sealed entry cannot be amended.\n\nThis morning it was open on my desk. The seal was whole. The page was not. There is a line on it, underneath my last one, and it is in my hand, and I did not write it. It says, 'And then came back.' I have eleven thousand entries, and not one of them has ever *corrected* me. I shall need a new volume. I shall need paper that is used to surprises. The deep drones down in the Tallows line their cells with old pages, and I am told that some of ours got down there.",
       [fetch("blank_page", 8), kill("Soot Curl", 5, "tallows")],
       "I am not alarmed. I would simply prefer not to be alone with it, so please do hurry.",
@@ -239,7 +239,7 @@ QUESTS = [
       [kill("Court Tormented", 6, "east_azshara"), kill("Court Sentinel", 5, "east_azshara")],
       "I've changed the sheets anyway. You've got to keep standards up.",
       "There were two sets of sand on the floor this morning.\n\nThe key was on the hook, and there was a note under it. My brother read it out to me, he's good with the old writing. It says, 'Thank you for the room. She'd thought that I had gone in without her.' I'm not going to let it again, not for a while. I'll just leave the window open.", None, POOL="roomsix"),
-    q("caelin_list", "The One Thing on Both Lists", "tl_conclave_archivist", "talrendis_landing", 57, 2,
+    q("caelin_list", "A Matching Catalogue Entry", "tl_conclave_archivist", "talrendis_landing", 57, 2,
       "I catalogue everything that comes out of the ground. The orcs do it as well, and we compare, and we argue. We've agreed on *nothing* in three years. They've got four hundred and six swords down as 'big knife'.\n\n"
       "On Friday we got to item nine hundred. I read out, 'A child's shoe.' And Grashka on the other side of the table read out, 'A child's shoe.' And we both of us stopped. It's the only thing that's ever been on both of the lists in the same words. Neither of us wanted to go on to nine hundred and one. We've decided to look for the other one. It's not science. We've each written down that it's science.",
       [kill("Ravencrest Shade", 6, "west_azshara"), kill("Haldarr Trickster", 5, "west_azshara")],

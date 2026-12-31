@@ -47,7 +47,7 @@ QUESTS = [
          [boss_down("Foundry-Master Cassor Vane", "The Gravity Foundry", heroic=True), fetch("clwq_brass_heart")],
          "Here's his invoice. You can tell him that it's a recall.",
          "Hello, my girl. It's only me.\n\nDo you hear that? Three quick ones and a slow one. I had a cold the day that I set the timing, and I sneezed.\n\nIt's worn, though. They've been running her so hard. There's a tooth gone off the main wheel. I can't cut another, my hands aren't up to it. It'd take somebody who's never missed by a hair."),
-    step(ID, 5, "A Tooth on a Wheel", "Gallery Zero", "fennimore", "wizzlebrick",
+    step(ID, 5, "The Counterpart", "Gallery Zero", "fennimore", "wizzlebrick",
          "There's something called the Counterpart, in Gallery Zero. It copies things. It copies them so well that you couldn't say which was which, and it's never made one that ran slow. It's a horrid thing, and I've an idea that it doesn't know how to make anything of its own.\n\nIt'll have a wheel in it. They always do. It's the only bit that isn't a copy. Bring me that, and she'll run for a thousand years.",
          [boss_down("The Counterpart", "Gallery Zero"), fetch("clwq_true_wheel")],
          "If there are two of you when you get back, I'll have to ask some questions.",

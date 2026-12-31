@@ -66,7 +66,7 @@ QUESTS = [
       "Take the donkey. She knows the way, and she's very discreet.",
       "It's moved by nine feet, then.\n\nWell, I'm not a silly old woman, then. That's a pity.\n\nThere are nine hundred and four of us. There's a baby due on Sunday. We've got the one road, and it goes out between his *teeth*. No, I'm quite all right. Pass me my hat.",
       R, nxt="bnc_two_hundred_and_eleven"),
-    Q("bnc_two_hundred_and_eleven", "Two Hundred and Eleven Bones", ALDOUS, "Anatomist's", 47, 48,
+    Q("bnc_two_hundred_and_eleven", "Ask About the Bones", ALDOUS, "Anatomist's", 47, 48,
       "She's sent you to me. That's what they do when they're frightened. They come up here, and they look at my drawings, and they say, 'But he can't get *up*, Mr. Grange?' And I've always told them that there's nothing to do it with. There's no muscle, there's no sinew. You can't lift your arm with a bone. "
       "I'm not so sure about it now. I've been sitting here since you came in, and I've been looking at number fifty-six. It's all here. I've got it to the nearest inch. You can ask me anything that you like about him, and I'll tell you, and I'd be grateful, as a matter of fact. I find that I notice things when somebody else is asking.",
       [ask("walk", "hand", "what")],
@@ -143,7 +143,7 @@ QUESTS = [
       "It's on the quay. You'll smell the leather.",
       "The third buckle? As simple as that?\n\nI'll take the card round to Sister Colette. She'll want to do it herself, I think.\n\nDid she like the comb? She put it straight in? Well, that's very nice.",
       R),
-    Q("bnc_old_patience", "It Always Knew You'd Stop", IGNACIO, "Broom-Bearer's", 48, 48,
+    Q("bnc_old_patience", "The Vulture I Didn't Mention", IGNACIO, "Broom-Bearer's", 48, 48,
       "There's one of those vultures that I didn't tell you about, since I didn't want you to run into it on your first day. It's a blue one, and it lives out on the Meal. We call it Old Patience. "
       "It doesn't chase you. It'll come down about a hundred yards off, and it folds its wings, and it looks at you, and it's got a very kind sort of a face. And you think, 'I'll just sit down for a minute.' There was a carter, and there was a man with a mule. I've felt it myself. I'd had bad news. I looked up, and there it was on the fence, and it moved over to make room for me. I'm sixty-four, and I've got two teeth left to do today. I'm not ready to sit down. You go and tell it.",
       [boss("Old Patience", R)],
@@ -185,7 +185,7 @@ QUESTS = [
       "My knees are going. Look at that. He'd have a strap on me in a minute.",
       "Nineteen of them came away with us! Nineteen, and the mop.\n\nThe rest have gone in to the Doctor. I called after them. I said, 'It isn't his leg! It was never his *leg*!' Somebody turned round.\n\nYou'll have to go in, won't you? Be as gentle as you can. He'll have his hand on the wall.",
       R, nxt="bnc_into_the_leg"),
-    Q("bnc_into_the_leg", "It's Healed Over the Door", MOKRA, "Marrow-Walker's", 49, 50,
+    Q("bnc_into_the_leg", "The Door in the Leg", MOKRA, "Marrow-Walker's", 49, 50,
       "I've been in that leg a hundred times. My first job was carrying the lamp. You'd go in at the Break, and it was as dry as a biscuit, it was all little gray arches, and you could hear your own boots. "
       "I put my head in this morning. It's all gone red, and it's *warm*. There's that brace, the big one, they call it Number Nine, it's standing right in the way with its straps out. After that it's all wet, and it's got up, and it's walking about, and it's his blood. I don't know how else to say it to you. You'll have to go through the both of them. I hate it. I've spent my whole life telling cutters to be careful of him. You go in there, and you say sorry, and you mean it.",
       [boss("Splint Number Nine", L), boss("The Red, Coming Back", L)],

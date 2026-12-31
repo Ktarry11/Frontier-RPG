@@ -42,7 +42,7 @@ TABLE = {
     "Crust of Fresh Bread": ("str_use", "Smells of Home", None),
     "Town Crier's Bell": ("hp_proc", "Good Night, All", None),
     "Father's Ticket Stub": ("sp_use", "I Shan't Be Long", None),
-    "Four Hundred and Eleven": ("str_use", "One More Bead", None),
+    "Sylva's Lost Address": ("str_use", "One More Bead", None),
     "Thirty Travelers' Beacon": ("sp_proc", "Pretty Light", None),
     # ---- 30s
     "Ancient's Heartwood Charm": ("mana_use", "Heartwood Calm", None),

@@ -67,7 +67,7 @@ QUESTS = [
       "I'm going to do the step in green tomorrow. I'm working up to it.",
       "It was all three of them? And it's the Vat House.\n\nI've painted that door. I did it the summer before, it was forty coats, you've never seen a black like it. There were people in there singing.\n\nSo it isn't gone. I knew that it wasn't. I'm going to have to sit down for a minute. Somebody's *got* it.",
       R, nxt="clr_thread_through_the_needle"),
-    Q("clr_thread_through_the_needle", "Before I'd Got the End Through", BERTIL, "Journeyman's", 44, 45,
+    Q("clr_thread_through_the_needle", "The Dyer in the River", BERTIL, "Journeyman's", 44, 45,
       "The wheel's turning. I didn't know that. I've been sitting here for four years telling people that I didn't know. "
       "I left forty people in there. I'd like to tell you that I ran, but I put my coat on, and I folded my apron up. I said, 'I'll see you all in the morning.' They'd have come out in the end, I thought. They'd have got hungry. Then in the second winter some of the dyers did come out, by the water gate, and they went into the pool. You'll have seen them. They wring their hands, and they ask you for their baskets. I know them all. Agnete's the one with the scarf. I can't do it. Would you be kind, and be quick, and let them go home?",
       [kill("Drowned Dyer", 7, zone=R)],
@@ -97,7 +97,7 @@ QUESTS = [
       "Snap one, when you've done, and have a look inside. I still like to.",
       "It's quieter up here now, and they've all settled down.\n\nI got down on my knees last night, and I talked to the first row. I told them that nobody was going to take it off them. I said that they could have another year if they wanted it. I could've sworn that they let go a bit. My husband used to do that with the hens.",
       R, nxt="clr_share_nothing"),
-    Q("clr_share_nothing", "A Year Too Early", PILAR, "Button-Seller's", 44, 45,
+    Q("clr_share_nothing", "Red Dye, Picked Early", PILAR, "Button-Seller's", 44, 45,
       "I buy things. I won't pretend that I don't. A man comes to my counter with something red, and I give him a fair price, and I don't ask. Well, I've started asking. "
       "There's a crowd of pickers up in the Madder Ring with sacks. They go in at night, and they pull up the roots by the armful, they're only two years old, they've hardly got any color in them. They boil it down, and they sell it by the spoonful to people who've sold their beds. One of them tried to sell it to *me*. I was a pickpocket for eleven years, I've done things that I'm not proud of, and I've never stolen anybody's red. Get back what you can, and I'll see that it gets to Tamsin. I'd like it if you were unpleasant about it.",
       [fetch("clrq_madder", 7), kill("Picker With Red Hands", 3, zone=R)],
@@ -111,7 +111,7 @@ QUESTS = [
       "Move slowly, and hum. It doesn't matter what you hum, they aren't musical.",
       "That's enough for forty loaves. Take the first one, it's by the window.\n\nI've told the little ones that it's the sun that does it. It nearly is. I had one of them ask me if he could have the end bit, and he didn't eat it. He's got it on the shelf over his bed.",
       R),
-    Q("clr_what_the_straw_wants", "It Wants to Be a Field", YUSUF, "Hill-Watcher's", 44, 45,
+    Q("clr_what_the_straw_wants", "Scarecrows in the Wrong Field", YUSUF, "Hill-Watcher's", 44, 45,
       "I stood those up. I did them when I first came, for the company. There were six of them, and I put my old coats on them, and I used to say good morning. I'd got names for them all. "
       "It's got into the straw. It *is* straw, so I suppose that it would. They've been going about the hill at night, picking up every bit of yellow that they can find, and stuffing it down their fronts. I followed them. I think that they're trying to be a field again. I'd let them get on with it, only they've been pulling it up by the roots, and there's a sickle, and one of them took a swing at a child. There are a great many more than six.",
       [kill("Straw Man, Still Yellow", 8, zone=R)],
@@ -202,7 +202,7 @@ QUESTS = [
       "It doesn't have to be a big piece.",
       "I held it up in front of the window, and he didn't say anything at all. He always says something.\n\nThen he said, 'It's when it's nearly bedtime, and it's not dark yet, and you can still hear everybody talking downstairs.'\n\nI've been trying to think of a better way to put it ever since. I used to teach art.",
       R),
-    Q("clr_what_was_it_like", "What It Was Like", MIREILLE, "Mireille's", 45, 46,
+    Q("clr_what_was_it_like", "What's It Like Out There?", MIREILLE, "Mireille's", 45, 46,
       "You go in and out of the rings, don't you? I've seen you come back. You've always got something on your boots. "
       "I don't go. It's better if I don't. I've got used to it, I think that I might even like it, you can see the shapes of things. But I was doing the dishes, and I thought of that bowl, and I can say the word, I can say 'blue.' It's like having somebody's name and not being able to get the face. I don't want to *see* it. I only wondered if you'd tell me. You needn't make it pretty.",
       [ask("blue", "red", "mother")],

@@ -48,7 +48,7 @@ class _SM:
 CASES = {
     "cookx_redpepper_haunch": ("Cooking", None),
     "jc_cut_piercing_felfire_shard": ("Jewelcrafting", None),
-    "cook_x16_tea_19": ("Cooking", "Restores mana"),
+    "cook_x16_tea_19": ("Cooking", "mana over"),
     "eng_x16_gun_32_tank_weapon": ("Engineering", "Defense Rating"),
     "ench_bracer_minor_stamina": ("Enchanting", "Stamina"),
 }

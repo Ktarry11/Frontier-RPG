@@ -84,7 +84,7 @@ QUESTS = [
       [fetch("weevil_corn", 7), boss("Champion Hogsworth", "tilting_fields")],
       "Hogsworth's on the pyramid. He's not in the show this year, and he's taken it hard.",
       "It's all gone off beautifully. I gave it to both of the sisters.\n\nThey've joined forces. They're not speaking to *me* now, but they went home arm in arm, and I consider that the finest piece of judging of my career.", "the_low_side"),
-    q("the_low_side", "The Low Side of the Orchard", "tf_orchard_widow", "tilting_fields", 25, 1,
+    q("the_low_side", "Bugs in the Lower Orchard", "tf_orchard_widow", "tilting_fields", 25, 1,
       "I told you that I'd pick these trees until they slid off the edge. Well, we've had a bit of a surprise.\n\nThe low side went, in the big wind. It was nine trees, with the ground still on. I watched it go, and I waved, I don't know why. I thought that that'd be the end of it. Then Tuesday last, a pear came up. It came *up*, out of the cloud, in a basket, on a rope, and there was a note with it. It said, 'Yours, I think. There are plenty more. They're doing nicely on our side.' They landed in Lanternhang's net! "
       "He planted those. I want to go down and see them. I'm seventy-one, and I'll be going in a basket, and there are mantises all the way along the edge.",
       [kill("Orchard Mantis", 7, "tilting_fields"), kill("Pearbore Beetle", 6, "tilting_fields")],
@@ -103,7 +103,7 @@ QUESTS = [
       "It's got brighter, hasn't it? It's not just me?",
       "He was asleep, sat up, with his sword across his knees. I put the lantern down by him, and he woke, and he saw it, and he said, 'You took your time, Hollin.' He thought that I was my husband.\n\nI said, 'Yes, I'm sorry, I'm here now. You go to bed.'\n\nThis was in with the shields. Halric says that it's yours, and that he doesn't want to hear about it.", None, POOL="oath"),
     # ------------------------------------------------------------------------------------------------ the storm, the cold
-    q("priyas_kettle", "One Rod, One Kettle", "rh_earthborn", "rodhaven", 30, 1,
+    q("priyas_kettle", "Glass for a Kettle", "rh_earthborn", "rodhaven", 30, 1,
       "I'm the only person on this rock who knows what these rods do, and I've spent five years explaining it to people, with diagrams. They nod at me, and they still leave a saucer of milk out for the lightning.\n\nSo I've given up on diagrams. I'm going to make tea. I've got a kettle, and I've got forty feet of cable, and I've got the biggest battery that anybody's ever built, or I'll have it as soon as I can get enough good glass. If I can catch one bolt, and keep it, then I can boil that kettle for eleven years. I'd like to see them leave milk out for *that*. "
       "It's got to be the clear sort. The cloudy ones go off.",
       [fetch("clear_glass", 7), kill("Charged Boar", 5, "stormbelt")],
@@ -128,7 +128,7 @@ QUESTS = [
       [fetch("veyr_ribbon", 8), kill("Bone-Picker Vulture", 5, "veyrward_march")],
       "If there's one that says 'Skirra', then don't show it to me until I'm sitting down.",
       "That's eight, and I can do them tonight. I put where, and I put when, and I put 'It was quick.' I've put that on all of them.\n\nThe Commander came by. She didn't say anything. She'd got a box with her, and it was ours, the letters that come here for the ones on this side who can't get them. She put it down next to mine, and she sharpened my pen.", "notched"),
-    q("notched", "Where You'd Only Find It If You Knew", "rb_riveter", "ribhold", 41, 1,
+    q("notched", "A Rivet From the Flagship", "rb_riveter", "ribhold", 41, 1,
       "The flagship took my hand. I told you about it, and then you went and did something about the flagship, and I bought you a drink. We never talked about the other thing.\n\nI was the one who hung those plates. I'd put a notch in one rivet out of every fifty. It's just a little one, it's inside, you'd only find it if you knew. A plate that's hung on those is good for about three years, and then it isn't. I did it for nine hulls. I was very angry. Well, it's been about three years. They aren't all warships now. The Guild got two of them back, and they're carrying people. "
       "I've told the Skymaster, and he's got them down. But they're putting my old plates in the new hulls, over on the slips, and the machines don't know the difference. I want every one of those rivets.",
       [fetch("true_rivet", 8), kill("Slip Enforcer", 5, "drydock_reach")],
@@ -153,7 +153,7 @@ QUESTS = [
       [fight("the_drumhead", "Go for a walk on the causeway, outside Aurelion's road")],
       "I didn't say anything. I'm just the help.",
       "He made it to the soup kitchen, in the city. Mother Marsh put an apron on him. He's peeling, he's terrible at it.\n\nI've still got his gloves. They're real nice. I've been wearing them on the gun carriages, and you know something? My seams have got a whole lot worse.", None, POOL="causeway"),
-    q("the_last_green", "Not the Last", "ff_gardener", "fading_firmament", 58, 1,
+    q("the_last_green", "A Green Seed", "ff_gardener", "fading_firmament", 58, 1,
       "Every garden on this island went grey but the one tree. I come out every morning to see if it's still green. I've told everybody that it's the last, and they come and stand under it, and take their hats off. It's got quite a crowd, on a Sunday.\n\nI don't want it to be the last. Everybody's so *moved*. I'm a gardener! I don't want a monument, I want compost. It threw seed this year, for the first time, and I went to gather it, and there was hardly any left. The moths had been. They're drawn to it. They're as grey as everything else, and they've been carrying it off, and I found out what they're doing. "
       "They eat it, and for about an hour they go green. I can't say that I blame them. But I want it back.",
       [fetch("green_seed", 7), kill("Ash Puffball", 5, "fading_firmament")],
@@ -165,13 +165,13 @@ QUESTS = [
       [kill("Column Legionary", 8, "fading_firmament"), kill("Column Storm Caller", 6, "fading_firmament")],
       "We'll be the ones singing. It's a very long song, and it's about a bus.",
       "They got off, and they stood on it, and not one of them moved. They wouldn't let go of the rail. Then the little new one sat down, bump, and she looked at her hand, and there was a worm.\n\nRuvo's asked if he can say sorry about the dog. I said that there *was* a dog. It's just that I'd rather not talk about him.", None, POOL="last"),
-    q("what_she_taught", "What I Didn't Teach Her", "ff_orla", "lastlight", 60, 5,
+    q("what_she_taught", "Maelis's Notes", "ff_orla", "lastlight", 60, 5,
       "I taught Maelis to read the anchors. You'll have heard me say so. You've put her down for me, and I asked you to, and then I sat with her until it was over. You've done that more than once, now. I don't understand how, and I don't need to. I've noticed that it hurts you less than it did. I don't like that.\n\nI've had time to go over it. I taught her everything. I taught her where each of them was weakest, and I was so proud of how fast she was. There's one lesson that I left out. I'd meant to do it the next term. I never told her that you're supposed to be afraid of it. "
       "There's a new general at the Moorage. He's never been taught at all, he's only got her notes. I want you to go through his marines, and I want you to be careful, and slow, and I'd like it if you were a bit afraid.",
       [kill("Moorage Marine", 8, "fading_firmament"), kill("Ascendant Battlemage", 6, "fading_firmament")],
       "Come back and tell me how it was. I don't want the number, I want to know how it was.",
       "Your hands are shaking. I'm sorry, but that's good. Sit down here, and I'll do the kettle.\n\nThis was to be hers, on the day that she finished. I've never known who to give it to. I think that it's for somebody who can still be frightened after all that.", None, POOL="moorage"),
-    q("nine_hundred_years", "The Shortest One in the Record", "au_plaza_herald", "aurelion", 55, 10,
+    q("nine_hundred_years", "A Very Short Proclamation", "au_plaza_herald", "aurelion", 55, 10,
       "Every proclamation for nine hundred years was read out from this step, and I've got them all by heart. The one that opened the gates to the ground was the shortest. It was four words. I told you so on the day that you walked in, and I've told you so on every one of the days that you've walked in since.\n\nI keep a tally, you know. It's a herald's habit. You've come through that gate, for the first time, eleven times. I've bowed at you on each of them. And it's been put to me by the council that there ought to be something for it, in the record. They've been at it for a month, and they've got it up to nine pages. "
       "I've read it. It's got 'whereas' in it. I'm not going to do it. You tell me what it should say, and I'll read that.",
       [say("still", "nothing", "gate")],

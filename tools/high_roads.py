@@ -62,13 +62,13 @@ QUESTS = [
       "I'd ask the Commander, but he'd only listen to me.",
       "I'm going to write that down, and I'm going to send it to Aigerim, and she'll laugh so much that the horses will run away.\n\nYou're to take this. It's the bowl that he used. He's asked for his own one, with a handle on it. He says that a warrior oughtn't to have to hold it with both hands."),
     # ------------------------------------------------------------------------------------------------ Felwood and the Hold
-    q("still_here", "I'd Like to Still Be Standing Here", "es_treant_elder", "emerald_sanctuary", 52, 1,
+    q("still_here", "Is the Glade Clean Yet?", "es_treant_elder", "emerald_sanctuary", 52, 1,
       "I said to you that I was standing here before the glade was cleansed, and that I'd like to still be standing here after. That's the kind of thing that a tree says. It isn't very exciting, but I've done it.\n\nI've been thinking about what comes next. I'm not used to it. The others go and hit the green things, and it's very good of them, but I'm eleven hundred years old, and I know what I'm for. I'm for acorns. I dropped some, up in the Irontree Woods, when I was young, before it all went bad. I'd like to know if any of them are mine. "
       "The sick ones have been holding on to them. I don't think that they know why. I expect that it's because it's the last thing that they remember about being a tree.",
       [fetch("fel_acorn", 7), kill("Plaguefang Wolf", 6, "north_felwood")],
       "Don't hurry on my account. I shan't be going anywhere.",
       "Let me smell them. That one's a stranger, and that's a stranger. Oh, that's my nephew.\n\nThis one's mine. It's the crooked one. Put it down there by my foot, please, where I can see it. In four hundred years I shall have somebody to talk to.", "the_drums"),
-    q("the_drums", "What the Face Should Be", "th_carver", "timbermaw_hold", 54, 1,
+    q("the_drums", "The Totem's Last Face", "th_carver", "timbermaw_hold", 54, 1,
       "There was a totem in the yard that was waiting for its last face. I told you that I wouldn't carve one for somebody who wasn't dead. I must've said that to everybody. I was quite pompous about it.\n\nThe Elders have decided. They want me to put a Deadwood on it. It isn't an Elder, and it isn't a hero, it's just a Deadwood, a cousin, so that when they come home they'll see that they were kept a place. I've got a chisel in my hand, and I've been standing here for two days. I can't remember what they looked like before. "
       "Barrowpaw says that there are some in Felpaw who still tend their gardens. They're as sick as the others, and they'll go for your throat, but the rows are straight. Go and put the sick ones to rest for me, and look at them while you do it. Then come and tell me what you saw.",
       [kill("Deadwood Gardener", 6, "north_felwood"), kill("Deadwood Warrior", 6, "north_felwood")],
@@ -100,7 +100,7 @@ QUESTS = [
       [fetch("salt_book", 7), kill("Post Wasp", 5, "salt_road")],
       "My nine have got a dab of blue on the shell. You're to leave those alone, they've got a test on Friday.",
       "Look at this one. 'Dear Miss, I didn't do it because they ate it.' I've been waiting for that for my entire career.\n\nI know what it is, out there. I know what it's done. But I'll tell you what I used to tell the principal. If they're writing to you, then they aren't doing anything else.", "said_it_was_you"),
-    q("said_it_was_you", "Somebody Only You'd Know", "chd_sentinel", "cenarion_hold", 59, 1,
+    q("said_it_was_you", "Somebody's Pretending to Be You", "chd_sentinel", "cenarion_hold", 59, 1,
       "I've turned you away from this gate four times this week. You'll not remember it, because it wasn't you.\n\nThe first one couldn't do the hands. The second one was very good, and it asked for a drink, and it poured it into its ear. But last night I had one that I'd have let in. It had your walk. I asked it for something that only you'd know, and it told me about the beginning. It knew about the hut, and the first road, and it cried. I'd got my hand on the bar, and then it told me the whole thing again, and it was different. It'd got you starting somewhere else. "
       "You've begun more than once, haven't you? It's heard all of them. It doesn't know that they're supposed to be one person. It's still out there, on the road, and it's very upset. I'd like for there to be only the one of you.",
       [fight("the_borrowed_one", "Meet the one that says it's you, on the road outside Cenarion Hold")],
@@ -156,7 +156,7 @@ QUESTS = [
       [fetch("clean_seed", 7), kill("Marris Farmhand", 5, "eastern_plaguelands_west")],
       "The hands have started walking again. They would do, it's nearly harvest.",
       "It's come up! Come and see, you've got to get right down and look along it. There, d'you see? It's green, and it's only about as long as an eyelash.\n\nI've got nobody left to tell. So I went and told all the stones. And then I thought, well, there's you.", "kinder_mushroom"),
-    q("kinder_mushroom", "Away From the Light", "epl_cg_mycologist", "lights_hope_chapel", 57, 1,
+    q("kinder_mushroom", "The Mushrooms Grew Back", "epl_cg_mycologist", "lights_hope_chapel", 57, 1,
       "It grew back. I told you that the vale would die off within a week, and I was very pleased to have been right, and then it grew back. I've had to write a second paper.\n\nHere's the thing. It isn't the same one. The old Mass went toward anything warm, and it ate it. This one goes away. I had some of it on a slide, and I brought the lamp over, and it hid. I've studied fungi for twenty-three years, and I've never seen one be shy. I think that it remembers what happened to the last one. I think that it remembers you. "
       "The slimes are eating it, and so are the walkers, because it won't fight back. I'd like some samples, and I'd like it to have a little peace and quiet.",
       [fetch("spore_glass", 6), kill("Cult Plaguebringer", 5, "eastern_plaguelands_west")],

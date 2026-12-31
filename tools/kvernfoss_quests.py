@@ -86,7 +86,7 @@ QUESTS = [
       "Don't shout at me. You're all the same. It only makes your face go red.",
       "(She's rubbed out the slate, and she's written one line on it, and she's underlined it.)\n\n*He went to see where it goes.*\n\nHe'd have gone down past his own mill, then. There's nothing down there. There's only the end.\n\nI want to know about the water first. He said that it was warm, and he isn't a man who says things. Eyvind once told me 'Fire,' and he'd finished his pie before he did it.",
       R, nxt="kvf_its_warm"),
-    Q("kvf_its_warm", "As if You'd Your Hand in the Bath", RUNA, "River-Feeler's", 60, 60,
+    Q("kvf_its_warm", "A Cup of Snowmelt", RUNA, "River-Feeler's", 60, 60,
       "(She's got it written down already. She's had some time to think.) "
       "It's snow, up at the top. I've had my feet in it. It comes in under the gates so cold that it'd stop your watch. So I went along the bank this morning, and I put my hand in at every mill. It's cold at the First, and it's cold at the Fourth, and it's cold at the Eighth, and I couldn't feel my fingers. And then I got down below the Ninth, and there were eels. I've never seen those before. They're pink, and they were all lying in the one bit, with their chins on the bank. They looked so comfortable. I didn't like it. I want some of that water, from as close to them as you can get, and they'll not want you to have it. There's Loose Water coming up out of the river there as well, and it's got up on its hind legs. It wants knocking down, before it learns how to walk.",
       [fetch("kvfq_cup", 6), kill("Loose Water", 5, zone=R)],
@@ -121,7 +121,7 @@ QUESTS = [
       "Mind your sleeves. You don't go near a wheel in long sleeves.",
       "You've done her? She'd got quiet by the end, had she? She does like to be listened to.\n\nI can feel the difference. That's the limp gone.\n\nIt's still going round, though. It's only the one stone. That'll be the Runner.\n\nHe's the top one. He's four hundred years old, and he's the best that there is, and he can smell if there's no grain under him. I've been putting that red stuff through him for thirty-one years, and I washed him down every night. I never got it all out.",
       D, nxt="kvf_the_runner"),
-    Q("kvf_the_runner", "He Can Smell It", GUNNHILD, "Stone-Dresser's", 60, 60,
+    Q("kvf_the_runner", "Dust in the Mill", GUNNHILD, "Stone-Dresser's", 60, 60,
       "I dressed that stone. I go down there twice a year with a pick, and I lie on him, and I cut his grooves. I know his face better than I know my husband's. "
       "He was all right in the spring. I'll say that. He was warm, but they do get warm. And I put my ear on him, it's how you tell if there's a crack, and he was *humming*. You'd think that I'd have said something. I went home, and I had a bath, and I thought about something else. Well, he's The Runner, so he's running, by himself, with nothing in his mouth. He's thrown so much dust up that the whole of the loft's full of it. It's only flour, and you'd not think that it'd hurt you. You go up there with a candle, and they'll find your boots in the Fourth. So see to the dust first, and don't take a light. Then you'll have to stop him. Hit him on the high side, where the grooves run out. I'm giving you my good pick for it. I can't do it. I've tried to think of myself doing it.",
       [boss("The Dust, Waiting for a Candle", D), boss("The Runner", D)],

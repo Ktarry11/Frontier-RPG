@@ -313,7 +313,7 @@ RECRUITS["adrian_templar"] = dict(
              line=("Stay behind me on the trail and watch the canopy. Shalasyr said something came out of the roots "
                    "after the cats, so I'll hold the front and you watch above."),
              topics={}),
-        dict(id="rq_adrian_ruling", title="Read Out Loud by Somebody Fair", giver="astranaar_innkeeper",
+        dict(id="rq_adrian_ruling", title="Jaime's Letter", giver="astranaar_innkeeper",
              turn_in="rq_dolores_vidal", zone="Astranaar",
              desc=("Innkeeper Rimble has kept Jaime's letter for a year, in a drawer under the bar, with a note on "
                    "the envelope in Rimble's own hand: to be read out loud by somebody fair. Adrian has called both "
@@ -1612,7 +1612,7 @@ RECRUITS["silas_rogue"] = dict(
                      "docks knows it's coming. Everybody's going to watch and say nothing, because that's how you "
                      "stay alive in Booty Bay."),
              }),
-        dict(id="rq_silas_steps_in", title="Not Watching This Time", giver="bootybay_dockmaster",
+        dict(id="rq_silas_steps_in", title="Get Jens Off the Pier", giver="bootybay_dockmaster",
              turn_in="ratchet_dock_worker", zone="Booty Bay",
              desc=("At the change of the tide the Cutwater crew will hold Jens at the end of the third pier for the "
                    "Baron's men, and everybody on the docks will watch and say nothing. Six years ago in Antwerp, "
@@ -3325,7 +3325,7 @@ RECRUITS["haruto_runemaster"] = dict(
             where="the oldest stones, at the edge of Pyrewood"),
     },
     quests=[
-        dict(id="rq_haruto_hand", title="Only When I'm Tired", giver="sp_pyre_cipher_clerk",
+        dict(id="rq_haruto_hand", title="Haruto and the Oldest Stones", giver="sp_pyre_cipher_clerk",
              turn_in="sp_pyre_cipher_clerk", zone="Silverpine South",
              desc=("Haruto practised calligraphy in Kanazawa for thirty one years, and his master didn't praise him once "
                    "for the first eleven. Here an old tauren carver called Hrunn taught him runework for a year, then "
@@ -3615,7 +3615,7 @@ RECRUITS["minh_chronomancer"] = dict(
              line=("I'm going to hold the left side. I need you to hold the right, and I need to trust that you will. "
                    "You have control, as we used to say."),
              topics={}),
-        dict(id="rq_minh_opens_it", title="The A Note", giver="rq_kazra", turn_in="rq_kazra", zone="Northern Barrens",
+        dict(id="rq_minh_opens_it", title="Minh's List", giver="rq_kazra", turn_in="rq_kazra", zone="Northern Barrens",
              desc=("The riverbed's closed, and Minh is sitting by the fire on his ridge with the list from the Southern "
                    "Cross camp open on his knees. He's read it once already. He's reading it again, with his finger under "
                    "every line, the way he used to check a flight strip. The tuning fork is in his other hand. Kazra, the "
@@ -4262,7 +4262,7 @@ RECRUITS["giorgi_primalist"] = dict(
             where="the Syndicate's camp on Gavin's Naze"),
     },
     quests=[
-        dict(id="rq_giorgi_missing_sheep", title="No Blood on the Thorns", giver="tarren_mill_miller",
+        dict(id="rq_giorgi_missing_sheep", title="The Missing Sheep", giver="tarren_mill_miller",
              turn_in="tarren_mill_miller", zone="Tarren Mill",
              desc=("Giorgi kept sheep on the high pastures above Kazbegi in the Caucasus, half the year alone in the mountains "
                    "and half at home with his wife Nino and their two girls in the village below. He landed in the hills "
@@ -5257,7 +5257,7 @@ RECRUITS["pasang_primalist"] = dict(
                      "off me a year ago, said he was going to the top on his own, and wouldn't take advice. He never came back "
                      "down."),
              }),
-        dict(id="rq_pasang_rim", title="One Who Doesn't Answer", giver="asp_rope_master", turn_in="asp_camp_elder",
+        dict(id="rq_pasang_rim", title="The North Ridge", giver="asp_rope_master", turn_in="asp_camp_elder",
              zone="The Aspen Wilderness",
              desc=("The north ridge of the high peak is three days of climbing, two camps, and a ledge a day below the summit, "
                    "through storms and the harpies of the high rim. Pasang leads every pitch, roped to you, slowly. He judges "
@@ -5737,7 +5737,7 @@ RECRUITS["imelda_primalist"] = dict(
                    "noon. And da little lady in da shawl, she can sit in da front row, I'll keep it for her. She's already told me da arena's dirty, and she's right."),
              line=("Clear it before 'Nay gets here, ay? I don't want her seeing a single monkey. She'll only say it's a sign."),
              topics={}),
-        dict(id="rq_imelda_ten_rounds", title="It Was Never a Phase", giver="rq_bout_keeper",
+        dict(id="rq_imelda_ten_rounds", title="Ten Rounds in the Arena", giver="rq_bout_keeper",
              turn_in="rq_bout_keeper", zone="Gurbashi Arena",
              desc=("Ten rounds, with a count and a timekeeper, in the great broken stone bowl of the Gurbashi Arena, against "
                    "Grukk Ironjaw, who's the size of a door and has broken the jaw of everybody he's beaten. The crowd's the "
@@ -5897,7 +5897,7 @@ RECRUITS["ileana_necromancer"] = dict(
                    "She's at the inn in Brill tonight. She asked me to tell you she'd like an audience."),
              line=("Two left on the count. Mine, I mean. You're doing better. Your footwork's still a disgrace."),
              topics={}),
-        dict(id="rq_ileana_brill", title="The Bartok, Sharply", giver="rq_luthier_marrow",
+        dict(id="rq_ileana_brill", title="Ileana's Violin", giver="rq_luthier_marrow",
              turn_in="rq_andrei_dragomir", zone="Brill",
              desc=("The violin's finished, lopsided scroll and all, and Ileana has asked the party to the inn at Brill tonight. "
                    "She's going to play for the first time in three years, out of practice, on an instrument she's already listed "
@@ -6632,7 +6632,7 @@ RECRUITS["skye_pyromancer"] = dict(
                      "never starts a fire she couldn't put out herself. She's kept it since her first week here. To clean out "
                      "that seep she'd have to burn the whole Sump at once, and she's not sure she can put that out."),
              }),
-        dict(id="rq_skye_sump", title="A Fire She Can't Promise", giver="rq_hoka_dustrunner",
+        dict(id="rq_skye_sump", title="The Fire in the Sump", giver="rq_hoka_dustrunner",
              turn_in="rq_hoka_dustrunner", zone="Southern Thousand Needles",
              desc=("Down in the Drowning Floor, in the Sump at the very bottom, there's oil burning on the standing water, and the "
                    "thing that lives in the Sump is dragging it through the bays. Skye means to kill the thing, then burn off the "
@@ -6746,7 +6746,7 @@ RECRUITS["enzo_cultist"] = dict(
              line=("Watch his feet, not his blade, and watch their seconds. If they move before the referee, uaglio, you move "
                    "too."),
              topics={}),
-        dict(id="rq_enzo_the_boy", title="Without the Voice", giver="rq_ida_thornwick", turn_in="rq_rowan_aldwick",
+        dict(id="rq_enzo_the_boy", title="A Duel Without the Voice", giver="rq_ida_thornwick", turn_in="rq_rowan_aldwick",
              zone="Scarlet Monastery Grounds",
              desc=("Enzo won his duel with the Scarlet champion, with the dark voice in his arm, and it wasn't close. Now he wants "
                    "one more bout, in front of the same witnesses, against Rowan Aldwick, a young Scarlet deserter he's been "
@@ -8203,7 +8203,7 @@ RECRUITS["osvaldo_warlock"] = dict(
                    "the pirates, Mama would be furious."),
              line=("Don't talk, stand back, and keep the bosun off me. This one's mine to burn."),
              topics={}),
-        dict(id="rq_osvaldo_flat", title="Nobody Talks Through It", giver="rq_ruben_beltran",
+        dict(id="rq_osvaldo_flat", title="Osvaldo's Brother", giver="rq_ruben_beltran",
              turn_in="bb_tf_inn_bard", zone="Booty Bay",
              desc=("The pianist on the East Quay is Ruben Beltran, Osvaldo's brother, and the first thing he said to Osvaldo was "
                    "that he was late, and flat. Osvaldo laughed, which nobody has ever heard him do. Then the brothers sat down "
@@ -8424,7 +8424,7 @@ RECRUITS["pieter_guardian"] = dict(
                    "been there all night with a lamp, and he won't come away, and I can't look at him."),
              line=("Two points of contact, and nobody goes below without me, ja. Count with me, out loud."),
              topics={}),
-        dict(id="rq_pieter_fifth", title="After the Tenth", giver="rq_grabwhistle_foreman",
+        dict(id="rq_pieter_fifth", title="The Tenth Worker", giver="rq_grabwhistle_foreman",
              turn_in="rq_grabwhistle_foreman", zone="Northern Tanaris",
              desc=("Pieter got nine workers out of the collapse. The tenth, a young goblin called Fizzik who used to bring him tea "
                    "every morning, was trapped too deep, and died before anyone could reach him. Pieter sat at the edge of the pit "
@@ -8545,7 +8545,7 @@ RECRUITS["gianluca_guardian"] = dict(
                      "He roasted the first batch in a pan over the fire, slow, stirring, the whole Quay smelling of it, and then he "
                      "made one cup and tasted it. He rated it an eight, out loud, and then he cried. Then he laughed, and rated it an eight again. I've never heard him give anything over a five before."),
              }),
-        dict(id="rq_gianluca_six", title="It's a Six", giver="rq_nix_sprocketvane", turn_in="rq_ornella_ferri",
+        dict(id="rq_gianluca_six", title="Gianluca Rates a Camp", giver="rq_nix_sprocketvane", turn_in="rq_ornella_ferri",
              zone="Steamwheedle Port",
              desc=("Gianluca opened his bar at six in the morning, the way a bar opens, with his coffee rated an eight on a card by "
                    "the door. The first customer through the door was a woman who'd heard about an Italian at Steamwheedle who "
@@ -9293,7 +9293,7 @@ RECRUITS["yusuf_venomancer"] = dict(
                    "same page for ten minutes. Ask me about the ship, please, I'll tell you everything."),
              line=("Quietly, please, and quickly. I'll keep anyone hurt on their feet, and you keep the quartermaster busy."),
              topics={}),
-        dict(id="rq_yusuf_whisper", title="A Girl Who Counted Everything", giver="rq_haidar_jabbar",
+        dict(id="rq_yusuf_whisper", title="The Family From Basra", giver="rq_haidar_jabbar",
              turn_in="rq_haidar_jabbar", zone="Ratchet",
              desc=("Haidar Jabbar is out of the Anchorage and in Ratchet, after a year pressed on Bloodsail ships, and Yusuf has "
                    "the quartermaster's log under his arm. Two years ago Haidar crewed a ship that carried a family from Basra down "
@@ -10375,7 +10375,7 @@ RECRUITS["omar_venomancer"] = dict(
                    "strange colour."),
              line=("Don't swat, don't panic, don't breathe too loud. It's the same job, ya basha, the bugs are just bigger."),
              topics={}),
-        dict(id="rq_sherif_spring", title="It's Always Spring Somewhere", giver="bs_geologist", turn_in="rq_mariam_fawzy",
+        dict(id="rq_sherif_spring", title="An Antidote for the Next Hive", giver="bs_geologist", turn_in="rq_mariam_fawzy",
              zone="The Black Strand",
              desc=("Sherif made the antidote for the hive sickness in a night, from the Hive-Mother's venom, and it works. A party of "
                    "healers came up from the south to collect it for the camps, and they're at the Bottom Step. Their leader is a "
@@ -11063,7 +11063,7 @@ RECRUITS["taras_witchhunter"] = dict(
                      "came here when nothing else did. He's dry about it, the way he's dry about everything. I don't think he expects an "
                      "answer. I think he needs to ask."),
              }),
-        dict(id="rq_taras_rupture", title="Step Where the Dog Steps", giver="rq_bohdan_melnyk",
+        dict(id="rq_taras_rupture", title="Follow the Dog", giver="rq_bohdan_melnyk",
              turn_in="rq_bohdan_melnyk", zone="Deadwind East",
              desc=("The way to the yellow wheel runs through the Rupture, the worst ground in Deadwind, where the seep is thickest and "
                    "the things that live in it are worse than anything else in the pass. Kashtan leads, nose down, and won't set a paw "
@@ -12450,7 +12450,7 @@ RECRUITS["yiannis_paladin"] = dict(
             where="the wreck on the reef off Brinecoil Cove"),
     },
     quests=[
-        dict(id="rq_yiannis_storm", title="Nobody Will Row Out", giver="dh_amberwatch_gate", turn_in="dh_amberwatch_gate",
+        dict(id="rq_yiannis_storm", title="Yiannis and the Wreck", giver="dh_amberwatch_gate", turn_in="dh_amberwatch_gate",
              zone="Amberleaf Glade",
              desc=("Yiannis dived for octopus off Crete from the age of nine, and when he was sixteen he and his younger brother "
                    "Manolis took the boat out on a morning their father said was too rough, and only Yiannis came back. He woke in "
@@ -13151,7 +13151,7 @@ RECRUITS["nadim_pyromancer"] = dict(
                    "move toward him."),
              line=("Stay close, and if something comes at my hands, take it, please. My hands are the only tools I've got."),
              topics={}),
-        dict(id="rq_nadim_heart", title="The One Who Mends with Fire", giver="rq_ferrant_quennell",
+        dict(id="rq_nadim_heart", title="Heal the Sunmother's Heart", giver="rq_ferrant_quennell",
              turn_in="rq_ferrant_quennell", zone="The Gilded Canopy",
              desc=("Nadim has reached the hollow at the Sunmother's heart, where a burn the size of a room is still smouldering in "
                    "the wood. He's going to put his hands on it and try to close it with his fire, and it's going to take a long time. "
@@ -13396,7 +13396,7 @@ RECRUITS["florian_runemaster"] = dict(
                    "quite know what for."),
              line=("And here comes the old man of the vaults, look at the rust on him. Na geh, behind you, watch out."),
              topics={}),
-        dict(id="rq_florian_rift", title="Knowing Which Doors to Leave Shut", giver="rq_hesper_cardew",
+        dict(id="rq_florian_rift", title="The Last Door", giver="rq_hesper_cardew",
              turn_in="rq_hesper_cardew", zone="The Specimen Vaults",
              desc=("Florian is at the last door in the deepest sealed vault, his picks in a lock that reads exactly like the one on his "
                    "flat in Vienna. He's going to open it, and he believes it goes home. If it doesn't, the old scholars sealed it for "
@@ -13735,7 +13735,7 @@ RECRUITS["alvaro_venomancer"] = dict(
                      "died the week before he came through, and he never told them, and he's been afraid ever since that he left them "
                      "without a word. I think saving this hive is how he means to make it right."),
              }),
-        dict(id="rq_alvaro_wasps", title="Stand Still If Something Lands on You", giver="rq_tobi_ferraz", turn_in="rq_tobi_ferraz",
+        dict(id="rq_alvaro_wasps", title="Moving the Bees", giver="rq_tobi_ferraz", turn_in="rq_tobi_ferraz",
              zone="Rootwater Isle",
              desc=("Alvaro is going to move the sap-bees' hive out of the Saproot Thicket into a hollow log he's cut for them, frame by "
                    "frame, with the queen in the middle. The wasps from the high boughs are on the hive already, tearing at the comb. "
@@ -13817,7 +13817,7 @@ RECRUITS["clara_primalist"] = dict(
             where="the fallen limb at the bottom of the Heartward Bore"),
     },
     quests=[
-        dict(id="rq_clara_rings", title="Only Where It Hurt", giver="rq_sefani_ringkeeper", turn_in="rq_sefani_ringkeeper",
+        dict(id="rq_clara_rings", title="The Fallen Limb", giver="rq_sefani_ringkeeper", turn_in="rq_sefani_ringkeeper",
              zone="The Lower Boughs",
              desc=("Clara read tree rings in a tiny lab under the forestry building in Freiburg, on the edge of the Black Forest, and "
                    "from a core the width of a pencil she could tell you every dry summer and every fire a tree lived through. This "
@@ -13861,7 +13861,7 @@ RECRUITS["clara_primalist"] = dict(
                    "asked me to sit beside her while she does."),
              line=("Sorry, I'll be a while, every core takes time. Keep them off the drill, and I'll keep counting."),
              topics={}),
-        dict(id="rq_clara_reading", title="Every Wound the Tree Ever Took", giver="rq_sefani_ringkeeper",
+        dict(id="rq_clara_reading", title="The Tree's First Wound", giver="rq_sefani_ringkeeper",
              turn_in="rq_sefani_ringkeeper", zone="The Lower Boughs",
              desc=("Clara counted every wound in the fallen limb at the heart of the Knothollow, back to the very first. She wrote it "
                    "all out by hand, overnight, and this morning she read it aloud at Mossroof in front of the elders, with Ring-Keeper "
@@ -14366,7 +14366,7 @@ RECRUITS["etienne_mage"] = dict(
             where="the loose storms of the Stormbank"),
     },
     quests=[
-        dict(id="rq_etienne_pond", title="Something Freezes It Wrong", giver="rq_lise_benoit", turn_in="rq_lise_benoit",
+        dict(id="rq_etienne_pond", title="The Ice Keeps Cracking", giver="rq_lise_benoit", turn_in="rq_lise_benoit",
              zone="Lenswatch",
              desc=("Etienne drove the Zamboni at a hockey rink in Hochelaga, in Montreal's east end, and flooded the ice every morning "
                    "at six, slow and even. At nineteen he was supposed to play properly, in the Q, until he wrecked his knee in a "
@@ -14621,7 +14621,7 @@ RECRUITS["facundo_chronomancer"] = dict(
                      "used to say. He winds his grandfather's watch at the same minute every morning, and he won't talk to anybody "
                      "until he's done it. He's been counting seconds a long time, I think. Longer than he knows."),
              }),
-        dict(id="rq_facundo_golem", title="Like a Good Heart", giver="rq_tomas_otero", turn_in="rq_tomas_otero",
+        dict(id="rq_facundo_golem", title="The Golem's Heart", giver="rq_tomas_otero", turn_in="rq_tomas_otero",
              zone="The Celestial Expanse",
              desc=("Facundo is going to climb the shuddering golem on the Golem Fields, open the plate on its chest, and set its core "
                    "right with his little tools and a touch of his own power. The old wards round the Fields wake when anyone touches "

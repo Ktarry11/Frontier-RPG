@@ -65,7 +65,7 @@ QUESTS = [
       "Don't make a face at them. Just walk by.",
       "They didn't stare, and they didn't stop talking, and one of them gave you a job to do. That isn't being forgotten, you know. That's what we do with people who live here.\n\nHere, you can carry this one back for me. It's the heavy one."),
     # ------------------------------------------------------------------------------------------------ the Undercity
-    q("sergeant_twice", "Fought Them Alive, Fought Them Dead", "ucf_tf_veteran", "undercity", 10, 1,
+    q("sergeant_twice", "I've Fought Them Twice", "ucf_tf_veteran", "undercity", 10, 1,
       "Sit down here a minute. You've got the look of a recruit, and you've got the eyes of somebody who's drawn a pension. I had that myself, the first week after I woke up. I knew every drill in the book, and my knees bent the wrong way.\n\n"
       "I tell the young ones what the Scourge was like. They listen, and they nod, and then I see them practicing against straw. There's a whole company of the real thing still standing about in the east of Tirisfal, waiting for an order that's never going to come. I'd go myself. I've been told that I'm not to. Thin them out for me, and I'll bring the recruits up on to the wall to watch you do it.",
       [kill("Scourge Warrior", 6, "eastern_tirisfal"), kill("Scourge Ghoul", 6, "eastern_tirisfal")],
@@ -77,7 +77,7 @@ QUESTS = [
       [look("UC_VERSES", "Find out where three of Nathaniel Ashe's verses went")],
       "If they've been burned, then say that you couldn't find them.",
       "She's got it inside her *hat*?\n\nI've always written about the spring, because it's the only thing that I was ever any good at. I thought that it'd be cruel, down here. It never crossed my mind that somebody might want to carry it about with them."),
-    q("from_the_inside", "Knocking From the Inside", "ucf_tf_apoth_runner", "undercity", 30, 1,
+    q("from_the_inside", "The Jar That Knocks", "ucf_tf_apoth_runner", "undercity", 30, 1,
       "I told you that one of the jars knocked. I shouldn't have told anybody, but I did, and I ran, and I've been running ever since, on account of that being my job. Well, it's knocked again. It does it in threes.\n\n"
       "It isn't the jar that worries me. It's that something down in the Depths has started knocking back. I can hear it through the floor of the lift. There are things loose down there that were jars themselves once, if you see what I mean, and they're trying to get to it. I'd like there to be a few less of them before I've got to go past with the next one.",
       [kill("Failed Experiment", 5, "undercity"), kill("Plague Spore", 6, "undercity")],
@@ -114,7 +114,7 @@ QUESTS = [
       [say("horn", "home", "stop")],
       "He's just over there. He's pretending to coil a rope.",
       "I had him up on the bridge with me, and I told him what you'd said. He thought about it. Then he asked if he could be the one to sound the horn.\n\nI've written to the company. I've told them that it's a matter of safety. It *is*, in a way."),
-    q("what_they_think", "What the Ground Thinks of Us", "au_tf_tutor", "aurelion", 57, 3,
+    q("what_they_think", "What Do You Think of Aurelion?", "au_tf_tutor", "aurelion", 57, 3,
       "I've taught the same first year for thirty-one years, and I've got it down to the minute. I know where they'll laugh. Then three of them asked me what the ground thinks of us, and I said that it was a very good question, and I rang the bell eleven minutes early.\n\n"
       "I could ask the Embassy. They'd give me a statement. I don't want a statement, I want to know what somebody says about us when they're tired and their feet hurt. I can't go and ask them myself. I'd arrive in this robe, and they'd stand up straight. Would you go? There are three of them about the city who've been here long enough to have an opinion.",
       [look("AU_OPINIONS", "Find out what three people from the ground think of Aurelion")],

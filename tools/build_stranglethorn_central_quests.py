@@ -548,7 +548,7 @@ def basin():
 # =========================================================================================================
 def cave():
     A = []
-    A.append(Q("stvc_zuljana_names", "It Has a Name. Several.", ZULJANA, VF, 35, 36, "veilfall",
+    A.append(Q("stvc_zuljana_names", "The Stone With Many Names", ZULJANA, VF, 35, 36, "veilfall",
         "Attache Zul'jana is the only person inside Grom'gol's fence who is from this jungle, and she "
         "has spent nineteen years listening to a garrison name things.\n\nThe camp calls it the waterfall "
         "cave. The Zul'Rath who keep it have four names for it and which one they use depends on which "
@@ -566,7 +566,7 @@ def cave():
         "killing-ground.\n\nI have known both of those words my whole life and never put them next "
         "to each other. Go and ask the gatehouse what they think they are saying.", nxt="stvc_zuljana_font"))
 
-    A.append(Q("stvc_zuljana_font", "The Font, and the Argument With It", ZULJANA, VF, 36, 37, "veilfall",
+    A.append(Q("stvc_zuljana_font", "The Font at Veilfall", ZULJANA, VF, 36, 37, "veilfall",
         "The shrine terraces are the part a visitor notices. The Font at the east end is where the "
         "Zul'Rath do the actual work, and the work is measurement: a knotted cord let into the water "
         "every morning and read against the one from the morning before.\n\nThree years ago the fall "
@@ -885,7 +885,7 @@ def knot_cord_line():
                           "with a sailor's knot somebody in Grom'gol clearly had to be taught. The "
                           "cords are still faintly damp.")))
 
-    A.append(Q("stvc_sluice_book", "What Pate Keeps In the Other Book", PATE, TM, 37, 38, "windline",
+    A.append(Q("stvc_sluice_book", "The Sluice-Keeper's Second Book", PATE, TM, 37, 38, "windline",
         "Sluice-Keeper Pate raises and drops the gate on the Tarren Mill race, and when the gate goes "
         "down the wheel stops and the whole valley learns his name inside an hour. He has done it for "
         "twenty-two years and his predecessor's hand is in the front of the same book.\n\nHe has the "
@@ -945,7 +945,7 @@ def knot_cord_line():
 # =========================================================================================================
 def stonework():
     A = []
-    A.append(Q("stvc_zultamo_courses", "What the Courses Are For", ZULTAMO, GA, 36, 37, "arena",
+    A.append(Q("stvc_zultamo_courses", "A Gate That Only Opens One Way", ZULTAMO, GA, 36, 37, "arena",
         "Zul'jana sent you to the gatehouse with a question she had carried her whole life without "
         "noticing: the Zul'Rath word for the Veilfall's water and the Gurbashi word for the arena's "
         "sand are the same word.\n\nGatehouse Broker Zul'tamo's grandfather cut part of the wall this "
@@ -992,7 +992,7 @@ def stonework():
                           "tagged thousands. Where the owner's house should be written there is a line "
                           "and then nothing.")))
 
-    A.append(Q("stvc_drum_callers", "The Count Is the Clock", BEXXIL, CS, 34, 35, "arena",
+    A.append(Q("stvc_drum_callers", "The Arena Drums", BEXXIL, CS, 34, 35, "arena",
         "The drums are not music. The drums are the arena's clock: the rim prices a round in minutes, "
         "and the minutes are whatever the drum crew says they are.\n\nTout Bexxil has three afternoons "
         "of rounds that ran long by exactly the same amount, which is not how long is supposed to work, "
@@ -1036,7 +1036,7 @@ def basin_more():
         "generations should not go out over a tarp and a shoulder of dry rock.",
         requires_quests=["stvc_veilspeaker"], salt="d"))
 
-    A.append(Q("stvc_ulua_cold_month", "The Water Is Going Sweet", ULUA, CS, 35, 36, "snapjaw",
+    A.append(Q("stvc_ulua_cold_month", "The Marsh Is Turning Fresh", ULUA, CS, 35, 36, "snapjaw",
         "Netsetter Ulua's marsh is brackish. That is not an opinion about it; that is what the trade "
         "is. Her nets, her mother's nets and her mother's mother's are all cut for fish that live where "
         "the salt and the river argue.\n\nThe argument is being won. Something has been pushing fresh "

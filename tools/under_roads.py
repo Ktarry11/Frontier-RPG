@@ -64,7 +64,7 @@ QUESTS = [
       bosses("scarlet_monastery:_library", "Houndmaster Loksey", "Archivist Dana Mercer", "Arcanist Doan"),
       "Get the book out first, if there's a choice. The building can look after itself.",
       "It's four pages. They'd only got as far as four pages, and I know every one of those camps, and they're all still *there*. I can send somebody tonight.\n\nI've never got one early before. Give me a minute, would you? I'd like to just sit here and hold it."),
-    q("yvaines_window", "It's Smaller Every Time", "hbe_durnholde_scholar", "tarren_mill", 30, 2,
+    q("yvaines_window", "Back to the Prison Yard", "hbe_durnholde_scholar", "tarren_mill", 30, 2,
       "You could cross that yard in twenty paces. I said to you that everybody's surprised by how small it is. I've been again since, and I counted, and it's nineteen.\n\nI've written it up. It's four hundred pages, and it's got a good deal in it about walls. And then a boy came to see me, an orc, he was about twelve. He'd walked from Hammerfall to see the place where the Warchief was kept, and the Syndicate were in it, and they set the dog on him. He's all right. He said to me, 'I only wanted to stand in it.' "
       "I've put the book in a drawer. I think that I've been writing it for the wrong people. I'd like that yard empty for one afternoon, please, all of it, dogs and barons and turnkeys.",
       bosses("durnholde_keep", "Houndmaster Sable", "The Turnkey", "Baron Aliden Perenolde"),
@@ -117,7 +117,7 @@ QUESTS = [
       bosses("scholomance:_lower_halls", "Instructor Malicia", "Lord Alexei Barov", "Darkmaster Gandling"),
       "I'll be in the tunnel with a lamp. If you see any of them wandering about, tell them that class is dismissed.",
       "That's twenty-three of them, and they're all upstairs with the Chaplain, being given cocoa. One of them asked me if he'd get into trouble for missing the test.\n\nI said, 'What's your name?' and I wrote it down, and I put, 'Tries hard,' and he looked at it as if I'd given him a pony.", None, POOL="school"),
-    q("azurmaw_question", "The Question That He Asked", "ev_ilana", "everlook", 60, 2,
+    q("azurmaw_question", "The Dragon's Question", "ev_ilana", "everlook", 60, 2,
       "You've put down the Eldest of Mazthoril, and I wrote the report for the Magister. I left something out. I've never done that before, I've been terribly guilty about it.\n\nWe found his last words. The whelps had them. They pass things on. He'd said, 'Has it stopped?' That was all, and nobody knew what he meant. I've been over every reading that we have, and I think I do now. There's something humming underneath that lair, and it's been humming since before there were dragons. They weren't hoarding down there. They were *sitting on it*. "
       "There's another Eldest already. They must have drawn lots. He's as frightened as the last one, and he'll kill anybody who comes in. I need to be in that chamber, with my instruments, for as long as it takes to hear one whole note.",
       bosses("mazthoril:_the_deep_lair", "Hoardkeeper Rimescale", "Azurmaw, Eldest of Mazthoril"),

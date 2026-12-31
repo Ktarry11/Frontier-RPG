@@ -58,7 +58,7 @@ QUESTS = [
       "They're the same as the ones that you know. They'll come at you from the side that you're not used to, that's all.",
       "You've got your feet now. It takes most people a week.\n\nI'll tell you what I didn't want to tell you when you'd only just got here. Four hundred of them have gone out since the first of the month. It's not weather, and it's not because they've moved camp.\n\nI'd like you to talk to Tamsin.",
       R, nxt="wbw_one_and_one_and_one"),
-    Q("wbw_one_and_one_and_one", "One, and One, and One", TAMSIN, "Road-Runner's", 37, 38,
+    Q("wbw_one_and_one_and_one", "Three Camps, All the Same", TAMSIN, "Road-Runner's", 37, 38,
       "I was past the second bend. I've done that road four hundred times, I could do it asleep. I keep my eyes on it, it's so bright, and you can see the wagons going by underneath you. And it went out. It didn't all go at once. There was one a long way off, and then a nearer one. "
       "I stood there. I couldn't make my legs go. It stopped when it got to the bend, and I don't know why it did. I've told the Watcher, and he's written it down. I want somebody to go and *look*. There are three camps along there that I used to wave to. I'd like to be told that they've only gone to bed.",
       [steps([(*AT["gold_a"], "This one's still burning. You kneel down. It's small, and it's yellow, and there's a shape on either side of it. One of them's got its arm round the other one."), (*AT["gold_b"], "This one's out. The ground's as cold as iron. You can see where it was, there's a round mark, and there's another mark on top of it. It's a hand. It's got all five fingers."),
@@ -87,7 +87,7 @@ QUESTS = [
       "Don't lean over. It's got a long reach, and it's had nothing to do but wait.",
       "It's dead, then? I'll put a lid on it, all the same.\n\nDid you get a look at the bottom? There's a light down there. I saw it from the sixth step. It was very small, and it was a long way under the water.\n\nIt can't be one of ours. We're the ones who look at the lights.",
       R),
-    Q("wbw_noon", "It's Noon Through There", ROSALIND, "Window-Keeper's", 38, 38,
+    Q("wbw_noon", "It's Noon on the Other Side", ROSALIND, "Window-Keeper's", 38, 38,
       "You'll have to shade your eyes. That's the Forgotten Pools, that is, from the bottom. It's the middle of the day. I come here when I can't remember what color grass is. "
       "They're all windows, every bit of water. The thing about a window is that it works both ways. The crocolisks down here have found out. They lie along the edge with their noses against it, and they wait for something to come and drink on the other side, and then they go *through*. There was a zebra. There was a woman doing her washing. I got to her in time, I got hold of her ankle, and I pushed. She'll think that it was a crocolisk that had her. I'd like them cleared off the edges, and the thunder lizards too. They come for the light, and they've cracked it in two places.",
       [kill("Crocolisk at the Window", 6, zone=R), kill("Thunder Lizard, Other Side", 4, zone=R)],
@@ -129,7 +129,7 @@ QUESTS = [
       "He'll put a log on in a minute, you watch.",
       "There, do you see? It's two o'clock. He's as regular as a clock. There's a good boy.\n\nYou're going to go out to that road, aren't you? I can always tell. He had the same look on him. You go on, then. I'll be here.",
       R, nxt="wbw_thirty_between"),
-    Q("wbw_thirty_between", "Thirty Between Him and the Dark", DROGA, "Spear-Captain's", 39, 40,
+    Q("wbw_thirty_between", "Embers for the Old Woman", DROGA, "Spear-Captain's", 39, 40,
       "I've got twenty spears, and there's an old woman out there with a poker who's holding more ground than any of them. I'm going to push it back. "
       "Here's what I know. The ones that do it are gray, and they're slow, and they don't want a fight. It's what puts them out that I'm after, and that's the touch. Don't let one get past you with its hands free. The Kolkar are another matter. They ride with them, and they've got their weapons, and they were killers when they were alive. They carry off what's been put out. I watched them. They get their hands under it, and they *lift*, and there's a light in it still, a small one. So it isn't gone, it's only been taken. If you can get the embers back off them, then Imogen thinks that she can put them in the ground again.",
       [fetch("wbwq_ember", 7), kill("Kolkar, Let Go", 5, zone=R)],

@@ -45,7 +45,7 @@ ITEMS = {
 
 QUESTS = [
     # ------------------------------------------------------------------------------------------------ the Badlands
-    q("contact_zone", "Somewhere Between the Two", "kg_dr_ayer", "kargath", 37, 1,
+    q("contact_zone", "One More Drill Core", "kg_dr_ayer", "kargath", 37, 1,
       "You've got a good eye for rock. You brought me back a clean line, twice, and I told you that it shouldn't be possible. There was my sandstone, sitting on top of your world's stone like a book on a table, and nothing in between.\n\nWell, there's something in between now. Priya sent me a core from the slot canyons last week, and she'd put it in a sock, and she'd written WHAT on the sock. There's a green line. It's a new mineral, and I don't have a name for it, and neither do the dwarves. "
       "I need half a dozen more before I'll let myself believe it. The dust devils pick them up off the canyon floor, and the cougars like to sit on the good outcrops.",
       [fetch("drill_core", 6), kill("Slot Canyon Rattler", 5, "badlands_north")],
@@ -76,13 +76,13 @@ QUESTS = [
       "They write with the left hand. I don't know if that helps.",
       "They've scratched it out. Look, the whole heading's gone, and there's a note. I'll have to do it word for word. 'It doesn't stay where it's put.'\n\nI've spent my life with things that stayed where they were put. I think that's the nicest thing I've ever read about anybody.", None, POOL="angor"),
     # ------------------------------------------------------------------------------------------------ Stranglethorn
-    q("in_between", "What the Jungle Puts Back", "gromgol_storesman", "gromgol", 31, 1,
+    q("in_between", "Stolen Ration Tins", "gromgol_storesman", "gromgol", 31, 1,
       "I count it in, and I count it out, and the jungle takes what it wants in between. You've heard me say it. I've been saying it for three years, and I've been writing it down as well, in the column at the end.\n\nI added that column up last night. It's the wrong way round. We've got more than we started with. There are tins on that back shelf that I never signed for. Something's been bringing our own rations back to us, and it's been washing them first. "
       "I don't like to be in debt to a jungle. The apes have the tins, and the trolls on the stair have some of them as well. Bring me a few back, and we'll see who's been keeping my books.",
       [fetch("ration_tin", 6), kill("Greenpelt Panther", 6, "northern_stranglethorn")],
       "If there's a list in with them, then I want it. I'll need to check it against mine.",
       "They've scratched a count on the bottom. That's one tin for a melon, two for a fish, and three for a night when we didn't shoot.\n\nIt's been trading with us. Nobody told us! We've been running a shop here for three years, and I've been putting it down as theft.", "wrong_with"),
-    q("wrong_with", "Somebody to Be Wrong With", "stvc_basin_herbalist", "central_stranglethorn", 34, 1,
+    q("wrong_with", "Should I Stay or Go?", "stvc_basin_herbalist", "central_stranglethorn", 34, 1,
       "Sit down, sit down. The water's still lit. I do it myself now, most evenings. I'm bad at it.\n\nI've been having an argument with a man who's dead, and I'm losing. He thought that nobody ought to be standing up here. I thought that he was a fool. But I've had a good while to think about it, and I've started to put his side of it better than he did. That isn't healthy. I need somebody else to say it, so that I can go back to being on mine. "
       "So you be him, and I'll be me. Should I be here?",
       [say("stay", "go", "both")],
@@ -99,7 +99,7 @@ QUESTS = [
       [look("BB_THREE", "Overhear what three people in Booty Bay think that you're worth")],
       "Try to look as though you aren't for sale. It drives the price up.",
       "So that's a good dinner, a lost bet, and a boat. I'll put it in that order.\n\nHe's had it back already. He's written 'Overpriced' at the bottom, and he's underlined it, and then he's put it in the drawer where he keeps the things that he doesn't let anybody else buy.", "the_crane"),
-    q("the_crane", "Stand Under It Twice", "bootybay_crane_hand", "booty_bay", 39, 1,
+    q("the_crane", "You Stood Under It Again", "bootybay_crane_hand", "booty_bay", 39, 1,
       "I told you that you wouldn't stand under it twice. You've been under it twice today. You've either got no sense, or you've been hit on the head already.\n\nIt doesn't matter, I could use somebody like that. The Bloodsail have found out that you can shoot a crane. It hasn't got anywhere to go, has it? They've been at it for three nights with a cannon off the shallows, and they're getting better. If that arm comes down when it's loaded then it takes the middle pier with it, and everybody on it. "
       "I've got forty-one people on that pier. They all think that the bangs are fireworks.",
       [kill("Bloodsail Cannoneer", 6, "southern_stranglethorn"), kill("Bloodsail Swab", 7, "southern_stranglethorn")],
@@ -156,13 +156,13 @@ QUESTS = [
       "He's the one with the broom. For pity's sake, don't hit the one with the broom.",
       "He's done the second column. He came and fetched me, by the sleeve, to look at it. He'd put a flower on the top.\n\nI've ten thousand years of notes on what that dome used to look like, and I'm the only one alive who's read them. I think that I'm going to have to teach an ogre to read.", None, POOL="isildien"),
     # ------------------------------------------------------------------------------------------------ the tree, the gorge, the mountain
-    q("bronze_teeth", "Losing a Great Deal of Something", "gs_scholar", "great_settlement", 45, 1,
+    q("bronze_teeth", "Gears From the Sky", "gs_scholar", "great_settlement", 45, 1,
       "You'll remember my wall. Every piece on it fell out of the clouds, and I used to say that somebody up there was losing a great deal of something.\n\nThey aren't losing it. I've been a fool. I put them all in the order that they fell in, instead of putting the pretty ones at the top, and they fit. It's one machine. They're sending it down to us, a tooth at a time, and we've been hanging it up as an ornament. I'm missing eight. "
       "The little bronze ones that scuttle about on the Lichen Reach have been picking them up. I think that they're trying to build it as well. I'd like to get there first.",
       [fetch("sky_gear", 8), kill("Lichenwing Moth", 5, "middle_boughs")],
       "Don't put them next to each other in your bag. They start to go round.",
       "There, that's the last of them. Stand back, I'm going to let go of it.\n\nIt's a clock! It's only a clock. It's got the wrong number of hours on it, and it's just struck something.\n\nThe Envoy says that it's very restful. He's asked if he can come and wait in here.", None, POOL="clock"),
-    q("somebodys_name", "Not a Number", "tp_deserter", "thorium_point", 46, 1,
+    q("somebodys_name", "Tallies From the Slave Pens", "tp_deserter", "thorium_point", 46, 1,
       "You'll not know me with my hair grown. I carried slag for the loyalists, and then I carried it for the Thane. I don't carry it for anybody now. I've got a bed, and I've got a key. I lock the door, and then I unlock it again, because I can.\n\nThere are two hundred still down in those pits. The slavers keep them on sticks. You get a notch when you come in, and they cut across it when you're done. I was a notch for six years. "
       "I want the sticks. I don't care about the slavers one way or the other, though I don't suppose that they'll hand them over.",
       [fetch("slave_tally", 6), kill("Dark Iron Slaver", 6, "gorge_rim")],

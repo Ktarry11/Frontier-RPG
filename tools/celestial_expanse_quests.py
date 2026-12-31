@@ -133,7 +133,7 @@ def build():
     A = out.append
 
     # =================================================================================== 1. CRASHFALL
-    A(Q("ceq_what_brought_us_down", "What Brought Us Down", ILAREN, 49, 49, "Crashfall",
+    A(Q("ceq_what_brought_us_down", "What Shot Us Down", ILAREN, 49, 49, "Crashfall",
         "Ilaren Vey watched the light that hit the skiff come up off the islands. The Ward-Spark that still crackles "
         "round the wreck is what's left of it, and it hasn't stopped firing.",
         [k("Ward-Spark", 7)],
@@ -226,7 +226,7 @@ def build():
         "comes down tomorrow. You'll be upriver by then, if you've got any sense."))
 
     # =================================================================================== 2. THE GOLEM FIELDS
-    A(Q("ceq_they_were_lying_still", "They Were Lying Still", IDRIS, 49, 50, "Golemwarden's",
+    A(Q("ceq_they_were_lying_still", "The Golems Are Waking Up", IDRIS, 49, 50, "Golemwarden's",
         "The war-golems lay on these fields for as long as the Aetherians have kept records. Since the seal cracked, "
         "every Waking War-Golem has been getting up, and they're all walking the same way.",
         [k("Waking War-Golem", 8)],

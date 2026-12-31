@@ -50,7 +50,7 @@ QUESTS = [
       [fetch("ship_cutlery", 10), kill("Murloc Brinecaller", 5, "pearl_lagoon")],
       "I don't mind about matching. I do mind about fish forks, but I'll keep it to myself.",
       "Sixty-two places laid, and there's one at the end that's yours, so sit down! I've done a trifle.\n\nThe captain made a speech. She said, 'I promised you Cairns by Tuesday.' And they all shouted, 'Which Tuesday?' They do it every year.", "careless"),
-    q("careless", "Five Minutes and One Second", "pw_young_diver", "pearlwatch", 1,
+    q("careless", "I Can Hold My Breath for Five Minutes", "pw_young_diver", "pearlwatch", 1,
       "I can hold my breath for five minutes. You've heard about it. Everybody's heard about it, I tell them. I've been stuck on five minutes for four years, and Nenek did seven when she was my age, and she never says so, she only looks at the sky and hums.\n\nI know what it is. It's when I get to the edge of the reef, and I see the wall go down, and I think about what's looking up at me. My chest goes. It's got nothing to do with air. "
       "I want to go out to the drop tomorrow, all the way, without a pearl. I'd like it if there was a bit less looking up at me. Just the once, just so that I know if it's me or the sharks.",
       [kill("Reef Shark", 7, "reef_wall"), kill("Banded Sea Krait", 6, "reef_wall")],
@@ -87,7 +87,7 @@ QUESTS = [
       [fetch("unnamed_thing", 8), kill("Fevered Thrumble", 5, "unnamed_shore")],
       "If you catch yourself thinking 'it looks like a', then stop thinking.",
       "There, put it in with the others. No, don't tell me what it reminds you of!\n\nI had a peep last night. I've been a Doorwarden for sixty years, and I've got nine children, and I've never had any trouble at all with names. I looked at one of them, and I thought, well, you're a pebble. And d'you know what, that's where they came from.", "rough_hand"),
-    q("rough_hand", "Six Fingers, One Crossed Out", "cvh_lost_maker", "unfinished_hills", 1,
+    q("rough_hand", "The Last Golem's Helper", "cvh_lost_maker", "unfinished_hills", 1,
       "THE OTHERS ARE LATE. I've kept the dust off. I've been told that I may ask for help, and that it isn't a failing.\n\nThere's a yard, and it's where the first tries are kept. I was instructed to tidy it. I don't think that it's untidy. I think that they were thrown away. I've been looking at them. There's a hand, and it's got six fingers, and one of them's been crossed out, very small, with a chisel. Somebody stood there, and they thought about it. I wasn't told that they thought about it. "
       "Some of it has got up and is walking about with the good stone. I'd like the tries back. I'm going to put them on a shelf, in the order that they were made, and I'm going to write on the shelf, 'LEARNING'.",
       [fetch("first_try", 8), kill("Block-Hauler", 6, "unfinished_hills")],
@@ -99,7 +99,7 @@ QUESTS = [
       [fetch("wish_slip", 8), kill("Fever-Bright Footman", 5, "lantern_provinces")],
       "You mustn't read them. Well, you can read them, everybody does.",
       "I've let them all go. There's a proper current, out there, I'd never been so far. I couldn't see where it goes to.\n\nThere was one for a cat, and it was written twice, and there was one that said, 'The same again, please.' That one's mine. I write it every year. Look, there's a blank one over. Don't tell me what you put.", "stand_here_with_me"),
-    q("stand_here_with_me", "For a Minute", "cvm_soldier", "moon_road", 1,
+    q("stand_here_with_me", "It's Only for the Festival", "cvm_soldier", "moon_road", 1,
       "It's nothing, it's for the festival, you've no need to worry, it's nothing. I've said it to nine hundred people, and I can feel my face doing it.\n\nYou don't look worried, and you don't look as if you believe me either. You're the first one all night. Would you stand here with me again? You did it before. No, you can't have done, I only came on at six. I just thought that you had. "
       "There's something in the trees on the wrong side of the wall. I've reported it, and I've had a note back, and it says that I'm to smile. I'm only nineteen. I'm going to stand in this road until somebody tells me that I can go home. I'd just like for the next ones who come along it to be festival people.",
       [kill("Cracklight Scout", 7, "moon_road"), kill("Eclipse Shade", 7, "moon_road")],
@@ -117,7 +117,7 @@ QUESTS = [
       [kill("Fever-Struck Prowler", 8, "quiet_azeroth"), kill("Fever-Struck Boar", 7, "quiet_azeroth")],
       "If you see somebody, an' you don't know dem, an' dey look like dey been waitin', you bring dem to me.",
       "Nobody come to me. But I tell you somet'in'. About de middle of de night I hear anot'er one, a long way off, on de ot'er side of de river. She's got a lamp, an' she's callin' too.\n\nWe called back an' forth till it got light. I don't know her. I slept all de day, like a baby.", None, POOL="plains"),
-    q("one_star", "Sixth From the Left", "cvt_painter", "stopped_sea", 1,
+    q("one_star", "The Same Sunset Every Night", "cvt_painter", "stopped_sea", 1,
       "I've done eleven hundred of them. It's always the same sunset, and it holds perfectly still for me, and I've never got it right. People say to me, 'Lisette, you've painted it, stop.' But there's a green in it, just above the water, and I can't get the green.\n\nI've worked out why, and it's that it moves! Everything else has stopped, and that one bit moves, it goes very slightly to the left, and it takes about a year. I've put all eleven hundred of them along the beach in a row, and I ran past them, and you can see it. It's a sail. "
       "Somebody's coming in. There's one boat out there that didn't stop. I've been painting it for all this time, and I thought that it was a mistake. The hermits will have it before it gets to the shore. They've had every other one.",
       [kill("Boat Hermit", 8, "stopped_sea"), kill("Stopped Swordfish", 6, "stopped_sea")],
