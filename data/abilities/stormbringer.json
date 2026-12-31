@@ -318,7 +318,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Conjure a storm over the enemy, instantly dealing Nature damage plus additional damage over time.",
+      "description": "Deals Nature damage to an enemy, and more each turn.",
       "_source": "Confirmed screenshot: Lvl 8, Depletes 50 Static, '25 initial Nature damage. Deals an additional 102 Nature damage to enemies in the area over 12 sec.'",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -599,7 +599,7 @@
       "effect_type": "debuff",
       "duration": 1,
       "stat_mods": {},
-      "description": "Send a gust of wind through the enemy line, staggering them and interrupting their current spell cast.",
+      "description": "Interrupts any spell that they're casting.",
       "_source": "Confirmed screenshot: Lvl 16, 'knocking enemies back and interrupting all enemies current spell cast, preventing any spell from that school from being cast for 5 sec.' Knockback translated to N/A in turn-based (no positioning system); interrupt+silence kept as the real mechanical payoff.  Removed dead flag stat_mod(s) ['silenced']: nothing in the engine reads them. The real mechanism is the ability-level is_stun flag, which this ability already carries. Keeping them was the is_aoe trap waiting to happen: data that looks like the mechanism and is not. This engine has exactly one incapacitate mechanic, is_stun, with no separate silence or root category (see StatusEffect.is_stun).",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -817,7 +817,7 @@
       "effect_type": "dispel",
       "duration": 0,
       "stat_mods": {},
-      "description": "Destroys any damage absorption effects and damage immunity effects on an enemy.",
+      "description": "Destroys the shields and immunities on an enemy.",
       "_source": "Confirmed screenshot: Lvl 40 (was Lvl 22), exact mechanic verbatim.",
       "ranks": [
         {
@@ -1538,7 +1538,7 @@
         "hit_rating": 1,
         "spell_hit_rating": 1
       },
-      "description": "Calm the air around your party so their spells and attacks land more often. Does not stack with similar effects.",
+      "description": "",
       "_source": "CoA Wind, free node at 'Requires 4 points in this tree (level 15)': \"Increases chance to hit with all spells and attacks by 1% for you and party and raid members. Does not stack with similar effects.\" CoA's is a passive aura; a Frontier talent cannot reach an ally, so this is the cast that carries it. hit_rating is the one key that lifts both spell and physical hit (Character._recalculate_derived_stats subtracts it from both base miss chances), which is what \"all spells and attacks\" needs. Ranger's Battle Prowess is the shipped precedent for a party hit_rating buff. effect_value is 100 because Ability._apply_effect's buff branch scales every stat_mod by effect_value/100 - a buff authored with effect_value 0 applies its mods as literal zeroes (verified headless; several shipped party buffs on other classes still have this).",
       "target_type": "party",
       "ranks": [
@@ -1789,7 +1789,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Call down a massive bolt of lightning, dealing heavy Nature damage to one enemy.",
+      "description": "Deals Nature damage to an enemy.",
       "ranks": [
         {
           "rank": 1,

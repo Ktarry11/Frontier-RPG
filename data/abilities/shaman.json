@@ -264,7 +264,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "A slow, powerful wave of healing: heals far more for the Mana, but your next turn comes later.",
+      "description": "A slow heal. It heals for more than Lesser Healing Wave, but your next turn comes later.",
       "ranks": [
         {
           "rank": 1,
@@ -338,7 +338,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "A quick wave of healing: less healing and a higher cost for each point healed, but your next turn comes sooner.",
+      "description": "A quick heal. It heals for less than Healing Wave, but your next turn comes sooner.",
       "ranks": [
         {
           "rank": 1,
@@ -1185,7 +1185,7 @@
       "effect_type": "buff",
       "duration": 5,
       "stat_mods": {},
-      "description": "Air totem. Every living party member's melee attacks have a chance to trigger an extra attack (each member rolls independently). Higher ranks proc more often.",
+      "description": "Air totem. Each party member rolls the chance separately.",
       "ranks": [
         {
           "rank": 1,
@@ -1338,7 +1338,7 @@
         "attack_power": 8,
         "armor": 25
       },
-      "description": "Imbue your weapon with the strength of stone: every melee hit deals bonus physical damage and you gain a little Attack Power and Armor. The steady, safe imbue. One imbue per weapon: with a weapon in each hand, you choose which hand it goes on.",
+      "description": "Enchants your weapon. If you're holding two weapons, you choose which one gets it.",
       "ranks": [
         {
           "rank": 1,
@@ -1445,7 +1445,7 @@
       "stat_mods": {
         "spell_power": 12
       },
-      "description": "Imbue your weapon with living flame: every melee hit adds bonus Fire damage and your spells gain Spell Power. Hits harder than Rockbiter but gives no armor. One imbue per weapon: with a weapon in each hand, you choose which hand it goes on.",
+      "description": "Enchants your weapon with Fire damage. If you're holding two weapons, you choose which one gets it.",
       "ranks": [
         {
           "rank": 1,
@@ -1714,7 +1714,7 @@
       },
       "damage_school": "frost",
       "exclusive_group": "shaman_imbue",
-      "description": "Imbue your weapon with biting cold: about a third of your melee hits add a heavy Frost strike and slow the target, and your Frost spells hit harder. The control imbue. One imbue per weapon: with a weapon in each hand, you choose which hand it goes on.",
+      "description": "Enchants your weapon with Frost damage. If you're holding two weapons, you choose which one gets it.",
       "ranks": [
         {
           "rank": 1,
@@ -1798,7 +1798,7 @@
       "effect_type": "buff",
       "duration": 5,
       "stat_mods": {},
-      "description": "Imbue your weapon with the howling wind: your melee hits have a chance to trigger a free extra attack. Higher ranks proc more often. One imbue per weapon: with a weapon in each hand, you choose which hand it goes on.",
+      "description": "Enchants your weapon. If you're holding two weapons, you choose which one gets it.",
       "ranks": [
         {
           "rank": 1,
@@ -1956,7 +1956,7 @@
       "stat_mods": {
         "armor": 200
       },
-      "description": "Earth totem. Hardens the stone around you, sharply raising your Armor for a short time.",
+      "description": "Earth totem. Shields you and raises your Armor.",
       "ranks": [
         {
           "rank": 1,
@@ -2072,7 +2072,7 @@
       "stat_mods": {
         "magic_resistance": 28
       },
-      "description": "Air totem. Grounds incoming magic, sharply increasing your Magic Resistance for a moment.",
+      "description": "Air totem. Protects you from magic.",
       "ranks": [
         {
           "rank": 1,
@@ -2387,7 +2387,7 @@
       "effect_type": "dispel",
       "duration": 0,
       "stat_mods": {},
-      "description": "Removes 1 poison or disease from a friendly target.",
+      "description": "Removes 1 poison or disease from an ally.",
       "ranks": [
         {
           "rank": 1,

@@ -814,7 +814,7 @@ BLURBS.update({
         "specs": [
             ("Requital", "Tank", ["Physical", "Fire", "Frost", "Nature"],
              "Everything you do to him, you get back. In Payback Stance you retaliate against every enemy that hits you, and your temper decides what it turns into: Fire burns a crowd, Frost weakens "
-             "a big hitter, Storm jumps to the others and Stone breaks armor. Everything You Gave Me lets it all go."),
+             "a big hitter, Storm jumps to the others and Stone breaks armor. Full Payback lets it all go."),
             ("Ravager", "Melee damage", ["Physical"],
              "Ravagers build Force with every swing and put all of it into one blow. A finisher leaves a follow-through: for the next two turns your swings carry into a second enemy and cost nothing. "
              "Use a two-hander for the heavy hits, or a weapon in each hand to keep it going longer."),

@@ -152,3 +152,85 @@ def feels(mods, whose="you"):
 
 def _and(words):
     return words[0] if len(words) == 1 else ", ".join(words[:-1]) + " and " + words[-1]
+
+
+# ---- a proc said as a sentence (31 Dec 2026, "would a soft fleshy human say this")
+_EVENT = {"on each weapon swing": "When you attack", "on a critical strike": "When you land a critical strike", "when struck": "When you're hit", "on a killing blow": "When you kill an enemy",
+          "on a dodge": "When you dodge", "on a parry": "When you parry", "when you avoid an attack": "When you dodge or parry", "on a block": "When you block",
+          "when you strike critically": "When you land a critical strike", "when it triggers": None}
+_BASE = {"loses": "lose", "takes": "take", "deals": "deal", "gains": "gain", "heals": "heal", "has": "have", "receives": "receive"}
+
+
+def _clause(bit, own):
+    """One "deals 40 Fire damage" as what comes after "you have a 30% chance to". None when it's in a shape this doesn't know."""
+    import re
+    name, tag = "", ""
+    m = re.match(r"([A-Z][^:]{1,40}): (.+)$", bit)
+    if m:
+        name, bit = m[1], m[2]
+        tag = f" ({name})" if name != own else ""
+    m = re.match(r"([\d,/.]+) (?:(\w+) )?(damage|healing) a turn(.*)$", bit)
+    if m:
+        return (f"deal {m[1]} {m[2] + ' ' if m[2] else ''}damage each turn{m[4]}" if m[3] == "damage" else f"heal for {m[1]} each turn{m[4]}") + tag
+    m = re.match(r"absorbs (.+)$", bit)
+    if m:
+        return f"gain a shield that absorbs {m[1]}{tag}"
+    m = re.match(r"you can't be stunned or controlled(.*)$", bit)
+    if m:
+        return f"become immune to stuns and control effects{m[1]}{tag}"
+    m = re.match(r"your (skills cost|pet deals) (.+)$", bit)
+    if m:
+        return f"make your {m[1].replace('deals', 'deal')} {m[2]}{tag}"
+    m = re.match(r"you (gain|deal|take|lose|heal|have|receive) (.+)$", bit)
+    if m and not re.search(r" and you ", bit):
+        return f"{m[1]} {re.sub(r' and your skills cost', ' and make your skills cost', m[2])}{tag}"
+    m = re.match(r"(the target|the attacker|that ally) (\w+) (.+)$", bit)
+    if m and m[2] in _BASE:
+        rest = re.sub(r"\band (loses|takes|deals|gains|heals|receives)\b", lambda x: "and " + _BASE[x[1]], m[3])
+        return f"make {m[1]} {_BASE[m[2]]} {rest}{tag}"
+    if name:
+        return None
+    for old, new in ((r"^deals ", "deal "), (r"^heals you for ", "heal yourself for "), (r"^adds ([\d/.]+%) of the hit as extra damage$", r"deal \1 extra damage"), (r"^you strike an extra time$", "attack again at once"),
+                     (r"^restores ", "restore "), (r"^heals the ", "heal the "), (r"^gives a ", "gain a "), (r"^takes ", "take "), (r"^resets ", "reset "), (r"^casts ", "cast "),
+                     (r"^splashes ([\d/.]+%) of the healing to (.+)$", r"heal \2 for \1 of the amount"), (r"^splashes ([\d/.]+%) of the damage to (.+)$", r"deal \1 of the damage to \2"),
+                     (r"^stuns ", "stun "), (r"^applies ", "apply ")):
+        if re.search(old, bit):
+            return re.sub(old, new, bit)
+    return None
+
+
+import re as _re  # noqa: E402
+_TWO_PART = _re.compile(r"\b(Mechsuit|Build|Engraving|Word|Oath|Tattoos|Sigil|Invocation|Raise|Call|Summon|Animate|Curse|Vow|Aura): ")
+
+
+def proc_sentence(text, own=""):
+    """"30% chance when you deal damage: deals 139 Arcane damage; Resonance: you gain 1% haste for 3 turns (once a turn at most)." ->
+    "When you deal damage, you have a 30% chance to deal 139 Arcane damage and gain 1% haste for 3 turns (Resonance). This can happen once a turn." """
+    import re
+    text, whole = _TWO_PART.sub("\\1\x01", text or ""), text            # "Mechsuit: Laser Beam" is one name
+    m = re.match(r"(?:([\d/.]+%) chance )?((?:when|on|When|On) [^:]+?)(?: \(x([\d.]+) on a crit\))?: (.+?)(?: \((once a turn at most|at most once every (\d+) turns)\))?\.$", text or "")
+    if not m:
+        return whole
+    odds, when, crit, rest, limit, every = m.groups()
+    when = when[0].lower() + when[1:]
+    if when in _EVENT:
+        event = _EVENT[when]
+    elif when.startswith("on a critical strike with "):
+        event = f"When you land a critical strike with {when[26:]}"
+    elif when.startswith("when "):
+        event = "W" + when[1:]
+    else:
+        event = next((v + when[len(k):] for k, v in _EVENT.items() if v and when.startswith(k + " in ")), None)
+    if event and event.endswith("in your Mechsuit"):
+        event = event.replace(" in your Mechsuit", " while in your Mechsuit")
+    if not event:
+        return whole
+    does = [_clause(b, own) for b in rest.split("; ")]
+    if None in does:
+        return whole
+    an = "an" if odds and re.match(r"(8|11%|18%|11/|18/)", odds) else "a"
+    out = f"{event}, you {'have ' + an + ' ' + odds + ' chance to ' if odds else ''}{_and(does)}."
+    if crit:
+        out += f" A critical strike makes that chance {crit} times higher."
+    out = out.replace("\x01", ": ")
+    return out + ("" if not limit else " This can happen once a turn." if not every else f" This can happen once every {every} turns.")

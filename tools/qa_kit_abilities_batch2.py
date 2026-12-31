@@ -5,26 +5,26 @@ Kyle, 12 Nov: "For dead keys (character recruit abilities) we should ensure they
 say."
 
 Three needed something new:
-  Kesten Ambrose   Reading His Own Entry            "spends 15% of his health" - it was free
-  Karim Haddad     The Fastest Route to Being Useful "spends 20% of his health" - it was free
+  Kesten Ambrose   Read His Own File            "spends 15% of his health" - it was free
+  Karim Haddad     Get Stuck In "spends 20% of his health" - it was free
   Callum Reid      You're Enormous                  "Does not work on bosses" - it did
-  Fiona Strachan   Unbearable Until Somebody Checks "Does not work on bosses" - it did
+  Fiona Strachan   Demand an Answer "Does not work on bosses" - it did
   Gianluca Ferri   A Running Commentary             "enemies target Gianluca first" - they did not
 
 Five did nothing at all and now have the mechanic they describe:
   Hana Tamihana    Read the Break                   first hit on each ally lands 40% lighter
-  Hana Tamihana    Never Turn Your Back On It       overhealing becomes a shield (cap 30%)
+  Hana Tamihana    Overflow       overhealing becomes a shield (cap 30%)
   Silas Vance      The Retainer                     that enemy cannot damage Silas
   Callum Reid      Professional Development         half damage from a repeat of the same school
-  Ivan Petrov      He Never Hit One                 +15% (its friendly-fire half is gone: there is none)
+  Ivan Petrov      Pick Your Ground                 +15% (its friendly-fire half is gone: there is none)
 
 Six were marked as broken in the data and are checked here to be working, because the engine
 caught up with them (monsters read a damage-dealt percentage; an area effect is aimed at a
 row; expertise and spell penetration are read):
   Pieter Malan     Exclusion Zone, Shouted At By Thousands
-  Gianluca Ferri   Defused More Fights With a Joke
-  Adrián Mendoza   The Least Popular Person on the Field
-  Carolina Santos  Feel the Bottom
+  Gianluca Ferri   Good Joke
+  Adrián Mendoza   Least Popular Man on the Field
+  Carolina Santos  Sure Footing
   Sondre Haugen    Control, Not Power
 """
 import json
@@ -90,8 +90,8 @@ def main():
         return eng
 
     # --- health costs ---------------------------------------------------------------------
-    for who, title, pct in (("Kesten Ambrose", "Reading His Own Entry", 15),
-                            ("Karim Haddad", "The Fastest Route to Being Useful", 20)):
+    for who, title, pct in (("Kesten Ambrose", "Read His Own File", 15),
+                            ("Karim Haddad", "Get Stuck In", 20)):
         c, ab = kit(who, title)
         if not ab:
             continue
@@ -107,26 +107,26 @@ def main():
         check(c2.current_health >= 1, f"{title} killed its caster at 5 health")
 
     # --- does not work on bosses ----------------------------------------------------------
-    c, ab = kit("Callum Reid", "You're Enormous")
+    c, ab = kit("Callum Reid", "Look How Big You Are")
     if ab:
         grunt, boss = mob(), mob(boss=True)
         ok, msg = ab.use(c, [grunt, boss], free=True)
         taunted = {t for (t, amt, flag) in (ab._last_threat_events or []) if amt >= 500}
         check(ok and grunt in taunted, f"You're Enormous did not pull an ordinary enemy ({msg})")
         check(boss not in taunted, "You're Enormous pulled a boss; its text says it does not work on bosses")
-        c, ab = kit("Callum Reid", "You're Enormous")
+        c, ab = kit("Callum Reid", "Look How Big You Are")
         mana = (c.current_mana, c.current_energy)
         ok, msg = ab.use(c, [mob(boss=True)])
         check(not ok and "does not work" in str(msg), f"You're Enormous at a lone boss: ok={ok} {msg!r}")
         check((c.current_mana, c.current_energy) == mana and ab.is_available(), "a refused You're Enormous still cost something")
 
-    c, ab = kit("Fiona Strachan", "Unbearable Until Somebody Checks")
+    c, ab = kit("Fiona Strachan", "Demand an Answer")
     if ab:
         grunt = mob()
         ok, msg = ab.use(c, grunt, free=True)
         check(ok and grunt.get_status_stat_mod("damage_dealt_pct") == -20, f"Unbearable: target's damage is {grunt.get_status_stat_mod('damage_dealt_pct')}% ({msg})")
         check(any(t is grunt and amt >= 500 for (t, amt, flag) in (ab._last_threat_events or [])), "Unbearable did not taunt its target")
-        c, ab = kit("Fiona Strachan", "Unbearable Until Somebody Checks")
+        c, ab = kit("Fiona Strachan", "Demand an Answer")
         boss = mob(boss=True)
         ok, msg = ab.use(c, boss)
         check(not ok and not boss._effects(), f"Unbearable landed on a boss ({msg})")
@@ -148,7 +148,7 @@ def main():
             check(eng.highest_threat_target(f) is c, f"after A Running Commentary an enemy still targets {getattr(eng.highest_threat_target(f), 'name', None)}")
         check(c.get_status_stat_mod("physical_damage_taken_pct") == -20, "A Running Commentary: no damage reduction on Gianluca")
 
-    c, ab = kit("Gianluca Ferri", "Defused More Fights With a Joke")
+    c, ab = kit("Gianluca Ferri", "Good Joke")
     if ab:
         foes = [mob(), mob(row="back"), mob()]
         ok, msg = ab.use(c, foes, free=True)
@@ -175,7 +175,7 @@ def main():
               f"Shouted At By Thousands: threat {c.get_status_stat_mod('threat_generation_pct')}, magic taken {c.get_status_stat_mod('magic_damage_taken_pct')}")
 
     # --- Adrián ---------------------------------------------------------------------------
-    c, ab = kit("Adrián Mendoza", "The Least Popular Person on the Field")
+    c, ab = kit("Adrián Mendoza", "Least Popular Man on the Field")
     if ab:
         foes = [mob(), mob(row="back"), mob()]
         ok, msg = ab.use(c, foes, free=True)
@@ -183,7 +183,7 @@ def main():
         check(ok and all(id(f) in taunted for f in foes), f"The Least Popular Person pulled {len(taunted)} of {len(foes)} enemies ({msg})")
 
     # --- Carolina -------------------------------------------------------------------------
-    c, ab = kit("Carolina Santos", "Feel the Bottom")
+    c, ab = kit("Carolina Santos", "Sure Footing")
     if ab:
         def swings(caster):
             foe = mob()
@@ -199,7 +199,7 @@ def main():
         c._recalculate_derived_stats()
         after = swings(c)
         check(before < 340, f"rig: without the buff {before} of 400 swings landed on a 45% avoidance target")
-        check(ok and after == 400, f"Feel the Bottom: {after} of 400 swings landed; none should be dodged or parried")
+        check(ok and after == 400, f"Sure Footing: {after} of 400 swings landed; none should be dodged or parried")
 
     # --- Sondre ---------------------------------------------------------------------------
     c, ab = kit("Sondre Haugen", "Control, Not Power")
@@ -263,7 +263,7 @@ def main():
         check(sum(hits(bystander, held, 5)) > 0, "The Retainer stopped the enemy hurting someone else")
 
     # Callum - Professional Development: half damage from a repeat of the same school
-    c, ab = kit("Callum Reid", "Professional Development")
+    c, ab = kit("Callum Reid", "Learn From Mistakes")
     if ab:
         foe = mob()
         plain = hits(c, foe, 1, school="fire")[0]
@@ -274,8 +274,8 @@ def main():
         check(abs(fire2 / plain - 0.5) < 0.03, f"Professional Development: a repeated fire hit was {fire2 / plain:.2f}x, want 0.50x")
         check(abs(fire3 - plain) <= 2, f"Professional Development: fire after frost was {fire3}; the school changed, so no reduction")
 
-    # Hana - Never Turn Your Back On It: overheal becomes a shield, capped
-    c, ab = kit("Hana Tamihana", "Never Turn Your Back On It")
+    # Hana - Overflow: overheal becomes a shield, capped
+    c, ab = kit("Hana Tamihana", "Overflow")
     if ab:
         ally = Character("Ally", "Warrior", 60)
         party = Party(c)
@@ -302,12 +302,12 @@ def main():
         ally.take_damage(50, "fire", attacker_level=60, attacker=mob())
         check(ally.current_health == before, "the overheal shield did not absorb a small hit")
 
-    # Ivan - He Never Hit One: +15%, and no promise about friendly fire
-    c, ab = kit("Ivan Petrov", "He Never Hit One")
+    # Ivan - Pick Your Ground: +15%, and no promise about friendly fire
+    c, ab = kit("Ivan Petrov", "Pick Your Ground")
     if ab:
         ok, msg = ab.use(c, c, free=True)
-        check(ok and c.get_status_stat_mod("damage_dealt_pct") == 15, f"He Never Hit One: damage bonus is {c.get_status_stat_mod('damage_dealt_pct')} ({msg})")
-        check("ally" not in by_name["He Never Hit One"]["description"].lower(), "He Never Hit One still talks about not hitting allies - there is no friendly fire")
+        check(ok and c.get_status_stat_mod("damage_dealt_pct") == 15, f"Pick Your Ground: damage bonus is {c.get_status_stat_mod('damage_dealt_pct')} ({msg})")
+        check("ally" not in by_name["Pick Your Ground"]["description"].lower(), "Pick Your Ground still talks about not hitting allies - there is no friendly fire")
 
     left = sum(1 for a in by_name.values() if str(a.get("engine", "")).startswith("needs"))
     print(f"16 abilities checked. Kit abilities still marked as needing engine work: {left}")

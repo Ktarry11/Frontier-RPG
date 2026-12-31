@@ -724,7 +724,7 @@ class Ability:
         #: Spec: {"mode": "...", "amount": 30}
         self.dynamic_resist = dict(dynamic_resist) if dynamic_resist else None
         #: An all-enemies effect that lands only on the commonest KIND of creature among them
-        #: (world/creature_types.py) - Kesten's "He Catalogues": name a kind, and everything
+        #: (world/creature_types.py) - Kesten's "Catalogue the Enemy": name a kind, and everything
         #: of that kind is easier to hurt.
         self.same_kind_only = bool(same_kind_only)
         #: The caster drops off every enemy's threat table - except a boss's. Applied by the
@@ -1505,7 +1505,8 @@ class Ability:
                 bits += f". {_pp['charges']} charges"
             lines.append(bits + ".")
         elif _pp and self.effect_type in ("buff", "debuff"):
-            _ptxt = self.proc_summary(caster)
+            from combat.talent_words import proc_sentence
+            _ptxt = proc_sentence(self.proc_summary(caster), self.name)
             if _ptxt:
                 lines.append(_ptxt)
         if self.effect_type in ("buff", "debuff") and self.stat_mods:
@@ -1671,7 +1672,7 @@ class Ability:
             each = " each" if aoe != 1.0 else ""
             if self.absorb or self.absorb_pct_max_health:
                 who = " on an ally" if self.target_type == "ally" else (" on each ally" if self.target_type == "party" else "")
-                return f"Absorbs about {self.shield_amount(caster)} damage{who} for {max(1, self.talented_duration(caster))} turns with your gear"
+                return f"Absorbs about {self.shield_amount(caster)} damage{who} for {(_t := max(1, self.talented_duration(caster)))} turn{'s' if _t != 1 else ''} with your gear"
             if et in ("damage", "ranged_damage"):
                 # the same pipeline the strike uses (combat/weapon_damage.py), at the weapon's average roll
                 from combat import weapon_damage as _WD
@@ -1761,6 +1762,9 @@ class Ability:
           - a long buff's "for N turns" goes: it lasts thirty minutes, which the line above already says"""
         import re
         desc = self.description or ""
+        if self.effect_type == "summon_pet" and self.summon_pet_template:
+            from combat.pet_templates import summon_says
+            desc = summon_says(self.summon_pet_template) or desc
         if not desc:
             return ""
         if self.effect_type in ("buff", "debuff") and self.stat_mods and re.search(r"[+-]\d", desc):
@@ -1833,14 +1837,18 @@ class Ability:
             "heal": "Heals", "hot": "Heals",
             "buff": "Strengthens", "debuff": "Weakens",
             "dispel": "Removes an effect from", "revive": "Revives",
-            "summon_pet": "Summons an ally for", "restore_resource": "Restores resource to",
+            "restore_resource": "Restores resource to",
             "shapeshift": "Changes the form of",
             "tank_stance": "Changes the stance of",
             "damage_and_heal": "Damages", "damage_and_restore_mana": "Damages",
             "reset_cooldowns": "Resets cooldowns for",
-            "enable_instant_cast": "Grants an instant cast to",
             "totem_loadout": "Sets the totems of",
         }.get(self.effect_type)
+        # A buff's stats are on the line above and who it's for is under the name, so all that's left to say is how long it lasts. "Strengthens you; lasts 3 turns"
+        # said nothing twice (31 Dec 2026). A dispel's own words say what it takes off.
+        if self.effect_type in ("buff", "debuff") or (self.description and self.effect_type in (
+                "dispel", "damage", "spell_damage", "ranged_damage", "dot", "spell_dot", "heal", "hot", "damage_and_heal", "damage_and_restore_mana")):
+            verb = None
         line = f"{verb} {who}" if verb else ""
         # HOW MUCH (Kyle, 23 Dec 2026: "Also values. Like what % increase?"): "Restores resource to you" and "Revives one ally" said neither
         if self.effect_type == "restore_resource":
@@ -1855,11 +1863,13 @@ class Ability:
                     line += f" ({int((caster.get_resource_max(pool) or 0) * share / 100.0)})"
         elif self.effect_type == "revive" and self.effect_value:
             line += f" with {self.effect_value:.0f}% health"
-        if (self.effect_type in ("damage", "ranged_damage") and not self.effect_value):
+        if verb and self.effect_type in ("damage", "ranged_damage") and not self.effect_value:
             line += " with your weapon"
-        if self.effect_type == "hot":
+        if verb and self.effect_type == "hot":
             line += " over time"
-        if self.effect_type == "damage_and_heal":
+        if not verb:
+            pass
+        elif self.effect_type == "damage_and_heal":
             line += " and heals you"
         elif self.effect_type == "damage_and_restore_mana":
             line += " and restores your mana"
@@ -1869,7 +1879,7 @@ class Ability:
             # a long buff carries between fights and never runs down (see buff_scope in __init__); its `duration` is never
             # counted, so "lasts 5 turns" on Flametongue was simply wrong
             extras.append("lasts until you log out")
-        elif self.duration and self.effect_type in ("buff", "debuff", "dot", "spell_dot", "hot"):
+        elif self.duration and (self.effect_type in ("buff", "debuff") or verb and self.effect_type in ("dot", "spell_dot", "hot")):
             # the talented length, the same one the cast and the estimate use (Kyle, 3 Dec 2026: Accelerated
             # Recovery said "over 5 turns" and "over 8 turns" in one tooltip)
             _d = self.talented_duration(caster) if caster is not None else self.duration
@@ -1880,14 +1890,19 @@ class Ability:
         if getattr(self, "unique_target", False):
             extras.append("one ally at a time")
         if self.is_stun:
-            extras.append("stuns")
+            _d = self.talented_duration(caster) if caster is not None else self.duration
+            if self.effect_type in ("buff", "debuff"):
+                extras = [x for x in extras if not x.startswith("lasts ")]
+                line = f"Stuns {who}" + (f" for {_d} turn{'s' if _d != 1 else ''}" if _d and _d < 1000 else "")
+            else:
+                extras.append("stuns")
         if self.absorb or self.absorb_pct_max_health:
             extras.append("absorbs damage")
         # (the form it needs has its own line under the name now: form_requirement_text)
         if self.requires_ranged_weapon:
             extras.append("requires a ranged weapon")
         if self.execute_threshold_pct:
-            extras.append(f"only below {self.execute_threshold_pct}% health")
+            extras.append(f"can only be used on enemies below {self.execute_threshold_pct}% health")
         if extras:
             line = (line + "; " if line else "") + ", ".join(extras)
         return line[0].upper() + line[1:] if line else ""
@@ -3340,7 +3355,7 @@ class Ability:
         # Three things a recruit's heal can say about WHO it lands on.
         if self.auto_lowest_ally and party:
             living = [m for m in getattr(party, "members", party) if m is not None and m.is_alive()]
-            # A skill that takes a hit FOR someone (Hugo's "The Save He Never Saw": damage_share) never picks its own
+            # A skill that takes a hit FOR someone (Hugo's "Diving Save": damage_share) never picks its own
             # caster: with the whole party unhurt, the first name in the list won the tie, and that was Hugo, so he
             # dove in front of himself. A tie now goes to whoever was clicked.
             if getattr(self, "damage_share", None):
@@ -3434,7 +3449,7 @@ class Ability:
         if self.health_cost_pct > 0 and hasattr(caster, "current_health"):
             price = int(getattr(caster, "health", 0) * self.health_cost_pct / 100.0)
             caster.current_health = max(1, caster.current_health - price)
-            # health_buys_mana: the blood paid comes back as mana (Ryan Murphy, "Pays On Time").
+            # health_buys_mana: the blood paid comes back as mana (Ryan Murphy, "Blood Payment").
             if getattr(self, "health_buys_mana", False) and getattr(caster, "mana", 0) > 0:
                 caster.current_mana = min(caster.mana, caster.current_mana + price)
                 self._health_turned_to_mana = price
@@ -3805,10 +3820,10 @@ class Ability:
     armor_ignore_pct = 0.0
     #: Extra effect, in points, against a target at NO health, scaling in a straight line
     #: from nothing at full health. 100 on a heal is "up to double at critical" (Ama Boateng,
-    #: "The Arithmetic"); 80 on an attack is "20% more for every 25% missing" (Bashir Khalidi).
+    #: "Worst First"); 80 on an attack is "20% more for every 25% missing" (Bashir Khalidi).
     missing_health_bonus_pct = 0.0
     #: Share of the damage this cast deals that is given, as healing, to the most wounded
-    #: living ally (Imelda Salonga, "She Hits Things and Her People Get Better": 80).
+    #: living ally (Imelda Salonga, "Healing Punch": 80).
     heals_lowest_ally_pct = 0.0
     #: Share of the damage this cast deals that heals the CASTER, in points: a drain (Drain Life: 100).
     drains_pct = 0.0
@@ -3875,16 +3890,16 @@ class Ability:
     heals_dispelled_damage = False     # a removed poison heals for what it would have dealt
     damage_per_dispel = False          # each buff stripped from an enemy hurts it
     #: After the cast, every living ally is healed for this share of their own maximum health
-    #: (Marco Rossi, "He Fixes Other Things": the small heal that comes with the cleanse).
+    #: (Marco Rossi, "Quick Fixes": the small heal that comes with the cleanse).
     heals_party_pct_max = 0.0
-    #: The target takes their next turn at once (Berat Yilmaz, "A Frightened Patient Moves").
+    #: The target takes their next turn at once (Berat Yilmaz, "Back on Your Feet").
     grants_turn = False
     always_crits = False
     crits_if_target_has = None
     exclusive_per_caster = False
     health_buys_mana = False
     #: The caster is stunned for this many of their own turns after the cast (Sondre Haugen,
-    #: "Something He Had Not Asked For").
+    #: "Uncontrolled Surge").
     self_stun_turns = 0
     #: A heal that brings the target up by exactly this share of their maximum health, however
     #: little the base heal did (Hana Tamihana: "heals them for 60% of their maximum").
@@ -3919,7 +3934,7 @@ class Ability:
     #: Caster and target trade rows for the rest of the fight (Dan Okafor, "Shift Change").
     swaps_rows = False
     #: A dispel that deals what was LEFT of the effect it removed to whoever put it there
-    #: (Esteban's "He Asks. Every Time.").
+    #: (Esteban's "Ask First, Then Cut").
     returns_dispelled_damage = False
     #: A "pet"-targeted ability that reaches every pet in the party, not only the caster's.
     party_pets = False
@@ -6269,7 +6284,7 @@ class Ability:
                 # the generic line and printed the same contentless
                 # "weakens X with Y ()" that branch exists to prevent -
                 # which is exactly what Fiona's "Unbearable Until Somebody
-                # Checks" and Vuk's "Too Irritated to Leave It Alone" did
+                # Checks" and Vuk's "Really Annoyed" did
                 # the moment they were given a real taunt flag.
                 if not mod_text and (mods or {}).get("taunt"):
                     if is_aoe and len(recipients) > 1:

@@ -387,7 +387,7 @@
       "effect_type": "dispel",
       "duration": 0,
       "stat_mods": {},
-      "description": "Cure a poison effect on the target, and again over the next few turns.",
+      "description": "Removes a poison from an ally, and again for the next few turns.",
       "_source": "Confirmed screenshot: Lvl 16, 'Cure 1 poison effect on the target, repeating every 4 seconds for 12 sec.'",
       "target_type": "ally",
       "ranks": [
@@ -488,7 +488,7 @@
         "spirit": 4,
         "stamina": 4
       },
-      "description": "Increase the friendly target's Armor and all primary stats. Does not stack with similar effects.",
+      "description": "Increase an ally's Armor and all primary stats. Does not stack with similar effects.",
       "_source": "Confirmed screenshot: Lvl 20, '+105 Armor and all primary stats by 4. Lasts 30 min.'",
       "target_type": "party",
       "ranks": [
@@ -604,7 +604,7 @@
       "effect_type": "buff",
       "duration": 30,
       "stat_mods": {},
-      "description": "Activate Debilitating Venom: your casts have a chance to inject a target and nearby enemies with a crippling venom that slows them.",
+      "description": "",
       "_source": "Confirmed screenshot: Lvl 8, 'giving your casts a 30% chance to inject a target and enemies around them with a crippling venom that slows their movement speed by 40% for 8 sec.' Part of the Venom family (Debilitating/Rejuvenating/Nullifying/Blight). Kyle (Oct 2026): leaving this strictly 1-Venom-at-a-time rather than building real WoW's 2-simultaneous-Venoms slot system - 'it's our game.' 2hr real-world duration modeled as a 30-min WoW-buff-style duration per project convention (matches Rounds/other long buffs). Wired a real proc during the DPS niche audit (was pure flavor text with no proc payload at all until now) - the nearby-enemies part of the tooltip is modeled as single-target for now, same scope limit Mending Mist's party-HoT already flags (no clean AoE-debuff-from-a-buff-proc pathway yet); applies a genuine 40%-movement-slow-flavored debuff (modeled as a Haste-reduction stat_mod, this engine's real stand-in for 'slows them' with no positioning/speed system) rather than a no-op.",
       "target_type": "self",
       "ranks": [
@@ -643,7 +643,7 @@
       "effect_type": "buff",
       "duration": 30,
       "stat_mods": {},
-      "description": "Activate Rejuvenating Venom: your casts have a chance to heal your most wounded ally.",
+      "description": "",
       "_source": "Confirmed screenshot: Lvl 14 (was Lvl 1), 'giving your casts a 20% chance to heal a random ally within 30 yds of your target for 2 over 6 sec.' Part of the Venom family. Kyle (Oct 2026): leaving this strictly 1-Venom-at-a-time, not real WoW's 2-simultaneous slots - 'it's our game.' Wired a real proc during the DPS niche audit (was pure flavor text with no proc payload at all). Kyle also asked for this to be a real smart heal (lowest-HP-% ally), same mechanic Cryotherapist's talents already use, rather than a true random pick - new `smart_heal` proc field added to fire_proc_trigger specifically for this, reusing Ability._lowest_hp_ally's exact selection logic (ported, since that method lives on Ability and this fires from the Character/StatusEffect side).",
       "target_type": "self",
       "ranks": [
@@ -726,7 +726,7 @@
       "effect_type": "buff",
       "duration": 30,
       "stat_mods": {},
-      "description": "Activate Blight Venom: your harmful spells and abilities have a chance to poison an enemy.",
+      "description": "",
       "_source": "Confirmed screenshot: level not shown in this tooltip crop, estimated. 'giving your harmful spells and abilities a 30% chance to poison an enemy dealing 26 Shadow Damage over 6 sec.' Part of the Venom family. Kyle (Oct 2026): leaving this strictly 1-Venom-at-a-time, not real WoW's 2-simultaneous slots - 'it's our game' (supersedes the old _implementation_note below, kept for history). Wired a real proc during the DPS niche audit (was pure flavor text with no proc payload at all) - trigger is on_damage_cast specifically (not on_damage_or_heal_cast like the other 3 Venoms), matching 'harmful spells and abilities' in the real tooltip, which should NOT fire off a Rejuvenating-Venom-style heal cast.",
       "target_type": "self",
       "ranks": [

@@ -28,7 +28,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A powerful melee strike that deals additional damage.",
+      "description": "Deals Physical damage to an enemy.",
       "ranks": [
         {
           "rank": 1,
@@ -932,7 +932,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.4
       },
-      "description": "Requires Defensive Stance. Drastically reduces damage taken for a short time.",
+      "description": "",
       "ranks": [
         {
           "rank": 1,
@@ -1076,7 +1076,7 @@
       "effect_type": "restore_resource",
       "duration": 0,
       "stat_mods": {},
-      "description": "Generates Rage and grants immunity to Fear for a short time.",
+      "description": "Generates Rage and makes you immune to fear.",
       "ranks": [
         {
           "rank": 1,
@@ -1103,7 +1103,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals damage to all nearby enemies. Requires ['Berserker'] Form.",
+      "description": "Deals damage to all nearby enemies.",
       "ranks": [
         {
           "rank": 1,
@@ -1141,7 +1141,7 @@
       "stat_mods": {
         "hit_chance_spell": -70
       },
-      "description": "A brutal pummel that disrupts the target, heavily reducing their spell hit chance for 1 turn.",
+      "description": "Interrupts an enemy's spell.",
       "ranks": [
         {
           "rank": 1,
@@ -1167,7 +1167,7 @@
         "crit_chance_physical": 100,
         "damage_taken_pct": 0.2
       },
-      "description": "Guarantees critical strikes for a short time, at the cost of taking more damage.",
+      "description": "",
       "ranks": [
         {
           "rank": 1,
@@ -1191,7 +1191,7 @@
       "stat_mods": {
         "armor": -60
       },
-      "description": "Weakens the target's Armor for a short time. Generates a large amount of extra threat while you're tanking.",
+      "description": "Lowers an enemy's armor and causes extra threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,

@@ -62,7 +62,7 @@ def main():
         raise KeyError(ability_name)
 
     # ---- Pavlo: an enemy that repeats itself hits softer ----
-    ch, ab, mobs, eng = setup("The Same Four Wars Every Spring")
+    ch, ab, mobs, eng = setup("Seen It Before")
     ok, msg = ab.use(ch, mobs, party=[ch], engine=eng)
     foe = mobs[0]
     # world/difficulty.py scales every open-world monster's output; these abilities act on top
@@ -78,7 +78,7 @@ def main():
     check(outs == [1.0, 0.75, 0.5, 0.5], f"Same Four Wars: output went {outs}, wanted 1.0, 0.75, 0.5, 0.5")
 
     # ---- Imelda: the duel ----
-    ch, ab, mobs, eng = setup("Rules, A Count, Somebody Keeping Time")
+    ch, ab, mobs, eng = setup("Title Fight")
     basic = ch.ability_book.abilities[ch.get_basic_attack_id()]
     mine = basic._damage_multiplier(ch, "physical", mobs[0])
     ok, _ = ab.use(ch, mobs[0], party=[ch], engine=eng)
@@ -93,7 +93,7 @@ def main():
     check(any(ev for ev in (getattr(ab, "_last_threat_events", None) or [])), "Duel: nothing holds the target on her")
 
     # ---- Khalid: the trap ----
-    ch, ab, mobs, eng = setup("Exactly Where He Said He Would Be")
+    ch, ab, mobs, eng = setup("Lie in Wait")
     ok, _ = ab.use(ch, mobs, party=[ch], engine=eng)
     trapped = [m for m in mobs if any(getattr(e, "trap_damage", 0) for e in m.active_effects)]
     check(ok and len(trapped) == 2, f"Trap: laid on {len(trapped)} enemies, wanted the row of 2")
@@ -108,7 +108,7 @@ def main():
     check(ch.current_health < hp_me or any("Kolkar 2" in l for l in eng.combat_log[-3:]), "Trap: the second enemy did not act normally")
 
     # ---- Owen: lapsed buffs come back ----
-    ch, ab, mobs, eng = setup("A Record of the Route")
+    ch, ab, mobs, eng = setup("Retrace the Route")
     ch.apply_status_effect(StatusEffect("t_ward", "Test Ward", EffectType.BUFF, 1, stat_mods={"armor": 50},
                                         real_time_seconds=None))
     for _ in range(3):
@@ -125,32 +125,32 @@ def main():
     check(not any(e.effect_id == "t_ward" for e in ch.active_effects), "Record: brought back a buff that lapsed long ago")
 
     # ---- Marta: her bombs and rockets hit harder (Kyle, 14 Dec 2026: she's Demolition, so no devices) ----
-    ch, ab, mobs, eng = setup("Fixes It Properly")
+    ch, ab, mobs, eng = setup("Factory Reset")
     bomb = next((x for x in ch.ability_book.get_all_abilities()
                  if x.is_learned and x.ability_id in ("tinker_bomb_toss", "tinker_rocket_launcher", "tinker_scrap_shot")), None)
-    check(bomb is not None, "Fixes It Properly: Marta knows no bomb or rocket to test with")
+    check(bomb is not None, "Factory Reset: Marta knows no bomb or rocket to test with")
     if bomb is not None:
         school = getattr(bomb, "damage_school", None) or "fire"
         before = bomb._damage_multiplier(ch, school, mobs[0])
         ok, msg = ab.use(ch, ch, party=[ch], engine=eng)
         held = [e for e in ch.active_effects if e.effect_id == ab.ability_id]
         check(ok and held and held[0].stat_mods.get("damage_dealt_pct") == 20 and held[0].duration == 6,
-              f"Fixes It Properly: not on Marta for 6 turns ({msg!r})")
-        check(bomb._damage_multiplier(ch, school, mobs[0]) > before * 1.15, "Fixes It Properly: her bombs hit no harder")
+              f"Factory Reset: not on Marta for 6 turns ({msg!r})")
+        check(bomb._damage_multiplier(ch, school, mobs[0]) > before * 1.15, "Factory Reset: her bombs hit no harder")
 
     # ---- Gianluca: the right resistance ----
-    ch, ab, mobs, eng = setup("He Already Knew", kinds=("humanoid_caster", "humanoid_caster"))
+    ch, ab, mobs, eng = setup("Knew It Already", kinds=("humanoid_caster", "humanoid_caster"))
     school = ab._anticipated_school(eng)
     ok, _ = ab.use(ch, ch, party=[ch], engine=eng)
     held = next((e for e in ch.active_effects if e.effect_id == ab.ability_id), None)
     check(school and held is not None and held.stat_mods.get(f"{school}_resistance") == 25,
-          f"He Already Knew: casters use {school}, buff gave {held and held.stat_mods}")
-    ch, ab, mobs, eng = setup("He Already Knew", kinds=("beast_basic",))
+          f"Knew It Already: casters use {school}, buff gave {held and held.stat_mods}")
+    ch, ab, mobs, eng = setup("Knew It Already", kinds=("beast_basic",))
     if ab._anticipated_school(eng) is None:
         ab.use(ch, ch, party=[ch], engine=eng)
         held = next((e for e in ch.active_effects if e.effect_id == ab.ability_id), None)
         check(held is not None and held.stat_mods.get("physical_damage_taken_pct") == -10,
-              f"He Already Knew: no magic about, buff gave {held and held.stat_mods}")
+              f"Knew It Already: no magic about, buff gave {held and held.stat_mods}")
 
     print("6 abilities: reuse stacks, duel, trap, lapsed buffs, bombs, anticipated resistance")
     if bad:

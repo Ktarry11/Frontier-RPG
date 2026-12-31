@@ -134,7 +134,7 @@ S = {
 "knight_of_xoroth_defiance": [
  ("Hot Shoes", "d:shieldgore:12; d:melt:12"),
  ("Iron and Brimstone", "g:armor_pct:4; g:block_value_pct:6"),
- ("Come and Try It", "k:sacrificial_circle:2; h:sacrificial_circle:20"),
+ ("Come and Get Me", "k:sacrificial_circle:2; h:sacrificial_circle:20"),
  ("Come Here", "d:chainwhip:22; g:threat_generation_pct:15")],
 "knight_of_xoroth_hellfire": [
  ("Hoofbeats and Sparks", "d:seeking_flame:12; d:hellmaw:12"),

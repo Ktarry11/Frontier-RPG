@@ -10,7 +10,7 @@ would have been very hard to find later:
   cannot miss" became magic_damage_taken_pct -20, which makes him TAKE 20%
   less. A deliberate drawback silently turned into a defensive buff.
 
-  Ivan, "He Never Hit One" - "enemies he cleaves TAKE 15% more damage" became
+  Ivan, "Pick Your Ground" - "enemies he cleaves TAKE 15% more damage" became
   +15% attack power on Ivan. Right number, wrong character, wrong direction.
 
   Imelda, "Ten Fights a Year" - "8% more healing DONE" became

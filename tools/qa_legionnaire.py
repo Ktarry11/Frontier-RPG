@@ -6,7 +6,7 @@ Kyle, 28 Dec 2026: "Remember this tank is a retaliation tank before anything els
 
   1  in Payback Stance every blow is answered, whatever button he pressed, and his temper leaves its mark; without the stance nothing is
   2  a Requital who only ever braces still does about half the damage or better of one who's played well
-  3  the talents that do something by themselves, each with it and without it: Spills Over, Both Ways, Still Here, And the Next One, No Time to Draw, It Keeps Rolling; and The Eye of It
+  3  the talents that do something by themselves, each with it and without it: Overflowing Force, Shield Retaliation, Still Here, Who's Next?, Quick Throw, Keep Rolling; and Storm's Eye
 """
 import os
 import random
@@ -96,18 +96,18 @@ for got in (0, 1):
     was = [f.current_health for f in them[1:]]
     struck(c, en, them[0])
     lost = sum(was) - sum(f.current_health for f in them[1:])
-    check((lost > 0) == bool(got), f"Spills Over {got}: the others lost {lost}")
+    check((lost > 0) == bool(got), f"Overflowing Force {got}: the others lost {lost}")
     if got:
         c.current_rage, was = 80, sum(f.current_health for f in them[1:])
         struck(c, en, them[0])
-        check(sum(f.current_health for f in them[1:]) == was, "Spills Over twice in a turn")
+        check(sum(f.current_health for f in them[1:]) == was, "Overflowing Force twice in a turn")
 
     c, en, them = fight("requital", both_ways=got * .3)
     with D.quiet():
         c.toggle_tank_stance()
     F._put(c, P + "frost_temper", "Frost Temper", 99, c)
     cast(c, en, them[0], "edge_of_the_shield")
-    check(bool(F._has(them[0], F.STATUS["frost"])) == bool(got), f"Both Ways {got}: the mark on what he hits")
+    check(bool(F._has(them[0], F.STATUS["frost"])) == bool(got), f"Shield Retaliation {got}: the mark on what he hits")
 
     c, en, them = fight("requital", still_here=got * .24)
     c.current_health = int(c.health * .3) + 300
@@ -121,21 +121,21 @@ for got in (0, 1):
     ab = c.ability_book.get_ability(P + "executioners_fall")
     with D.quiet():
         F.after_cast(en, c, ab, them[0], {id(them[0]): (them[0], 500)})
-    check((c.current_rage >= 85) == bool(got), f"And the Next One {got}: at {c.current_rage} Force")
+    check((c.current_rage >= 85) == bool(got), f"Who's Next? {got}: at {c.current_rage} Force")
 
     c, en, them = fight("cataclysm", quick_ground=got)
     cast(c, en, them[0], "faultline")
-    check(bool(F._has(c, P + "broken_ground")) == bool(got), f"No Time to Draw {got}: the ground")
+    check(bool(F._has(c, P + "broken_ground")) == bool(got), f"Quick Throw {got}: the ground")
 
     c, en, them = fight("cataclysm", rolls_on=got)
     c.ability_book.get_ability(P + "faultline")._last_crit = True
     cast(c, en, them[0], "faultline")
-    check(F.draws(c) == got, f"It Keeps Rolling {got}: {F.draws(c)} draws")
+    check(F.draws(c) == got, f"Keep Rolling {got}: {F.draws(c)} draws")
 
 c, en, them = fight("cataclysm")
 check(F.draws(c) == 0, "drawn before anything's happened")
-F._put(c, P + "eye_of_it", "The Eye of It", 3, c)
-check(F.draws(c) == 1, "The Eye of It doesn't count as a draw")
+F._put(c, P + "eye_of_it", "Storm's Eye", 3, c)
+check(F.draws(c) == 1, "Storm's Eye doesn't count as a draw")
 
 
 def braces(ch, force, foes):

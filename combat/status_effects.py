@@ -1141,7 +1141,7 @@ class StatusEffectMixin:
                 and getattr(self, "is_boss", False)):
             effect.duration = min(effect.duration, 1)
 
-        # "Gains nothing from any ally's buffs" (Eino, Six Months of Dark): the price of his own.
+        # "Gains nothing from any ally's buffs" (Eino, Polar Night): the price of his own.
         if (effect.effect_type in (EffectType.BUFF, EffectType.HOT) and effect.source_name
                 and effect.source_name != getattr(self, "name", None)
                 and any(getattr(e, "refuses_ally_buffs", False) for e in self._effects())):
@@ -1679,7 +1679,7 @@ class StatusEffectMixin:
 
     def restore_expired_buffs(self, turns=3, limit=None):
         """Put back every turn-based buff that ran out on the holder within their last `turns`
-        turns, at full length. Returns how many. Owen Pryce's "A Record of the Route"."""
+        turns, at full length. Returns how many. Owen Pryce's "Retrace the Route"."""
         now = getattr(self, "_turns_taken", 0)
         back = 0
         for effect, when in list(getattr(self, "_recently_expired", None) or []):

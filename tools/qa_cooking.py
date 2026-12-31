@@ -126,7 +126,7 @@ def main():
         bad.append("a cooked tea cannot be created")
     elif dumplings is not None:
         h2 = Character("Hero", "Warrior", 20)
-        dumplings.use(h2)
+        get_consumable_manager().get_consumable("meal_cooked_trail_dumplings").use(h2)
         tea.use(h2)
         if h2.food_buff is None or getattr(h2, "drink_buff", None) is None:
             bad.append("a meal and a drink don't stack: eating then drinking left only one buff")

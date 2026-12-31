@@ -576,7 +576,7 @@
       "effect_type": "debuff",
       "duration": 1,
       "stat_mods": {},
-      "description": "Interrupt an enemy's spellcasting, school-locking them.",
+      "description": "Interrupt an enemy's spellcasting, silence them.",
       "_source": "Confirmed screenshot: Lvl 18, 'preventing any spell in that school from being cast for 2.50 sec.' Real hard interrupt shared across all 3 specs per the handoff doc.  Removed dead flag stat_mod(s) ['silenced']: nothing in the engine reads them. The real mechanism is the ability-level is_stun flag, which this ability already carries. Keeping them was the is_aoe trap waiting to happen: data that looks like the mechanism and is not. This engine has exactly one incapacitate mechanic, is_stun, with no separate silence or root category (see StatusEffect.is_stun).",
       "ranks": [
         {
@@ -1345,7 +1345,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.1
       },
-      "description": "Regenerate Mana and reduce damage taken for a duration.",
+      "description": "",
       "_source": "CoA handoff doc: 'Regens % max mana; reduces damage taken.' Real numbers not confirmed via a dedicated screenshot. damage_taken_pct in a status stat_mod is a FRACTION: character.py's take_damage adds get_status_stat_mod('damage_taken_pct') to taken_mult undivided, while physical_damage_taken_pct and magic_damage_taken_pct four lines below it in the same method are divided by 100. The convention is per key with no naming rule, so do not generalise from either one. This was -10, which is -1000%: it clamped every hit to 1 damage and made the buff a flat immunity instead of a mitigation cooldown.",
       "target_type": "self",
       "ranks": [
@@ -1773,7 +1773,7 @@
       "effect_type": "spell_dot",
       "duration": 3,
       "stat_mods": {},
-      "description": "Brand an enemy, banking a share of your damage to unleash later. It deals whichever element you are currently Attuned to - Frost, Fire or Arcane.",
+      "description": "Deals the damage of the element you're attuned to: Frost, Fire or Arcane.",
       "_source": "CoA handoff doc: 'Runic Brand banks a % of your damage, unleashes after a delay as Elemental damage; triggers Weapon Engraving on hit.' Real numbers not confirmed via a dedicated screenshot.",
       "ranks": [
         {

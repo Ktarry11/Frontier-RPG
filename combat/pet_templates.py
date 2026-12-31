@@ -365,7 +365,7 @@ PET_TEMPLATES = {
                 "name": "Firebolt",
                 "resource_type": "mana",
                 "cooldown": 0,
-                "effect_type": "spell_damage",
+                "damage_school": "fire", "effect_type": "spell_damage",
                 "duration": 0,
                 "stat_mods": {},
                 "description": "The Imp's only attack - a bolt of Fire damage.",
@@ -470,7 +470,7 @@ PET_TEMPLATES = {
                 "name": "Lash of Pain",
                 "resource_type": "mana",
                 "cooldown": 2,
-                "effect_type": "spell_damage",
+                "damage_school": "shadow", "effect_type": "spell_damage",
                 "duration": 0,
                 "stat_mods": {},
                 "description": "A vicious lash dealing Shadow damage.",
@@ -2049,3 +2049,51 @@ _TREANT = dict(base="wolf", display="Treant", pet_type="druid", level_req=40, ab
 PET_TEMPLATES["treant"] = _talent_summon(**_TREANT)
 PET_TEMPLATES["treant_two"] = _talent_summon(**_TREANT)
 PET_TEMPLATES["treant_three"] = _talent_summon(**_TREANT)
+
+
+# ---- WHAT EACH PET SKILL SAYS (31 Dec 2026)
+# Written from what the skill does, so it's a plain sentence with its numbers and never a note to ourselves.
+def pet_skill_says(a):
+    school = str(a.get("damage_school") or "physical").capitalize()
+    kind, mods, turns = a.get("effect_type"), a.get("stat_mods") or {}, int(a.get("duration") or 0)
+    lasts = f" for {turns} turn{'s' if turns != 1 else ''}"
+    if kind in ("damage", "spell_damage", "ranged_damage", "damage_and_heal", "damage_and_restore_mana"):
+        more = {"damage_and_heal": " and heals your most wounded ally", "damage_and_restore_mana": " and restores Mana"}.get(kind, "")
+        return f"Deals {school} damage to an enemy{more}."
+    if kind == "dot":
+        return f"Deals {school} damage to an enemy each turn{lasts}."
+    if kind == "heal":
+        return "Heals your whole party." if a.get("target_type") == "party" else "Heals your most wounded ally."
+    if kind == "dispel":
+        return "Removes one magic effect from an enemy."
+    if kind == "restore_resource":
+        return "Restores its own Mana."
+    names = {"attack_power": "Attack Power", "stamina": "Stamina", "armor": "Armor", "dodge": "dodge chance", "haste": "haste", "hit_chance_spell": "spell hit chance"}
+    parts = []
+    for k, v in mods.items():
+        if k == "damage_taken_pct":
+            parts.append(f"reduces the damage it takes by {abs(v):.0%}")
+            continue
+        pct = "%" if k in ("dodge", "haste", "hit_chance_spell") else ""
+        whose = "its" if kind == "buff" else "an enemy's"
+        parts.append(f"{'increases' if v > 0 else 'reduces'} {whose} {names.get(k, k.replace('_', ' '))} by {abs(v):g}{pct}")
+    text = " and ".join(parts) + lasts + "."
+    return text[0].upper() + text[1:]
+
+
+for _t in PET_TEMPLATES.values():
+    for _a in _t.get("abilities") or ():
+        _a["description"] = pet_skill_says(_a)
+
+
+def summon_says(template_id):
+    """"Summons a Ghoul to fight beside you. It uses Claw and Leeching Bite."  What a summoning skill says it brings."""
+    t = PET_TEMPLATES.get(template_id)
+    if not t:
+        return None
+    name = t["display_name"]
+    skills = [a["name"] for a in t.get("abilities") or ()]
+    says = [a["description"] for a in t.get("abilities") or ()]
+    lines = [f"Summons {'an' if name[0] in 'AEIOU' else 'a'} {name} to fight beside you."]
+    lines += [f"{n}: {s}" for n, s in zip(skills, says)]
+    return " ".join(lines)

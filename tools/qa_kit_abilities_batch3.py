@@ -6,14 +6,14 @@ say."
 
 Five did nothing beyond a plain hit or heal and now have the mechanic they describe:
   Ama Boateng      The Arithmetic                   heals more the lower the target, to double
-  Bashir Khalidi   Taking Something Apart Correctly +20% per 25% of health the target is missing
-  Tomas Havel      Heavy Things Through Small Gaps  ignores 60% of the target's armour
-  Imelda Salonga   She Hits Things and Her People Get Better   heals the most wounded ally for 80%
-  Giorgi Beridze   Bringing the Herd Down           every enemy counts as front row for 2 turns
+  Bashir Khalidi   Take It Apart +20% per 25% of health the target is missing
+  Tomas Havel      Tight Squeeze  ignores 60% of the target's armour
+  Imelda Salonga   Healing Punch   heals the most wounded ally for 80%
+  Giorgi Beridze   Herd Them In           every enemy counts as front row for 2 turns
 
 Two were marked broken and are not:
-  Pavlo Hryn       By Presence Alone                the party cannot be stunned for 3 turns
-  Freja Lindqvist  The First Ninety Seconds         raises a fallen ally at 25% (the "within two
+  Pavlo Hryn       Steady Presence                the party cannot be stunned for 3 turns
+  Freja Lindqvist  First Ninety Seconds         raises a fallen ally at 25% (the "within two
                                                     turns" clause is gone from its text)
 """
 import json
@@ -88,7 +88,7 @@ def main():
         return before - m.current_health
 
     # --- Ama: the heal grows as the target sinks ------------------------------------------
-    c, ab = kit("Ama Boateng", "The Arithmetic")
+    c, ab = kit("Ama Boateng", "Worst First")
     friend = built.get("Tomas Havel")
     if ab and friend:
         def healed(at):
@@ -112,7 +112,7 @@ def main():
         friend._recalculate_derived_stats()
 
     # --- Bashir: +20% per quarter missing -------------------------------------------------
-    c, ab = kit("Bashir Khalidi", "Taking Something Apart Correctly")
+    c, ab = kit("Bashir Khalidi", "Take It Apart")
     if ab:
         m = mob()
 
@@ -125,7 +125,7 @@ def main():
               f"Taking Something Apart: {half:.0f} at half health against {full:.0f} at full - expected about +40%")
 
     # --- Tomas: ignores 60% of armour -----------------------------------------------------
-    c, ab = kit("Tomas Havel", "Heavy Things Through Small Gaps")
+    c, ab = kit("Tomas Havel", "Tight Squeeze")
     if ab:
         pen = c.armor_penetration_pct
         bare, plated = mob(armor=0), mob(armor=6000)
@@ -141,7 +141,7 @@ def main():
         check(c.armor_penetration_pct == pen, "Heavy Things left Tomas's armour penetration raised after the swing")
 
     # --- Imelda: 80% of the damage heals the most wounded ally ----------------------------
-    c, ab = kit("Imelda Salonga", "She Hits Things and Her People Get Better")
+    c, ab = kit("Imelda Salonga", "Healing Punch")
     a1, a2 = built.get("Ama Boateng"), built.get("Pavlo Hryn")
     if ab and a1 and a2:
         m = mob()
@@ -167,40 +167,40 @@ def main():
         a1.current_health, a2.current_health = a1.health, a2.health
 
     # --- Giorgi: everyone into the front row ----------------------------------------------
-    c, ab = kit("Giorgi Beridze", "Bringing the Herd Down")
+    c, ab = kit("Giorgi Beridze", "Herd Them In")
     if ab:
         back, front = mob(row="back"), mob(row="front")
         eng = CombatEngine(c, front, party=Party(c), enemies=[front, back])
         eng.current_actor = c
         check(rows.row_of(back) == "back", "rig: the back-row boar is not in the back row")
         ok, msg = eng.execute_ability(c, ab.ability_id, front)
-        check(ok, f"Bringing the Herd Down would not cast ({msg})")
-        check(rows.row_of(back) == "front", "Bringing the Herd Down left a back-row enemy in the back row")
-        check(back.row == "back", "Bringing the Herd Down rewrote the enemy's own row, so it will never go back")
+        check(ok, f"Herd Them In would not cast ({msg})")
+        check(rows.row_of(back) == "front", "Herd Them In left a back-row enemy in the back row")
+        check(back.row == "back", "Herd Them In rewrote the enemy's own row, so it will never go back")
         for _ in range(4):
             back.tick_status_effects()
         check(rows.row_of(back) == "back", "the enemy did not return to the back row when the effect ended")
 
     # --- Pavlo: the party cannot be stunned ------------------------------------------------
-    c, ab = kit("Pavlo Hryn", "By Presence Alone")
+    c, ab = kit("Pavlo Hryn", "Steady Presence")
     if ab and a1:
         ab.use(c, [c, a1], party=[c, a1], free=True)
         a1.apply_status_effect(StatusEffect("t_stun", "Stun", EffectType.DEBUFF, 2, is_stun=True,
                                             real_time_seconds=None))
-        check(not a1.is_stunned, "By Presence Alone: an ally was stunned while it held")
+        check(not a1.is_stunned, "Steady Presence: an ally was stunned while it held")
         a1.clear_combat_effects()
         c.clear_combat_effects()
 
     # --- Freja: raises the fallen at a quarter health -------------------------------------
-    c, ab = kit("Freja Lindqvist", "The First Ninety Seconds")
+    c, ab = kit("Freja Lindqvist", "First Ninety Seconds")
     if ab and a1:
         a1.current_health = 0
         ok, msg = ab.use(c, a1, party=[c], free=True)
-        check(ok and a1.is_alive(), f"The First Ninety Seconds did not raise the fallen ({msg})")
+        check(ok and a1.is_alive(), f"First Ninety Seconds did not raise the fallen ({msg})")
         check(abs(a1.current_health - a1.health * 0.25) <= 2,
-              f"The First Ninety Seconds raised at {a1.current_health}/{a1.health}, not 25%")
-        check("two turns" not in by_name["The First Ninety Seconds"]["description"],
-              "The First Ninety Seconds still promises a two-turn window that nothing enforces")
+              f"First Ninety Seconds raised at {a1.current_health}/{a1.health}, not 25%")
+        check("two turns" not in by_name["First Ninety Seconds"]["description"],
+              "First Ninety Seconds still promises a two-turn window that nothing enforces")
         a1.current_health = a1.health
 
     if fails:

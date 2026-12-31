@@ -497,7 +497,7 @@
       "effect_type": "restore_resource",
       "duration": 2,
       "stat_mods": {},
-      "description": "Generate a burst of Mana and Rage, then continue generating both for a short time.",
+      "description": "Generates Mana and Rage.",
       "_source": "Confirmed screenshot: Lvl 10, 'Generates 10% maximum mana and 20 Rage, plus an additional 2 Rage and 3 mana every 2 sec for 10 sec.'",
       "target_type": "self",
       "ranks": [
@@ -528,7 +528,7 @@
       "stat_mods": {
         "threat_generation_pct": 150
       },
-      "description": "Greatly increases the threat you cause for 2 turns.",
+      "description": "",
       "_source": "Confirmed screenshot: Lvl 14, '+150% threat generated.' Real tank cooldown.",
       "target_type": "self",
       "ranks": [
@@ -709,7 +709,7 @@
         "shadow_resistance": 5,
         "arcane_resistance": 5
       },
-      "description": "Increase the friendly target's Armor, all stats, and all resistances.",
+      "description": "Increase an ally's Armor, all stats, and all resistances.",
       "_source": "Confirmed screenshot: Lvl 30, '+150 Armor, +6 all stats, +5 all resistances. Lasts 30 min.' A major raid buff.",
       "target_type": "party",
       "ranks": [
@@ -1331,7 +1331,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A leaping strike that deals bonus damage to a wounded target.",
+      "description": "Deals Physical damage to a wounded enemy.",
       "_source": "Kept from earlier pass - real numbers not yet confirmed via this screenshot batch.",
       "execute_threshold_pct": 50,
       "ranks": [
@@ -1756,7 +1756,7 @@
       "effect_type": "buff",
       "duration": 2,
       "stat_mods": {},
-      "description": "While active, dealing direct damage has a chance to hurl 3 hammers at the target over time.",
+      "description": "",
       "_source": "Confirmed screenshot (earlier session): 'dealing direct damage has a 20% chance to hurl 3 hammers over 2 seconds, each dealing 100 + 32.5% SP + 27.8% AP Physical damage.' Proc mechanic not fully modeled - implemented as a self-buff window.",
       "target_type": "self",
       "ranks": [

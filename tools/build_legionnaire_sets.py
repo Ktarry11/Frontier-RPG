@@ -33,8 +33,8 @@ T1 = {
         # the 2-piece that everybody else who deals damage has pays back a cost, and his swings haven't got one
         "2": {"text": "Your critical strikes have a 25% chance to give 10 Force.",
               "proc": {"trigger": "on_damage_cast", "chance": 25, "icd": 0, "crit_only": True, "grant_resource": {"resource": "force", "amount": 10}}},
-        "4": {"text": "Stave In and Swing Through deal 15% more.", "effects": {f"ability_{P}stave_in_damage": 0.15, f"ability_{P}swing_through_damage": 0.15}},
-        "6": {"text": "Critical strikes with Executioner's Fall and Bring It Down give 15 Force.",
+        "4": {"text": "Heavy Swing and Wide Swing deal 15% more.", "effects": {f"ability_{P}stave_in_damage": 0.15, f"ability_{P}swing_through_damage": 0.15}},
+        "6": {"text": "Critical strikes with Executioner's Fall and Ground Slam give 15 Force.",
               "proc": {"trigger": "on_damage_cast", "chance": 100, "icd": 0, "crit_only": True, "ability_filter": [P + "executioners_fall", P + "bring_it_down"],
                        "grant_resource": {"resource": "force", "amount": 15}}}}),
     "cataclysm": ("Cataclysm", "gladiator", CATACLYSM_WORDS, {

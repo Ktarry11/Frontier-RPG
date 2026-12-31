@@ -5,19 +5,19 @@ Kyle, 12 Nov: "Imagine people playing the game, they experience lower stuff befo
 Every companion below is level 5 to 14.
 
 Ten had no mechanic behind their text and have one now:
-  Esteban Ruiz      The Formalities Removed       heals the lowest ally for 60% of the damage
+  Esteban Ruiz      No Formalities       heals the lowest ally for 60% of the damage
   Esteban Ruiz      Absolute Precision            always critically strikes
-  Marisol Quintero  One More Instrument on a Tray heals the lowest ally for 70% of the damage
-  Marisol Quintero  She Reaches Them Faster       30% more on an ally under half health
-  Marcus Okafor     The Biggest One There Is      costs him 25% of his maximum health
-  Ryan Murphy       Pays On Time                  pays 15% of his health, gets that much mana
-  Silas Vance       Sharper Rules Than Antwerp    only under 30% health, and then triple
+  Marisol Quintero  Surgeon\'s Blade heals the lowest ally for 70% of the damage
+  Marisol Quintero  Fast Hands       30% more on an ally under half health
+  Marcus Okafor     Superstorm      costs him 25% of his maximum health
+  Ryan Murphy       Blood Payment                  pays 15% of his health, gets that much mana
+  Silas Vance       Final Payment    only under 30% health, and then triple
   Diego Salazar     Take a Thing Apart            target's armour -30% for 4 turns
-  Marco Rossi       He Fixes Other Things         heals every ally 5% of their maximum
-  Berat Yilmaz      A Frightened Patient Moves    the healed ally acts at once
+  Marco Rossi       Quick Fixes         heals every ally 5% of their maximum
+  Berat Yilmaz      Back on Your Feet    the healed ally acts at once
 
 Three were already doing what they say (or promised a protection against nothing):
-  Marisol *The Habit of Narrating*, Sophia *A Grammar of This World*, Freja *A Working Pair of Hands*.
+  Marisol *Calm Commentary*, Sophia *Fluent in Magic*, Freja *A Working Pair of Hands*.
 """
 import json
 import os
@@ -93,8 +93,8 @@ def main():
 
     # --- Esteban: the lowest ally is healed for 60% of the damage ---------------------------
     a1, a2 = built.get("Ama Boateng"), built.get("Pavlo Hryn")
-    for who, title, share in (("Esteban Ruiz", "The Formalities Removed", 0.6),
-                              ("Marisol Quintero", "One More Instrument on a Tray", 0.7)):
+    for who, title, share in (("Esteban Ruiz", "No Formalities", 0.6),
+                              ("Marisol Quintero", "Surgeon's Blade", 0.7)):
         c, ab = kit(who, title)
         if ab and a1 and a2:
             m = mob()
@@ -130,7 +130,7 @@ def main():
         check(crits == 30, f"Absolute Precision crit {crits} times in 30")
 
     # --- Marisol: 30% more on an ally under half ------------------------------------------
-    c, ab = kit("Marisol Quintero", "She Reaches Them Faster")
+    c, ab = kit("Marisol Quintero", "Fast Hands")
     friend = built.get("Tomas Havel")
     if ab and friend:
         friend.health = max(friend.health, 10 ** 5)
@@ -142,41 +142,41 @@ def main():
             ab.use(c, friend, party=[c, friend], free=True)
             return friend.current_health - before
         low, high = average(lambda: healed(0.3)), average(lambda: healed(0.7))
-        check(1.2 < low / max(1, high) < 1.4, f"She Reaches Them Faster healed {low:.0f} under half and "
+        check(1.2 < low / max(1, high) < 1.4, f"Fast Hands healed {low:.0f} under half and "
                                               f"{high:.0f} above - expected 30% more")
         friend._recalculate_derived_stats()
 
     # --- Marcus: a quarter of his health, and everybody is hit ----------------------------
-    c, ab = kit("Marcus Okafor", "The Biggest One There Is")
+    c, ab = kit("Marcus Okafor", "Superstorm")
     if ab:
         front, back = mob(), mob(row="back")
         eng = CombatEngine(c, front, party=Party(c), enemies=[front, back])
         eng.current_actor = c
         c.current_health = c.health
         ok, msg = eng.execute_ability(c, ab.ability_id, front)
-        check(ok, f"The Biggest One There Is would not cast ({msg})")
+        check(ok, f"Superstorm would not cast ({msg})")
         paid = c.health - c.current_health
-        check(abs(paid - c.health * 0.25) <= 2, f"The Biggest One There Is cost {paid:.0f} health; 25% is {c.health * 0.25:.0f}")
+        check(abs(paid - c.health * 0.25) <= 2, f"Superstorm cost {paid:.0f} health; 25% is {c.health * 0.25:.0f}")
         check(front.current_health < front.health and back.current_health < back.health,
-              "The Biggest One There Is did not hit every enemy")
+              "Superstorm did not hit every enemy")
         c.current_health = c.health
 
     # --- Ryan: health for mana, one for one ------------------------------------------------
-    c, ab = kit("Ryan Murphy", "Pays On Time")
+    c, ab = kit("Ryan Murphy", "Blood Payment")
     if ab:
         c.current_health, c.current_mana = c.health, 0
         ok, msg = ab.use(c, c, party=[c], free=True)
         paid, got = c.health - c.current_health, c.current_mana
-        check(ok and abs(paid - int(c.health * 0.15)) <= 1, f"Pays On Time cost {paid} health; 15% is {int(c.health * 0.15)}")
-        check(got == min(c.mana, paid), f"Pays On Time paid {paid} health and returned {got} mana")
+        check(ok and abs(paid - int(c.health * 0.15)) <= 1, f"Blood Payment cost {paid} health; 15% is {int(c.health * 0.15)}")
+        check(got == min(c.mana, paid), f"Blood Payment paid {paid} health and returned {got} mana")
         c.current_health = c.health
 
     # --- Silas: nothing above 30%, triple below --------------------------------------------
-    c, ab = kit("Silas Vance", "Sharper Rules Than Antwerp")
+    c, ab = kit("Silas Vance", "Final Payment")
     if ab:
         m = mob()
         ok, msg = ab.use(c, m, party=[c], free=True)
-        check(not ok and m.current_health == m.health, "Sharper Rules Than Antwerp could be used on a healthy enemy")
+        check(not ok and m.current_health == m.health, "Final Payment could be used on a healthy enemy")
 
         def at():
             m.current_health = int(m.health * 0.2)
@@ -201,42 +201,42 @@ def main():
         check(m.armor == 4000, "the armour did not come back after 4 turns")
 
     # --- Marco: everybody gets 5% -----------------------------------------------------------
-    c, ab = kit("Marco Rossi", "He Fixes Other Things")
+    c, ab = kit("Marco Rossi", "Quick Fixes")
     if ab and a1 and a2:
         a1.current_health = int(a1.health * 0.5)
         a2.current_health = 0
         before = a1.current_health
         ab.use(c, [c, a1, a2], party=[c, a1, a2], free=True)
         got = a1.current_health - before
-        check(abs(got - a1.health * 0.05) <= max(2, a1.health * 0.01), f"He Fixes Other Things healed {got:.0f}; "
+        check(abs(got - a1.health * 0.05) <= max(2, a1.health * 0.01), f"Quick Fixes healed {got:.0f}; "
                                                                       f"5% of {a1.health} is {a1.health * 0.05:.0f}")
-        check(a2.current_health == 0, "He Fixes Other Things raised the dead")
+        check(a2.current_health == 0, "Quick Fixes raised the dead")
         a1.current_health, a2.current_health = a1.health, a2.health
 
     # --- Berat: the patient moves -----------------------------------------------------------
-    c, ab = kit("Berat Yilmaz", "A Frightened Patient Moves")
+    c, ab = kit("Berat Yilmaz", "Back on Your Feet")
     if ab and a1:
         from config import TURN_THRESHOLD
         a1.turn_meter = 0.0
         a1.current_health = int(a1.health * 0.5)
         ab.use(c, a1, party=[c, a1], free=True)
-        check(a1.turn_meter >= TURN_THRESHOLD, "A Frightened Patient Moves did not give the ally their turn")
-        check(a1.current_health > int(a1.health * 0.5), "A Frightened Patient Moves did not heal")
+        check(a1.turn_meter >= TURN_THRESHOLD, "Back on Your Feet did not give the ally their turn")
+        check(a1.current_health > int(a1.health * 0.5), "Back on Your Feet did not heal")
         a1.current_health = a1.health
 
     # --- three that were live already --------------------------------------------------------
-    c, ab = kit("Marisol Quintero", "The Habit of Narrating")
+    c, ab = kit("Marisol Quintero", "Calm Commentary")
     if ab and a1:
         ab.use(c, [c, a1], party=[c, a1], free=True)
         taken = a1.get_status_stat_mod("damage_taken_pct")
-        check(taken in (-20, -0.2), f"The Habit of Narrating put damage_taken_pct {taken} on an ally, not -20%")
-        check(a1.get_status_stat_mod("damage_dealt_pct") == -5, "The Habit of Narrating did not cost the party 5% damage")
+        check(taken in (-20, -0.2), f"Calm Commentary put damage_taken_pct {taken} on an ally, not -20%")
+        check(a1.get_status_stat_mod("damage_dealt_pct") == -5, "Calm Commentary did not cost the party 5% damage")
         a1.clear_combat_effects()
         c.clear_combat_effects()
-    c, ab = kit("Sophia Dias", "A Grammar of This World")
+    c, ab = kit("Sophia Dias", "Fluent in Magic")
     if ab:
         ab.use(c, c, party=[c], free=True)
-        check(c.get_status_stat_mod("spell_penetration") >= 30, "A Grammar of This World gave no spell penetration")
+        check(c.get_status_stat_mod("spell_penetration") >= 30, "Fluent in Magic gave no spell penetration")
         c.clear_combat_effects()
     c, ab = kit("Freja Lindqvist", "A Working Pair of Hands")
     if ab and a1:

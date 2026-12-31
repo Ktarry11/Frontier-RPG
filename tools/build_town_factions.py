@@ -128,7 +128,7 @@ ROWS = {
                           "They've given you a place on the shelf. There isn't anything in it. It's only a clean saucer with your name scratched on the bottom, on the fourth row, where it gets a bit of light. They'd like you to be a very long time about it."],
             quest_rep=dict(default=225, boss=250, capstones={}, zones=[], _comment="Per quest, paid by giver (tools/tallows_data.py)."),
             dungeon_rep=dict(per_boss=75, dungeons=["The Dipping House"], _comment="It was everybody's house once. A boss kill pays 75."),
-            kill_rep=dict(_comment=["The King's people, and what the draft's blown in. 10 a kill, to the standing named."], creatures={"King's Snuffer": [10, "revered"], "Draft-Soot": [10, "honored"], "Cold Runoff": [10, "honored"], "Poured Guard": [10, "revered"]})),
+            kill_rep=dict(_comment=["The King's people, and what the draft's blown in. 10 a kill, to the standing named."], creatures={"King's Snuffer": [10, "revered"], "Draft-Soot": [10, "honored"], "Cold Runoff": [10, "honored"], "Wax Guard": [10, "revered"]})),
         honored=[("kpt_drip_catcher", "Drip-Catcher Locket", "neck", "armor", None, "arcane", 34, "It hangs just under your chin, and it's a very small saucer. You'd be surprised how often you need it.")],
         revered=[("kpt_stitchs_spare_sleeve", "Stitch's Spare Sleeve", "wrist", "armor", "leather", "hunter_crit", 46, "It's from the coat. He says that you can have the one sleeve, and that you've got to bring it back."),
                  ("kpt_forty_pocket_vest", "Vest of Forty Pockets", "chest", "armor", "mail", "hunter", 58, "There's something in every one of them. You're allowed to keep whatever's in the ninth."),

@@ -240,7 +240,7 @@ TRASH = [
     ("Harpooner's Empty Quiver", "waist", "mail", "a_crit", "He's still reaching over his shoulder for the next one.", N),
     ("Corked Echo", "ranged", "wand", "c_haste", "You say \"Hello?\" and it says it first.", N),
 ]
-MATERIAL = {"item_id": "unforged_link", "name": "Link That Was Never Forged", "rarity": "rare", "sell_price": 2200, "icon_id": "unforged_link",
+MATERIAL = {"item_id": "unforged_link", "name": "Unforged Chain Link", "rarity": "rare", "sell_price": 2200, "icon_id": "unforged_link",
             "description": "On one night they made it, and on another they didn't. It hasn't decided. It's hot on the side that you're not touching."}
 
 

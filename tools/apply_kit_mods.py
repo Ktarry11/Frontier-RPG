@@ -651,7 +651,7 @@ def main():
     # WITH stat_mods and an effect_value between 1 and 99, so they have been
     # delivering a fraction of their own tooltip since they were authored:
     #
-    #   Ryan Murphy, "Clause by Clause"        30% -> 9%, -40% taken -> -12%
+    #   Ryan Murphy, "Demon's Contract"        30% -> 9%, -40% taken -> -12%
     #   Stelios Dukas, "The Steadiest Person"  15 shadow resist -> 2, and
     #                                          cc_immune 1 -> 0, so the
     #                                          immunity flag was erased

@@ -28,7 +28,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals Fire damage to the target and leaves it burning for a little more over 3 turns.",
+      "description": "Deals Fire damage to an enemy and burns it for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -566,7 +566,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A massive fiery boulder that deals devastating Fire damage.",
+      "description": "Deals Fire damage to an enemy.",
       "ranks": [
         {
           "rank": 1,
@@ -697,7 +697,7 @@
       "stat_mods": {
         "haste": 20
       },
-      "description": "Increases your haste for a short time.",
+      "description": "",
       "ranks": [
         {
           "rank": 1,
@@ -1000,7 +1000,7 @@
       "stat_mods": {
         "hit_chance_spell": -80
       },
-      "description": "Disrupts the target's concentration, heavily reducing their spell hit chance for 1 turn.",
+      "description": "Interrupts an enemy's spell.",
       "ranks": [
         {
           "rank": 1,
@@ -1206,7 +1206,7 @@
       "effect_type": "dispel",
       "duration": 0,
       "stat_mods": {},
-      "description": "Removes 1 curse from a friendly target.",
+      "description": "Removes 1 curse from an ally.",
       "ranks": [
         {
           "rank": 1,

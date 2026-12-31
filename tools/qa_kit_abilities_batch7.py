@@ -71,7 +71,7 @@ def main():
         return ab._damage_multiplier(ch, "physical", foe)
 
     # ---- a monster's attack names its attacker ----
-    ch, ab, mobs, eng = setup("Without Deciding To")
+    ch, ab, mobs, eng = setup("Counter Reflex")
     seen = []
     orig = type(ch).take_damage
     def spy(self, amount, damage_type="physical", attacker_level=None, attacker=None):
@@ -88,14 +88,14 @@ def main():
 
     # ---- Jun-seo: a missed attack is answered ----
     ok, _ = ab.use(ch, ch, party=[ch], engine=eng)
-    check(ok and any(getattr(e, "counter_on_miss", False) for e in ch.active_effects), "Without Deciding To: no counter effect")
+    check(ok and any(getattr(e, "counter_on_miss", False) for e in ch.active_effects), "Counter Reflex: no counter effect")
     ch.dodge = 100.0
     hp = mobs[0].current_health
     slash = next(a for a in mobs[0].abilities if a.kind == "damage")
     slash.turns_remaining = 0
     _, msg = slash.use(mobs[0], ch, engine=eng)
     # Answered, not necessarily landed: the counter is a real attack and can itself miss.
-    check("Without Deciding To:" in msg, f"Without Deciding To: a dodged attack was not answered ({msg!r})")
+    check("Counter Reflex:" in msg, f"Counter Reflex: a dodged attack was not answered ({msg!r})")
     ch.dodge = 0.0; ch.parry = 0.0
     hp = mobs[0].current_health
     slash.turns_remaining = 0
@@ -103,10 +103,10 @@ def main():
     _, msg = "", ""
     slash.turns_remaining = 0
     _, msg = slash.use(mobs[0], ch, engine=eng)
-    check("Without Deciding To:" not in msg, "Without Deciding To: an attack that LANDED was answered too")
+    check("Counter Reflex:" not in msg, "Counter Reflex: an attack that LANDED was answered too")
 
     # ---- Bashir: his damage to the marked row, nobody else's ----
-    ch, ab, mobs, eng = setup("He Snaps the Chalk Line")
+    ch, ab, mobs, eng = setup("Chalk Line")
     hit = basic(ch)
     before = spell_mult(ch, hit, mobs[0])
     ab.use(ch, mobs, party=[ch], engine=eng)
@@ -131,7 +131,7 @@ def main():
     check(spell_mult(ch, hit, innocent) <= clean + 1e-9, "A Visible Enemy: bonus against an enemy that did nothing")
 
     # ---- Pavlo: guard holds while he stands, drops when he attacks ----
-    ch, ab, mobs, eng = setup("Stand Still While Something Comes")
+    ch, ab, mobs, eng = setup("Hold Your Ground")
     ab.use(ch, ch, party=[ch], engine=eng)
     eff = next((e for e in ch.active_effects if getattr(e, "breaks_on_attack", False)), None)
     check(eff is not None and eff.stat_mods.get("physical_damage_taken_pct") == -35, f"Stand Still: guard not applied as written ({eff and eff.stat_mods})")
@@ -163,7 +163,7 @@ def main():
           "The Waiting: the charge was not spent by attacking")
 
     # ---- Karim: the row burns and turns on him ----
-    ch, ab, mobs, eng = setup("He Has Stopped Apologising For It")
+    ch, ab, mobs, eng = setup("No Apologies")
     ok, msg = ab.use(ch, mobs, party=[ch], engine=eng)
     burning = [m for m in mobs if any(e.effect_type == EffectType.DOT for e in m.active_effects)]
     check(ok and burning, f"Stopped Apologising: nothing is burning ({msg!r})")

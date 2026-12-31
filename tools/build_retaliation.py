@@ -7,7 +7,7 @@ Kyle, 30 Dec 2026: "Also we need to add retaliation runes and enchantments for c
 having for anybody who hits back at whoever hit them. It raises a Legionnaire's Retaliation (combat/force.py answer) and every flat strike back (thorns, ripostes, a blocked blow answered: combat/status_effects.py).
 
   the Rune of Retaliation          four ranks, and the fourth's shut with the rest of Thunvald's crafting
-  the Rune of the Flinch           four ranks: being hit can put whoever did it off their swing
+  the Rune of Reflexes           four ranks: being hit can put whoever did it off their swing
   the Capstone Rune of the Grudge  three ranks: a lot more Retaliation, and less of everything else
   gems                             a red cut (Spiteful) and a purple one (Grudging), for the stones that are big enough to carry it
   elixirs, a flask and two potions, for alchemists
@@ -47,7 +47,7 @@ def _flinch(n):
 FAMILIES = {
     "retaliation": ("Rune of Retaliation", "tank", "thorns", (232, 120, 60), [({KEY: up / 100, "magic_damage_taken_pct": cost / 100}, [], f"{WHAT.format(up)}. But you take {cost}% more magic damage.", sk, src)
                                                                              for up, cost, sk, src in ((10, 2, 22, "trainer"), (17, 3, 142, "drop"), (25, 4, 258, "trainer"), (40, 8, 334, "trainer"))]),
-    "flinch": ("Rune of the Flinch", "tank", "menace", (150, 190, 120), [({"all_damage": -cost / 100}, _flinch(n)[0], f"{_flinch(n)[1]} But you deal {cost}% less damage.", sk, src)
+    "flinch": ("Rune of Reflexes", "tank", "menace", (150, 190, 120), [({"all_damage": -cost / 100}, _flinch(n)[0], f"{_flinch(n)[1]} But you deal {cost}% less damage.", sk, src)
                                                                         for n, cost, sk, src in ((5, 2, 37, "drop"), (8, 3, 157, "trainer"), (12, 4, 268, "drop"), (18, 8, 343, "drop"))]),
 }
 GRUDGE = ("Rune of the Grudge", "retaliation", (190, 50, 50), [({KEY: up / 100, "all_damage": -cost / 100, "rune_grudge": cost / 100}, f"{WHAT.format(up)}. But everything else you do deals {cost}% less.", sk, src)

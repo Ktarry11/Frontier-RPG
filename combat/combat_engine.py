@@ -956,7 +956,7 @@ class CombatEngine:
             # zero the instant they died; this just makes that explicit in
             # the table itself rather than leaving a stale, since-dead
             # entry sitting there to be revived into).
-            # wipes_threat (Kiet Somsak's "Nobody Looks Twice"): the caster stops existing as
+            # wipes_threat (Kiet Somsak's "Blend In"): the caster stops existing as
             # far as every ordinary enemy is concerned. A boss does not forget.
             # taunts_all (Gianluca Ferri's "A Running Commentary"): every enemy is pulled onto
             # the caster, even though the ability itself is aimed at the party.

@@ -175,7 +175,7 @@ ENCHANTS = {
         {'name': 'Enchant Cloak: Lanternlight', 'title': 'Lanternlight', 'group': 'cloak', 'family': 'sea_lanternlight', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 314, 'stats': {'spell_power': 9, 'intellect': 4}, 'hybrid': True},
         None, {'pearl_dust': 10, 'tide_essence': 2}),
     "enchant_ring_pearl_patience": (
-        {'name': 'Enchant Ring: Pearl of Patience', 'title': 'Pearl of Patience', 'group': 'ring', 'family': 'sea_pearl_patience', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 316, 'stats': {'healing_power': 8, 'mp5': 2}, 'hybrid': True},
+        {'name': 'Enchant Ring: Healer\'s Pearl', 'title': 'Healer\'s Pearl', 'group': 'ring', 'family': 'sea_pearl_patience', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 316, 'stats': {'healing_power': 8, 'mp5': 2}, 'hybrid': True},
         "enchant_scroll_bracer_heal_greater", {'pearl_dust': 10, 'gem_black_lip_pearl': 1}),
     "enchant_shield_coralback": (
         {'name': 'Enchant Shield: Coralback', 'title': 'Coralback', 'group': 'shield', 'family': 'sea_coralback', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 316, 'stats': {'block_value': 14, 'stamina': 4}, 'hybrid': True},

@@ -84,25 +84,25 @@ def main():
         return a / b if b else 0.0
 
     # Emre: hardest on a full-health enemy
-    ch, ab = setup("The Thing Behind the Door")
+    ch, ab = setup("Horror Behind the Door")
     m = foe(ch); full = hit(ch, ab, m)
     m = foe(ch); m.current_health = m.max_health // 10; low = hit(ch, ab, m)
     check(1.30 <= ratio(full, low) <= 1.50, f"Thing Behind the Door: full {full} vs nearly dead {low} (x{ratio(full, low):.2f}, wanted about 1.43)")
 
     # Eino: double above 60%
-    ch, ab = setup("Timber the Size of Towers")
+    ch, ab = setup("Big Timber")
     m = foe(ch); high = hit(ch, ab, m)
     m = foe(ch); m.current_health = m.max_health // 2; mid = hit(ch, ab, m)
     check(1.9 <= ratio(high, mid) <= 2.1, f"Timber: above 60% {high} vs half {mid} (x{ratio(high, mid):.2f}, wanted 2)")
 
     # Ratih: 40% more to a full-health target
-    ch, ab = setup("A Route She Drew Herself")
+    ch, ab = setup("Patrol Route")
     m = foe(ch); full = hit(ch, ab, m)
     m = foe(ch); m.current_health = int(m.max_health * 0.9); hurt = hit(ch, ab, m)
     check(1.33 <= ratio(full, hurt) <= 1.47, f"A Route She Drew: full {full} vs hurt {hurt} (x{ratio(full, hurt):.2f}, wanted 1.4)")
 
     # Matias: 30% more to what he has already hit
-    ch, ab = setup("The Same Forty Faces")
+    ch, ab = setup("Familiar Face")
     m = foe(ch); fresh(ch); first = hit(ch, ab, m); second = hit(ch, ab, m)
     check(1.24 <= ratio(second, first) <= 1.36, f"Same Forty Faces: first {first}, second {second} (x{ratio(second, first):.2f}, wanted 1.3)")
 
@@ -117,7 +117,7 @@ def main():
     check(ch._fight_uses == {}, "Same Axe: the count carried into a new fight")
 
     # Ivan: 25% per attack in a row on one target, to 100%; broken by changing target
-    ch, ab = setup("Committed Middle")
+    ch, ab = setup("Full Commitment")
     m, other = foe(ch), foe(ch); fresh(ch)
     got = [hit(ch, ab, m) for _ in range(6)]
     rs = [round(ratio(g, got[0]), 2) for g in got]
@@ -127,20 +127,20 @@ def main():
     check(abs(ratio(swap, got[0]) - 1.0) <= 0.05, f"Committed Middle: a new target still got x{ratio(swap, got[0]):.2f}")
 
     # Adrian: 50% more to an enemy that attacked on its last turn
-    ch, ab = setup("When You Were in the Wrong")
+    ch, ab = setup("Foul Play")
     m = foe(ch); fresh(ch)
     quiet = hit(ch, ab, m)
     m.abilities[0].turns_remaining = 0
     m.abilities[0].use(m, ch)
     m.tick_status_effects()
     loud = hit(ch, ab, m)
-    check(1.42 <= ratio(loud, quiet) <= 1.58, f"When You Were in the Wrong: quiet {quiet}, after it attacked {loud} (x{ratio(loud, quiet):.2f}, wanted 1.5)")
+    check(1.42 <= ratio(loud, quiet) <= 1.58, f"Foul Play: quiet {quiet}, after it attacked {loud} (x{ratio(loud, quiet):.2f}, wanted 1.5)")
     m.tick_status_effects()
     calm = hit(ch, ab, m)
-    check(abs(ratio(calm, quiet) - 1.0) <= 0.05, "When You Were in the Wrong: still punishing an enemy that did not attack")
+    check(abs(ratio(calm, quiet) - 1.0) <= 0.05, "Foul Play: still punishing an enemy that did not attack")
 
     # Emre and Haruto: cannot miss, be dodged or parried; Haruto always crits
-    for name, crits in (("A Short Conversation", False), ("A Single Stroke", True)):
+    for name, crits in (("A Short Conversation", False), ("Single Perfect Stroke", True)):
         ch, ab = setup(name)
         ch.hit_rating = -100
         m = foe(ch, "humanoid_warrior")
@@ -158,7 +158,7 @@ def main():
         check(missed >= 8, f"{name}: harness - a plain attack only failed {missed} of 12 against the same enemy")
 
     # Kourosh (Kyle, 13 Nov): "Next three shots WILL crit, followed by next 1 attack WILL miss"
-    ch, ab = setup("How Likely a Thing Is")
+    ch, ab = setup("Good Odds")
     fill(ch, ab); ab.use(ch, ch, party=[ch])
     spell = next(x for x in ch.ability_book.get_all_abilities()
                  if getattr(x, "effect_type", "") == "spell_damage" and not x.ability_id.startswith("personal_"))
@@ -168,12 +168,12 @@ def main():
         spell._last_crit = False
         dealt = hit(ch, spell, m, seed=40 + i)
         seq.append("miss" if dealt <= 0 else ("crit" if getattr(spell, "_last_crit", False) else "hit"))
-    check(seq[:4] == ["crit", "crit", "crit", "miss"], f"How Likely a Thing Is: went {seq}, wanted crit crit crit miss")
+    check(seq[:4] == ["crit", "crit", "crit", "miss"], f"Good Odds: went {seq}, wanted crit crit crit miss")
     check(not any(getattr(e, "sure_crits", 0) or getattr(e, "forced_misses", 0) for e in ch.active_effects)
-          and seq[4] != "miss", f"How Likely a Thing Is: not spent after four casts ({seq})")
+          and seq[4] != "miss", f"Good Odds: not spent after four casts ({seq})")
 
     # Giorgi (Kyle, 13 Nov): "cant dodge or parry for 3 turns"
-    ch, ab = setup("The Ground Tells the Truth")
+    ch, ab = setup("Listen to the Ground")
     m = foe(ch, "humanoid_warrior"); m.dodge, m.parry = 60.0, 40.0
     plain = ch.ability_book.abilities[ch.get_basic_attack_id()]
     ch.hit_rating = 100
@@ -182,7 +182,7 @@ def main():
     after = sum(1 for seed in range(12) if hit(ch, plain, m, seed=seed) > 0)
     held = next((e for e in m.active_effects if e.effect_id == ab.ability_id), None)
     check(before <= 3 and after == 12 and held is not None and held.duration == 3,
-          f"The Ground Tells the Truth: {before}/12 landed before, {after}/12 after, effect {held and held.duration} turns")
+          f"Listen to the Ground: {before}/12 landed before, {after}/12 after, effect {held and held.duration} turns")
 
     print("11 abilities: health-scaled, felling strike, full-health shot, struck before, same axe, "
           "committed, punish, two sure hits, crit-crit-crit-miss, no dodge or parry")

@@ -91,7 +91,7 @@ def main():
         return c.ability_book.abilities[c.get_basic_attack_id()]
 
     # Emre: a kill gives him his turn back
-    ch, ab, others, mobs, eng = setup("One Door Closes", foes=("beast_basic", "beast_basic"))
+    ch, ab, others, mobs, eng = setup("Next Door", foes=("beast_basic", "beast_basic"))
     cast(ch, ab, ch, eng)
     from config import TURN_THRESHOLD
     ch.turn_meter = 0.0
@@ -100,10 +100,10 @@ def main():
         cast(ch, basic(ch), mobs[0], eng, seed=seed)
         if not mobs[0].is_alive():
             break
-    check(not mobs[0].is_alive() and ch.turn_meter >= TURN_THRESHOLD, f"One Door Closes: killed={not mobs[0].is_alive()}, turn meter {ch.turn_meter}")
+    check(not mobs[0].is_alive() and ch.turn_meter >= TURN_THRESHOLD, f"Next Door: killed={not mobs[0].is_alive()}, turn meter {ch.turn_meter}")
 
     # Vuk: his own +25% against the taunted target
-    ch, ab, others, mobs, eng = setup("Too Irritated to Leave It Alone", foes=("beast_basic", "beast_basic"))
+    ch, ab, others, mobs, eng = setup("Really Annoyed", foes=("beast_basic", "beast_basic"))
     base = basic(ch)._damage_multiplier(ch, "physical", mobs[0])
     cast(ch, ab, mobs[0], eng)
     # relative: the spec aura (combat/ability_scaling.spec_aura) scales the whole multiplier, so +25% on a
@@ -112,7 +112,7 @@ def main():
           and abs(basic(ch)._damage_multiplier(ch, "physical", mobs[1]) - base) < 0.01, "Too Irritated: Vuk's +25% is not on the taunted target alone")
 
     # the two party restores reach each ally
-    for name, cap in (("Water Where There Is None", None), ("The Water Allowance", 0.5)):
+    for name, cap in (("Find Water", None), ("The Water Allowance", 0.5)):
         ch, ab, others, mobs, eng = setup(name, friends=3)
         pools = []
         for i, c in enumerate(others):
@@ -131,18 +131,18 @@ def main():
     def poison(holder, source, name="t_venom"):
         holder.apply_status_effect(StatusEffect(name, "Venom", EffectType.DOT, 4, potency=10, damage_school="nature",
                                                 dispel_type="poison", source_name=source.name))
-    ch, ab, others, mobs, eng = setup("He Knows Doses, He Knows Poisons")
+    ch, ab, others, mobs, eng = setup("Pharmacist's Antidote")
     friend = others[0]; low = at(friend, 0.3); poison(friend, mobs[0])
     cast(ch, ab, eng.living_allies(), eng)
     check(not any(e.effect_id == "t_venom" for e in friend.active_effects) and friend.current_health - low == 40,
           f"He Knows Doses: healed {friend.current_health - low}, wanted the 40 the poison had left")
 
-    ch, ab, others, mobs, eng = setup("She Works the Rot")
+    ch, ab, others, mobs, eng = setup("Rot Removal")
     friend = others[0]; poison(friend, mobs[0]); hp = mobs[0].current_health
     cast(ch, ab, eng.living_allies(), eng)
-    check(mobs[0].current_health < hp, "She Works the Rot: nothing went back to the enemy that applied it")
+    check(mobs[0].current_health < hp, "Rot Removal: nothing went back to the enemy that applied it")
 
-    ch, ab, others, mobs, eng = setup("Too Neat, and Neat Where Nobody Looks")
+    ch, ab, others, mobs, eng = setup("Audit")
     for i in range(2):
         mobs[0].apply_status_effect(StatusEffect(f"t_boon{i}", f"Boon {i}", EffectType.BUFF, 9, stat_mods={"attack_power": 5},
                                                  dispel_type="magic", real_time_seconds=None))
@@ -156,15 +156,15 @@ def main():
     one = hp - mobs[0].current_health
     check(one > 0 and 1.8 <= two / max(1, one) <= 2.2, f"Too Neat: two buffs taken dealt {two}, one dealt {one}")
 
-    ch, ab, others, mobs, eng = setup("They Tie Off Badly")
+    ch, ab, others, mobs, eng = setup("Cut the Ropes")
     mobs[0].apply_status_effect(StatusEffect("t_boon", "Boon", EffectType.BUFF, 9, stat_mods={"attack_power": 5},
                                              dispel_type="magic", real_time_seconds=None))
     armor = mobs[0].armor
     cast(ch, ab, mobs[0], eng)
-    check(armor > 0 and abs(mobs[0].armor - armor * 0.75) <= 2, f"They Tie Off Badly: armour {armor} -> {mobs[0].armor}, wanted -25%")
+    check(armor > 0 and abs(mobs[0].armor - armor * 0.75) <= 2, f"Cut the Ropes: armour {armor} -> {mobs[0].armor}, wanted -25%")
 
     # Tarek: the shield is rebuilt each turn
-    ch, ab, others, mobs, eng = setup("He Calls It Building")
+    ch, ab, others, mobs, eng = setup("Rebuild")
     cast(ch, ab, eng.living_allies(), eng)
     friend = others[0]
     shield = next((e for e in friend.active_effects if e.effect_id == ab.ability_id), None)
@@ -172,10 +172,10 @@ def main():
     if shield:
         shield.absorb = 1
         friend.tick_status_effects()
-    check(shield is not None and full > 1 and shield.absorb == full, f"He Calls It Building: shield {full} -> {shield and shield.absorb} after a turn")
+    check(shield is not None and full > 1 and shield.absorb == full, f"Rebuild: shield {full} -> {shield and shield.absorb} after a turn")
 
     # Fiona: lands on whichever enemy is closest to dying
-    ch, ab, others, mobs, eng = setup("The One Entry That Doesn't Fit", foes=("beast_basic", "beast_basic"))
+    ch, ab, others, mobs, eng = setup("Find the Odd One Out", foes=("beast_basic", "beast_basic"))
     mobs[1].current_health = mobs[1].max_health // 10
     hp0, hp1 = mobs[0].current_health, mobs[1].current_health
     for seed in range(6):
@@ -183,12 +183,12 @@ def main():
     check(mobs[0].current_health == hp0 and mobs[1].current_health < hp1, "The One Entry: did not go to the enemy closest to dying")
 
     # Eino: nothing from anybody else's buffs
-    ch, ab, others, mobs, eng = setup("Six Months of Dark")
+    ch, ab, others, mobs, eng = setup("Polar Night")
     cast(ch, ab, ch, eng)
     msg = ch.apply_status_effect(StatusEffect("t_gift", "Gift", EffectType.BUFF, 3, stat_mods={"armor": 50},
                                               source_name=others[0].name, real_time_seconds=None))
-    check(not any(e.effect_id == "t_gift" for e in ch.active_effects), f"Six Months of Dark: took an ally's buff ({msg!r})")
-    check(any(e.effect_id == ab.ability_id for e in ch.active_effects), "Six Months of Dark: refused his own buff")
+    check(not any(e.effect_id == "t_gift" for e in ch.active_effects), f"Polar Night: took an ally's buff ({msg!r})")
+    check(any(e.effect_id == ab.ability_id for e in ch.active_effects), "Polar Night: refused his own buff")
 
     # Vuk: ONE heal for the party
     ch, ab, others, mobs, eng = setup("A Second Bowl", friends=2)
@@ -201,7 +201,7 @@ def main():
     check(gains[0] > 0 and gains[1] == 0, f"A Second Bowl: gains {gains}, wanted the first to fall low healed and nobody else")
 
     # Pasang: only once somebody has fallen
-    ch, ab, others, mobs, eng = setup("He Has the Names", friends=2)
+    ch, ab, others, mobs, eng = setup("Remember the Fallen", friends=2)
     cast(ch, ab, ch, eng, expect=False)
     others[1].current_health = 0
     cast(ch, ab, ch, eng)
@@ -214,9 +214,9 @@ def main():
     check(all(c.turn_meter >= TURN_THRESHOLD for c in others), f"Directing Traffic: party turn meters {[c.turn_meter for c in others]}")
 
     # Kesten: the target's next move is shown
-    ch, ab, others, mobs, eng = setup("If You Know the Hand")
+    ch, ab, others, mobs, eng = setup("Know the Handwriting")
     cast(ch, ab, mobs[0], eng)
-    check(mobs[0] in eng.revealed_intents(), "If You Know the Hand: the target's next move is not shown")
+    check(mobs[0] in eng.revealed_intents(), "Know the Handwriting: the target's next move is not shown")
 
     # Rafa's Read the Room (Kyle, 5 Dec 2026: "Crit + threat drop"): the top non-tank sheds half, everyone crits more
     ch, ab, others, mobs, eng = setup("Read the Room", friends=2)

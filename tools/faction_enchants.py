@@ -83,14 +83,14 @@ def P(trigger, chance, icd, name, stats, turns=3):
 #: A mix's weights are its shares of the points. Every faction's four are its own, and never four of one role.
 DESIGNS = {
     "crimson_codex": ("Written in a hand that's still arguing with itself.", [
-        ("shoulder", "Margin of Error", ("caster",), "arcane2 fire2 int1", "scrit"),
+        ("shoulder", "Arcane Fire", ("caster",), "arcane2 fire2 int1", "scrit"),
         ("shoulder", "the Bloodbound Quill", ("str_int_ranged", "str_int_tank"), "sp2 str1 int1", "sta"),
         ("legs", "the Stacks Runner", ("agi_melee",), "ap2 agi1 haste1", "crit"),
         ("legs", "the Archivist's Patience", ("healer",), "hp3 spi1 int1",
          P("on_heal_cast", 10, 4, "Second Reading", {"spirit": 45})),
     ]),
     "orgrimmar": ("Stamped in red clay by a quartermaster who's seen everything.", [
-        ("shoulder", "Grommash's Due", ("str_melee",), "ap2 str1 crit1", "hit"),
+        ("shoulder", "Grommash", ("str_melee",), "ap2 str1 crit1", "hit"),
         ("shoulder", "the Far Seer", ("healer",), "hp2 mp5 1 int1", "haste"),
         ("legs", "the Kor'kron Stance", ("str_tank", "str_int_tank"), "sta2 parry1 def1", "block"),
         ("legs", "the Wolfbond", ("pet_phys", "agi_ranged"), "ap2 agi1 pet1", "pethp"),
@@ -211,7 +211,7 @@ DESIGNS = {
         ("legs", "the Hearthfire", ("healer",), "hp2 sta2", "mp5"),
     ]),
     "unbroken_horn": ("Sworn at Eclipsed Taurajo, for the climb up the bluff.", [
-        ("shoulder", "Up the Bluff", ("str_melee",), "ap2 str1 haste1", "crit"),
+        ("shoulder", "Bluff Climber", ("str_melee",), "ap2 str1 haste1", "crit"),
         ("shoulder", "the Eclipse Mender", ("healer",), "hp2 int1 sta1", "spi"),
         ("legs", "the Taurajo Wall", ("str_int_tank",), "sta2 int1 block1", "def"),
         ("legs", "the Gloomwalker", ("caster",), "shadow1 holy1 haste1", "int"),

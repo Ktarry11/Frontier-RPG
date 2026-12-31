@@ -12,7 +12,7 @@ PEOPLE = [
 FORMS = [
     form("eye_of_it", "Wind", "Voltharion, the Eye of It", "main_hand", "staff", "caster", ("gear_epic_staff_2", .5, 1.0, 1.15), {"intellect": 100, "stamina": 44}, {"spell_power": 246, "crit_chance_spell": 36, "haste": 34},
          lambda g: proc("damage_cast", 15, 5, f"Your damaging spells have a chance to pull you into the eye: you gain {round(44 * g)} Haste Rating for 4 turns, and the target loses 24 Haste Rating.",
-                        buff("eye_of_it", "The Eye of It", 4, haste=round(44 * g)), curse("headwind", "Headwind", 4, haste=-24)),
+                        buff("eye_of_it", "Storm's Eye", 4, haste=round(44 * g)), curse("headwind", "Headwind", 4, haste=-24)),
          "It's very quiet in there. You could hear a pin drop, if it wasn't going past at ninety miles an hour."),
     form("white_fork", "Lightning", "Voltharion, the White Fork", "main_hand", "staff", "caster", ("gear_epic_staff_2", .58, 1.3, 1.15), {"intellect": 96, "stamina": 40}, {"spell_power": 250, "crit_chance_spell": 60},
          lambda g: proc("damage_cast", 24, 4, f"Your spell crits have a chance to fork: {round(340 * g)} Nature damage to your target, and up to 3 other enemies take 45% of the spell's damage.",

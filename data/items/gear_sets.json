@@ -20806,14 +20806,14 @@
        }
       },
       "4": {
-       "text": "Stave In and Swing Through deal 15% more.",
+       "text": "Heavy Swing and Wide Swing deal 15% more.",
        "effects": {
         "ability_legionnaire_stave_in_damage": 0.15,
         "ability_legionnaire_swing_through_damage": 0.15
        }
       },
       "6": {
-       "text": "Critical strikes with Executioner's Fall and Bring It Down give 15 Force.",
+       "text": "Critical strikes with Executioner's Fall and Ground Slam give 15 Force.",
        "proc": {
         "trigger": "on_damage_cast",
         "chance": 100,
@@ -31700,14 +31700,14 @@
        ]
       },
       "4": {
-       "text": "Shield Rap and Edge of the Shield deal 20% more.",
+       "text": "Shield Rap and Shield Edge deal 20% more.",
        "effects": {
         "ability_legionnaire_shield_rap_damage": 0.2,
         "ability_legionnaire_edge_of_the_shield_damage": 0.2
        }
       },
       "6": {
-       "text": "Each block has a 35% chance to make your next Borrowed Blow free and 40% stronger.",
+       "text": "Each block has a 35% chance to make your next Return the Blow free and 40% stronger.",
        "proc": {
         "trigger": "on_block",
         "chance": 35,
@@ -31716,7 +31716,7 @@
          "abilities": [
           "legionnaire_borrowed_blow"
          ],
-         "label": "Borrowed Blow",
+         "label": "Return the Blow",
          "cost_pct": 1.0,
          "damage_pct": 0.4
         }
@@ -31825,7 +31825,7 @@
        }
       },
       "6": {
-       "text": "Stave In crits have a 40% chance to reset Break Their Guard.",
+       "text": "Heavy Swing crits have a 40% chance to reset Break Their Guard.",
        "proc": {
         "trigger": "on_damage_cast",
         "chance": 40,

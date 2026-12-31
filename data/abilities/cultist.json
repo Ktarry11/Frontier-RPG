@@ -226,7 +226,7 @@
       "effect_type": "restore_resource",
       "duration": 0,
       "stat_mods": {},
-      "description": "Regain your sanity, reducing Insanity and restoring a portion of missing mana.",
+      "description": "Restores Mana and lowers your Insanity.",
       "_source": "Confirmed screenshot: Lvl 14, 'reducing your Insanity by 20 and restoring 20% of your missing mana.' The class's core Insanity->Mana relief valve, matching Discharge's role for Stormbringer.",
       "target_type": "self",
       "ranks": [
@@ -329,7 +329,7 @@
       "effect_type": "buff",
       "duration": 30,
       "stat_mods": {},
-      "description": "Assume an unholy Presence: damage dealt has a chance to increase your haste. Only 1 Presence active at a time.",
+      "description": "You can only have one Presence active at a time.",
       "_source": "Confirmed screenshot: Lvl 4, 'giving damage dealt a 20% chance to increase your haste by 20% for 6 sec.' Part of the mutually-exclusive Presence family (C'Thun/Y'Shaarj/N'Zoth/Yogg-Saron/Horrifying).",
       "target_type": "self",
       "ranks": [
@@ -581,7 +581,7 @@
         "taunt": 1,
         "threat_generation_pct": 200
       },
-      "description": "Taunt nearby enemies and significantly increase your threat generation.",
+      "description": "Taunts nearby enemies.",
       "_source": "Confirmed screenshot: Lvl 18, 'Taunts enemies within 8 yds for 5 sec, and significantly increases threat generation for 5 sec.' Real AoE taunt, part of the Presence family by name but functions as an activated cooldown here.",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -712,7 +712,7 @@
       "effect_type": "buff",
       "duration": 30,
       "stat_mods": {},
-      "description": "Assume a powerful Presence: damage dealt has a chance to curse the ground beneath your target. Only 1 Presence active at a time.",
+      "description": "You can only have one Presence active at a time.",
       "_source": "Confirmed screenshot: Lvl 30, 'giving damage dealt a 20% chance to curse the ground for 12 sec, dealing 14 Shadow damage every 3 sec to enemies within.' Part of the Presence family.",
       "target_type": "self",
       "ranks": [
@@ -835,7 +835,7 @@
       "effect_type": "buff",
       "duration": 30,
       "stat_mods": {},
-      "description": "Assume a dark Presence: damage dealt has a chance to summon Tentacles that attack a nearby enemy. Only 1 Presence active at a time.",
+      "description": "You can only have one Presence active at a time.",
       "_source": "Confirmed screenshot: Lvl 20, 'giving damage dealt a 20% chance to summon Tentacles on your back that attack a nearby enemy for 8 sec.' Part of the Presence family. Pet summon not fully modeled, see _implementation_note.",
       "target_type": "self",
       "ranks": [
@@ -968,7 +968,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "Devour a harmful magic effect on a friendly target, dispelling it and healing yourself.",
+      "description": "Devour a harmful magic effect on an ally, dispelling it and healing yourself.",
       "_source": "Confirmed screenshot: Lvl 26, 'dispelling it and healing you for 174.' Real dispel-and-self-heal.  Its description says it dispels and it carried NO dispel_type, which remove_debuff_by_dispel_type treats as a GUARANTEED no-match - an ability with no configured school finds nothing, full stop. The heal half worked and the dispel half never happened. The engine also only ran dispels under effect_type 'dispel', so a heal-and-cleanse hybrid could not cleanse until that rider was added in combat/abilities.py.",
       "target_type": "ally",
       "ranks": [
@@ -1150,7 +1150,7 @@
       "effect_type": "buff",
       "duration": 30,
       "stat_mods": {},
-      "description": "Assume a crazed Presence: damage dealt has a chance to deal bonus Shadow damage and slow the target. Only 1 Presence active at a time.",
+      "description": "You can only have one Presence active at a time.",
       "_source": "Confirmed screenshot: Lvl 40, 'giving damage dealt a 30% chance to deal 16 Shadow damage to your target and reduce their casting speed by 30% for 6 sec.' Part of the Presence family.",
       "target_type": "self",
       "ranks": [
@@ -1267,7 +1267,7 @@
       "effect_type": "buff",
       "duration": 30,
       "stat_mods": {},
-      "description": "Your autoattacks now deal bonus Shadow damage and generate Insanity.",
+      "description": "Your basic attacks deal extra Shadow damage and generate Insanity.",
       "_source": "CoA handoff doc: 'Autos deal bonus Shadow damage.' Godblade's core Insanity generator.",
       "target_type": "self",
       "ranks": [
@@ -1615,7 +1615,7 @@
       "effect_type": "spell_dot",
       "duration": 3,
       "stat_mods": {},
-      "description": "A Shadow DoT that reduces the target's periodic healing taken, stacking.",
+      "description": "A curse that deals Shadow damage each turn and reduces the target's periodic healing taken, stacking.",
       "_source": "Confirmed screenshot: Lvl 18, Generates 10 Insanity, '190 Shadow damage over 15 sec. Each instance of damage reduces their periodic healing taken by 5%, stacking up to 4 times.'",
       "ranks": [
         {
@@ -1821,7 +1821,7 @@
       "effect_type": "spell_dot",
       "duration": 3,
       "stat_mods": {},
-      "description": "A Shadow curse dealing damage and increasing the target's Shadow damage taken from you, with extra damage on expiry.",
+      "description": "Curses an enemy, dealing Shadow damage each turn.",
       "_source": "CoA tooltip confirmed: Generates 20 Insanity, 'Curse: Shadow damage + boosts target's Shadow damage taken from you; extra damage at expiry.' Real numbers not fully confirmed via a dedicated screenshot.",
       "ranks": [
         {
@@ -1982,7 +1982,7 @@
       "effect_type": "debuff",
       "duration": 2,
       "stat_mods": {},
-      "description": "Interrupt and school-lock all nearby enemy spellcasts.",
+      "description": "Interrupts every enemy caster.",
       "_source": "CoA handoff doc confirmed as a real AoE interrupt: 'Interrupts + school-locks all nearby enemy casts.' Real numbers not confirmed via a dedicated screenshot.  Removed dead flag stat_mod(s) ['silenced']: nothing in the engine reads them. The real mechanism is the ability-level is_stun flag, which this ability already carries. Keeping them was the is_aoe trap waiting to happen: data that looks like the mechanism and is not. This engine has exactly one incapacitate mechanic, is_stun, with no separate silence or root category (see StatusEffect.is_stun).",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -2076,7 +2076,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.25
       },
-      "description": "A defensive cooldown that reduces damage taken for a duration.",
+      "description": "",
       "_source": "CoA handoff doc: real named defensive cooldown, layered with Eldritch Bastion. Real numbers not confirmed via a dedicated screenshot.",
       "target_type": "self",
       "ranks": [
@@ -2112,7 +2112,7 @@
       "effect_type": "buff",
       "duration": 1,
       "stat_mods": {},
-      "description": "An emergency cooldown that grants a massive shield in a moment of crisis.",
+      "description": "",
       "_source": "CoA handoff doc confirmed as Dreadnought's capstone panic button/last-ditch mitigation. Real numbers not confirmed via a dedicated screenshot.",
       "target_type": "self",
       "ranks": [
@@ -2155,7 +2155,7 @@
       "effect_type": "damage_and_heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "Repeating AoE Shadow damage that heals you and reduces nearby damage taken for you and allies.",
+      "description": "Repeating Shadow damage that heals you and reduces nearby damage taken for you and allies.",
       "_source": "CoA handoff doc confirmed: 'Repeating AoE Shadow damage; heals you (% of damage dealt); reduces nearby damage taken (self+allies).' Real numbers not confirmed via a dedicated screenshot.",
       "heal_scope": 1,
       "target_type": "enemy_aoe",
@@ -2417,7 +2417,7 @@
       "effect_type": "buff",
       "duration": 30,
       "stat_mods": {},
-      "description": "Shield an ally, absorbing damage. Applies Wracked Mind, preventing another Void Shield on them for a duration.",
+      "description": "Shields an ally. The same ally can't have another Void Shield until this one is gone.",
       "_source": "Confirmed screenshot: Lvl 20, 'absorbing 241 damage for 30 sec and applying Wracked Mind... cannot be affected by Void Shield. Lasts for 15 sec.'",
       "target_type": "ally",
       "ranks": [
@@ -2495,7 +2495,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.12
       },
-      "description": "Link to an ally, transferring a percentage of their damage taken to you and converting a percentage of your damage into healing for them. Only one ally at a time.",
+      "description": "Protects one ally. You can only have one Covenant active at a time.",
       "_source": "CoA handoff doc confirmed as Heretic's signature link mechanic. Real numbers not confirmed via a dedicated screenshot.",
       "target_type": "ally",
       "ranks": [
@@ -2992,7 +2992,7 @@
       "effect_type": "revive",
       "duration": 0,
       "stat_mods": {},
-      "description": "Revives a fallen ally in combat, restoring a portion of their health.",
+      "description": "Can be used in combat.",
       "_source": "CoA handoff doc: 'Battle-rez. Out of combat.'",
       "target_type": "ally",
       "ranks": [
@@ -3104,7 +3104,7 @@
       "effect_type": "shapeshift",
       "duration": 0,
       "stat_mods": {},
-      "description": "Shed your mortal shape for something from the deep, greatly increasing Armor and Stamina and reducing damage taken.",
+      "description": "Turns you into a Void Monstrosity.",
       "_source": "Strength of the Black Empire (Dreadnought capstone) was authored as unlock_mechanic: 'void_monstrosity_form', which nothing read. Forms are real castable shapeshifts in this engine, so the capstone now unlocks one; the form itself is 'void_monstrosity' in combat/forms.py.",
       "target_type": "self",
       "ranks": [

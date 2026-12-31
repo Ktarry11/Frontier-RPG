@@ -115,7 +115,7 @@ class PetScreen(BaseScreen):
             out = any(p is not None and p.name == name for p in (getattr(char, "all_pets", None) or []))
             kit.plate(screen, rect, (60, 50, 20) if out else (28, 28, 36), COLOR_GOLD if out else COLOR_WHITE, 2 if out else 1)
             self.renderer.draw_text(screen, name, (rect.x + 15, rect.y + 6), color=COLOR_WHITE, font_size=18)
-            self.renderer.draw_text(screen, a.description or "", (rect.x + 15, rect.y + 30),
+            self.renderer.draw_text(screen, a._tooltip_description() if hasattr(a, "_tooltip_description") else a.description or "", (rect.x + 15, rect.y + 30),
                                     color=(185, 185, 195), font_size=13)
             if out:
                 self.renderer.draw_text(screen, "Out", (rect.right - 100, rect.y + 8), color=COLOR_GOLD, font_size=14)

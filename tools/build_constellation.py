@@ -376,7 +376,8 @@ def _proc(when, chance, icd, only, what, name, ab, where):
         key, words = FOES[b[1]]
         n, t = int(b[2]), int(b[3])
         p["apply_effect"] = {"effect_id": eid, "name": name, "effect_type": "debuff", "duration": t, "on_target": True, "stat_mods": {key: n / 100 if key == "damage_taken_pct" else n}}   # (that one's read as a fraction)
-        does = f"{'raise' if n > 0 else 'lower'} {words} by {abs(n)}% for {_turns(t)}"
+        does = (f"{'raise' if n > 0 else 'lower'} the enemy's haste by {abs(n)}% for {_turns(t)}" if b[1] == "haste"
+                else f"make the enemy {'take' if b[1] == 'taken' else 'deal'} {abs(n)}% {'more' if n > 0 else 'less'} damage for {_turns(t)}")
     elif k == "res":
         if b[2].endswith("%"):
             p["grant_resource"] = {"resource": b[1], "pct_max": int(b[2][:-1]) / 100}

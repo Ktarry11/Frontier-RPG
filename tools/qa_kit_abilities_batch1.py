@@ -4,14 +4,14 @@ Seven recruit signature abilities that did nothing now do what they say.
 From the list of 34 inert personal-kit abilities (backlog group N). These four needed either
 nothing new or one small mechanic:
 
-  Carolina Santos   Deep in March, Aground in September   every enemy 25% to miss, 2 turns
+  Carolina Santos   Shifting Sandbars   every enemy 25% to miss, 2 turns
                     (new: an attacker's own miss chance, from a debuff on it)
-  Rosa Delgado      Stop Tracking, Start Anticipating     cannot miss for 4 turns
+  Rosa Delgado      Lead the Target     cannot miss for 4 turns
   Sophia Dias       Get the Register Right                spells land as the target's weakest school
   Kesten Ambrose    He Catalogues                         the commonest KIND of enemy takes
                     +20% damage (uses the creature types built for crowd control)
 
-  Adrián Mendoza    He Still Has the Whistle              silences every enemy 2 turns
+  Adrián Mendoza    Referee\'s Whistle              silences every enemy 2 turns
   Saoirse Ní B.     The Sliotar                           silences one enemy 2 turns
                     (new: silence - a monster can only make its basic attack; 1 turn on a boss)
 
@@ -172,7 +172,7 @@ def main():
         eng.gain_threat(c, boss, 5000)
         eng.current_actor = c
         ok, msg = eng.execute_ability(c, "personal_kiet_nobody_looks_twice", c)
-        check(ok, f"Nobody Looks Twice would not cast ({msg})")
+        check(ok, f"Blend In would not cast ({msg})")
         check(eng.get_threat(grunt, c) == 0, f"Kiet still has {eng.get_threat(grunt, c)} threat on an ordinary enemy")
         check(eng.get_threat(boss, c) >= 5000, f"a boss forgot Kiet (threat {eng.get_threat(boss, c)})")
         c._recalculate_derived_stats()
@@ -200,12 +200,12 @@ def main():
             ab.turns_remaining = 0
             ok, msg = eng.execute_ability(c, ab.ability_id, back[0])
             hit = lambda m: any(e.effect_id == ab.ability_id for e in m._effects())
-            check(ok, f"Where the Strikes Land would not cast ({msg})")
-            check(not any(hit(m) for m in front), "Where the Strikes Land, aimed at the back row, also hit the front row")
+            check(ok, f"Lightning Field would not cast ({msg})")
+            check(not any(hit(m) for m in front), "Lightning Field, aimed at the back row, also hit the front row")
             if all(hit(m) for m in back):
                 landed_all = True
                 break
-        check(landed_all, "Where the Strikes Land did not put its lightning on every enemy in the aimed row")
+        check(landed_all, "Lightning Field did not put its lightning on every enemy in the aimed row")
 
     # ...and no ability anywhere has a target type the engine does not know
     import glob as _g

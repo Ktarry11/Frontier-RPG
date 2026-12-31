@@ -3,7 +3,7 @@
 
     PYTHONPATH=. SDL_VIDEODRIVER=dummy python3 tools/qa_trait_ranks.py
 
-Kyle, 16 Nov 2026, looking at a level 60 companion's "Where the Strikes Land, Rank 1/5": "Character traits not leveling
+Kyle, 16 Nov 2026, looking at a level 60 companion's "Lightning Field, Rank 1/5": "Character traits not leveling
 up...should be 1, 15, 30, 45, and 60." The kit is put back on every load and on recruiting, after the character's
 ranks were refreshed, so every trait sat at Rank 1 until a level-up that a level 60 never gets.
 

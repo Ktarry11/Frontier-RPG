@@ -229,7 +229,7 @@ TRASH = [
     ("Drumsmith's Tongs", "main_hand", "mace_1h", "s_haste", "They've held a good many things that didn't want holding.", N),
     ("Ray-Wing Mantle", "shoulder", "cloth", "w_mp5", "If you hold out your arms, then you'll come down a little slower.", N),
 ]
-MATERIAL = {"item_id": "cooled_iron_band", "name": "Splinter of the Iron Bands", "rarity": "rare", "sell_price": 2200, "icon_id": "cooled_iron_band",
+MATERIAL = {"item_id": "cooled_iron_band", "name": "Iron Band Splinter", "rarity": "rare", "sell_price": 2200, "icon_id": "cooled_iron_band",
             "description": "Black iron that's been bent back and forth once a minute for eight hundred years. It's still warm on the inside."}
 
 

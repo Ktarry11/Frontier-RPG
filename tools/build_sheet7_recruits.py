@@ -41,11 +41,11 @@ PINNED = {"rhodri_knight": (60, 101),      # by the scaffold on Amberwatch's gat
 KITS = {
     "rhodri_knight": (P("Fifteen Years in the Front Row", "'propped for Pontypridd on Saturdays for fifteen years'",
                         armor_pct=10, max_health_pct=5), [
-        A("rhodri_knight", "Nobody Got Past Him", "'Nobody got past him on the pitch'",
+        A("rhodri_knight", "Prop Forward", "'Nobody got past him on the pitch'",
           "live: threat_generation_pct + damage taken reductions", "buff", "self", 12, 4, 100,
           "For 4 turns, Rhodri draws far more attention and takes 20% less damage.",
           stat_mods={"threat_generation_pct": 200, "physical_damage_taken_pct": -20, "magic_damage_taken_pct": -20}),
-        A("rhodri_knight", "Clipped On", "'He clipped every one of those lads on before they climbed'",
+        A("rhodri_knight", "Clip On", "'He clipped every one of those lads on before they climbed'",
           "live: death_prevent", "buff", "ally", 15, 4, 100,
           "For 4 turns, a blow that would kill the ally leaves them at 15% health instead.",
           death_prevent={"pct": 15}),
@@ -55,7 +55,7 @@ KITS = {
     ]),
     "yiannis_paladin": (P("Since He Was Nine", "'Yiannis dived for octopus off Chania from the age of nine'",
                           healing_done=10, mp5=5), [
-        A("yiannis_paladin", "She Breathed", "'Light came into his hands while he worked on her, and she breathed.'",
+        A("yiannis_paladin", "Breathe", "'Light came into his hands while he worked on her, and she breathed.'",
           "live: low_health_bonus 30% under half health", "heal", "ally", 10, 0, 60,
           "Light from his hands on one ally, 30% stronger on an ally below half health.",
           low_health_bonus={"below": 50, "bonus": 30}),
@@ -69,11 +69,11 @@ KITS = {
     ]),
     "leif_primalist": (P("Twenty-Five Years in the Woods", "'twenty-five years in the Oregon woods'",
                          nature_damage_pct=10, crit_chance_physical=5), [
-        A("leif_primalist", "Where It Leans", "'Watch where you stand.'",
+        A("leif_primalist", "See Where It Leans", "'Watch where you stand.'",
           "live: reveals_intent and sure_target", "debuff", "enemy", 12, 3, 0,
           "For 3 turns, shows what the target will do next, and the party's attacks on it can't miss.",
           reveals_intent="all", sure_target=True),
-        A("leif_primalist", "Never Once Fell", "'Leif went up the trees instead, and he never fell.'",
+        A("leif_primalist", "Never Fell", "'Leif went up the trees instead, and he never fell.'",
           "existing (self buff stat_mods)", "buff", "self", 12, 4, 100,
           "For 4 turns, Leif dodges far more often and deals 15% more damage.",
           stat_mods={"dodge": 15, "damage_dealt_pct": 15}),

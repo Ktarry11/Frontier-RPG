@@ -6,22 +6,22 @@ mechanic was built since and nobody came back to the note. Each one below was ca
 rather than read about.
 
 Already live, note corrected:
-  Marco Rossi     Somebody Had To               every hit on the chosen ally lands on Marco, -33%
-  Dan Okafor      Stand In Front                the FIRST hit on any ally lands on Dan, halved
-  Dan Okafor      Four Men, Long Shifts         6% less damage per living ally
-  Sondre Haugen   First Awake Every Morning     the whole party's turn comes at once
-  Ryan Murphy     Read What It Wants            the target's best resistance goes to zero
-  Silas Vance     Which Crate's Light           every resistance drops to its weakest
+  Marco Rossi     Take Responsibility               every hit on the chosen ally lands on Marco, -33%
+  Dan Okafor      Step in Front                the FIRST hit on any ally lands on Dan, halved
+  Dan Okafor      Work Crew         6% less damage per living ally
+  Sondre Haugen   Early Riser     the whole party's turn comes at once
+  Ryan Murphy     Read the Demon            the target's best resistance goes to zero
+  Silas Vance     Find the Weak Side           every resistance drops to its weakest
   Sophia Dias     Simultaneous                  a second cast this turn, at 60%
   Diego Salazar   The Clockwork Beetle          summons the construct
 
 Given the mechanic they describe:
   Dan Okafor      Shift Change                  Dan and the ally trade rows for the fight
-  Sondre Haugen   Something He Had Not Asked For  Sondre is stunned for his next turn
-  Hana Tamihana   She's Pulled a Lot of People Out  only under 25%, and heals at least 60% of maximum
-  Diego Salazar   Everybody Learned to Keep Working in the Dark  cannot be controlled, costs -30%
+  Sondre Haugen   Uncontrolled Surge  Sondre is stunned for his next turn
+  Hana Tamihana   Lifeguard\'s Rescue  only under 25%, and heals at least 60% of maximum
+  Diego Salazar   Work in the Dark  cannot be controlled, costs -30%
 
-Text corrected to what happens: Marco *A Formality, Arrived Late*, Berat *Small Careful Work*.
+Text corrected to what happens: Marco *Paperwork Cleared*, Berat *Small Careful Work*.
 """
 import json
 import os
@@ -121,22 +121,22 @@ def main():
         return before - victim.current_health
 
     # --- Marco: every hit on the ally lands on him, a third smaller -----------------------
-    c, ab = kit("Marco Rossi", "Somebody Had To")
+    c, ab = kit("Marco Rossi", "Take Responsibility")
     if ab and ally:
         ally.current_health = ally.health
         ab.use(c, ally, party=[c, ally], free=True)
         h0 = c.current_health
         lost = struck(ally)
         moved = h0 - c.current_health
-        check(lost == 0, f"Somebody Had To: the protected ally still lost {lost}")
-        check(moved > 0, "Somebody Had To: Marco took nothing")
+        check(lost == 0, f"Take Responsibility: the protected ally still lost {lost}")
+        check(moved > 0, "Take Responsibility: Marco took nothing")
         plain = make_plain_hit(c)
-        check(0.55 < moved / max(1, plain) < 0.80, f"Somebody Had To: Marco took {moved} of a hit worth {plain} "
+        check(0.55 < moved / max(1, plain) < 0.80, f"Take Responsibility: Marco took {moved} of a hit worth {plain} "
                                                     f"to him - expected about a third less")
         ally.clear_combat_effects(); c.clear_combat_effects(); c.current_health = c.health
 
     # --- Dan: only the FIRST hit --------------------------------------------------------------
-    c, ab = kit("Dan Okafor", "Stand In Front")
+    c, ab = kit("Dan Okafor", "Step in Front")
     if ab and ally:
         ally.current_health = ally.health
         ab.use(c, [c, ally], party=[c, ally], free=True)
@@ -144,8 +144,8 @@ def main():
         first = struck(ally)
         took = h0 - c.current_health
         second = struck(ally)
-        check(first == 0 and took > 0, f"Stand In Front: first hit cost the ally {first} and Dan {took}")
-        check(second > 0, "Stand In Front redirected a second hit - it is the NEXT attack only")
+        check(first == 0 and took > 0, f"Step in Front: first hit cost the ally {first} and Dan {took}")
+        check(second > 0, "Step in Front redirected a second hit - it is the NEXT attack only")
         ally.clear_combat_effects(); c.clear_combat_effects()
         ally.current_health, c.current_health = ally.health, c.health
 
@@ -161,33 +161,33 @@ def main():
         check(rows.row_of(c) == "front" and rows.row_of(ally) == "back", "the swap outlived the end of the fight")
 
     # --- Dan: 6% per living ally ----------------------------------------------------------------
-    c, ab = kit("Dan Okafor", "Four Men, Long Shifts")
+    c, ab = kit("Dan Okafor", "Work Crew")
     other = built.get("Pavlo Hryn")
     if ab and ally and other:
         ab.use(c, c, party=[c, ally, other], free=True)
         got = c.get_status_stat_mod("physical_damage_taken_pct")
-        check(got == -18, f"Four Men, Long Shifts with three alive gave {got}% - expected -18")
-        check("forces" not in by_name["Four Men, Long Shifts"]["description"].lower(),
-              "Four Men, Long Shifts still promises a forced taunt that is not built")
+        check(got == -18, f"Work Crew with three alive gave {got}% - expected -18")
+        check("forces" not in by_name["Work Crew"]["description"].lower(),
+              "Work Crew still promises a forced taunt that is not built")
         c.clear_combat_effects()
 
     # --- Sondre -----------------------------------------------------------------------------------
-    c, ab = kit("Sondre Haugen", "First Awake Every Morning")
+    c, ab = kit("Sondre Haugen", "Early Riser")
     if ab and ally:
         from config import TURN_THRESHOLD
         ally.turn_meter = 0.0
         ab.use(c, [c, ally], party=[c, ally], free=True)
-        check(ally.turn_meter >= TURN_THRESHOLD, "First Awake Every Morning did not bring the party's turn forward")
+        check(ally.turn_meter >= TURN_THRESHOLD, "Early Riser did not bring the party's turn forward")
         ally.clear_combat_effects(); c.clear_combat_effects()
-    c, ab = kit("Sondre Haugen", "Something He Had Not Asked For")
+    c, ab = kit("Sondre Haugen", "Uncontrolled Surge")
     if ab:
         m = mob()
         for _ in range(20):          # about what a hit does, so a miss is thrown again
             _ok, msg = ab.use(c, m, party=[c], free=True)
             if "misses" not in str(msg):
                 break
-        check(m.current_health < m.health, "Something He Had Not Asked For did no damage")
-        check(c.is_stunned, "Something He Had Not Asked For did not stun Sondre")
+        check(m.current_health < m.health, "Uncontrolled Surge did no damage")
+        check(c.is_stunned, "Uncontrolled Surge did not stun Sondre")
         c.tick_status_effects()          # the end of the turn he cast on: the stun is still to come
         check(c.is_stunned, "Sondre's stun was gone before his next turn began")
         c.tick_status_effects()          # the end of the turn he lost
@@ -195,8 +195,8 @@ def main():
         c.clear_combat_effects()
 
     # --- resistances ---------------------------------------------------------------------------------
-    for who, title, expect in (("Ryan Murphy", "Read What It Wants", "highest"),
-                               ("Silas Vance", by_name_starting("Which Crate"), "flat")):
+    for who, title, expect in (("Ryan Murphy", "Read the Demon", "highest"),
+                               ("Silas Vance", by_name_starting("Find the Weak"), "flat")):
         c, ab = kit(who, title)
         if ab:
             m = mob()
@@ -213,7 +213,7 @@ def main():
                 check(fire == low and frost == low, f"{title}: fire {fire}, frost {frost}, lowest {low} - all should match")
 
     # --- Sophia: a second cast at 60% --------------------------------------------------------------
-    c, ab = kit("Sophia Dias", "Simultaneous")
+    c, ab = kit("Sophia Dias", "Double Cast")
     if ab:
         c.turn_meter = 0.0
         ab.use(c, c, party=[c], free=True)
@@ -227,7 +227,7 @@ def main():
     if ab:
         ok, msg = ab.use(c, c, party=[c], free=True)
         check(ok and getattr(c, "all_pets", []), f"The Clockwork Beetle summoned nothing ({msg})")
-    c, ab = kit("Diego Salazar", "Everybody Learned to Keep Working in the Dark")
+    c, ab = kit("Diego Salazar", "Work in the Dark")
     if ab:
         from combat.status_effects import StatusEffect, EffectType
         ab.use(c, c, party=[c], free=True)
@@ -237,18 +237,18 @@ def main():
         c.clear_combat_effects()
 
     # --- Hana: only under a quarter, and at least 60% (it has five ranks, so it grows past it) --------------------------------------------------
-    c, ab = kit("Hana Tamihana", "She's Pulled a Lot of People Out")
+    c, ab = kit("Hana Tamihana", "Lifeguard's Rescue")
     if ab and ally:
         ally.current_health = int(ally.health * 0.6)
         ok, _msg = ab.use(c, ally, party=[c, ally], free=True)
-        check(not ok, "She's Pulled a Lot of People Out could be cast on an ally above 25%")
+        check(not ok, "Lifeguard's Rescue could be cast on an ally above 25%")
         ally.current_health = int(ally.health * 0.1)
         start = ally.current_health
         ab.turns_remaining = 0
         ok, msg = ab.use(c, ally, party=[c, ally], free=True)
-        check(ok, f"She's Pulled a Lot of People Out refused a dying ally ({msg})")
+        check(ok, f"Lifeguard's Rescue refused a dying ally ({msg})")
         check(ally.current_health - start >= ally.health * 0.6 - 2,
-              f"She's Pulled a Lot of People Out healed {ally.current_health - start}; at least 60% of {ally.health} is {ally.health * 0.6:.0f}")
+              f"Lifeguard's Rescue healed {ally.current_health - start}; at least 60% of {ally.health} is {ally.health * 0.6:.0f}")
         ally.current_health = ally.health
 
     # --- the bug this batch found: a buff that says "for N turns" lasts N turns ------------
@@ -259,18 +259,18 @@ def main():
                     and a.buff_scope != "combat":
                 half_hour.append(f"{who.name}: {a.name}")
     check(not half_hour, f"{len(half_hour)} companion buffs are thirty-minute buffs, not turn-counted: {half_hour[:5]}")
-    c, ab = kit("Marco Rossi", "Somebody Had To")
+    c, ab = kit("Marco Rossi", "Take Responsibility")
     if ab and ally:
         ab.use(c, ally, party=[c, ally], free=True)
         mine = [e for e in ally._effects() if e.effect_id == ab.ability_id]
         check(mine and mine[0].real_time_seconds is None and mine[0].duration == 3,
-              "Somebody Had To is not a three-turn effect")
+              "Take Responsibility is not a three-turn effect")
         ally.clear_combat_effects()
         check(not [e for e in ally._effects() if e.effect_id == ab.ability_id],
-              "Somebody Had To outlived the end of the fight")
+              "Take Responsibility outlived the end of the fight")
         c.clear_combat_effects()
 
-    for title, word in (("A Formality, Arrived Late", "holy"), ("Everybody Learned to Keep Working in the Dark", "silenced")):
+    for title, word in (("Paperwork Cleared", "holy"), ("Work in the Dark", "silenced")):
         check(word not in by_name[title]["description"].lower(), f"{title} still says '{word}'")
 
     if fails:

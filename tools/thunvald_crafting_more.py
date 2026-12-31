@@ -102,7 +102,7 @@ PROCS = {
 #: (what it goes on, what it's called, skill, stats by weight, what it takes besides the essence)
 SCROLLS = [
     ("bracer", "Lantern Cuffs", 329, {"spell_power": 2, "crit_rating": 1}, "LILY"), ("bracer", "Steady Hands", 331, {"healing_power": 2, "spirit": 1}, "FROST"), ("bracer", "Braced Arms", 334, {"stamina": 2, "defense_rating": 1}, "HERB"),
-    ("chest", "Held Thunder", 336, {"intellect": 2, "spell_power": 1}, "HERB"), ("chest", "Lungful of Sky", 339, {"healing_power": 2, "mp5": 1}, "FROST"), ("chest", "Four Hearts", 344, {"strength": 1, "agility": 1, "intellect": 1, "stamina": 1}, "GLASS"),
+    ("chest", "Held Thunder", 336, {"intellect": 2, "spell_power": 1}, "HERB"), ("chest", "Mountain Air", 339, {"healing_power": 2, "mp5": 1}, "FROST"), ("chest", "Four Hearts", 344, {"strength": 1, "agility": 1, "intellect": 1, "stamina": 1}, "GLASS"),
     ("ring", "Quarrel", 340, {"attack_power": 2, "crit_rating": 1}, "STARFALL"), ("ring", "Small Kindness", 341, {"healing_power": 3, "spirit": 1}, "SUNSTONE"), ("ring", "Ballast", 342, {"stamina": 3, "defense_rating": 1}, "GLASS"),
     ("gloves", "Static", 330, {"spell_power": 2, "haste_rating": 1}, "HERB"), ("gloves", "Warm Palms", 333, {"healing_power": 2, "haste_rating": 1}, "LILY"), ("gloves", "Firm Grip", 337, {"stamina": 1, "parry_rating": 1}, "FROST"),
     ("boots", "Long Stride", 331, {"agility": 2, "haste_rating": 1}, "HERB"), ("boots", "Light Landing", 335, {"intellect": 2, "haste_rating": 1}, "FROST"), ("boots", "Quiet Floor", 338, {"spirit": 2, "stamina": 1}, "LILY"),
@@ -115,9 +115,9 @@ SCROLLS = [
 BLADES = {
     "enchant_weapon_hold_the_door": ("Hold the Door", 347, {"trigger": "on_damage_taken", "chance": 12, "icd": 5, "apply_effect": {"effect_id": "thc_hold_the_door", "name": "Hold the Door", "effect_type": "buff", "duration": 3, "potency": 0, "stat_mods": {"armor_pct": 15}, "on_target": False},
                                      "describe": "When you're struck you have a 12% chance to put your shoulder to it: 15% more armor for 3 turns. Can't happen again for 5 turns."}),
-    "enchant_weapon_clear_sky": ("Out of a Clear Sky", 348, {"trigger": "on_crit", "chance": 15, "icd": 5, "apply_effect": {"effect_id": "thc_clear_sky", "name": "Out of a Clear Sky", "effect_type": "buff", "duration": 3, "potency": 0, "stat_mods": {"haste_rating": 110}, "on_target": False},
+    "enchant_weapon_clear_sky": ("Sudden Lightning", 348, {"trigger": "on_crit", "chance": 15, "icd": 5, "apply_effect": {"effect_id": "thc_clear_sky", "name": "Sudden Lightning", "effect_type": "buff", "duration": 3, "potency": 0, "stat_mods": {"haste_rating": 110}, "on_target": False},
                                  "describe": "Your critical strikes have a 15% chance to come out of a clear sky: 110 Haste Rating for 3 turns. Can't happen again for 5 turns."}),
-    "enchant_weapon_deep_well": ("A Bucket From the Deep Well", 349, {"trigger": "on_cast", "chance": 12, "icd": 2, "grant_resource": {"resource": "mana", "amount": 140}, "describe": "12% chance on each spell to bring up a full bucket: 140 mana. Can't happen again for 2 turns."}),
+    "enchant_weapon_deep_well": ("Deep Well", 349, {"trigger": "on_cast", "chance": 12, "icd": 2, "grant_resource": {"resource": "mana", "amount": 140}, "describe": "12% chance on each spell to bring up a full bucket: 140 mana. Can't happen again for 2 turns."}),
 }
 #: the other raw stones, out of Kyle's sheets: (stone, the ore it's in, how often, the first cut's skill, and how much harder each one after it is)
 STONES = [("gem_astral_moonstone", "ore_stormveined", .035, 330, 3), ("gem_ebon_spinel", "ore_stormveined", .03, 328, 2), ("gem_wyrmheart_ruby", "ore_starforged_iron", .035, 332, 3), ("gem_dreamers_jade", "ore_starforged_iron", .03, 331, 2),

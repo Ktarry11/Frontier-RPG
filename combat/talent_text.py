@@ -90,6 +90,8 @@ def fires(node, character):
             return ladder(one, ranks, "%", 100) + " chance"
         line = re.sub(r"^" + NUM + r"% chance per rank \([^)]*\)", odds, line).strip()
         line = re.sub(r"(?<=[:;] )" + re.escape(node.name) + ": ", "", line)          # not the skill of the same name before the colon
+        from combat.talent_words import proc_sentence
+        line = proc_sentence(line, node.name)
         out.append(line[:1].upper() + line[1:])
     return out
 

@@ -1597,7 +1597,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "An unavoidable AoE Arcane hit that scales with Attack Power and Intellect. Usable only after parrying.",
+      "description": "An unavoidable Arcane hit that scales with Attack Power and Intellect. Usable only after parrying.",
       "_source": "CoA handoff doc confirmed: 'AoE Arcane damage (scales with AP + Intellect), unavoidable; only after parrying.' Real numbers not confirmed via a dedicated screenshot.",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -1653,7 +1653,7 @@
       "effect_type": "debuff",
       "duration": 1,
       "stat_mods": {},
-      "description": "A ground stomp dealing Arcane AoE damage and stunning nearby enemies.",
+      "description": "You stomp the ground.",
       "_source": "CoA handoff doc: 'Ground stomp: Arcane AoE + stun.' Real numbers not confirmed via a dedicated screenshot.  Removed dead flag stat_mod(s) ['stunned']: nothing in the engine reads them. The real mechanism is the ability-level is_stun flag, which this ability already carries. Keeping them was the is_aoe trap waiting to happen: data that looks like the mechanism and is not. This engine has exactly one incapacitate mechanic, is_stun, with no separate silence or root category (see StatusEffect.is_stun).",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -1825,7 +1825,7 @@
       "effect_type": "spell_dot",
       "duration": 3,
       "stat_mods": {},
-      "description": "A repeating AoE Arcane damage effect at a target area.",
+      "description": "A repeating Arcane damage effect at a target area.",
       "_source": "CoA handoff doc: 'Repeating AoE Arcane damage at target area.' Real numbers not confirmed via a dedicated screenshot.",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -2098,7 +2098,7 @@
       "effect_type": "revive",
       "duration": 0,
       "stat_mods": {},
-      "description": "Battle-resurrect a fallen ally, restoring health, mana, and boosted mana regeneration. Usable out of combat.",
+      "description": "Can be used in or out of combat.",
       "_source": "CoA handoff doc: 'Battle-rez with health + mana + boosted mana regen. Out of combat.'",
       "target_type": "ally",
       "ranks": [
@@ -2388,7 +2388,7 @@
       "effect_type": "debuff",
       "duration": 1,
       "stat_mods": {},
-      "description": "Interrupt and school-lock an enemy's current cast.",
+      "description": "Interrupts an enemy's spell.",
       "_source": "CoA handoff doc confirmed as Warden's real interrupt/AoE-silence teleport. Real numbers not confirmed via a dedicated screenshot.  Removed dead flag stat_mod(s) ['silenced']: nothing in the engine reads them. The real mechanism is the ability-level is_stun flag, which this ability already carries. Keeping them was the is_aoe trap waiting to happen: data that looks like the mechanism and is not. This engine has exactly one incapacitate mechanic, is_stun, with no separate silence or root category (see StatusEffect.is_stun).",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -2490,7 +2490,7 @@
       "stat_mods": {
         "intellect": 30
       },
-      "description": "Transform into an avatar of vengeance, greatly increasing your Intellect.",
+      "description": "",
       "_source": "CoA handoff doc confirmed as Warden's real capstone transform, analogous to Metamorphosis. Real numbers not confirmed via a dedicated screenshot.",
       "target_type": "self",
       "ranks": [

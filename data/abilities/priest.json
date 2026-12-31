@@ -169,7 +169,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "A quick heal: less healing and a higher cost for each point healed, but your next turn comes sooner.",
+      "description": "A quick heal. It heals for less than Greater Heal, but your next turn comes sooner.",
       "ranks": [
         {
           "rank": 1,
@@ -231,7 +231,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "A slow, powerful heal: costs more but heals far more for the Mana, and your next turn comes later.",
+      "description": "A slow heal. It heals for more than Flash Heal, but your next turn comes later.",
       "ranks": [
         {
           "rank": 1,
@@ -984,7 +984,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.4
       },
-      "description": "Fade from notice, reducing the damage you take for a short time.",
+      "description": "",
       "ranks": [
         {
           "rank": 1,
@@ -1128,7 +1128,7 @@
         "armor": 60,
         "spell_power": 15
       },
-      "description": "Increases your Armor and Spell Power for a while.",
+      "description": "",
       "ranks": [
         {
           "rank": 1,

@@ -27,11 +27,11 @@
     "",
     "LIVES IN data/npcs/, NOT data/abilities/. It was authored there first and broke two QA scripts: qa_ability_scoped_fields globs data/abilities/*.json and CRASHED on a file keyed by recruit_id rather than ability_id, and qa_ability_text flagged four descriptions for stating no number. A personal kit is per-RECRUIT data, so it belongs beside recruits.json; nothing in data/abilities/ is keyed by anything but ability_id and this file should not have been the exception.",
     "",
-    "COOLDOWNS ARE TRUMP-CARD LENGTH. Kyle, 6 Nov: 'a lot of these are strong as fuck and will need shit like 10 turn + cooldowns... a lot of them will register as instant to not consume a turn. They will be trump cards and anywhere between 10-15 turn cooldowns. And if they have cooldowns that long, they can work in boss fights.' So: 10-15 turns on anything that swings a fight, is_instant so using one does not cost the turn, and NO boss_immune anywhere - a 12-turn cooldown is what buys it a place in a boss fight. A handful sit at 0 because they are passive triggers rather than buttons (One Door Closes, He Catalogues, Committed Middle, He Has the Names).",
+    "COOLDOWNS ARE TRUMP-CARD LENGTH. Kyle, 6 Nov: 'a lot of these are strong as fuck and will need shit like 10 turn + cooldowns... a lot of them will register as instant to not consume a turn. They will be trump cards and anywhere between 10-15 turn cooldowns. And if they have cooldowns that long, they can work in boss fights.' So: 10-15 turns on anything that swings a fight, is_instant so using one does not cost the turn, and NO boss_immune anywhere - a 12-turn cooldown is what buys it a place in a boss fight. A handful sit at 0 because they are passive triggers rather than buttons (Next Door, He Catalogues, Committed Middle, Remember the Fallen).",
     "",
-    "NO CONFUSION MECHANICS. Kyle: 'we wont do confusion stuff like this, scrap it.' Silas's The Man Standing Next To Him turned two enemies on each other and is gone, replaced by Sharper Rules Than Antwerp, an execute. Nothing else in the file charms, confuses or turns an enemy.",
+    "NO CONFUSION MECHANICS. Kyle: 'we wont do confusion stuff like this, scrap it.' Silas's The Man Standing Next To Him turned two enemies on each other and is gone, replaced by Final Payment, an execute. Nothing else in the file charms, confuses or turns an enemy.",
     "",
-    "NO FIGHT-LONG OR PERMANENT EFFECTS. Kyle, 6 Nov: 'we will not being doing full fight-based abilities.' Everything now has a stated duration and a cooldown. Five were caught: Pasang's He Has the Names (was permanent on trigger), Bakyt's A Sky Other People Call Clear (duration 99), Kesten's He Catalogues (accrued permanently and ACROSS fights), Haruto's A Single Stroke (once per fight) and Pasang's Day Four (scaled off total fight length). A long cooldown does the same job as a once-per-fight limit without needing fight-scoped state.",
+    "NO FIGHT-LONG OR PERMANENT EFFECTS. Kyle, 6 Nov: 'we will not being doing full fight-based abilities.' Everything now has a stated duration and a cooldown. Five were caught: Pasang's Remember the Fallen (was permanent on trigger), Bakyt's Read the Clouds (duration 99), Kesten's He Catalogues (accrued permanently and ACROSS fights), Haruto's Single Perfect Stroke (once per fight) and Pasang's Day Four (scaled off total fight length). A long cooldown does the same job as a once-per-fight limit without needing fight-scoped state.",
     "",
     "PASSIVES ARE NAMED. Kyle, 6 Nov: 'even with passives they still get icons bro!' An icon needs something to be an icon of, and a stat line is not it, so each character's passive block carries a _name drawn from the same backstory line as its _from. One passive per character, not one per stat: Dan's +10% health and +12% armour are both 'Twenty-Two Years', the steel floor he stood on."
   ],
@@ -46,7 +46,7 @@
     "abilities": [
       {
         "ability_id": "personal_dan_stand_in_front",
-        "name": "Stand In Front",
+        "name": "Step in Front",
         "from": "'He stands in front and the rest of you get on with it.'",
         "engine": "live: damage_share with one use - the first hit on any ally lands on Dan, halved",
         "effect_type": "buff",
@@ -73,7 +73,7 @@
       },
       {
         "ability_id": "personal_dan_four_men_long_shifts",
-        "name": "Four Men, Long Shifts",
+        "name": "Work Crew",
         "from": "'A crew. Four men, long shifts, a Friday.' / 'a four-man crew and the kind of trust you can't talk about without sounding daft'",
         "engine": "live: stat_mods scaled by living allies (cap 4). The 'forces all enemies onto him at full party' clause was dropped from the text - not built",
         "effect_type": "buff",
@@ -141,7 +141,7 @@
     "abilities": [
       {
         "ability_id": "personal_ama_the_arithmetic",
-        "name": "The Arithmetic",
+        "name": "Worst First",
         "from": "'what she carried over wasn't the healing. It was the arithmetic. She still runs it, every time.'",
         "engine": "live: missing_health_bonus_pct 100 - the heal grows in a straight line to double on a target at no health",
         "effect_type": "heal",
@@ -187,7 +187,7 @@
       },
       {
         "ability_id": "personal_ama_four_cots_to_a_bay",
-        "name": "Four Cots to a Bay",
+        "name": "Four-Bed Ward",
         "from": "'a children's nurse somewhere with four cots to a bay and an arithmetic nobody said out loud'",
         "engine": "existing (heal + party target)",
         "effect_type": "heal",
@@ -233,7 +233,7 @@
       },
       {
         "ability_id": "personal_ama_no_limit_at_all",
-        "name": "No Limit At All",
+        "name": "Past Her Limit",
         "from": "'Here there's light in her hands and no limit at all, and for a year nothing in the world told her to stop.'",
         "effect_type": "buff",
         "target_type": "self",
@@ -270,7 +270,7 @@
     "abilities": [
       {
         "ability_id": "personal_silas_which_crate_is_light",
-        "name": "Which Crate's Light",
+        "name": "Find the Weak Side",
         "from": "'Which crate's light, which captain's lying, who's about to be robbed by the man standing next to him.'",
         "engine": "live: dynamic_resist flatten_to_lowest - every school is brought down to the target's weakest",
         "effect_type": "debuff",
@@ -319,7 +319,7 @@
       },
       {
         "ability_id": "personal_silas_sharper_rules",
-        "name": "Sharper Rules Than Antwerp",
+        "name": "Final Payment",
         "from": "'a frontier with sharper rules than Antwerp ever had, because out here the people who break them don't get a hearing'",
         "engine": "live: execute_threshold_pct 30 (refused above it) and cast_bonus_pct 200 (triple)",
         "effect_type": "damage",
@@ -425,7 +425,7 @@
       },
       {
         "ability_id": "personal_emre_the_thing_behind_the_door",
-        "name": "The Thing Behind the Door",
+        "name": "Horror Behind the Door",
         "from": "'once, with his picks still in the mechanism, the thing behind the door asked him a question. He got the door open. He's never said whether he answered.'",
         "engine": "live: target_health_bonus_pct - up to 50% more against a full-health enemy",
         "effect_type": "spell_damage",
@@ -473,7 +473,7 @@
       },
       {
         "ability_id": "personal_emre_one_door_closes",
-        "name": "One Door Closes",
+        "name": "Next Door",
         "from": "'Bir kapi kapanir, bir kapi acilir. One door closes, another opens. He thought it was a proverb about God until he was about thirty and decided it was a proverb about him.'",
         "engine": "live: turn_on_kill",
         "effect_type": "buff",
@@ -508,7 +508,7 @@
     "abilities": [
       {
         "ability_id": "personal_kiet_nobody_looks_twice",
-        "name": "Nobody Looks Twice",
+        "name": "Blend In",
         "from": "'He went into offices, kitchens, and back rooms all day long and nobody ever looked at him twice.'",
         "engine": "live: wipes_threat + crit window",
         "effect_type": "buff",
@@ -581,7 +581,7 @@
       },
       {
         "ability_id": "personal_kiet_two_rooms_away",
-        "name": "Two Rooms Away",
+        "name": "Sharp Ears",
         "from": "'the hard part was the quiet. Eleven years of engine noise and then a world where he can hear people breathing two rooms away.'",
         "engine": "live: reveals_intent - the combat log says what each revealed enemy will do on its next turn",
         "effect_type": "buff",
@@ -612,12 +612,12 @@
       "_from": "'he was the only one everybody owed a favour' - thirty years of credit, and the neighbourhood pays it back",
       "healing_received_pct": 25,
       "max_health_pct": 8,
-      "_name": "Everybody Owed Him"
+      "_name": "Everybody Owes Him"
     },
     "abilities": [
       {
         "ability_id": "personal_marco_somebody_had_to",
-        "name": "Somebody Had To",
+        "name": "Take Responsibility",
         "from": "'He settled disputes because somebody had to and because he was the only one everybody owed a favour.'",
         "engine": "live: damage_share - every hit on the chosen ally lands on Marco instead, 33% smaller",
         "effect_type": "buff",
@@ -643,7 +643,7 @@
       },
       {
         "ability_id": "personal_marco_he_fixes_other_things",
-        "name": "He Fixes Other Things",
+        "name": "Quick Fixes",
         "from": "'He fixes locks. He also fixes other things and nobody has ever asked him to.'",
         "engine": "live: heals_party_pct_max 5 after the cleanse",
         "effect_type": "dispel",
@@ -673,7 +673,7 @@
       },
       {
         "ability_id": "personal_marco_a_formality_arrived_late",
-        "name": "A Formality, Arrived Late",
+        "name": "Paperwork Cleared",
         "from": "'The Light found him already doing the work and he regards the whole business as a formality that arrived late.'",
         "engine": "live: all_ability_cost_pct 1.0. Text no longer says 'Holy abilities' - the discount has no school and nearly everything Marco casts is Holy anyway",
         "effect_type": "buff",
@@ -732,7 +732,7 @@
       },
       {
         "ability_id": "personal_marcus_where_the_strikes_land",
-        "name": "Where the Strikes Land",
+        "name": "Lightning Field",
         "from": "'His notes on where the strikes land have already told him something about this coast the orcs didn't know.'",
         "engine": "live: an area effect lands on the one row you aim it at",
         "effect_type": "spell_dot",
@@ -780,7 +780,7 @@
       },
       {
         "ability_id": "personal_marcus_the_biggest_one_there_is",
-        "name": "The Biggest One There Is",
+        "name": "Superstorm",
         "from": "'he'd like to stand in the middle of the biggest one there is. He's a meteorologist. He knows how that ends.'",
         "engine": "live: health_cost_pct 25, and all_enemies now reaches every enemy",
         "effect_type": "spell_damage",
@@ -834,12 +834,12 @@
       "_from": "'a great deal of sitting absolutely still in the dark' / 'A year of being outclassed by pigs.'",
       "crit_chance_physical": 4,
       "beast_damage_pct": 8,
-      "_name": "Absolutely Still in the Dark"
+      "_name": "Still in the Dark"
     },
     "abilities": [
       {
         "ability_id": "personal_rosa_four_seconds",
-        "name": "Four Seconds Before It Does",
+        "name": "Quick Reaction",
         "from": "'She can tell you what a pack's about to do four seconds before it does it.'",
         "engine": "live: turn_meter_boost",
         "effect_type": "buff",
@@ -862,7 +862,7 @@
       },
       {
         "ability_id": "personal_rosa_stop_tracking_start_anticipating",
-        "name": "Stop Tracking, Start Anticipating",
+        "name": "Lead the Target",
         "from": "'she had to stop tracking and start anticipating. She was bad at it for a year.'",
         "engine": "live: hit_rating to the cap for the window",
         "effect_type": "buff",
@@ -943,7 +943,7 @@
     "abilities": [
       {
         "ability_id": "personal_sophia_simultaneous",
-        "name": "Simultaneous",
+        "name": "Double Cast",
         "from": "'Simultaneous, four languages: you hold a sentence in one tongue while it finishes in another.'",
         "engine": "live: turn_meter_boost 1.0 gives the second cast; damage_dealt_pct -40 for that turn makes it 60%",
         "effect_type": "buff",
@@ -968,7 +968,7 @@
       },
       {
         "ability_id": "personal_sophia_a_grammar_of_this_world",
-        "name": "A Grammar of This World",
+        "name": "Fluent in Magic",
         "from": "'A grammar of this world's arcane. She is convinced the thing has a syntax.'",
         "engine": "live: spell_penetration cancels the target's resistance (as Sondre's Control, Not Power)",
         "effect_type": "buff",
@@ -1027,7 +1027,7 @@
     "abilities": [
       {
         "ability_id": "personal_ryan_read_what_it_wants",
-        "name": "Read What It Wants",
+        "name": "Read the Demon",
         "from": "'read what a thing wants, work out what it'll take, close'",
         "engine": "live: dynamic_resist highest_to_zero - the target's best resistance is debuffed to nothing",
         "effect_type": "debuff",
@@ -1052,7 +1052,7 @@
       },
       {
         "ability_id": "personal_ryan_clause_by_clause",
-        "name": "Clause by Clause",
+        "name": "Demon's Contract",
         "from": "'His demons are on contracts he drafted and can recite clause by clause.'",
         "effect_type": "buff",
         "target_type": "pet",
@@ -1077,7 +1077,7 @@
       },
       {
         "ability_id": "personal_ryan_pays_on_time",
-        "name": "Pays On Time",
+        "name": "Blood Payment",
         "from": "'He pays on time, exactly on time. That's not virtue, it's the only thing stopping the arrangement running the other direction.'",
         "engine": "live: health_cost_pct 15 and health_buys_mana - the health paid comes back as mana",
         "effect_type": "restore_resource",
@@ -1114,7 +1114,7 @@
     "abilities": [
       {
         "ability_id": "personal_carolina_feel_the_bottom",
-        "name": "Feel the Bottom",
+        "name": "Sure Footing",
         "from": "'She learned to feel the bottom through the hull.'",
         "engine": "live: expertise removes the target's dodge and parry",
         "effect_type": "buff",
@@ -1138,7 +1138,7 @@
       },
       {
         "ability_id": "personal_carolina_deep_in_march",
-        "name": "Deep in March, Aground in September",
+        "name": "Shifting Sandbars",
         "from": "'A channel that was deep in March will ground you in September.'",
         "engine": "live: miss_chance_pct on every enemy (Character.take_damage)",
         "effect_type": "debuff",
@@ -1219,7 +1219,7 @@
     "abilities": [
       {
         "ability_id": "personal_amber_slow_and_correct",
-        "name": "Slow and Correct",
+        "name": "Slow and Steady",
         "from": "'It is a profession of doing something slow and correct and having nothing to show anybody for a decade.'",
         "engine": "live: tick_growth_pct - each tick heals 40% more than the last",
         "effect_type": "hot",
@@ -1266,7 +1266,7 @@
       },
       {
         "ability_id": "personal_amber_a_mistake_corrects_itself",
-        "name": "A Mistake Corrects Itself",
+        "name": "Self-Correcting",
         "from": "'the growth is so fast that a mistake corrects itself in a season and a bad habit never gets caught'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -1292,7 +1292,7 @@
       },
       {
         "ability_id": "personal_amber_she_works_the_rot",
-        "name": "She Works the Rot",
+        "name": "Rot Removal",
         "from": "'She works the rot where the corruption has reached in. Slowly.'",
         "engine": "live: returns_dispelled_damage",
         "effect_type": "dispel",
@@ -1328,12 +1328,12 @@
       "_from": "'slow start, committed middle, and knowing exactly how long it takes to stop'",
       "crit_damage_physical": 0.1,
       "stun_duration_reduction_pct": 20,
-      "_name": "How Long It Takes to Stop"
+      "_name": "Heavy and Hard to Stop"
     },
     "abilities": [
       {
         "ability_id": "personal_ivan_committed_middle",
-        "name": "Committed Middle",
+        "name": "Full Commitment",
         "from": "'He maintains a two-handed weapon the same way: slow start, committed middle, and knowing exactly how long it takes to stop.'",
         "engine": "live: consecutive_target_bonus - 25% per attack in a row on the same target, to 100%",
         "effect_type": "damage",
@@ -1382,7 +1382,7 @@
       },
       {
         "ability_id": "personal_ivan_he_never_hit_one",
-        "name": "He Never Hit One",
+        "name": "Pick Your Ground",
         "from": "'Eleven years of a heavy thing on rails with other people's children stepping off kerbs. He never hit one.'",
         "engine": "live: damage_dealt_pct. The friendly-fire half was removed - there is no friendly fire in this game.",
         "effect_type": "buff",
@@ -1442,7 +1442,7 @@
     "abilities": [
       {
         "ability_id": "personal_owen_he_gets_sentences",
-        "name": "He Gets Sentences",
+        "name": "Hear the Whispers",
         "from": "'The Blasted Lands, where the air is thin with something and most people get headaches and leave. He gets sentences. He stays.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -1468,7 +1468,7 @@
       },
       {
         "ability_id": "personal_owen_something_answered",
-        "name": "Something Answered",
+        "name": "Dark Answer",
         "from": "'something in the dark answered him, and the terrible part is that he was glad'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -1497,7 +1497,7 @@
       },
       {
         "ability_id": "personal_owen_a_record_of_the_route",
-        "name": "A Record of the Route",
+        "name": "Retrace the Route",
         "from": "'he has begun writing down what he hears, on the grounds that if he ever goes wrong, somebody will want a record of the route'",
         "engine": "live: immediate restore_expired - buffs that ran out in each ally's last 3 turns come back at full length",
         "effect_type": "buff",
@@ -1534,7 +1534,7 @@
     "abilities": [
       {
         "ability_id": "personal_mateo_a_sky_is_a_clock",
-        "name": "A Sky Is Also a Clock",
+        "name": "Star Clock",
         "from": "'somebody who understands that a sky is also a calendar and a clock and a promise'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -1560,7 +1560,7 @@
       },
       {
         "ability_id": "personal_mateo_learning_them_from_scratch",
-        "name": "Learning Them From Scratch",
+        "name": "Practice Makes Perfect",
         "from": "'spent his first winter learning them from scratch, alone, on his back in the grass'",
         "engine": "live: fight_turn_bonus",
         "effect_type": "heal",
@@ -1609,7 +1609,7 @@
       },
       {
         "ability_id": "personal_mateo_most_of_the_sky_at_once",
-        "name": "Most of the Sky At Once",
+        "name": "Whole Sky",
         "from": "'From the top of one of them he can see most of the sky at once'",
         "engine": "live: reveals_intent - the combat log says what each revealed enemy will do on its next turn",
         "effect_type": "buff",
@@ -1640,7 +1640,7 @@
       "_from": "'He has seen what high ground does to a body and to a personality.'",
       "armor_pct": 12,
       "frost_resistance": 15,
-      "_name": "What High Ground Does"
+      "_name": "High Ground"
     },
     "abilities": [
       {
@@ -1674,7 +1674,7 @@
       },
       {
         "ability_id": "personal_pasang_he_carried_loads",
-        "name": "He Carried Loads",
+        "name": "Carry the Load",
         "from": "'He carried loads for people who went home famous.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -1699,7 +1699,7 @@
       },
       {
         "ability_id": "personal_pasang_he_has_the_names",
-        "name": "He Has the Names",
+        "name": "Remember the Fallen",
         "from": "'Four of his cousins did the same work. Two of them died on it. He has the names and he keeps them to himself.'",
         "engine": "live: requires_fallen_ally",
         "effect_type": "buff",
@@ -1732,12 +1732,12 @@
       "_from": "'The discipline is a single stroke, studied until the hand no longer requires the mind.'",
       "crit_damage_physical": 0.12,
       "hit_rating": 3,
-      "_name": "The Hand No Longer Requires the Mind"
+      "_name": "Muscle Memory"
     },
     "abilities": [
       {
         "ability_id": "personal_haruto_a_single_stroke",
-        "name": "A Single Stroke",
+        "name": "Single Perfect Stroke",
         "from": "'The discipline is a single stroke, studied until the hand no longer requires the mind.'",
         "engine": "live: cannot_miss and always_crits",
         "effect_type": "damage",
@@ -1785,7 +1785,7 @@
       },
       {
         "ability_id": "personal_haruto_eleven_years_before_praise",
-        "name": "Eleven Years Before Praise",
+        "name": "Repeat the Stroke",
         "from": "'He trained under a man who corrected him for eleven years before offering praise.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -1810,7 +1810,7 @@
       },
       {
         "ability_id": "personal_haruto_copying_them_before_they_degrade",
-        "name": "Copying Them Before They Degrade",
+        "name": "Copy the Rune",
         "from": "'He is copying them before they finish degrading.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -1842,7 +1842,7 @@
       "_from": "'The most useful thing in a burning room is a calm voice.'",
       "stun_duration_reduction_pct": 50,
       "healing_done": 7,
-      "_name": "A Calm Voice in a Burning Room"
+      "_name": "Calm Voice in a Fire"
     },
     "abilities": [
       {
@@ -1872,7 +1872,7 @@
       },
       {
         "ability_id": "personal_liam_when_called_and_all_at_once",
-        "name": "When Called and All At Once",
+        "name": "Emergency Call",
         "from": "'The sun answers him the way a good crew does, when called and all at once.'",
         "engine": "live: wounded_allies_bonus_pct",
         "effect_type": "heal",
@@ -1919,7 +1919,7 @@
       },
       {
         "ability_id": "personal_liam_four_lines_long",
-        "name": "Four Lines Long",
+        "name": "Short Prayer",
         "from": "'He's written one. Four lines long, wrong in at least one place, and the only one that exists.'",
         "engine": "live: dispel",
         "effect_type": "dispel",
@@ -1985,7 +1985,7 @@
       },
       {
         "ability_id": "personal_marta_forty_machines_one_toolkit",
-        "name": "Forty Machines, One Toolkit",
+        "name": "Full Tune-Up",
         "from": "'Forty machines, one toolkit'",
         "effect_type": "heal",
         "target_type": "pet",
@@ -2033,7 +2033,7 @@
       },
       {
         "ability_id": "personal_marta_fixes_it_properly",
-        "name": "Fixes It Properly",
+        "name": "Factory Reset",
         "from": "'She undercuts them by a third and fixes it properly.'",
         "engine": "live: damage_dealt_pct on herself (Kyle, 14 Dec 2026: she is Demolition and builds no devices, so her bombs and rockets get it)",
         "effect_type": "buff",
@@ -2068,7 +2068,7 @@
     "abilities": [
       {
         "ability_id": "personal_callum_professional_development",
-        "name": "Professional Development",
+        "name": "Learn From Mistakes",
         "from": "'He's been envenomated more often than any person should be and files all of it under professional development.'",
         "engine": "live: repeat_school_taken_pct",
         "effect_type": "buff",
@@ -2092,7 +2092,7 @@
       },
       {
         "ability_id": "personal_callum_youre_enormous",
-        "name": "You're Enormous",
+        "name": "Look How Big You Are",
         "from": "'the animal isn't malicious, it's frightened and you're enormous'",
         "engine": "live: taunt on every enemy; spares_bosses",
         "effect_type": "debuff",
@@ -2117,7 +2117,7 @@
       },
       {
         "ability_id": "personal_callum_the_thing_that_bites_back",
-        "name": "The Thing That Bites Back",
+        "name": "Bite Back",
         "from": "'the thing that bites back is the thing that trusts you'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -2155,7 +2155,7 @@
     "abilities": [
       {
         "ability_id": "personal_bakyt_a_sky_other_people_call_clear",
-        "name": "A Sky Other People Call Clear",
+        "name": "Read the Clouds",
         "from": "'He reads weather in a sky other people call clear'",
         "engine": "live: reveals_intent - the combat log says what each revealed enemy will do on its next turn",
         "effect_type": "buff",
@@ -2178,7 +2178,7 @@
       },
       {
         "ability_id": "personal_bakyt_water_where_there_is_none",
-        "name": "Water Where There Is None",
+        "name": "Find Water",
         "from": "'finds water where there is apparently none'",
         "engine": "live: restore_resource reaches each ally",
         "effect_type": "restore_resource",
@@ -2202,7 +2202,7 @@
       },
       {
         "ability_id": "personal_bakyt_six_generations",
-        "name": "Six Generations",
+        "name": "Eagle's Return",
         "from": "'a route his family has walked for six generations' / 'he grieved the first one properly'",
         "engine": "live: summon_pet",
         "effect_type": "summon_pet",
@@ -2231,12 +2231,12 @@
       "_from": "'The discipline is being certain that a thing will hold before anybody stands on it.'",
       "frost_damage_pct": 8,
       "crit_chance_spell": 3,
-      "_name": "Certain Before Anyone Stands On It"
+      "_name": "Checked Twice"
     },
     "abilities": [
       {
         "ability_id": "personal_henrik_certain_it_will_hold",
-        "name": "Certain It Will Hold",
+        "name": "Tested Shield",
         "from": "'The discipline is being certain that a thing will hold before anybody stands on it.'",
         "engine": "live: absorb",
         "effect_type": "buff",
@@ -2288,7 +2288,7 @@
       },
       {
         "ability_id": "personal_henrik_four_significant_figures",
-        "name": "Four Significant Figures",
+        "name": "Exact Figures",
         "from": "'He has calculated his own limits to four significant figures'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -2311,7 +2311,7 @@
       },
       {
         "ability_id": "personal_henrik_he_does_not_approach_them",
-        "name": "He Does Not Approach Them",
+        "name": "Safety Margin",
         "from": "'he does not approach them, which is the whole of his method and the reason he is still alive'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -2348,7 +2348,7 @@
     "abilities": [
       {
         "ability_id": "personal_anjali_several_seasons",
-        "name": "Several Seasons for the Sentence to Finish",
+        "name": "Slow Bloom",
         "from": "'A plant will tell you what it needs if you are willing to wait several seasons for the sentence to finish.'",
         "engine": "live: final_burst_mult - the last tick pays five times",
         "effect_type": "hot",
@@ -2395,7 +2395,7 @@
       },
       {
         "ability_id": "personal_anjali_the_ability_to_answer_back",
-        "name": "The Ability to Answer Back",
+        "name": "Thornburst",
         "from": "'Druidry asked her for the same patience and gave her, for the first time in her life, the ability to answer back.'",
         "engine": "live: immediate hot_to_damage",
         "effect_type": "buff",
@@ -2421,7 +2421,7 @@
       },
       {
         "ability_id": "personal_anjali_sick_in_a_patterned_way",
-        "name": "Sick in a Patterned Way",
+        "name": "Diagnose",
         "from": "'the forest is sick in a patterned way and the night elves know it in their bones without having ever written it down'",
         "engine": "live: dispel",
         "effect_type": "dispel",
@@ -2461,7 +2461,7 @@
     "abilities": [
       {
         "ability_id": "personal_hana_shes_pulled_a_lot_of_people_out",
-        "name": "She's Pulled a Lot of People Out",
+        "name": "Lifeguard's Rescue",
         "from": "'She's pulled a lot of people out. She remembers the two she didn't, by name.'",
         "engine": "live: execute_threshold_pct 25 (refused on anyone healthier) and heals_pct_max 60",
         "effect_type": "heal",
@@ -2533,7 +2533,7 @@
       },
       {
         "ability_id": "personal_hana_never_turn_your_back_on_it",
-        "name": "Never Turn Your Back On It",
+        "name": "Overflow",
         "from": "'Take what's offered, give back, never turn your back on it.'",
         "engine": "live: overheal_to_shield, capped at 30% of maximum health",
         "effect_type": "buff",
@@ -2563,12 +2563,12 @@
       "_from": "'the quiet conviction that a thing unrecorded has not quite happened'",
       "shadow_resistance": 15,
       "crit_chance_spell": 4,
-      "_name": "Unrecorded Has Not Quite Happened"
+      "_name": "Writes Everything Down"
     },
     "abilities": [
       {
         "ability_id": "personal_kesten_he_catalogues",
-        "name": "He Catalogues",
+        "name": "Catalogue the Enemy",
         "from": "'He catalogues. It is the only continuity he has and he defends it the way other people defend a family.'",
         "engine": "live: same_kind_only debuff on the commonest creature type in the fight",
         "effect_type": "debuff",
@@ -2593,7 +2593,7 @@
       },
       {
         "ability_id": "personal_kesten_if_you_know_the_hand",
-        "name": "If You Know the Hand",
+        "name": "Know the Handwriting",
         "from": "'the ledgers are still legible if you know the hand. He knows the hand.'",
         "engine": "live: reveals_intent and resistance mods",
         "effect_type": "debuff",
@@ -2623,7 +2623,7 @@
       },
       {
         "ability_id": "personal_kesten_reading_his_own_entry",
-        "name": "Reading His Own Entry",
+        "name": "Read His Own File",
         "from": "'He has been reading his own entry for two years and has never told anyone what it says.'",
         "engine": "live: health_cost_pct",
         "effect_type": "buff",
@@ -2659,7 +2659,7 @@
     "abilities": [
       {
         "ability_id": "personal_tarek_which_springs_are_clean",
-        "name": "Which Springs Are Clean",
+        "name": "Clean Spring",
         "from": "'He has mapped which springs are still clean and which only look it.'",
         "engine": "existing (dispel by category on party)",
         "effect_type": "dispel",
@@ -2709,7 +2709,7 @@
       },
       {
         "ability_id": "personal_tarek_he_calls_it_building",
-        "name": "He Calls It Building",
+        "name": "Rebuild",
         "from": "'He has stopped describing this as rebuilding. He calls it building.'",
         "engine": "live: absorb_refreshes",
         "effect_type": "buff",
@@ -2773,7 +2773,7 @@
     "abilities": [
       {
         "ability_id": "personal_fiona_the_one_entry_that_doesnt_fit",
-        "name": "The One Entry That Doesn't Fit",
+        "name": "Find the Odd One Out",
         "from": "'The whole trade is noticing the one entry that doesn't fit'",
         "engine": "live: auto_weakest_enemy and cast_bonus_pct",
         "effect_type": "damage",
@@ -2822,7 +2822,7 @@
       },
       {
         "ability_id": "personal_fiona_too_neat",
-        "name": "Too Neat, and Neat Where Nobody Looks",
+        "name": "Audit",
         "from": "'leaves a trail of the same shape as a cooked ledger: too neat, and neat in the places nobody looks'",
         "engine": "live: damage_per_dispel",
         "effect_type": "dispel",
@@ -2871,7 +2871,7 @@
       },
       {
         "ability_id": "personal_fiona_unbearable_until_somebody_checks",
-        "name": "Unbearable Until Somebody Checks",
+        "name": "Demand an Answer",
         "from": "'being unbearable about it until somebody checks'",
         "engine": "live: taunt + damage_dealt_pct on the target; spares_bosses",
         "effect_type": "debuff",
@@ -2908,7 +2908,7 @@
     "abilities": [
       {
         "ability_id": "personal_pavlo_by_presence_alone",
-        "name": "By Presence Alone",
+        "name": "Steady Presence",
         "from": "'keeping it together by presence alone'",
         "engine": "live: cc_immune on the whole party for 3 turns (status_effects refuses stuns, fears and charms while it holds)",
         "effect_type": "buff",
@@ -2932,7 +2932,7 @@
       },
       {
         "ability_id": "personal_pavlo_stand_still_while_something_comes",
-        "name": "Stand Still While Something Comes",
+        "name": "Hold Your Ground",
         "from": "'There's a lot of work for a man who'll stand still while something comes at him, and he took it.'",
         "engine": "live: breaks_on_attack - the guard drops at the end of any turn in which he attacked",
         "effect_type": "buff",
@@ -2962,7 +2962,7 @@
       },
       {
         "ability_id": "personal_pavlo_the_same_four_wars",
-        "name": "The Same Four Wars Every Spring",
+        "name": "Seen It Before",
         "from": "'He taught the same four wars every spring.'",
         "engine": "live: stack_on reuse - a stack of -25% damage each time the enemy reuses an ability",
         "effect_type": "debuff",
@@ -2994,12 +2994,12 @@
       "_from": "'His body learned things his mind never had a say in.' / 'he moves without deciding to and it's fast'",
       "haste": 10,
       "dodge": 5,
-      "_name": "His Body Learned It"
+      "_name": "Learned by Doing"
     },
     "abilities": [
       {
         "ability_id": "personal_junseo_the_same_two_motions",
-        "name": "The Same Two Motions",
+        "name": "Practiced Combo",
         "from": "'the same two motions ten thousand times a day'",
         "engine": "live: consecutive_target_bonus",
         "effect_type": "damage",
@@ -3049,7 +3049,7 @@
       },
       {
         "ability_id": "personal_junseo_without_deciding_to",
-        "name": "Without Deciding To",
+        "name": "Counter Reflex",
         "from": "'he moves without deciding to and it's fast, and the only thing that frightens him about it is how little of it he chooses'",
         "engine": "live: counter_on_miss - a dodged, parried or missed attack is answered with a free basic attack",
         "effect_type": "buff",
@@ -3072,7 +3072,7 @@
       },
       {
         "ability_id": "personal_junseo_the_lift_takes_its_time",
-        "name": "The Lift Takes Its Time",
+        "name": "Heavy Lift",
         "from": "'the only way up is a lift and the lift takes its time'",
         "engine": "live: delayed - lands two of his turns later",
         "effect_type": "damage",
@@ -3133,7 +3133,7 @@
     "abilities": [
       {
         "ability_id": "personal_minh_the_handover",
-        "name": "The Handover",
+        "name": "Shift Handover",
         "from": "'he has said that the handover was the hardest part... He means the handover.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -3158,7 +3158,7 @@
       },
       {
         "ability_id": "personal_minh_never_letting_your_voice_carry",
-        "name": "Never Letting Your Voice Carry",
+        "name": "Two Turns Back",
         "from": "'the discipline of never letting your voice carry what your pulse is doing'",
         "engine": "live: immediate rewind",
         "effect_type": "buff",
@@ -3184,7 +3184,7 @@
       },
       {
         "ability_id": "personal_minh_the_one_in_which_nobody_dies",
-        "name": "The One In Which Nobody Dies",
+        "name": "Nobody Dies Today",
         "from": "'holding forty futures in your head simultaneously and choosing the one in which nobody dies'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -3220,7 +3220,7 @@
     "abilities": [
       {
         "ability_id": "personal_alonso_feels_a_draught",
-        "name": "He Feels a Fire",
+        "name": "Potter's Fire",
         "from": "'He feels a fire the way other people feel a draught.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -3246,7 +3246,7 @@
       },
       {
         "ability_id": "personal_alonso_exactly_right",
-        "name": "Exactly Right",
+        "name": "Perfect Firing",
         "from": "'the whole year's work turns on four hours of heat going exactly right'",
         "engine": "live: final_burst_mult - the last tick is triple",
         "effect_type": "hot",
@@ -3293,7 +3293,7 @@
       },
       {
         "ability_id": "personal_alonso_made_a_cup_badly",
-        "name": "Made a Cup, Badly",
+        "name": "Lopsided Cup",
         "from": "'the first thing he did with that was make a cup, badly, and he keeps it on a shelf'",
         "engine": "live: absorb",
         "effect_type": "buff",
@@ -3356,7 +3356,7 @@
     "abilities": [
       {
         "ability_id": "personal_delroy_everybody_gets_something",
-        "name": "Everybody Gets Something",
+        "name": "Equal Shares",
         "from": "'everybody gets something, nobody waits long, and the complaining is part of the process'",
         "engine": "live: a party heal already gives every ally the same amount",
         "effect_type": "heal",
@@ -3402,7 +3402,7 @@
       },
       {
         "ability_id": "personal_delroy_the_weather_in_the_dough",
-        "name": "The Weather in the Dough",
+        "name": "Slow Rise",
         "from": "'He knew the weather by how the dough behaved'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -3457,7 +3457,7 @@
       },
       {
         "ability_id": "personal_delroy_an_order_going_out_at_dawn",
-        "name": "An Order Going Out at Dawn",
+        "name": "Dawn Delivery",
         "from": "'He treats a wounded party like an order going out at dawn'",
         "engine": "live: delayed - lands one turn later at 160%",
         "effect_type": "heal",
@@ -3518,7 +3518,7 @@
     "abilities": [
       {
         "ability_id": "personal_imelda_she_hits_things",
-        "name": "She Hits Things and Her People Get Better",
+        "name": "Healing Punch",
         "from": "'Her healing isn't gentle and doesn't look like healing. She hits things and her people get better.'",
         "engine": "live: heals_lowest_ally_pct 80 - the most wounded living ally is healed for 80% of the damage dealt",
         "effect_type": "damage",
@@ -3591,7 +3591,7 @@
       },
       {
         "ability_id": "personal_imelda_rules_a_count",
-        "name": "Rules, A Count, Somebody Keeping Time",
+        "name": "Title Fight",
         "from": "'whether anybody here fights properly. Rules. A count. Somebody keeping time.'",
         "engine": "live: taunt holds it on her, damage_dealt_pct +30 on it, mark +30% for her against it",
         "effect_type": "debuff",
@@ -3622,7 +3622,7 @@
   "tomas_warrior": {
     "name": "Tomas Havel",
     "passives": {
-      "_name": "Never the Reason Something Fell",
+      "_name": "Never Dropped a Load",
       "_from": "'The job was leverage, timing, and never being the reason something fell.'",
       "crit_damage_physical": 0.1,
       "armor_pct": 8
@@ -3630,7 +3630,7 @@
     "abilities": [
       {
         "ability_id": "personal_tomas_through_small_gaps",
-        "name": "Heavy Things Through Small Gaps",
+        "name": "Tight Squeeze",
         "from": "'He swings a two-hander like a man who's spent his life moving heavy things through small gaps.'",
         "engine": "live: armor_ignore_pct 60, added to the caster's armour penetration for this one swing",
         "effect_type": "damage",
@@ -3677,7 +3677,7 @@
       },
       {
         "ability_id": "personal_tomas_hanging_weight",
-        "name": "Hanging Weight Overhead",
+        "name": "Dropped Load",
         "from": "'hanging weight over the heads of people who'd never look up'",
         "engine": "live: delayed - the row strike lands two of his turns later",
         "effect_type": "damage",
@@ -3727,7 +3727,7 @@
       },
       {
         "ability_id": "personal_tomas_tie_off_badly",
-        "name": "They Tie Off Badly",
+        "name": "Cut the Ropes",
         "from": "'people here build fast and tie off badly and he physically can't walk past it'",
         "engine": "live: dispel with an armour rider",
         "effect_type": "dispel",
@@ -3815,7 +3815,7 @@
       },
       {
         "ability_id": "personal_eino_timber_the_size_of_towers",
-        "name": "Timber the Size of Towers",
+        "name": "Big Timber",
         "from": "'Winterspring. Snow, dark, and timber the size of towers.'",
         "engine": "live: high_health_bonus - double damage above 60% health",
         "effect_type": "damage",
@@ -3865,7 +3865,7 @@
       },
       {
         "ability_id": "personal_eino_six_months_of_dark",
-        "name": "Six Months of Dark",
+        "name": "Polar Night",
         "from": "'Six months of dark a year, machinery, and nobody to talk to for days at a stretch.'",
         "engine": "live: damage_dealt_pct and refuses_ally_buffs",
         "effect_type": "buff",
@@ -3893,7 +3893,7 @@
   "ziad_felsworn": {
     "name": "Ziad Haddad",
     "passives": {
-      "_name": "Triage as a Reflex",
+      "_name": "Quick Triage",
       "_from": "'a city that taught him triage as a reflex and the bitter arithmetic of a van with four spaces'",
       "haste": 8,
       "fire_damage_pct": 6
@@ -3901,7 +3901,7 @@
     "abilities": [
       {
         "ability_id": "personal_ziad_first_on_scene",
-        "name": "First On Scene. Always.",
+        "name": "First on Scene",
         "from": "'He is first on scene. Always.'",
         "engine": "live: requires_target_below_pct and heals_pct_max",
         "effect_type": "heal",
@@ -3949,7 +3949,7 @@
       },
       {
         "ability_id": "personal_ziad_a_van_with_four_spaces",
-        "name": "A Van With Four Spaces",
+        "name": "Four Spaces in the Van",
         "from": "'the bitter arithmetic of a van with four spaces'",
         "engine": "live: max_recipients - the four most wounded",
         "effect_type": "heal",
@@ -3996,7 +3996,7 @@
       },
       {
         "ability_id": "personal_ziad_the_arithmetic_in_public",
-        "name": "The Arithmetic, In Public",
+        "name": "Hard Choice",
         "from": "'three years on he is still doing the arithmetic in public, out loud, for anyone who wants to argue'",
         "engine": "live: immediate blood_heal",
         "effect_type": "buff",
@@ -4026,7 +4026,7 @@
   "pieter_guardian": {
     "name": "Pieter Malan",
     "passives": {
-      "_name": "A Precaution Costs Less",
+      "_name": "Better Safe Than Sorry",
       "_from": "'A precaution costs less than the thing it prevents, every time, on any world.'",
       "armor_pct": 10,
       "max_health_pct": 6
@@ -4058,7 +4058,7 @@
       },
       {
         "ability_id": "personal_pieter_nine_men_in_three_years",
-        "name": "Nine Men In Three Years",
+        "name": "Nine Lives Saved",
         "from": "'Pieter has pulled nine men out in three years. He keeps the number because somebody should.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -4112,7 +4112,7 @@
   "esteban_bloodmage": {
     "name": "Esteban Ruiz",
     "passives": {
-      "_name": "A Violent Thing For a Good Reason",
+      "_name": "Surgeon's Nerve",
       "_from": "'The trade consists of doing a violent thing for a good reason, with absolute precision.'",
       "crit_chance_physical": 5,
       "armor_penetration_pct": 10
@@ -4167,7 +4167,7 @@
       },
       {
         "ability_id": "personal_esteban_the_formalities_removed",
-        "name": "The Formalities Removed",
+        "name": "No Formalities",
         "from": "'Blood magic is the identical proposition with the formalities removed.'",
         "engine": "live: heals_lowest_ally_pct 60",
         "effect_type": "damage",
@@ -4214,7 +4214,7 @@
       },
       {
         "ability_id": "personal_esteban_he_asks_every_time",
-        "name": "He Asks. Every Time.",
+        "name": "Ask First, Then Cut",
         "from": "'He asks. Every time, on the record, and then treats them anyway.'",
         "effect_type": "dispel",
         "target_type": "ally",
@@ -4255,7 +4255,7 @@
     "abilities": [
       {
         "ability_id": "personal_stelios_the_steadiest_person",
-        "name": "The Steadiest Person in the Worst Room",
+        "name": "Steady Nerves",
         "from": "'being the steadiest person in the worst room of somebody's life'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -4280,7 +4280,7 @@
       },
       {
         "ability_id": "personal_stelios_who_a_body_was",
-        "name": "Who a Body Was",
+        "name": "Raise the Dead Gently",
         "from": "'he has used it four times now to find out who a body was before it stopped being anyone'",
         "engine": "live: summon_pet",
         "effect_type": "summon_pet",
@@ -4303,7 +4303,7 @@
       },
       {
         "ability_id": "personal_stelios_one_hundred_and_forty",
-        "name": "One Hundred and Forty",
+        "name": "Field Hospital",
         "from": "'He has conducted one hundred and forty. He keeps a register.'",
         "engine": "live: fallen_allies_bonus_pct",
         "effect_type": "heal",
@@ -4361,7 +4361,7 @@
     "abilities": [
       {
         "ability_id": "personal_ratih_a_silence_where_there_should_be_birds",
-        "name": "A Silence Where There Should Be Birds",
+        "name": "Silent Forest",
         "from": "'a snare, a path, a silence where there should be birds'",
         "engine": "live: hit_rating",
         "effect_type": "buff",
@@ -4385,7 +4385,7 @@
       },
       {
         "ability_id": "personal_ratih_a_route_she_drew_herself",
-        "name": "A Route She Drew Herself",
+        "name": "Patrol Route",
         "from": "'walking a route she drew herself, looking for the one wrong thing'",
         "engine": "live: high_health_bonus - 40% more to a full-health target",
         "effect_type": "ranged_damage",
@@ -4436,7 +4436,7 @@
       },
       {
         "ability_id": "personal_ratih_signed_none_of_the_reports",
-        "name": "Signed None of the Reports",
+        "name": "Off the Record",
         "from": "'She has reported every find to the Sentinels and signed none of the reports.'",
         "engine": "live: threat_generation_pct and wipes_threat",
         "effect_type": "buff",
@@ -4464,7 +4464,7 @@
   "kourosh_mage": {
     "name": "Kourosh Behzadi",
     "passives": {
-      "_name": "For Once the Numbers Hold Still",
+      "_name": "Good With Numbers",
       "_from": "'He finds arcane magic restful by comparison because for once the numbers hold still.'",
       "crit_chance_spell": 4,
       "arcane_damage_pct": 8
@@ -4472,7 +4472,7 @@
     "abilities": [
       {
         "ability_id": "personal_kourosh_how_likely_a_thing_is",
-        "name": "How Likely a Thing Is",
+        "name": "Good Odds",
         "from": "'The work of establishing, very carefully, how likely a thing is.'",
         "engine": "live: crit_then_miss - counted in casts, not turns",
         "effect_type": "buff",
@@ -4525,7 +4525,7 @@
       },
       {
         "ability_id": "personal_kourosh_characterising_it",
-        "name": "Characterising It",
+        "name": "Lab Analysis",
         "from": "'the lattice does something to arcane magic that nobody has characterised. He's characterising it.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "debuff",
@@ -4552,7 +4552,7 @@
   "driss_shaman": {
     "name": "Driss Alaoui",
     "passives": {
-      "_name": "Reads Sand the Way a Sailor Reads Water",
+      "_name": "Reads the Sand",
       "_from": "'He reads sand the way a sailor reads water.'",
       "nature_damage_pct": 8,
       "mp5": 6
@@ -4560,7 +4560,7 @@
     "abilities": [
       {
         "ability_id": "personal_driss_a_wrong_turn",
-        "name": "A Wrong Turn Costs a Camel",
+        "name": "Wrong Turn",
         "from": "'across ground where a wrong turn costs a camel and a second wrong turn costs a man'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "debuff",
@@ -4587,7 +4587,7 @@
       },
       {
         "ability_id": "personal_driss_asked_permission",
-        "name": "He Asked the Land for Permission",
+        "name": "Blessing of the Sands",
         "from": "'He asked the land for permission in his own language and something answered.'",
         "engine": "live: dodge",
         "effect_type": "buff",
@@ -4639,7 +4639,7 @@
   "marisol_priest": {
     "name": "Marisol Quintero",
     "passives": {
-      "_name": "Keep a Frightened Person Talking",
+      "_name": "Keeps People Talking",
       "_from": "'She learned to keep a frightened person talking while her hands did something they would rather not watch.'",
       "shadow_resistance": 12,
       "crit_chance_spell": 4
@@ -4647,7 +4647,7 @@
     "abilities": [
       {
         "ability_id": "personal_marisol_one_more_instrument",
-        "name": "One More Instrument on a Tray",
+        "name": "Surgeon's Blade",
         "from": "'The Light moves through her easily and she treats it as one more instrument on a tray.'",
         "engine": "live: heals_lowest_ally_pct 70",
         "effect_type": "spell_damage",
@@ -4695,7 +4695,7 @@
       },
       {
         "ability_id": "personal_marisol_the_habit_of_narrating",
-        "name": "The Habit of Narrating",
+        "name": "Calm Commentary",
         "from": "'The habit of narrating came with her and half the party finds it steadying and half find it maddening.'",
         "engine": "live: damage_taken_pct -20% and damage_dealt_pct -5 on the whole party for 4 turns",
         "effect_type": "buff",
@@ -4720,7 +4720,7 @@
       },
       {
         "ability_id": "personal_marisol_she_reaches_them_faster",
-        "name": "She Reaches Them Faster",
+        "name": "Fast Hands",
         "from": "'the raptors take travellers and the garrison gets to them slowly. She reaches them faster.'",
         "engine": "live: low_health_bonus 30% under half health",
         "effect_type": "heal",
@@ -4773,7 +4773,7 @@
   "diego_tinker": {
     "name": "Diego Salazar",
     "passives": {
-      "_name": "Faster Than He Can Explain Why",
+      "_name": "Quick Instincts",
       "_from": "'He can take a thing apart faster than he can explain why.'",
       "haste": 10,
       "crit_chance_physical": 4
@@ -4781,7 +4781,7 @@
     "abilities": [
       {
         "ability_id": "personal_diego_working_in_the_dark",
-        "name": "Everybody Learned to Keep Working in the Dark",
+        "name": "Work in the Dark",
         "from": "'a mall where the power went off twice a day and everybody had learned to keep working in the dark'",
         "engine": "live: cc_immune and all_ability_cost_pct 0.3. Blind, silence and interrupt do not exist for a player character, so the text names what can actually happen to him",
         "effect_type": "buff",
@@ -4858,7 +4858,7 @@
   "freja_priest": {
     "name": "Freja Lindqvist",
     "passives": {
-      "_name": "The Calmest Person in the Room",
+      "_name": "Calm in the Storm",
       "_from": "'The job is being the calmest person in a room where something enormous is happening.'",
       "healing_done": 7,
       "stun_duration_reduction_pct": 50
@@ -4866,7 +4866,7 @@
     "abilities": [
       {
         "ability_id": "personal_freja_the_first_ninety_seconds",
-        "name": "The First Ninety Seconds",
+        "name": "First Ninety Seconds",
         "from": "'Six years of her life were about the first ninety seconds of somebody else's.'",
         "engine": "live: revive at 25% health. The 'within two turns of falling' window was dropped from the text - nothing records when somebody fell",
         "effect_type": "revive",
@@ -4934,7 +4934,7 @@
       },
       {
         "ability_id": "personal_freja_taught_four_women",
-        "name": "She Taught Four Women",
+        "name": "Pass It On",
         "from": "'She has taught four women to do what she does with their hands when she is not there.'",
         "effect_type": "buff",
         "target_type": "ally",
@@ -4968,7 +4968,7 @@
   "sondre_stormbringer": {
     "name": "Sondre Haugen",
     "passives": {
-      "_name": "Sees Weather An Hour Out",
+      "_name": "Sees Weather Coming",
       "_from": "'The high open ground, where he can see weather coming for an hour before it arrives.'",
       "nature_damage_pct": 10,
       "crit_chance_spell": 3
@@ -4976,7 +4976,7 @@
     "abilities": [
       {
         "ability_id": "personal_sondre_something_he_had_not_asked_for",
-        "name": "Something He Had Not Asked For",
+        "name": "Uncontrolled Surge",
         "from": "'the wind did something he had not asked for and a barn went over with people inside it'",
         "engine": "live: one row struck, and self_stun_turns 1",
         "effect_type": "spell_damage",
@@ -5050,7 +5050,7 @@
       },
       {
         "ability_id": "personal_sondre_first_awake_every_morning",
-        "name": "First Awake Every Morning",
+        "name": "Early Riser",
         "from": "'He is first awake every morning and has made the fire before anybody else is up.'",
         "engine": "live: turn_meter_boost 1.0 - every ally's turn meter is filled",
         "effect_type": "buff",
@@ -5076,7 +5076,7 @@
   "berat_tinker": {
     "name": "Berat Yilmaz",
     "passives": {
-      "_name": "Better Hands Than Almost Anybody",
+      "_name": "Steady Hands",
       "_from": "'He arrived with better hands than almost anybody and no idea what to do with the rest of himself.'",
       "healing_done": 6,
       "haste": 6
@@ -5084,7 +5084,7 @@
     "abilities": [
       {
         "ability_id": "personal_berat_small_careful_work",
-        "name": "Small Careful Work Inside a Fist",
+        "name": "Careful Hands",
         "from": "'The job is small careful work inside a space the size of a fist, on a person who would rather be anywhere else.'",
         "engine": "live: a heal stops at full health, so nothing is wasted by construction; the limit is the heal's own size",
         "effect_type": "heal",
@@ -5131,7 +5131,7 @@
       },
       {
         "ability_id": "personal_berat_a_frightened_patient_moves",
-        "name": "A Frightened Patient Moves",
+        "name": "Back on Your Feet",
         "from": "'a frightened patient is a patient who moves'",
         "engine": "live: grants_turn - the healed ally's turn meter is filled",
         "effect_type": "heal",
@@ -5178,7 +5178,7 @@
       },
       {
         "ability_id": "personal_berat_to_see_round_a_corner",
-        "name": "To See Round a Corner",
+        "name": "Around the Corner",
         "from": "'He still carries the mouth mirror behind his ear. He has used it twice for its actual purpose and perhaps forty times to see round a corner.'",
         "engine": "live: reveals_intent - the combat log says what each revealed enemy will do on its next turn",
         "effect_type": "buff",
@@ -5212,7 +5212,7 @@
     "abilities": [
       {
         "ability_id": "personal_matias_the_same_forty_faces",
-        "name": "The Same Forty Faces",
+        "name": "Familiar Face",
         "from": "'A route, a fare box, and the same forty faces every morning.'",
         "engine": "live: struck_before_bonus_pct - 30% more to anything he has already hit this fight",
         "effect_type": "damage",
@@ -5258,7 +5258,7 @@
       },
       {
         "ability_id": "personal_matias_clicks_it_twice",
-        "name": "He Clicks It Twice",
+        "name": "Double Click",
         "from": "'He carries the ticket punch and clicks it twice before a fight, every time.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -5284,7 +5284,7 @@
       },
       {
         "ability_id": "personal_matias_standing_still_in_a_crowd",
-        "name": "Standing Still in a Crowd",
+        "name": "Steady in the Crowd",
         "from": "'standing still in a crowd of strangers for nine hours'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -5312,7 +5312,7 @@
   "giorgi_primalist": {
     "name": "Giorgi Beridze",
     "passives": {
-      "_name": "No Spare Words to Hide Behind",
+      "_name": "Plain Speaker",
       "_from": "'His English is small and he uses every word of it deliberately... he has no spare words to hide behind.'",
       "max_health_pct": 8,
       "nature_damage_pct": 6
@@ -5320,7 +5320,7 @@
     "abilities": [
       {
         "ability_id": "personal_giorgi_the_ground_tells_the_truth",
-        "name": "The Ground Tells the Truth",
+        "name": "Listen to the Ground",
         "from": "'The high country, where the air is right and the ground tells the truth.'",
         "engine": "live: dodge and parry in stat_mods on the enemy",
         "effect_type": "debuff",
@@ -5372,7 +5372,7 @@
       },
       {
         "ability_id": "personal_giorgi_bringing_the_herd_down",
-        "name": "Bringing the Herd Down",
+        "name": "Herd Them In",
         "from": "'Every autumn, on roughly the right day, he walks down to lower ground. He is bringing the herd down. There is no herd.'",
         "engine": "live: forced_front, read by combat/rows.row_of - every enemy counts as front row for 2 turns",
         "effect_type": "debuff",
@@ -5399,7 +5399,7 @@
   "camille_ranger": {
     "name": "Camille Roussel",
     "passives": {
-      "_name": "Exactly How Much Space You Have",
+      "_name": "Good Spacing",
       "_from": "'The job is knowing exactly how much space you have and taking all of it.'",
       "haste": 10,
       "dodge": 5
@@ -5407,7 +5407,7 @@
     "abilities": [
       {
         "ability_id": "personal_camille_taking_all_of_it",
-        "name": "Taking All of It",
+        "name": "Take Them All",
         "from": "'knowing exactly how much space you have and taking all of it'",
         "engine": "live: an area attack aimed at a row hits that row",
         "effect_type": "damage",
@@ -5454,7 +5454,7 @@
       },
       {
         "ability_id": "personal_camille_twenty_two_minutes",
-        "name": "Twenty-Two Minutes",
+        "name": "Rush Delivery",
         "from": "'a city she could cross in twenty-two minutes'",
         "engine": "live: turn_meter_boost and damage_dealt_pct",
         "effect_type": "buff",
@@ -5479,7 +5479,7 @@
       },
       {
         "ability_id": "personal_camille_she_has_not_read",
-        "name": "She Will Not Take a Message She Has Not Read",
+        "name": "Read the Message",
         "from": "'She will not take a message she has not read.'",
         "engine": "live: reveals_intent and sure_target - her attacks on it cannot miss",
         "effect_type": "debuff",
@@ -5506,7 +5506,7 @@
   "orlando_witchdoctor": {
     "name": "Orlando Rivera",
     "passives": {
-      "_name": "Listens Harder Than Anybody Notices",
+      "_name": "Good Listener",
       "_from": "'He talks constantly and listens harder than anybody notices.'",
       "healing_done": 5,
       "shadow_resistance": 12
@@ -5514,7 +5514,7 @@
     "abilities": [
       {
         "ability_id": "personal_orlando_sit_down_tell_me",
-        "name": "Sit Down, Tell Me What Is Wrong",
+        "name": "Take a Seat",
         "from": "'sit down, tell me what is wrong, I am going to fix it and we are going to talk the whole time'",
         "engine": "live: cleanses_each_tick",
         "effect_type": "hot",
@@ -5561,7 +5561,7 @@
       },
       {
         "ability_id": "personal_orlando_he_rebuilt_the_room",
-        "name": "He Rebuilt the Room",
+        "name": "Rebuild the Room",
         "from": "'the reason is simple: he rebuilt the room'",
         "engine": "live: heals_party_pct_max and restore_buff_each",
         "effect_type": "heal",
@@ -5609,7 +5609,7 @@
       },
       {
         "ability_id": "personal_orlando_never_refused_twice",
-        "name": "Never Been Refused Twice",
+        "name": "Never Refused Twice",
         "from": "'he has never been refused twice by the same person'",
         "engine": "live: second_try_lands - the game has misses, not resists",
         "effect_type": "buff",
@@ -5635,7 +5635,7 @@
   "adrian_templar": {
     "name": "Adrián Mendoza",
     "passives": {
-      "_name": "He Will Hold It Against Everybody",
+      "_name": "Holds a Grudge",
       "_from": "'Give him a rule and he will hold it against everybody including himself.'",
       "armor_pct": 8,
       "crit_chance_physical": 4
@@ -5643,7 +5643,7 @@
     "abilities": [
       {
         "ability_id": "personal_adrian_the_least_popular_person",
-        "name": "The Least Popular Person on the Field",
+        "name": "Least Popular Man on the Field",
         "from": "'Two careers of being the least popular person on a field full of people.'",
         "engine": "live: taunt on every enemy",
         "effect_type": "debuff",
@@ -5667,7 +5667,7 @@
       },
       {
         "ability_id": "personal_adrian_he_still_has_the_whistle",
-        "name": "He Still Has the Whistle",
+        "name": "Referee's Whistle",
         "from": "'He still has the whistle. He has never blown it here.'",
         "engine": "live: silenced - a monster can only make its basic attack",
         "effect_type": "debuff",
@@ -5691,7 +5691,7 @@
       },
       {
         "ability_id": "personal_adrian_when_you_were_in_the_wrong",
-        "name": "When You Were in the Wrong",
+        "name": "Foul Play",
         "from": "'he is the only man in any party who will tell you honestly when you were in the wrong'",
         "engine": "live: punish_attacker_bonus_pct - 50% more to an enemy that attacked on its last turn",
         "effect_type": "damage",
@@ -5741,7 +5741,7 @@
   "saoirse_starcaller": {
     "name": "Saoirse Ní Bhraonáin",
     "passives": {
-      "_name": "An Instinct for Getting in Front of Things",
+      "_name": "Gets in the Way",
       "_from": "'she has an instinct for getting in front of things that predates any of this'",
       "armor_pct": 10,
       "max_health_pct": 8
@@ -5749,7 +5749,7 @@
     "abilities": [
       {
         "ability_id": "personal_saoirse_expecting_to_be_run_at",
-        "name": "Expecting to Be Run At",
+        "name": "Block the Run",
         "from": "'The sport is running at people holding a stick and expecting to be run at in return.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -5799,7 +5799,7 @@
       },
       {
         "ability_id": "personal_saoirse_teach_them_to_fall_properly",
-        "name": "Teach Them to Fall Properly",
+        "name": "Fall Properly",
         "from": "'somebody has to teach them to fall properly'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -5835,7 +5835,7 @@
     "abilities": [
       {
         "ability_id": "personal_nicolas_soaking_what_is_aimed",
-        "name": "Soaking What Is Aimed Behind Him",
+        "name": "Soak the Hits",
         "from": "'At the front of the party, soaking what is aimed at the people behind him.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -5860,7 +5860,7 @@
       },
       {
         "ability_id": "personal_nicolas_leave_somebody_behind",
-        "name": "Told to Leave Somebody Behind",
+        "name": "Leave Nobody Behind",
         "from": "'the one thing that will shut him down completely is being told to leave somebody behind'",
         "engine": "live: auto_lowest_ally, requires_target_below_pct, heals_pct_max",
         "effect_type": "heal",
@@ -5909,7 +5909,7 @@
       },
       {
         "ability_id": "personal_nicolas_toward_what_everyone_goes_away_from",
-        "name": "Toward What Everybody Else Goes Away From",
+        "name": "Run Toward Danger",
         "from": "'Two people on a fast thing, going toward what everybody else is going away from.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -5943,7 +5943,7 @@
   "ileana_necromancer": {
     "name": "Ileana Dragomir",
     "passives": {
-      "_name": "No Patience for Effort Without Precision",
+      "_name": "Perfectionist",
       "_from": "'She is scathing about anything done carelessly and has no patience at all for effort without precision.'",
       "frost_damage_pct": 9,
       "crit_chance_spell": 4
@@ -5976,7 +5976,7 @@
       },
       {
         "ability_id": "personal_ileana_the_cold_comes_off_her",
-        "name": "The Cold Comes Off Her",
+        "name": "Cold Aura",
         "from": "'where the cold comes off her in a way the front rank has learned to stand clear of'",
         "engine": "live: haste -30 rides on the frost",
         "effect_type": "spell_dot",
@@ -6025,7 +6025,7 @@
       },
       {
         "ability_id": "personal_ileana_first_on_her_feet",
-        "name": "First Person on Her Feet",
+        "name": "First on Her Feet",
         "from": "'She is also the first person on her feet when somebody goes down, every time, without comment.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -6112,7 +6112,7 @@
       },
       {
         "ability_id": "personal_thiago_reach_either_end",
-        "name": "Where He Can Reach Either End",
+        "name": "Middle of the Line",
         "from": "'In the middle of the party, where he can reach either end of it.'",
         "engine": "live: a party heal reaches both rows",
         "effect_type": "heal",
@@ -6158,7 +6158,7 @@
       },
       {
         "ability_id": "personal_thiago_without_making_it_worse",
-        "name": "Without Making It Worse",
+        "name": "Gentle Care",
         "from": "'teaching four people how to move an injured body without making it worse'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "hot",
@@ -6216,7 +6216,7 @@
     "abilities": [
       {
         "ability_id": "personal_skye_she_found_a_fire_and_put_it_out",
-        "name": "She Found a Fire and Put It Out",
+        "name": "Put Out the Fire",
         "from": "'She found a fire in her first week and put it out, and says that sorted her head out for a year.'",
         "engine": "live: returns_dispelled_damage",
         "effect_type": "dispel",
@@ -6241,7 +6241,7 @@
       },
       {
         "ability_id": "personal_skye_discovering_she_could_start_one",
-        "name": "Discovering She Could Start One",
+        "name": "Start a Fire",
         "from": "'The harder part was discovering she could start one.'",
         "engine": "live: on_kill_repeat_pct",
         "effect_type": "spell_damage",
@@ -6289,7 +6289,7 @@
       },
       {
         "ability_id": "personal_skye_a_rule_she_tells_nobody",
-        "name": "A Rule She Tells Nobody",
+        "name": "Secret Rule",
         "from": "'she has a rule she tells nobody, and she has never broken it'",
         "engine": "live: damage_dealt_pct",
         "effect_type": "buff",
@@ -6316,7 +6316,7 @@
   "vuk_knight": {
     "name": "Vuk Jovanović",
     "passives": {
-      "_name": "Reliable About Large Things",
+      "_name": "Reliable",
       "_from": "'He is blunt to the point of rudeness about small things and completely reliable about large ones.'",
       "max_health_pct": 8,
       "armor_pct": 8
@@ -6324,7 +6324,7 @@
     "abilities": [
       {
         "ability_id": "personal_vuk_the_thing_he_is_actually_good_at",
-        "name": "The Thing He Is Actually Good At",
+        "name": "Home Cooking",
         "from": "'At the front with an axe, badly, and at the fire afterwards doing the thing he is actually good at.'",
         "engine": "live: heals_party_pct_max and party_resource_pct (mana only)",
         "effect_type": "heal",
@@ -6372,7 +6372,7 @@
       },
       {
         "ability_id": "personal_vuk_too_irritated_to_leave_it_alone",
-        "name": "Too Irritated to Leave It Alone",
+        "name": "Really Annoyed",
         "from": "'being too irritated by how badly it was being used to leave it alone'",
         "engine": "live: taunt and mark",
         "effect_type": "debuff",
@@ -6429,7 +6429,7 @@
   "khalid_hunter": {
     "name": "Khalid Al Suwaidi",
     "passives": {
-      "_name": "An Animal Choosing to Come Back",
+      "_name": "The Hawk Comes Back",
       "_from": "'the particular relationship with an animal that is choosing to come back to you'",
       "pet_damage": 14,
       "pet_health": 16
@@ -6463,7 +6463,7 @@
       },
       {
         "ability_id": "personal_khalid_exactly_where_he_said",
-        "name": "Exactly Where He Said He Would Be",
+        "name": "Lie in Wait",
         "from": "'Out ahead of the party, usually invisible, always exactly where he said he would be.'",
         "engine": "live: trap - springs on the first trapped enemy to take a turn",
         "effect_type": "debuff",
@@ -6512,7 +6512,7 @@
       },
       {
         "ability_id": "personal_khalid_took_food_from_his_hand",
-        "name": "Twice Taken Food From His Hand",
+        "name": "Hill Raptor",
         "from": "'it has twice taken food from his hand and twice tried to remove it'",
         "engine": "live: summon_pet",
         "effect_type": "summon_pet",
@@ -6538,7 +6538,7 @@
   "karim_felsworn": {
     "name": "Karim Haddad",
     "passives": {
-      "_name": "Deciding Where the Lines Went",
+      "_name": "Draws the Lines",
       "_from": "'fifteen years of standing in empty country deciding where the lines went'",
       "armor_pct": 10,
       "fire_resistance": 15
@@ -6546,7 +6546,7 @@
     "abilities": [
       {
         "ability_id": "personal_karim_when_he_lets_it_swing",
-        "name": "When He Lets It Swing",
+        "name": "Let It Swing",
         "from": "'The party has learned that when he stops and lets it swing, something ahead is wrong.'",
         "engine": "live: reveals_intent - the combat log says what each revealed enemy will do on its next turn",
         "effect_type": "debuff",
@@ -6569,7 +6569,7 @@
       },
       {
         "ability_id": "personal_karim_the_fastest_route_to_useful",
-        "name": "The Fastest Route to Being Useful",
+        "name": "Get Stuck In",
         "from": "'He took the fel deliberately, after consideration, as the fastest route to being useful in a fight.'",
         "engine": "live: health_cost_pct",
         "effect_type": "buff",
@@ -6595,7 +6595,7 @@
       },
       {
         "ability_id": "personal_karim_he_has_stopped_apologising",
-        "name": "He Has Stopped Apologising For It",
+        "name": "No Apologies",
         "from": "'where the green light makes the people behind him uncomfortable and he has stopped apologising for it'",
         "engine": "live: a fire damage-over-time on the row, and taunt in stat_mods turns the row on Karim",
         "effect_type": "spell_dot",
@@ -6647,7 +6647,7 @@
   "osvaldo_warlock": {
     "name": "Osvaldo Beltrán",
     "passives": {
-      "_name": "Already Empty When He Went Looking",
+      "_name": "Nothing Left to Lose",
       "_from": "'He was already empty when he went looking, and he thinks that is the only reason it took.'",
       "fire_damage_pct": 10,
       "crit_damage_spell": 0.1
@@ -6655,7 +6655,7 @@
     "abilities": [
       {
         "ability_id": "personal_osvaldo_the_loud_part",
-        "name": "Doing the Loud Part",
+        "name": "Loud Solo",
         "from": "'At the back, doing the loud part, with a flat expression that unsettles people.'",
         "engine": "live: self_stun_turns",
         "effect_type": "spell_damage",
@@ -6703,7 +6703,7 @@
       },
       {
         "ability_id": "personal_osvaldo_six_nights_a_week",
-        "name": "Six Nights a Week",
+        "name": "Six Shows a Week",
         "from": "'sixteen years, six nights a week, for tourists who talked through all of it'",
         "engine": "live: per_use_bonus any",
         "effect_type": "spell_damage",
@@ -6754,7 +6754,7 @@
       },
       {
         "ability_id": "personal_osvaldo_just_sitting_there",
-        "name": "Just Sitting There",
+        "name": "Sit With Them",
         "from": "'he has twice stayed up all night with people who were in a bad way, saying almost nothing, just sitting there'",
         "engine": "live: idle_bonus_pct",
         "effect_type": "hot",
@@ -6812,7 +6812,7 @@
     "abilities": [
       {
         "ability_id": "personal_bashir_taking_something_apart_correctly",
-        "name": "Taking Something Apart Correctly",
+        "name": "Take It Apart",
         "from": "'a trade of taking something apart correctly before you rebuild it'",
         "engine": "live: missing_health_bonus_pct 80 - +20% for every 25% of health the target is missing",
         "effect_type": "damage",
@@ -6859,7 +6859,7 @@
       },
       {
         "ability_id": "personal_bashir_he_snaps_the_chalk_line",
-        "name": "He Snaps the Chalk Line",
+        "name": "Chalk Line",
         "from": "'He snaps the chalk line before he goes in anywhere.'",
         "engine": "live: mark - Bashir's own damage to a marked enemy is 30% higher",
         "effect_type": "debuff",
@@ -6884,7 +6884,7 @@
       },
       {
         "ability_id": "personal_bashir_no_interest_in_how_long",
-        "name": "No Interest At All In How Long It Takes",
+        "name": "Slow Rot",
         "from": "'with no interest at all in how long it takes'",
         "engine": "live: an untyped damage-over-time cannot be dispelled",
         "effect_type": "dot",
@@ -6941,7 +6941,7 @@
     "abilities": [
       {
         "ability_id": "personal_gianluca_defused_with_a_joke",
-        "name": "Defused More Fights With a Joke",
+        "name": "Good Joke",
         "from": "'he has defused more fights with a joke than most soldiers have with a weapon'",
         "engine": "live: damage_dealt_pct is read on monsters",
         "effect_type": "debuff",
@@ -6991,7 +6991,7 @@
       },
       {
         "ability_id": "personal_gianluca_already_knew",
-        "name": "He Already Knew",
+        "name": "Knew It Already",
         "from": "'the six o'clock crowd who never ordered because he already knew'",
         "engine": "live: anticipate_resist - reads the living enemies' kits",
         "effect_type": "buff",
@@ -7017,7 +7017,7 @@
   "elias_suncleric": {
     "name": "Elias Peralta",
     "passives": {
-      "_name": "Learning Its Tolerances",
+      "_name": "Learns the Limits",
       "_from": "'He treats it as a tool that showed up and he has been learning its tolerances ever since.'",
       "armor_pct": 10,
       "healing_received_pct": 20
@@ -7025,7 +7025,7 @@
     "abilities": [
       {
         "ability_id": "personal_elias_an_air_of_mild_apology",
-        "name": "An Air of Mild Apology",
+        "name": "Sorry About This",
         "from": "'At the front, taking what is aimed at other people with an air of mild apology.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -7051,7 +7051,7 @@
       },
       {
         "ability_id": "personal_elias_check_on_people_behind_him",
-        "name": "To Check On People Behind Him",
+        "name": "Check on Everyone",
         "from": "'to check on people behind him without turning round'",
         "engine": "live: auto_lowest_ally",
         "effect_type": "heal",
@@ -7126,7 +7126,7 @@
   "rui_cultist": {
     "name": "Rui Almeida",
     "passives": {
-      "_name": "He Took It When the Alternative Was Dying",
+      "_name": "Survivor's Bargain",
       "_from": "'He took it in his first year when the alternative was dying, and he has been paying for it since.'",
       "shadow_resistance": 15,
       "healing_done": 6
@@ -7134,7 +7134,7 @@
     "abilities": [
       {
         "ability_id": "personal_rui_something_offered",
-        "name": "Something Offered",
+        "name": "Costly Bargain",
         "from": "'He was alone, he was hurt, and something offered. He said yes.'",
         "engine": "live: self_damage_pct_of_heal",
         "effect_type": "heal",
@@ -7181,7 +7181,7 @@
       },
       {
         "ability_id": "personal_rui_visibly_uncomfortable",
-        "name": "Extremely Effective and Visibly Uncomfortable",
+        "name": "Uncomfortable Healing",
         "from": "'Behind the party, where he is extremely effective and visibly uncomfortable about it.'",
         "engine": "live: self_debuff",
         "effect_type": "heal",
@@ -7233,7 +7233,7 @@
       },
       {
         "ability_id": "personal_rui_he_sleeps_nearest_the_fire",
-        "name": "He Sleeps Nearest the Fire",
+        "name": "Nearest the Fire",
         "from": "'He sleeps nearest the fire. He has never said why and nobody has worked out that it is not the cold.'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -7261,7 +7261,7 @@
   "nizar_chronomancer": {
     "name": "Nizar Haddad",
     "passives": {
-      "_name": "You Find You Have a Method",
+      "_name": "Has a Method",
       "_from": "'the first time you lose everything it destroys you, the second time it is merely very hard, and the third time you find you have a method'",
       "crit_chance_spell": 4,
       "arcane_damage_pct": 7
@@ -7269,7 +7269,7 @@
     "abilities": [
       {
         "ability_id": "personal_nizar_the_same_proof_for_the_ninth_time",
-        "name": "The Same Proof For the Ninth Time",
+        "name": "Prove It Again",
         "from": "'the particular patience of a man explaining the same proof for the ninth time without letting it show'",
         "engine": "live: verified against its text 13 Nov 2026",
         "effect_type": "buff",
@@ -7295,7 +7295,7 @@
       },
       {
         "ability_id": "personal_nizar_holding_the_order_of_things",
-        "name": "Holding the Order of Things Together",
+        "name": "Perfect Order",
         "from": "'At the back, holding the order of things together while the front rank does its work.'",
         "engine": "live: turn_meter_boost",
         "effect_type": "buff",
@@ -7318,7 +7318,7 @@
       },
       {
         "ability_id": "personal_nizar_runs_backwards_on_its_chain",
-        "name": "It Runs Backwards On Its Chain",
+        "name": "Backward Pocket Watch",
         "from": "'The broken watch runs backwards on its chain. He winds it every morning regardless.'",
         "engine": "live: immediate rewind with mana",
         "effect_type": "buff",
@@ -7348,7 +7348,7 @@
   "yusuf_venomancer": {
     "name": "Yusuf Al-Rawi",
     "passives": {
-      "_name": "Never Once By Guess",
+      "_name": "Never Guesses",
       "_from": "'At the back with a bandolier of vials, dosing by eye and never by guess.'",
       "healing_done": 7,
       "nature_resistance": 12
@@ -7356,7 +7356,7 @@
     "abilities": [
       {
         "ability_id": "personal_yusuf_he_knows_doses",
-        "name": "He Knows Doses, He Knows Poisons",
+        "name": "Pharmacist's Antidote",
         "from": "'He knows doses, he knows poisons.'",
         "engine": "live: heals_dispelled_damage",
         "effect_type": "dispel",
@@ -7384,7 +7384,7 @@
       },
       {
         "ability_id": "personal_yusuf_how_much_of_the_truth",
-        "name": "How Much of the Truth a Frightened Person Can Take",
+        "name": "Good Bedside Manner",
         "from": "'he knows exactly how much of the truth a frightened person can take at once'",
         "engine": "live: overheal_shared",
         "effect_type": "heal",
@@ -7431,7 +7431,7 @@
       },
       {
         "ability_id": "personal_yusuf_whose_numbers_are_always_right",
-        "name": "Whose Numbers Are Always Right",
+        "name": "Exact Measurements",
         "from": "'He is the only person in the party whose numbers are always right.'",
         "engine": "live: variance_mode",
         "effect_type": "buff",
@@ -7457,7 +7457,7 @@
   "rhys_ranger": {
     "name": "Rhys Morgan",
     "passives": {
-      "_name": "She Came Through With Him",
+      "_name": "Tegan Came Too",
       "_from": "'his hawk came through with him'",
       "pet_damage": 10
     },
@@ -7488,7 +7488,7 @@
       },
       {
         "ability_id": "personal_rhys_weather_off_the_beacons",
-        "name": "Weather Off the Beacons",
+        "name": "Beacons Shot",
         "from": "'He still checks the sky for weather the way he did at home'",
         "engine": "live: high_health_bonus",
         "effect_type": "ranged_damage",
@@ -7497,7 +7497,7 @@
         "cooldown": 10,
         "duration": 0,
         "stat_mods": {},
-        "description": "A heavy shot. Deals 40% more damage to a target above full health's worth of its own pool (above 100%).",
+        "description": "A heavy shot. Deals 40% more damage to a target above 80% health.",
         "ranks": [
           {
             "rank": 1,
@@ -7532,7 +7532,7 @@
         ],
         "is_instant": true,
         "high_health_bonus": {
-          "above": 100,
+          "above": 80,
           "bonus": 40
         },
         "trait_scale": 1.07
@@ -7624,7 +7624,7 @@
       },
       {
         "ability_id": "personal_gunnar_something_you_should_try",
-        "name": "Something You Should Try",
+        "name": "Pass the Keg",
         "from": "'Sit down, I've got something you should try.'",
         "engine": "live: heals_party_pct_max and party_resource_pct",
         "effect_type": "heal",
@@ -7672,7 +7672,7 @@
       },
       {
         "ability_id": "personal_gunnar_before_a_fight",
-        "name": "Before a Fight",
+        "name": "Pre-Fight Warm-Up",
         "from": "'anyone who toasts their ancestors before a fight has the right idea'",
         "engine": "live: per_use_bonus any",
         "effect_type": "damage",
@@ -7734,7 +7734,7 @@
     "abilities": [
       {
         "ability_id": "personal_reka_one_frame_at_a_time",
-        "name": "One Frame at a Time",
+        "name": "Frame by Frame",
         "from": "'moving puppets one frame at a time until they looked alive'",
         "engine": "live: per_use_bonus any",
         "effect_type": "spell_damage",
@@ -7786,7 +7786,7 @@
       },
       {
         "ability_id": "personal_reka_where_she_d_gone_wrong_with_the_elbow",
-        "name": "Where She'd Gone Wrong With the Elbow",
+        "name": "Second Take",
         "from": "'she said she knew exactly where she'd gone wrong with the elbow'",
         "engine": "live: immediate repeat_last",
         "effect_type": "buff",
@@ -7811,7 +7811,7 @@
       },
       {
         "ability_id": "personal_reka_everything_holds_still",
-        "name": "Everything Holds Still",
+        "name": "Hold Still",
         "from": "'until they looked alive'",
         "engine": "existing (debuff on an enemy row)",
         "effect_type": "debuff",
@@ -7896,7 +7896,7 @@
       },
       {
         "ability_id": "personal_ramiro_timbered_the_old_way",
-        "name": "Timbered the Old Way",
+        "name": "Mine Timbers",
         "from": "'to timber a drift the way his father did'",
         "engine": "live: absorb and absorb_refreshes",
         "effect_type": "buff",
@@ -7949,7 +7949,7 @@
       },
       {
         "ability_id": "personal_ramiro_where_the_vein_runs",
-        "name": "Where the Vein Runs",
+        "name": "Along the Vein",
         "from": "'he hears the rock the way they do'",
         "engine": "live: armor_ignore_pct",
         "effect_type": "damage",
@@ -8102,7 +8102,7 @@
       },
       {
         "ability_id": "personal_graham_he_knows_the_signs",
-        "name": "He Knows the Signs",
+        "name": "Knows the Signs",
         "from": "'learned that a slow ending can be a kind one if somebody pays attention'",
         "engine": "live: reveals_intent",
         "effect_type": "debuff",
@@ -8135,7 +8135,7 @@
   "elie_bloodmage": {
     "name": "Elie Khoury",
     "passives": {
-      "_name": "The One the Nervous Patients Asked For",
+      "_name": "Good With Nervous Patients",
       "_from": "'he was the one the nervous patients asked for'",
       "healing_done": 10,
       "max_health_pct": 5
@@ -8335,7 +8335,7 @@
       },
       {
         "ability_id": "personal_bruno_very_hard_to_knock_down",
-        "name": "Very Hard to Knock Down",
+        "name": "Hard to Knock Down",
         "from": "'very hard to knock down'",
         "engine": "live: death_prevent",
         "effect_type": "buff",
@@ -8419,7 +8419,7 @@
       },
       {
         "ability_id": "personal_joaquin_a_prisoner_he_d_been_told_to_break",
-        "name": "A Prisoner He'd Been Told to Break",
+        "name": "Refuse the Order",
         "from": "'sitting with a prisoner he'd been told to break'",
         "engine": "existing (harmless_to_source)",
         "effect_type": "debuff",
@@ -8443,7 +8443,7 @@
       },
       {
         "ability_id": "personal_joaquin_what_he_carries",
-        "name": "What He Carries",
+        "name": "What He Carries With Him",
         "from": "'he carries what he did there without asking anyone to carry it'",
         "engine": "live: fallen_allies_bonus_pct",
         "effect_type": "heal",
@@ -8575,7 +8575,7 @@
       },
       {
         "ability_id": "personal_astrid_the_stars_are_wrong",
-        "name": "The Stars Are Wrong",
+        "name": "Wrong Stars",
         "from": "'The stars are wrong, but they're very bright.'",
         "engine": "existing (miss_chance_pct on every enemy)",
         "effect_type": "debuff",
@@ -8610,7 +8610,7 @@
     "abilities": [
       {
         "ability_id": "personal_luka_the_squall_comes_in",
-        "name": "The Squall Comes In",
+        "name": "Incoming Squall",
         "from": "'Ever seen a squall come in over open water?'",
         "engine": "live: self_stun_turns",
         "effect_type": "spell_damage",
@@ -8710,7 +8710,7 @@
   "zofia_cultist": {
     "name": "Zofia Nowak",
     "passives": {
-      "_name": "Nobody Talks Down to Her Twice",
+      "_name": "Don't Talk Down to Her",
       "_from": "'nobody talks down to her twice'",
       "crit_chance_spell": 5,
       "shadow_resistance": 10
@@ -8718,7 +8718,7 @@
     "abilities": [
       {
         "ability_id": "personal_zofia_eight_hours_of_shouting",
-        "name": "Eight Hours of Shouting",
+        "name": "Shouting Match",
         "from": "'eight hours a day of people shouting at her'",
         "engine": "live: target_health_bonus_pct",
         "effect_type": "spell_damage",
@@ -8766,7 +8766,7 @@
       },
       {
         "ability_id": "personal_zofia_she_walked_out",
-        "name": "She Walked Out",
+        "name": "Walk Out",
         "from": "'she walked out of Andorhal with what they'd taught her'",
         "engine": "live: damage_to_shield",
         "effect_type": "buff",
@@ -8792,7 +8792,7 @@
       },
       {
         "ability_id": "personal_zofia_three_of_their_books",
-        "name": "Three of Their Books",
+        "name": "Stolen Cult Books",
         "from": "'she took three of the Cult's books with her'",
         "engine": "existing (debuff on an enemy row)",
         "effect_type": "debuff",
@@ -8940,7 +8940,7 @@
     "abilities": [
       {
         "ability_id": "personal_santiago_a_line_you_can_t_take_back",
-        "name": "A Line You Can't Take Back",
+        "name": "Permanent Ink",
         "from": "'Every rune's a line you can't take back.'",
         "engine": "live: cannot_miss",
         "effect_type": "damage",
@@ -9050,7 +9050,7 @@
     "abilities": [
       {
         "ability_id": "personal_emiliano_two_minutes_a_red_light",
-        "name": "Two Minutes a Red Light",
+        "name": "Red Light Show",
         "from": "'two minutes a red light, for coins from the windows'",
         "engine": "live: on_kill_repeat_pct",
         "effect_type": "spell_damage",
@@ -9146,7 +9146,7 @@
       },
       {
         "ability_id": "personal_emiliano_lit_it_from_across_the_yard",
-        "name": "Lit It From Across the Yard",
+        "name": "Fire-Eater",
         "from": "'he lit their forge from across the yard'",
         "engine": "live: damage_to_heal",
         "effect_type": "buff",
@@ -9183,7 +9183,7 @@
     "abilities": [
       {
         "ability_id": "personal_isla_between_two_heartbeats",
-        "name": "Between Two Heartbeats",
+        "name": "Between Heartbeats",
         "from": "'shot biathlon for Scotland'",
         "engine": "live: turn_meter_boost",
         "effect_type": "buff",
@@ -9206,7 +9206,7 @@
       },
       {
         "ability_id": "personal_isla_she_doesn_t_miss",
-        "name": "She Doesn't Miss",
+        "name": "Finishing Bolt",
         "from": "'I don't miss, and I'd rather not have to prove it today.'",
         "engine": "live: missing_health_bonus_pct",
         "effect_type": "damage",
@@ -9289,7 +9289,7 @@
     "abilities": [
       {
         "ability_id": "personal_dale_bring_it_in_before_the_weather",
-        "name": "Bring It In Before the Weather",
+        "name": "Beat the Rain",
         "from": "'he knows how to bring a harvest in before the weather turns'",
         "engine": "existing (damage on an enemy row)",
         "effect_type": "damage",
@@ -9444,7 +9444,7 @@
     "abilities": [
       {
         "ability_id": "personal_mohammed_the_same_street_every_night",
-        "name": "The Same Street Every Night",
+        "name": "Same Street Every Night",
         "from": "'the same white street running into the sea, every night'",
         "engine": "live: reveals_intent and sure_target",
         "effect_type": "debuff",
@@ -9493,7 +9493,7 @@
       },
       {
         "ability_id": "personal_mohammed_the_sea_gives_it_back",
-        "name": "The Sea Gives It Back",
+        "name": "Returning Tide",
         "from": "'he sees a little way along time, backward and forward'",
         "engine": "live: delayed",
         "effect_type": "spell_damage",
@@ -10147,7 +10147,7 @@
       },
       {
         "ability_id": "personal_tobias_all_of_it_s_true",
-        "name": "All of It's True",
+        "name": "Tall Tales",
         "from": "'he says very little, but all of it's true'",
         "engine": "live: dispel and returns_dispelled_damage",
         "effect_type": "dispel",
@@ -10188,7 +10188,7 @@
     "abilities": [
       {
         "ability_id": "personal_camila_waiting_for_it_to_move",
-        "name": "Waiting for It to Move",
+        "name": "Wait for It",
         "from": "'She's very good at waiting for something to move'",
         "engine": "live: idle_charge",
         "effect_type": "buff",
@@ -10241,7 +10241,7 @@
       },
       {
         "ability_id": "personal_camila_the_dose_the_timing_and_the_antidote",
-        "name": "The Dose, the Timing and the Antidote",
+        "name": "Right Antidote",
         "from": "'she asked for the dose, the timing and the antidote, in that order'",
         "engine": "live: dispel and heals_dispelled_damage",
         "effect_type": "dispel",
@@ -10327,7 +10327,7 @@
       },
       {
         "ability_id": "personal_sebastian_he_knows_when_it_s_ready",
-        "name": "He Knows When It's Ready",
+        "name": "Ready to Serve",
         "from": "'He knows when it's ready.'",
         "engine": "live: missing_health_bonus_pct",
         "effect_type": "spell_damage",
@@ -10426,7 +10426,7 @@
   "enzo_cultist": {
     "name": "Enzo Marchetti",
     "passives": {
-      "_name": "Fourth, Twice",
+      "_name": "Fourth Place Twice",
       "_from": "'came fourth at the Olympic trials, twice'",
       "crit_chance_physical": 5,
       "dodge": 5
@@ -10480,7 +10480,7 @@
       },
       {
         "ability_id": "personal_enzo_what_he_traded",
-        "name": "What He Traded",
+        "name": "Shadow Bargain",
         "from": "'he's honest with himself about what he traded'",
         "engine": "live: always_crits and cannot_miss",
         "effect_type": "damage",
@@ -10563,7 +10563,7 @@
       },
       {
         "ability_id": "personal_taras_kashtan_won_t_go_there",
-        "name": "Kashtan Won't Go There",
+        "name": "Kashtan Growls",
         "from": "'Kashtan won't set a paw where the ground's gone bad'",
         "engine": "live: reveals_intent and sure_target",
         "effect_type": "debuff",
@@ -10587,7 +10587,7 @@
       },
       {
         "ability_id": "personal_taras_every_dog_at_every_checkpoint",
-        "name": "Every Dog at Every Checkpoint",
+        "name": "Pack of Strays",
         "from": "'He knew every dog at every checkpoint by name'",
         "engine": "live: mark",
         "effect_type": "debuff",
@@ -10677,7 +10677,7 @@
       },
       {
         "ability_id": "personal_wes_outlives_everybody",
-        "name": "Outlives Everybody",
+        "name": "Cockroach Luck",
         "from": "'waste that'll outlive everybody who ever made it'",
         "engine": "live: death_prevent",
         "effect_type": "buff",
@@ -10714,7 +10714,7 @@
     "abilities": [
       {
         "ability_id": "personal_mariana_hit_the_tumour_and_nothing_else",
-        "name": "Hit the Tumour and Nothing Else",
+        "name": "Targeted Beam",
         "from": "'so the radiation hit the tumour and nothing else'",
         "engine": "live: low_health_bonus 30% under half health",
         "effect_type": "heal",
@@ -10764,7 +10764,7 @@
       },
       {
         "ability_id": "personal_mariana_not_afraid_of_the_word",
-        "name": "Not Afraid of the Word",
+        "name": "Say It Out Loud",
         "from": "'someone who wasn't afraid of the word radiation'",
         "engine": "live: dispel and heals_dispelled_damage",
         "effect_type": "dispel",
@@ -10794,7 +10794,7 @@
       },
       {
         "ability_id": "personal_mariana_the_last_day_of_treatment",
-        "name": "The Last Day of Treatment",
+        "name": "Last Day of Treatment",
         "from": "'rang a little bell for them on their last day of treatment'",
         "engine": "live: wounded_allies_bonus_pct",
         "effect_type": "heal",
@@ -10923,7 +10923,7 @@
       },
       {
         "ability_id": "personal_neil_he_wants_the_dose",
-        "name": "He Wants the Dose",
+        "name": "Measure the Dose",
         "from": "'he wanted to know the dose of everything'",
         "engine": "live: reveals_intent",
         "effect_type": "debuff",
@@ -10964,7 +10964,7 @@
     "abilities": [
       {
         "ability_id": "personal_valentina_the_southern_cross_first",
-        "name": "The Southern Cross First",
+        "name": "Starlit Cut",
         "from": "'She always found the Southern Cross first'",
         "engine": "live: cannot_miss",
         "effect_type": "damage",
@@ -11072,7 +11072,7 @@
     "abilities": [
       {
         "ability_id": "personal_faris_where_the_rivers_meet",
-        "name": "Where the Rivers Meet",
+        "name": "Meeting of Rivers",
         "from": "'where the Tigris and the Euphrates meet'",
         "engine": "live: heals_party_pct_max and party_resource_pct",
         "effect_type": "heal",
@@ -11208,7 +11208,7 @@
       },
       {
         "ability_id": "personal_alvaro_stand_still",
-        "name": "Stand Still",
+        "name": "Beekeeper's Calm",
         "from": "'Stand still if something lands on you, that's the whole trick.'",
         "engine": "live: damage_to_heal",
         "effect_type": "buff",
@@ -11292,7 +11292,7 @@
     "abilities": [
       {
         "ability_id": "personal_clara_the_bark_warmed",
-        "name": "The Bark Warmed",
+        "name": "Warm Bark",
         "from": "'the bark warmed under it, and a scratch on her wrist closed'",
         "engine": "live: on_low_health",
         "effect_type": "buff",
@@ -11318,7 +11318,7 @@
       },
       {
         "ability_id": "personal_clara_every_bad_winter",
-        "name": "Every Bad Winter",
+        "name": "Tree Rings",
         "from": "'every bad winter the tree lived through'",
         "engine": "live: wounded_allies_bonus_pct",
         "effect_type": "heal",
@@ -11452,7 +11452,7 @@
       },
       {
         "ability_id": "personal_federico_he_kept_that_promise",
-        "name": "He Kept That Promise",
+        "name": "Kept Promise",
         "from": "'The first time he promised to keep a stranger alive'",
         "engine": "live: death_prevent",
         "effect_type": "buff",
@@ -11583,7 +11583,7 @@
       },
       {
         "ability_id": "personal_connor_never_caught_out",
-        "name": "Never Caught Out",
+        "name": "Storm Runner",
         "from": "'weather has never caught him out'",
         "engine": "existing (self buff stat_mods)",
         "effect_type": "buff",
@@ -11619,7 +11619,7 @@
     "abilities": [
       {
         "ability_id": "personal_mauricio_took_it_very_well",
-        "name": "Took It Very Well",
+        "name": "Took It Well",
         "from": "'decided he'd died, and took it very well'",
         "engine": "live: death_prevent",
         "effect_type": "buff",
@@ -11645,7 +11645,7 @@
       },
       {
         "ability_id": "personal_mauricio_asked_it_to_stay",
-        "name": "Asked It to Stay",
+        "name": "Stay a While",
         "from": "'He asked it to stay a while, and it did.'",
         "engine": "live: summon_pet",
         "effect_type": "summon_pet",
@@ -11668,7 +11668,7 @@
       },
       {
         "ability_id": "personal_mauricio_the_biggest_altar_in_the_barrio",
-        "name": "The Biggest Altar in the Barrio",
+        "name": "Altar of the Dead",
         "from": "'he built the biggest altar in the barrio'",
         "engine": "live: damage_to_heal",
         "effect_type": "buff",
@@ -11758,7 +11758,7 @@
       },
       {
         "ability_id": "personal_etienne_the_quiet_before_anyone_came_in",
-        "name": "The Quiet Before Anyone Came In",
+        "name": "Empty Rink",
         "from": "'he loved the quiet before anyone came in'",
         "engine": "live: idle_charge",
         "effect_type": "buff",
@@ -11982,7 +11982,7 @@
     "abilities": [
       {
         "ability_id": "personal_tariq_it_gives_a_little_back",
-        "name": "It Gives a Little Back",
+        "name": "Give a Little Back",
         "from": "'Now it seems the blood remembers, and it gives a little back.'",
         "engine": "live: heals_lowest_ally_pct",
         "effect_type": "spell_damage",
@@ -12030,7 +12030,7 @@
       },
       {
         "ability_id": "personal_tariq_it_pulled_him_back_up",
-        "name": "It Pulled Him Back Up",
+        "name": "Pulled Back Up",
         "from": "'the blood didn't run. It stopped, and it pulled him back up'",
         "engine": "live: threat_generation_pct + damage taken reductions",
         "effect_type": "buff",
@@ -12094,7 +12094,7 @@
     "abilities": [
       {
         "ability_id": "personal_isabela_it_sang",
-        "name": "It Sang",
+        "name": "Singing Glass",
         "from": "'when she touched it, it sang'",
         "engine": "live: cannot_miss",
         "effect_type": "spell_damage",
@@ -12142,7 +12142,7 @@
       },
       {
         "ability_id": "personal_isabela_a_furnace_that_never_went_out",
-        "name": "A Furnace That Never Went Out",
+        "name": "Endless Furnace",
         "from": "'a furnace that never went out'",
         "engine": "existing (spell_dot on an enemy row)",
         "effect_type": "spell_dot",
@@ -12385,7 +12385,7 @@
       },
       {
         "ability_id": "personal_raul_stayed_on_for_nine",
-        "name": "Stayed On for Nine",
+        "name": "Nine-Second Ride",
         "from": "'stayed on for nine seconds'",
         "engine": "live: consecutive_target_bonus",
         "effect_type": "damage",
@@ -12436,7 +12436,7 @@
       },
       {
         "ability_id": "personal_raul_among_their_trophies",
-        "name": "Among Their Trophies",
+        "name": "Mark the Trophy",
         "from": "'hung his old rodeo number among their trophies'",
         "engine": "live: mark",
         "effect_type": "debuff",
@@ -12472,7 +12472,7 @@
     "abilities": [
       {
         "ability_id": "personal_facundo_wound_it_back",
-        "name": "Wound It Back",
+        "name": "Wind It Back",
         "from": "'He wound it back a few seconds, and the cut wasn't there.'",
         "engine": "live: grants_turn - the healed ally's turn meter is filled",
         "effect_type": "heal",
@@ -12566,7 +12566,7 @@
       },
       {
         "ability_id": "personal_facundo_listen_until_it_tells_you",
-        "name": "Listen Until It Tells You",
+        "name": "Listen to the Clock",
         "from": "'You listen to it until it tells you what's wrong.'",
         "engine": "live: death_prevent",
         "effect_type": "buff",
@@ -12602,7 +12602,7 @@
     "abilities": [
       {
         "ability_id": "personal_rhodri_nobody_got_past_him",
-        "name": "Nobody Got Past Him",
+        "name": "Prop Forward",
         "from": "'Nobody got past him on the pitch'",
         "engine": "live: threat_generation_pct + damage taken reductions",
         "effect_type": "buff",
@@ -12628,7 +12628,7 @@
       },
       {
         "ability_id": "personal_rhodri_clipped_on",
-        "name": "Clipped On",
+        "name": "Clip On",
         "from": "'He clipped every one of those lads on before they climbed'",
         "engine": "live: death_prevent",
         "effect_type": "buff",
@@ -12688,7 +12688,7 @@
     "abilities": [
       {
         "ability_id": "personal_yiannis_she_breathed",
-        "name": "She Breathed",
+        "name": "Breathe",
         "from": "'Light came into his hands while he worked on her, and she breathed.'",
         "engine": "live: low_health_bonus 30% under half health",
         "effect_type": "heal",
@@ -12823,7 +12823,7 @@
     "abilities": [
       {
         "ability_id": "personal_erik_where_it_leans",
-        "name": "Where It Leans",
+        "name": "See Where It Leans",
         "from": "'Watch where you stand.'",
         "engine": "live: reveals_intent and sure_target",
         "effect_type": "debuff",
@@ -12847,7 +12847,7 @@
       },
       {
         "ability_id": "personal_erik_never_once_fell",
-        "name": "Never Once Fell",
+        "name": "Never Fell",
         "from": "'Leif went up the trees instead, and he never fell.'",
         "engine": "existing (self buff stat_mods)",
         "effect_type": "buff",
@@ -12980,7 +12980,7 @@
       },
       {
         "ability_id": "personal_pedro_sit_down_when_you_re_hurt",
-        "name": "Sit Down When You're Hurt",
+        "name": "Sit Down, You're Hurt",
         "from": "'people who won't sit down when they're hurt'",
         "engine": "live: missing_health_bonus_pct 100 - the heal grows in a straight line to double on a target at no health",
         "effect_type": "heal",
@@ -13027,7 +13027,7 @@
       },
       {
         "ability_id": "personal_pedro_rest_and_a_good_tea",
-        "name": "Rest and a Good Tea",
+        "name": "Rest and Tea",
         "from": "'most things get better with rest, a good tea and someone listening'",
         "engine": "live: tick_growth_pct - each tick heals 40% more than the last",
         "effect_type": "hot",
@@ -13085,7 +13085,7 @@
     "abilities": [
       {
         "ability_id": "personal_marcelo_knocks_to_hear_what_s_inside",
-        "name": "Knocks to Hear What's Inside",
+        "name": "Knock and Listen",
         "from": "'knocks on walls to hear what's inside'",
         "engine": "live: armor_ignore_pct",
         "effect_type": "damage",
@@ -13133,7 +13133,7 @@
       },
       {
         "ability_id": "personal_marcelo_that_one_s_coming_down",
-        "name": "That One's Coming Down",
+        "name": "Wall's Coming Down",
         "from": "'Okay, that one's coming down.'",
         "engine": "existing (damage on an enemy row)",
         "effect_type": "damage",
@@ -13265,7 +13265,7 @@
       },
       {
         "ability_id": "personal_hugo_rolls_his_shoulders",
-        "name": "Rolls His Shoulders",
+        "name": "Roll Your Shoulders",
         "from": "'rolls his shoulders before a fight, claps his hands twice'",
         "engine": "existing (self buff stat_mods)",
         "effect_type": "buff",
@@ -13323,7 +13323,7 @@
       },
       {
         "ability_id": "personal_matthias_a_skeleton_is_a_story",
-        "name": "A Skeleton Is a Story",
+        "name": "Read the Bones",
         "from": "'To him a skeleton is a story: how someone walked, what they ate'",
         "engine": "live: reveals_intent and sure_target",
         "effect_type": "debuff",
@@ -13347,7 +13347,7 @@
       },
       {
         "ability_id": "personal_matthias_speaks_up_for_the_living",
-        "name": "Speaks Up for the Living",
+        "name": "Speak for the Living",
         "from": "'He's started to speak up for the living, too'",
         "engine": "live: heals_lowest_ally_pct",
         "effect_type": "spell_damage",
@@ -13457,7 +13457,7 @@
       },
       {
         "ability_id": "personal_andres_off_the_leash_just_enough",
-        "name": "Off the Leash, Just Enough",
+        "name": "Loosen the Leash",
         "from": "'he lets it off just enough'",
         "engine": "existing (spell_dot on an enemy row)",
         "effect_type": "spell_dot",
@@ -13649,7 +13649,7 @@
     "abilities": [
       {
         "ability_id": "personal_florian_finds_the_weak_pin",
-        "name": "Finds the Weak Pin",
+        "name": "Find the Weak Pin",
         "from": "'Show him something closed and he has to open it.'",
         "engine": "live: armor_ignore_pct",
         "effect_type": "damage",
@@ -13757,7 +13757,7 @@
     "abilities": [
       {
         "ability_id": "personal_valeria_keeping_them_company",
-        "name": "Keeping Them Company",
+        "name": "Distracting Whispers",
         "from": "'She thought her job was to keep lonely people company until the sun came up.'",
         "engine": "existing (debuff all enemies: miss_chance_pct)",
         "effect_type": "debuff",
@@ -13781,7 +13781,7 @@
       },
       {
         "ability_id": "personal_valeria_the_whispers_turned_outward",
-        "name": "The Whispers, Turned Outward",
+        "name": "Turn the Whispers",
         "from": "'She fights by turning the whispers outward into the minds of her enemies'",
         "engine": "existing (spell_dot on an enemy row)",
         "effect_type": "spell_dot",
@@ -13828,7 +13828,7 @@
       },
       {
         "ability_id": "personal_valeria_until_the_caller_laughs",
-        "name": "Until the Caller Laughs",
+        "name": "Dark Joke",
         "from": "'the moment a scared caller laughs for the first time'",
         "engine": "live: heals_lowest_ally_pct",
         "effect_type": "spell_damage",
@@ -13887,7 +13887,7 @@
     "abilities": [
       {
         "ability_id": "personal_ines_something_grows_out_of_every_one",
-        "name": "Something Grows Out of Every One",
+        "name": "New Shoots",
         "from": "'something grew out of every one of them'",
         "engine": "live: tick_growth_pct",
         "effect_type": "hot",
@@ -14071,7 +14071,7 @@
       },
       {
         "ability_id": "personal_lukas_fetching_people_off_the_mountain",
-        "name": "Fetching People Off the Mountain",
+        "name": "Mountain Rescue",
         "from": "'fetching people off the mountain in the dark'",
         "engine": "live: on_low_health",
         "effect_type": "buff",
@@ -14539,7 +14539,7 @@
       },
       {
         "ability_id": "personal_ximena_the_way_a_mountain_does",
-        "name": "The Way a Mountain Does",
+        "name": "Stand Like a Mountain",
         "from": "'she stands in front of people the way a mountain does'",
         "engine": "live: death_prevent",
         "effect_type": "buff",
@@ -14685,7 +14685,7 @@
     "abilities": [
       {
         "ability_id": "personal_beau_went_in_after_him",
-        "name": "Went In After Him",
+        "name": "Go In After Him",
         "from": "'Beau went in after him without thinking'",
         "engine": "live: damage_share - every hit on the chosen ally lands on Beau instead, 40% smaller",
         "effect_type": "buff",
@@ -14711,7 +14711,7 @@
       },
       {
         "ability_id": "personal_beau_everything_with_teeth",
-        "name": "Everything With Teeth",
+        "name": "Come at Me",
         "from": "'keep everything with teeth on the other side of the channel'",
         "engine": "live: party damage reduction + taunts_all",
         "effect_type": "buff",
@@ -14737,7 +14737,7 @@
       },
       {
         "ability_id": "personal_beau_there_s_a_pot_on",
-        "name": "There's a Pot On",
+        "name": "Pot's On",
         "from": "'if you're hungry there's a pot on'",
         "engine": "live: heals_party_pct_max and party_resource_pct",
         "effect_type": "heal",
@@ -14796,7 +14796,7 @@
     "abilities": [
       {
         "ability_id": "personal_ulises_knee_high_in_three_weeks",
-        "name": "Knee High in Three Weeks",
+        "name": "Fast Growth",
         "from": "'three weeks later they were knee high, which isn't possible'",
         "engine": "live: tick_growth_pct - each tick heals 50% more than the last",
         "effect_type": "hot",
@@ -14896,7 +14896,7 @@
       },
       {
         "ability_id": "personal_ulises_because_nobody_else_was_coming",
-        "name": "Because Nobody Else Was Coming",
+        "name": "Nobody Else Is Coming",
         "from": "'because nobody else was coming'",
         "engine": "live: requires_target_below_pct and heals_pct_max",
         "effect_type": "heal",
@@ -15118,7 +15118,7 @@
       },
       {
         "ability_id": "personal_gilberto_built_to_last_a_hundred_years",
-        "name": "Built to Last a Hundred Years",
+        "name": "Mason's Hammer",
         "from": "'He builds things to last a hundred years'",
         "engine": "live: armor_ignore_pct 60, added to the caster's armour penetration for this one swing",
         "effect_type": "damage",
@@ -15165,7 +15165,7 @@
       },
       {
         "ability_id": "personal_gilberto_warm_and_gold_and_very_patient",
-        "name": "Warm and Gold and Very Patient",
+        "name": "Warm Light",
         "from": "'Something answered him there, warm and gold and very patient'",
         "engine": "live: heals_lowest_ally_pct 70",
         "effect_type": "spell_damage",
@@ -15333,7 +15333,7 @@
     "abilities": [
       {
         "ability_id": "personal_einar_a_valve_for_everything",
-        "name": "A Valve for Everything",
+        "name": "Open the Valve",
         "from": "'a valve for every problem'",
         "engine": "live: grants_turn - the healed ally's turn meter is filled",
         "effect_type": "heal",
@@ -15404,7 +15404,7 @@
       },
       {
         "ability_id": "personal_einar_hot_water_through_winter",
-        "name": "Hot Water Through Winter",
+        "name": "Hot Water",
         "from": "'so nobody there spends another winter cold'",
         "engine": "live: wounded_allies_bonus_pct",
         "effect_type": "heal",
@@ -15462,7 +15462,7 @@
     "abilities": [
       {
         "ability_id": "personal_jack_twelve_hundred_head",
-        "name": "Twelve Hundred Head",
+        "name": "Cattle Drive",
         "from": "'walking twelve hundred head down the Gibb River Road'",
         "engine": "live: an area attack aimed at a row hits that row",
         "effect_type": "damage",
@@ -15508,7 +15508,7 @@
       },
       {
         "ability_id": "personal_jack_never_stayed_anywhere",
-        "name": "Never Stayed Anywhere",
+        "name": "Keep Moving",
         "from": "'he never stayed in one place long enough to call it home'",
         "engine": "live: turn_on_kill",
         "effect_type": "buff",
@@ -15532,7 +15532,7 @@
       },
       {
         "ability_id": "personal_jack_best_man_in_a_crisis",
-        "name": "Best Man in a Crisis",
+        "name": "Good in a Crisis",
         "from": "'the best man in a crisis'",
         "engine": "live: cannot_miss and always_crits",
         "effect_type": "damage",
@@ -15615,7 +15615,7 @@
       },
       {
         "ability_id": "personal_saif_she_s_already_decided",
-        "name": "She's Already Decided",
+        "name": "Already Decided",
         "from": "'she's already decided whether she likes you'",
         "engine": "live: reveals_intent and sure_target",
         "effect_type": "debuff",
@@ -15725,7 +15725,7 @@
       },
       {
         "ability_id": "personal_sjoerd_four_in_the_morning",
-        "name": "Four in the Morning",
+        "name": "Early Morning Shot",
         "from": "'up at half four, the same for thirty years'",
         "engine": "live: cannot_miss and high_health_bonus",
         "effect_type": "ranged_damage",
@@ -15776,7 +15776,7 @@
       },
       {
         "ability_id": "personal_sjoerd_never_lost_a_calf",
-        "name": "Never Lost a Calf",
+        "name": "Lose Nobody",
         "from": "'After a storm you walk the whole herd, every one'",
         "engine": "live: party death_prevent",
         "effect_type": "buff",
@@ -15941,7 +15941,7 @@
     "abilities": [
       {
         "ability_id": "personal_urska_ten_thousand_years_a_drop",
-        "name": "Ten Thousand Years a Drop",
+        "name": "Slow Drip",
         "from": "'stalactites that grow a millimetre in ten years'",
         "engine": "live: consecutive_target_bonus - 20% per cast in a row on the same target, to 100%",
         "effect_type": "spell_damage",
@@ -16016,7 +16016,7 @@
       },
       {
         "ability_id": "personal_urska_the_olm_can_wait",
-        "name": "The Olm Can Wait",
+        "name": "Wait It Out",
         "from": "'it can go ten years without eating'",
         "engine": "live: death_prevent (self)",
         "effect_type": "buff",
@@ -16125,7 +16125,7 @@
       },
       {
         "ability_id": "personal_tibor_props_before_picks",
-        "name": "Props Before Picks",
+        "name": "Prop the Roof",
         "from": "'You don't go to the face before the timbers are in'",
         "engine": "live: absorb_refreshes",
         "effect_type": "buff",
@@ -17855,7 +17855,7 @@
       },
       {
         "ability_id": "personal_brody_you_want_him_you_get_me",
-        "name": "You Want Him, You Get Me",
+        "name": "Get Through Me",
         "from": "'he put his arm across Dougie like his mom does when she brakes'",
         "engine": "live: damage_share on one ally (as Sione's)",
         "effect_type": "buff",
@@ -17963,7 +17963,7 @@
       },
       {
         "ability_id": "personal_amadou_put_him_on_the_sand",
-        "name": "Put Him on the Sand",
+        "name": "Wrestler's Throw",
         "from": "'throwing older boys into the fish baskets'",
         "engine": "live: single-target physical damage",
         "effect_type": "damage",
@@ -18116,7 +18116,7 @@
       },
       {
         "ability_id": "personal_adnan_coffee_slowly",
-        "name": "Coffee, Slowly",
+        "name": "Slow Coffee",
         "from": "'He gives everybody coffee'",
         "engine": "live: heals_party_pct_max (as Sione's Sunday Choir)",
         "effect_type": "heal",
@@ -18328,7 +18328,7 @@
       },
       {
         "ability_id": "personal_itzel_hot_chocolate_at_the_top",
-        "name": "Hot Chocolate at the Top",
+        "name": "Hot Chocolate",
         "from": "'You drink it at the top, in the dark, and you forgive everybody.'",
         "engine": "live: heals_pct_max",
         "effect_type": "heal",

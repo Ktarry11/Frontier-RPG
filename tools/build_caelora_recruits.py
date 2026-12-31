@@ -72,11 +72,11 @@ KITS = {
           "live: party damage reduction", "buff", "party", 12, 4, 100,
           "Sjoerd calls the ground before it moves. For 4 turns the party takes 15% less damage.",
           stat_mods={"physical_damage_taken_pct": -15, "magic_damage_taken_pct": -15}),
-        A("sjoerd_hunter", "Four in the Morning", "'up at half four, the same for thirty years'",
+        A("sjoerd_hunter", "Early Morning Shot", "'up at half four, the same for thirty years'",
           "live: cannot_miss and high_health_bonus", "ranged_damage", "enemy", 10, 0, 85,
           "A shot before anyone's awake. It cannot miss, and deals 50% more damage to a target above 80% health.",
           cannot_miss=True, high_health_bonus={"above": 80, "bonus": 50}),
-        A("sjoerd_hunter", "Never Lost a Calf", "'After a storm you walk the whole herd, every one'",
+        A("sjoerd_hunter", "Lose Nobody", "'After a storm you walk the whole herd, every one'",
           "live: party death_prevent", "buff", "party", 15, 3, 100,
           "For 3 turns, the first blow that would kill any ally leaves them at 1 health instead. Once each.",
           death_prevent={"hp": 1}),
@@ -96,7 +96,7 @@ KITS = {
     ]),
     "urska_chronomancer": (P("Eleven Years Underground", "'Nine tours a day, five kilometres each, for eleven years'",
                              crit_chance_spell=4, haste=4), [
-        A("urska_chronomancer", "Ten Thousand Years a Drop", "'stalactites that grow a millimetre in ten years'",
+        A("urska_chronomancer", "Slow Drip", "'stalactites that grow a millimetre in ten years'",
           "live: consecutive_target_bonus - 20% per cast in a row on the same target, to 100%", "spell_damage",
           "enemy", 10, 0, 75, "Time pressed into one drop. Deals 20% more damage for each consecutive turn Urska has "
           "struck this target, up to 100%.", damage_school="arcane", consecutive_target_bonus={"pct": 20, "cap": 100}),
@@ -104,7 +104,7 @@ KITS = {
           "live: reveals_intent and sure_target", "debuff", "enemy", 12, 3, 0,
           "Her torch finds it. For 3 turns, shows what the target will do next, and the party's attacks on it cannot "
           "miss.", reveals_intent="all", sure_target=True),
-        A("urska_chronomancer", "The Olm Can Wait", "'it can go ten years without eating'",
+        A("urska_chronomancer", "Wait It Out", "'it can go ten years without eating'",
           "live: death_prevent (self)", "buff", "self", 15, 10, 100,
           "Urska waits it out. The next hit that would drop her below 20% health instead leaves her at 20%.",
           death_prevent={"pct": 20, "lethal_only": False}),
@@ -119,7 +119,7 @@ KITS = {
           "live: heals_lowest_ally_pct 70 - the most wounded ally is healed for 70% of the damage dealt", "damage",
           "enemy", 10, 0, 80, "A heavy blow that heals the most wounded ally for 70% of the damage dealt.",
           heals_lowest_ally_pct=70),
-        A("tibor_reaper", "Props Before Picks", "'You don't go to the face before the timbers are in'",
+        A("tibor_reaper", "Prop the Roof", "'You don't go to the face before the timbers are in'",
           "live: absorb_refreshes", "buff", "party", 15, 3, 100,
           "For 3 turns the party carries a shield that is rebuilt at the end of each of their turns. It does not "
           "stack.", absorb=50, absorb_refreshes=True),

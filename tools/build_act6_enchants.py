@@ -45,7 +45,7 @@ ENCHANTS = {
                                   {"strength": 0.6, "crit_chance_physical": 0.4}, 297, "enchant_scroll_2h_sp_greater", 12),
     "act6_weapon_fence_runners_edge": ("bt_seal_crew", "weapon", "Fence Runner's Edge",
                                        {"agility": 0.6, "hit_rating": 0.4}, 297, "enchant_scroll_weapon_sp_greater", 85),
-    "act6_2h_long_shift": ("bt_seal_crew", "2h", "The Long Shift", {"agility": 0.5, "stamina": 0.5}, 296,
+    "act6_2h_long_shift": ("bt_seal_crew", "2h", "Hard Worker", {"agility": 0.5, "stamina": 0.5}, 296,
                            "enchant_scroll_2h_sp_greater", 130),
     "act6_gloves_steady_hands": ("bt_seal_crew", "gloves", "Steady Hands", {"healing_power": 0.6, "spirit": 0.4}, 288,
                                  "enchant_scroll_gloves_sp_greater", 52),
@@ -58,11 +58,11 @@ ENCHANTS = {
                                   295, "enchant_scroll_weapon_sp_greater", 222),
     "act6_2h_eclipse_focus": ("et_conclave_qm", "2h", "Eclipse Focus", {"spell_power": 0.5, "intellect": 0.5}, 296,
                               "enchant_scroll_2h_sp_greater", 222),
-    "act6_weapon_heart_handed_over": ("et_conclave_qm", "weapon", "The Heart Handed Over",
+    "act6_weapon_heart_handed_over": ("et_conclave_qm", "weapon", "Gentle Heart",
                                       {"healing_power": 0.7, "mp5": 0.3}, 296, "enchant_scroll_weapon_sp_greater", 178),
     "act6_bracer_quill_hand": ("et_conclave_qm", "bracer", "Quill Hand", {"healing_power": 0.5, "intellect": 0.5},
                                294, "enchant_scroll_bracer_int_greater", 165),
-    "act6_boots_long_road_home": ("et_conclave_qm", "boots", "The Long Road Home",
+    "act6_boots_long_road_home": ("et_conclave_qm", "boots", "Long Road",
                                   {"stamina": 0.5, "defense_rating": 0.5}, 290, "enchant_scroll_boots_storm_greater", 2),
 }
 #: the rep patterns that leave the two stalls (they stay on their factions' quartermasters)

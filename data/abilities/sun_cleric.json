@@ -175,7 +175,7 @@
       "stat_mods": {
         "mp5": 6
       },
-      "description": "Place a Devotion on the friendly target, restoring mana over time and reducing their costs. Only one Devotion per Sun Cleric active at a time.",
+      "description": "Place a Devotion on an ally, restoring mana over time and reducing their costs. Only one Devotion per Sun Cleric active at a time.",
       "_source": "Confirmed screenshot: Lvl 4, 'restoring 6 mana every 5 seconds and reducing their costs by 5% for 30 min.' Part of the mutually-exclusive Devotion family (Grace/Dawn/Radiance/Emperors).",
       "target_type": "party",
       "ranks": [
@@ -341,7 +341,7 @@
       "effect_type": "dispel",
       "duration": 0,
       "stat_mods": {},
-      "description": "Sanctify a friendly target, dispelling a magic, poison, and disease effect from them.",
+      "description": "Sanctify an ally, dispelling a magic, poison, and disease effect from them.",
       "_source": "Confirmed screenshot: Lvl 14, 'dispelling 1 magic, poison, and disease effect from them.' Real triple-dispel.",
       "target_type": "ally",
       "ranks": [
@@ -497,7 +497,7 @@
       "effect_type": "debuff",
       "duration": 1,
       "stat_mods": {},
-      "description": "Flash powerful light that deals Holy damage and stuns nearby enemies.",
+      "description": "A flash of blinding light.",
       "_source": "Confirmed screenshot: Lvl 40, '32 Holy damage and stuns enemies within 8 yds for 5 sec.'  Removed dead flag stat_mod(s) ['stunned']: nothing in the engine reads them. The real mechanism is the ability-level is_stun flag, which this ability already carries. Keeping them was the is_aoe trap waiting to happen: data that looks like the mechanism and is not. This engine has exactly one incapacitate mechanic, is_stun, with no separate silence or root category (see StatusEffect.is_stun).",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -523,7 +523,7 @@
       "stat_mods": {
         "attack_power": 35
       },
-      "description": "Place a Devotion on the friendly target, increasing their Attack Power. Only one Devotion per Sun Cleric active at a time.",
+      "description": "Place a Devotion on an ally, increasing their Attack Power. Only one Devotion per Sun Cleric active at a time.",
       "_source": "Confirmed screenshot: Lvl 12, '+35 Attack Power for 30 min.' Part of the Devotion family.",
       "target_type": "party",
       "ranks": [
@@ -668,7 +668,7 @@
       "stat_mods": {
         "spell_power": 28
       },
-      "description": "Place a Devotion on the friendly target, increasing their Spell Power. Only one Devotion per Sun Cleric active at a time.",
+      "description": "Place a Devotion on an ally, increasing their Spell Power. Only one Devotion per Sun Cleric active at a time.",
       "_source": "Confirmed screenshot: Lvl 28, '+28 Spell Power.' Part of the Devotion family.",
       "target_type": "party",
       "ranks": [
@@ -753,7 +753,7 @@
       "effect_type": "dispel",
       "duration": 0,
       "stat_mods": {},
-      "description": "Smash an enemy for weapon damage and dispel a beneficial magic effect from them. Shares a cooldown with other Gavels.",
+      "description": "Removes one helpful magic effect from an enemy. Shares a cooldown with your other Gavels.",
       "_source": "Confirmed screenshot: Lvl 26, '100% Weapon Damage plus 45 and dispel 1 beneficial magic effect from them.' Part of the shared-cooldown Gavel family (Grace/Wrath/Light).",
       "ranks": [
         {
@@ -1336,7 +1336,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Empower a Blessed ally to unleash a burst of holy energy in a frontal cone, generating additional threat. Only usable on your ally with Bless active.",
+      "description": "Your Blessed ally hits the enemies in front of them with Holy damage. Can only be used on an ally with Bless.",
       "_source": "Confirmed screenshot: Lvl 22, '66 Holy damage to enemies in a 10 yd frontal cone and generating additional threat.'",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -1491,7 +1491,7 @@
       "effect_type": "revive",
       "duration": 0,
       "stat_mods": {},
-      "description": "Revives a fallen ally in combat, restoring a portion of their health.",
+      "description": "Can be used in combat.",
       "_source": "CoA handoff doc: 'Battle-rez. Out of combat.'",
       "target_type": "ally",
       "ranks": [
@@ -1533,7 +1533,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Strike with both weapons, regenerating mana equal to a percentage of the damage dealt.",
+      "description": "Strikes with both weapons and restores Mana.",
       "_source": "Confirmed screenshot: Lvl 20, 'Weapon Damage plus 13 Physical damage and regenerate mana equal to 5% of the damage dealt.'",
       "ranks": [
         {

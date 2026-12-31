@@ -32,9 +32,9 @@ BUILDING = 5
 STONE_WORTH = 1.95
 #: up to this much harder at a full bar
 HELD_ANSWER = 0.30
-#: the talent Spills Over: from how much Force, how hard next to an answer, what it uses, and how many of his turns apart
+#: the talent Overflowing Force: from how much Force, how hard next to an answer, what it uses, and how many of his turns apart
 SPILL_AT, SPILL, SPILL_USES, SPILL_EVERY = 75, 1.25, 60, 4
-#: the talent Still on His Feet: under how much health, and how many of his turns apart
+#: the talent Still Standing: under how much health, and how many of his turns apart
 STILL_BELOW, STILL_EVERY = 0.35, 8
 #: Force for a blow, and for one that takes more than 15% of his health
 STRUCK, STRUCK_HARD, HARD_BLOW = 8, 14, 0.15
@@ -47,7 +47,7 @@ JUMP_SHARE, JUMPS = 0.20, 2
 FROST_PUSH = 8.0
 #: the threat an answer is worth
 ANSWER_THREAT = 1.5
-#: Take It All keeps this much of what he's hit for, up to this share of his health
+#: Soak It Up keeps this much of what he's hit for, up to this share of his health
 KEPT, KEPT_CAP = 0.5, 0.40
 #: a spend-everything skill's strength at 0 Force, and what 100 adds (needs at least MIN_SPEND to use)
 SPEND_BASE, SPEND_PER, MIN_SPEND = 0.40, 1.00, 40
@@ -506,7 +506,7 @@ def after_cast(engine, char, ability, target, before=None):
         gain(char, 20 * (2 if getattr(char, "_force_restless", False) else 1), "drumming", engine)
         char._force_restless = False
     elif aid == "legionnaire_come_and_try_it":
-        _put(char, "legionnaire_trying_it", "Come and Try It", 3, char, icon=aid)
+        _put(char, "legionnaire_trying_it", "Come and Get Me", 3, char, icon=aid)
     elif aid == "legionnaire_everything_you_gave_me":
         kept = float(getattr(char, "_force_kept", 0) or 0)
         on = tempers_on(char)

@@ -120,7 +120,7 @@ def boss_kit(name):
                               debuff("Ten Thousand Years of Tired", 6, 2, {"intellect": -2 * lvl}, school="arcane")],
         "The Door": [hit("Bedpost Through the Gap", 1.6, 4), hit("Cold Light", .65, 5, "arcane", True), stun("Pulled to the Gap", int(b * .6), cooldown=6),
                      last_stand("All the Way Open", 1.5, "arcane")],
-        "The Long Way Round": [hit("Kerbstone", 1.5, 4), hit("Gravel", .6, 5, None, True), debuff("Footsore", 6, 2, {"haste": -15}, school="nature")],
+        "The Long Way Round": [hit("Barrow Stone", 1.5, 4), hit("Gravel", .6, 5, None, True), debuff("Footsore", 6, 2, {"haste": -15}, school="nature")],
         "Ysolde, Warden of Nobody": [hit("Sleepy Thrust", 1.6, 4), hit("Breath of the Green", .6, 5, "nature", True), buff("Lily-Pad Shield", 7, 2, {"armor": 22 * lvl})],
         "Nobody's Garden": [hit("Rake to the Shin", 1.5, 4), dot("Nettled", int(b * .3), 4, 3, dispel_type="poison", school="nature"), heal("Waters Itself", int(b * 1.1), cooldown=8, school="nature")],
         "The Lake, Overhead": [hit("One Cold Drop", 1.5, 4, "frost"), hit("Rain, Upward", .6, 5, "frost", True), debuff("Soaked to the Skin", 6, 2, {"spirit": -2 * lvl}, school="frost")],
