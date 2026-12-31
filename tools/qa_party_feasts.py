@@ -44,7 +44,7 @@ def findings():
         if [fed(m) for m in p] != [True, True, False]:
             bad.append(f"{cid}: fed {[fed(m) for m in p]}, wanted the two living members")
     p = party()
-    cm.get_consumable("drink_glowwater_cordial").use(p[0], [], party=p)
+    cm.get_consumable("drink_glowwater_cordial").use(p[0], party=p)
     if [fed(m) for m in p] != [True, False, False]:
         bad.append("an ordinary drink fed the whole party")
     return bad
