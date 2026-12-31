@@ -242,9 +242,9 @@ POOLS = {
         ("Brinecaller's Scale Bracers", "wrist", "of the Defender", ("a", "plate"), "str_physical"),
         ("Mrrgle's Humming Wand", "ranged", "of Spellstorm", ("w", "wand"), "int_caster")],
     "The Sleeping Note": [
-        ("The Sleeping Note's Coil", "waist", "of the Warder", ("a", "leather"), "agi_physical"),
+        ("Sleeping Eel Belt", "waist", "of the Warder", ("a", "leather"), "agi_physical"),
         ("Deep Note Greatstaff", "main_hand", "of the Restorer", ("w", "staff"), "spi_healer"),
-        ("Hum of the Deep", "neck", "of the Invoker", None, "int_caster"),
+        ("Deep Hum Pendant", "neck", "of the Invoker", None, "int_caster"),
         ("Bottom-of-the-Hole Legplates", "legs", "of the Vanquisher", ("a", "plate"), "str_physical"),
         ("Undertow Longbow", "ranged", "of the Sharpshooter", ("w", "bow"), "agi_physical")],
     "Gaspgill, Keeper of the Bladders": [
@@ -290,7 +290,7 @@ POOLS = {
         ("Ambergris-Stained Gloves", "hands", "of the Archmage", ("a", "cloth"), "int_caster"),
         ("Whaler's Oilskin Hood", "head", "of the Ironfur", ("a", "mail"), "agi_physical")],
     "What Ate the Whale": [
-        ("Jaw of What Ate the Whale", "main_hand", "of the Vanquisher", ("w", "axe_2h"), "str_physical"),
+        ("Whale-Eater's Jaw", "main_hand", "of the Vanquisher", ("w", "axe_2h"), "str_physical"),
         ("Whale-Rib Greaves", "legs", "of the Warder", ("a", "plate"), "str_physical"),
         ("Spermaceti Candle", "off_hand", "of Netherfire", ("w", "tome"), "int_caster"),
         ("Ambergris Locket", "neck", "of the Wellspring", None, "spi_healer"),

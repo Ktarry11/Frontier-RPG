@@ -154,38 +154,38 @@ a, w = DMC.a, DMC.w
 #: boss -> four (name, slot, suffix, (a|w, type) or None, template)
 POOLS = {
     "The Night Watch": [
-        ("Night Watch Lantern-Shield", "off_hand", "of the Stalwart", w("shield"), S), ("Coat Buttoned to the Wrong Hole", "chest", "of the Falcon", a("leather"), A),
-        ("Watchman's Dropped Whistle", "neck", "of the Physician", None, H), ("Gloves With Six Fingers", "hands", "of the Pyre", a("cloth"), I)],
+        ("Night Watch Lantern-Shield", "off_hand", "of the Stalwart", w("shield"), S), ("Misbuttoned Coat", "chest", "of the Falcon", a("leather"), A),
+        ("Watchman's Dropped Whistle", "neck", "of the Physician", None, H), ("Six-Fingered Gloves", "hands", "of the Pyre", a("cloth"), I)],
     "Fair Price": [
-        ("The Merchant's Thumb", "trinket", "of the Skirmisher", None, A), ("Scale-Weight Mace", "main_hand", "of the Prophet", w("mace_1h"), H),
+        ("Merchant's Thumb", "trinket", "of the Skirmisher", None, A), ("Scale-Weight Mace", "main_hand", "of the Prophet", w("mace_1h"), H),
         ("Salt-Bleached Girdle", "waist", "of the Champion", a("plate"), S), ("Unhappy Customer's Slippers", "feet", "of the Hourglass", a("cloth"), I)],
     "The Teacher": [
-        ("The Teacher's Pointer", "ranged", "of the Archmage", w("wand"), I), ("Class Register", "off_hand", "of the Oracle", w("tome"), H),
+        ("Schoolteacher's Pointer", "ranged", "of the Archmage", w("wand"), I), ("Class Register", "off_hand", "of the Oracle", w("tome"), H),
         ("Chalk-Lined Mantle", "shoulder", "of the Grave", a("cloth"), I), ("Corner-Stander's Boots", "feet", "of the Marksman", a("mail"), A)],
     "The Thing in the Well": [
-        ("Well-Rope Cinch", "waist", "of the Grove", a("leather"), H), ("Blue Rag From the Bottom", "back", "of the Quickblade", None, A),
+        ("Well-Rope Cinch", "waist", "of the Grove", a("leather"), H), ("Blue Rag Cloak", "back", "of the Quickblade", None, A),
         ("Broken Ring-Stone", "ring", "of the Defender", None, S), ("Well-Frame Greatstaff", "two_hand", "of the Undertow", w("staff"), I)],
     "Eight O'Clock": [
-        ("Clapper of the School Bell", "main_hand", "of the Gladiator", w("mace_1h"), S), ("Bell-Tower Treads", "legs", "of the Bandit", a("leather"), A),
+        ("School Bell Clapper", "main_hand", "of the Gladiator", w("mace_1h"), S), ("Bell-Tower Greaves", "legs", "of the Bandit", a("leather"), A),
         ("Bell-Metal Vambraces", "wrist", "of the Templar", a("plate"), SI), ("Morning Register Ring", "ring", "of the Hierophant", None, H)],
     "The Mayor of Tin Tamat": [
         ("Silver Chain of Tin Tamat", "neck", "of the Vanquisher", None, S), ("The Mayor's Split Robe", "chest", "of the Invoker", a("cloth"), I),
         ("Speech-Giver's Totem", "ranged", "of the Tidecaller", w("totem"), I), ("Ribbon-Cutter", "two_hand", "of the Berserker", w("sword_2h"), S)],
     "The Understudy": [
-        ("Face It Was Practising", "trinket", "of the Invoker", None, I), ("Understudy's Second Knife", "main_hand", "of the Duelist", w("dagger"), A),
+        ("Practice Mask", "trinket", "of the Invoker", None, I), ("Understudy's Second Knife", "main_hand", "of the Duelist", w("dagger"), A),
         ("Borrowed Smile Mask", "head", "of the Restorer", a("leather"), H), ("Rehearsal Hauberk", "chest", "of the Stormcaller", a("mail"), AI)],
     "Doorkeeper Ikkat": [
-        ("Ikkat's Forehead", "off_hand", "of the Bulwark", w("shield"), S), ("Hinge-Pin Dirk", "main_hand", "of Rending", w("dagger"), A),
+        ("Ikkat's Skullplate", "off_hand", "of the Bulwark", w("shield"), S), ("Hinge-Pin Dirk", "main_hand", "of Rending", w("dagger"), A),
         ("Lintel Pauldrons", "shoulder", "of the Juggernaut", a("plate"), S), ("Threshold Sash", "waist", "of the Swift Hand", a("cloth"), H)],
     "Amberheart": [
         ("Heart of Amber", "trinket", "of the Oracle", None, H), ("Facet-Cut Hood", "head", "of the Witchfire", a("cloth"), I),
         ("Seed-Bed Gauntlets", "hands", "of the Reaver", a("plate"), S), ("Idol of the Planted Ear", "ranged", "of the Hunt", w("idol"), AI)],
     "Aunt Many-Knees": [
-        ("Aunt's Longest Shin", "two_hand", "of the Beastmaster", w("polearm"), A), ("Tuck-In Blanket", "back", "of the Lifebloom", None, H),
+        ("Giant Spider Shinbone", "two_hand", "of the Beastmaster", w("polearm"), A), ("Bedtime Blanket", "back", "of the Lifebloom", None, H),
         ("Many-Kneed Legguards", "legs", "of the Sharpshooter", a("mail"), A), ("Loft-Dust Cuffs", "wrist", "of the Void", a("cloth"), I)],
     "Clerk Ossik": [
         ("Ossik's Copybook", "off_hand", "of the Mind's Eye", w("tome"), I), ("Ink-Stained Wraps", "hands", "of the Phoenix", a("cloth"), H),
-        ("Paperweight of Black Resin", "main_hand", "of the Squire", w("mace_1h"), S), ("Crossed-Out Signet", "ring", "of the Necromancer", None, I)],
+        ("Black Resin Mace", "main_hand", "of the Squire", w("mace_1h"), S), ("Crossed-Out Signet", "ring", "of the Necromancer", None, I)],
     "The Low Note": [
         ("Wing-Case Longbow", "ranged", "of the Longbow", w("bow"), A), ("Hum-Proof Helm", "head", "of the Warlord", a("plate"), S),
         ("Bell of Small Wings", "neck", "of the Moon", None, I), ("Smoke-Wing Leggings", "legs", "of the Prophet", a("cloth"), H)],
@@ -193,11 +193,11 @@ POOLS = {
         ("Uzzit's Second Stomach", "waist", "of the Marksman", a("mail"), A), ("Half-Swallowed Hymnal", "off_hand", "of the Restorer", w("tome"), H),
         ("Kept-Word Band", "ring", "of the Hourglass", None, I), ("Gullet-Ridge Sabatons", "feet", "of the Warlord", a("plate"), S)],
     "The Throat": [
-        ("The Throat's First Word", "trinket", "of the Soldier", None, S), ("Voicebox of the Hive", "off_hand", "of the Spring Tide", w("tome"), H),
-        ("Swallow-Ridge Breastplate", "chest", "of the Crusade", a("plate"), SI), ("Tooth of the Hundredth Mouth", "main_hand", "of the Viper", w("fist_weapon"), A)],
+        ("First Word of the Throat", "trinket", "of the Soldier", None, S), ("Voicebox of the Hive", "off_hand", "of the Spring Tide", w("tome"), H),
+        ("Swallow-Ridge Breastplate", "chest", "of the Crusade", a("plate"), SI), ("Hundredth Mouth Tooth", "main_hand", "of the Viper", w("fist_weapon"), A)],
     "Ninth-of-Many": [
         ("Ninth's Broken Pipe", "main_hand", "of the Grove", w("mace_1h"), H), ("Sung-Through Shroud", "back", "of the Maelstrom", None, I),
-        ("White-Shell Tunic", "chest", "of the Nightstalker", a("leather"), A), ("Scarf of Its Own", "waist", "of the Longbow", a("mail"), A)],
+        ("White-Shell Tunic", "chest", "of the Nightstalker", a("leather"), A), ("Living Scarf Sash", "waist", "of the Longbow", a("mail"), A)],
 }
 
 LORE_TEXT = {

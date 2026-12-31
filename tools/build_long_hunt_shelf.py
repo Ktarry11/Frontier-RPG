@@ -101,7 +101,7 @@ HONORED = {FID: [("lh_first_tooth", "Unn's First Tooth", "neck", "armor", None, 
 REVERED = {FID: [
     ("lh_hall_wardens_plate", "Hall-Warden's Plate", "chest", "armor", "plate", "tank", 64,
      "Hallaya wore it the only time that anybody ever tried to come in without wiping their feet."),
-    ("lh_festival_cloak_robe", "Robe for One More Evening", "chest", "armor", "cloth", "spirit_healer", 62,
+    ("lh_festival_cloak_robe", "Evening Robe", "chest", "armor", "cloth", "spirit_healer", 62,
      "Ysmera makes one each time she goes back. She's never kept one."),
     ("lh_stag_followers_boots", "Stag-Follower's Boots", "feet", "armor", "leather", "agility", 56,
      "They were on their way to the door before he'd put his cup down."),
@@ -113,11 +113,11 @@ REVERED = {FID: [
      "Silver, from a supper that's still on the table."),
 ]}
 EXALTED = {FID: [
-    ("lh_ruvos_last_breath", "Ruvo's Deep Breath", "main_hand", "weapon", "sword_1h", "agility", 310,
+    ("lh_ruvos_last_breath", "Ruvo's Blade", "main_hand", "weapon", "sword_1h", "agility", 310,
      "He held it all the way back up the stairs, and he let it out over the forge."),
-    ("lh_lamp_for_the_way_home", "Lamp for the Way Home", "main_hand", "weapon", "mace_1h", "spirit_healer", 320,
+    ("lh_lamp_for_the_way_home", "Homeward Lantern Mace", "main_hand", "weapon", "mace_1h", "spirit_healer", 320,
      "It was hung in the window at the Long Lodge, for somebody who's a bit late."),
-    ("lh_zandibus_secret", "What Zan'dibu Knows", "off_hand", "weapon", "tome", "caster", 290,
+    ("lh_zandibus_secret", "Zan'dibu's Secrets", "off_hand", "weapon", "tome", "caster", 290,
      "It's an empty book. He says that it isn't, and he watches your face while you turn the pages."),
 ]}
 #: (id, trade, name, slot, kind, type, identity, flavour, icon): the icon is one of ours tinted by tools/reward_icons.py

@@ -34,7 +34,7 @@ def it(ilvl, name, slot, suffix, armor_type=None, weapon_type=None):
 def pools():
     P = {}
     P["Felstalker"] = [             # 23 -> 25. The Demon Wastes
-        it(25, "Felstalker's Leash", "waist", "of the Monkey", armor_type="leather"),
+        it(25, "Felstalker Leash Belt", "waist", "of the Monkey", armor_type="leather"),
         it(25, "Manaburnt Fang", "main_hand", "of the Assassin", weapon_type="dagger"),
         it(25, "Houndmaster's Wristguards", "wrist", "of the Hunt", armor_type="mail"),
         it(25, "Collar of the Demon Wastes", "neck", "of the Sorcerer"),
@@ -43,7 +43,7 @@ def pools():
         it(27, "Malgan's Throne-Staff", "main_hand", "of the Sorcerer", weapon_type="staff"),
         it(27, "Satyr-Lord's Mantle", "shoulder", "of the Invoker", armor_type="cloth"),
         it(27, "Cloven Stompers", "feet", "of the Soldier", armor_type="plate"),
-        it(27, "Horn of Satyr's Throne", "off_hand", "of the Prophet", weapon_type="idol"),
+        it(27, "Satyr's Horn Idol", "off_hand", "of the Prophet", weapon_type="idol"),
     ]
     P["Twilight Overseer"] = [      # 25 -> 27. Twilight Barrow
         it(27, "Overseer's Flail", "main_hand", "of the Gladiator", weapon_type="mace_1h"),
@@ -64,7 +64,7 @@ def pools():
         it(28, "Mossgrown Bracers", "wrist", "of the Wolf", armor_type="leather"),
     ]
     P["Ursal the Mauler"] = [       # 28 -> 30. The Ragged Highlands
-        it(30, "Mauler's Paw", "main_hand", "of the Bandit", weapon_type="fist_weapon"),
+        it(30, "Mauler's Claw", "main_hand", "of the Bandit", weapon_type="fist_weapon"),
         it(30, "Ursal's Pelt", "back", "of the Monkey", armor_type="cloth"),
         it(30, "Highland Bearhide Leggings", "legs", "of the Monkey", armor_type="leather"),
         it(30, "Ragged Highlands Coif", "head", "of the Marksman", armor_type="mail"),

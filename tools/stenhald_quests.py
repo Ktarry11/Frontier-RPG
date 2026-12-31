@@ -155,7 +155,7 @@ QUESTS = [
       "He's gone, then. I'll have to get used to it. It's very bright, on that corner.\n\nI've been thinking about when it'd have been. It was the morning after midwinter that I last looked. I remember it, because it was so quiet. There wasn't any shout from inside.\n\nI expect that the whole hall used to shake him a little, every morning, and it kept him awake. And then it stopped, and he nodded off, and he let go.",
       R),
     # ---------------------------------------------------------------- the midden
-    Q("stn_still_good", "There's Nothing Wrong With It", HALLA, "Midden-Picker's", 60, 60,
+    Q("stn_still_good", "Perfectly Good Shield", HALLA, "Midden-Picker's", 60, 60,
       "Look at that! There's nothing wrong with that! Who's thrown that out? I ask you. That's a perfectly good chair, it only wants a leg. I'm Halla, and I look after the Midden, and I'm the only person in this city with any sense. "
       "They've got more than they know what to do with, in there. It comes in on a sledge, and it goes out on a shovel. I've furnished four houses. I had a very nice system, I'd got it all in heaps, and then the rats found it. You don't get *a* rat. They've tied themselves together by the tails, they come at you in a knot, there'll be nine of them and they've all got an opinion. And they've gone off with the spoons. I'd got sixty spoons! There's a big family on the Barley Bench who've been eating their porridge with a trowel. You sort those rats out, and you bring me back any spoons that they've got on them.",
       [kill("Knot of Midden Rats", 6, zone=R), fetch("stnq_spoon", 6)],

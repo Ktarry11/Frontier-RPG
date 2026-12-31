@@ -427,7 +427,7 @@ def pools():
         ],
         # ---- Gurbashi Flats / Veilfall Basin, L37 -> ilvl 40. accessory + leather/mail/plate --
         "Drumhide": [
-            mk("The Uncrated Tally", "neck", "of the Gorilla", 40,
+            mk("Dockside Tally Pendant", "neck", "of the Gorilla", 40,
                "A drover's cord with eleven knots on it and no twelfth.",
                ),
             mk("Drum-Skin Jerkin", "chest", "of the Monkey", 40,
@@ -447,7 +447,7 @@ def pools():
             mk("Spit-Walker's Vest", "chest", "of the Bandit", 43,
                "Sand gets into the stitching and stays there until the garment gives up.",
                armor_type="leather"),
-            mk("Hood of the Long Walk Back", "head", "of the Owl", 43,
+            mk("Hood of the Long Walk", "head", "of the Owl", 43,
                "You can see the whole spit from the root of it. That is the trouble with a spit.",
                armor_type="cloth"),
             mk("Driftwood-Bound Bracers", "wrist", "of the Falcon", 43,

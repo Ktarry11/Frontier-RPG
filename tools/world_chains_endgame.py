@@ -273,7 +273,7 @@ def add_endgame(CHAINS, T):
                           name="Ninety-Second Gauntlets", icon="gear_inv_gauntlets_26",
                           flavour="Work gloves cased in thorium plate, made at Ariden's Watch for the stopped "
                                   "gallery, where nobody stays longer than a minute and a half."),
-                     dict(slot="wand", kind="weapon", type="wand", ident="caster_crit", name="The Needle at Zero", icon="gear_inv_wand_01",
+                     dict(slot="wand", kind="weapon", type="wand", ident="caster_crit", name="Zeroed Compass Needle", icon="gear_inv_wand_01",
                           flavour="A rod of seep-glass bound in a dosimeter's steel housing. The needle in its window "
                                   "never moves, and the liquidators say that's the point."),
                  ]),
@@ -891,14 +891,14 @@ def add_endgame(CHAINS, T):
                        "Coalfather."),
                  rewards=[
                      dict(slot="mace_2h", kind="weapon", type="mace_2h", ident="strength",
-                          name="The Coalfather's Second Son", icon="gear_inv_hammer_17",
+                          name="Coalfather's Second Son", icon="gear_inv_hammer_17",
                           flavour="A thorium maul drawn from the metal cut away when Torvin Blackanvil's hammer was "
                                   "made whole, and struck by that hammer from first blow to last."),
                      dict(slot="sword_1h", kind="weapon", type="sword_1h", ident="agility",
                           name="Blackanvil Fold-Blade", icon="gear_inv_sword_22",
                           flavour="A light thorium blade folded forty times on the Forge Terrace, with a single coal "
                                   "stamped where the edge meets the guard."),
-                     dict(slot="mace_1h", kind="weapon", type="mace_1h", ident="healer", name="Gate-Stone Sceptre", icon="gear_inv_hammer_23",
+                     dict(slot="mace_1h", kind="weapon", type="mace_1h", ident="healer", name="Gatestone Scepter", icon="gear_inv_hammer_23",
                           flavour="A thorium sceptre set with a chip of the gate stone where the Coalfather was "
                                   "broken, so the stone has to carry something whole for once."),
                  ]),

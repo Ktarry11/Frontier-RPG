@@ -98,7 +98,7 @@ quest("moonwell_maelwyn", "Maelwyn Blightbloom", "astranaar_grove_warden", "astr
       [boss("Maelwyn Blightbloom", MW)],
       "She still has the face I remember. Do not let that slow your hand. Do it for her.",
       "...Thank you. I will tell the others the water is clear. I will not tell them how it looked.",
-      items=[item("Blightbloom's Last Bloom", "neck", 25, "A white flower pressed in glass. It stopped wilting.",
+      items=[item("Blightbloom Pendant", "neck", 25, "A white flower pressed in glass. It stopped wilting.",
                   {"intellect": 5, "spirit": 4}, rarity="rare"),
              item("Keeper's Mended Boots", "feet", 25, "Re-stitched by someone who loved them.",
                   {"stamina": 4, "agility": 4}, rarity="rare", armor_type="leather")],
@@ -112,7 +112,7 @@ quest("barrows_hunters_horns", "Horns of the Wild Hunt", "splintertree_grunt", "
       [fetch("hunters_horn_shard", 5)],
       "I don't care whose horns they are. If they stop calling the dead out of the hill, I'm happy.",
       "Hm. It still howls when the wind touches it. Gives me the chills. Good work.",
-      items=[item("Bloodfang's Signal Horn", "ranged", 22, "A hunting horn that no longer needs breath.",
+      items=[item("Bloodfang Hornbow", "ranged", 22, "A hunting horn that no longer needs breath.",
                   {"agility": 4, "stamina": 2}, weapon_type="bow")])
 quest("barrows_rimebone_cull", "Rimebone and Wight", "splintertree_interrogator", "splintertree_post", 21, 24,
       "Vashj needs the Barrows quiet. The frozen hounds and wights keep the Hunt-King's road, and as long as they walk the "
@@ -149,7 +149,7 @@ quest("groms_garrison_cull", "Thin the Garrison", "splintertree_war_mage", "spli
       [kill("Satyr Cultist", 8, GR), kill("Dread Imp", 6, GR), kill("Corrupted Felhound", 5, GR)],
       "This is a dungeon, not a stroll. Bring a full party and bring your potions. Then bring me proof the hall is clearer.",
       "Good. The gate is no longer a wall of bodies. Now find out what they are guarding.",
-      items=[item("Grimtotem's Wardstone", "neck", 28, "A pebble of warded basalt. It hums when demons are close.",
+      items=[item("Grimtotem Wardstone", "neck", 28, "A pebble of warded basalt. It hums when demons are close.",
                   {"intellect": 4, "stamina": 3})])
 quest("groms_legion_brands", "Legion Brands", "splintertree_interrogator", "splintertree_post", 27, 30,
       "Felguard Legionnaires wear a fel-iron plate stamped with the Legion's mark. Vashj needs a handful to trace where the "

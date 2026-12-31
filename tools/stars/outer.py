@@ -75,7 +75,7 @@ THIRD = [
  ("The Sword That Went to School", [("Intellect in the Arm", "law:attack_power_from_intellect:70"), ("Strength in the Voice", "law:spell_power_from_strength:22"), ("Agility in the Voice", "law:spell_power_from_agility:22"), ("Spirit in the Arm", "law:attack_power_from_spirit:70")]),
  ("The Tree That Wore Armor", [("Bark", "law:armor_from_spirit:500"), ("Rings", "law:armor_from_intellect:450"), ("Sap", "law:per_hots_taken:3"), ("Shade", "law:party_taken:6")]),
  ("The Nurse With the Knife", [("Stitch, Then Cut", "law:if_after_heal_dmg:30"), ("Cut, Then Stitch", "law:if_after_hit_heal:30"), ("Both at Once", "law:mend:20; law:burn:20"), ("Neither, for Now", "law:if_change_dmg:18; law:if_change_heal:18")]),
- ("The House Always Wins", [("Loaded Dice", "g:crit_chance:9"), ("Marked Cards", "law:recall:16"), ("Free Drinks", "law:refund:22"), ("The Back Room", "g:crit_damage_pct:26")]),
+ ("The House Dice", [("Loaded Dice", "g:crit_chance:9"), ("Marked Cards", "law:recall:16"), ("Free Drinks", "law:refund:22"), ("The Back Room", "g:crit_damage_pct:26")]),
  ("The Zoo Fire", [("Lions", "g:pet_damage:34"), ("Elephants", "g:pet_health:50; law:if_pet_taken:8"), ("Monkeys", "law:per_pets_dmg:8"), ("The Zookeeper", "law:if_pet_dmg:14; law:if_pet_heal:14")]),
  ("The Shape That Fits", [("Teeth", "law:if_form_dmg:18"), ("Hide", "law:if_form_taken:12"), ("Heart", "law:if_form_heal:18"), ("Skin and Bones", "law:armor_from_agility:260; g:dodge:3")]),
  ("Nine Bad Coughs", [("Catching", "@hit 30 1 > splash 40"), ("Lingering", "law:per_dots_dmg:4"), ("Deep in the Chest", "g:dot_damage:26"), ("Contagious Laughter", "law:per_dots_heal:4; g:dot_damage:8")]),

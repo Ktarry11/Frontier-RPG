@@ -403,7 +403,7 @@ POOLS = {
         ("Lake-Soaked Leggings", "legs", "of the Stormcaller", ("a", "mail"), "int_caster"),
         ("Muddied Water Pendant", "neck", "of the Swift Hand", None, "spi_healer")],
     "Princess Theradras": [
-        ("Theradras's Earthen Sceptre", "main_hand", "of the Moon", ("w", "mace_1h"), "int_caster"),
+        ("Theradras's Earthen Scepter", "main_hand", "of the Moon", ("w", "mace_1h"), "int_caster"),
         ("Princess's Living Stone", "off_hand", "of the Sentinel", ("w", "shield"), "str_physical"),
         ("Mantle of Earth Song", "shoulder", "of the Oracle", ("a", "cloth"), "spi_healer"),
         ("Zaetar's Bloodstone Band", "ring", "of the Longbow", None, "agi_physical")],

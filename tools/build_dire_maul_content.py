@@ -296,7 +296,7 @@ def w(kind):
 POOLS = {
     "Pusillin": [
         ("Pusillin's Stolen Trousers", "legs", "of the Skirmisher", a("leather"), A),
-        ("Pocket-Warm Ember", "off_hand", "of the Pyre", w("tome"), I),
+        ("Pocket Ember", "off_hand", "of the Pyre", w("tome"), I),
         ("Imp-Chewed Belt", "waist", "of the Restorer", a("cloth"), H),
         ("Key-Ring of the Warpwood", "ring", "of the Vanquisher", None, S)],
     "Lethtendris": [
@@ -312,7 +312,7 @@ POOLS = {
     "Glasskeeper Naevrin": [
         ("Naevrin's Long Shears", "main_hand", "of the Quickblade", w("dagger"), A),
         ("Evening Gardener's Apron", "chest", "of the Prophet", a("cloth"), H),
-        ("Pane of the Whole Glasshouse", "trinket", "of the Invoker", None, I),
+        ("Glasshouse Pane", "trinket", "of the Invoker", None, I),
         ("Greenhouse Keeper's Gauntlets", "hands", "of the Stalwart", a("plate"), S)],
     "Zevrim Thornhoof": [
         ("Zevrim's Offering Knife", "main_hand", "of the Hexblade", w("dagger"), AI),
@@ -320,7 +320,7 @@ POOLS = {
         ("Briar-Laced Handguards", "hands", "of the Lifebloom", a("leather"), H),
         ("Hedge-Prowler's Cloak", "back", "of Rending", None, A)],
     "Alzzin the Wildshaper": [
-        ("Alzzin's Shed Antler", "two_hand", "of the Beastmaster", w("polearm"), A),
+        ("Alzzin's Antler", "two_hand", "of the Beastmaster", w("polearm"), A),
         ("Barkhide Breastplate", "chest", "of the Juggernaut", a("plate"), S),
         ("Wildshaper's Knotted Totem", "ranged", "of the Stormcaller", w("totem"), I),
         ("Seed of the Warpwood", "trinket", "of the Spring Tide", None, H)],
@@ -346,7 +346,7 @@ POOLS = {
         ("Shaded Cloister Greaves", "feet", "of the Zealot", a("plate"), SI)],
     "Chamberlain Ilveran": [
         ("Ilveran's Guest List", "off_hand", "of the Spring Tide", w("tome"), H),
-        ("Chamberlain's Silver Buttons", "ring", "of the Maelstrom", None, I),
+        ("Chamberlain's Silver Ring", "ring", "of the Maelstrom", None, I),
         ("Long-Table Carving Blade", "main_hand", "of the Gladiator", w("sword_1h"), S),
         ("Usher's Soft-Soled Boots", "feet", "of the Quickblade", a("leather"), A)],
     "Immol'thar": [
@@ -365,7 +365,7 @@ POOLS = {
         ("Smoke-Cured Jerkin", "chest", "of the Bandit", a("mail"), A),
         ("Burned Gallery Censer", "off_hand", "of the Grove", w("tome"), H)],
     "Guard Mol'dar": [
-        ("Mol'dar's Door-Hinge", "main_hand", "of the Squire", w("mace_1h"), S),
+        ("Mol'dar's Door Hinge", "main_hand", "of the Squire", w("mace_1h"), S),
         ("Gordok Bruiser's Hide Wraps", "wrist", "of the Marksman", a("leather"), A),
         ("Yard-Dog Boots", "feet", "of the Physician", a("mail"), H),
         ("Palace Doorknob", "trinket", "of the Defender", None, S)],
@@ -391,13 +391,13 @@ POOLS = {
         ("Officer's Looted Robe", "chest", "of the Mind's Eye", a("cloth"), I)],
     "King Gordok": [
         ("Dented Crown of the Gordok", "head", "of the Soldier", a("plate"), S),
-        ("King's Curtain", "back", "of the Hourglass", None, I),
+        ("King's Curtain Cloak", "back", "of the Hourglass", None, I),
         ("Barrel-Stave Bulwark", "off_hand", "of the Ramparts", w("shield"), S),
-        ("Treaty of the Gordok", "neck", "of the Lifebloom", None, H)],
+        ("Gordok Treaty Seal", "neck", "of the Lifebloom", None, H)],
     "Majordomo Saelhir": [
         ("Saelhir's Rapier", "main_hand", "of the Duelist", w("sword_1h"), A),
         ("Spotless White Gloves", "hands", "of the Sage", a("cloth"), I),
-        ("Silver Serving Dome", "off_hand", "of the Physician", w("shield"), H),
+        ("Silver Dome Shield", "off_hand", "of the Physician", w("shield"), H),
         ("Under-Butler's Waistcoat", "chest", "of the Falcon", a("leather"), AI)],
     "Captain Thalendir": [
         ("Thalendir's Crescent Glaive", "two_hand", "of the Gladiator", w("polearm"), S),
@@ -405,25 +405,25 @@ POOLS = {
         ("Gate-Lamp Lens", "trinket", "of the Prophet", None, H),
         ("Watchman's Quiet Boots", "feet", "of the Tempest", a("leather"), A)],
     "Starwright Ilthalas": [
-        ("Ilthalas's Pocket Orrery", "trinket", "of the Hourglass", None, I),
+        ("Ilthalas's Orrery", "trinket", "of the Hourglass", None, I),
         ("Star-Pale Vestments", "chest", "of the Timekeeper", a("cloth"), I),
         ("Ring of the Fixed Star", "ring", "of the Longbow", None, A),
         ("Astronomer's Spyglass Rod", "ranged", "of the Swift Hand", w("wand"), H)],
     "The Host at Supper": [
         ("The Host's Carving Knife", "main_hand", "of the Berserker", w("sword_1h"), S),
-        ("The Lady's Bladed Fan", "main_hand", "of the Assassin", w("fist_weapon"), A),
+        ("Lady's Bladed Fan", "main_hand", "of the Assassin", w("fist_weapon"), A),
         ("The General's Dress Bracers", "wrist", "of the Crusade", a("plate"), SI),
-        ("Napkin of the Unfinished Supper", "waist", "of the Undertow", a("cloth"), I)],
+        ("Dinner Guest's Napkin", "waist", "of the Undertow", a("cloth"), I)],
     "Prince Tortheldrin, the Evening Before": [
         ("Tortheldrin's Untarnished Blade", "main_hand", "of the Reaver", w("sword_1h"), S),
-        ("Mantle of the Last Good Evening", "shoulder", "of the Swift Hand", a("mail"), H),
-        ("Prince's Answered Question", "neck", "of the Torrent", None, I),
+        ("Mantle of the Last Evening", "shoulder", "of the Swift Hand", a("mail"), H),
+        ("Prince's Locket", "neck", "of the Torrent", None, I),
         ("Evening Court Leggings", "legs", "of the Quickblade", a("mail"), A)],
     "The Unspent Hour": [
-        ("Second Hand of the Stopped Clock", "main_hand", "of the Tempest", w("dagger"), A),
+        ("Clock Hand Shiv", "main_hand", "of the Tempest", w("dagger"), A),
         ("Hourglass-Sand Slippers", "feet", "of the Hourglass", a("cloth"), I),
         ("Minute-Hand Mace", "main_hand", "of the Spring Tide", w("mace_1h"), H),
-        ("Clockface Guard", "off_hand", "of the Stalwart", w("shield"), S)],
+        ("Clockface Shield", "off_hand", "of the Stalwart", w("shield"), S)],
 }
 
 LORE_TEXT = {

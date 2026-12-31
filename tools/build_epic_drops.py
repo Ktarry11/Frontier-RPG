@@ -31,7 +31,7 @@ sit there being slightly wrong forever.
 
 THREE GUARDS, each of which exists because the thing it guards against already happened:
 
-  * strict=True on generate_weapon. "The Quiet Argument" was authored as a spi_healer mace and
+  * strict=True on generate_weapon. "Peacemaker's Mace" was authored as a spi_healer mace and
     "The Deep Bloom's Root" as a spi_healer staff; spi_healer was valid on no weapon type, so
     generate_weapon substituted valid_templates[0] and both became int_caster items. Silently.
     The table still said healer. Both weapon types now accept spi_healer, and a future mismatch
@@ -73,7 +73,7 @@ from tools.epic_table import DUNGEON, FINAL_BOSSES, MIX, NEW_PROCS, SHARED_30S, 
 #: spell power for a few turns. Sized against a level 55 caster's gear, a spike of roughly a
 #: third of their spell power, which is where Wrath of Cenarius sat in its own tier.
 PROCS = {
-    "The Unbanked Fire": {
+    "Unbanked Ember": {
         "trigger": "on_damage_cast",
         "chance": 8,
         "icd": 5,
@@ -88,7 +88,7 @@ PROCS = {
         "describe": "Your damaging spells have a chance to grant 40 spell power for 3 turns.",
     },
     # The healer's version of the same idea.
-    "The Borrowed Hour": {
+    "Borrowed Hourglass": {
         "trigger": "on_heal_cast", "chance": 10, "icd": 5,
         "apply_effect": {"effect_id": "borrowed_hour_minute", "name": "A Spare Minute",
                          "effect_type": "buff", "duration": 3,
@@ -118,7 +118,7 @@ PROCS = {
                          "stat_mods": {"healing_power": 80}, "on_target": False},
         "describe": "Your healing spells have a chance to grant 80 healing power for 3 turns.",
     },
-    "Serpent's Second Skin": {
+    "Serpent's Shed Skin": {
         "trigger": "on_damage_taken", "chance": 12, "icd": 4, "heal_flat": 220,
         "describe": "When you are hit, you have a chance to heal for 220.",
     },

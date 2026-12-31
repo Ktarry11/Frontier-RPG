@@ -167,13 +167,13 @@ def _w(k):
 
 
 POOLS = {
-    "wood": (15, [("Rail for Holding On", "main_hand", "of the Champion", _w("mace_1h"), S), ("Whisperer's Lantern", "off_hand", "of the Prophet", None, H), ("Twig That Caught Up", "ranged", "of the Sorcerer", _w("wand"), I)]),
-    "river": (24, [("Brown Shoe With a Strap", "feet", "of the Tiger", _a("leather"), A), ("First Mate's Hot Brick", "off_hand", "of the Prophet", None, H), ("Tin-Bath Breastplate", "chest", "of the Champion", _a("mail"), S)]),
-    "bayou": (38, [("Daddy's Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Link, Snapped at the Slant", "neck", "of the Champion", None, S), ("Bald-Ring Anklet", "ring", "of the Prophet", None, H)]),
-    "salt": (41, [("Pane With Nobody in It", "off_hand", "of the Sorcerer", None, I), ("Field-Trip Lanyard", "neck", "of the Prophet", None, H), ("Badwater Treads", "feet", "of the Champion", _a("mail"), S)]),
-    "tree": (49, [("Hat of Thunderhawk Feathers", "head", "of the Tiger", _a("leather"), A), ("The Knot at the Other End", "waist", "of the Prophet", _a("cloth"), H), ("Cork With an Apology", "ring", "of the Champion", None, S)]),
-    "plank": (58, [("Kettle With the Right Dent", "off_hand", "of the Prophet", None, H), ("Good Chisel, Shared With an Owl", "main_hand", "of the Tiger", _w("dagger"), A), ("After-You Oak's Bough", "two_hand", "of the Sorcerer", _w("staff"), I)]),
-    "badge": (59, [("Nearly Clear Badge", "neck", "of the Champion", None, S), ("Shift-End Pencil", "ranged", "of the Sorcerer", _w("wand"), I), ("Underlined Readings", "off_hand", "of the Prophet", None, H)]),
-    "horse": (62, [("Sholpan's Sugar Pouch", "waist", "of the Tiger", _a("leather"), A), ("Two Days on Glass", "feet", "of the Champion", _a("plate"), S), ("Third Banner's Brush", "off_hand", "of the Prophet", None, H)]),
-    "view": (58, [("Six in the Evening", "ring", "of the Sorcerer", None, I), ("Underwriter's Unused Hammer", "main_hand", "of the Champion", _w("mace_1h"), S), ("Guilty-Looking Stone", "neck", "of the Tiger", None, A)]),
+    "wood": (15, [("Handrail Mace", "main_hand", "of the Champion", _w("mace_1h"), S), ("Whisperer's Lantern", "off_hand", "of the Prophet", None, H), ("Snagged Twig Wand", "ranged", "of the Sorcerer", _w("wand"), I)]),
+    "river": (24, [("Brown Strapped Shoes", "feet", "of the Tiger", _a("leather"), A), ("First Mate's Hot Brick", "off_hand", "of the Prophet", None, H), ("Tin-Bath Breastplate", "chest", "of the Champion", _a("mail"), S)]),
+    "bayou": (38, [("Daddy's Knife", "main_hand", "of the Tiger", _w("dagger"), A), ("Snapped Chain Link", "neck", "of the Champion", None, S), ("Bald-Ring Anklet", "ring", "of the Prophet", None, H)]),
+    "salt": (41, [("Empty Picture Frame", "off_hand", "of the Sorcerer", None, I), ("Field Trip Lanyard", "neck", "of the Prophet", None, H), ("Badwater Treads", "feet", "of the Champion", _a("mail"), S)]),
+    "tree": (49, [("Hat of Thunderhawk Feathers", "head", "of the Tiger", _a("leather"), A), ("Knotted Rope Belt", "waist", "of the Prophet", _a("cloth"), H), ("Champagne Cork Ring", "ring", "of the Champion", None, S)]),
+    "plank": (58, [("Dented Kettle", "off_hand", "of the Prophet", None, H), ("Owl-Marked Chisel", "main_hand", "of the Tiger", _w("dagger"), A), ("Oak Bough Staff", "two_hand", "of the Sorcerer", _w("staff"), I)]),
+    "badge": (59, [("Nearly Clear Badge", "neck", "of the Champion", None, S), ("Shift Worker's Pencil", "ranged", "of the Sorcerer", _w("wand"), I), ("Annotated Handbook", "off_hand", "of the Prophet", None, H)]),
+    "horse": (62, [("Sholpan's Sugar Pouch", "waist", "of the Tiger", _a("leather"), A), ("Glass Walker Boots", "feet", "of the Champion", _a("plate"), S), ("Banner Painter's Brush", "off_hand", "of the Prophet", None, H)]),
+    "view": (58, [("Six O'Clock Bell Ring", "ring", "of the Sorcerer", None, I), ("Underwriter's Unused Hammer", "main_hand", "of the Champion", _w("mace_1h"), S), ("Guilty Stone Pendant", "neck", "of the Tiger", None, A)]),
 }

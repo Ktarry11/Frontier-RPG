@@ -191,11 +191,11 @@ def _w(k):
 
 
 POOLS = {
-    "yard": (13, [("Throg's Spare Strap", "waist", "of the Bear", _a("mail"), S), ("Wrong-Handed Dirk", "main_hand", "of the Monkey", _w("dagger"), A), ("Dust Down One Side", "back", "of the Owl", _a("cloth"), I)]),
-    "kennel": (13, [("Door With a Bite Out of It", "off_hand", "of the Bear", _w("shield"), S), ("Unwashed Gloves", "hands", "of the Monkey", _a("leather"), A), ("The General's Bandage", "wrist", "of the Prophet", _a("cloth"), H)]),
-    "step": (14, [("Boots for a Riverbank", "feet", "of the Tiger", _a("leather"), A), ("Petition, Never Handed In", "off_hand", "of the Sorcerer", None, I), ("Ring for Looking at the River", "ring", "of the Champion", None, S)]),
+    "yard": (13, [("Throg's Spare Strap", "waist", "of the Bear", _a("mail"), S), ("Wrong-Handed Dirk", "main_hand", "of the Monkey", _w("dagger"), A), ("Dusty Traveler's Cloak", "back", "of the Owl", _a("cloth"), I)]),
+    "kennel": (13, [("Bite-Marked Door Shield", "off_hand", "of the Bear", _w("shield"), S), ("Unwashed Gloves", "hands", "of the Monkey", _a("leather"), A), ("General's Bandages", "wrist", "of the Prophet", _a("cloth"), H)]),
+    "step": (14, [("Riverbank Boots", "feet", "of the Tiger", _a("leather"), A), ("Unsigned Petition", "off_hand", "of the Sorcerer", None, I), ("River Watcher's Ring", "ring", "of the Champion", None, S)]),
     "wall": (15, [("Pension Medal", "neck", "of the Champion", None, S), ("Straw Man's Hood", "head", "of the Tiger", _a("leather"), A), ("Lowe's Book of Drill", "off_hand", "of the Prophet", None, H)]),
-    "jar": (35, [("Lid That Knocks Back", "off_hand", "of the Sorcerer", None, I), ("Runner's Better Shoes", "feet", "of the Tiger", _a("leather"), A), ("Top-of-the-Stairs Mace", "main_hand", "of the Champion", _w("mace_1h"), S)]),
-    "stone": (14, [("Spoon Cut in Slate", "neck", "of the Prophet", None, H), ("Squared-Corner Spade", "two_hand", "of the Champion", _w("polearm"), S), ("Blue-Thread Collar", "chest", "of the Sorcerer", _a("cloth"), I)]),
-    "wardrobe": (15, [("Offcut of Beautiful Wood", "two_hand", "of the Sorcerer", _w("staff"), I), ("Glance-Measured Vest", "chest", "of the Tiger", _a("leather"), A), ("Very Good Door", "off_hand", "of the Champion", _w("shield"), S)]),
+    "jar": (35, [("Rattling Pot Lid", "off_hand", "of the Sorcerer", None, I), ("Runner's Better Shoes", "feet", "of the Tiger", _a("leather"), A), ("Top-of-the-Stairs Mace", "main_hand", "of the Champion", _w("mace_1h"), S)]),
+    "stone": (14, [("Slate Spoon Pendant", "neck", "of the Prophet", None, H), ("Squared-Corner Spade", "two_hand", "of the Champion", _w("polearm"), S), ("Blue-Thread Vest", "chest", "of the Sorcerer", _a("cloth"), I)]),
+    "wardrobe": (15, [("Fine Woodworker's Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Glance-Measured Vest", "chest", "of the Tiger", _a("leather"), A), ("Very Good Door", "off_hand", "of the Champion", _w("shield"), S)]),
 }

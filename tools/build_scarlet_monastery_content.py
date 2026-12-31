@@ -413,7 +413,7 @@ POOLS = {
         ("Forge-Apron Chestguard", "chest", "of the Champion", ("a", "plate"), "str_physical"),
         ("Quenching Gloves", "hands", "of the Physician", ("a", "leather"), "spi_healer")],
     "Master-at-Arms Dorran Pike": [
-        ("Master-at-Arms' Partisan", "main_hand", "of the Vanquisher", ("w", "polearm"), "str_physical"),
+        ("Armsmaster's Partisan", "main_hand", "of the Vanquisher", ("w", "polearm"), "str_physical"),
         ("Duellist's Leggings", "legs", "of the Assassin", ("a", "leather"), "agi_physical"),
         ("Pike's Parrying Bracers", "wrist", "of the Hunt", ("a", "mail"), "agi_int_hybrid")],
     "Herod": [
@@ -441,12 +441,12 @@ POOLS = {
         ("Scepter of the Scarlet Chancel", "main_hand", "of the Invoker", ("w", "mace_1h"), "int_caster"),
         ("The Commander's Longsword", "main_hand", "of the Gladiator", ("w", "sword_2h"), "str_physical"),
         ("Commander's Parrying Dagger", "main_hand", "of the Assassin", ("w", "dagger"), "agi_physical"),
-        ("High Inquisitor's Mitre", "head", "of the Prophet", ("a", "cloth"), "spi_healer"),
+        ("High Inquisitor's Miter", "head", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("Crimson Commander's Pauldrons", "shoulder", "of the Champion", ("a", "plate"), "str_physical"),
         ("Chancel-Guard Leggings", "legs", "of the Bandit", ("a", "leather"), "agi_physical"),
         ("Scarlet Chain Girdle", "waist", "of the Hunt", ("a", "mail"), "agi_int_hybrid"),
         ("Ring of the Crimson Oath", "ring", "of the Gorilla", None, "str_int_hybrid"),
-        ("The Chapel Reliquary", "trinket", "of the Prophet", None, "spi_healer")],
+        ("Chapel Reliquary", "trinket", "of the Prophet", None, "spi_healer")],
 }
 
 #: trinkets that do something (the same proc engine as the 51-58 rares, tools/build_tempest_loot.PROCS), sized
@@ -464,7 +464,7 @@ PROCS = {
                          "effect_type": "buff", "duration": 3, "stat_mods": {"armor": 300}, "on_target": False},
         "describe": "When you are hit, you have a chance to gain 300 armour for 3 turns.",
     },
-    "The Chapel Reliquary": {
+    "Chapel Reliquary": {
         "trigger": "on_heal_cast", "chance": 10, "icd": 5,
         "apply_effect": {"effect_id": "chapel_reliquary", "name": "Answered in the Chapel",
                          "effect_type": "buff", "duration": 3, "stat_mods": {"healing_power": 34},

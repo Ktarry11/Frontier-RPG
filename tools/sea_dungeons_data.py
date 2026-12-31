@@ -249,7 +249,7 @@ LOOT = {
         ("Burial-at-Sea Sandals", "feet", A, "leather", "healer"),
         ("Hooded Lantern Cowl", "head", A, "cloth", "shadow")],
     "The Tallyman": [
-        ("The Tallyman's Nail", "ranged", W, "wand", "void"),
+        ("Tallyman's Nail", "ranged", W, "wand", "void"),
         ("Rope-Knotted Leggings", "legs", A, "leather", "rogue_crit"),
         ("Tally-Scratched Pauldrons", "shoulder", A, "plate", "strength_hit"),
         ("Sackcloth Shroud", "back", A, None, "caster_crit")],
@@ -352,7 +352,7 @@ LOOT = {
         ("Expedition Log Satchel Strap", "waist", A, "cloth", "spirit_healer"),
         ("Tatau-Wrapped Handguards", "hands", A, "leather", "rogue_crit")],
     "The Gulper King": [
-        ("Gulper's Hinged Jaw", "off_hand", W, "shield", "shield_tank"),
+        ("Gulper Jaw Shield", "off_hand", W, "shield", "shield_tank"),
         ("Tail-Light Wand", "ranged", W, "wand", "fire"),
         ("Gullet-Hide Boots", "feet", A, "leather", "feral"),
         ("Gulper-Skin Cloak", "back", A, None, "strength_crit")],
@@ -365,9 +365,9 @@ LOOT = {
         ("Deepglass Blade", "main_hand", W, "sword_2h", "strength_crit"),
         ("Faceted Glass Greaves", "legs", A, "plate", "shield_tank"),
         ("Glass-Shard Jerkin", "chest", A, "leather", "assassin"),
-        ("Light-Through-Glass Lens", "off_hand", W, "tome", "precise_caster")],
+        ("Prism Lens", "off_hand", W, "tome", "precise_caster")],
     "Kettleheart, the Vent's Core": [
-        ("Heart of the Kettle", "main_hand", W, "staff", "fire"),
+        ("Kettle Heart Staff", "main_hand", W, "staff", "fire"),
         ("Magma-Forged Warplate", "chest", A, "plate", "strength_haste"),
         ("Chimney-Ring Mantle", "shoulder", A, "leather", "agility"),
         ("Pressure-Seal Hauberk", "chest", A, "mail", "hunter_crit")],
@@ -393,14 +393,14 @@ LOOT = {
         ("Leaking-Light Girdle", "waist", A, "mail", "tide_healer"),
         ("Record-Keeper's Boots", "feet", A, "plate", "plate_healer")],
     "The Keeper Who Stayed": [
-        ("Kept Light", "main_hand", W, "mace_1h", "high_healer"),
+        ("Lighthouse Mace", "main_hand", W, "mace_1h", "high_healer"),
         ("Swollen Gold Raiment", "chest", A, "leather", "wildheart"),
         ("Fin-Crest Crown", "head", A, "mail", "hunter"),
         ("Stored-Light Cloak", "back", A, None, "holy")],
     "The Thrall-Mother": [
         ("Many-Handed Cleaver", "main_hand", W, "axe_1h", "strength_crit"),
         ("Drowned-Bodies Bulwark", "off_hand", W, "shield", "tank_weapon"),
-        ("Silt-Grey Wrappings", "legs", A, "cloth", "void"),
+        ("Silt-Grey Legwraps", "legs", A, "cloth", "void"),
         ("Grasping Gauntlets", "hands", A, "leather", "bear")],
     "The Elder of the Unlit Light": [
         ("Council Tablet of the Unlit", "off_hand", W, "tome", "hex"),
@@ -408,7 +408,7 @@ LOOT = {
         ("Grey-Violet Circlet", "head", A, "plate", "crusader"),
         ("Elder's Cold Signet", "ring", A, None, "spirit_healer")],
     "The First Lantern": [
-        ("The First Lantern's Bar", "main_hand", W, "staff", "spirit_caster"),
+        ("First Lantern Staff", "main_hand", W, "staff", "spirit_caster"),
         ("Bone-Coral Cage Helm", "head", A, "plate", "tank_any"),
         ("Tendril-Hung Vestments", "chest", A, "leather", "rogue_crit"),
         ("Cold-Light Pendant", "neck", A, None, "haste_caster")],

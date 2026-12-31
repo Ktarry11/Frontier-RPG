@@ -253,7 +253,7 @@ RARE_POOLS = {
         ("Tar-Sealed Breastplate", "chest", "of the Unbroken", ("a", "plate"), "str_physical"),
         ("Pit-Swallowed Signet", "ring", "of the Witchfire", None, "int_caster"),
         ("Blackmouth's Slick Handwraps", "hands", "of the Viper", ("a", "leather"), "agi_physical"),
-        ("Bone Drawn From the Pit", "main_hand", "of the Lifebloom", ("w", "mace_1h"), "spi_healer")],
+        ("Tar Pit Bone", "main_hand", "of the Lifebloom", ("w", "mace_1h"), "spi_healer")],
     "Old Shingleback": [
         ("Shingleback Shield-Plate", "off_hand", "of the Ramparts", ("w", "shield"), "str_physical"),
         ("Marsh-Softened Leggings", "legs", "of the Restorer", ("a", "leather"), "spi_healer"),
@@ -317,7 +317,7 @@ RARE_POOLS = {
     "The One That Listens": [
         ("The Listener's Whisker-Bow", "ranged", "of the Longbow", ("w", "bow"), "agi_physical"),
         ("Pale-Skin Jerkin", "chest", "of the Nightstalker", ("a", "leather"), "agi_physical"),
-        ("Not-a-Sound Slippers", "feet", "of the Swift Hand", ("a", "cloth"), "spi_healer"),
+        ("Silent Slippers", "feet", "of the Swift Hand", ("a", "cloth"), "spi_healer"),
         ("Echoless Sabatons", "feet", "of the Champion", ("a", "plate"), "str_physical")],
     "Attendant Zero": [
         ("Zero's Night-Light", "off_hand", "of the Archmage", None, "int_caster"),

@@ -114,22 +114,22 @@ CALLED = {"The Wheel": "a wheel", "The Kiln, Still Hot": "the kiln", "The First 
 
 FINALES = {
     "cv_the_first_attempt": [
-        ("Dust Sheet", "back", "cloth", "w_haste", "It was the only clean one. It ought to have had a cloth."), ("Six-Fingered Gauntlets", "hands", "plate", "s_crithit", "You'll find a use for the other one."),
+        ("Dust Sheet Cloak", "back", "cloth", "w_haste", "It was the only clean one. It ought to have had a cloth."), ("Six-Fingered Gauntlets", "hands", "plate", "s_crithit", "You'll find a use for the other one."),
         ("Bench-End Bulwark", "off_hand", "shield", "t_defblock", "It's a corner of the bench where the very first of them was made."), ("Thumbprint Pendant", "neck", "accessory", "a_haste", "The print's as wide as your palm, and it's got a scar across it.")],
     "cv_one_minute_past": [
         ("Relief Keeper's Lantern", "off_hand", "tome", "w_mp5", "He'd said that he would keep it lit."), ("Coat Over the Arm", "chest", "leather", "a_penhaste", "It's still got the pins in the hem from the shop."),
-        ("Bell Rope, Pulled Once", "waist", "mail", "m_crit", "It took a thousand years for anybody to pull it."), ("Harbour-Light Greatsword", "main_hand", "sword_2h", "p_crit", "You can see it from a long way out.")],
+        ("Bell Rope Belt", "waist", "mail", "m_crit", "It took a thousand years for anybody to pull it."), ("Harbour-Light Greatsword", "main_hand", "sword_2h", "p_crit", "You can see it from a long way out.")],
     "cv_who_brought_it": [
-        ("Forty Names, Ruled Off", "off_hand", "tome", "c_haste", "She did the last line by hand."), ("Washed Hands", "hands", "cloth", "c_crit", "They smell of soap, and of nothing else at all."),
-        ("Quarantine Rope", "waist", "leather", "h_crit", "Stay on that side of it."), ("Ring He Wouldn't Take Off", "ring", "accessory", "s_penhit", "It was under the glove.")],
+        ("Roll of Forty Names", "off_hand", "tome", "c_haste", "She did the last line by hand."), ("Washed Hands", "hands", "cloth", "c_crit", "They smell of soap, and of nothing else at all."),
+        ("Quarantine Rope", "waist", "leather", "h_crit", "Stay on that side of it."), ("Old Wedding Ring", "ring", "accessory", "s_penhit", "It was under the glove.")],
     "cv_second_place": [
-        ("Second Prize", "neck", "accessory", "c_crithaste", "It's silver. She'd six of them in a drawer."), ("Speech in the Margin", "main_hand", "staff", "c_big", "It's cut into the wood, very small, all the way up."),
+        ("Second Prize Ribbon", "neck", "accessory", "c_crithaste", "It's silver. She'd six of them in a drawer."), ("Speechwriter's Staff", "main_hand", "staff", "c_big", "It's cut into the wood, very small, all the way up."),
         ("Cadet's Good Boots", "feet", "mail", "a_crit", "She'd polished them for the platform."), ("Breastplate of the Old Quarter", "chest", "plate", "t_parry", "There's a tick next to every name, and she's scratched them all out.")],
     "cv_what_it_sat_on": [
         ("Halka's Loudest Drumstick", "main_hand", "mace_1h", "s_hit", "Every seventh night, and stamp."), ("Red Valley Shoulders", "shoulder", "leather", "bear", "They're warm, and now and then they move."),
         ("Hakk's Clean Doorstep", "feet", "cloth", "w_crit", "You can't leave a footprint in them, whatever you do."), ("Year-Walker's Axe", "main_hand", "axe_1h", "a_haste", "It cut every pole for the first tent.")],
 }
 EPIC_FINALE = ("cv_five_doors_slammed", [
-    ("What He'd Been Standing On", "feet", "plate", "s_bighaste", "It's a bit of the ground from before the ground."), ("Older Than Showing Off", "ring", "accessory", "c_big", "It's the plainest thing you've ever seen, and nobody can stop looking at it."),
-    ("The One He Hasn't Forgotten", "back", "cloth", "any_heal", "It's got your name inside the collar. He's crossed it out and then he's written it in again."), ("Doorstop", "off_hand", "shield", "t_block", "Five doors, and it's held every one of them."),
-    ("Not Lent, Given", "main_hand", "polearm", "a_big", "He said that he might want it back. He's never wanted anything back.")])
+    ("Dais-Worn Boots", "feet", "plate", "s_bighaste", "It's a bit of the ground from before the ground."), ("Plain Elder Ring", "ring", "accessory", "c_big", "It's the plainest thing you've ever seen, and nobody can stop looking at it."),
+    ("Remembrance Cloak", "back", "cloth", "any_heal", "It's got your name inside the collar. He's crossed it out and then he's written it in again."), ("Doorstop Shield", "off_hand", "shield", "t_block", "Five doors, and it's held every one of them."),
+    ("Gifted Spear", "main_hand", "polearm", "a_big", "He said that he might want it back. He's never wanted anything back.")])

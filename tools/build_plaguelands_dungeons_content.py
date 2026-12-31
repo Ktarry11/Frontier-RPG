@@ -677,7 +677,7 @@ POOLS = {
         ("Heir's Riding Boots", "feet", "of the Assassin", A("leather"), "agi_physical"),
         ("Undying Family Mail", "chest", "of the Elder", A("mail"), "spi_healer"),
         ("Ring of the Barov Line", "ring", "of the Gorilla", None, "str_int_hybrid"),
-        ("The Family Reliquary", "trinket", "of the Prophet", None, "spi_healer")],
+        ("Family Reliquary", "trinket", "of the Prophet", None, "spi_healer")],
     "Darkmaster Gandling": [
         ("Headmaster's Charge", "main_hand", "of the Invoker", W("staff"), "int_caster"),
         ("Darkmaster's Robe of Office", "chest", "of the Prophet", A("cloth"), "spi_healer"),
@@ -790,7 +790,7 @@ PROCS = {
         "apply_effect": {"effect_id": "frozen_phylactery_shard", "name": "Cold Clarity", "effect_type": "buff",
                          "duration": 3, "stat_mods": {"spell_power": 40}, "on_target": False},
         "describe": "Your damaging spells have a chance to grant 40 spell power for 3 turns."},
-    "The Family Reliquary": {
+    "Family Reliquary": {
         "trigger": "on_heal_cast", "chance": 10, "icd": 5,
         "apply_effect": {"effect_id": "barov_family_reliquary", "name": "The Family Endures", "effect_type": "buff",
                          "duration": 3, "stat_mods": {"healing_power": 56}, "on_target": False},

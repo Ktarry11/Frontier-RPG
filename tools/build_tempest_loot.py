@@ -225,7 +225,7 @@ def pools():
          ("Ash-Bitten Athame", "main_hand", "of the Mind's Eye", W("dagger")),
          ("Gravedust Treads", "feet", "of the Monkey", A("leather")))
     boss("The Rock-Borer Queen",                  # enormous armour
-         ("Queen's Mandible", "main_hand", "of the Monkey", W("polearm")),
+         ("Stonefallen Queen's Mandible", "main_hand", "of the Monkey", W("polearm")),
          ("Borer-Chitin Spaulders", "shoulder", "of the Bandit", A("mail")),
          ("Tunnel-Mother's Hauberk", "chest", "of the Elder", A("mail")))
     boss("Flamespeaker Maud",                     # heals off fire
@@ -291,7 +291,7 @@ def pools():
     # The queen and her Consort: ONE hoard, three items off it per kill (entities/boss_loot.py
     # MULTI_DROP and SHARED_HOARD), so the pool is nine and covers the whole party.
     boss("Hive-Mother Ahn'thera",
-         ("The Royal Stinger", "main_hand", "of the Assassin", W("sword_1h")),
+         ("Royal Stinger", "main_hand", "of the Assassin", W("sword_1h")),
          ("Consort's Sundering Glaive", "main_hand", "of the Champion", W("polearm")),
          ("Chitin-Strung Longbow", "ranged", "of the Hunt", W("bow")),
          ("Crown of the Hive", "head", "of the Elder", A("mail")),

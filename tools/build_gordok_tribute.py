@@ -18,7 +18,7 @@ A, W = "armor", "weapon"
 
 #: (id, name, slot, kind, type, its stats, stat template, stand-in picture, flavour)
 COURT = [
-    ("gt_handshake", "Gordok Handshake", "hands", A, "plate",
+    ("gt_handshake", "Gordok Handshake Gloves", "hands", A, "plate",
      {"attack_power": .35, "strength": .3, "hit_rating": .2, "stamina": .15}, "str_physical", "gear_epic_hands_plate_1",
      "It's how the Gordok say hello, and it's how they say most other things."),
     ("gt_good_boots", "Mol'dar's Good Boots", "feet", A, "mail",
@@ -48,7 +48,7 @@ CROWN = [
     ("gt_kingmaker", "Barrel-Stave Kingmaker", "main_hand", W, "mace_2h",
      {"attack_power": .4, "strength": .3, "crit_chance_physical": .3}, "str_physical", "gear_epic_mace_2h_1",
      "It's still half full. That's where the weight comes from, and it's why nobody's allowed to swing it near Kreeg."),
-    ("gt_chair_leg", "The King's Own Chair Leg", "main_hand", W, "staff",
+    ("gt_chair_leg", "King's Chair Leg", "main_hand", W, "staff",
      {"spell_power": .5, "intellect": .2, "stamina": .1, "spell_hit_rating": .2}, "int_caster", "gear_epic_staff_1",
      "It's off the throne of Eldre'Thalas. The Gordok use a pile of doors now, because the throne kept falling over."),
 ]

@@ -331,7 +331,7 @@ POOLS = {
         ("Foreman's Cutting Torch", "off_hand", "of the Invoker", ("w", "tome"), "int_caster"),
         ("Quota-Keeper's Gauntlets", "hands", "of the Bear", ("a", "plate"), "str_physical"),
         ("Coldforge Salvage Belt", "waist", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
-        ("Strip-It-All Signet", "ring", "of the Sorcerer", None, "int_caster")],
+        ("Salvager's Signet", "ring", "of the Sorcerer", None, "int_caster")],
     "The Anvil-Thane": [
         ("Anvil-Thane's Hammer", "two_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
         ("Giant's Hearth Bracers", "wrist", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),
@@ -346,7 +346,7 @@ POOLS = {
         ("Toll's Siege Rifle", "ranged", "of the Monkey", ("w", "gun"), "agi_physical"),
         ("Siegemaster's Mantle", "shoulder", "of the Invoker", ("a", "cloth"), "int_caster"),
         ("Trench-Line Spaulders", "shoulder", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
-        ("Walked-In Fire Band", "ring", "of the Prophet", None, "spi_healer")],
+        ("Firewalker's Band", "ring", "of the Prophet", None, "spi_healer")],
     "Old Driftmother": [
         ("Driftmother Coil Whip", "main_hand", "of the Tiger", ("w", "fist_weapon"), "agi_physical"),
         ("Swallowed Whole Leggings", "legs", "of the Sorcerer", ("a", "cloth"), "int_caster"),
@@ -354,14 +354,14 @@ POOLS = {
         ("Drift-Scale Vest", "chest", "of the Prophet", ("a", "leather"), "spi_healer")],
     "The Unmade": [
         ("Unmade Rod", "ranged", "of the Invoker", ("w", "wand"), "int_caster"),
-        ("Nothing-Left Cord", "waist", "of the Prophet", ("a", "cloth"), "spi_healer"),
+        ("Threadbare Cord", "waist", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("Wound's Edge Helm", "head", "of the Bear", ("a", "plate"), "str_physical"),
-        ("Hole-in-the-Sky Grips", "hands", "of the Monkey", ("a", "leather"), "agi_physical")],
+        ("Skyhole Grips", "hands", "of the Monkey", ("a", "leather"), "agi_physical")],
     "Ascendant-General Maelis Ardane": [
         ("Maelis's Lens-Blade", "main_hand", "of the Sorcerer", ("w", "sword_1h"), "int_caster"),
         ("Ascendant-General's Warplate", "chest", "of the Champion", ("a", "plate"), "str_physical"),
-        ("The Patient Lens, Unlearned", "off_hand", "of the Prophet", ("w", "tome"), "spi_healer"),
-        ("Every Ship at Once", "trinket", "of the Monkey", None, "agi_physical")],
+        ("Clouded Lens", "off_hand", "of the Prophet", ("w", "tome"), "spi_healer"),
+        ("Armada in a Bottle", "trinket", "of the Monkey", None, "agi_physical")],
 }
 
 #: the caves' bosses: item level = boss level + 2
@@ -375,14 +375,14 @@ CAVE_POOLS = {
         ("Hask's Cutting Blade", "main_hand", "of the Monkey", ("w", "sword_1h"), "agi_physical"),
         ("Salvage-Master's Gloves", "hands", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Crew Boss Girdle", "waist", "of the Bear", ("a", "plate"), "str_physical"),
-        ("Cut-It-All-Out Cloak", "back", "of the Wolf", None, "agi_int_hybrid")],
+        ("Ragged Cutaway Cloak", "back", "of the Wolf", None, "agi_int_hybrid")],
     "The Seedbed Warden": [
         ("Seedbed Warden's Staff", "two_hand", "of the Prophet", ("w", "staff"), "spi_healer"),
         ("Giant's Trough Greaves", "legs", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),
         ("Cut Seed Pendant", "neck", "of the Sorcerer", None, "int_caster"),
         ("Bedkeeper's Leather Cap", "head", "of the Monkey", ("a", "leather"), "agi_physical")],
     "The Unsung": [
-        ("The Unsung's Song", "trinket", "of the Prophet", None, "spi_healer"),
+        ("Unsung Hero's Medal", "trinket", "of the Prophet", None, "spi_healer"),
         ("Wind-Way Hauberk", "chest", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Motherstone Shard Wand", "ranged", "of the Sorcerer", ("w", "wand"), "int_caster"),
         ("Howling Wellspring Boots", "feet", "of the Bear", ("a", "plate"), "str_physical")],

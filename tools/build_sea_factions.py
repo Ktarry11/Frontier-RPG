@@ -110,7 +110,7 @@ KILL_REP = {
 HONORED = {
     DEEPCALLERS: [("dc_cowrie_string", "Cowrie String", "neck", "armor", None, "hunter_crit", 40,
                    "Cowrie shells on a cord of braided fibre, the kind Nenek ties on every new diver.")],
-    OAREN: [("oa_lantern_pearl", "Lantern Pearl", "neck", "armor", None, "haste_caster", 40,
+    OAREN: [("oa_lantern_pearl", "Lantern Pearl Necklace", "neck", "armor", None, "haste_caster", 40,
              "A pearl that holds a little of the Oaren's light. It brightens when you're kind to someone, which is "
              "embarrassing.")],
 }

@@ -134,7 +134,7 @@ QUESTS = [
       "I won't laugh. I've been asking the marble.",
       "So there's somebody at the top. I've said it now.\n\nThen I can't do this with a brass thing on legs. I need somebody who knows who she is. There's a woman in the next tent who won't talk to me. She came up to look for a gate. She's called Aldith, and her family used to keep the spring, and I think that I put my tripod on her grandmother's rose.",
       U, nxt="bkw_a_cup_on_a_chain"),
-    Q("bkw_a_cup_on_a_chain", "A Cup on a Chain", ALDITH, "Keeper's", 20, 22,
+    Q("bkw_a_cup_on_a_chain", "A Chained Cup", ALDITH, "Keeper's", 20, 22,
       "It was a climbing rose. It doesn't matter. There was a stone house up there, and there was a wall, and there was a cup on a chain, so that anybody could have a drink. My grandmother swept that path every morning for fifty years. I went up on the day I got here, and I couldn't get within a hundred yards. The waves have got loose. They come up out of the pools and they walk about, and they're not cruel, but they're heavy, and they don't look where they're going. And the stones have got up as well. "
       "I only want to sweep the path. Clear me a way through, would you?",
       [kill("Wayward Wave", 6, zone=U), kill("Bank-Side Stone", 4, zone=U)],

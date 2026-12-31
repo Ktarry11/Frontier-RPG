@@ -169,17 +169,17 @@ RARE_POOLS = {
         ("Post-Shell Sabatons", "feet", "of the Sentinel", ("a", "plate"), "str_physical"),
         ("Gloves of the Long Pause", "hands", "of the Nightstalker", ("a", "leather"), "agi_physical")],
     "The Leaning Watcher": [
-        ("Watcher's Capstone", "off_hand", "of the Bulwark", ("w", "shield"), "str_physical"),
+        ("Watcher's Capstone Shield", "off_hand", "of the Bulwark", ("w", "shield"), "str_physical"),
         ("Column-Dust Mantle", "shoulder", "of the Hourglass", ("a", "cloth"), "int_caster"),
         ("Band of Worn Letters", "ring", "of the Hierophant", None, "spi_healer"),
         ("Sun-Split Pauldrons", "shoulder", "of the Crusade", ("a", "plate"), "str_int_hybrid")],
     "Tax Collector": [
-        ("The Collector's Jawbone", "main_hand", "of the Berserker", ("w", "axe_1h"), "str_physical"),
+        ("Collector's Jawbone", "main_hand", "of the Berserker", ("w", "axe_1h"), "str_physical"),
         ("Stolen Saddle Belt", "waist", "of the Falcon", ("a", "leather"), "agi_physical"),
         ("Someone Else's Good Boots", "feet", "of the Tidecaller", ("a", "mail"), "int_caster"),
         ("Unpaid Silver Ring", "ring", "of the Quickblade", None, "agi_physical")],
     "The Landlord": [
-        ("Tooth From the Third Row", "trinket", "of the Executioner", None, "str_physical"),
+        ("Third Row Tooth", "trinket", "of the Executioner", None, "str_physical"),
         ("Worm-Ring Breastplate", "chest", "of the Ramparts", ("a", "plate"), "str_physical"),
         ("Staff of the Shifting Ground", "two_hand", "of the Oracle", ("w", "staff"), "spi_healer"),
         ("Swallowed Prince's Signet", "ring", "of the Archmage", None, "int_caster")],
@@ -190,7 +190,7 @@ RARE_POOLS = {
         ("Horn-Tip Pendant", "neck", "of the Vanquisher", None, "str_physical")],
     "The Helpful One": [
         ("Borrowed Indigo Robe", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
-        ("Tea Tray of the Helpful One", "off_hand", "of the Ramparts", ("w", "shield"), "str_physical"),
+        ("Tea Tray Shield", "off_hand", "of the Ramparts", ("w", "shield"), "str_physical"),
         ("Badly Tied Turban", "head", "of the Void", ("a", "cloth"), "int_caster"),
         ("Too Many Bracelets", "wrist", "of the Assassin", ("a", "leather"), "agi_physical")],
     "Glasswake": [
@@ -199,17 +199,17 @@ RARE_POOLS = {
         ("Clear-Glass Band", "ring", "of the Moon", None, "int_caster"),
         ("Wind-Scoured Hauberk", "chest", "of the Stormcaller", ("a", "mail"), "agi_int_hybrid")],
     "The Lodger": [
-        ("The Lodger's Shin", "ranged", "of the Longbow", ("w", "bow"), "agi_physical"),
+        ("Lodger's Shinbone Bow", "ranged", "of the Longbow", ("w", "bow"), "agi_physical"),
         ("Top-Stair Slippers", "feet", "of the Swift Hand", ("a", "cloth"), "spi_healer"),
         ("Tower-Beam Greatclub", "two_hand", "of the Unbroken", ("w", "mace_2h"), "str_physical"),
         ("Spindle-Leg Bracers", "wrist", "of the Beastmaster", ("a", "mail"), "agi_physical")],
     "Constable Same": [
-        ("The Constable's Upside-Down Spear", "two_hand", "of the Warmonger", ("w", "polearm"), "str_physical"),
+        ("Constable's Upside-Down Spear", "two_hand", "of the Warmonger", ("w", "polearm"), "str_physical"),
         ("Long Coat of the Law", "chest", "of the Nightstalker", ("a", "leather"), "agi_physical"),
-        ("Badge With No Name", "trinket", "of the Bulwark", None, "str_physical"),
+        ("Nameless Badge", "trinket", "of the Bulwark", None, "str_physical"),
         ("Arresting Gloves", "hands", "of the Dawn", ("a", "mail"), "spi_healer")],
     "Shut-the-Door": [
-        ("Door That Bit Back", "off_hand", "of the Unbroken", ("w", "shield"), "str_physical"),
+        ("Biting Door Shield", "off_hand", "of the Unbroken", ("w", "shield"), "str_physical"),
         ("Bolted Helm", "head", "of the Soldier", ("a", "plate"), "str_physical"),
         ("Hinge-Shell Spaulders", "shoulder", "of the Tinkerer", ("a", "mail"), "agi_int_hybrid"),
         ("Doorstep Charm", "neck", "of the Archmage", None, "int_caster")],

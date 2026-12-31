@@ -244,7 +244,7 @@ CAVE_POOLS = {
         ("Queen's Shard Crown", "head", "of Intellect", ("a", "cloth"), "int_caster"),
         ("Brood-Chitin Hauberk", "chest", "of the Bear", ("a", "mail"), "str_physical"),
         ("Glass-Mandible Dirk", "main_hand", "of Agility", ("w", "dagger"), "agi_physical"),
-        ("Shardlight Sceptre", "main_hand", "of the Owl", ("w", "mace_1h"), "spi_healer")],
+        ("Shardlight Scepter", "main_hand", "of the Owl", ("w", "mace_1h"), "spi_healer")],
     "The Wellstone's Warden": [
         ("Warden's Cracked Core", "off_hand", "of the Owl", ("w", "tome"), "spi_healer"),
         ("Wellstone-Ward Breastplate", "chest", "of Stamina", ("a", "plate"), "str_physical"),

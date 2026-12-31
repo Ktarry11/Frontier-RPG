@@ -219,13 +219,13 @@ def _w(k):
 
 
 POOLS = {
-    "fires": (57, [("Lantern on the Other Wall", "off_hand", "of the Prophet", None, H), ("Storm-Drunk Bracers", "wrist", "of the Champion", _a("plate"), S), ("Onion-Bed Trowel", "main_hand", "of the Tiger", _w("dagger"), A)]),
-    "hold": (56, [("Soil on Her Nose", "ring", "of the Prophet", None, H), ("Carver's Second Chisel", "main_hand", "of the Tiger", _w("dagger"), A), ("Yard Totem Shoulders", "shoulder", "of the Champion", _a("plate"), S)]),
-    "gate": (57, [("Bar of the New Gate", "two_hand", "of the Champion", _w("mace_2h"), S), ("Number Forty-One, Weaver's Row", "neck", "of the Sorcerer", None, I), ("Deserter's Broom Gloves", "hands", "of the Tiger", _a("leather"), A)]),
-    "borrowed": (61, [("Cloak It Got Nearly Right", "back", "of the Tiger", _a("cloth"), A), ("Somebody's Good Name", "ring", "of the Champion", None, S), ("Red Ink for Nine Pupils", "off_hand", "of the Sorcerer", None, I)]),
-    "north": (60, [("Runner-Up's Goggles", "head", "of the Tiger", _a("leather"), A), ("Air From a Thursday", "neck", "of the Prophet", None, H), ("Core-Driller's Treads", "feet", "of the Champion", _a("plate"), S)]),
-    "caribou": (60, [("Grandmother's Walking Stick", "two_hand", "of the Prophet", _w("staff"), H), ("Two Hundred Springs", "feet", "of the Tiger", _a("leather"), A), ("Porcupine River Beadwork", "waist", "of the Sorcerer", _a("cloth"), I)]),
-    "flame": (56, [("Hoarse Drillmaster's Whistle", "neck", "of the Champion", None, S), ("Lantern Left in the Rain", "off_hand", "of the Prophet", None, H), ("Vest With the Red Side In", "chest", "of the Tiger", _a("leather"), A)]),
-    "vale": (59, [("Eyelash of Green Wheat", "ring", "of the Prophet", None, H), ("Shy Blue Caps", "head", "of the Sorcerer", _a("cloth"), I), ("Top Field Plough Blade", "main_hand", "of the Champion", _w("axe_1h"), S)]),
-    "pyre": (63, [("Space Left at the End", "ring", "of the Champion", None, S), ("Slow Counting Beads", "neck", "of the Prophet", None, H), ("Smoke That Went Straight Up", "ranged", "of the Sorcerer", _w("wand"), I)]),
+    "fires": (57, [("Wall Lantern", "off_hand", "of the Prophet", None, H), ("Storm-Drunk Bracers", "wrist", "of the Champion", _a("plate"), S), ("Onion-Bed Trowel", "main_hand", "of the Tiger", _w("dagger"), A)]),
+    "hold": (56, [("Gardener's Ring", "ring", "of the Prophet", None, H), ("Carver's Chisel", "main_hand", "of the Tiger", _w("dagger"), A), ("Yard Totem Shoulders", "shoulder", "of the Champion", _a("plate"), S)]),
+    "gate": (57, [("Gate Bar Maul", "two_hand", "of the Champion", _w("mace_2h"), S), ("House Number Pendant", "neck", "of the Sorcerer", None, I), ("Deserter's Broom Gloves", "hands", "of the Tiger", _a("leather"), A)]),
+    "borrowed": (61, [("Mimic's Cloak", "back", "of the Tiger", _a("cloth"), A), ("Good Name Signet", "ring", "of the Champion", None, S), ("Schoolmaster's Red Ink", "off_hand", "of the Sorcerer", None, I)]),
+    "north": (60, [("Runner-Up's Goggles", "head", "of the Tiger", _a("leather"), A), ("Bottled Air Pendant", "neck", "of the Prophet", None, H), ("Core-Driller's Treads", "feet", "of the Champion", _a("plate"), S)]),
+    "caribou": (60, [("Grandmother's Walking Stick", "two_hand", "of the Prophet", _w("staff"), H), ("Coil-Spring Boots", "feet", "of the Tiger", _a("leather"), A), ("Porcupine River Belt", "waist", "of the Sorcerer", _a("cloth"), I)]),
+    "flame": (56, [("Hoarse Drillmaster's Whistle", "neck", "of the Champion", None, S), ("Rainy Night Lantern", "off_hand", "of the Prophet", None, H), ("Red-Lined Vest", "chest", "of the Tiger", _a("leather"), A)]),
+    "vale": (59, [("Green Wheat Ring", "ring", "of the Prophet", None, H), ("Shy Blue Caps", "head", "of the Sorcerer", _a("cloth"), I), ("Top Field Plough Blade", "main_hand", "of the Champion", _w("axe_1h"), S)]),
+    "pyre": (63, [("Last Guest's Ring", "ring", "of the Champion", None, S), ("Slow Counting Beads", "neck", "of the Prophet", None, H), ("Chimney Smoke Wand", "ranged", "of the Sorcerer", _w("wand"), I)]),
 }

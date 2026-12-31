@@ -152,54 +152,54 @@ POOLS = {
         ("Bristle's Winter Pelt", "back", "of the Skirmisher", None, A), ("Turf-Covered Hauberk", "chest", "of the Beastmaster", a("mail"), A),
         ("Claw Mother Bristle Broke", "main_hand", "of the Quickblade", w("fist_weapon"), A), ("Honey-Stuck Girdle", "waist", "of the Warlord", a("plate"), S)],
     "The Nineteen": [
-        ("Blanket Shared by Nineteen", "back", "of the Lifebloom", None, H), ("Somebody Else's Boots", "feet", "of the Bandit", a("leather"), A),
+        ("Dreamers' Shared Blanket", "back", "of the Lifebloom", None, H), ("Borrowed Boots", "feet", "of the Bandit", a("leather"), A),
         ("Nineteenth Bed-Tag", "neck", "of the Invoker", None, I), ("Elbow-Room Vambraces", "wrist", "of the Champion", a("plate"), S)],
     "Old Hollin": [
         ("Hollin's Sleeping Mallet", "main_hand", "of the Grove", w("mace_1h"), H), ("Sawdust Apron", "waist", "of the Tinkerer", a("mail"), AI),
-        ("Bed-Slat Longbow", "ranged", "of the Longbow", w("bow"), A), ("Carpenter's Thumb-Guard", "trinket", "of the Soldier", None, S)],
+        ("Bed-Slat Longbow", "ranged", "of the Longbow", w("bow"), A), ("Carpenter's Thumb Guard", "trinket", "of the Soldier", None, S)],
     "The Night Nurse": [
         ("Night Ward Lamp", "off_hand", "of the Oracle", w("tome"), H), ("Folded Sheet Cowl", "head", "of the Dawn", a("cloth"), H),
-        ("Quiet-Shoes", "feet", "of the Nightstalker", a("leather"), A), ("Dose at Bedtime", "trinket", "of the Wellspring", None, H)],
+        ("Quiet-Shoes", "feet", "of the Nightstalker", a("leather"), A), ("Bedtime Medicine", "trinket", "of the Wellspring", None, H)],
     "Selwyn Duskmantle": [
         ("Duskmantle's Unread Page", "off_hand", "of the Mind's Eye", w("tome"), I), ("Moth-Bitten Mantle", "shoulder", "of the Moon", a("cloth"), I),
-        ("Idol of the Long Lie-In", "ranged", "of the Tidecaller", w("idol"), I), ("Archdruid's Dream-Leathers", "legs", "of the Restorer", a("leather"), H)],
+        ("Idol of the Long Sleep", "ranged", "of the Tidecaller", w("idol"), I), ("Archdruid's Dream Leggings", "legs", "of the Restorer", a("leather"), H)],
     "The Door": [
-        ("Hinge of the Bed Door", "off_hand", "of the Stalwart", w("shield"), S), ("Moonlight Through the Gap", "main_hand", "of the Torrent", w("dagger"), I),
+        ("Hinge of the Bed Door", "off_hand", "of the Stalwart", w("shield"), S), ("Moonlight Sliver Dagger", "main_hand", "of the Torrent", w("dagger"), I),
         ("Lintel-Beam Breastplate", "chest", "of the Templar", a("plate"), SI), ("Threshold Leggings", "legs", "of the Undertow", a("cloth"), I)],
     # ---------------------------------------------------------------- the Empty Glade
     "The Long Way Round": [
-        ("Signpost to Nowhere", "two_hand", "of the Hunt", w("polearm"), AI), ("Boots That Know a Short Cut", "feet", "of the Tempest", a("leather"), A),
+        ("Signpost to Nowhere", "two_hand", "of the Hunt", w("polearm"), AI), ("Shortcut Boots", "feet", "of the Tempest", a("leather"), A),
         ("Milestone Band", "ring", "of the Squire", None, S), ("Footpath Legwraps", "legs", "of the Maelstrom", a("cloth"), I)],
     "Ysolde, Warden of Nobody": [
         ("Ysolde's Lily Shield", "off_hand", "of the Ramparts", w("shield"), S), ("Ysolde's Drowsy Halberd", "two_hand", "of the Executioner", w("polearm"), S),
-        ("Green Scale Coif", "head", "of the Marksman", a("mail"), A), ("Warden of Nobody's Bracers", "wrist", "of the Sentinel", a("plate"), S)],
+        ("Green Scale Coif", "head", "of the Marksman", a("mail"), A), ("Lone Warden's Bracers", "wrist", "of the Sentinel", a("plate"), S)],
     "Nobody's Garden": [
-        ("Trowel of the Empty Bed", "main_hand", "of the Viper", w("dagger"), A), ("Gardening Gloves, One Size Too Big", "hands", "of the Restorer", a("leather"), H),
-        ("Seed Nobody Planted", "trinket", "of the Prophet", None, H), ("Trellis Shoulderguards", "shoulder", "of the Thunderhead", a("mail"), AI)],
+        ("Trowel of the Empty Bed", "main_hand", "of the Viper", w("dagger"), A), ("Oversized Gardening Gloves", "hands", "of the Restorer", a("leather"), H),
+        ("Unplanted Seed", "trinket", "of the Prophet", None, H), ("Trellis Shoulderguards", "shoulder", "of the Thunderhead", a("mail"), AI)],
     "The Lake, Overhead": [
-        ("Drop That Fell Up", "neck", "of the Tidecaller", None, I), ("Lakebed Greaves", "feet", "of the Crusade", a("plate"), SI),
-        ("Reed-Woven Sash", "waist", "of the Spring Tide", a("cloth"), H), ("Totem of the Upside-Down Lake", "ranged", "of the Wellspring", w("totem"), H)],
+        ("Rising Raindrop Pendant", "neck", "of the Tidecaller", None, I), ("Lakebed Greaves", "feet", "of the Crusade", a("plate"), SI),
+        ("Reed-Woven Sash", "waist", "of the Spring Tide", a("cloth"), H), ("Upside-Down Lake Totem", "ranged", "of the Wellspring", w("totem"), H)],
     "The Man Who Went Back to Sleep": [
-        ("Plaid Robe With Warm Pockets", "chest", "of the Physician", a("cloth"), H), ("Porch-Step Mace", "main_hand", "of the Reaver", w("mace_1h"), S),
-        ("Alarm That Didn't Go Off", "trinket", "of the Skirmisher", None, A), ("Buffalo Wool Cloak", "back", "of the Bulwark", None, S)],
+        ("Warm Plaid Robe", "chest", "of the Physician", a("cloth"), H), ("Porch-Step Mace", "main_hand", "of the Reaver", w("mace_1h"), S),
+        ("Broken Alarm Clock", "trinket", "of the Skirmisher", None, A), ("Buffalo Wool Cloak", "back", "of the Bulwark", None, S)],
     "Keeper Remulos, Asleep": [
-        ("Antler Shed in the Grove", "main_hand", "of the Lifebloom", w("mace_1h"), H), ("Mantle of the Sleeping Son", "shoulder", "of the Bandit", a("leather"), A),
+        ("Grove-Shed Antler", "main_hand", "of the Lifebloom", w("mace_1h"), H), ("Mantle of the Sleeping Son", "shoulder", "of the Bandit", a("leather"), A),
         ("Grove-Keeper's Signet", "ring", "of the Phoenix", None, H), ("Fern-Lined Handguards", "hands", "of the Hexblade", a("mail"), AI)],
     "The Moon's Dream of Itself": [
-        ("Moon in a Hand Mirror", "trinket", "of the Archmage", None, I), ("Robe of Being Looked At", "chest", "of the Moon", a("cloth"), I),
+        ("Moonlit Hand Mirror", "trinket", "of the Archmage", None, I), ("Robe of Watching Eyes", "chest", "of the Moon", a("cloth"), I),
         ("Staff of the Second Silver", "two_hand", "of the Torrent", w("staff"), I), ("Pillow-Moon Legplates", "legs", "of the Berserker", a("plate"), S)],
     # ---------------------------------------------------------------- the Drowned Moon
     "The Stair-Keeper": [
-        ("Stair-Keeper's Kneeplates", "legs", "of the Juggernaut", a("plate"), S), ("Bottom Step", "two_hand", "of the Warmonger", w("mace_2h"), S),
-        ("Water-Worn Cord", "waist", "of the Phoenix", a("cloth"), H), ("Ring Worn Smooth by a Thumb", "ring", "of the Longbow", None, A)],
+        ("Stair-Keeper's Kneeplates", "legs", "of the Juggernaut", a("plate"), S), ("Bottom Step Maul", "two_hand", "of the Warmonger", w("mace_2h"), S),
+        ("Water-Worn Cord", "waist", "of the Phoenix", a("cloth"), H), ("Worry-Worn Ring", "ring", "of the Longbow", None, A)],
     "High Priestess Ilsaveth": [
         ("Ilsaveth's Silver Key", "main_hand", "of the Dawn", w("mace_1h"), H), ("Wet Velvet Hood", "head", "of the Inquisitor", a("cloth"), I),
-        ("Libram of the Lock", "ranged", "of the Crusade", w("libram"), SI), ("Vestment She Drowned In", "chest", "of the Swift Hand", a("cloth"), H)],
+        ("Libram of the Lock", "ranged", "of the Crusade", w("libram"), SI), ("Drowned Priestess's Vestment", "chest", "of the Swift Hand", a("cloth"), H)],
     "The Mirror-Wright": [
-        ("Glasscutter's Left Hand", "off_hand", "of the Nightstalker", w("dagger"), A), ("Cuffs Full of Slivers", "wrist", "of the Breach", a("cloth"), I),
-        ("Lens Ground From the Moon", "trinket", "of the Invoker", None, I), ("Backwards Breastplate", "chest", "of the Reaver", a("plate"), S)],
+        ("Glasscutter's Knife", "off_hand", "of the Nightstalker", w("dagger"), A), ("Cuffs Full of Slivers", "wrist", "of the Breach", a("cloth"), I),
+        ("Moonglass Lens", "trinket", "of the Invoker", None, I), ("Backwards Breastplate", "chest", "of the Reaver", a("plate"), S)],
     "The Fish That Listened": [
-        ("Ear of the Listening Fish", "neck", "of the Falcon", None, AI), ("Pale-Scale Legguards", "legs", "of the Sharpshooter", a("mail"), A),
+        ("Listening Fish Pendant", "neck", "of the Falcon", None, AI), ("Pale-Scale Legguards", "legs", "of the Sharpshooter", a("mail"), A),
         ("Fin-Spine Skinner", "main_hand", "of Rending", w("dagger"), A), ("Slipwater Gloves", "hands", "of the Skirmisher", a("leather"), A)],
     "The Tide Engine": [
         ("Tide Engine Flywheel", "off_hand", "of the Bastion", w("shield"), S), ("Governor Weight", "trinket", "of the Warder", None, S),
@@ -207,10 +207,10 @@ POOLS = {
 }
 POOLS.update({
     "The Moon's Guest": [
-        ("Crown It Found Down There", "head", "of the Warlord", a("plate"), S), ("Second Arm of the Guest", "main_hand", "of the Tempest", w("fist_weapon"), A),
-        ("Borrowed Elven Pearls", "neck", "of the Wellspring", None, H), ("Ink-Dark Wraps", "waist", "of the Grave", a("cloth"), I)],
+        ("Sunken Crown", "head", "of the Warlord", a("plate"), S), ("Second Guest's Fist", "main_hand", "of the Tempest", w("fist_weapon"), A),
+        ("Borrowed Elven Pearls", "neck", "of the Wellspring", None, H), ("Ink-Dark Waistwrap", "waist", "of the Grave", a("cloth"), I)],
     "The Other Moon": [
-        ("Sliver of the Other Moon", "trinket", "of the Moon", None, I), ("Chain-Link of the Drowned Moon", "main_hand", "of the Gladiator", w("sword_1h"), S),
+        ("Second Moon Sliver", "trinket", "of the Moon", None, I), ("Drowned Moon Chain Blade", "main_hand", "of the Gladiator", w("sword_1h"), S),
         ("Moonfall Treads", "feet", "of the Ironfur", a("leather"), A), ("Pauldrons of the Second Tide", "shoulder", "of the Zealot", a("plate"), SI)],
 })
 

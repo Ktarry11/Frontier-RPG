@@ -167,7 +167,7 @@ def pools():
              "Overlapping scales that shed water the way a roof sheds rain.", armor_type="mail"),
         make("Runekeeper's Drowned Cowl", "head", "of the Prophet", 17,
              "The inside is lined with tiny runes. Reading them aloud is discouraged.", armor_type="cloth"),
-        make("Coil of the Ruin-Warden", "waist", "of the Defender", 17,
+        make("Ruin-Warden's Coil Belt", "waist", "of the Defender", 17,
              "A belt of braided kelp-iron. It will outlast the temple it came from.", armor_type="plate")]
     P["Captain Morrow"] = [    # L14 -> 17  drowned captain: 1H sword / gun / tank plate coat / healer ring
         make("Captain Morrow's Boarding Cutlass", "main_hand", "of the Bandit", 17,
@@ -213,7 +213,7 @@ def pools():
     P["Mam'toth the Hexweaver"] = [  # L14 -> 17  hexweaver: void staff / necro legs / healer belt / shadow ring
         make("Hexweaver's Spindle", "main_hand", "of the Void", 17,
              "A drop-spindle wound with something that is not wool.", weapon_type="staff"),
-        make("Threads of Mam'toth", "legs", "of the Necromancer", 17,
+        make("Mam'toth's Threaded Leggings", "legs", "of the Necromancer", 17,
              "The hem moves a little when you are not looking at it.", armor_type="cloth"),
         make("Weaver's Binding Cord", "waist", "of the Physician", 17,
              "A hex cord, repurposed. Healers swear it is not so very different.", armor_type="cloth"),

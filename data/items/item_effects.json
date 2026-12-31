@@ -1,7 +1,7 @@
 {
   "_notes": "Written by tools/build_item_effects.py; read by entities/item.py. An item of this name and slot with no proc or on-use of its own gets this.",
   "effects": {
-    "Page With a Coffee Ring on It": {
+    "Coffee-Stained Page": {
       "proc": {
         "trigger": "on_crit",
         "chance": 20,
@@ -21,14 +21,14 @@
       "slot": "trinket",
       "kind": "ap_crit"
     },
-    "Plate She Kept Warm": {
+    "Warm Supper Plate": {
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 10,
         "icd": 5,
         "apply_effect": {
           "effect_id": "item_still_warm",
-          "name": "Still Warm",
+          "name": "Warm Blanket",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
@@ -41,7 +41,7 @@
       "slot": "trinket",
       "kind": "sp_proc"
     },
-    "Crust From Her Kitchen": {
+    "Crust of Fresh Bread": {
       "use": {
         "is_instant": true,
         "cooldown": 10,
@@ -56,7 +56,7 @@
       "slot": "trinket",
       "kind": "str_use"
     },
-    "Bell He Rang at Every Door": {
+    "Town Crier's Bell": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 10,
@@ -76,7 +76,7 @@
       "slot": "trinket",
       "kind": "hp_proc"
     },
-    "Stub With His Father's Name on It": {
+    "Father's Ticket Stub": {
       "use": {
         "is_instant": true,
         "cooldown": 10,
@@ -91,7 +91,7 @@
       "slot": "trinket",
       "kind": "sp_use"
     },
-    "Four Hundred and Eleven": {
+    "Tally Stone": {
       "use": {
         "is_instant": true,
         "cooldown": 10,
@@ -106,7 +106,7 @@
       "slot": "trinket",
       "kind": "str_use"
     },
-    "What Thirty People Walked Toward": {
+    "Thirty Travelers' Beacon": {
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 10,
@@ -404,7 +404,7 @@
       "slot": "trinket",
       "kind": "agi_use"
     },
-    "Goblin-in-Amber Trinket": {
+    "Goblin in Amber": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 10,
@@ -560,7 +560,7 @@
       "slot": "ranged",
       "kind": "relic_buff"
     },
-    "Feather of the Storm": {
+    "Stormfeather Totem": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 25,
@@ -766,7 +766,7 @@
       "slot": "ranged",
       "kind": "relic_buff"
     },
-    "Keyring of the Outer Ward": {
+    "Outer Ward Keyring": {
       "use": {
         "is_instant": true,
         "cooldown": 12,
@@ -782,7 +782,7 @@
       "slot": "trinket",
       "kind": "tank_use"
     },
-    "Trophy of the Standing Count": {
+    "Arena Champion's Trophy": {
       "proc": {
         "trigger": "on_kill",
         "chance": 100,
@@ -860,7 +860,7 @@
       "slot": "trinket",
       "kind": "mana_crit"
     },
-    "Libram of the Kept Vigil": {
+    "Libram of the Vigil": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 25,
@@ -1187,7 +1187,7 @@
       "slot": "trinket",
       "kind": "sp_proc"
     },
-    "Betting Token of the Last Pit": {
+    "Pit Betting Token": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 15,
@@ -1224,7 +1224,7 @@
       "slot": "ranged",
       "kind": "relic_mana"
     },
-    "The Last Open Space": {
+    "Last Open Space": {
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 12,
@@ -1345,7 +1345,7 @@
       "slot": "trinket",
       "kind": "hp_proc"
     },
-    "The Whole Network Answers": {
+    "Network's Answer": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 12,
@@ -1359,7 +1359,7 @@
       "slot": "trinket",
       "kind": "splash"
     },
-    "What the Deep Floor Gave Up": {
+    "Relic of the Deep Floor": {
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 10,
@@ -1920,7 +1920,7 @@
       "slot": "ranged",
       "kind": "relic_buff"
     },
-    "Pane of the Whole Glasshouse": {
+    "Glasshouse Pane": {
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 12,
@@ -2086,7 +2086,7 @@
       "slot": "trinket",
       "kind": "splash"
     },
-    "Ilthalas's Pocket Orrery": {
+    "Ilthalas's Orrery": {
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 12,
@@ -2153,7 +2153,7 @@
       "slot": "ranged",
       "kind": "relic_buff"
     },
-    "Carpenter's Thumb-Guard": {
+    "Carpenter's Thumb Guard": {
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 12,
@@ -2164,7 +2164,7 @@
       "slot": "trinket",
       "kind": "swing_dmg"
     },
-    "Dose at Bedtime": {
+    "Bedtime Medicine": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 14,
@@ -2184,7 +2184,7 @@
       "slot": "trinket",
       "kind": "heal_hot"
     },
-    "Idol of the Long Lie-In": {
+    "Idol of the Long Sleep": {
       "proc": {
         "trigger": "on_cast",
         "chance": 25,
@@ -2208,7 +2208,7 @@
       "slot": "ranged",
       "kind": "relic_buff"
     },
-    "Seed Nobody Planted": {
+    "Unplanted Seed": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 15,
@@ -2222,7 +2222,7 @@
       "slot": "trinket",
       "kind": "mana_heal"
     },
-    "Totem of the Upside-Down Lake": {
+    "Upside-Down Lake Totem": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 25,
@@ -2245,7 +2245,7 @@
       "slot": "ranged",
       "kind": "relic_splash"
     },
-    "Alarm That Didn't Go Off": {
+    "Broken Alarm Clock": {
       "use": {
         "is_instant": true,
         "cooldown": 10,
@@ -2260,7 +2260,7 @@
       "slot": "trinket",
       "kind": "agi_use"
     },
-    "Moon in a Hand Mirror": {
+    "Moonlit Hand Mirror": {
       "use": {
         "is_instant": true,
         "cooldown": 10,
@@ -2295,7 +2295,7 @@
       "slot": "ranged",
       "kind": "relic_dmg"
     },
-    "Lens Ground From the Moon": {
+    "Moonglass Lens": {
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 12,
@@ -2330,7 +2330,7 @@
       "slot": "trinket",
       "kind": "dodge_hit"
     },
-    "Sliver of the Other Moon": {
+    "Second Moon Sliver": {
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 12,
@@ -2350,7 +2350,7 @@
       "slot": "trinket",
       "kind": "sp_dot"
     },
-    "Patience of Small Things": {
+    "Snail Shell Charm": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 14,
@@ -2370,7 +2370,7 @@
       "slot": "trinket",
       "kind": "heal_hot"
     },
-    "The Better Idea": {
+    "Inventor's Sketch": {
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 12,
@@ -2429,7 +2429,7 @@
       "slot": "trinket",
       "kind": "ward_hit"
     },
-    "Unused Holiday": {
+    "Unused Holiday Voucher": {
       "use": {
         "is_instant": true,
         "cooldown": 12,
@@ -2465,7 +2465,7 @@
       "slot": "trinket",
       "kind": "ap_splash"
     },
-    "Eleven Minutes": {
+    "Broken Pocket Watch": {
       "proc": {
         "trigger": "on_crit",
         "chance": 12,
@@ -2485,7 +2485,7 @@
       "slot": "trinket",
       "kind": "ap_haste"
     },
-    "Tooth From the Third Row": {
+    "Third Row Tooth": {
       "proc": {
         "trigger": "on_crit",
         "chance": 20,
@@ -2505,7 +2505,7 @@
       "slot": "trinket",
       "kind": "ap_crit"
     },
-    "Badge With No Name": {
+    "Nameless Badge": {
       "proc": {
         "trigger": "on_block",
         "chance": 18,
@@ -2524,7 +2524,7 @@
       "slot": "trinket",
       "kind": "ward_block"
     },
-    "The Merchant's Thumb": {
+    "Merchant's Thumb": {
       "proc": {
         "trigger": "on_crit",
         "chance": 12,
@@ -2544,7 +2544,7 @@
       "slot": "trinket",
       "kind": "ap_haste"
     },
-    "Face It Was Practising": {
+    "Practice Mask": {
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 10,
@@ -2578,7 +2578,7 @@
       "slot": "trinket",
       "kind": "mana_cast"
     },
-    "The Throat's First Word": {
+    "First Word of the Throat": {
       "proc": {
         "trigger": "on_crit",
         "chance": 14,
@@ -2661,7 +2661,7 @@
       "slot": "trinket",
       "kind": "sp_splash"
     },
-    "Lock of the Forty-First Cell": {
+    "Forty-First Cell Lock": {
       "proc": {
         "trigger": "on_damage_taken",
         "chance": 10,
@@ -2970,7 +2970,7 @@
       "slot": "ranged",
       "kind": "relic_splash"
     },
-    "Every Gun Loaded": {
+    "Loaded Shell": {
       "use": {
         "is_instant": true,
         "cooldown": 10,
@@ -3025,7 +3025,7 @@
       "slot": "trinket",
       "kind": "ap_crit"
     },
-    "The Unsung's Song": {
+    "Unsung Hero's Medal": {
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 10,
@@ -3060,7 +3060,7 @@
       "slot": "trinket",
       "kind": "sp_use"
     },
-    "Heart of the Wound": {
+    "Wounded Heart Idol": {
       "proc": {
         "trigger": "on_cast",
         "chance": 20,
@@ -3080,7 +3080,7 @@
       "slot": "off_hand",
       "kind": "relic_reset"
     },
-    "Every Ship at Once": {
+    "Armada in a Bottle": {
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 12,

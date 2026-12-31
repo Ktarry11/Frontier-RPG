@@ -86,7 +86,7 @@ REWARDS = {
          "Torvah gave it to you without saying where he found it."),
     ]),
     "mq7_taking_the_foot": (70, [
-        ("Hornbreaker's Counterweight", "main_hand", "weapon", "mace_2h", "strength",
+        ("Hornbreaker's Maul", "main_hand", "weapon", "mace_2h", "strength",
          "A lift's iron counterweight on a chain. It took two grunts to carry it back to camp."),
         ("Unbroken Horn-Plate", "chest", "armor", "plate", "tank_any",
          "Grown from the broken horns on its back, and somehow whole again."),

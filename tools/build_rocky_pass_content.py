@@ -118,7 +118,7 @@ POOLS = {
     "Thornmother Vekka": (36, [
         ("Thornmother's Briar Staff", "main_hand", "weapon", "staff", "int_caster"),
         ("Shelf-Holder's Girdle", "waist", "armor", "mail", "str_physical"),
-        ("Frozen Tusk Pendant", "back", "armor", "leather", "agi_physical"),
+        ("Frozen Tusk Cloak", "back", "armor", "leather", "agi_physical"),
         ("Geomancer's Split Mitts", "hands", "armor", "cloth", "spi_healer"),
     ]),
     "Hagra Stormcrown": (37, [
@@ -134,7 +134,7 @@ POOLS = {
         ("Windward Buckler", "off_hand", "weapon", "shield", "str_physical"),
     ]),
     "The Windsnapped": (37, [
-        ("The Windsnapped's Spur", "main_hand", "weapon", "fist_weapon", "agi_physical"),
+        ("Windsnapped Spur", "main_hand", "weapon", "fist_weapon", "agi_physical"),
         ("Hollow-Boned Leggings", "legs", "armor", "leather", "agi_physical"),
         ("Thin-Air Bracers", "wrist", "armor", "mail", "agi_int_hybrid"),
         ("Last Nest Shroud", "back", "armor", "cloth", "spi_healer"),

@@ -260,10 +260,10 @@ TABLES = {
 #: rare or boss -> four (name, slot, suffix, (a|w, type) or None, template)
 POOLS = {
     "Old Netsnare": [
-        ("Netsnare's Coil", "waist", "of the Monkey", ("a", "leather"), "agi_physical"),
+        ("Netsnare's Coil Belt", "waist", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Catchkeeper's Mittens", "hands", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("Fifty-Leg Greaves", "legs", "of the Defender", ("a", "plate"), "str_physical"),
-        ("Netweight Sling", "ranged", "of the Hunt", ("w", "crossbow"), "agi_physical")],
+        ("Netweight Crossbow", "ranged", "of the Hunt", ("w", "crossbow"), "agi_physical")],
     "Weavebiter": [
         ("Severed-Strand Cord", "neck", "of the Defender", None, "str_physical"),
         ("Weave-Walker Boots", "feet", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
@@ -294,7 +294,7 @@ CAVE_POOLS = {
     "The Sporebound Warden": [
         ("Overgrown Warden's Shield", "off_hand", "of the Defender", ("w", "shield"), "str_physical"),
         ("Bloom-Choked Robe", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
-        ("Burn-It-Out Torch", "ranged", "of the Sorcerer", ("w", "wand"), "int_caster"),
+        ("Burnout Torch", "ranged", "of the Sorcerer", ("w", "wand"), "int_caster"),
         ("Sporebound Leggings", "legs", "of the Wolf", ("a", "leather"), "agi_int_hybrid")],
     "Old Linkjaw": [
         ("Last-Link Maul", "two_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),

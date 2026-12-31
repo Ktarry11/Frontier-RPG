@@ -216,12 +216,12 @@ def _w(k):
 
 
 POOLS = {
-    "barrens": (16, [("Dry Out of the Water", "back", "of the Prophet", _a("cloth"), H), ("Button's Old Beads", "neck", "of the Tiger", None, A), ("Pilgrim's Kept Belt", "waist", "of the Champion", _a("mail"), S)]),
-    "count": (18, [("Nine Kodo and a Drum", "chest", "of the Champion", _a("mail"), S), ("Torn-Off Bottom of a Bounty", "off_hand", "of the Sorcerer", None, I), ("Orrag's Marking Knife", "main_hand", "of the Tiger", _w("dagger"), A)]),
+    "barrens": (16, [("Waterproof Cloak", "back", "of the Prophet", _a("cloth"), H), ("Button's Old Beads", "neck", "of the Tiger", None, A), ("Pilgrim's Belt", "waist", "of the Champion", _a("mail"), S)]),
+    "count": (18, [("Kodo Drummer's Vest", "chest", "of the Champion", _a("mail"), S), ("Torn Bounty Poster", "off_hand", "of the Sorcerer", None, I), ("Orrag's Marking Knife", "main_hand", "of the Tiger", _w("dagger"), A)]),
     "silver": (17, [("White-Foot's First Collar", "neck", "of the Prophet", None, H), ("Gaffer's Walking Boots", "feet", "of the Tiger", _a("leather"), A), ("Kitchen-Door Shield", "off_hand", "of the Defender", _w("shield"), S)]),
-    "wall": (21, [("Half a Drum Major's Coat", "chest", "of the Sorcerer", _a("cloth"), I), ("Mace That Keeps Time", "main_hand", "of the Champion", _w("mace_1h"), S), ("Second-Verse Wraps", "wrist", "of the Prophet", _a("cloth"), H)]),
-    "shore": (19, [("Mud Off the Left Boot", "feet", "of the Tiger", _a("leather"), A), ("Good Evening's Ring", "ring", "of the Sorcerer", None, I), ("Lantern From the Second Bench", "off_hand", "of the Prophet", None, H)]),
-    "canopy": (15, [("Fell in His Lap", "main_hand", "of the Prophet", _w("mace_1h"), H), ("Bandage-Bark Vest", "chest", "of the Tiger", _a("leather"), A), ("Thursday's Gauntlets", "hands", "of the Champion", _a("mail"), S)]),
-    "saw": (17, [("Bird's-Nest Pauldron", "shoulder", "of the Champion", _a("mail"), S), ("Sawtooth Off the Left Arm", "main_hand", "of the Tiger", _w("sword_1h"), A), ("Circlet of Whichever It Wants", "head", "of the Sorcerer", _a("cloth"), I)]),
-    "lens": (20, [("Tamsin's Broom", "two_hand", "of the Prophet", _w("staff"), H), ("Thumbprint Seal", "ring", "of the Tiger", None, A), ("Gloves of the One Who Said No", "hands", "of the Sorcerer", _a("cloth"), I)]),
+    "wall": (21, [("Half a Drum Major's Coat", "chest", "of the Sorcerer", _a("cloth"), I), ("Timekeeper's Mace", "main_hand", "of the Champion", _w("mace_1h"), S), ("Second-Verse Wraps", "wrist", "of the Prophet", _a("cloth"), H)]),
+    "shore": (19, [("Muddy Boots", "feet", "of the Tiger", _a("leather"), A), ("Good Evening's Ring", "ring", "of the Sorcerer", None, I), ("Workbench Lantern", "off_hand", "of the Prophet", None, H)]),
+    "canopy": (15, [("Fallen Mace", "main_hand", "of the Prophet", _w("mace_1h"), H), ("Bandage-Bark Vest", "chest", "of the Tiger", _a("leather"), A), ("Thursday's Gauntlets", "hands", "of the Champion", _a("mail"), S)]),
+    "saw": (17, [("Bird's-Nest Pauldron", "shoulder", "of the Champion", _a("mail"), S), ("Sawtooth Blade", "main_hand", "of the Tiger", _w("sword_1h"), A), ("Shifting Circlet", "head", "of the Sorcerer", _a("cloth"), I)]),
+    "lens": (20, [("Tamsin's Broom", "two_hand", "of the Prophet", _w("staff"), H), ("Thumbprint Seal", "ring", "of the Tiger", None, A), ("Refuser's Gloves", "hands", "of the Sorcerer", _a("cloth"), I)]),
 }

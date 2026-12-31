@@ -147,7 +147,7 @@ TARGET_QUESTS = {
                 "label": "Sword (Str)"
             },
             {
-                "name": "Familiar-Hide Grips", "slot": "main_hand", "item_level": 5,
+                "name": "Familiar-Hide Knuckles", "slot": "main_hand", "item_level": 5,
                 "rarity": "uncommon", "weapon_type": "fist_weapon", "stat_template": "agi_physical",
                 "primary_stats": {"agility": 3, "stamina": 2},
                 "weapon_damage_min": 8, "weapon_damage_max": 11, "attack_speed": 1.8,

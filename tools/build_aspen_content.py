@@ -178,7 +178,7 @@ def aspen_pools():
     """
     return {
         "The Last Kodo": [
-            mk("Horn of the Last Herd", "main_hand", "of the Bear", 30,
+            mk("Last Herd Hornspear", "main_hand", "of the Bear", 30,
                "Hafted by somebody who did not know what it was and could tell it mattered.",
                weapon_type="polearm"),
             mk("Hide of the Last Herd", "chest", "of the Bear", 30,
@@ -241,7 +241,7 @@ def ice_pools():
                "One tooth, drilled through, on a cord somebody else tied."),
         ],
         "The Last Drift": [
-            mk("Icemelt Focus", "main_hand", "of the Owl", 33,
+            mk("Icemelt Wand", "main_hand", "of the Owl", 33,
                "It weeps steadily and has not got any smaller. Nobody can say why.",
                weapon_type="wand"),
             mk("Drift-Watcher's Cowl", "head", "of the Owl", 33,

@@ -138,7 +138,7 @@ def pools():
     """
     return {
         "Thaka the Unburied": [
-            mk("Thaka's Grave-Haft", "main_hand", "of the Bear", 46,
+            mk("Thaka's Grave Spear", "main_hand", "of the Bear", 46,
                "Troll iron, buried with him, dug back up by him.", weapon_type="polearm"),
             mk("Unburied Pauldrons", "shoulder", "of the Bear", 46,
                "Sand came out of the seams for a week.", armor_type="plate"),
@@ -149,7 +149,7 @@ def pools():
                "The steps are still there. That is most of what is left.", armor_type="leather"),
         ],
         "The Last Tenant": [
-            mk("The Tenant's Ledger", "main_hand", "of the Sorcerer", 45,
+            mk("Tenant's Ledger", "main_hand", "of the Sorcerer", 45,
                "It nested in a counting house and chewed a nest out of the books. This one survived.",
                weapon_type="tome"),
             mk("Hoarded Scrap Vest", "chest", "of the Monkey", 45,
@@ -171,7 +171,7 @@ def pools():
                "Carried by somebody who counted the posts out loud to stay awake."),
         ],
         "Marrowmaw": [
-            mk("Marrowmaw's Rib-Hook", "main_hand", "of the Assassin", 46,
+            mk("Marrowmaw's Rib Hook", "main_hand", "of the Assassin", 46,
                "Not a tooth. Something it found and kept using.", weapon_type="fist_weapon"),
             mk("Bonefield Jerkin", "chest", "of the Monkey", 46,
                "There is a smell in the bonefields and this has it.", armor_type="leather"),

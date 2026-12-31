@@ -151,14 +151,14 @@ POOLS = {
     "Admiral Hedessa Crane": (54, [
         ("Admiral's Rimed Circlet", "head", "armor", "cloth", "int_caster"),
         ("Hoarfrost Shoulderguards", "shoulder", "armor", "mail", "agi_int_hybrid"),
-        ("The Fleet's Writ", "off_hand", "weapon", "tome", "int_caster"),
+        ("Fleet's Writ", "off_hand", "weapon", "tome", "int_caster"),
         ("Cold Water Greatsword", "main_hand", "weapon", "sword_2h", "str_physical"),
         ("Dace's Own Sabre", "main_hand", "weapon", "sword_1h", "str_physical"),
         ("Flag-Captain's Cuirass", "chest", "armor", "plate", "str_int_hybrid"),
         ("Stern-Gallery Slippers", "feet", "armor", "cloth", "spi_healer"),
         ("Boarding-Net Gauntlets", "hands", "armor", "leather", "agi_physical"),
         ("Winter-Sailed Leggings", "legs", "armor", "leather", "agi_int_hybrid"),
-        ("The Last Order", "main_hand", "weapon", "dagger", "agi_physical"),
+        ("Captain's Last Order", "main_hand", "weapon", "dagger", "agi_physical"),
     ]),
 }
 

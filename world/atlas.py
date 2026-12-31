@@ -56,6 +56,8 @@ class AtlasRecord:
         self.fought = {k: dict(v) for k, v in (d.get("fought") or {}).items()}
         self.abilities = {k: {x: list(y) for x, y in v.items()} for k, v in (d.get("abilities") or {}).items()}
         self.drops = {k: {x: list(y) for x, y in v.items()} for k, v in (d.get("drops") or {}).items()}
+        from entities.item import new_name
+        self.drops = {b: {d2: list({new_name(n): 1 for n in names}) for d2, names in t.items()} for b, t in self.drops.items()}
         self.rules = {k: list(v) for k, v in (d.get("rules") or {}).items()}
         #: boss -> {"normal": time, "heroic": time} the first time it was beaten (world/achievements.py dungeon clears)
         self.killed = {k: dict(v) for k, v in (d.get("killed") or {}).items()}

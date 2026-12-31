@@ -691,35 +691,35 @@ def build():
 #: quest -> [(name, slot, made of or kind of weapon, stat line, flavour)]
 FINALES = {
     "cv_anything_red": [
-        ("Hearth-Mother's Hood", "head", "cloth", "w_mp5", "It smells of the first smoke there ever was."), ("Mantle of the Only Fire", "shoulder", "leather", "a_crit", "Fringed with grass that nobody had trodden on."),
-        ("Ember-Kept Bulwark", "off_hand", "shield", "t_block", "Aiyana props it round the fire when the wind gets up."), ("Band of the Ninth Guest", "ring", "accessory", "c_crit", "There weren't many rings yet, so she had to explain it."),
+        ("Hearth-Mother's Hood", "head", "cloth", "w_mp5", "It smells of the first smoke there ever was."), ("Fireside Mantle", "shoulder", "leather", "a_crit", "Fringed with grass that nobody had trodden on."),
+        ("Emberguard Bulwark", "off_hand", "shield", "t_block", "Aiyana props it round the fire when the wind gets up."), ("Band of the Ninth Guest", "ring", "accessory", "c_crit", "There weren't many rings yet, so she had to explain it."),
         ("Firekeeper's Links", "waist", "mail", "h_mana", "It's warm on the side that you wear facing the camp.")],
     "cv_what_it_ran_from": [
-        ("Boots-On-to-Sleep", "feet", "leather", "a_hit", "Deoh laced them himself. They come off in one pull, and he's timed it."), ("Marksman's Second Opinion", "ranged", "bow", "a_crit", "He wanted a witness, and he gave the witness a bow."),
+        ("Sentry's Boots", "feet", "leather", "a_hit", "Deoh laced them himself. They come off in one pull, and he's timed it."), ("Marksman's Backup Bow", "ranged", "bow", "a_crit", "He wanted a witness, and he gave the witness a bow."),
         ("Heel-Print Pendant", "neck", "accessory", "c_haste", "A plaster cast of a very small footprint. Nobody likes to look at it for long."), ("Sabatons of the Long Stride", "feet", "plate", "s_hit", "You take bigger steps in them than you meant to.")],
     "cv_the_only_mistake": [
         ("Fennelby's Backwards Compass", "off_hand", "tome", "c_hit", "It's right about everything but one bay."), ("Plan-Reader's Spectacles", "head", "mail", "h_crit", "Tilt your head to the left and it all makes sense."),
-        ("Hammer Somebody Threw", "main_hand", "mace_1h", "t_def", "It landed next to the mistake. You can still feel how annoyed they were."), ("Chalk-Line Wraps", "wrist", "cloth", "w_haste", "Every thread in it is dead straight."),
+        ("Thrown Hammer", "main_hand", "mace_1h", "t_def", "It landed next to the mistake. You can still feel how annoyed they were."), ("Chalk-Line Wraps", "wrist", "cloth", "w_haste", "Every thread in it is dead straight."),
         ("Three-Mile Greatsword", "main_hand", "sword_2h", "s_crit", "It isn't three miles long, but it was cut along something that is.")],
     "cv_a_tray_of_glasses": [
-        ("Steward's White Gloves", "hands", "cloth", "w_crit", "Two hundred years in service, and not a mark on them."), ("Black Cloth, Not Needed", "back", "cloth", "c_haste", "He'd ordered it in the spring. It's very good cloth."),
-        ("Garden Door Key", "main_hand", "dagger", "a_haste", "It's a big key, and somebody's put an edge on it."), ("Serving-Tray Vambraces", "wrist", "plate", "t_dodge", "Silver plate, beaten round the arm, with a crest upside down on it.")],
+        ("Steward's White Gloves", "hands", "cloth", "w_crit", "Two hundred years in service, and not a mark on them."), ("Black Mourning Cloak", "back", "cloth", "c_haste", "He'd ordered it in the spring. It's very good cloth."),
+        ("Garden Key Dagger", "main_hand", "dagger", "a_haste", "It's a big key, and somebody's put an edge on it."), ("Serving-Tray Vambraces", "wrist", "plate", "t_dodge", "Silver plate, beaten round the arm, with a crest upside down on it.")],
     "cv_her_handwriting": [
-        ("Vane's Angry Quiver-Strap", "waist", "leather", "a_pen", "She shoots straighter when she's cross, and she's been cross for nine years."), ("Ruined Post", "neck", "accessory", "w_crit", "A card that never got there, folded up small."),
+        ("Vane's Angry Quiver-Strap", "waist", "leather", "a_pen", "She shoots straighter when she's cross, and she's been cross for nine years."), ("Carved Post Charm", "neck", "accessory", "w_crit", "A card that never got there, folded up small."),
         ("Lamplit Rifle", "ranged", "gun", "a_ap", "You can see a courier through it a moment before you ought to be able to."), ("Moonroad Breastplate", "chest", "plate", "p_crit", "Every plaza on the road's cut into it, from the dark one to the dark one."),
-        ("One-Word Reply", "ring", "accessory", "s_crithit", "There's a name inside the band, and it's spelled right.")],
+        ("Curt Reply Ring", "ring", "accessory", "s_crithit", "There's a name inside the band, and it's spelled right.")],
     "cv_three_kinds_of_red": [
-        ("Brick and Chalk", "main_hand", "staff", "w_big", "Ragath drew with one end until it ran out, and then he drew with the other."), ("Your Own Outline", "chest", "leather", "bear", "He drew it six years ago, and it fits."),
-        ("Spaulders of Being So Much Trouble", "shoulder", "plate", "s_haste", "It would've been so good."), ("Loud Boots", "feet", "mail", "a_crithaste", "He could hear you coming in these, and he was glad of it."),
-        ("Cowl of the One Who Noticed", "head", "cloth", "c_crit", "Put it on, and you can hear what isn't there.")],
+        ("Chalk and Brick Staff", "main_hand", "staff", "w_big", "Ragath drew with one end until it ran out, and then he drew with the other."), ("Chalk Outline Vest", "chest", "leather", "bear", "He drew it six years ago, and it fits."),
+        ("Troublemaker's Spaulders", "shoulder", "plate", "s_haste", "It would've been so good."), ("Loud Boots", "feet", "mail", "a_crithaste", "He could hear you coming in these, and he was glad of it."),
+        ("Watchful Cowl", "head", "cloth", "c_crit", "Put it on, and you can hear what isn't there.")],
 }
 #: the zone's story ends here, and this one's a pick of five epics (item level 69, what the heroic dungeons are)
 EPIC_FINALE = ("cv_her_name", [
-    ("Hers, Untied", "neck", "accessory", "any_sp", "Three red ribbons, plaited together. She'd be livid."),
-    ("The Hunter's Good Opinion", "ring", "accessory", "any_ap", "He took it off his own hand, looked at it as if he'd never seen it before, and gave it to you."),
-    ("Cloak for a Clever Animal", "back", "cloth", "any_heal", "He says that you looked cold. He didn't ask."),
-    ("Last One Standing", "waist", "plate", "t_parry", "Everybody else in the room was on one knee."),
-    ("A Short Hunt", "main_hand", "dagger", "a_crit", "He hates those, so he'd like you to have it."),
+    ("Untied Ribbon", "neck", "accessory", "any_sp", "Three red ribbons, plaited together. She'd be livid."),
+    ("Hunter's Honor Ring", "ring", "accessory", "any_ap", "He took it off his own hand, looked at it as if he'd never seen it before, and gave it to you."),
+    ("Clever Fox Cloak", "back", "cloth", "any_heal", "He says that you looked cold. He didn't ask."),
+    ("Survivor's Belt", "waist", "plate", "t_parry", "Everybody else in the room was on one knee."),
+    ("Shorthunt Dagger", "main_hand", "dagger", "a_crit", "He hates those, so he'd like you to have it."),
 ])
 
 

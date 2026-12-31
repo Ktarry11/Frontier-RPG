@@ -16,11 +16,11 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Week Nobody Went Out": [("Umbrella Handle", "main_hand", P, "mace_1h", "high_healer"), ("Galoshes of the Seventh Day", "feet", A, "mail", "hunter"), ("Rain-Gray Shoulders", "shoulder", A, "cloth", "arcane_crit"), ("Wrists That Held the Shutters", "wrist", A, "plate", "bulwark")],
-    "The Two Hundred and Six": [("Edge Where the Red Meets the Gold", "two_hand", P, "sword_2h", "strength_crit"), ("Two Hundred and Six Colors", "back", A, None, "high_healer"), ("Hat Tipped to the Sun", "head", A, "leather", "rogue_crit"), ("Girdle of the Whole Collection", "waist", A, "plate", "strength_crit")],
+    "The Week Nobody Went Out": [("Umbrella Handle", "main_hand", P, "mace_1h", "high_healer"), ("Galoshes of the Seventh Day", "feet", A, "mail", "hunter"), ("Rain-Gray Shoulders", "shoulder", A, "cloth", "arcane_crit"), ("Shutter-Holder's Bracers", "wrist", A, "plate", "bulwark")],
+    "The Two Hundred and Six": [("Sunset Greatsword", "two_hand", P, "sword_2h", "strength_crit"), ("Coat of Many Colors", "back", A, None, "high_healer"), ("Sun-Tipped Hat", "head", A, "leather", "rogue_crit"), ("Girdle of the Whole Collection", "waist", A, "plate", "strength_crit")],
 }
 TRINKETS = {
-    "The Two Hundred and Six": ("Jar With Yours In", "c_haste", "You don't remember which evening it was. You take the lid off, and you do.",
+    "The Two Hundred and Six": ("Specimen Jar of Hair", "c_haste", "You don't remember which evening it was. You take the lid off, and you do.",
         pct("on_damage_cast", 12, 5, "my23_yours", "One of the Good Ones", 4, {"spell_power": 118, "haste": 47}, "Your damaging spells have a 12% chance to grant 118 Spell Power and 4% more haste for 4 turns. Can't happen again for 5 turns.")),
 }
 LORE = {SHELVES: "She only put the good ones in the long room. There were others that came up with them, gray ones, and brown ones, and one with a dog being sick in it. She'd paid for the digging, so she wouldn't throw them out. She had them put down here, and she locked the door. They'd been somebody's too. Now the seals have gone, and none of them ever got to finish."}

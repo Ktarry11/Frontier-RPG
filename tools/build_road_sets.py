@@ -86,27 +86,27 @@ SUITS = {
     "rs_hematos": ("Heart of Hematos", "badlands_rare", "cloth", "fire", (180, 80, 40), ((2, SP),), splash("spell", 16, 4, 45, "fire", 3),
                    (("Broken Tooth", "Hematite Gloves", "hands"), ("Anathemus", "Hematite Mantle", "shoulder"), ("Hematos", "Hematite Robe", "chest"))),
     "rs_wildcourt": ("The Wild Court", "feralas_rare", "leather", "feral", (132, 104, 54), ((2, AGI),), again("crit", 14, 4),
-                     (("Grimfang", "Wild Court Paws", "hands"), ("The Dread Matriarch", "Wild Court Treads", "feet"), ("Antilus the Soarer", "Wild Court Hide", "chest"))),
+                     (("Grimfang", "Wild Court Pawguards", "hands"), ("The Dread Matriarch", "Wild Court Treads", "feet"), ("Antilus the Soarer", "Wild Court Hide", "chest"))),
 }
 #: id: (name, loot file, what both are worth, what both do, ((boss, weapon, slot, kind, identity, flavor), (…)))
 PAIRS = {
     "rs_onetwo": ("The Old One-Two", "ragefire_chasm", STR, again("crit", 12, 5),
-                  (("Grulgash the Pitbreaker", "Pitbreaker's Left", "main_hand", "fist_weapon", "melee_starter", "The one you see coming."), ("Cinderfang", "Pitbreaker's Right", "main_hand", "fist_weapon", "melee_starter", "The one you don't."))),
+                  (("Grulgash the Pitbreaker", "Pitbreaker's Left Fist", "main_hand", "fist_weapon", "melee_starter", "The one you see coming."), ("Cinderfang", "Pitbreaker's Right Fist", "main_hand", "fist_weapon", "melee_starter", "The one you don't."))),
     "rs_spinners": ("The Two Spinners", "silverpine_dungeon", AGI, burn("Spinner's Venom", "hurt", 16, 4, 3, "nature", 0.6, "attack"),
                     (("Weaver Skitter", "Skitter's Needle", "main_hand", "dagger", "agility", "It still has a bit of thread through the eye."), ("Broodmother Silka", "Silka's Needle", "main_hand", "dagger", "agility", "There's a bit of thread hanging off it. It goes to the other one."))),
     "rs_overdue": ("Long Overdue", "meridian_athenaeum", SP, buff("Late Fee", "spell", 12, 5, 3, crit_chance_spell=5),
-                   (("The Proctor", "The Proctor's Pointer", "ranged", "wand", "caster", "It's tapped a great many desks."), ("The Keeper of the Index", "Book Nobody Brought Back", "off_hand", "tome", "caster", "Due the ninth of spring, four hundred years ago."))),
+                   (("The Proctor", "Proctor's Pointer", "ranged", "wand", "caster", "It's tapped a great many desks."), ("The Keeper of the Index", "Overdue Library Book", "off_hand", "tome", "caster", "Due the ninth of spring, four hundred years ago."))),
     "rs_colors": ("Colors of the Crusade", "scarlet_monastery", T, shield("Hold the Line", "struck", 12, 6, 3, 8),
                   (("Smithmaster Corra Bellweather", "Crusade-Forged Blade", "main_hand", "sword_1h", "tank_weapon", "She made two hundred, and she signed this one."), ("Quartermaster Bram Ellison", "Standard of the Crusade", "off_hand", "shield", "shield_tank", "He'd written it down as lost."))),
     "rs_portstarboard": ("Port and Starboard", "return_voyage", AP, buff("Sea Legs", "crit", 16, 5, 3, haste=6),
-                         (("Bosun Harl Greave", "Port", "main_hand", "sword_1h", "assassin", "It has a red tassel on the hilt."), ("First Mate Oskar Vane", "Starboard", "main_hand", "sword_1h", "assassin", "It has a green tassel on the hilt."))),
+                         (("Bosun Harl Greave", "Portside Cutlass", "main_hand", "sword_1h", "assassin", "It has a red tassel on the hilt."), ("First Mate Oskar Vane", "Starboard Cutlass", "main_hand", "sword_1h", "assassin", "It has a green tassel on the hilt."))),
     "rs_matins": ("Matins and Evensong", "scarlet_monastery", HP, mend("Office of the Day", 18, 4, 3, 1.6),
                   (("Brother Garrick Thorne", "Matins", "main_hand", "mace_1h", "high_healer", "It's rung a good many people awake."), ("Brother Corwin Ashe", "Evensong", "off_hand", "tome", "high_healer", "The last page is a lullaby."))),
     "rs_tilldeath": ("Till Death", "maraudon", AGI, expose("Thorn-Wed", "crit", 16, 5, 3, 5),
-                     (("Lord Vyletongue", "Vyletongue's Proposal", "ranged", "bow", "hunter_crit", "He asked her nine times. She kept the arrows."), ("Thessala the Thorn-Wed", "Thessala's Answer", "ring", None, "agility", "It's made of briar, and it doesn't come off easily."))),
+                     (("Lord Vyletongue", "Vyletongue's Bow", "ranged", "bow", "hunter_crit", "He asked her nine times. She kept the arrows."), ("Thessala the Thorn-Wed", "Thessala's Ring", "ring", None, "agility", "It's made of briar, and it doesn't come off easily."))),
     # ---- and these join
     "rs_palemoon": ("Two Halves of the Pale Moon", "silverpine_dungeon", SP, weaken("Moonstruck", "spell", 14, 4, 2, 6),
-                    (("Baron Silverlaine", "Crescent of the Pale Moon", "main_hand", "dagger", "shadow", "There's a socket in the end of the hilt, and nothing in it."), ("Archmage Arugal", "Eye of the Pale Moon", "off_hand", "tome", "shadow", "It's round and it's cold, and it was made to sit on the end of something."))),
+                    (("Baron Silverlaine", "Pale Moon Crescent", "main_hand", "dagger", "shadow", "There's a socket in the end of the hilt, and nothing in it."), ("Archmage Arugal", "Pale Moon Eye", "off_hand", "tome", "shadow", "It's round and it's cold, and it was made to sit on the end of something."))),
     "rs_tusks": ("The Tusks of Agamaggan", "razorfen_kraul", AGI, burn("Agamaggan's Anger", "hurt", 14, 4, 3, "nature", 0.6, "attack"),
                  (("Aggem Thorncurse", "Agamaggan's Left Tusk", "main_hand", "fist_weapon", "agility", "It's longer than your arm, and it's one of two."), ("Charlga Razorflank", "Agamaggan's Right Tusk", "main_hand", "fist_weapon", "agility", "She wore it round her neck. The other one's here somewhere."))),
     "rs_crowdhands": ("The Hands of the Crowd", "gurbashi", STR, buff("Again! Again!", "crit", 16, 5, 3, damage_dealt_pct=5),
@@ -116,7 +116,7 @@ PAIRS = {
     "rs_brothers": ("The Two Brothers", "hinterlands", AP, leech("hurt", 14, 3, 25),
                  (("Old Gnasher", "Zuvali, the Elder Brother", "main_hand", "sword_1h", "warblade", "Their mother had two sons and only the one sword."), ("Vile Priestess Hexx", "Tamjuk, the Younger Brother", "main_hand", "sword_1h", "warblade", "He says that he got the good half."))),
     "rs_morrun": ("Morrun's Hammer and Anvil", "tempest_isle", T, shield("Tempered", "struck", 12, 6, 3, 8),
-                  (("Smelter-Master Vaud", "Morrun's Hammer", "main_hand", "mace_1h", "tank_weapon", "There isn't a mark on the face of it."), ("Forge-Lord Darrok", "Morrun's Anvil", "off_hand", "shield", "bulwark", "It's a shield, but somebody's been hitting it from the other side."))),
+                  (("Smelter-Master Vaud", "Morrun's Hammer", "main_hand", "mace_1h", "tank_weapon", "There isn't a mark on the face of it."), ("Forge-Lord Darrok", "Morrun's Anvil Shield", "off_hand", "shield", "bulwark", "It's a shield, but somebody's been hitting it from the other side."))),
 }
 #: the pair: (what it becomes, slot, kind, identity, the dye, what it does, flavor)
 JOINS = {
@@ -134,7 +134,7 @@ def _slug(s):
 
 
 #: a base picture picked by hand, where the usual one doesn't look like the thing
-BASES = {"The Unmade Thane's Hammer": "gear_epic_hx_reserve_mace_2h", "Staff of the First Keeper": "gear_epic_hx_reserve_staff", "Disc of the First Keeper": "gear_craft_sunstone_signet", "Eye of the Pale Moon": "gear_craft_moonstone_ring"}
+BASES = {"The Unmade Thane's Hammer": "gear_epic_hx_reserve_mace_2h", "Staff of the First Keeper": "gear_epic_hx_reserve_staff", "Disc of the First Keeper": "gear_craft_sunstone_signet", "Pale Moon Eye": "gear_craft_moonstone_ring"}
 
 
 def dye(base, color, name):

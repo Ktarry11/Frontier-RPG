@@ -235,7 +235,7 @@ POOLS = {
         ("Toll-Road Gauntlets", "hands", "of the Bear", ("a", "plate"), "str_physical"),
         ("Assessor's Cord", "waist", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
     "The First Founder": [
-        ("Founder's Sceptre", "main_hand", "of the Prophet", ("w", "mace_1h"), "spi_healer"),
+        ("Founder's Scepter", "main_hand", "of the Prophet", ("w", "mace_1h"), "spi_healer"),
         ("Marble Mantle", "shoulder", "of the Champion", ("a", "plate"), "str_physical"),
         ("Oath-Carved Vambraces", "wrist", "of the Eagle", ("a", "mail"), "str_int_hybrid"),
         ("Plinth-Stone Pendant", "neck", "of Intellect", None, "int_caster")],
@@ -248,7 +248,7 @@ POOLS = {
         ("Gate-Captain's Lance", "two_hand", "of the Tiger", ("w", "polearm"), "agi_physical"),
         ("North Gate Pauldrons", "shoulder", "of the Eagle", ("a", "mail"), "str_int_hybrid"),
         ("Captain's Sash", "waist", "of the Physician", ("a", "cloth"), "spi_healer"),
-        ("No-One-Passes Bulwark", "off_hand", "of the Bear", ("w", "shield"), "str_physical")],
+        ("Gatewarden's Bulwark", "off_hand", "of the Bear", ("w", "shield"), "str_physical")],
 }
 CAVE_POOLS = {
     "Sovereign": [
@@ -258,7 +258,7 @@ CAVE_POOLS = {
         ("Lion-Tamer's Gauntlets", "hands", "of the Bear", ("a", "plate"), "str_physical")],
     "Lord-Warden Ilvane Kestrane": [
         ("Lord-Warden's Blade", "two_hand", "of the Champion", ("w", "sword_2h"), "str_physical"),
-        ("Seal of the Approaches", "neck", "of the Physician", None, "spi_healer"),
+        ("Seal of the Approaches Pendant", "neck", "of the Physician", None, "spi_healer"),
         ("Kestrane's Levy Robes", "chest", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Approach-Warden's Hauberk", "chest", "of the Eagle", ("a", "mail"), "str_int_hybrid")],
 }

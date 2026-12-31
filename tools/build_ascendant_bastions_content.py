@@ -225,7 +225,7 @@ POOLS = {
     "Wall-Captain Hesper Drace": [
         ("Drace's Wall-Captain Blade", "main_hand", "of the Champion", ("w", "sword_1h"), "str_physical"),
         ("Rampart Warden's Helm", "head", "of the Bear", ("a", "plate"), "str_physical"),
-        ("No-Retreat Girdle", "waist", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
+        ("Vanguard's Girdle", "waist", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Bastion Watch Cloak", "back", "of the Prophet", None, "spi_healer")],
     "The Unlaunched": [
         ("Unlaunched Keel-Plate", "chest", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),
@@ -246,7 +246,7 @@ POOLS = {
         ("Krell's Ranging Rifle", "ranged", "of the Monkey", ("w", "gun"), "agi_physical"),
         ("Battery-Master's Mantle", "shoulder", "of the Invoker", ("a", "cloth"), "int_caster"),
         ("Gunline Hauberk", "chest", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
-        ("Every Gun Loaded", "trinket", "of the Sorcerer", None, "int_caster")],
+        ("Loaded Shell", "trinket", "of the Sorcerer", None, "int_caster")],
     "Old Thunderhead": [
         ("Thunderhead Talon", "main_hand", "of the Tiger", ("w", "fist_weapon"), "agi_physical"),
         ("Storm-Feathered Cowl", "head", "of the Prophet", ("a", "cloth"), "spi_healer"),
@@ -256,7 +256,7 @@ POOLS = {
         ("Ash-Mother's Veil", "head", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Smother-Hide Leggings", "legs", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Ashwake Bulwark", "off_hand", "of the Bear", ("w", "shield"), "str_physical"),
-        ("Drowned-in-Ash Band", "ring", "of the Prophet", None, "spi_healer")],
+        ("Ashen Signet", "ring", "of the Prophet", None, "spi_healer")],
 }
 
 #: gathering at 54-57: the high herbs on the natural rocks, truesilver and thorium in the islands' stone, and wood off

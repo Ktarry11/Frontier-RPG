@@ -140,7 +140,7 @@ POOLS = {
         ("Cathedral Chain Coif", "head", A, "mail", "tide_healer"),
         ("Hymnback's Hide Leggings", "legs", A, "leather", "bear"),
         ("Chorister's Robe", "chest", A, "cloth", "void"),
-        ("Plate of the Still Listener", "hands", A, "plate", "warden"),
+        ("Still Listener's Gauntlets", "hands", A, "plate", "warden"),
         ("Hymnal of the Cathedral", "off_hand", W, "tome", "nature")],
     "Stalk-Mistress Vashra": [
         ("Vashra's Venomed Trident", "main_hand", W, "polearm", "strength_haste"),
@@ -195,11 +195,11 @@ POOLS = {
         ("Crowned Way Greathelm", "head", A, "plate", "plate_healer"),
         ("Unbowed Leggings", "legs", A, "mail", "sharpshooter"),
         ("Carved-Stone Circlet", "head", A, "cloth", "arcane_crit"),
-        ("Older Than the Court", "ring", A, None, "caster")],
+        ("Ancient Court Ring", "ring", A, None, "caster")],
     "The Long Lantern": [
         ("Long Lantern Tome", "off_hand", W, "tome", "holy"),
         ("Chain-of-Lights Vest", "chest", A, "leather", "hunter_precise"),
-        ("Lit-From-Within Robe", "chest", A, "cloth", "mender"),
+        ("Glowing Robe", "chest", A, "cloth", "mender"),
         ("Rift-Glow Bracers", "wrist", A, "mail", "storm"),
         ("Stretched-Light Cloak", "back", A, None, "caster_crit")],
     "Captain Abernathy Cole": [

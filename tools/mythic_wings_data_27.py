@@ -32,23 +32,23 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Pattern-Maker, Who Only Did Small Ones": [("Scribing Knife", "main_hand", P, "dagger", "agility"), ("Book of Little Rings", "off_hand", P, "tome", "healer"), ("Ring for the Finger It Was Meant For", "ring", A, None, "caster_crit"), ("Apron-Strap Pauldrons", "shoulder", A, "leather", "nature")],
-    "The Link That Cracked": [("Greataxe Cut From a Bad Link", "main_hand", P, "axe_2h", "strength_haste"), ("Girdle With a Weld Across It", "waist", A, "plate", "strength_crit"), ("Hood Full of Sparks", "head", A, "cloth", "fire"), ("Gauntlets of the Ninth Year", "hands", A, "plate", "vanguard")],
-    "The Sheep It's Been Counting": [("Crook for the Last One Over", "main_hand", P, "staff", "holy"), ("Fleece Leggings", "legs", A, "cloth", "spirit_healer"), ("Collar of the First One Over", "neck", A, None, "strength_crit"), ("Bracers That Smell of Lanolin", "wrist", A, "mail", "mail_caster")],
-    "The Summer It Dreams About": [("Hay-Knife", "main_hand", P, "sword_1h", "agility"), ("Shirt With the Sleeves Rolled Up", "chest", A, "leather", "feral"), ("Straw Hat, Very Large", "head", A, "mail", "hunter"), ("Cloak You Don't Need Today", "back", A, None, "caster")],
-    "The Warden Who Kept One": [("Warden's Cudgel", "main_hand", P, "mace_1h", "strength_crit"), ("Coat With Something Flat in the Lining", "chest", A, "mail", "tide_healer"), ("Wet Wool Socks", "feet", A, "cloth", "frost"), ("Gloves With Jam on Them", "hands", A, "leather", "rogue_crit")],
-    "The Drawing That Finished Itself": [("Brush as Long as an Oar", "main_hand", P, "polearm", "strength_hit"), ("Palette-Board", "off_hand", P, "shield", "tank"), ("Painted Legguards", "legs", A, "plate", "crusader"), ("Smock With a Sky Down the Front", "shoulder", A, "cloth", "arcane_crit")],
-    "The Cat Who Got At It": [("One of His Claws", "main_hand", P, "fist_weapon", "strength_hit"), ("Boots With No Sound to Them", "feet", A, "leather", "agility"), ("Belt With a Bell On, for the Birds", "waist", A, "mail", "storm"), ("Chewed Wristlets", "wrist", A, "leather", "bear")],
-    "The Ball of Wool, All of It": [("Needle, One of a Pair", "main_hand", P, "sword_2h", "strength_crit"), ("Scarf, the First Mile", "neck", A, None, "high_healer"), ("Pauldrons in a Double Knit", "shoulder", A, "mail", "hunter"), ("Mittens on a String", "hands", A, "cloth", "haste_caster")],
+    "The Pattern-Maker, Who Only Did Small Ones": [("Scribing Knife", "main_hand", P, "dagger", "agility"), ("Book of Little Rings", "off_hand", P, "tome", "healer"), ("Engagement Ring", "ring", A, None, "caster_crit"), ("Apron-Strap Pauldrons", "shoulder", A, "leather", "nature")],
+    "The Link That Cracked": [("Broken Link Greataxe", "main_hand", P, "axe_2h", "strength_haste"), ("Welded Girdle", "waist", A, "plate", "strength_crit"), ("Hood Full of Sparks", "head", A, "cloth", "fire"), ("Gauntlets of the Ninth Year", "hands", A, "plate", "vanguard")],
+    "The Sheep It's Been Counting": [("Shepherd's Bridge Crook", "main_hand", P, "staff", "holy"), ("Fleece Leggings", "legs", A, "cloth", "spirit_healer"), ("Vanguard's Collar", "neck", A, None, "strength_crit"), ("Lanolin-Soft Bracers", "wrist", A, "mail", "mail_caster")],
+    "The Summer It Dreams About": [("Hay-Knife", "main_hand", P, "sword_1h", "agility"), ("Rolled-Sleeve Work Shirt", "chest", A, "leather", "feral"), ("Wide Straw Hat", "head", A, "mail", "hunter"), ("Fair Weather Cloak", "back", A, None, "caster")],
+    "The Warden Who Kept One": [("Warden's Cudgel", "main_hand", P, "mace_1h", "strength_crit"), ("Secret Pocket Coat", "chest", A, "mail", "tide_healer"), ("Wet Wool Socks", "feet", A, "cloth", "frost"), ("Jam-Smeared Gloves", "hands", A, "leather", "rogue_crit")],
+    "The Drawing That Finished Itself": [("Oar-Length Brush", "main_hand", P, "polearm", "strength_hit"), ("Painter's Palette Shield", "off_hand", P, "shield", "tank"), ("Painted Legguards", "legs", A, "plate", "crusader"), ("Sky-Painted Smock", "shoulder", A, "cloth", "arcane_crit")],
+    "The Cat Who Got At It": [("Beast's Claw", "main_hand", P, "fist_weapon", "strength_hit"), ("Soundless Boots", "feet", A, "leather", "agility"), ("Birdcatcher's Belled Belt", "waist", A, "mail", "storm"), ("Chewed Wristlets", "wrist", A, "leather", "bear")],
+    "The Ball of Wool, All of It": [("Giant Needle", "main_hand", P, "sword_2h", "strength_crit"), ("First Mile Scarf", "neck", A, None, "high_healer"), ("Double-Knit Shoulderpads", "shoulder", A, "mail", "hunter"), ("Mittens on a String", "hands", A, "cloth", "haste_caster")],
 }
 TRINKETS = {
-    "The Link That Cracked": ("The Small One, in Brass", "w_big", "It goes round your finger. There's a name on the inside, and it isn't yours.",
+    "The Link That Cracked": ("Small Brass Figure", "w_big", "It goes round your finger. There's a name on the inside, and it isn't yours.",
         hot("on_heal_cast", 16, 5, "my27_ring", "Made to Fit", 5, 1.9, "Your heals have a 16% chance to hold the ally together, healing the ally again over 5 turns. Can't happen again for 5 turns.")),
-    "The Summer It Dreams About": ("Jug From the Shade", "w_crit", "It's still cold. There's a leaf in it, and a wasp, and the wasp's having a lovely time.",
+    "The Summer It Dreams About": ("Shady Water Jug", "w_crit", "It's still cold. There's a leaf in it, and a wasp, and the wasp's having a lovely time.",
         hot("on_heal_cast", 16, 5, "my27_jug", "Long Cold Drink", 5, 1.9, "Your heals have a 16% chance to pour the ally a drink, healing the ally again over 5 turns. Can't happen again for 5 turns.")),
     "The Drawing That Finished Itself": ("Stub of the Good Charcoal", "c_crit", "You drew a line with it on the back of your hand, and it went on for a bit by itself.",
         pct("on_damage_cast", 14, 5, "my27_stub", "Fills Itself In", 4, {"spell_power": 128}, "Your damaging spells have a 14% chance to be finished for you: 128 Spell Power for 4 turns. Can't happen again for 5 turns.")),
-    "The Ball of Wool, All of It": ("End of the Wool", "a_crit", "You've wound it in for an hour. There's no sign of the other end.",
+    "The Ball of Wool, All of It": ("Loose Wool End", "a_crit", "You've wound it in for an hour. There's no sign of the other end.",
         pct("on_crit", 16, 4, "my27_end", "Keeps On Coming Off", 3, {"attack_power": 270}, "Your critical strikes have a 16% chance to grant 270 Attack Power for 3 turns. Can't happen again for 4 turns.")),
 }
 LORE = {

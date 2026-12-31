@@ -221,17 +221,17 @@ def kit(name):
 #: boss -> four (name, slot, suffix, (a|w, type) or None, template)
 POOLS = {
     "Yard Bosun Harrow Quaile": [
-        ("Quaile's Gang-Whip", "main_hand", "of the Monkey", ("w", "sword_1h"), "agi_physical"),
+        ("Quaile's Lash Blade", "main_hand", "of the Monkey", ("w", "sword_1h"), "agi_physical"),
         ("Bosun's Muster Ledger", "off_hand", "of the Physician", ("w", "tome"), "spi_healer"),
         ("Bosun's Iron Pauldrons", "shoulder", "of the Champion", ("a", "plate"), "str_physical"),
         ("Gate Shed Leggings", "legs", "of the Owl", ("a", "leather"), "agi_int_hybrid")],
     "The Riveting Engine": [
-        ("Riveting Arm", "two_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
+        ("Riveting Hammer", "two_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
         ("Engine-Wire Cord", "waist", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Rivet-Studded Jerkin", "chest", "of the Hunt", ("a", "mail"), "agi_physical"),
         ("Frame-Brace Bracers", "wrist", "of the Restorer", ("a", "cloth"), "spi_healer")],
     "Master Loftsman Severin Ash": [
-        ("The Loftsman's Dividers", "ranged", "of the Invoker", ("w", "wand"), "int_caster"),
+        ("Loftsman's Wand", "ranged", "of the Invoker", ("w", "wand"), "int_caster"),
         ("Mould Loft Slippers", "feet", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("Drawing-Board Shield", "off_hand", "of the Defender", ("w", "shield"), "str_physical"),
         ("Scribed-Line Gloves", "hands", "of the Eagle", ("a", "mail"), "str_int_hybrid")],
@@ -241,7 +241,7 @@ POOLS = {
         ("Mistress of the Yards' Cloak", "back", "of the Restorer", None, "spi_healer"),
         ("Quench-Tempered Dirk", "main_hand", "of the Tiger", ("w", "dagger"), "agi_physical")],
     "Gantry-Captain Sefton Morrow": [
-        ("Gantry Hook", "main_hand", "of the Champion", ("w", "axe_1h"), "str_physical"),
+        ("Gantry Hook Axe", "main_hand", "of the Champion", ("w", "axe_1h"), "str_physical"),
         ("Cradle-Keeper's Hood", "head", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
         ("Rigging-Rope Belt", "waist", "of the Hunt", ("a", "mail"), "agi_physical"),
         ("Gangway Prayer Beads", "neck", "of the Prophet", None, "spi_healer")],
@@ -259,12 +259,12 @@ POOLS = {
         ("Fused Anchor Crystal", "off_hand", "of the Invoker", ("w", "tome"), "int_caster"),
         ("Engine-Cage Breastplate", "chest", "of the Defender", ("a", "plate"), "str_physical"),
         ("Gravity-Bound Wraps", "wrist", "of the Monkey", ("a", "leather"), "agi_physical"),
-        ("Tilting Fields Keepsake", "neck", "of the Physician", None, "spi_healer")],
+        ("Tilting Fields Locket", "neck", "of the Physician", None, "spi_healer")],
     "Rear Admiral Corvina Sallow": [
         ("The Rear Admiral's Sword", "main_hand", "of the Champion", ("w", "sword_1h"), "str_physical"),
         ("Chart Room Spectacles", "head", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Stern Castle Leggings", "legs", "of the Tiger", ("a", "leather"), "agi_physical"),
-        ("Midsummer Sailing Orders", "off_hand", "of the Restorer", ("w", "tome"), "spi_healer")],
+        ("Midsummer Sailing Log", "off_hand", "of the Restorer", ("w", "tome"), "spi_healer")],
 }
 
 LORE_TEXT = {

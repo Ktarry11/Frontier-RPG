@@ -257,7 +257,7 @@ POOLS = {
         ("Eagle-Mews Boots", "feet", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Falconer's Glove", "hands", "of the Invoker", ("a", "cloth"), "int_caster")],
     "Tulga the Black Drum": [
-        ("Tulga's Black Drum", "off_hand", "of the Prophet", ("w", "tome"), "spi_healer"),
+        ("Tulga's Drumbook", "off_hand", "of the Prophet", ("w", "tome"), "spi_healer"),
         ("Drum-Skin Vest", "chest", "of the Wolf", ("a", "leather"), "agi_int_hybrid"),
         ("Rhythm-Bound Girdle", "waist", "of the Champion", ("a", "plate"), "str_physical"),
         ("Bargain-Struck Pendant", "neck", "of the Invoker", None, "int_caster")],
@@ -267,7 +267,7 @@ POOLS = {
         ("Robe of the Black Ordu", "chest", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Signet of the Tenth Banner", "ring", "of the Prophet", None, "spi_healer")],
     "Pyrestoker Vaegrim": [
-        ("Vaegrim's Stoking Bar", "main_hand", "of the Bear", ("w", "polearm"), "str_physical"),
+        ("Vaegrim's Fire Poker", "main_hand", "of the Bear", ("w", "polearm"), "str_physical"),
         ("Kiln-Tender's Gloves", "hands", "of the Hunt", ("a", "mail"), "agi_physical"),
         ("Coal-Raked Leggings", "legs", "of the Owl", ("a", "cloth"), "spi_healer"),
         ("Bellows-Hide Belt", "waist", "of the Wolf", ("a", "leather"), "agi_int_hybrid")],
@@ -280,17 +280,17 @@ POOLS = {
         ("The Half-Remembered Sabre", "main_hand", "of the Champion", ("w", "sword_2h"), "str_physical"),
         ("Scale-Through Hauberk", "chest", "of the Hunt", ("a", "mail"), "agi_int_hybrid"),
         ("Remade Rider's Treads", "feet", "of the Tiger", ("a", "leather"), "agi_physical"),
-        ("Ninth Banner Keepsake", "neck", "of the Prophet", None, "spi_healer")],
+        ("Ninth Banner Locket", "neck", "of the Prophet", None, "spi_healer")],
     "Altani, the Dragon's Voice": [
-        ("Altani's Tongue of Fire", "ranged", "of the Invoker", ("w", "wand"), "int_caster"),
+        ("Altani's Fire Wand", "ranged", "of the Invoker", ("w", "wand"), "int_caster"),
         ("Voice-Bearer's Vestments", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("Smoke-Woven Gloves", "hands", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Khatun's Girdle", "waist", "of the Gorilla", ("a", "plate"), "str_int_hybrid")],
     "Ghazrath the Patient": [
-        ("Ghazrath's Patience", "main_hand", "of the Champion", ("w", "axe_2h"), "str_physical"),
+        ("Ghazrath's Greataxe", "main_hand", "of the Champion", ("w", "axe_2h"), "str_physical"),
         ("Bargain-Hall Mantle", "shoulder", "of the Sorcerer", ("a", "cloth"), "int_caster"),
-        ("Scale of the Long Wait", "chest", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
-        ("Terms Written in Ash", "ring", "of the Owl", None, "spi_healer")],
+        ("Long Wait Scalemail", "chest", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
+        ("Ashen Treaty Ring", "ring", "of the Owl", None, "spi_healer")],
 }
 
 

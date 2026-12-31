@@ -242,7 +242,7 @@ def new_quests():
         accept_text=("Top of the ridge, in the rock shelf above the basin. When the ground stops shaking, he's about to hit you. Move when it stops, not when it starts."),
         turn_in_text=("Rumblejaw's down? I can hear the quiet from here. That's the first real silence the ridge has had in ten years. Take whatever fits."),
         rewards=[
-            item("Rumblejaw's Slab", "off_hand", "of Stamina", 15,
+            item("Rumblejaw's Slab Shield", "off_hand", "of Stamina", 15,
                  "A plate of fused ridge-stone. Rattles, faintly, when something big walks by.",
                  "Shield (Sta/Block)", weapon="shield", rarity="rare"),
             item("Thunderbitten Staff", "main_hand", "of the Invoker", 15,
@@ -376,7 +376,7 @@ def new_quests():
         accept_text=("Farm barn, back of the furrows. She hits hard and she smells worse. Don't fight her in the open - the razorbacks will join in."),
         turn_in_text=("Matron's down. That's a lot of bacon, though I wouldn't touch it. Take the good stuff - she's done with it."),
         rewards=[
-            item("Farmyard Tenderiser", "main_hand", "of the Soldier", 13,
+            item("Farmyard Tenderizer", "main_hand", "of the Soldier", 13,
                  "A fence-post with ideas. The Matron had opinions about fences.",
                  "Mace (Str/Sta/Crit)", weapon="mace_1h", rarity="rare"),
             item("Sowbelly's Silk Shawl", "shoulder", "of the Prophet", 13,
@@ -385,7 +385,7 @@ def new_quests():
             item("Matron's Ear-Tag", "trinket", "of the Defender", 13,
                  "Iron, numbered, and still warm. She was number one.",
                  "Trinket (Sta/Defense/Dodge)", rarity="rare"),
-            item("Trough-Scrapers", "hands", "of the Champion", 13,
+            item("Trough-Scraper Gauntlets", "hands", "of the Champion", 13,
                  "Plate gauntlets, dented in a way that only makes sense if you have met the Matron.",
                  "Plate Gloves (Str/Sta/Defense)", armor="plate", rarity="rare"),
         ]))
@@ -437,7 +437,7 @@ def new_quests():
             item("Tidewrack Wristwraps", "wrist", "of the Tactician", 14,
                  "Dry-rotted netting, enchanted by someone with a long memory of drowning.",
                  "Cloth Bracers (Int/SP/Hit)", armor="cloth", rarity="rare"),
-            item("Pearl of the Net-Cutter", "neck", "of the Archmage", 14,
+            item("Net-Cutter's Pearl", "neck", "of the Archmage", 14,
                  "Pried from a clam that took it personally.",
                  "Necklace (Int/SP/MP5)", rarity="rare"),
         ]))

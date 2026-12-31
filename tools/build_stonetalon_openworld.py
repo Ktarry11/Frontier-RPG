@@ -182,7 +182,7 @@ POOLS = {
         ("Salvage Boss Gauntlets", "hands", "armor", "leather", "strength_crit"),
         ("Rigging-Chain Leggings", "legs", "armor", "mail", "agility"),
         ("Krizzle's Ledger", "off_hand", "weapon", "tome", "healer"),
-        ("The Bucking Saw", "main_hand", "weapon", "axe_2h", "strength"),
+        ("Bucking Saw", "main_hand", "weapon", "axe_2h", "strength"),
     ]),
     "Matron Shrieka": (32, [
         ("Windshear Feathered Cowl", "head", "armor", "cloth", "caster"),
@@ -317,7 +317,7 @@ WEST_POOLS = {
         ("Feathered Serpent Hood", "head", "armor", "leather", "wildheart"),
         ("Skyreach Scale Legguards", "legs", "armor", "mail", "mail_caster"),
         ("Stormfang Crossbow", "ranged", "weapon", "crossbow", "hunter_crit"),
-        ("Coil of the Peak", "neck", "armor", None, "caster_crit"),
+        ("Peakcoil Pendant", "neck", "armor", None, "caster_crit"),
     ]),
     "Saw-Boss Brakka": (35, [
         ("Brakka's Twin-Saw", "main_hand", "weapon", "sword_2h", "strength_crit"),
@@ -533,7 +533,7 @@ DUNGEON_POOLS = {
         ("Pulley-Wheel Shield", "off_hand", "weapon", "shield", "shield_tank"),
         ("Gazzle's Rig Shotgun", "ranged", "weapon", "gun", "hunter_crit"),
         ("Rope-Burned Gloves", "hands", "armor", "mail", "tide_healer"),
-        ("Hard Hat of the Trunk Crew", "head", "armor", "plate", "strength"),
+        ("Trunk Crew Hard Hat", "head", "armor", "plate", "strength"),
     ]),
     "The Heartrot Queen": (34, [
         ("Chitin Pauldrons", "shoulder", "armor", "plate", "tank"),
@@ -545,7 +545,7 @@ DUNGEON_POOLS = {
     "Ambermaw": (34, [
         ("Amber-Sealed Tome", "off_hand", "weapon", "tome", "caster_crit"),
         ("Sap-Stiffened Legguards", "legs", "armor", "leather", "bear"),
-        ("Goblin-in-Amber Trinket", "trinket", "armor", None, "high_healer"),
+        ("Goblin in Amber", "trinket", "armor", None, "high_healer"),
         ("Amberwood Longbow", "ranged", "weapon", "bow", "hunter"),
         ("Sticky Sabatons", "feet", "armor", "plate", "crusader"),
     ]),
@@ -554,7 +554,7 @@ DUNGEON_POOLS = {
         ("Talonwing's Grasp", "hands", "armor", "leather", "rogue_crit"),
         ("Thunder-Roc Mantle", "shoulder", "armor", "mail", "haste_caster"),
         ("Nest-Woven Bracers", "wrist", "armor", "plate", "plate_healer"),
-        ("Feather of the Storm", "ranged", "weapon", "totem", "healer"),
+        ("Stormfeather Totem", "ranged", "weapon", "totem", "healer"),
     ]),
     "Topper Kezzik": (35, [
         ("Topper's Chainsaw", "main_hand", "weapon", "axe_2h", "strength_crit"),
@@ -564,7 +564,7 @@ DUNGEON_POOLS = {
         ("Saw-Tooth Polearm", "main_hand", "weapon", "polearm", "agility"),
     ]),
     "The Eldest": (35, [
-        ("Heartwood of the Eldest", "main_hand", "weapon", "staff", "caster_crit"),
+        ("Eldest Heartwood Staff", "main_hand", "weapon", "staff", "caster_crit"),
         ("Eldest's Living Bough", "main_hand", "weapon", "staff", "bear_weapon"),
         ("Crown of a Thousand Years", "head", "armor", "cloth", "high_healer"),
         ("Rootbound Warplate", "legs", "armor", "plate", "strength"),

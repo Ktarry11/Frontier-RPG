@@ -211,15 +211,15 @@ POOLS = {
         ("Stag-Hide Leggings", "legs", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Herd King's Hooves", "feet", "of the Bear", ("a", "plate"), "str_physical")],
     "The Dewdrinker": [
-        ("Dewdrinker's Coils", "waist", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
+        ("Dewdrinker's Coil Belt", "waist", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Falls-Wet Robe", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("Eelskin Gloves", "hands", "of the Tiger", ("a", "leather"), "agi_physical"),
-        ("Held-Under Band", "ring", "of the Invoker", None, "int_caster")],
+        ("Drowning Band", "ring", "of the Invoker", None, "int_caster")],
     "Centurion Valeth Krane": [
         ("Centurion's Crested Helm", "head", "of the Bear", ("a", "plate"), "str_physical"),
         ("Line-Holder's Shield", "off_hand", "of the Gorilla", ("w", "shield"), "str_int_hybrid"),
         ("Ascendancy Officer's Gladius", "main_hand", "of the Champion", ("w", "sword_1h"), "str_physical"),
-        ("Orders in Crystal", "neck", "of the Sorcerer", None, "int_caster")],
+        ("Crystal Order Pendant", "neck", "of the Sorcerer", None, "int_caster")],
     "Lance-Captain Varos Thale": [
         ("Chainhold Lance", "two_hand", "of the Champion", ("w", "polearm"), "str_physical"),
         ("Lance-Captain's Pauldrons", "shoulder", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
@@ -237,7 +237,7 @@ POOLS = {
         ("Charged Chain Leggings", "legs", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
     "Mother Greatfin": [
         ("Greatfin Mantle", "back", "of the Bear", None, "str_physical"),
-        ("Song of the Deep Sky", "neck", "of the Prophet", None, "spi_healer"),
+        ("Deep Sky Song Pendant", "neck", "of the Prophet", None, "spi_healer"),
         ("Whalebone Staff", "two_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
         ("Cloudskin Boots", "feet", "of the Monkey", ("a", "leather"), "agi_physical")],
 }

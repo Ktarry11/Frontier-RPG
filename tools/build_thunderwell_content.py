@@ -165,10 +165,10 @@ POOLS = {
         ("Captain's Ledger Satchel", "waist", "of the Restorer", ("a", "cloth"), "spi_healer"),
         ("Press-Gang Net Gauntlets", "hands", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
     "The Bottled Tempest": [
-        ("Stopper of the Tempest", "neck", "of the Sorcerer", None, "int_caster"),
+        ("Tempest Stopper Pendant", "neck", "of the Sorcerer", None, "int_caster"),
         ("Bottled-Storm Breastplate", "chest", "of the Defender", ("a", "plate"), "str_physical"),
         ("Capacitor-Coil Bow", "ranged", "of the Hunt", ("w", "bow"), "agi_physical"),
-        ("Rain-in-Glass Mantle", "shoulder", "of the Prophet", ("a", "cloth"), "spi_healer")],
+        ("Rainglass Mantle", "shoulder", "of the Prophet", ("a", "cloth"), "spi_healer")],
     "Chief Artificer Maren Coyle": [
         ("Coyle's Arc Welder", "ranged", "of the Invoker", ("w", "wand"), "int_caster"),
         ("Artificer's Rivet Hammer", "two_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
@@ -180,7 +180,7 @@ POOLS = {
         ("Quist's Charged Signet", "ring", "of the Eagle", None, "str_int_hybrid"),
         ("Rodweave Cloak", "back", "of the Restorer", None, "spi_healer")],
     "The Thunderwell's Heart": [
-        ("Heart of the Well", "off_hand", "of the Physician", ("w", "tome"), "spi_healer"),
+        ("Heart of the Thunderwell", "off_hand", "of the Physician", ("w", "tome"), "spi_healer"),
         ("Thunderhead Greathelm", "head", "of the Champion", ("a", "plate"), "str_physical"),
         ("Bolt-Fused Longblade", "main_hand", "of the Tiger", ("w", "sword_1h"), "agi_physical"),
         ("Stormcore Robe", "chest", "of the Invoker", ("a", "cloth"), "int_caster")],

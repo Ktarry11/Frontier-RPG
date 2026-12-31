@@ -208,7 +208,7 @@ POOLS = {
     "Quartermaster Wynne Harrow": [
         ("Harrow's Ledger", "off_hand", "of the Sorcerer", ("w", "tome"), "int_caster"),
         ("Butcher's Apron of the Bastion", "chest", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
-        ("Ration-Hook", "main_hand", "of the Tiger", ("w", "dagger"), "agi_physical"),
+        ("Ration Hook", "main_hand", "of the Tiger", ("w", "dagger"), "agi_physical"),
         ("Kennel-Master's Gauntlets", "hands", "of the Defender", ("a", "plate"), "str_physical")],
     "Skyreaver Talvesh": [
         ("Talvesh's Talon-Axe", "main_hand", "of the Champion", ("w", "axe_1h"), "str_physical"),
@@ -217,7 +217,7 @@ POOLS = {
         ("War-Bird Tether", "waist", "of the Restorer", ("a", "leather"), "spi_healer")],
     "Castellan Odo Brevard": [
         ("Brevard's Bastion Shield", "off_hand", "of the Defender", ("w", "shield"), "str_physical"),
-        ("Sealed Orders of the South Bastion", "off_hand", "of the Sorcerer", ("w", "tome"), "int_caster"),
+        ("South Bastion Orders", "off_hand", "of the Sorcerer", ("w", "tome"), "int_caster"),
         ("Castellan's Riding Boots", "feet", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Solar-Hung Tabard Cloak", "back", "of the Physician", None, "spi_healer")],
     "Brother Anselm Croy": [
@@ -232,13 +232,13 @@ POOLS = {
         ("Shored-Gallery Girdle", "waist", "of the Prophet", ("a", "mail"), "spi_healer")],
     "The Cistern Keeper": [
         ("Cistern-Cold Staff", "two_hand", "of the Invoker", ("w", "staff"), "int_caster"),
-        ("Still-Water Band", "ring", "of the Physician", None, "spi_healer"),
+        ("Still Water Band", "ring", "of the Physician", None, "spi_healer"),
         ("Overflow Treads", "feet", "of the Defender", ("a", "plate"), "str_physical"),
         ("Seep-Soaked Jerkin", "chest", "of the Tiger", ("a", "leather"), "agi_physical")],
     "The Cracked Keystone": [
         ("Keystone-Shard Pendant", "neck", "of the Defender", None, "str_physical"),
         ("Fault-Line Pauldrons", "shoulder", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
-        ("Settled Stone Sceptre", "main_hand", "of the Sorcerer", ("w", "mace_1h"), "int_caster"),
+        ("Settled Stone Scepter", "main_hand", "of the Sorcerer", ("w", "mace_1h"), "int_caster"),
         ("Keystone Dust Mantle", "shoulder", "of the Restorer", ("a", "cloth"), "spi_healer")],
     "Engineer-Commander Lysander Quell": [
         ("Quell's Demolition Rifle", "ranged", "of the Hunt", ("w", "gun"), "agi_physical"),

@@ -269,7 +269,7 @@ POOLS = {
         ("Pale Serpent Fang", "main_hand", "of the Tiger", ("w", "dagger"), "agi_physical"),
         ("Cloudscale Leggings", "legs", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Serpent-Cold Circlet", "head", "of the Prophet", ("a", "cloth"), "spi_healer"),
-        ("Coil of the White", "neck", "of the Sorcerer", None, "int_caster")],
+        ("White Coil Pendant", "neck", "of the Sorcerer", None, "int_caster")],
     "Spire-Captain Alun Vesk": [
         ("Spire-Captain's Saber", "main_hand", "of the Champion", ("w", "sword_1h"), "str_physical"),
         ("Ascendant Officer's Coat", "chest", "of the Sorcerer", ("a", "cloth"), "int_caster"),

@@ -56,7 +56,7 @@ def pools():
     ]
     # The murloc oracle.
     P["Gelihast"] = [
-        it("Gelihast's Tidecaller", "main_hand", "of the Prophet", weapon_type="mace_1h"),
+        it("Gelihast's Tidecaller Mace", "main_hand", "of the Prophet", weapon_type="mace_1h"),
         it("Reef-Scale Gauntlets", "hands", "of the Falcon", armor_type="mail"),
         it("Murk-Silt Leggings", "legs", "of the Physician", armor_type="leather"),
         it("Oracle's Fin Cloak", "back", "of the Seer", armor_type="cloth"),
@@ -66,11 +66,11 @@ def pools():
         it("Jett's Thunder Maul", "main_hand", "of the Gladiator", weapon_type="mace_2h"),
         it("Stormcaller's Mantle", "shoulder", "of the Wellspring", armor_type="mail"),
         it("Hammerbound Bracers", "wrist", "of the Squire", armor_type="plate"),
-        it("Twilight Litany", "off_hand", "of the Invoker", weapon_type="tome"),
+        it("Twilight Prayerbook", "off_hand", "of the Invoker", weapon_type="tome"),
     ]
     # The thresher in the flooded hall.
     P["Old Serra'kis"] = [
-        it("Thresher's Tooth", "main_hand", "of the Assassin", weapon_type="dagger"),
+        it("Thresher Tooth Dagger", "main_hand", "of the Assassin", weapon_type="dagger"),
         it("Serra'kis Hide Tunic", "chest", "of the Bandit", armor_type="leather"),
         it("Deepwater Legguards", "legs", "of the Champion", armor_type="plate"),
         it("Fishbone Pendant", "neck", "of the Marksman"),
@@ -84,7 +84,7 @@ def pools():
     ]
     # The hydra at the bottom of it.
     P["Aku'mai"] = [
-        it("Strike of the Hydra", "main_hand", "of the Beast", weapon_type="sword_2h"),
+        it("Hydra-Strike Greatsword", "main_hand", "of the Beast", weapon_type="sword_2h"),
         it("Moss Cinch", "waist", "of the Wolf", armor_type="leather"),
         it("Leech-Silk Trousers", "legs", "of the Invoker", armor_type="cloth"),
         it("Three-Crowned Helm", "head", "of the Bear", armor_type="plate"),

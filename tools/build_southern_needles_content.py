@@ -177,7 +177,7 @@ def pools():
             mk("Oldcrest's Talonward", "off_hand", "of the Sorcerer", 35,
                "She has held the Anvil since before the Lift fell and does not know it fell.",
                weapon_type="shield"),
-            mk("Sheerwing Featherweave", "chest", "of the Physician", 35,
+            mk("Sheerwing Feather Vest", "chest", "of the Physician", 35,
                "Harpies weave. Nobody who calls them animals has looked at the work.",
                armor_type="cloth"),
             mk("Unclimbable Spaulders", "shoulder", "of the Eagle", 35,
@@ -201,7 +201,7 @@ def pools():
                armor_type="cloth"),
         ],
         "Panglass": [
-            mk("Panglass Focus", "main_hand", "of the Owl", 37,
+            mk("Panglass Wand", "main_hand", "of the Owl", 37,
                "The pan behind it is fused to a sheet you can see your own face in.",
                weapon_type="wand"),
             mk("Fused Salt Pauldrons", "shoulder", "of the Bear", 37,

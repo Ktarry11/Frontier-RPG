@@ -357,7 +357,7 @@ POOLS = {
     "The Slag Colossus": [
         ("Slagborn Greaves", "feet", "of the Gorilla", A("plate"), "str_int_hybrid"),
         ("Cooling Crust Girdle", "waist", "of the Tiger", A("leather"), "agi_physical"),
-        ("Heart of the Pour", "neck", "of the Prophet", None, "spi_healer"),
+        ("Heart of the Forge Pendant", "neck", "of the Prophet", None, "spi_healer"),
         ("Slag-Crusted Maul", "main_hand", "of the Champion", W("mace_2h"), "str_physical")],
     "Pourmaster Ilka": [
         ("Ilka's Crucible Ladle", "main_hand", "of the Invoker", W("staff"), "int_caster"),
@@ -371,7 +371,7 @@ POOLS = {
     "Prototype Nine": [
         ("Reflecting Crystal Bulwark", "off_hand", "of the Bear", W("shield"), "str_physical"),
         ("Exposed-Cable Wristguards", "wrist", "of the Gorilla", A("plate"), "str_int_hybrid"),
-        ("Ninth Prototype's Core", "neck", "of the Sorcerer", None, "int_caster"),
+        ("Prototype Core Pendant", "neck", "of the Sorcerer", None, "int_caster"),
         ("Test-Hall Leggings", "legs", "of the Monkey", A("leather"), "agi_physical")],
     "Foundry-Master Cassor Vane": [
         ("Cassor's Gravity Hammer", "main_hand", "of the Champion", W("mace_2h"), "str_physical"),
@@ -390,13 +390,13 @@ POOLS = {
         ("Cloak of the Lifted Floor", "back", "of the Tiger", A("cloth"), "agi_physical")],
     "The Coreless": [
         ("Containment Ring Girdle", "waist", "of the Bear", A("plate"), "str_physical"),
-        ("Flickering Core Shard", "ranged", "of the Invoker", W("wand"), "int_caster"),
+        ("Flickering Core Wand", "ranged", "of the Invoker", W("wand"), "int_caster"),
         ("Arc-Scorched Spaulders", "shoulder", "of the Monkey", A("leather"), "agi_physical"),
         ("Unstable Band", "ring", "of the Prophet", None, "spi_healer")],
     "The Warheart": [
         ("Warheart Cannon-Barrel", "ranged", "of the Hunt", W("crossbow"), "agi_physical"),
         ("Keel-Rib Breastplate", "chest", "of the Gorilla", A("plate"), "str_int_hybrid"),
-        ("First Warship's Wheel-Spoke", "main_hand", "of the Champion", W("polearm"), "str_physical"),
+        ("Wheel-Spoke Pike", "main_hand", "of the Champion", W("polearm"), "str_physical"),
         ("Engine-Stoker's Leggings", "legs", "of the Prophet", A("cloth"), "spi_healer")],
     "Drillmaster Kaine Vorr": [
         ("Drillmaster's Tower Shield", "off_hand", "of the Gorilla", W("shield"), "str_int_hybrid"),
@@ -420,7 +420,7 @@ POOLS = {
         ("Ember-Singed Sash", "waist", "of the Wolf", A("mail"), "agi_int_hybrid")],
     "High Inquisitor Seren Vash": [
         ("Mask of the High Inquisitor", "head", "of the Prophet", A("cloth"), "spi_healer"),
-        ("Censer of Blue Fire", "main_hand", "of the Gorilla", W("mace_1h"), "str_int_hybrid"),
+        ("Blue Fire Censer", "main_hand", "of the Gorilla", W("mace_1h"), "str_int_hybrid"),
         ("Inquisitor's Restraints", "hands", "of the Wolf", A("mail"), "agi_int_hybrid"),
         ("Interrogator's Leggings", "legs", "of the Tiger", A("leather"), "agi_physical")],
     "The Aegis Engine": [

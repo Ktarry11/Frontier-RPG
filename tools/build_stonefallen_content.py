@@ -262,7 +262,7 @@ POOLS = {
         ("Rimed Wing Bracers", "wrist", "of the Champion", ("a", "plate"), "str_physical"),
         ("Cloudglide Boots", "feet", "of the Restorer", ("a", "leather"), "spi_healer")],
     "The Hum": [
-        ("Humming Link", "neck", "of the Defender", None, "str_physical"),
+        ("Humming Chain Link", "neck", "of the Defender", None, "str_physical"),
         ("Shackle-Head Flail", "main_hand", "of the Eagle", ("w", "mace_1h"), "str_int_hybrid"),
         ("Frost-Sung Coif", "head", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Chainfall Wraps", "hands", "of the Invoker", ("a", "cloth"), "int_caster")],
@@ -279,7 +279,7 @@ CAVE_POOLS = {
         ("Sleeping Guard's Bracers", "wrist", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
         ("Tombwarden's Oath Book", "off_hand", "of the Physician", ("w", "tome"), "spi_healer")],
     "The Cellar Queen": [
-        ("Queen's Mandible", "main_hand", "of the Assassin", ("w", "sword_1h"), "agi_physical"),
+        ("Stonefallen Queen's Mandible", "main_hand", "of the Assassin", ("w", "sword_1h"), "agi_physical"),
         ("Egg-Clutch Girdle", "waist", "of the Restorer", ("a", "cloth"), "spi_healer"),
         ("Clear-Ice Carapace", "chest", "of the Defender", ("a", "plate"), "str_physical"),
         ("Cellar-Cold Wand", "ranged", "of the Sorcerer", ("w", "wand"), "int_caster")],

@@ -185,15 +185,15 @@ def _w(k):
 
 
 POOLS = {
-    "queue": (16, [("Something That Isn't Black", "back", "of the Prophet", _a("cloth"), H), ("After-You Gloves", "hands", "of the Tiger", _a("leather"), A), ("Ninety-Year Engagement Ring", "ring", "of the Champion", None, S)]),
-    "cage": (18, [("Box of Baby Down", "off_hand", "of the Prophet", None, H), ("Third Good Coat", "chest", "of the Tiger", _a("leather"), A), ("Rung-by-Accident Bell", "neck", "of the Champion", None, S)]),
-    "fog": (18, [("Lid With a Small Bird", "off_hand", "of the Sorcerer", None, I), ("Kettle-Mender's Mallet", "main_hand", "of the Champion", _w("mace_1h"), S), ("Bread From the Sixty-First Bowl", "neck", "of the Prophet", None, H)]),
-    "wish": (26, [("Wish Left Behind", "ring", "of the Prophet", None, H), ("Collar, Turned", "neck", "of the Tiger", None, A), ("Cocoa-Warmed Wand", "ranged", "of the Sorcerer", _w("wand"), I)]),
+    "queue": (16, [("Bright Red Cloak", "back", "of the Prophet", _a("cloth"), H), ("Polite Gloves", "hands", "of the Tiger", _a("leather"), A), ("Ninety-Year Engagement Ring", "ring", "of the Champion", None, S)]),
+    "cage": (18, [("Box of Down Feathers", "off_hand", "of the Prophet", None, H), ("Third Good Coat", "chest", "of the Tiger", _a("leather"), A), ("Bumped Bell Pendant", "neck", "of the Champion", None, S)]),
+    "fog": (18, [("Bird-Handled Lid", "off_hand", "of the Sorcerer", None, I), ("Kettle-Mender's Mallet", "main_hand", "of the Champion", _w("mace_1h"), S), ("Bread Crust Charm", "neck", "of the Prophet", None, H)]),
+    "wish": (26, [("Wishing Well Ring", "ring", "of the Prophet", None, H), ("Turned Collar", "neck", "of the Tiger", None, A), ("Cocoa-Warmed Wand", "ranged", "of the Sorcerer", _w("wand"), I)]),
     "post": (28, [("Kit's Whistle", "neck", "of the Tiger", None, A), ("Slippers Worn Outdoors", "feet", "of the Prophet", _a("cloth"), H), ("Late-Post Satchel Strap", "waist", "of the Champion", _a("mail"), S)]),
-    "herd": (31, [("Notch Round the Corner", "two_hand", "of the Prophet", _w("staff"), H), ("Calf-Knocked Breastplate", "chest", "of the Champion", _a("mail"), S), ("Corner of the Big Shade", "back", "of the Tiger", _a("cloth"), A)]),
-    "salt": (37, [("Somebody Else's Photograph", "off_hand", "of the Sorcerer", None, I), ("Cold-Room Gloves", "hands", "of the Prophet", _a("cloth"), H), ("Tripod Leg", "main_hand", "of the Champion", _w("mace_1h"), S)]),
-    "wave": (39, [("Rock for Straightening Nails", "main_hand", "of the Champion", _w("mace_1h"), S), ("Bag Kept Packed", "back", "of the Tiger", _a("cloth"), A), ("Tenth Hull's Nameplate", "neck", "of the Sorcerer", None, I)]),
-    "tallow": (41, [("Shares With Pip", "off_hand", "of the Prophet", None, H), ("Marn's Rolling Pin", "main_hand", "of the Champion", _w("mace_1h"), S), ("Chalk-Dust Robe", "chest", "of the Sorcerer", _a("cloth"), I)]),
-    "fold": (44, [("Una's First Yellow", "back", "of the Prophet", _a("cloth"), H), ("Bag Off Alasdair's Head", "head", "of the Tiger", _a("leather"), A), ("Thumb-Woven Belt", "waist", "of the Champion", _a("mail"), S)]),
-    "star": (47, [("The Knot That He Showed Her", "waist", "of the Tiger", _a("leather"), A), ("Eel-Smelling Star", "ring", "of the Prophet", None, H), ("Landing Hook", "two_hand", "of the Champion", _w("polearm"), S)]),
+    "herd": (31, [("Notched Staff", "two_hand", "of the Prophet", _w("staff"), H), ("Calf-Knocked Breastplate", "chest", "of the Champion", _a("mail"), S), ("Sunshade Cloak", "back", "of the Tiger", _a("cloth"), A)]),
+    "salt": (37, [("Old Photograph", "off_hand", "of the Sorcerer", None, I), ("Cold-Room Gloves", "hands", "of the Prophet", _a("cloth"), H), ("Tripod Leg", "main_hand", "of the Champion", _w("mace_1h"), S)]),
+    "wave": (39, [("Nail-Straightening Rock", "main_hand", "of the Champion", _w("mace_1h"), S), ("Packed Rucksack", "back", "of the Tiger", _a("cloth"), A), ("Shipwright's Nameplate", "neck", "of the Sorcerer", None, I)]),
+    "tallow": (41, [("Pip's Lunchbox", "off_hand", "of the Prophet", None, H), ("Marn's Rolling Pin", "main_hand", "of the Champion", _w("mace_1h"), S), ("Chalk-Dust Robe", "chest", "of the Sorcerer", _a("cloth"), I)]),
+    "fold": (44, [("Una's Yellow Shawl", "back", "of the Prophet", _a("cloth"), H), ("Alasdair's Sack Hood", "head", "of the Tiger", _a("leather"), A), ("Thumb-Woven Belt", "waist", "of the Champion", _a("mail"), S)]),
+    "star": (47, [("Sailor's Knot Belt", "waist", "of the Tiger", _a("leather"), A), ("Eelskin Star Ring", "ring", "of the Prophet", None, H), ("Landing Hook", "two_hand", "of the Champion", _w("polearm"), S)]),
 }

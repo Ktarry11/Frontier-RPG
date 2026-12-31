@@ -153,20 +153,20 @@ RARE_POOLS = {
         ("Drowned Diver's Weights", "waist", "of the Bear", ("a", "plate"), "str_physical"),
         ("Last Breath Wrappings", "wrist", "of the Invoker", ("a", "cloth"), "int_caster"),
         ("Deepcaller's Sea-Silk Robe", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
-        ("Hollow Diver's Fins", "feet", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
+        ("Drowned Diver's Fins", "feet", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
     LURE: [
-        ("The Lure", "main_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
+        ("Anglerfish Lure Staff", "main_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
         ("Angler's Jawbone", "main_hand", "of the Champion", ("w", "axe_2h"), "str_physical"),
         ("Darklight Lantern-Hide", "chest", "of the Monkey", ("a", "leather"), "agi_physical"),
-        ("Drawn-In Grips", "hands", "of the Prophet", ("a", "leather"), "spi_healer"),
+        ("Undertow Grips", "hands", "of the Prophet", ("a", "leather"), "spi_healer"),
         ("Abyssal Angler Scales", "legs", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Light-Eater Pauldrons", "shoulder", "of the Bear", ("a", "plate"), "str_physical")],
     GHOST: [
         ("Trench Ghost's Spine", "main_hand", "of the Champion", ("w", "polearm"), "str_physical"),
-        ("Pale Coil Wrap", "waist", "of the Monkey", ("a", "leather"), "agi_physical"),
+        ("Pale Coil Belt", "waist", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Ghostlight Mantle", "shoulder", "of the Sorcerer", ("a", "cloth"), "int_caster"),
-        ("Taken Down Greaves", "legs", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),
-        ("Fin of the Trench", "off_hand", "of the Owl", None, "spi_healer"),
+        ("Dragged-Under Greaves", "legs", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),
+        ("Trench Fin", "off_hand", "of the Owl", None, "spi_healer"),
         ("Silent Coil Hauberk", "chest", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
 }
 

@@ -164,7 +164,7 @@ def kit(name):
 #: boss -> four (name, slot, suffix, (a|w, type) or None, template)
 POOLS = {
     "Excavation-Master Dorran Teague": [
-        ("Teague's Excavating Mattock", "two_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
+        ("Teague's Mattock", "two_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
         ("Dig-Site Survey Satchel", "off_hand", "of the Sorcerer", ("w", "tome"), "int_caster"),
         ("Houndmaster's Leash Gloves", "hands", "of the Hunt", ("a", "mail"), "agi_physical"),
         ("Trench Coat of the Dig", "chest", "of the Owl", ("a", "leather"), "agi_int_hybrid")],
@@ -175,7 +175,7 @@ POOLS = {
         ("Bound Oath Signet", "ring", "of the Monkey", None, "agi_physical")],
     "The Pallbearers": [
         ("Bier-Pole Halberd", "two_hand", "of the Champion", ("w", "polearm"), "str_physical"),
-        ("Bearer's Shared Burden", "back", "of the Restorer", None, "spi_healer"),
+        ("Burden-Bearer's Cloak", "back", "of the Restorer", None, "spi_healer"),
         ("Procession Boots", "feet", "of the Tiger", ("a", "leather"), "agi_physical"),
         ("Pallbearer's Mail Girdle", "waist", "of the Eagle", ("a", "mail"), "str_int_hybrid")],
     "Lady Ermina Vael": [

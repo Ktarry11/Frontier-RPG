@@ -1473,7 +1473,7 @@ def add_epic(CHAINS, T):
                           flavour="A goblin cutlass with a grip worn to fit a hand missing two fingers. Its owner won "
                                   "every fight she ever had, except the one with the fishbone."),
                      dict(slot="head", kind="armor", type="cloth", ident="caster",
-                          name="The Admiral's Feathered Tricorne", icon="gear_inv_helmet_33",
+                          name="Admiral's Feathered Tricorn", icon="gear_inv_helmet_33",
                           flavour="A captain's hat with one long white gull feather in the band. The Admiral gave you the "
                                   "feather himself, which is the highest honour a gull can give."),
                      dict(slot="neck", kind="armor", type=None, ident="tank",
@@ -3121,7 +3121,7 @@ def add_epic(CHAINS, T):
                        "of the stall. I've been keeping it for somebody who came back alive, and so far that's you."),
                  rewards=[
                      dict(slot="waist", kind="armor", type="leather", ident="agility",
-                          name="Gorza's Water-Skin Bandolier", icon="gear_inv_belt_01",
+                          name="Gorza's Waterskin Bandolier", icon="gear_inv_belt_01",
                           flavour="Five water skins on a belt of Kargath leather. Never let any of them run dry, because "
                                   "she'll know."),
                      dict(slot="head", kind="armor", type="cloth", ident="caster",
@@ -3510,7 +3510,7 @@ def add_epic(CHAINS, T):
                           flavour="A light bronze tuning hammer from the Dannor loft, used to true the Eighth Ring's bells "
                                   "for nine hundred years. It strikes a clean note on anything it hits."),
                      dict(slot="back", kind="armor", type=None, ident="strength",
-                          name="Bell-Rope of Lantern Row", icon="gear_inv_misc_cape_17",
+                          name="Lantern Row Bell-Rope", icon="gear_inv_misc_cape_17",
                           flavour="A heavy cloak of braided bell-rope, worn smooth by forty years of Everlook dinner "
                                   "calls. It hangs straight in any wind."),
                      dict(slot="hands", kind="armor", type="plate", ident="shield_tank",
@@ -4353,7 +4353,7 @@ def add_epic(CHAINS, T):
                           name="Andrei's Endpin Staff", icon="gear_inv_staff_15",
                           flavour="A cellist's old steel endpin, lengthened into a staff by a Brill smith. It still leaves a "
                                   "small round mark wherever it rests, the way it marked every stage in Europe."),
-                     dict(slot="back", kind="armor", type=None, ident="agility", name="Concert Black",
+                     dict(slot="back", kind="armor", type=None, ident="agility", name="Black Concert Cloak",
                           icon="gear_inv_misc_cape_13",
                           flavour="A long black concert coat from the Cluj Quartet's tour wardrobe, worn every Sunday at "
                                   "dusk. Its pockets hold rosin and a folded set list."),
@@ -5750,7 +5750,7 @@ def add_epic(CHAINS, T):
                           icon="gear_inv_shoulder_20",
                           flavour="Green-bronze watch mail from the Drowned Barrow, with a strip of Skye tartan tied at the "
                                   "clasp. It's lighter now than it was."),
-                     dict(slot="neck", kind="armor", type=None, ident="caster", name="The Ring of Hands",
+                     dict(slot="neck", kind="armor", type=None, ident="caster", name="Ring of Hands",
                           icon="gear_inv_jewelry_amulet_04",
                           flavour="A tauren carving of linked hands in pale horn on a cord, cut from the binding of the "
                                   "watch-horn. Every promise made near it gets kept."),

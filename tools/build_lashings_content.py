@@ -80,7 +80,7 @@ def pools():
     """
     return {
         "Bosun Grell Tarpot": [
-            mk("Starter's Knotted Rope", "main_hand", "of Striking", 48,
+            mk("Bosun's Knotted Rope", "main_hand", "of Striking", 48,
                "A bosun's rope has one knot for calling the watch and three for the other thing.",
                weapon_type="mace_1h"),
             mk("Bosun's Tarred Jerkin", "chest", "of the Monkey", 48,
@@ -107,7 +107,7 @@ def pools():
                armor_type="cloth"),
         ],
         "Powder-Master Juss Wick": [
-            mk("Wick's Linstock", "main_hand", "of the Archmage", 49,
+            mk("Wick's Linstock Staff", "main_hand", "of the Archmage", 49,
                "A yard of match-cord on a pole, and he has never been seen to hurry.",
                weapon_type="staff"),
             mk("Powder-Hulk Breastplate", "chest", "of the Bear", 49,
@@ -138,7 +138,7 @@ def pools():
             mk("Captain's Rated Plate", "chest", "of the Bear", 51,
                "Kept like a ship, on the one hull in this cove that still is one.",
                armor_type="plate"),
-            mk("Twenty-Years-at-Anchor Spaulders", "shoulder", "of the Monkey", 51,
+            mk("Barnacled Anchor Spaulders", "shoulder", "of the Monkey", 51,
                "She has not sailed since the sky changed and she has not stopped being a captain.",
                armor_type="leather"),
             mk("Articles of the Southsea", "trinket", "of the Eagle", 51,

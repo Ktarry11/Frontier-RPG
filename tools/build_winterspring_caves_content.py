@@ -208,7 +208,7 @@ POOLS = {
         ("Granite-Hide Pauldrons", "shoulder", "of the Champion", ("a", "plate"), "str_physical"),
         ("Shatterhide Wristguards", "wrist", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("Rockfall Hauberk", "chest", "of the Hunt", ("a", "mail"), "agi_physical"),
-        ("Pebble of the Old Ones", "ring", "of the Sorcerer", None, "int_caster")],
+        ("Old Ones' Pebble Ring", "ring", "of the Sorcerer", None, "int_caster")],
     "Den-Warden Ursok": [
         ("Den-Warden's Bulwark", "off_hand", "of the Gladiator", ("w", "shield"), "str_physical"),
         ("Burrow-Stalker Boots", "feet", "of the Monkey", ("a", "leather"), "agi_physical"),
@@ -222,7 +222,7 @@ POOLS = {
     "Grumbar the Rot-Speaker": [
         ("Rot-Speaker's Vestments", "chest", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Hollow-Rot Treads", "feet", "of the Owl", ("a", "mail"), "spi_healer"),
-        ("Tongue of the Rot", "main_hand", "of the Invoker", ("w", "dagger"), "int_caster"),
+        ("Rot-Tongue Dagger", "main_hand", "of the Invoker", ("w", "dagger"), "int_caster"),
         ("Fel-Soaked Helm", "head", "of the Gorilla", ("a", "plate"), "str_int_hybrid")],
     "Rimecaller Vosh": [
         ("Rimecaller's Hood", "head", "of the Invoker", ("a", "cloth"), "int_caster"),

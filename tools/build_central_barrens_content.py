@@ -202,7 +202,7 @@ def pools():
              armor_type="leather"),
         make("Hound-Master's Chain Belt", "waist", "of the Falcon", 20,
              "Hook-links, heavy as a leash. A leash is what it was.", armor_type="mail"),
-        make("Brand of the Hound-Lord", "ring", "of the Tiger", 20,
+        make("Hound-Lord's Brand", "ring", "of the Tiger", 20,
              "A ring-shaped scar in iron. It is warm. It is always warm.")]
     # ---------------- named rares ------------------------------------------------
     P["Old Sunhide"] = [           # L14 -> 17  giant giraffe: leather chest / hammer / tank belt
@@ -227,7 +227,7 @@ def pools():
         make("Redrock Venom-Blade", "main_hand", "of the Assassin", 18,
              "The groove along the edge is for the venom. The venom is optional. The edge is not.",
              weapon_type="dagger"),
-        make("Brood-Queen's Clasp", "ring", "of the Owl", 18,
+        make("Brood-Queen's Band", "ring", "of the Owl", 18,
              "A tiny pincer holds a tinier gem. Don't think about it.")]
     P["Queen Skitterwing"] = [       # L15 -> 18  silithid queen: caster mace / leather helm / healer ring
         make("Skitterwing's Chitin Rod", "main_hand", "of Nature's Wrath", 18,
@@ -284,7 +284,7 @@ def pools():
         make("Razormane Thorn Bulwark", "off_hand", "of the Defender", 19,
              "A shield of woven thorn. Yes, it hurts to hold. That is the design.", weapon_type="shield")]
     P["Sow-Mother Grunka"] = [       # L17 -> 20  Bristleback sow: caster mace / leather bracers / healer cloak
-        make("Sow-Mother's Brood-Bell", "main_hand", "of the Spell Breaker", 20,
+        make("Sow-Mother's Bell", "main_hand", "of the Spell Breaker", 20,
              "A bone bell, struck to call the brood. The brood has stopped answering. Interesting.",
              weapon_type="mace_1h"),
         make("Bristle-Woven Bracers", "wrist", "of the Wolf", 20,

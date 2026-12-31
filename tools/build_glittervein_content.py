@@ -217,7 +217,7 @@ def rare_pools():
                "Looks like four of itself in the right light.", armor_type="mail"),
         ],
         "Rootbound": [
-            mk("Rootbound's Creeping Limb", "main_hand", "of the Bear", 51,
+            mk("Rootbound's Limb", "main_hand", "of the Bear", 51,
                "Six feet of green that has had three years and no winter.",
                weapon_type="staff"),
             # ---- resistance, on plate
@@ -235,9 +235,9 @@ def rare_pools():
                weapon_type="polearm"),
             mk("Waterline Scale Girdle", "waist", "of the Bear", 52,
                "The mark round the rock where the pool used to stop.", armor_type="mail"),
-            mk("Unmoving-Pool Guards", "shoulder", "of the Bear", 52,
+            mk("Stillwater Pauldrons", "shoulder", "of the Bear", 52,
                "Nothing on that water moves. Not even the surface.", armor_type="plate"),
-            mk("Deep-Still Treads", "feet", "of the Monkey", 52,
+            mk("Stillwater Treads", "feet", "of the Monkey", 52,
                "The only standing water for a hundred miles and it stands very still.",
                armor_type="leather"),
         ],
@@ -274,7 +274,7 @@ def boss_pools():
                "He signed it. He did not read it to anybody.", armor_type="cloth"),
         ],
         "The Sump": [
-            mk("Sump-Drawn Pumprod", "main_hand", "of the Archmage", 53,
+            mk("Pump Rod Staff", "main_hand", "of the Archmage", 53,
                "Four hundred feet of pipe and this is the end that was in the water.",
                weapon_type="staff"),
             # ---- resistance on plate
@@ -300,7 +300,7 @@ def boss_pools():
         ],
         # ===================== THE CISTERN =====================
         "Resonance": [
-            mk("Struck-Note Chime", "main_hand", "of the Archmage", 55,
+            mk("Struck Chime Maul", "main_hand", "of the Archmage", 55,
                "Ring it once and the whole seam answers, which is how everyone here died.",
                weapon_type="mace_2h"),
             # ---- resistance on plate: the Choir is pure arcane, so this is the fight it is for
@@ -313,11 +313,11 @@ def boss_pools():
                weapon_type="shield"),
         ],
         "The Siphon": [
-            mk("Siphon's Drawing Arm", "main_hand", "of the Eagle", 55,
+            mk("Siphon's Arm", "main_hand", "of the Eagle", 55,
                "It is the proof. The water does not rise on its own and this is what raises it.",
                weapon_type="fist_weapon"),
             # ---- resistance on plate
-            mk("Drawn-Dry Legplates", "legs", "of Frost Protection", 55,
+            mk("Drained Legplates", "legs", "of Frost Protection", 55,
                "Cold enough to ache, in a desert, below a desert.", armor_type="plate"),
             mk("Lift-and-Pull Scale Belt", "waist", "of the Monkey", 55,
                "Five zones of water came up through something shaped like this.",
@@ -326,7 +326,7 @@ def boss_pools():
                "Ulla was right. This is what being right looks like when you dig it up."),
         ],
         "The Standing Wave": [
-            mk("Wave-Held Trident", "main_hand", "of the Eagle", 56,
+            mk("Wavebound Trident", "main_hand", "of the Eagle", 56,
                "Water does not stand up. This has been standing up for three years.",
                weapon_type="polearm"),
             mk("Upright-Water Vestments", "chest", "of the Archmage", 56,
@@ -338,7 +338,7 @@ def boss_pools():
                "The crystal is holding it. That is the whole sentence.", armor_type="plate"),
         ],
         "The Thirst": [
-            mk("The Drinking Lattice", "main_hand", "of the Archmage", 57,
+            mk("Thirsting Lattice", "main_hand", "of the Archmage", 57,
                "Five zones of water, three years, and this is the shape it all went through.",
                weapon_type="tome"),
             # ---- resistance: the last plate piece, and the fight uses BOTH schools

@@ -318,7 +318,7 @@ def add_copper(CHAINS, T):
                      "Sunday, and I'm going to hold it all day. Then I'm going down to the quay, and I'll find somebody who looks "
                      "as though they need it, and I'll lend it to them."),
                rewards=[
-                   dict(row=("The Other Half of the Loaf", "trinket", "accessory", "any_heal",
+                   dict(row=("Shared Half Loaf", "trinket", "accessory", "any_heal",
                              "It's as hard as a brick, and it's been left on a stone every week for twenty years. Nobody's ever gone hungry near it.",
                              hot("on_heal_cast", 15, 5, "wc_co_only_lent", "Only Lent", 4, 1.5,
                                  "Your heals have a 15% chance to lend a little more: the ally is healed again over 4 turns, more with your healing power. Can't happen again for 5 turns.")), hue=0.1, start="cvc_meal_yesterdays_loaf"),
@@ -330,7 +330,7 @@ def add_copper(CHAINS, T):
                              "She wove it at the window, one row every morning, after she'd finished waving.", None), hue=0.6, start="gear_epic_crafted_windwool_cloak"),
                    dict(row=("Karsh's Last Word", "main_hand", "dagger", "a_pen",
                              "She keeps it for cutting bread. It's never been drawn in an argument, because it's never been needed.", None), hue=0.05, start="gear_inv_weapon_shortblade_05"),
-                   dict(row=("The Lid of the Last Pen", "off_hand", "shield", "t_health",
+                   dict(row=("Last Pen Lid", "off_hand", "shield", "t_health",
                              "It's the plate off the lock of a prison gate. There's a key still stuck in it, and it's turned all the way round.",
                              proc("on_block", 15, 5, "When you block, a 15% chance to hold the gate: a ward absorbs 7% of your maximum health for 3 turns. Can't happen again for 5 turns.",
                                   apply_effect={"effect_id": "wc_co_hold_gate", "name": "Hold the Gate", "effect_type": "buff", "duration": 3,

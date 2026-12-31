@@ -17,7 +17,7 @@ TRASH_ROWS = {
 A, P = "armor", "weapon"
 LOOT = {
     "The Whirl, Let Go": [("Hood Turned Inside Out", "head", A, "leather", "rogue_crit"), ("Round-and-Round Cord", "waist", A, "cloth", "frost"), ("Spun Cuffs", "wrist", A, "mail", "hunter"), ("Bilge-Black Legplates", "legs", A, "plate", "bulwark")],
-    "Something Rich and Strange": [("Knell", "main_hand", P, "mace_1h", "high_healer"), ("Coral Spaulders", "shoulder", A, "mail", "mail_caster"), ("Vestment That Was a Sail", "chest", A, "cloth", "high_healer"), ("Pearl-Sewn Slippers", "feet", A, "cloth", "arcane_crit")],
+    "Something Rich and Strange": [("Death Knell", "main_hand", P, "mace_1h", "high_healer"), ("Coral Spaulders", "shoulder", A, "mail", "mail_caster"), ("Sailcloth Vestment", "chest", A, "cloth", "high_healer"), ("Pearl-Sewn Slippers", "feet", A, "cloth", "arcane_crit")],
 }
 TRINKETS = {
     "Something Rich and Strange": ("Those Are Pearls", "c_big", "There are two of them, and they're very well matched. You keep them in different pockets, because of how they look at each other.",

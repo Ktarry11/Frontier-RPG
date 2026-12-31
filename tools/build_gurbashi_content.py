@@ -149,7 +149,7 @@ def pools():
         ],
         # ---- PIT FOUR. Lead: MAIL. Four swings a round, all of them too big.
         "Zul'gar Hammerfall": [
-            mk("Hammerfall's Shear", "main_hand", "of the Bear", 40,
+            mk("Hammerfall Mace", "main_hand", "of the Bear", 40,
                "The head is flat on one face and drawn to an edge on the other. Both have been used.",
                weapon_type="mace_1h"),
             mk("Hard Round Hauberk", "chest", "of the Defender", 40,
@@ -174,7 +174,7 @@ def pools():
             mk("Odds-Keeper's Sash", "waist", "of the Mind's Eye", 41,
                "The board in Booty Bay moved twice before anyone down here had heard your name.",
                armor_type="cloth"),
-            mk("Betting Token of the Last Pit", "trinket", "of the Prophet", 41,
+            mk("Pit Betting Token", "trinket", "of the Prophet", 41,
                "Stamped on one side, blank on the other. Which side is which depends who you ask.",
                ),
         ],

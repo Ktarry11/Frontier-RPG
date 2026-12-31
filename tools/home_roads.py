@@ -178,13 +178,13 @@ def _w(k):
 
 
 POOLS = {
-    "road": (11, [("Bucket Lid That Still Hums", "off_hand", "of the Bear", _w("shield"), S), ("Boots Off the North Side", "feet", "of the Monkey", _a("leather"), A), ("Candied Boar Ring", "ring", "of the Owl", None, I)]),
-    "isle": (15, [("Dritt's Third Part of a Plan", "off_hand", "of the Sorcerer", None, I), ("Little Blue Eye", "neck", "of the Prophet", None, H), ("Kul Tiran Boarding Axe", "main_hand", "of the Champion", _w("axe_1h"), S)]),
-    "mask": (16, [("Mask That's Listening", "head", "of the Prophet", _a("cloth"), H), ("Coconut-Oiled Bow", "ranged", "of the Tiger", _w("bow"), A), ("Three Hundred and Twelfth Name", "neck", "of the Champion", None, S)]),
-    "field": (16, [("Hat Held by a Scarecrow", "head", "of the Tiger", _a("leather"), A), ("Ninth Man's Hoe", "two_hand", "of the Champion", _w("polearm"), S), ("Blanket From Nobody", "back", "of the Prophet", _a("cloth"), H)]),
-    "lake": (20, [("Nail That Kept the Tally", "main_hand", "of the Tiger", _w("dagger"), A), ("Paid-Up-Front Ring", "ring", "of the Prophet", None, H), ("Tarred Keel Vest", "chest", "of the Champion", _a("mail"), S)]),
+    "road": (11, [("Humming Bucket Lid", "off_hand", "of the Bear", _w("shield"), S), ("North Slope Boots", "feet", "of the Monkey", _a("leather"), A), ("Candied Boar Ring", "ring", "of the Owl", None, I)]),
+    "isle": (15, [("Dritt's Plan", "off_hand", "of the Sorcerer", None, I), ("Blue Eye Charm", "neck", "of the Prophet", None, H), ("Kul Tiran Boarding Axe", "main_hand", "of the Champion", _w("axe_1h"), S)]),
+    "mask": (16, [("Listening Mask", "head", "of the Prophet", _a("cloth"), H), ("Coconut-Oiled Bow", "ranged", "of the Tiger", _w("bow"), A), ("Memorial Pendant", "neck", "of the Champion", None, S)]),
+    "field": (16, [("Scarecrow's Hat", "head", "of the Tiger", _a("leather"), A), ("Ninth Man's Hoe", "two_hand", "of the Champion", _w("polearm"), S), ("Anonymous Blanket", "back", "of the Prophet", _a("cloth"), H)]),
+    "lake": (20, [("Tally Nail", "main_hand", "of the Tiger", _w("dagger"), A), ("Prepaid Ring", "ring", "of the Prophet", None, H), ("Tarred Keel Vest", "chest", "of the Champion", _a("mail"), S)]),
     "rig": (20, [("Larger Wrench", "main_hand", "of the Champion", _w("mace_1h"), S), ("Smokeless Lamp", "off_hand", "of the Sorcerer", None, I), ("Safe-Distance Gloves", "hands", "of the Tiger", _a("leather"), A)]),
-    "hedge": (20, [("Gate With No Latch", "off_hand", "of the Champion", _w("shield"), S), ("Old Sow's Ladle", "main_hand", "of the Prophet", _w("mace_1h"), H), ("Hedge-Cousin's Thorn", "main_hand", "of the Tiger", _w("dagger"), A)]),
-    "crater": (24, [("Excavator's Actual Certificate", "off_hand", "of the Sorcerer", None, I), ("Pond-Damp Fuse Belt", "waist", "of the Tiger", _a("leather"), A), ("Tusk With a Dog on It", "neck", "of the Champion", None, S)]),
-    "bench": (21, [("Thokk's Spare Patch", "head", "of the Tiger", _a("leather"), A), ("Practice Stick, Twenty Years On", "main_hand", "of the Champion", _w("sword_1h"), S), ("My Round", "ring", "of the Prophet", None, H)]),
+    "hedge": (20, [("Garden Gate Shield", "off_hand", "of the Champion", _w("shield"), S), ("Old Sow's Ladle", "main_hand", "of the Prophet", _w("mace_1h"), H), ("Hedge-Cousin's Thorn", "main_hand", "of the Tiger", _w("dagger"), A)]),
+    "crater": (24, [("Excavator's Certificate", "off_hand", "of the Sorcerer", None, I), ("Pond-Damp Fuse Belt", "waist", "of the Tiger", _a("leather"), A), ("Dog-Carved Tusk", "neck", "of the Champion", None, S)]),
+    "bench": (21, [("Thokk's Spare Eyepatch", "head", "of the Tiger", _a("leather"), A), ("Old Practice Sword", "main_hand", "of the Champion", _w("sword_1h"), S), ("Drinking Buddy's Ring", "ring", "of the Prophet", None, H)]),
 }

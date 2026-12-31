@@ -16,8 +16,8 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Fuller, Who Gets Everything Clean": [("Fuller's Mallet", "main_hand", P, "mace_1h", "mail_caster"), ("Mitts, Boiled Thin", "hands", A, "cloth", "high_healer"), ("Tenterhook Girdle", "waist", A, "leather", "rogue_crit"), ("Scoured Pauldrons", "shoulder", A, "plate", "bulwark")],
-    "Plain Linen": [("Cowl With Nothing on It", "head", A, "cloth", "frost"), ("Selvage Stave", "main_hand", P, "staff", "high_healer"), ("Forty-Yard Legwraps", "legs", A, "leather", "rogue_crit"), ("Pressed Hauberk", "chest", A, "mail", "hunter")],
+    "The Fuller, Who Gets Everything Clean": [("Fuller's Mallet", "main_hand", P, "mace_1h", "mail_caster"), ("Boiled Wool Mitts", "hands", A, "cloth", "high_healer"), ("Tenterhook Girdle", "waist", A, "leather", "rogue_crit"), ("Scoured Pauldrons", "shoulder", A, "plate", "bulwark")],
+    "Plain Linen": [("Unmarked Cowl", "head", A, "cloth", "frost"), ("Selvage Stave", "main_hand", P, "staff", "high_healer"), ("Forty-Yard Legwraps", "legs", A, "leather", "rogue_crit"), ("Pressed Hauberk", "chest", A, "mail", "hunter")],
 }
 TRINKETS = {
     "Plain Linen": ("One White Corner", "w_crit", "It's the last bit, the bit that she never got to. You could put anything on it.",

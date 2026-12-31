@@ -216,10 +216,10 @@ CAVE_POOLS = {
     "Old Charwing": [
         ("Charwing's Scorched Hide", "chest", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Nest-Burned Gauntlets", "hands", "of the Bear", ("a", "plate"), "str_physical"),
-        ("Sting of the Old Mother", "main_hand", "of the Tiger", ("w", "dagger"), "agi_physical"),
+        ("Old Mother's Sting", "main_hand", "of the Tiger", ("w", "dagger"), "agi_physical"),
         ("Ash-Feather Mantle", "shoulder", "of the Prophet", ("a", "cloth"), "spi_healer")],
     "The Caught Storm": [
-        ("Heart of the Caught Storm", "two_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
+        ("Staff of the Caught Storm", "two_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
         ("Thunder Hall Hauberk", "chest", "of the Gorilla", ("a", "mail"), "str_int_hybrid"),
         ("Lightning-Split Legplates", "legs", "of the Bear", ("a", "plate"), "str_physical"),
         ("Static-Charged Leggings", "legs", "of the Wolf", ("a", "leather"), "agi_int_hybrid")],

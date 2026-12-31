@@ -80,12 +80,12 @@ def _w(k):
 
 
 POOLS = {
-    "matinee": (19, [("Ticket to a Funeral", "neck", "of the Sorcerer", None, I), ("Fence-Painter's Gloves", "hands", "of the Tiger", _a("leather"), A), ("Herald's Dented Bell", "off_hand", "of the Champion", _w("shield"), S)]),
-    "coat": (32, [("Hat With Nobody Under It", "head", "of the Prophet", _a("cloth"), H), ("Stamp That Came Down Hard", "main_hand", "of the Champion", _w("mace_1h"), S), ("Seventh Copy", "off_hand", "of the Sorcerer", None, I)]),
-    "calf": (35, [("Ayasha's Second-Best Needle", "main_hand", "of the Tiger", _w("dagger"), A), ("Chair Moved In Closer", "off_hand", "of the Prophet", None, H), ("One Stitch, Holding", "waist", "of the Champion", _a("mail"), S)]),
-    "rods": (50, [("Bean Pole With Gradations", "two_hand", "of the Sorcerer", _w("staff"), I), ("Oilskin for Thursday", "back", "of the Tiger", _a("cloth"), A), ("Or There Won't", "ring", "of the Prophet", None, H)]),
-    "lamp": (53, [("Slate's Letter of Resignation", "off_hand", "of the Sorcerer", None, I), ("Boots That Did the Stairs", "feet", "of the Prophet", _a("cloth"), H), ("Jar Lid, Screwed Down", "neck", "of the Champion", None, S)]),
-    "scarf": (60, [("Green Scarf, Ninth Page", "neck", "of the Prophet", None, H), ("Crask's Ring of Keys", "waist", "of the Tiger", _a("leather"), A), ("Four Hours Standing", "feet", "of the Champion", _a("plate"), S)]),
-    "jar14": (62, [("Hidden Hat", "head", "of the Sorcerer", _a("cloth"), I), ("Ruled Line", "main_hand", "of the Champion", _w("sword_1h"), S), ("Not-a-Sample Pouch", "waist", "of the Tiger", _a("leather"), A)]),
-    "wallseat": (65, [("Three Hundred and Seventh", "ring", "of the Prophet", None, H), ("Nod If You've Got To", "head", "of the Champion", _a("plate"), S), ("Ossik's Shelf Label", "neck", "of the Tiger", None, A)]),
+    "matinee": (19, [("Funeral Ticket", "neck", "of the Sorcerer", None, I), ("Fence-Painter's Gloves", "hands", "of the Tiger", _a("leather"), A), ("Herald's Dented Bell Shield", "off_hand", "of the Champion", _w("shield"), S)]),
+    "coat": (32, [("Empty Hat", "head", "of the Prophet", _a("cloth"), H), ("Heavy Stamp", "main_hand", "of the Champion", _w("mace_1h"), S), ("Carbon Copy", "off_hand", "of the Sorcerer", None, I)]),
+    "calf": (35, [("Ayasha's Second-Best Needle", "main_hand", "of the Tiger", _w("dagger"), A), ("Three-Legged Stool", "off_hand", "of the Prophet", None, H), ("Single-Stitch Belt", "waist", "of the Champion", _a("mail"), S)]),
+    "rods": (50, [("Bean Pole Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Fisherman's Oilskin", "back", "of the Tiger", _a("cloth"), A), ("Warning Ring", "ring", "of the Prophet", None, H)]),
+    "lamp": (53, [("Slate's Resignation Letter", "off_hand", "of the Sorcerer", None, I), ("Stairwell Boots", "feet", "of the Prophet", _a("cloth"), H), ("Jar Lid Pendant", "neck", "of the Champion", None, S)]),
+    "scarf": (60, [("Green Wool Scarf", "neck", "of the Prophet", None, H), ("Crask's Keyring Belt", "waist", "of the Tiger", _a("leather"), A), ("Sentry Duty Boots", "feet", "of the Champion", _a("plate"), S)]),
+    "jar14": (62, [("Hidden Hat", "head", "of the Sorcerer", _a("cloth"), I), ("Ruler's Edge", "main_hand", "of the Champion", _w("sword_1h"), S), ("Sample Pouch", "waist", "of the Tiger", _a("leather"), A)]),
+    "wallseat": (65, [("Numbered Ring", "ring", "of the Prophet", None, H), ("Nodding Cap", "head", "of the Champion", _a("plate"), S), ("Ossik's Label Necklace", "neck", "of the Tiger", None, A)]),
 }

@@ -16,11 +16,11 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Man Who Turned Round": [("Hat He Never Took Off", "head", A, "mail", "hunter"), ("Straps for the Wrong Direction", "wrist", A, "leather", "rogue_crit"), ("Twentieth Pair of Sandals", "feet", A, "cloth", "high_healer"), ("Collar He Took You By", "shoulder", A, "plate", "bulwark")],
-    "The Road, Coming the Other Way": [("Waymarker, Pulled Up", "main_hand", P, "staff", "frost"), ("Greaves of Seven Hundred Miles", "legs", A, "plate", "bulwark"), ("Lantern-Lit Vestment", "chest", A, "cloth", "arcane_crit"), ("Mud-Cord Belt", "waist", A, "mail", "mail_caster")],
+    "The Man Who Turned Round": [("Everyday Hat", "head", A, "mail", "hunter"), ("Backwards Straps", "wrist", A, "leather", "rogue_crit"), ("Twentieth Pair of Sandals", "feet", A, "cloth", "high_healer"), ("Grabbed Collar", "shoulder", A, "plate", "bulwark")],
+    "The Road, Coming the Other Way": [("Uprooted Waymarker", "main_hand", P, "staff", "frost"), ("Greaves of Seven Hundred Miles", "legs", A, "plate", "bulwark"), ("Lantern-Lit Vestment", "chest", A, "cloth", "arcane_crit"), ("Mud-Cord Belt", "waist", A, "mail", "mail_caster")],
 }
 TRINKETS = {
-    "The Road, Coming the Other Way": ("Stamp Book, Filled In Backwards", "a_crit", "There are eighty-eight pages, and a red stamp on every one, and they go from the last to the first. There's one more page at the front of it. It's been stamped too.",
+    "The Road, Coming the Other Way": ("Backwards Stamp Book", "a_crit", "There are eighty-eight pages, and a red stamp on every one, and they go from the last to the first. There's one more page at the front of it. It's been stamped too.",
         pct("on_crit", 16, 4, "my15_book", "Halfway Home", 3, {"attack_power": 276}, "Your critical strikes have a 16% chance to grant 276 Attack Power for 3 turns. Can't happen again for 4 turns.")),
 }
 LORE = {OTHER: "You can walk the road backwards. Nearly nobody does, because all the signs are on the wrong side and it's uphill the whole way. They say that the first one who ever walked it's still out there, going round, and that he's always a little way ahead of you. So if you want to meet him, then you've got to turn round."}

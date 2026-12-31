@@ -93,9 +93,9 @@ ELITES = {
         "every time he gets up. Bring a group. " + SIGN,
         "He walks where the Line was, and he still fights like a chieftain. Don't let him get his back to the brambles.",
         "Down again. He'll get up again, too, and when he does, he'll be back on the board. Your pouch is under it.",
-        [("Thornmaw's Risen War-Tusk", "main_hand", "of the Bear", ("w", "polearm"), "Brambles grow from the haft."),
+        [("Thornmaw's War-Tusk", "main_hand", "of the Bear", ("w", "polearm"), "Brambles grow from the haft."),
          ("Bramble-Grown Legguards", "legs", "of the Monkey", ("a", "mail"), "The thorns grow back every night."),
-         ("Twice-Fallen Chieftain's Crown", "head", "of the Prophet", ("a", "plate"), "It was his. It is again.")]),
+         ("Fallen Chieftain's Crown", "head", "of the Prophet", ("a", "plate"), "It was his. It is again.")]),
     # ---------------------------------------------------------------- Narache
     "The Chain-Father": (
         "Chainwarden", "humanoid_warrior", "Narache", "The Hook Orchard", 61, 2.2,
@@ -144,7 +144,7 @@ ELITES = {
         "again, and she's delivering. Kill her again, and keep killing her. Bring a group. " + SIGN,
         "She drags people into the pit on her hooks. Don't stand near its edge when she pulls.",
         "She's down again, and nothing climbed out after. She'll get up again, and she'll be back on the board.",
-        [("Delivering Hook, Risen", "main_hand", "of the Assassin", ("w", "fist_weapon"), "Shaped to draw up."),
+        [("Risen Midwife's Hook", "main_hand", "of the Assassin", ("w", "fist_weapon"), "Shaped to draw up."),
          ("Pit-Born Swaddling Wraps", "legs", "of the Sorcerer", ("a", "cloth"), "Far too soft for what they held."),
          ("Midwife's Iron Apron", "chest", "of the Monkey", ("a", "leather"), "Hooked at the hem, and heavy.")]),
     # ---------------------------------------------------------------- the Bloodhoof Approach
@@ -177,7 +177,7 @@ ELITES = {
         "It's out again. It'll get up again, too, and the board will have it when it does.",
         [("Hearth-Taker's Risen Poker", "main_hand", "of the Bear", ("w", "polearm"), "Hooked, and never cold."),
          ("Ember-Chest Vestments", "chest", "of the Sorcerer", ("a", "cloth"), "Warm over the heart, always."),
-         ("False Chief's Headdress, Risen", "head", "of the Prophet", ("a", "leather"), "Feathers, ash and horn.")]),
+         ("False Chief's Headdress", "head", "of the Prophet", ("a", "leather"), "Feathers, ash and horn.")]),
     # ---------------------------------------------------------------- Western Mulgore (Act 6, docs/mulgore_act6_plan.md)
     "The Ridge Mother": (
         "Windfury Shrieker", "humanoid_caster", "Western Mulgore", "Windfury Ridge", 61, 2.2,
@@ -228,7 +228,7 @@ RARES = {
         ("Ring of the Brood", "ring", "of the Owl", None, "There's a tiny tooth set in it.")],
     "The Torn Elder": [
         ("Torn Elder's Spirit-Staff", "main_hand", "of the Wellspring", ("w", "staff"), "It still answers to a name."),
-        ("Wrapping of the Torn Elder", "chest", "of the Owl", ("a", "leather"), "Burial wraps, unwrapped."),
+        ("Torn Elder's Wrappings", "chest", "of the Owl", ("a", "leather"), "Burial wraps, unwrapped."),
         ("Torn Edge Spaulders", "shoulder", "of the Bear", ("a", "plate"), "Pulled off the chasm's lip."),
         ("Elder's Bone-Bead Necklace", "neck", "of the Sorcerer", None, "Each bead is a different bone.")],
     "Old Palemane": [
@@ -240,7 +240,7 @@ RARES = {
         ("Old Well Bucket-Chain", "waist", "of the Bear", ("a", "plate"), "It went down. Something came up."),
         ("Well-Water Robe", "chest", "of the Prophet", ("a", "cloth"), "It's damp, and it doesn't dry."),
         ("Drowned Brave's Spear", "main_hand", "of the Hunt", ("w", "polearm"), "Found at the bottom of the well."),
-        ("Narache Well-Stone", "ring", "of the Sorcerer", None, "Cut from the well's lip.")],
+        ("Narache Wellstone Ring", "ring", "of the Sorcerer", None, "Cut from the well's lip.")],
     "The Horned Hookwright": [
         ("Horned Hookwright's Hook", "main_hand", "of the Tiger", ("w", "sword_1h"), "Hooked, and carved at the hilt."),
         ("Hook-Hung Shoulderplates", "shoulder", "of the Defender", ("a", "plate"), "There's a hook on each."),
@@ -267,7 +267,7 @@ RARES = {
         ("Crown of Little Skulls", "head", "of the Sorcerer", ("a", "cloth"), "Bird skulls, strung on rusted chain."),
         ("Windfury Aerie Pendant", "neck", "of the Owl", None, "A single black feather, bound in wire.")],
     "The Pit-Warden": [
-        ("Pit-Warden's Seal-Breaker", "main_hand", "of the Bear", ("w", "mace_2h"), "It's been battered on iron."),
+        ("Pit-Warden's Maul", "main_hand", "of the Bear", ("w", "mace_2h"), "It's been battered on iron."),
         ("Warden's Iron Cage-Plate", "chest", "of the Defender", ("a", "plate"), "Barred, like a cage."),
         ("Seal-Scraped Wristguards", "wrist", "of the Prophet", ("a", "mail"), "Scraped raw against the seal."),
         ("Liquidator's Lost Signet", "ring", "of the Sorcerer", None, "A Liquidator crew mark, very worn.")],

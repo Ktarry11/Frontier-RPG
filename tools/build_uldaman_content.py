@@ -204,7 +204,7 @@ POOLS = {
         ("Splinter-Woven Cloak", "back", "of the Sorcerer", None, "int_caster"),
         ("Sentinel's Glassy Hauberk", "chest", "of the Prophet", ("a", "mail"), "spi_healer")],
     "The Archivist": [
-        ("The Archivist's Stylus", "ranged", "of the Invoker", ("w", "wand"), "int_caster"),
+        ("Archivist's Stylus", "ranged", "of the Invoker", ("w", "wand"), "int_caster"),
         ("Reading Room Robe", "chest", "of the Owl", ("a", "cloth"), "spi_healer"),
         ("Tablet-Bearer's Gloves", "hands", "of the Bear", ("a", "plate"), "str_physical"),
         ("Margin-Note Leggings", "legs", "of the Hunt", ("a", "mail"), "agi_physical")],

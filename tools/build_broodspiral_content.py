@@ -128,7 +128,7 @@ def pools():
         make("Swarm-Lord's Mantle", "shoulder", "of the Sorcerer", 26,
              "A mantle of tiny shell-plates. Each one moves a little. Don't look at it for long.",
              armor_type="cloth"),
-        make("Veil of a Thousand Legs", "back", "of the Eagle", 26,
+        make("Thousand-Leg Cloak", "back", "of the Eagle", 26,
              "A cloak of fine chitin-silk. It prickles. It is very, very warm.", armor_type="cloth")]
     return P
 

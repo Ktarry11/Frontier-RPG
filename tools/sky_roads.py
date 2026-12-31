@@ -211,15 +211,15 @@ def _w(k):
 
 
 POOLS = {
-    "reach": (11, [("Tile That Rocks", "neck", "of the Bear", None, S), ("Surveyor's New Overalls", "chest", "of the Monkey", _a("leather"), A), ("Crystal That Rang", "ring", "of the Owl", None, I)]),
-    "crown": (24, [("Boat-Shaped Clipping", "neck", "of the Prophet", None, H), ("Lady With a Goose", "off_hand", "of the Sorcerer", None, I), ("Polishing Cloth Bandolier", "waist", "of the Tiger", _a("leather"), A)]),
-    "drop": (29, [("Left Boot, Best of Thirty Years", "feet", "of the Tiger", _a("leather"), A), ("Nine Years Late", "ring", "of the Prophet", None, H), ("Pruning Knife From Both Orchards", "main_hand", "of the Champion", _w("axe_1h"), S)]),
-    "oath": (32, [("Lantern That Wanted No Oil", "off_hand", "of the Prophet", None, H), ("Good Shoes on the Root", "feet", "of the Sorcerer", _a("cloth"), I), ("Hollin's Shield Strap", "waist", "of the Champion", _a("mail"), S)]),
-    "cold": (36, [("Mitten Off a Sack of Coal", "hands", "of the Prophet", _a("cloth"), H), ("Second Verse", "neck", "of the Champion", None, S), ("Queue-Like-Everybody Cloak", "back", "of the Tiger", _a("cloth"), A)]),
-    "yard": (43, [("The Fiftieth Rivet", "ring", "of the Champion", None, S), ("Sharpened Pen of the Wardenrise", "ranged", "of the Sorcerer", _w("wand"), I), ("Ribbon With No Name Yet", "neck", "of the Tiger", None, A)]),
+    "reach": (11, [("Loose Tile Pendant", "neck", "of the Bear", None, S), ("Surveyor's New Overalls", "chest", "of the Monkey", _a("leather"), A), ("Ringing Crystal Band", "ring", "of the Owl", None, I)]),
+    "crown": (24, [("Paper Boat Pendant", "neck", "of the Prophet", None, H), ("Goose Lady Figurine", "off_hand", "of the Sorcerer", None, I), ("Polishing Bandolier", "waist", "of the Tiger", _a("leather"), A)]),
+    "drop": (29, [("Cobbler's Finest Boots", "feet", "of the Tiger", _a("leather"), A), ("Overdue Ring", "ring", "of the Prophet", None, H), ("Orchard Pruning Axe", "main_hand", "of the Champion", _w("axe_1h"), S)]),
+    "oath": (32, [("Oilless Lantern", "off_hand", "of the Prophet", None, H), ("Root Walker's Shoes", "feet", "of the Sorcerer", _a("cloth"), I), ("Hollin's Shield Strap", "waist", "of the Champion", _a("mail"), S)]),
+    "cold": (36, [("Coal Sack Mittens", "hands", "of the Prophet", _a("cloth"), H), ("Second Verse Pendant", "neck", "of the Champion", None, S), ("Queue Jumper's Cloak", "back", "of the Tiger", _a("cloth"), A)]),
+    "yard": (43, [("Fiftieth Rivet Ring", "ring", "of the Champion", None, S), ("Sharpened Pen of the Wardenrise", "ranged", "of the Sorcerer", _w("wand"), I), ("Blank Prize Ribbon", "neck", "of the Tiger", None, A)]),
     "censor": (57, [("Coal-Scuttle Ladle", "main_hand", "of the Prophet", _w("mace_1h"), H), ("Nine Hundred Pages About Jam", "off_hand", "of the Sorcerer", None, I), ("Soot-Sleeved Jerkin", "chest", "of the Tiger", _a("leather"), A)]),
-    "causeway": (59, [("Lieutenant's Real Nice Gloves", "hands", "of the Champion", _a("plate"), S), ("Worse-Seam Torch", "ranged", "of the Sorcerer", _w("wand"), I), ("Terrible Peeler", "main_hand", "of the Tiger", _w("dagger"), A)]),
-    "last": (61, [("Seed From the Filing Cabinet", "ring", "of the Prophet", None, H), ("Twelve-Child Tether", "waist", "of the Champion", _a("plate"), S), ("Song About a Bus", "neck", "of the Sorcerer", None, I)]),
-    "moorage": (63, [("Ring for a Finished Student", "ring", "of the Sorcerer", None, I), ("Hands That Still Shake", "hands", "of the Tiger", _a("leather"), A), ("The Lesson She Left Out", "off_hand", "of the Prophet", None, H)]),
-    "herald": (60, [("Shortest Proclamation", "neck", "of the Champion", None, S), ("Plaza Sweeper's Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Herald's Eleventh Bow", "waist", "of the Tiger", _a("leather"), A)]),
+    "causeway": (59, [("Lieutenant's Real Nice Gloves", "hands", "of the Champion", _a("plate"), S), ("Worse-Seam Torch", "ranged", "of the Sorcerer", _w("wand"), I), ("Terrible Potato Peeler", "main_hand", "of the Tiger", _w("dagger"), A)]),
+    "last": (61, [("Seed Collector's Ring", "ring", "of the Prophet", None, H), ("Schoolteacher's Tether", "waist", "of the Champion", _a("plate"), S), ("Traveling Song Pendant", "neck", "of the Sorcerer", None, I)]),
+    "moorage": (63, [("Graduate's Ring", "ring", "of the Sorcerer", None, I), ("Trembling Gloves", "hands", "of the Tiger", _a("leather"), A), ("Missing Lesson", "off_hand", "of the Prophet", None, H)]),
+    "herald": (60, [("Short Proclamation", "neck", "of the Champion", None, S), ("Plaza Sweeper's Staff", "two_hand", "of the Sorcerer", _w("staff"), I), ("Herald's Bow Sash", "waist", "of the Tiger", _a("leather"), A)]),
 }

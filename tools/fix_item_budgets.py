@@ -70,7 +70,7 @@ NON_SHIELD_FIXES = {
     # 0.62x -> ~1.0x. Plate legs for a Warrior or Paladin; it was sized like a minor slot.
     "Sentinel's Ashen Greaves": {"strength": 10, "stamina": 8},
     # 1.34x -> ~1.0x. Caster neck.
-    "Grimtotem's Wardstone": {"intellect": 3, "stamina": 2},
+    "Grimtotem Wardstone": {"intellect": 3, "stamina": 2},
     # 1.28x -> ~1.0x. Caster ring.
     "Nightmare-Touched Signet": {"intellect": 4, "stamina": 4},
     # 0.75x -> ~1.0x. Cloth shoulders for a healer.

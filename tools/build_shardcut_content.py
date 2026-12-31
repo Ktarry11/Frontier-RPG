@@ -272,7 +272,7 @@ POOLS = {
         ("Anchor-Shard Bulwark", "off_hand", "of the Bear", ("w", "shield"), "str_physical"),
         ("Hoistfall Windcloak", "back", "of the Hunt", None, "agi_physical"),
         ("Plummet Gauntlets", "hands", "of the Eagle", ("a", "mail"), "str_int_hybrid"),
-        ("Still-Falling Orb", "off_hand", "of the Sorcerer", ("w", "tome"), "int_caster")],
+        ("Falling Star Orb", "off_hand", "of the Sorcerer", ("w", "tome"), "int_caster")],
 }
 CAVE_POOLS = {
     '"Crowbar" Dunn': [

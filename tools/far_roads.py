@@ -243,16 +243,16 @@ def _w(k):
 
 
 POOLS = {
-    "canyon": (40, [("Reversing Harness", "waist", "of the Champion", _a("mail"), S), ("Boots for Going Backwards", "feet", "of the Tiger", _a("leather"), A), ("Green Line Ring", "ring", "of the Prophet", None, H)]),
-    "angor": (47, [("Weight From the Scales", "neck", "of the Champion", None, S), ("Broken Keeper's Pen", "ranged", "of the Sorcerer", _w("wand"), I), ("Back-to-the-Wall Vest", "chest", "of the Tiger", _a("leather"), A)]),
-    "basin": (36, [("Wick-Trimmer's Hood", "head", "of the Prophet", _a("cloth"), H), ("Second Stool's Leg", "main_hand", "of the Champion", _w("mace_1h"), S), ("Waterfall Moss Wraps", "wrist", "of the Tiger", _a("leather"), A)]),
-    "bay": (41, [("Piano Wire Garrote", "neck", "of the Tiger", None, A), ("Crane-Hand's Hook", "main_hand", "of the Champion", _w("axe_1h"), S), ("The Baron's Appraisal", "off_hand", "of the Sorcerer", None, I)]),
-    "likeness": (43, [("Better One Than Yours", "two_hand", "of the Champion", _w("sword_2h"), S), ("Stage Paint Mask", "head", "of the Tiger", _a("leather"), A), ("Understudy's Robe", "chest", "of the Sorcerer", _a("cloth"), I)]),
+    "canyon": (40, [("Reversing Harness", "waist", "of the Champion", _a("mail"), S), ("Backpedaling Boots", "feet", "of the Tiger", _a("leather"), A), ("Green Line Ring", "ring", "of the Prophet", None, H)]),
+    "angor": (47, [("Scale Weight Pendant", "neck", "of the Champion", None, S), ("Broken Keeper's Pen", "ranged", "of the Sorcerer", _w("wand"), I), ("Last Stand Vest", "chest", "of the Tiger", _a("leather"), A)]),
+    "basin": (36, [("Wick Trimmer's Hood", "head", "of the Prophet", _a("cloth"), H), ("Stool Leg Club", "main_hand", "of the Champion", _w("mace_1h"), S), ("Waterfall Moss Wraps", "wrist", "of the Tiger", _a("leather"), A)]),
+    "bay": (41, [("Piano Wire Necklace", "neck", "of the Tiger", None, A), ("Crane-Hand's Hook", "main_hand", "of the Champion", _w("axe_1h"), S), ("Baron's Appraisal", "off_hand", "of the Sorcerer", None, I)]),
+    "likeness": (43, [("Bettered Greatsword", "two_hand", "of the Champion", _w("sword_2h"), S), ("Stage Paint Mask", "head", "of the Tiger", _a("leather"), A), ("Understudy's Robe", "chest", "of the Sorcerer", _a("cloth"), I)]),
     "lamp": (45, [("Keeper's Smoked Lenses", "head", "of the Sorcerer", _a("cloth"), I), ("Five-League Lantern", "off_hand", "of the Prophet", None, H), ("Second Explosion Gloves", "hands", "of the Champion", _a("mail"), S)]),
-    "wilds": (48, [("Grizzlegut's Long Look", "neck", "of the Champion", None, S), ("Fairly Won Hide", "back", "of the Tiger", _a("cloth"), A), ("Hat That Came Off", "head", "of the Prophet", _a("leather"), H)]),
-    "isildien": (49, [("Broom From the Dome", "two_hand", "of the Sorcerer", _w("staff"), I), ("Column-Setter's Pauldrons", "shoulder", "of the Champion", _a("mail"), S), ("Flower Off the Top", "ring", "of the Prophet", None, H)]),
-    "clock": (47, [("Hand of the Wrong Hour", "main_hand", "of the Tiger", _w("dagger"), A), ("Struck-Something Bell", "off_hand", "of the Prophet", None, H), ("Clockcase Leggings", "legs", "of the Champion", _a("mail"), S)]),
-    "tally": (48, [("The Ninth Along", "ranged", "of the Sorcerer", _w("wand"), I), ("Key to Your Own Door", "neck", "of the Tiger", None, A), ("Pit Gate Hammer", "main_hand", "of the Champion", _w("mace_1h"), S)]),
-    "web": (51, [("Four-Note Cord", "waist", "of the Prophet", _a("cloth"), H), ("Gloves for Holding On", "hands", "of the Tiger", _a("leather"), A), ("Thimble From the Wedding", "ring", "of the Champion", None, S)]),
-    "pylon": (53, [("Potting Trowel of the First Pylon", "main_hand", "of the Tiger", _w("dagger"), A), ("Robe With the Blue Mixed In", "chest", "of the Sorcerer", _a("cloth"), I), ("The Word for Weather", "neck", "of the Prophet", None, H)]),
+    "wilds": (48, [("Grizzlegut's Eye", "neck", "of the Champion", None, S), ("Fairly Won Hide", "back", "of the Tiger", _a("cloth"), A), ("Windblown Hat", "head", "of the Prophet", _a("leather"), H)]),
+    "isildien": (49, [("Dome Sweeper's Broom", "two_hand", "of the Sorcerer", _w("staff"), I), ("Column-Setter's Pauldrons", "shoulder", "of the Champion", _a("mail"), S), ("Mountain Flower Ring", "ring", "of the Prophet", None, H)]),
+    "clock": (47, [("Clock Hand Dagger", "main_hand", "of the Tiger", _w("dagger"), A), ("Struck Bell", "off_hand", "of the Prophet", None, H), ("Clockcase Leggings", "legs", "of the Champion", _a("mail"), S)]),
+    "tally": (48, [("Fencepost Wand", "ranged", "of the Sorcerer", _w("wand"), I), ("House Key Pendant", "neck", "of the Tiger", None, A), ("Pit Gate Hammer", "main_hand", "of the Champion", _w("mace_1h"), S)]),
+    "web": (51, [("Four-Note Cord", "waist", "of the Prophet", _a("cloth"), H), ("Firm Grip Gloves", "hands", "of the Tiger", _a("leather"), A), ("Wedding Thimble", "ring", "of the Champion", None, S)]),
+    "pylon": (53, [("Potting Trowel", "main_hand", "of the Tiger", _w("dagger"), A), ("Blue-Dyed Robe", "chest", "of the Sorcerer", _a("cloth"), I), ("Weather Charm", "neck", "of the Prophet", None, H)]),
 }

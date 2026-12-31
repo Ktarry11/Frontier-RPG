@@ -722,7 +722,7 @@ def geode():
         "Posted. You use the word too.\n\nI have spent three years explaining to this expedition that we "
         "are cataloguers and that catalogues do not provoke. Something put a warden on the inner cavity "
         "and it did not do it for the crystal's benefit."))
-    A.append(Q("hg_heartgrown", "The Last Open Space", SAEL, HG, 37, 38, "geode",
+    A.append(Q("hg_heartgrown", "Last Open Space", SAEL, HG, 37, 38, "geode",
         "The core of the Geode is the only generous room in it, and it is generous because it is the part "
         "the crystal has not finished eating. There is something growing in the middle of it that the "
         "Codex's own measurements put at a different size every quarter, always larger, and the quarter "

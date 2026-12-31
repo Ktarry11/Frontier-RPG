@@ -16,11 +16,11 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Flake That Didn't Land": [("One of Its Six Points", "main_hand", P, "dagger", "rogue_crit"), ("Collar of Standing Snow", "neck", A, None, "high_healer"), ("Leggings, Only Just Settled", "legs", A, "cloth", "arcane_crit"), ("Bracers of the Unfallen", "wrist", A, "plate", "strength_crit")],
-    "The Quiet Before the Knock": [("Gap Between Two Numbers", "main_hand", P, "staff", "high_healer"), ("Nobody Said a Word", "head", A, "mail", "hunter"), ("Wall of Held Breath", "off_hand", P, "shield", "bulwark"), ("Gauntlets of the Four Hundredth", "hands", A, "plate", "strength_crit")],
+    "The Flake That Didn't Land": [("Star Point Dagger", "main_hand", P, "dagger", "rogue_crit"), ("Collar of Standing Snow", "neck", A, None, "high_healer"), ("Settled Dust Leggings", "legs", A, "cloth", "arcane_crit"), ("Bracers of the Unfallen", "wrist", A, "plate", "strength_crit")],
+    "The Quiet Before the Knock": [("Numberless Staff", "main_hand", P, "staff", "high_healer"), ("Hood of Silence", "head", A, "mail", "hunter"), ("Wall of Held Breath", "off_hand", P, "shield", "bulwark"), ("Gauntlets of the Four Hundredth", "hands", A, "plate", "strength_crit")],
 }
 TRINKETS = {
-    "The Quiet Before the Knock": ("The Next One You Say", "s_haste", "It's a small red bead on a string. There's a great many of them on the string, and you've only got the one.",
+    "The Quiet Before the Knock": ("Unspoken Word", "s_haste", "It's a small red bead on a string. There's a great many of them on the string, and you've only got the one.",
         pct("on_weapon_swing", 12, 5, "my22_count", "Count With Me", 4, {"attack_power": 156, "haste": 47}, "Your attacks have a 12% chance to grant 156 Attack Power and 4% more haste for 4 turns. Can't happen again for 5 turns.")),
 }
 LORE = {HOLD: "They've all stood in a doorway and waited one out. Nobody's ever gone up and had a look at it from above. It isn't as if nothing's happening. It's more as if everything's just about to. You're standing in between one beat and the one that comes after, and there's a good deal more room in there than you'd have thought."}

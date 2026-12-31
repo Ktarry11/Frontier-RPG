@@ -164,9 +164,9 @@ TABLES = {
 #: rare -> its pool (name, slot, suffix, (a|w, type) or None, template)
 RARE_POOLS = {
     "Old Hammerhead": [
-        ("Hammerhead's Broken Hook", "main_hand", "of the Tiger", ("w", "dagger"), "agi_physical"),
+        ("Hammerhead's Hook", "main_hand", "of the Tiger", ("w", "dagger"), "agi_physical"),
         ("Sharkskin Ledge-Runner's Vest", "chest", "of the Monkey", ("a", "leather"), "agi_physical"),
-        ("Wall-Diver's Wrap", "waist", "of the Invoker", ("a", "cloth"), "int_caster"),
+        ("Wall-Diver's Belt", "waist", "of the Invoker", ("a", "cloth"), "int_caster"),
         ("Hammerhead Greaves", "legs", "of the Bear", ("a", "plate"), "str_physical"),
         ("Blue-Deep Coif", "head", "of the Owl", ("a", "mail"), "spi_healer")],
     "Mother Thornback": [
@@ -174,7 +174,7 @@ RARE_POOLS = {
         ("Garden-Keeper's Spaulders", "shoulder", "of the Prophet", ("a", "leather"), "spi_healer"),
         ("Thorn-Studded Handguards", "hands", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Coralbed Sabatons", "feet", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),
-        ("Mother's Thorn", "main_hand", "of the Champion", ("w", "mace_1h"), "str_physical")],
+        ("Coral Mother's Thorn", "main_hand", "of the Champion", ("w", "mace_1h"), "str_physical")],
     "Captain Nerezza": [
         ("Nerezza's Red Coral Blade", "main_hand", "of the Tiger", ("w", "sword_1h"), "agi_physical"),
         ("Captain's Crowned Cloak", "back", "of the Champion", None, "str_physical"),
@@ -183,10 +183,10 @@ RARE_POOLS = {
         ("Red Coral Bracers", "wrist", "of the Bear", ("a", "plate"), "str_physical"),
         ][:5],
     COIL: [
-        ("Spine of the Pale Shark", "main_hand", "of the Champion", ("w", "polearm"), "str_physical"),
+        ("Pale Shark Spine", "main_hand", "of the Champion", ("w", "polearm"), "str_physical"),
         ("Pale Shark's Hide", "chest", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Ghostfin Mantle", "shoulder", "of the Sorcerer", ("a", "cloth"), "int_caster"),
-        ("Tooth of the Blue", "main_hand", "of the Owl", ("w", "mace_1h"), "spi_healer"),
+        ("Blue Shark's Tooth", "main_hand", "of the Owl", ("w", "mace_1h"), "spi_healer"),
         ("Ship-Length Scale Leggings", "legs", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Pale Shark Battlegirdle", "waist", "of the Bear", ("a", "plate"), "str_physical")],
 }

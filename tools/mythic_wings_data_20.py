@@ -16,8 +16,8 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Hand That's Still Holding On": [("Glove for the Other Hand", "hands", A, "plate", "strength_crit"), ("Cuff, Tugged", "wrist", A, "cloth", "high_healer"), ("Finger-Laced Grips", "main_hand", P, "fist_weapon", "rogue_crit"), ("Arm's-Length Girdle", "waist", A, "mail", "mail_caster")],
-    "What He's Dreaming About": [("Staff of the Last Warm Evening", "main_hand", P, "staff", "high_healer"), ("Sandals, Carried", "feet", A, "leather", "rogue_crit"), ("Shell She Picked Up", "off_hand", P, "shield", "bulwark"), ("Shawl the Color of the Sky", "shoulder", A, "cloth", "arcane_crit")],
+    "The Hand That's Still Holding On": [("Single Gauntlets", "hands", A, "plate", "strength_crit"), ("Tugged Cuff", "wrist", A, "cloth", "high_healer"), ("Finger-Laced Grips", "main_hand", P, "fist_weapon", "rogue_crit"), ("Arm's-Length Girdle", "waist", A, "mail", "mail_caster")],
+    "What He's Dreaming About": [("Staff of the Last Warm Evening", "main_hand", P, "staff", "high_healer"), ("Carried Sandals", "feet", A, "leather", "rogue_crit"), ("Seashell Shield", "off_hand", P, "shield", "bulwark"), ("Sky-Blue Shawl", "shoulder", A, "cloth", "arcane_crit")],
 }
 TRINKETS = {
     "What He's Dreaming About": ("Smooth Flat Stone", "c_big", "It's a very good one. You'd get six or seven out of that. He never threw it.",

@@ -16,8 +16,8 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Very Bottom Step": [("Iron Boot-Scraper", "main_hand", P, "sword_1h", "bulwark"), ("Doormat Mantle", "shoulder", A, "leather", "rogue_crit"), ("Boots, Wiped", "feet", A, "cloth", "high_healer"), ("Letterbox Visor", "head", A, "plate", "strength_crit")],
-    "The Last Step but One": [("Everybody's Front Door", "off_hand", P, "shield", "bulwark"), ("Bishop's Plumb Line", "main_hand", P, "mace_1h", "high_healer"), ("Hod-Carrier's Harness", "chest", A, "mail", "hunter"), ("Hundred-House Cord", "waist", A, "cloth", "arcane_crit")],
+    "The Very Bottom Step": [("Boot-Scraper Blade", "main_hand", P, "sword_1h", "bulwark"), ("Doormat Mantle", "shoulder", A, "leather", "rogue_crit"), ("Wiped-Clean Boots", "feet", A, "cloth", "high_healer"), ("Letterbox Visor", "head", A, "plate", "strength_crit")],
+    "The Last Step but One": [("Village Door Shield", "off_hand", P, "shield", "bulwark"), ("Bishop's Plumb Mace", "main_hand", P, "mace_1h", "high_healer"), ("Hod-Carrier's Harness", "chest", A, "mail", "hunter"), ("Hundred-House Cord", "waist", A, "cloth", "arcane_crit")],
 }
 TRINKETS = {
     "The Last Step but One": ("Key to Number Fourteen", "c_crit", "There isn't a number fourteen. It still turns, if you hold it up in the air.",

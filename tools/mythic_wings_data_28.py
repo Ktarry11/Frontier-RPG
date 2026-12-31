@@ -27,19 +27,19 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Label-Painter, Who'd Never Seen Her": [("Palette Knife of the Tin Room", "main_hand", P, "dagger", "arcane_crit"), ("Smock With Pink on the Cuffs", "chest", A, "cloth", "healer"), ("Turpentine-Stained Gloves", "hands", A, "leather", "agility"), ("Ring of Dried Paint", "ring", A, None, "caster_crit")],
-    "The Whale on the Label": [("Key for the Largest Size", "main_hand", P, "mace_2h", "strength_crit"), ("Lid of the Largest Size", "off_hand", P, "shield", "tank"), ("Best-Quality Spaulders", "shoulder", A, "plate", "crusader"), ("Paper-Thin Leggings", "legs", A, "leather", "rogue_crit")],
+    "The Label-Painter, Who'd Never Seen Her": [("Tin Room Palette Knife", "main_hand", P, "dagger", "arcane_crit"), ("Pink-Cuffed Smock", "chest", A, "cloth", "healer"), ("Turpentine-Stained Gloves", "hands", A, "leather", "agility"), ("Ring of Dried Paint", "ring", A, None, "caster_crit")],
+    "The Whale on the Label": [("Giant's Door Key", "main_hand", P, "mace_2h", "strength_crit"), ("Largest Lid Shield", "off_hand", P, "shield", "tank"), ("Best-Quality Spaulders", "shoulder", A, "plate", "crusader"), ("Paper-Thin Leggings", "legs", A, "leather", "rogue_crit")],
     "The Organist, Who Played Her to Sleep": [("Organ-Pedal Stompers", "feet", A, "mail", "tide_healer"), ("Music Stand", "main_hand", P, "staff", "holy"), ("Page-Turner's Cuffs", "wrist", A, "cloth", "haste_caster"), ("Tuning-Pipe Pendant", "neck", A, None, "high_healer")],
-    "The Lullaby, Which Nobody Finished": [("Longest Pipe but One", "main_hand", P, "polearm", "strength_hit"), ("Hood for Nodding Off In", "head", A, "cloth", "spirit_healer"), ("Rocking-Chain Belt", "waist", A, "mail", "hunter"), ("Greaves of the Second Verse", "legs", A, "plate", "vanguard")],
-    "Number Two, Who Hasn't Finished": [("Pointer for Making Points", "main_hand", P, "wand", "caster_crit"), ("Speech Sewn Into the Lining", "back", A, "cloth", "haste_caster"), ("Lecturer's Leather Elbows", "chest", A, "leather", "rogue_crit"), ("Throat-Clearing Pendant", "neck", A, None, "healer")],
-    "Number Three, Who Asked for More Time": [("The Long Hand", "two_hand", P, "polearm", "strength_crit"), ("The Short Hand", "main_hand", P, "sword_1h", "agility"), ("Sat-Upon Legplates", "legs", A, "plate", "tank"), ("Wrap for a Long Wait", "shoulder", A, "mail", "tide_healer")],
+    "The Lullaby, Which Nobody Finished": [("Long Organ Pipe", "main_hand", P, "polearm", "strength_hit"), ("Napping Hood", "head", A, "cloth", "spirit_healer"), ("Rocking-Chain Belt", "waist", A, "mail", "hunter"), ("Greaves of the Second Verse", "legs", A, "plate", "vanguard")],
+    "Number Two, Who Hasn't Finished": [("Lecturer's Pointer", "main_hand", P, "wand", "caster_crit"), ("Speech-Lined Cloak", "back", A, "cloth", "haste_caster"), ("Lecturer's Leather Elbows", "chest", A, "leather", "rogue_crit"), ("Throat-Clearing Pendant", "neck", A, None, "healer")],
+    "Number Three, Who Asked for More Time": [("Minute Hand Spear", "two_hand", P, "polearm", "strength_crit"), ("Hour Hand Blade", "main_hand", P, "sword_1h", "agility"), ("Sat-Upon Legplates", "legs", A, "plate", "tank"), ("Long Wait Wrap", "shoulder", A, "mail", "tide_healer")],
 }
 TRINKETS = {
-    "The Whale on the Label": ("First Label, the One He Kept Back", "a_crit", "It's the only one with its eyes open.",
+    "The Whale on the Label": ("Collector's First Label", "a_crit", "It's the only one with its eyes open.",
         pct("on_crit", 16, 4, "my28_label", "Eyes Open", 3, {"attack_power": 270}, "Your critical strikes have a 16% chance to grant 270 Attack Power for 3 turns. Can't happen again for 4 turns.")),
-    "The Lullaby, Which Nobody Finished": ("Stop Marked 'Softly'", "w_big", "It's an ivory knob on a stick. If you pull it out then everybody in the room lets go of their shoulders.",
+    "The Lullaby, Which Nobody Finished": ("Soft Organ Stop", "w_big", "It's an ivory knob on a stick. If you pull it out then everybody in the room lets go of their shoulders.",
         hot("on_heal_cast", 16, 5, "my28_stop", "Softly", 5, 1.9, "Your heals have a 16% chance to go on under their breath, healing the ally again over 5 turns. Can't happen again for 5 turns.")),
-    "Number Three, Who Asked for More Time": ("Card With a 3 on It", "c_crit", "The corner's been chewed. He used to do it when he was thinking.",
+    "Number Three, Who Asked for More Time": ("Numbered Card", "c_crit", "The corner's been chewed. He used to do it when he was thinking.",
         pct("on_cast", 14, 4, "my28_three", "Just a Moment", 3, {"spell_power": 190}, "Your spells have a 14% chance to grant 190 Spell Power for 3 turns. Can't happen again for 4 turns.")),
 }
 LORE = {

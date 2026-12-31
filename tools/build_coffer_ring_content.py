@@ -222,7 +222,7 @@ POOLS = {
         ("Crystal-Dust Shroud", "chest", "of Intellect", ("a", "cloth"), "int_caster"),
         ("Gnawed Anchor Pick", "two_hand", "of the Tiger", ("w", "polearm"), "agi_physical")],
     "Tallymaster Benedek Penhallow": [
-        ("Tallymaster's Stamp", "off_hand", "of the Physician", ("w", "tome"), "spi_healer"),
+        ("Tallymaster's Ledger", "off_hand", "of the Physician", ("w", "tome"), "spi_healer"),
         ("Bonded Clerk's Gloves", "hands", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Yard-Issue Hauberk", "chest", "of the Bear", ("a", "mail"), "str_physical"),
         ("Inventory Seal Ring", "ring", "of the Eagle", None, "str_int_hybrid")],
@@ -230,7 +230,7 @@ POOLS = {
         ("Unlisted Lens", "trinket", "of the Invoker", None, "int_caster"),
         ("Packing-Straw Wraps", "wrist", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Crate-Lid Bulwark", "off_hand", "of the Bear", ("w", "shield"), "str_physical"),
-        ("Do-Not-Open Mantle", "shoulder", "of the Prophet", ("a", "mail"), "spi_healer")],
+        ("Forbidden Mantle", "shoulder", "of the Prophet", ("a", "mail"), "spi_healer")],
 }
 CAVE_POOLS = {
     "The Rim-Eater": [

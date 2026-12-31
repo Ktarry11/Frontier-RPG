@@ -237,7 +237,7 @@ def build():
         "My grandmother's town was downwind of the Nevada test site in the fifties. The government told them the "
         "clouds were safe and the cancer came twenty years later, a whole town of it.\n\nSo when something here "
         "rides the wind toward people, I kill it."))
-    A(Q("dw_too_many_eyes", "Too Many Eyes", DELGADO, 56, 56, "Watcher's",
+    A(Q("dw_too_many_eyes", "Many-Eyed Amulet", DELGADO, 56, 56, "Watcher's",
         "The Many-Eyed Crows sit along the fence posts and watch the camp, and Corporal Delgado swears they "
         "watch in shifts. The Forsaken say crows like that carry what they see back to whatever made them.",
         [k("Many-Eyed Crow", 10, DW)],

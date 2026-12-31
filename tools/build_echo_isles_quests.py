@@ -144,7 +144,7 @@ def quests():
             item("Tarna's Tideproof Waders", "legs", "of the Whale", 13,
                  "Oiled hide that has never been dry on the inside. Strangely, that is the point.",
                  "Leather Legs (Sta/Spi)", armor="leather", req=10),
-            item("Net-Weaver's Wrist-Cords", "wrist", "of the Owl", 13,
+            item("Net-Weaver's Wristcords", "wrist", "of the Owl", 13,
                  "Knotted by a woman who has had a lot of time to practise.", "Cloth Bracers (Int/Spi)",
                  armor="cloth", req=10),
         ]))
@@ -407,7 +407,7 @@ def quests():
             item("Darkspear Reclamation Circlet", "head", "of the Restorer", 18,
                  "A circlet of beaten bronze with the Darkspear mark. It was returned by the one who earned it.",
                  "Mail Helm (Healing/MP5)", armor="mail", req=14, rarity="rare"),
-            item("Witch-Doctor's Bane", "main_hand", "of the Bandit", 18,
+            item("Witch Doctor's Bane", "main_hand", "of the Bandit", 18,
                  "A slim curved knife that cuts hexes more than flesh. It does both without complaint.",
                  "Dagger (Agi/Sta/AP)", weapon="dagger", req=14, rarity="rare"),
             item("Hollow-Walker's Bulwark", "off_hand", "of Stamina", 18,
@@ -608,7 +608,7 @@ def quests():
         turn_in_text=("Dead quiet! The whistle's gone and the hounds are asleep. I haven't slept in two weeks. "
                       "I'm going to sleep for two more. Take dis, with my thanks. And my sympathies for his dogs."),
         rewards=[
-            item("Kennelmaster's Chain-Whip", "main_hand", "of the Falcon", 17,
+            item("Kennelmaster's Chain", "main_hand", "of the Falcon", 17,
                  "A length of chain and a short grip. The hounds know it by sound alone.", "Fist (Agi/Int)",
                  weapon="fist_weapon", req=13, rarity="rare"),
             item("Hound-Warden's Helm", "head", "of the Squire", 17,

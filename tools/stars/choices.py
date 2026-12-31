@@ -53,7 +53,7 @@ MADE = {
  "spell": [("By the Numbers", "g:crit_chance:3"), ("In a Hurry", "g:haste:5"), ("Raw Power", "r:spell_power:14"), ("Deep Pockets", "g:max_mana_pct:8; law:if_brim_dmg:4"), ("When It Lands", "g:crit_damage_spell:14"),
            ("Quiet Mind", "law:spell_power_from_spirit:10"), ("Body and Mind", "law:spell_power_from_stamina:3; r:stamina:6"), ("Half Price", "g:all_ability_cost_pct:7; law:refund:3"), ("Every Page", "g:all_stats_pct:3")],
  "healer": [("Raw Kindness", "r:healing_power:20"), ("In a Hurry", "g:haste:5"), ("Deep Pockets", "g:max_mana_pct:8"), ("Quiet Mind", "law:healing_power_from_spirit:10"), ("By the Numbers", "g:crit_chance:4"),
-            ("Clear Head", "law:healing_power_from_intellect:8"), ("Slow and Steady", "r:mp5:10"), ("Body and Mind", "law:healing_power_from_stamina:4; r:stamina:6"), ("Every Page", "g:all_stats_pct:3")],
+            ("Clear Head", "law:healing_power_from_intellect:8"), ("Snail Shell Pendant", "r:mp5:10"), ("Body and Mind", "law:healing_power_from_stamina:4; r:stamina:6"), ("Every Page", "g:all_stats_pct:3")],
  "tank": [("Built Heavy", "r:stamina:18"), ("Plate on Plate", "r:armor:260"), ("Weather Everything", "g:magic_damage_taken_pct:-5"), ("Big Heart", "g:max_health_pct:6"), ("Knit Fast", "r:hp5:22; g:healing_taken_pct:3"),
           ("Hide Like Oak", "law:armor_from_stamina:100"), ("Good Patient", "g:healing_taken_pct:9"), ("Every Muscle", "g:all_stats_pct:3"), ("Angry About It", "law:attack_power_from_stamina:9")],
 }

@@ -361,7 +361,7 @@ POOLS = {
         ("Emberdeep Approach Legplates", "legs", "armor", "plate", "str_int_hybrid"),
         ("Steamwoven Gloves", "hands", "armor", "cloth", "spi_healer"),
         ("Karrath's Brand", "main_hand", "weapon", "sword_1h", "str_physical"),
-        ("Ventlord's Focus", "main_hand", "weapon", "mace_1h", "spi_healer"),
+        ("Ventlord's Mace", "main_hand", "weapon", "mace_1h", "spi_healer"),
     ]),
 }
 

@@ -115,7 +115,7 @@ def quests():
         "Birds. A man dies, rises, goes to work, and the birds are robbing him. Bring me five scraps back.",
         "That's the rope. That's the salt. That's - what is that? Never mind. Good work.",
         pack(3, 1, "common", [
-            ("Scavenger's Sinew Cord", "back", "of the Wolf", "Braided from whatever the birds left behind.", "leather"),
+            ("Scavenger's Sinew Cloak", "back", "of the Wolf", "Braided from whatever the birds left behind.", "leather"),
             ("Salt-Stained Gloves", "hands", "of the Bear", "Rough cloth, stiff with salt. Itch is an acquired taste.", "cloth"),
             ("Krell's Ration Pouch Ring", "ring", "of the Eagle", "A drawstring-ring that proves even the dead hoard.", None),
         ]), "dk_stray_cull"))
@@ -395,7 +395,7 @@ def quests():
         pack(7, 5, "uncommon", [
             ("Gardener's Hat", "head", "of the Whale", "Wide-brimmed, stained, and weathered. Somebody loved this hat.", "cloth"),
             ("Seedpacket Satchel Belt", "waist", "of the Eagle", "Full of pockets, all of them empty now.", "cloth"),
-            ("Orchard-Keeper's Hoe", "main_hand", "of Strength", "A garden tool turned bludgeon.", "mace_1h"),
+            ("Orchard Hoe", "main_hand", "of Strength", "A garden tool turned bludgeon.", "mace_1h"),
         ]), "dk_orrel_thorne"))
     A(Q("dk_orrel_thorne", "Old Gaffer Thorne", ORREL, 6, 8,
         "Gaffer Thorne owned the farm. When the fire came he stayed to save the barn, and when the barn went he "
@@ -432,7 +432,7 @@ def quests():
         "Their pockets are full of paper. Paper is wonderful. Bring me four dispatches and I'll bring you the war.",
         "Hm. They plan to move on the crypt's reliquary. A patrol, a priest, a lot of banners. This is useful. Take your pick.",
         pack(6, 5, "uncommon", [
-            ("Courier's Satchel Strap", "shoulder", "of the Wolf", "A messenger's leather. Pockets inside pockets.", "leather"),
+            ("Courier's Shoulder Strap", "shoulder", "of the Wolf", "A messenger's leather. Pockets inside pockets.", "leather"),
             ("Inkstained Gloves", "hands", "of the Owl", "Cloth stained black. They smell of ledgers.", "cloth"),
             ("Forged-Seal Ring", "ring", "of the Eagle", "A stolen seal. It opens more doors than a key.", None),
         ]), "dk_verrick_halbrook"))

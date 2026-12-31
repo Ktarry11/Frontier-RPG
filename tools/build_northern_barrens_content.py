@@ -194,7 +194,7 @@ def pools():
         make("Skyreach Talons", "main_hand", "of the Falcon", 23,
              "A pair of curved harpy claws on a bone grip. They want to be thrown, and they're never quite sorry.",
              weapon_type="fist_weapon"),
-        make("Cliff-Walker's Talonguards", "feet", "of the Beast", 23,
+        make("Cliff-Walker's Talons", "feet", "of the Beast", 23,
              "Mail boots with a talon on each toe. You feel steadier in a gale, and a little predatory.",
              armor_type="mail")]
     # ---------------- named rares -------------------------------------------------------------------------------

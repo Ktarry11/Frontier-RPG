@@ -153,7 +153,7 @@ POOLS = {
         ("Crask's Key-Ring Cudgel", "main_hand", "of the Champion", ("w", "mace_1h"), "str_physical"),
         ("Turnkey's Leather Apron", "chest", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
         ("Gaol-Lamp Censer", "off_hand", "of the Physician", ("w", "tome"), "spi_healer"),
-        ("Iron Cell-Door Hinge", "ring", "of the Sorcerer", None, "int_caster")],
+        ("Cell Door Hinge Ring", "ring", "of the Sorcerer", None, "int_caster")],
     "Breaker-Captain Isolf Marrak": [
         ("Breaker-Captain's Maul", "two_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
         ("Ascendancy Breaching Gauntlets", "hands", "of the Eagle", ("a", "mail"), "str_int_hybrid"),
@@ -163,16 +163,16 @@ POOLS = {
         ("Proctor's Observation Lens", "ranged", "of the Sorcerer", ("w", "wand"), "int_caster"),
         ("Sere's Laboratory Gloves", "hands", "of the Restorer", ("a", "cloth"), "spi_healer"),
         ("Specimen-Case Girdle", "waist", "of the Defender", ("a", "plate"), "str_physical"),
-        ("Scalpel of the Study", "main_hand", "of the Assassin", ("w", "dagger"), "agi_physical")],
+        ("Study Scalpel", "main_hand", "of the Assassin", ("w", "dagger"), "agi_physical")],
     "The Hollow Warden": [
-        ("Hollow Warden's Seal", "off_hand", "of the Defender", ("w", "shield"), "str_physical"),
+        ("Hollow Warden's Shield", "off_hand", "of the Defender", ("w", "shield"), "str_physical"),
         ("Writ-Bound Bracers", "wrist", "of the Prophet", ("a", "mail"), "spi_healer"),
         ("Silence-Stone Pendant", "neck", "of the Invoker", None, "int_caster"),
         ("Sorting-Hall Greaves", "legs", "of the Hunt", ("a", "leather"), "agi_physical")],
     "The Bone-Sow": [
         ("Bone-Sow's Gnawed Tusk", "main_hand", "of the Tiger", ("w", "sword_1h"), "agi_physical"),
         ("Brood-Chewed Mantle", "shoulder", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
-        ("Gnawer-Rot Ward", "ring", "of the Physician", None, "spi_healer"),
+        ("Ratbite Ward Ring", "ring", "of the Physician", None, "spi_healer"),
         ("Warren-Dug Sabatons", "feet", "of the Champion", ("a", "plate"), "str_physical")],
     "Lord-Keeper Aubrec Thrane": [
         ("Lord-Keeper's Staff of Silences", "two_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),

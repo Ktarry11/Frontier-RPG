@@ -285,7 +285,7 @@ RARE_POOLS = {
         ("Highlord's Signal Rifle", "ranged", "of the Hunt", ("w", "gun"), "agi_physical"),
         ("Ridge-Lord's Robe", "chest", "of the Invoker", ("a", "cloth"), "int_caster")],
     "Smoldar": [
-        ("Smoldar's Smouldering Heart", "off_hand", "of the Sorcerer", ("w", "tome"), "int_caster"),
+        ("Smoldar's Smoldering Heart", "off_hand", "of the Sorcerer", ("w", "tome"), "int_caster"),
         ("Coal-Bed Treads", "feet", "of the Bear", ("a", "plate"), "str_physical"),
         ("Flare-Up Jerkin", "chest", "of the Tiger", ("a", "leather"), "agi_physical"),
         ("Ember-Lit Cuffs", "wrist", "of the Physician", ("a", "mail"), "spi_healer")],

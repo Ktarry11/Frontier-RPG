@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import slice_crafted_epics_ce as CE  # noqa: E402
 
 SHEET = "tools/icon_sheets/heroic_only_hx1.png"
-NAMED = ["Marrow-Gnawed Bracers", "Bindings of the Bound Winter", "Thunderwell Mantle", "Sallow's Boarding Cutlass",
+NAMED = ["Marrow-Gnawed Bracers", "Bindings of Bound Winter", "Thunderwell Mantle", "Sallow's Boarding Cutlass",
          "Gemcutter's Leggings", "The Founder's Signet", "Anchor-Chain Girdle", "Lord-Keeper's Quiet Hood",
          "Treads of the Bound Hierarch", "Quell's Blasting Rifle", "Hide of the Oldest Herd"]
 RESERVE = ["robe", "leather_helm", "mail_legs", "plate_chest", "cloth_shoulder", "leather_boots", "plate_legs",

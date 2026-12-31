@@ -136,7 +136,7 @@ CONVERSIONS = {
     ("Prospector's Pick-Mace", "mace_1h"):
         "ilvl 5. A pick with the point flattened - a precision tool repurposed. Already half "
         "agility.",
-    ("Orchard-Keeper's Hoe", "mace_1h"):
+    ("Orchard Hoe", "mace_1h"):
         "ilvl 7. 'A garden tool turned bludgeon' - a hoe, not a maul.",
     ("Fitz's Pick-Hammer", "mace_1h"):
         "ilvl 10. 'Half pick, half hammer.' The pick half is the precise half.",
@@ -159,7 +159,7 @@ CONVERSIONS = {
         "Already carried agility 3 beside strength 3.",
     ("Wagon-Guard Cudgel", "mace_1h"):
         "ilvl 17. 'A short iron-banded club.' Short, carried on a wagon all day.",
-    ("Hound-Tamer's Chain-Whip", "mace_1h"):
+    ("Hound-Tamer's Chain", "mace_1h"):
         "ilvl 20. 'A LIGHT chain on a leather grip.' Light, in its own text, and a houndsman's "
         "tool. Already carried agility 2.",
     ("Foreman's Bone Pick", "mace_1h"):
@@ -221,7 +221,7 @@ CONVERSIONS = {
     ("Sergeant's Marching Axe", "axe_1h"):
         "ilvl 26. 'A short axe built for crowded places. FAST, honest, and meaner than it looks.' "
         "Fast, stated.",
-    ("Bramble-Cutter", "axe_1h"):
+    ("Bramble-Cutter Axe", "axe_1h"):
         "ilvl 28. 'A short hooked blade for cutting thorn.' Short and hooked.",
     ("Barded Cleaver", "axe_1h"):
         "ilvl 31. 'Made to be worn at a canter for a whole day.' Carried on horseback - it has to "

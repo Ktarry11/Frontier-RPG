@@ -40,7 +40,7 @@ REVERED = {FID: [
      "Cut down from a clan rider's coat with the war marks picked out of it. You can still see where they were."),
     ("unc_spring_keepers_wraps", "Spring-Keeper's Wraps", "legs", "armor", "cloth", "spirit_healer", 54,
      "Woven for the ones who carry water out to the clans' wounded at night. They never seem to get wet."),
-    ("unc_unraised_guard", "Kadesh's Unraised Guard", "shoulder", "armor", "plate", "bulwark", 56,
+    ("unc_unraised_guard", "Kadesh's Spaulders", "shoulder", "armor", "plate", "bulwark", 56,
      "Heavy plate the guard at Freewater wears for standing still in, which he says is harder than fighting."),
     ("unc_moot_cowl", "Cowl of the Moot", "head", "armor", "mail", "mail_caster", 52,
      "Made for the moot Varekh wants to call, the four clans at one fire. Nobody's worn it to one yet."),
@@ -50,13 +50,13 @@ REVERED = {FID: [
      "Brakhun's best iron, which is to say it's very slightly crooked. Everyone at Freewater wears one anyway."),
 ]}
 EXALTED = {FID: [
-    ("unc_the_spear_left_standing", "The Spear Left Standing", "main_hand", "weapon", "polearm", "agility", 300,
+    ("unc_the_spear_left_standing", "Standing Spear", "main_hand", "weapon", "polearm", "agility", 300,
      "A Kolkar war spear with crystal set in the blade. It was left at the spring with its point in the ground, "
      "which is how centaur say they're ready to talk."),
     ("unc_ehrenes_waterstaff", "Ehrene's Waterstaff", "main_hand", "weapon", "staff", "high_healer", 300,
      "The staff Mother Ehrene carries the skins on, worn smooth where her hands go. She made another one when she "
      "gave this one away."),
-    ("unc_hammer_of_no_khan", "Hammer of No Khan", "main_hand", "weapon", "mace_1h", "strength_crit", 300,
+    ("unc_hammer_of_no_khan", "Khanless Hammer", "main_hand", "weapon", "mace_1h", "strength_crit", 300,
      "Brakhun beat this out of a Magram war-axe and a Gelkis spearhead, both of them taken from riders who stopped "
      "at the spring and didn't go back."),
 ]}

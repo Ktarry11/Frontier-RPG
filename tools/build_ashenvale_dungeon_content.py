@@ -201,7 +201,7 @@ def groms_pools():
         make("Brand of the Doomguard", "ring", "of the Defender", 32,
              "A hot-iron ring that has never been quite cool. It does not burn the wearer. It insists.")]
     P["Corrupted Ancient"] = [      # L30 -> 33
-        make("Heartwood of the Fallen Grove", "main_hand", "of Nature's Wrath", 33,
+        make("Fallen Grove Staff", "main_hand", "of Nature's Wrath", 33,
              "A staff of root and rot, with a heart-shaped knot at the head. It beats slowly.", weapon_type="staff"),
         make("Mantle of Twisted Boughs", "shoulder", "of the Falcon", 33,
              "Leather braided from living bark. It grows a little each time you look away.", armor_type="leather"),

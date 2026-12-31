@@ -61,7 +61,7 @@ CONVERT = {
     "Hexbreaker's Maul": (
         "mace_2h", "ilvl18 - petrified mangrove, made to unmake hexes: the druid weapon Kyle asked "
                    "for, and it was already written as one in everything but its stats"),
-    "Fenrus' Devouring Maw": (
+    "Fenrus's Devouring Maw": (
         "mace_2h", "ilvl27 - a jaw-shaped head with real teeth; a bite, not a hammer"),
     "Brontus's Horn-Hewn Greatclub": (
         "mace_2h", "ilvl27 - cut from a single giant horn"),

@@ -169,7 +169,7 @@ POOLS = {
         ("Palm-Worn Wraps", "wrist", "of the Restorer", ("a", "cloth"), "spi_healer")],
     "Grand Artificer Isembard Tolle": [
         ("Tolle's Cutting Lens", "ranged", "of the Sorcerer", ("w", "wand"), "int_caster"),
-        ("Artificer's Brace-Calipers", "main_hand", "of the Assassin", ("w", "dagger"), "agi_physical"),
+        ("Artificer's Calipers", "main_hand", "of the Assassin", ("w", "dagger"), "agi_physical"),
         ("Grand Artificer's Robes", "chest", "of the Restorer", ("a", "cloth"), "spi_healer"),
         ("Brace-Cutter's Pauldrons", "shoulder", "of the Defender", ("a", "plate"), "str_physical")],
     "Cutter-General Odalys Vantren": [

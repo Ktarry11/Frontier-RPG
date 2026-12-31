@@ -320,12 +320,12 @@ BANDS = {
 #: rare -> four (name, slot, suffix, (a|w, type) or None, template)
 RARE_POOLS = {
     "Broken Tooth": [
-        ("Broken Tooth's Jawbone", "main_hand", "of the Tiger", ("w", "mace_1h"), "agi_physical"),
+        ("Broken Tooth's Jawbone Club", "main_hand", "of the Tiger", ("w", "mace_1h"), "agi_physical"),
         ("Cackling Hide Jerkin", "chest", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Road-Dust Wraps", "wrist", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("Scavenger's Mail Boots", "feet", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
     "Rumbler": [
-        ("Rumbler's Heartstone", "neck", "of the Bear", None, "str_physical"),
+        ("Rumbler's Heartstone Pendant", "neck", "of the Bear", None, "str_physical"),
         ("Slot Canyon Greaves", "legs", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),
         ("Quaking Ground Staff", "main_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
         ("Gravel-Packed Belt", "waist", "of the Hunt", ("a", "mail"), "agi_physical")],
@@ -340,9 +340,9 @@ RARE_POOLS = {
         ("Stone-Gazed Sabatons", "feet", "of the Bear", ("a", "plate"), "str_physical"),
         ("Basilisk-Hide Hood", "head", "of the Monkey", ("a", "leather"), "agi_physical")],
     "War Golem": [
-        ("War Golem's Piston Arm", "main_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
-        ("Angor Siege Plating", "shoulder", "of the Gladiator", ("a", "plate"), "str_physical"),
-        ("Overdriven Coil", "neck", "of the Invoker", None, "int_caster"),
+        ("War Golem's Piston Hammer", "main_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
+        ("Angor Siege Pauldrons", "shoulder", "of the Gladiator", ("a", "plate"), "str_physical"),
+        ("Overcharged Coil Pendant", "neck", "of the Invoker", None, "int_caster"),
         ("Golem-Oil Leggings", "legs", "of the Physician", ("a", "leather"), "spi_healer")],
     "Anathemus": [
         ("Anathemus's Boulder Fist", "off_hand", "of the Bear", ("w", "shield"), "str_physical"),
@@ -369,7 +369,7 @@ BOSS_POOLS = {
         ("Ringside Mantle", "shoulder", "of the Invoker", ("a", "cloth"), "int_caster")],
     "Krog and Vagga, the Two Heads": [
         ("Vagga's Fire-Scorched Staff", "main_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
-        ("Krog's Head-Knocker", "main_hand", "of the Bear", ("w", "mace_2h"), "str_physical"),
+        ("Krog's Skull Knocker", "main_hand", "of the Bear", ("w", "mace_2h"), "str_physical"),
         ("Two-Headed Hauberk", "chest", "of the Hunt", ("a", "mail"), "agi_physical"),
         ("Chieftain's Ogre-Hide Boots", "feet", "of the Owl", ("a", "leather"), "spi_healer")],
     "Cinderwing": [
@@ -378,7 +378,7 @@ BOSS_POOLS = {
         ("Ember-Scale Cloak", "back", "of the Sorcerer", None, "int_caster"),
         ("Captive Drake's Band", "ring", "of the Wolf", None, "agi_int_hybrid")],
     "Flamecaller Ozrath": [
-        ("Ozrath's Brand-Iron", "ranged", "of the Invoker", ("w", "wand"), "int_caster"),
+        ("Ozrath's Branding Wand", "ranged", "of the Invoker", ("w", "wand"), "int_caster"),
         ("Heart Cavity Vestments", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("Cultist's Shadowflame Hood", "head", "of the Hunt", ("a", "mail"), "agi_physical"),
         ("Brood-Sworn Pauldrons", "shoulder", "of the Gorilla", ("a", "plate"), "str_int_hybrid")],

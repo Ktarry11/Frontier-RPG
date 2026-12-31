@@ -261,13 +261,13 @@ POOLS = {
         ("Elder's Cap", "head", "armor", "cloth", "spi_healer"),
         ("Lanternlit Jerkin", "chest", "armor", "leather", "agi_int_hybrid"),
         ("Mycelium Girdle", "waist", "armor", "mail", "agi_int_hybrid"),
-        ("Stem of the Elder", "main_hand", "weapon", "staff", "int_caster"),
+        ("Elder Stem Staff", "main_hand", "weapon", "staff", "int_caster"),
     ]),
     "The Last Lurker": (56, [
         ("Last Water Treads", "feet", "armor", "leather", "agi_physical"),
         ("Drowned Shore Legplates", "legs", "armor", "plate", "str_int_hybrid"),
         ("Stillwater Cowl", "head", "armor", "cloth", "int_caster"),
-        ("The Lurker's Hook", "main_hand", "weapon", "axe_1h", "str_physical"),
+        ("Lurker's Hook", "main_hand", "weapon", "axe_1h", "str_physical"),
     ]),
     "Foreman Durn the Castout": (56, [
         ("Old Company Breastplate", "chest", "armor", "plate", "str_physical"),
@@ -286,8 +286,8 @@ POOLS = {
         ("Royal Cell Pauldrons", "shoulder", "armor", "plate", "str_physical"),
         ("Brood-Silk Leggings", "legs", "armor", "cloth", "spi_healer"),
         ("Queen's Carapace Grips", "hands", "armor", "mail", "agi_int_hybrid"),
-        ("Zil'kesh's Ovipositor", "main_hand", "weapon", "wand", "int_caster"),
-        ("Hivemind Sceptre", "main_hand", "weapon", "mace_1h", "spi_healer"),
+        ("Zil'kesh's Stinger Wand", "main_hand", "weapon", "wand", "int_caster"),
+        ("Hivemind Scepter", "main_hand", "weapon", "mace_1h", "spi_healer"),
     ]),
 }
 

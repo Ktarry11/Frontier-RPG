@@ -87,7 +87,7 @@ ROWS = [
      {"trigger": "on_heal_cast", "chance": 10, "icd": 4, "grant_resource": {"resource": "mana", "amount": 110},
       "describe": "Your heals have a chance to draw on the Kept Light, restoring 110 mana."}),
     # ---- casters (two schools a class casts together)
-    ("The Two Seasons", "main_hand", W, "staff", "caster",
+    ("Two Seasons Staff", "main_hand", W, "staff", "caster",
      "One end is always warm and the other is always cold. Mages argue about which end is the top.",
      {"fire_spell_power": .3, "frost_spell_power": .2, "intellect": .2, "spell_penetration": .15, "haste": .15,
       "fire_resistance": 10, "frost_resistance": 10},
@@ -142,7 +142,7 @@ ROWS = [
     ("Signet of the Unkind Hand", "ring", A, None, "strength_hit",
      "A heavy iron signet. Whoever wore it before you pressed it into a lot of wax, and a lot of faces.",
      {"strength": .4, "hit_rating": .35, "attack_power": .25}, None),
-    ("The Hunter's Patience", "trinket", A, None, "agility",
+    ("Hunter's Patience", "trinket", A, None, "agility",
      "A knot of rawhide tied by a hunter who waited three days for one shot, and didn't miss it.",
      {"agility": .5, "crit_chance_physical": .5},
      dict(buff("wep_second_wind", "Second Wind", "on_weapon_swing", 8, 6, {"haste": 70}),

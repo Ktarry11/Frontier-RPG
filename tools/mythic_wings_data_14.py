@@ -16,11 +16,11 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Runner, Nearly There": [("Sandals of the Royal Road", "feet", A, "leather", "rogue_crit"), ("Conch Shell for the Next Post", "off_hand", P, "tome", "high_healer"), ("Runner's Feathered Band", "head", A, "mail", "hunter"), ("Sling-Stone Wraps", "wrist", A, "leather", "agility")],
-    "What the Salt Has Kept": [("Beam Off the Slow Room", "main_hand", P, "staff", "frost"), ("Gauntlets Grown to Fit", "hands", A, "plate", "bulwark"), ("Clear-Salt Legguards", "legs", A, "mail", "mail_caster"), ("Mantle of Four Hundred Years", "shoulder", A, "cloth", "arcane_crit")],
+    "The Runner, Nearly There": [("Sandals of the Royal Road", "feet", A, "leather", "rogue_crit"), ("Messenger's Conch", "off_hand", P, "tome", "high_healer"), ("Runner's Feathered Band", "head", A, "mail", "hunter"), ("Sling-Stone Wraps", "wrist", A, "leather", "agility")],
+    "What the Salt Has Kept": [("Loom Room Beam", "main_hand", P, "staff", "frost"), ("Living Wood Gauntlets", "hands", A, "plate", "bulwark"), ("Clear-Salt Legguards", "legs", A, "mail", "mail_caster"), ("Mantle of Four Hundred Years", "shoulder", A, "cloth", "arcane_crit")],
 }
 TRINKETS = {
-    "What the Salt Has Kept": ("Message in Knots", "a_crit", "It's a string with forty more strings tied to it. Nobody's left who can read it. She said it out loud to you, though, before she went on.",
+    "What the Salt Has Kept": ("Knotted Message Cord", "a_crit", "It's a string with forty more strings tied to it. Nobody's left who can read it. She said it out loud to you, though, before she went on.",
         pct("on_crit", 16, 4, "my14_knots", "Two Hills to Go", 3, {"attack_power": 268}, "Your critical strikes have a 16% chance to grant 268 Attack Power for 3 turns. Can't happen again for 4 turns.")),
 }
 LORE = {SLOW: "People have been crossing the salt for as long as there's been any. Most of them got to the other side. It closes over by the morning, and it doesn't make any noise about it. Eusebio's grandfather used to say that nobody's ever been lost on it. He said that it only depends on who you ask."}

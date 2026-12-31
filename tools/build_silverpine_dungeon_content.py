@@ -114,7 +114,7 @@ def pools():
            "Dalaran mail with a library's worth of tiny sigils beaten into every link.", armor_type="mail"),
         mk("Scholar's Quilted Cuffs", "wrist", "of the Mind's Eye", 25,
            "Cuffs stitched with a footnote that never ends.", armor_type="cloth"),
-        mk("Quill of the Archivist", "main_hand", "of the Sorcerer", 25,
+        mk("Archivist's Quill", "main_hand", "of the Sorcerer", 25,
            "A long feather-quill, still wet. It writes your name, and then does not stop.", weapon_type="wand"),
     ]
     P["Apothecary Helbrim"] = [            # L23 -> ilvl 26
@@ -169,7 +169,7 @@ def pools():
            "A cracked family ring. Its stone is the colour of old moonlight."),
     ]
     P["Fenrus the Devourer"] = [           # L24 -> ilvl 27
-        mk("Fenrus' Devouring Maw", "main_hand", "of the Champion", 27,
+        mk("Fenrus's Devouring Maw", "main_hand", "of the Champion", 27,
            "A two-handed maul with a jaw-shaped head. The teeth are real.", weapon_type="mace_2h"),
         mk("Crypt-Stalker's Hide Vest", "chest", "of the Hunt", 27,
            "Cured from something that fed in the crypt and did not feed lightly.", armor_type="leather"),

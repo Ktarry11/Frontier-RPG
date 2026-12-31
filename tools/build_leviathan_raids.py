@@ -183,7 +183,7 @@ from handbuilt_epic import buff as _buff, template as _template, PROC_TAKES, RES
 
 LOOT_ROWS = {
     COIL: [
-        ("Grandmother's Patience", "main_hand", W, "staff", "nature",
+        ("Grandmother Kelp Staff", "main_hand", W, "staff", "nature",
          "Cut from a stalk she'd coiled round for a hundred years. It still bends toward warm water.",
          {"nature_spell_power": .3, "arcane_spell_power": .2, "intellect": .2, "haste": .15, "spell_penetration": .15, "nature_resistance": 10},
          {"trigger": "on_damage_cast", "chance": 5, "icd": 8, "reset_cooldown": {"all": True},
@@ -310,7 +310,7 @@ LOOT_ROWS = {
          {"agility": .4, "attack_power": .35, "crit_chance_physical": .25, "frost_resistance": 8}, None),
     ],
     LURE: [
-        ("The Lure's Own Light", "off_hand", W, "tome", "arcane_crit",
+        ("Lure Light", "off_hand", W, "tome", "arcane_crit",
          "The lamp off her stalk, bound in black coral. It still glows like an Oaren saying hello.",
          {"arcane_spell_power": .25, "fire_spell_power": .2, "intellect": .25, "crit_chance_spell": .3, "arcane_resistance": 8},
          {"trigger": "on_damage_cast", "chance": 10, "icd": 3, "damage_flat": 100, "school": "arcane",
@@ -348,7 +348,7 @@ LOOT_ROWS = {
          dict(_buff("lev_borrowed_light", "Borrowed Light", "on_crit", 15, 5, {"haste": 45}),
               describe="Your critical strikes have a chance to flicker with Borrowed Light: 45 Haste Rating for 3 "
                        "turns.")),
-        ("The Second Light", "trinket", A, None, "healer",
+        ("Second Light", "trinket", A, None, "healer",
          "She had two. Nobody ever saw the second one, because everybody who did was already swimming toward it.",
          {"healing_power": .6, "mp5": .4, "arcane_resistance": 4},
          dict(_buff("lev_flicker_faster", "Flicker Faster", "on_heal_cast", 12, 5, {"haste": 60}),
@@ -382,7 +382,7 @@ LOOT_ROWS = {
                                                                                             "spell_penetration": 20}),
               describe="Your damaging spells have a chance to pull you Through the Veil: 90 spell power and 20 "
                        "spell penetration for 3 turns.")),
-        ("Trench-Ghost Visage", "head", A, "plate", "crusader",
+        ("Trench Ghost Visage", "head", A, "plate", "crusader",
          "A helm cut from the front of her skull. The eye-holes were her eye-holes.",
          {"strength": .3, "intellect": .25, "attack_power": .25, "crit_chance_physical": .2, "shadow_resistance": 8},
          {"trigger": "on_weapon_swing", "chance": 10, "icd": 2, "heal_flat": 100,
@@ -453,7 +453,7 @@ LOOT_ROWS = {
         ("Stone-Heart Girdle", "waist", A, "mail", "mail_caster",
          "Linked from the little stones it swallows to keep itself on the floor.",
          {"spell_power": .45, "intellect": .3, "crit_chance_spell": .25, "nature_resistance": 5}, None),
-        ("The Hill's Long Memory", "trinket", A, None, "bear",
+        ("Sea Hill Stone", "trinket", A, None, "bear",
          "A ring of its shell, one band for every year. Somebody stopped counting at four hundred.",
          {"stamina": .4, "dodge_rating": .35, "agility": .25, "nature_resistance": 4},
          dict(_buff("lev_old_footing", "Old Footing", "on_avoid", 15, 5, {"dodge_rating": 60}),
@@ -469,7 +469,7 @@ LOOT_ROWS = {
          {"agility": .4, "attack_power": .35, "intellect": .25, "nature_resistance": 10}, None),
     ],
     BELL: [
-        ("Clapper of the Bell Mother", "main_hand", W, "mace_1h", "healer",
+        ("Bell Mother's Clapper", "main_hand", W, "mace_1h", "healer",
          "The weight that hung in the middle of her bell. It still hums when you hold it still.",
          {"healing_power": .55, "intellect": .25, "mp5": .2, "holy_resistance": 5},
          {"trigger": "on_heal_cast", "chance": 10, "icd": 4, "smart_heal_pct": 30,
@@ -538,7 +538,7 @@ LOOT_ROWS = {
          {"stamina": .45, "parry_rating": .3, "defense_rating": .25, "fire_resistance": 8},
          {"trigger": "on_parry", "chance": 25, "icd": 2, "damage_flat": 80, "school": "fire",
           "describe": "When you parry, you have a chance to Counterpunch for 80 fire damage."}),
-        ("Sixteen-Colour Gaze", "head", A, "mail", "mail_caster",
+        ("Sixteen-Color Visor", "head", A, "mail", "mail_caster",
          "A helm set with lenses from its eyes. It sees colours nobody has names for, and so do you.",
          {"fire_spell_power": .3, "nature_spell_power": .2, "intellect": .3, "crit_chance_spell": .2, "fire_resistance": 8},
          dict(_buff("lev_every_colour", "Every Colour", "on_damage_cast", 10, 4, {"crit_chance_spell": 50}),
@@ -555,7 +555,7 @@ LOOT_ROWS = {
         ("Rainbow-Plate Bracers", "wrist", A, "mail", "tide_healer",
          "Two plates off its tail, each a different colour depending on the light.",
          {"healing_power": .5, "intellect": .3, "haste": .2, "fire_resistance": 5}, None),
-        ("The Fist's Last Strike", "trinket", A, None, "strength_crit",
+        ("Mantis Shrimp's Fist", "trinket", A, None, "strength_crit",
          "The flash it made the moment it died, caught in a twist of deepglass.",
          {"strength": .5, "crit_chance_physical": .5, "fire_resistance": 4},
          dict(_buff("lev_faster_than_sight", "Faster Than Sight", "on_weapon_swing", 10, 5, {"haste": 60}),

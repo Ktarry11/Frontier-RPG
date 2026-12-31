@@ -158,7 +158,7 @@ RAZOR_HILL_QUESTS = [
                 "label": "2H Sword (Str)"
             },
             {
-                "name": "Warlord's Coinpurse Wrap", "slot": "waist", "item_level": 9,
+                "name": "Warlord's Coinpurse Belt", "slot": "waist", "item_level": 9,
                 "rarity": "uncommon", "armor_type": "leather", "stat_template": "agi_physical",
                 "primary_stats": {"agility": 5, "stamina": 3},
                 "armor_value": 18,
@@ -324,7 +324,7 @@ DUROTAR_QUESTS = [
         "level_max": 11,
         "unique_item_defs": [
             {
-                "name": "Fireblade's Cooling Ember", "slot": "off_hand", "item_level": 10,
+                "name": "Fireblade's Ember", "slot": "off_hand", "item_level": 10,
                 "rarity": "uncommon", "weapon_type": None, "stat_template": "int_caster",
                 "primary_stats": {"intellect": 6, "spirit": 3},
                 "flavor_text": "Still warm to the touch, days later. You suspect it always will be.",
@@ -382,7 +382,7 @@ DUROTAR_QUESTS = [
         "level_max": 11,
         "unique_item_defs": [
             {
-                "name": "Gazz'uz's Unmaking", "slot": "main_hand", "item_level": 11,
+                "name": "Gazz'uz's Staff of Unmaking", "slot": "main_hand", "item_level": 11,
                 "rarity": "rare", "weapon_type": "staff", "stat_template": "int_caster",
                 "primary_stats": {"intellect": 8, "spirit": 4},
                 "weapon_damage_min": 30, "weapon_damage_max": 40, "attack_speed": 3.0,
@@ -390,7 +390,7 @@ DUROTAR_QUESTS = [
                 "label": "Staff (Int)"
             },
             {
-                "name": "Warden's Closure", "slot": "neck", "item_level": 11,
+                "name": "Warden's Clasp", "slot": "neck", "item_level": 11,
                 "rarity": "rare", "stat_template": "str_physical",
                 "primary_stats": {"strength": 5, "stamina": 6},
                 "flavor_text": "Ashgrym pressed this into your hand himself, and didn't say anything else. He didn't need to.",

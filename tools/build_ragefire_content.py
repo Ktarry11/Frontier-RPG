@@ -90,7 +90,7 @@ def pools():
     ]
     # Jergosh (L16 -> 19): cult invoker. shadow wand / healer robe / mp5 ring / caster dagger
     P["Jergosh the Invoker"] = [
-        make("Invoker's Grasp", "ranged", "of Shadow Wrath", 19,
+        make("Invoker's Wand", "ranged", "of Shadow Wrath", 19,
              "Still warm from the last Immolate it channeled.", weapon_type="wand"),
         make("Searing Blade Ritual Robes", "chest", "of the Prophet", 19,
              "A cult that answers to no orc, in a cloth that answers to nobody.", armor_type="cloth"),

@@ -272,7 +272,7 @@ TABLES = {
 #: rare or boss -> four (name, slot, suffix, (a|w, type) or None, template)
 POOLS = {
     "Old Barkjaw": [
-        ("Barkjaw's Grove-Shell", "chest", "of the Bear", ("a", "plate"), "str_physical"),
+        ("Barkjaw's Shell Breastplate", "chest", "of the Bear", ("a", "plate"), "str_physical"),
         ("Mandible Cleaver", "main_hand", "of Strength", ("w", "axe_1h"), "str_physical"),
         ("Mossgrown Treads", "feet", "of the Owl", ("a", "cloth"), "spi_healer"),
         ("Old Bark Bracers", "wrist", "of the Monkey", ("a", "leather"), "agi_physical")],
@@ -283,7 +283,7 @@ POOLS = {
         ("Sap-Stiffened Gloves", "hands", "of Intellect", ("a", "cloth"), "int_caster")],
     "The Strangler Queen": [
         ("Crown of Gold Blossoms", "head", "of the Owl", ("a", "cloth"), "spi_healer"),
-        ("Queen's Thorned Lash", "main_hand", "of the Sorcerer", ("w", "wand"), "int_caster"),
+        ("Queen's Thorned Wand", "main_hand", "of the Sorcerer", ("w", "wand"), "int_caster"),
         ("Vine-Wrapped Legguards", "legs", "of the Eagle", ("a", "mail"), "str_int_hybrid"),
         ("Strangler's Girdle", "waist", "of the Bear", ("a", "plate"), "str_physical")],
     "Overseer Valen": [

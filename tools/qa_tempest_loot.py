@@ -76,7 +76,7 @@ def main():
                                                  "Drop of Royal Amber", "Ahn'thera's Last Egg",
                                                  "Shard of the Pact", "Eye of Entropy",
                                                  "Zar'gothrax's Burning Heart",
-                                                 "Frozen Phylactery Shard", "The Family Reliquary",
+                                                 "Frozen Phylactery Shard", "Family Reliquary",
                                                  "Cannoneer's Fuse", "Deathcharger's Reins",
                                                  "Armsmaster's Whetstone"})
     if trinkets != 14:

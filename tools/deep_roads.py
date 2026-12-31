@@ -193,16 +193,16 @@ def _w(k):
 
 
 POOLS = {
-    "lagoon": (66, [("Fish Fork of the Leeward Star", "main_hand", "of the Tiger", _w("dagger"), A), ("Six Minutes Forty", "neck", "of the Prophet", None, H), ("Jetty Towel", "back", "of the Champion", _a("cloth"), S)]),
-    "lights": (66, [("Told to Mind the Edge", "ring", "of the Sorcerer", None, I), ("Glaive With the Edge Filed Off", "two_hand", "of the Champion", _w("polearm"), S), ("Four Months, Given Back", "waist", "of the Prophet", _a("mail"), H)]),
-    "vigil": (66, [("Vigil Warden's Stool Leg", "main_hand", "of the Champion", _w("mace_1h"), S), ("Bright Little Green", "off_hand", "of the Prophet", None, H), ("Fourth Mend", "chest", "of the Tiger", _a("leather"), A)]),
-    "yard": (66, [("A Try at a Gift", "ring", "of the Champion", None, S), ("Box With the Lid On", "off_hand", "of the Sorcerer", None, I), ("Nearly", "neck", "of the Tiger", None, A)]),
-    "moon": (66, [("The Same Again, Please", "neck", "of the Sorcerer", None, I), ("Paper Star Off the Moon Road", "ring", "of the Prophet", None, H), ("Boots for Standing in a Road", "feet", "of the Champion", _a("plate"), S)]),
-    "plains": (66, [("Fern-Curled Hinge", "waist", "of the Champion", _a("plate"), S), ("Lamp That Called Back", "off_hand", "of the Prophet", None, H), ("Hunter's Night Wraps", "hands", "of the Tiger", _a("leather"), A)]),
-    "stopped": (66, [("The Green Above the Water", "ranged", "of the Sorcerer", _w("wand"), I), ("Netta's Chair Cushion", "chest", "of the Prophet", _a("cloth"), H), ("Four Hundred Years Out", "ring", "of the Tiger", None, A)]),
-    "burning": (66, [("Trace of Yellow", "neck", "of the Prophet", None, H), ("Lampman's Long Pole", "two_hand", "of the Sorcerer", _w("staff"), I), ("Nightgown Under a Coat", "chest", "of the Champion", _a("mail"), S)]),
-    "drag": (66, [("The Blue Shade", "head", "of the Sorcerer", _a("cloth"), I), ("Goods, Open", "neck", "of the Champion", None, S), ("Show-of-Hands Gauntlets", "hands", "of the Tiger", _a("leather"), A)]),
-    "court": (66, [("Somebody Else's Grey Coat", "back", "of the Prophet", _a("cloth"), H), ("Ticket to Bristol", "ring", "of the Sorcerer", None, I), ("Steward's Silver Fingers", "hands", "of the Champion", _a("plate"), S)]),
-    "stew": (66, [("Bowl Kept Hot Four Days", "off_hand", "of the Prophet", None, H), ("Very Small Hat", "head", "of the Tiger", _a("leather"), A), ("Pocket Lint of the Hills", "ring", "of the Champion", None, S)]),
-    "letter": (69, [("What Was in the Envelope", "ring", "of the Champion", None, S), ("Eleventh Envelope", "off_hand", "of the Sorcerer", None, I), ("Drawer Key of Pell Quickly", "neck", "of the Prophet", None, H)]),
+    "lagoon": (66, [("Leeward Star Fish Fork", "main_hand", "of the Tiger", _w("dagger"), A), ("Racer's Stopwatch", "neck", "of the Prophet", None, H), ("Jetty Towel", "back", "of the Champion", _a("cloth"), S)]),
+    "lights": (66, [("Cliffwalker's Ring", "ring", "of the Sorcerer", None, I), ("Blunted Glaive", "two_hand", "of the Champion", _w("polearm"), S), ("Returned Prisoner's Belt", "waist", "of the Prophet", _a("mail"), H)]),
+    "vigil": (66, [("Vigil Warden's Stool Leg", "main_hand", "of the Champion", _w("mace_1h"), S), ("Green Glass Bauble", "off_hand", "of the Prophet", None, H), ("Oft-Mended Vest", "chest", "of the Tiger", _a("leather"), A)]),
+    "yard": (66, [("Handmade Gift Ring", "ring", "of the Champion", None, S), ("Sealed Box", "off_hand", "of the Sorcerer", None, I), ("Near Miss Medal", "neck", "of the Tiger", None, A)]),
+    "moon": (66, [("Tavern Regular's Token", "neck", "of the Sorcerer", None, I), ("Paper Star Ring", "ring", "of the Prophet", None, H), ("Roadside Boots", "feet", "of the Champion", _a("plate"), S)]),
+    "plains": (66, [("Fern-Hinged Belt", "waist", "of the Champion", _a("plate"), S), ("Signal Lamp", "off_hand", "of the Prophet", None, H), ("Hunter's Night Wraps", "hands", "of the Tiger", _a("leather"), A)]),
+    "stopped": (66, [("Sea-Green Wand", "ranged", "of the Sorcerer", _w("wand"), I), ("Netta's Cushion Vest", "chest", "of the Prophet", _a("cloth"), H), ("Lost Sailor's Ring", "ring", "of the Tiger", None, A)]),
+    "burning": (66, [("Yellow Thread Necklace", "neck", "of the Prophet", None, H), ("Lampman's Long Pole", "two_hand", "of the Sorcerer", _w("staff"), I), ("Nightgown Under a Coat", "chest", "of the Champion", _a("mail"), S)]),
+    "drag": (66, [("Blue Sun Visor", "head", "of the Sorcerer", _a("cloth"), I), ("Merchant's Tag", "neck", "of the Champion", None, S), ("Show-of-Hands Gauntlets", "hands", "of the Tiger", _a("leather"), A)]),
+    "court": (66, [("Borrowed Grey Coat", "back", "of the Prophet", _a("cloth"), H), ("Ticket Stub Ring", "ring", "of the Sorcerer", None, I), ("Steward's Silver Fingers", "hands", "of the Champion", _a("plate"), S)]),
+    "stew": (66, [("Hot Soup Bowl", "off_hand", "of the Prophet", None, H), ("Very Small Hat", "head", "of the Tiger", _a("leather"), A), ("Hillfolk Ring", "ring", "of the Champion", None, S)]),
+    "letter": (69, [("Enveloped Ring", "ring", "of the Champion", None, S), ("Unopened Envelope", "off_hand", "of the Sorcerer", None, I), ("Drawer Key of Pell Quickly", "neck", "of the Prophet", None, H)]),
 }

@@ -27,19 +27,19 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The One Who Knocks": [("Knuckle-Duster of the Tenth House", "main_hand", P, "fist_weapon", "agility"), ("Mittens Worn Through at the Knuckle", "hands", A, "cloth", "shadow"), ("Boots With Snow Down Them", "feet", A, "leather", "healer"), ("Collar Turned Up", "shoulder", A, "plate", "strength_hit")],
-    "The Door That's Never Been Opened": [("Door-Bar of the Last House", "main_hand", P, "mace_2h", "strength_crit"), ("Iron Latch-Plate", "off_hand", P, "shield", "vanguard"), ("Cloak Off Their Coat-Hook", "back", A, None, "caster_crit"), ("Helm With One Lit Window", "head", A, "mail", "mail_caster")],
-    "The Dog Who Dug It": [("Collar With the Name Worn Off", "neck", A, None, "agility"), ("Legguards With Mud to the Knee", "legs", A, "mail", "hunter"), ("Gloves for Digging", "hands", A, "leather", "bear"), ("Girdle He'd Have Buried", "waist", A, "cloth", "fire")],
-    "The First One They Ever Put In": [("Spear He Took In With Him", "main_hand", P, "polearm", "strength_haste"), ("Robe Gone Blue With Flowers", "chest", A, "cloth", "spirit_healer"), ("Ring of Plaited Grass", "ring", A, None, "haste_caster"), ("Bracers Nobody's Seen Before", "wrist", A, "plate", "tank")],
-    "The Hound Who's Had All of Them": [("Marrowbone, Cracked", "main_hand", P, "mace_1h", "strength_haste"), ("Shoulderguards With Toothmarks", "shoulder", A, "leather", "rogue_crit"), ("Belt of Dropped Rinds", "waist", A, "mail", "tide_healer"), ("Slippers He Never Got Round To", "feet", A, "cloth", "arcane_crit")],
-    "What's Been Holding On to Their Ankles": [("Hook for a Giant's Bootlace", "main_hand", P, "dagger", "rogue_crit"), ("Greaves With Finger-Marks", "feet", A, "plate", "bulwark"), ("Hauberk From Under the Hem", "chest", A, "mail", "storm"), ("Wristwraps That Pull", "wrist", A, "cloth", "holy")],
+    "The One Who Knocks": [("Knuckle-Duster of the Tenth House", "main_hand", P, "fist_weapon", "agility"), ("Knuckle-Worn Mittens", "hands", A, "cloth", "shadow"), ("Snow-Filled Boots", "feet", A, "leather", "healer"), ("Turned-Up Collar", "shoulder", A, "plate", "strength_hit")],
+    "The Door That's Never Been Opened": [("Last House Door-Bar", "main_hand", P, "mace_2h", "strength_crit"), ("Iron Latch-Plate Shield", "off_hand", P, "shield", "vanguard"), ("Cloak Off Their Coat-Hook", "back", A, None, "caster_crit"), ("Lit Window Helm", "head", A, "mail", "mail_caster")],
+    "The Dog Who Dug It": [("Nameless Dog Collar", "neck", A, None, "agility"), ("Muddy Legguards", "legs", A, "mail", "hunter"), ("Digging Gloves", "hands", A, "leather", "bear"), ("Buried Treasure Girdle", "waist", A, "cloth", "fire")],
+    "The First One They Ever Put In": [("Lost Explorer's Spear", "main_hand", P, "polearm", "strength_haste"), ("Blue Flower Robe", "chest", A, "cloth", "spirit_healer"), ("Ring of Plaited Grass", "ring", A, None, "haste_caster"), ("Unfamiliar Bracers", "wrist", A, "plate", "tank")],
+    "The Hound Who's Had All of Them": [("Cracked Marrowbone", "main_hand", P, "mace_1h", "strength_haste"), ("Bite-Marked Shoulderguards", "shoulder", A, "leather", "rogue_crit"), ("Belt of Dropped Rinds", "waist", A, "mail", "tide_healer"), ("Unworn Slippers", "feet", A, "cloth", "arcane_crit")],
+    "What's Been Holding On to Their Ankles": [("Giant's Bootlace Hook", "main_hand", P, "dagger", "rogue_crit"), ("Finger-Marked Sabatons", "feet", A, "plate", "bulwark"), ("Underskirt Hauberk", "chest", A, "mail", "storm"), ("Tugging Wristwraps", "wrist", A, "cloth", "holy")],
 }
 TRINKETS = {
-    "The Door That's Never Been Opened": ("Key to the Last House", "t_dodge", "It fits. You've turned it, and you've heard the bolts go back, and you've not gone in.",
+    "The Door That's Never Been Opened": ("Last House Key", "t_dodge", "It fits. You've turned it, and you've heard the bolts go back, and you've not gone in.",
         pct("on_damage_taken", 12, 5, "my25_key", "Bolted Behind You", 4, {"armor_pct": 14}, "When you're struck you have a 12% chance to have the door shut on it: 14% more armor for 4 turns. Can't happen again for 5 turns.")),
     "The First One They Ever Put In": ("Dog's First Bone", "a_crit", "He buried it here before he buried anybody. He'd be pleased if you threw it.",
         pct("on_crit", 16, 4, "my25_bone", "Good Boy", 3, {"attack_power": 270}, "Your critical strikes have a 16% chance to grant 270 Attack Power for 3 turns. Can't happen again for 4 turns.")),
-    "What's Been Holding On to Their Ankles": ("Somebody's Left Bootlace", "s_big", "It's nine feet long, and it's still tied. Every so often there's a tug on it.",
+    "What's Been Holding On to Their Ankles": ("Left Bootlace", "s_big", "It's nine feet long, and it's still tied. Every so often there's a tug on it.",
         pct("on_weapon_swing", 12, 5, "my25_lace", "Up You Get", 4, {"attack_power": 156, "haste": 47}, "Your attacks have a 12% chance to grant 156 Attack Power and 4% more haste for 4 turns. Can't happen again for 5 turns.")),
 }
 LORE = {

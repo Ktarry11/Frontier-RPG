@@ -172,7 +172,7 @@ POOLS = {
         ("Powder-Stained Robe", "chest", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Charge-Crimper's Belt", "waist", "of the Owl", ("a", "leather"), "agi_int_hybrid")],
     "The Old Faceter": [
-        ("Faceting Arm", "two_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
+        ("Gemcutter's Maul", "two_hand", "of the Champion", ("w", "mace_2h"), "str_physical"),
         ("Clutch-Wire Bracers", "wrist", "of the Restorer", ("a", "cloth"), "spi_healer"),
         ("Polished Plate Sabatons", "feet", "of the Defender", ("a", "plate"), "str_physical"),
         ("Wheel-Housing Coif", "head", "of the Hunt", ("a", "mail"), "agi_physical")],

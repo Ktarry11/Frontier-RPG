@@ -2,7 +2,7 @@
 Hand-built: the mythic wings of Thunvald's four far countries (docs/mythic_design.md, 28 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE PATTERN FLOOR (196x160), The Linkworks. You cast a link from a pattern, and this is it, laid out on the floor. It's two of them, one through the other.
-    The Office    The First Link, right round    Where They Cross (1 The Pattern-Maker, Who Only Did Small Ones)    The Second Link    The Flaw (2 The Link That Cracked)
+    The Office    The First Link, right round    Crossed Belts (1 The Pattern-Maker, Who Only Did Small Ones)    The Second Link    The Flaw (2 The Link That Cracked)
 WHAT IT'S DREAMING ABOUT (190x176), The Unlit. It's the longest night that there's ever been, and it's having a nap, and it's having a very nice dream.
     The Edge of the Blanket    The Hay Meadow (1 The Sheep It's Been Counting)    The Brook    The Orchard    The Middle of the Afternoon (2 The Summer It Dreams About)
 THE WARDENS' ROOM (184x164), The Last Hut. Everybody who's been to the top has drawn a picture of it, and somebody's taken every one of them off them, and kept it.

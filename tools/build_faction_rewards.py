@@ -98,7 +98,7 @@ REVERED = {
          "A deep red cowl with a reading lens sewn into the brim."),
         ("cc_codex_bound_gloves", "Codex-Bound Gloves", "hands", "armor", "cloth", "precise_caster", 48,
          "Ink-stained to the knuckle. The Codex counts that as a qualification."),
-        ("cc_marginalia_of_the_deep", "Marginalia of the Deep", "off_hand", "weapon", "tome", "healer", 58,
+        ("cc_marginalia_of_the_deep", "Notes from the Deep", "off_hand", "weapon", "tome", "healer", 58,
          "Notes in the margins of a book nobody has finished. Some of them are answers."),
         ("cc_bastion_warden_girdle", "Bastion Warden's Girdle", "waist", "armor", "plate", "tank", 52,
          "Worn by the blood elves who hold the Bastion's stair against whatever climbs it."),
@@ -258,7 +258,7 @@ EXALTED = {
     "steamwheedle_cartel": [
         ("sc_profit_margin", "Profit Margin", "main_hand", "weapon", "dagger", "feral", 285,
          "A goblin's knife, thin and very sharp. It's the margin you don't see that does the damage."),
-        ("sc_the_neutrality_clause", "The Neutrality Clause", "off_hand", "weapon", "shield", "shield_tank", 280,
+        ("sc_the_neutrality_clause", "Neutrality Shield", "off_hand", "weapon", "shield", "shield_tank", 280,
          "A goblin tower shield with the Cartel's terms painted on the front. Breaking them is extra."),
         ("sc_arbiters_cloak", "Cartel Arbiter's Cloak", "back", "armor", "cloth", "caster_crit", 250,
          "Worn by the goblins who settle disputes on the quay. Nobody argues twice."),
@@ -280,7 +280,7 @@ EXALTED = {
          "Sea-blue and heavy with salt. The only deep-water harbour left, on your shoulders."),
     ],
     "the_ashclaim": [
-        ("ac_thanes_claim", "Thane's Claim", "main_hand", "weapon", "mace_2h", "strength", 350,
+        ("ac_thanes_claim", "Thane's Claim Maul", "main_hand", "weapon", "mace_2h", "strength", 350,
          "A Dark Iron warhammer with the deed to Khaz Varun engraved down the haft."),
         ("ac_firebrand_scepter", "Firebrand Scepter", "main_hand", "weapon", "mace_1h", "fire", 295,
          "Cast from scoria and Dark Iron. It's warm in the hand and hot at the head."),
@@ -288,7 +288,7 @@ EXALTED = {
          "A chip of Khaz Varun's gate on a chain. Whoever holds the gate holds the hall."),
     ],
     "emerald_reclamation": [
-        ("er_moonboughs_gift", "Moonbough's Gift", "ring", "armor", None, "healer", 255,
+        ("er_moonboughs_gift", "Moonbough Band", "ring", "armor", None, "healer", 255,
          "A ring of living wood, grown around a moonstone by the Arch Druid's own hand."),
         ("er_glaive_of_the_fel_line", "Glaive of the Fel Line", "main_hand", "weapon", "polearm", "agility",
          330, "A Sentinel's war glaive. The Fel Line moves north a little every week, and this is why."),

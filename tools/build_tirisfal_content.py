@@ -314,7 +314,7 @@ def pools():
            "Hooded, hungry, and faintly warm.", armor_type="cloth"),
     ]
     P["Interrogator Vishas"] = [         # L12 -> ilvl 15
-        mk("Vishas' Branding Iron", "main_hand", "of the Hierophant", 15,
+        mk("Vishas's Branding Iron", "main_hand", "of the Hierophant", 15,
            "The head is shaped like the Crusade's sunburst. The reason is not pleasant.", weapon_type="mace_1h"),
         mk("Interrogator's Black Coat", "chest", "of the Assassin", 15,
            "Leather, buckled to the throat. It does not creak when he walks.", armor_type="leather"),

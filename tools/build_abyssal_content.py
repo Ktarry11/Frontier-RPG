@@ -130,7 +130,7 @@ def pools():
     """
     return {
         "The First Down": [
-            mk("First-Down Goad", "main_hand", "of the Bear", 49,
+            mk("Drover's Goad", "main_hand", "of the Bear", 49,
                "Still in the hand it was in. The hand came up with it.", weapon_type="polearm"),
             mk("Harness-Scarred Breastplate", "chest", "of the Bear", 49,
                "Four years in a hole and the buckles still work.", armor_type="plate"),
@@ -140,7 +140,7 @@ def pools():
                "The date scratched inside is the season the shallow wells went."),
         ],
         "Axleback": [
-            mk("Axleback's Hauling Chain", "main_hand", "of the Bear", 49,
+            mk("Axleback's Chain Maul", "main_hand", "of the Bear", 49,
                "Dragged out of a pit with a cart still attached to the other end.",
                weapon_type="mace_2h"),
             mk("Cartfall Hide Jerkin", "chest", "of the Monkey", 49,
@@ -152,7 +152,7 @@ def pools():
                "Everything a hole throws up ends up in a ring round it.", armor_type="cloth"),
         ],
         "The Wide Sink Mother": [
-            mk("Brood-Mother's Shearing Limb", "main_hand", "of the Assassin", 50,
+            mk("Brood-Mother's Claw", "main_hand", "of the Assassin", 50,
                "Articulated. It should not be, and it is.", weapon_type="fist_weapon"),
             mk("Hollowed Carapace Guard", "shoulder", "of the Bear", 50,
                "Shell plate off something that only came up because the floor went down.",
@@ -163,7 +163,7 @@ def pools():
                "Thin, curved, and sharper than they have any right to be.", armor_type="mail"),
         ],
         "Glasswall Warden": [
-            mk("Annealed Wall-Shard", "main_hand", "of the Sorcerer", 50,
+            mk("Glazed Bone Wand", "main_hand", "of the Sorcerer", 50,
                "Sand fused into glass where something very hot came up through it.",
                weapon_type="wand"),
             mk("Glasswall Plate", "chest", "of the Bear", 50,
@@ -185,10 +185,10 @@ def pools():
                "It pulls, and there is nothing to pull with.", armor_type="leather"),
         ],
         "Longcollapse": [
-            mk("Longcollapse Sweeper", "main_hand", "of the Bear", 51,
+            mk("Longcollapse Greataxe", "main_hand", "of the Bear", 51,
                "Twenty-two tiles of ground went in one afternoon and this was under it.",
                weapon_type="axe_2h"),
-            mk("Nothing-Left-Standing Girdle", "waist", "of the Bear", 51,
+            mk("Girdle of the Fallen City", "waist", "of the Bear", 51,
                "The longest hole on the map and the newest.", armor_type="plate"),
             mk("Collapse-Walker's Leggings", "legs", "of the Bear", 51,
                "You can walk the length of that one and never be more than a step from the edge.",

@@ -473,7 +473,7 @@ def build():
         "Slow and warm in the grove, quick and bright in the beds, and in pulses on the terraces. That's three "
         "registers, and I'd guessed two. Halia owes me a drink, and she knows it.", zone=GARD,
         nxt="cw_the_word_for_home"))
-    a(Q("cw_the_word_for_home", "The Word for Home", OWUSU, "Homeword",
+    a(Q("cw_the_word_for_home", "Homecoming Ring", OWUSU, "Homeword",
         "There's one word I can't read, and it's on every old carving the Oaren have, from the grove to the "
         "Marches. The Oaren won't say it aloud, or glow it, or tell me what it means. The Throne Sentinels on the "
         "Crowned Way are carved all over with it, under the Court's eels. If I had chips of the carving to put side "

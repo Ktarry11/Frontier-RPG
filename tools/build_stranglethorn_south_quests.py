@@ -946,7 +946,7 @@ def boards():
         "not see you leave. That part was never a joke and it is the only protection either of us has.",
         requires_quests=["bb_what_the_vine_keeps"]))
 
-    A.append(Q("bb_marlas_question", "A Long Way Down in the World", MARLA, BB, 39, 40, "spit",
+    A.append(Q("bb_marlas_question", "Drop-Off Blade in the World", MARLA, BB, 39, 40, "spit",
         "Keeper Marla asked you a question over a bowl of crab and then let you walk out without "
         "answering it, which she has been annoyed with herself about for a fortnight.\n\nShe is not "
         "going to let it happen twice. There is a table inside, away from the rail, and there is "

@@ -117,7 +117,7 @@ def pools():
     ]
     # ---- Thunder Ridge rare: Rumblejaw (L12 -> ilvl 15): tank / caster 2H / healer mail / plate
     P["Rumblejaw"] = [
-        make("Rumblejaw's Slab", "off_hand", "of Stamina", 15,
+        make("Rumblejaw's Slab Shield", "off_hand", "of Stamina", 15,
              "A plate of fused ridge-stone. Rattles, faintly, when something big walks by.",
              weapon_type="shield"),
         make("Thunderbitten Staff", "main_hand", "of the Invoker", 15,
@@ -147,7 +147,7 @@ def pools():
     ]
     # ---- Rocktusk Farm rare: Matron Sowbelly (L10 -> ilvl 13): tank 1H / healer cloth / trinket / plate hands
     P["Matron Sowbelly"] = [
-        make("Farmyard Tenderiser", "main_hand", "of the Soldier", 13,
+        make("Farmyard Tenderizer", "main_hand", "of the Soldier", 13,
              "A fence-post with ideas. The Matron had opinions about fences.",
              weapon_type="mace_1h"),
         make("Sowbelly's Silk Shawl", "shoulder", "of the Prophet", 13,
@@ -156,7 +156,7 @@ def pools():
         make("Matron's Ear-Tag", "trinket", "of the Defender", 13,
              "Iron, numbered, and still warm. She was number one.",
              ),
-        make("Trough-Scrapers", "hands", "of the Champion", 13,
+        make("Trough-Scraper Gauntlets", "hands", "of the Champion", 13,
              "Plate gauntlets, dented in a way that only makes sense if you have met the Matron.",
              armor_type="plate"),
     ]
@@ -171,7 +171,7 @@ def pools():
         make("Tidewrack Wristwraps", "wrist", "of the Tactician", 14,
              "Dry-rotted netting, enchanted by someone with a long memory of drowning.",
              armor_type="cloth"),
-        make("Pearl of the Net-Cutter", "neck", "of the Archmage", 14,
+        make("Net-Cutter's Pearl", "neck", "of the Archmage", 14,
              "Pried from a clam that took it personally.",
              ),
     ]

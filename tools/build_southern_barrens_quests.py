@@ -311,7 +311,7 @@ def quests():
          "I know that sounds obvious. It's not, if you've met a dwarf."),
         ("Five charges, all intact. I'm impressed. Don't tell anyone I said so. Take this."),
         [R(22, "Fuse-Cutter's Gloves", "hands", "of the Duelist", "Thin leather, thick insulation. Made for people who do delicate work near explosives.", "leather"),
-         R(22, "Sapper's Powder-Horn", "neck", "of the Sorcerer", "A brass horn on a chain. It never explodes. It threatens to."),
+         R(22, "Sapper's Powder Horn", "neck", "of the Sorcerer", "A brass horn on a chain. It never explodes. It threatens to."),
          R(22, "Blast-Blackened Mail Hood", "head", "of the Wolf", "Scorched mail with a leather liner. It remembers every explosion, and forgives none.", "mail")],
         nxt="sb_ironvein"))
     a(Q("sb_ironvein", "Sergeant Ironvein", G, 23,
@@ -490,7 +490,7 @@ def quests():
          "Be quick, and keep your back to the wall. The wall is mostly thorn."),
         ("Eight spears, six whips, and all your fingers. You'll do. Take this. We're going deeper."),
         [R(25, "Thornwatch Scout's Vest", "chest", "of the Falcon", "Quilted hide with thorn-guards sewn into the shoulders. It smells of the hill and of Oggra's tobacco.", "leather"),
-         R(25, "Bramble-Cutter", "main_hand", "of the Squire", "A short hooked blade for cutting thorn, and, if need be, quilboar.", "axe_1h"),
+         R(25, "Bramble-Cutter Axe", "main_hand", "of the Squire", "A short hooked blade for cutting thorn, and, if need be, quilboar.", "axe_1h"),
          R(25, "Gatekeeper's Bone Ring", "ring", "of the Eagle", "A ring of carved bone. The Spearhide who owned it was no longer using it.")],
         nxt="sb_seed_and_thorn", xp=1560, gold=5500))
     a(Q("sb_seed_and_thorn", "Seed and Thorn", G, 26,

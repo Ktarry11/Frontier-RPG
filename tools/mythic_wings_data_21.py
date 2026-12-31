@@ -16,11 +16,11 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "Your Own Two Feet": [("Boots on the Other Foot", "feet", A, "plate", "strength_crit"), ("Step You Were About to Take", "main_hand", P, "dagger", "rogue_crit"), ("Slippers, Sole Side Up", "feet", A, "cloth", "high_healer"), ("Matching Belt", "waist", A, "mail", "hunter")],
-    "The Sun, From Behind": [("Longest Hour of the Day", "main_hand", P, "sword_2h", "strength_crit"), ("Broad-Brimmed Hat", "head", A, "cloth", "arcane_crit"), ("Shield You Can See Through", "off_hand", P, "shield", "bulwark"), ("Vest of Dry Gold Grass", "chest", A, "leather", "rogue_crit")],
+    "Your Own Two Feet": [("Swapped Boots", "feet", A, "plate", "strength_crit"), ("Missing Step Dagger", "main_hand", P, "dagger", "rogue_crit"), ("Upturned Slippers", "feet", A, "cloth", "high_healer"), ("Matching Belt", "waist", A, "mail", "hunter")],
+    "The Sun, From Behind": [("Midsummer Greatsword", "main_hand", P, "sword_2h", "strength_crit"), ("Broad-Brimmed Hat", "head", A, "cloth", "arcane_crit"), ("See-Through Shield", "off_hand", P, "shield", "bulwark"), ("Vest of Dry Gold Grass", "chest", A, "leather", "rogue_crit")],
 }
 TRINKETS = {
-    "The Sun, From Behind": ("Small Patch of Shade", "t_dodge", "You keep it folded up in your pocket. It's the only one in there.",
+    "The Sun, From Behind": ("Scrap of Shade", "t_dodge", "You keep it folded up in your pocket. It's the only one in there.",
         pct("on_damage_taken", 12, 5, "my21_shade", "Out of the Sun", 4, {"armor_pct": 14}, "When you're struck you have a 12% chance to step into the shade: 14% more armor for 4 turns. Can't happen again for 5 turns.")),
 }
 LORE = {NOON: "It's what the sun looks like from the back. They can all see it from the Other Crossroads, if they know where to stand. It's a small bright crack, a very long way down, and nobody goes. The light comes through people here, and it goes on through the floor, and it's the only place in either of the worlds where you're by yourself."}

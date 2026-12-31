@@ -183,7 +183,7 @@ RARE_POOLS = {
         ("Court-Forged Gauntlets", "hands", "of the Bear", ("a", "plate"), "str_physical"),
         ("Eel-Crest Hauberk", "chest", "of the Tiger", ("a", "mail"), "agi_physical")],
     COIL: [
-        ("Grandmother's Patience", "main_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
+        ("Grandmother Kelp Staff", "main_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
         ("Coilscale Battleplate", "chest", "of the Champion", ("a", "plate"), "str_physical"),
         ("Fang of the Coil", "main_hand", "of the Tiger", ("w", "dagger"), "agi_physical"),
         ("Coil-Hide Leggings", "legs", "of the Owl", ("a", "leather"), "spi_healer"),

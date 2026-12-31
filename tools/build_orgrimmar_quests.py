@@ -147,7 +147,7 @@ def quests():
         turn_in_text=("The circle is broken. Then the debt is paid, at least in part. Take it - a better warlock than "
                       "I was used to carry it. I would be pleased if you were better than either of us."),
         rewards=[
-            item("Binder's Grimoire", "main_hand", "of the Necromancer", 18,
+            item("Binder's Grimoire Staff", "main_hand", "of the Necromancer", 18,
                  "A cracked spine, warm pages. The marginalia is not in a language the living use.",
                  "Staff (Int/Sta/Hit)", weapon="staff", req=15, rarity="rare"),
             item("Voidtouched Robes", "chest", "of the Void", 18,
@@ -232,7 +232,7 @@ def quests():
             item("Apothecary's Mending Mantle", "shoulder", "of the Hierophant", 17,
                  "Smells of lavender and tincture. The knots hold - they have been tested.",
                  "Cloth Shoulders (Healing/Spi/Sta)", armor="cloth", req=14, rarity="rare"),
-            item("Zhurra's Kris, Reforged", "main_hand", "of the Tactician", 17,
+            item("Zhurra's Reforged Kris", "main_hand", "of the Tactician", 17,
                  "A blade cleaned of its work. It still remembers its work.", "Dagger (Int/Hit/SP)",
                  weapon="dagger", req=14, rarity="rare"),
             item("Vial-Bandolier", "waist", "of the Physician", 17,

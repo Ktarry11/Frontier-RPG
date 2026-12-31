@@ -245,7 +245,7 @@ def pools():
              "Loops for every tool, and a pocket for the paperwork nobody wanted to read.",
              armor_type="mail")]
     P["Sergeant Ironvein"] = [          # L23 -> 26  keep sergeant: shield / plate boots / tank ring
-        make("Ironvein's Rampart", "off_hand", "of the Defender", 26,
+        make("Ironvein's Rampart Shield", "off_hand", "of the Defender", 26,
              "A kite shield in dwarven steel. The dent at the top is where a general threw something.",
              weapon_type="shield"),
         make("Keep-Marcher's Sabatons", "feet", "of the Bastion", 26,

@@ -197,13 +197,13 @@ def _w(k):
 
 
 POOLS = {
-    "ash": (25, [("Lamp From the Fork of the Ash", "off_hand", "of the Prophet", None, H), ("Hat Held in Both Hands", "head", "of the Champion", _a("mail"), S), ("Six Hundred and Eleven Rings", "ring", "of the Tiger", None, A)]),
-    "mill": (26, [("Waders From the Mill Dam", "feet", "of the Champion", _a("mail"), S), ("Drawn Line of the Middle", "waist", "of the Sorcerer", _a("cloth"), I), ("Passed-Plank Gloves", "hands", "of the Tiger", _a("leather"), A)]),
-    "deed": (29, [("Vaun's Folded Spectacles", "head", "of the Sorcerer", _a("cloth"), I), ("Mace From Behind the Desk", "main_hand", "of the Prophet", _w("mace_1h"), H), ("Hired Man's Good Coat", "chest", "of the Tiger", _a("leather"), A)]),
-    "rim": (30, [("Blue Cloth Off the Left Horn", "neck", "of the Prophet", None, H), ("Bee in Thirty Miles of Ash", "ring", "of the Sorcerer", None, I), ("Cup-Bearer's Breastplate", "chest", "of the Champion", _a("mail"), S)]),
-    "needles": (34, [("Third-Span Climbing Boots", "feet", "of the Tiger", _a("leather"), A), ("Straightened-Nail Hammer", "main_hand", "of the Champion", _w("mace_1h"), S), ("Spillage", "neck", "of the Prophet", None, H)]),
-    "spring": (37, [("Warm-by-Noon Stone", "ring", "of the Prophet", None, H), ("Greaves of a Bad Watch", "legs", "of the Champion", _a("mail"), S), ("Cloak From Beside His Fire", "back", "of the Tiger", _a("cloth"), A)]),
-    "moor": (33, [("The Last One That He Threw", "two_hand", "of the Champion", _w("axe_2h"), S), ("Pencil for Eighty-Three", "ranged", "of the Sorcerer", _w("wand"), I), ("Goat-Bell Necklace", "neck", "of the Tiger", None, A)]),
-    "ring": (36, [("Vacancy Withdrawn", "off_hand", "of the Sorcerer", None, I), ("Dunmog's Water Yoke", "shoulder", "of the Champion", _a("mail"), S), ("Quiet After the Ring", "ring", "of the Prophet", None, H)]),
-    "harbor": (35, [("Left in the Tub by the Door", "main_hand", "of the Tiger", _w("sword_1h"), A), ("Thursday Apron", "chest", "of the Prophet", _a("cloth"), H), ("Coal-Box Gauntlets", "hands", "of the Champion", _a("mail"), S)]),
+    "ash": (25, [("Ash Fork Lamp", "off_hand", "of the Prophet", None, H), ("Humble Hat", "head", "of the Champion", _a("mail"), S), ("Six Hundred and Eleven Rings", "ring", "of the Tiger", None, A)]),
+    "mill": (26, [("Mill Dam Waders", "feet", "of the Champion", _a("mail"), S), ("Chalk Line Belt", "waist", "of the Sorcerer", _a("cloth"), I), ("Passed-Plank Gloves", "hands", "of the Tiger", _a("leather"), A)]),
+    "deed": (29, [("Vaun's Folded Spectacles", "head", "of the Sorcerer", _a("cloth"), I), ("Desk Sergeant's Mace", "main_hand", "of the Prophet", _w("mace_1h"), H), ("Hired Man's Good Coat", "chest", "of the Tiger", _a("leather"), A)]),
+    "rim": (30, [("Blue Cloth Necklace", "neck", "of the Prophet", None, H), ("Ash Bee Ring", "ring", "of the Sorcerer", None, I), ("Cup-Bearer's Breastplate", "chest", "of the Champion", _a("mail"), S)]),
+    "needles": (34, [("Third-Span Climbing Boots", "feet", "of the Tiger", _a("leather"), A), ("Straightened-Nail Hammer", "main_hand", "of the Champion", _w("mace_1h"), S), ("Ink-Spill Pendant", "neck", "of the Prophet", None, H)]),
+    "spring": (37, [("Noonstone Ring", "ring", "of the Prophet", None, H), ("Greaves of a Bad Watch", "legs", "of the Champion", _a("mail"), S), ("Campfire Cloak", "back", "of the Tiger", _a("cloth"), A)]),
+    "moor": (33, [("Last Thrown Greataxe", "two_hand", "of the Champion", _w("axe_2h"), S), ("Numbered Pencil Wand", "ranged", "of the Sorcerer", _w("wand"), I), ("Goat-Bell Necklace", "neck", "of the Tiger", None, A)]),
+    "ring": (36, [("No Vacancy Sign", "off_hand", "of the Sorcerer", None, I), ("Dunmog's Water Yoke", "shoulder", "of the Champion", _a("mail"), S), ("Quiet Bell Ring", "ring", "of the Prophet", None, H)]),
+    "harbor": (35, [("Umbrella Stand Sword", "main_hand", "of the Tiger", _w("sword_1h"), A), ("Thursday Apron", "chest", "of the Prophet", _a("cloth"), H), ("Coal-Box Gauntlets", "hands", "of the Champion", _a("mail"), S)]),
 }

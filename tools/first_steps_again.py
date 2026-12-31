@@ -278,12 +278,12 @@ def _w(k):
 
 
 POOLS = {
-    "valley": (6, [("Elder Kuraw's First Bracers", "wrist", "of the Bear", _a("mail"), S), ("Warm-Rock Sandals", "feet", "of the Monkey", _a("leather"), A), ("Bead That Smells of Iron", "neck", "of the Eagle", None, I)]),
-    "grave": (6, [("Whatever Was in His Pocket", "ring", "of the Owl", None, H), ("Third-Step Boots", "feet", "of the Bear", _a("mail"), S), ("Gloves From the Top Step", "hands", "of the Eagle", _a("cloth"), I)]),
-    "reach": (6, [("Scarf for Somebody Going a Long Way", "back", "of the Monkey", _a("cloth"), A), ("Book About Drainage", "off_hand", "of the Eagle", None, I), ("Student's Knotted Belt", "waist", "of the Owl", _a("cloth"), H)]),
-    "shore": (6, [("Left on the Stone", "neck", "of the Owl", None, H), ("Barrow-Quiet Leggings", "legs", "of the Monkey", _a("leather"), A), ("Sentinel's Borrowed Shield", "off_hand", "of the Bear", _w("shield"), S)]),
-    "hill": (11, [("Grandmother's Spare Shawl", "back", "of the Prophet", _a("cloth"), H), ("Belt With the Pots Written on It", "waist", "of the Champion", _a("mail"), S), ("Soup-Pot Lid", "off_hand", "of the Defender", _w("shield"), S)]),
-    "brill": (11, [("The Captain's Gate-Watch Ring", "ring", "of the Tiger", None, A), ("Wolf-Fence Gauntlets", "hands", "of the Champion", _a("mail"), S), ("Hood for a Long Night on the Gate", "head", "of the Sorcerer", _a("cloth"), I)]),
-    "anchor": (11, [("From Allwen to Fenn", "neck", "of the Prophet", None, H), ("Ninth-Reading Boots", "feet", "of the Tiger", _a("leather"), A), ("Chainwalk Tether", "waist", "of the Sorcerer", _a("cloth"), I)]),
-    "rest": (11, [("Mask at the Back of the Cupboard", "head", "of the Tiger", _a("leather"), A), ("Coat From Over the Stable", "chest", "of the Prophet", _a("cloth"), H), ("Blade You'd Forgotten About", "main_hand", "of the Champion", _w("sword_1h"), S)]),
+    "valley": (6, [("Elder Kuraw's First Bracers", "wrist", "of the Bear", _a("mail"), S), ("Warm-Rock Sandals", "feet", "of the Monkey", _a("leather"), A), ("Iron Bead Necklace", "neck", "of the Eagle", None, I)]),
+    "grave": (6, [("Pocketed Ring", "ring", "of the Owl", None, H), ("Third-Step Boots", "feet", "of the Bear", _a("mail"), S), ("Stairway Gloves", "hands", "of the Eagle", _a("cloth"), I)]),
+    "reach": (6, [("Traveler's Farewell Scarf", "back", "of the Monkey", _a("cloth"), A), ("Book About Drainage", "off_hand", "of the Eagle", None, I), ("Student's Knotted Belt", "waist", "of the Owl", _a("cloth"), H)]),
+    "shore": (6, [("Offering Stone Pendant", "neck", "of the Owl", None, H), ("Barrow-Quiet Leggings", "legs", "of the Monkey", _a("leather"), A), ("Sentinel's Borrowed Shield", "off_hand", "of the Bear", _w("shield"), S)]),
+    "hill": (11, [("Grandmother's Spare Shawl", "back", "of the Prophet", _a("cloth"), H), ("Potter's Tally Belt", "waist", "of the Champion", _a("mail"), S), ("Soup Pot Lid", "off_hand", "of the Defender", _w("shield"), S)]),
+    "brill": (11, [("The Captain's Gate-Watch Ring", "ring", "of the Tiger", None, A), ("Wolf-Fence Gauntlets", "hands", "of the Champion", _a("mail"), S), ("Gate Guard's Hood", "head", "of the Sorcerer", _a("cloth"), I)]),
+    "anchor": (11, [("Allwen's Locket", "neck", "of the Prophet", None, H), ("Ninth-Reading Boots", "feet", "of the Tiger", _a("leather"), A), ("Chainwalk Tether Belt", "waist", "of the Sorcerer", _a("cloth"), I)]),
+    "rest": (11, [("Cupboard Mask", "head", "of the Tiger", _a("leather"), A), ("Stablehand's Coat", "chest", "of the Prophet", _a("cloth"), H), ("Forgotten Blade", "main_hand", "of the Champion", _w("sword_1h"), S)]),
 }

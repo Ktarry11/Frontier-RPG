@@ -184,7 +184,7 @@ POOLS = {
     "Hask'zar the Scarred": (56, [
         ("Scar-Forged Breastplate", "chest", "armor", "plate", "str_physical"),
         ("Fel Line Sentry Boots", "feet", "armor", "mail", "agi_physical"),
-        ("Brand of the Scarred", "main_hand", "weapon", "dagger", "int_caster"),
+        ("Dagger of the Scarred", "main_hand", "weapon", "dagger", "int_caster"),
         ("Hask'zar's Burning Whip", "main_hand", "weapon", "axe_1h", "str_physical"),
     ]),
 }

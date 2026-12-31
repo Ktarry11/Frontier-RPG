@@ -219,7 +219,7 @@ POOLS = {
         ("Frostwarden's Glaive", "main_hand", "of the Champion", ("w", "polearm"), "str_physical"),
         ("Warden-Rune Bracers", "wrist", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Gatekeeper's Scaled Boots", "feet", "of the Hunt", ("a", "mail"), "agi_physical"),
-        ("Ward of the Frozen Gate", "neck", "of the Owl", None, "spi_healer")],
+        ("Frozen Gate Ward", "neck", "of the Owl", None, "spi_healer")],
     "The Shardmother": [
         ("Shardmother's Core", "off_hand", "of the Invoker", ("w", "tome"), "int_caster"),
         ("Crystal-Grown Pauldrons", "shoulder", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),

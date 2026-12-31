@@ -227,7 +227,7 @@ def west_pools():
         "Old Icehide": [
             mk("Shepherd's Yew Longbow", "ranged", "of the Monkey", 27,
                "The shepherd got one shot away. The tracks say it was not enough.", weapon_type="bow"),
-            mk("Yeti-Tooth Gouger", "main_hand", "of the Monkey", 27,
+            mk("Yeti Tooth Dagger", "main_hand", "of the Monkey", 27,
                "A tooth the size of a forearm, lashed to a haft.", weapon_type="dagger"),
             mk("Pasture-Walker's Boots", "feet", "of Agility", 27,
                "The ram tracks stop here. So did the shepherd.", armor_type="leather"),
@@ -241,7 +241,7 @@ def west_pools():
                "Scales overlapping the wrong way, like a fish turned inside out.", armor_type="leather"),
             mk("Daggerspine Siren's Sash", "waist", "of the Owl", 28,
                "Kelp-fibre, woven wet and never dried.", armor_type="cloth"),
-            mk("Strand-Drowned Pearl", "neck", "of the Owl", 28,
+            mk("Drowned Strand Pearl", "neck", "of the Owl", 28,
                "Grey, and warm, which a pearl should not be."),
         ],
         "Bosun Harlow": [
@@ -271,11 +271,11 @@ def west_pools():
                "Lacquer-hard, and the colour of windfall apples.", armor_type="leather"),
             mk("Hive-Warden's Veil", "head", "of the Owl", 28,
                "Gauze and wire. It did not save the orchardist.", armor_type="cloth"),
-            mk("Royal Jelly Phial", "trinket", "of the Whale", 28,
+            mk("Royal Jelly Vial", "trinket", "of the Whale", 28,
                "Sealed with wax. Faintly, it hums."),
         ],
         "Overseer Ashlan Silvervein": [
-            mk("Silvervein Overseer's Mattock", "main_hand", "of Strength", 29,
+            mk("Silvervein Mattock", "main_hand", "of Strength", 29,
                "Silver in the head, which is a waste, and he knew it.", weapon_type="mace_2h"),
             mk("Azurelode Mail Hauberk", "chest", "of the Bear", 29,
                "Rings cut from the seam itself, blue in the lamplight.", armor_type="mail"),
@@ -291,7 +291,7 @@ def west_pools():
                "The leather took the heat so the hands did not. Mostly.", armor_type="leather"),
             mk("Kobold Foreman's Candle", "trinket", "of the Owl", 28,
                "He did take the candle. That was the whole problem."),
-            mk("Pump-House Sparkrod", "main_hand", "of the Owl", 28,
+            mk("Pumphouse Sparkwand", "main_hand", "of the Owl", 28,
                "Kobolds used it to light the gas. Down there, it still sparks.", weapon_type="wand"),
         ],
         "Deepmuck": [
@@ -410,7 +410,7 @@ def east_pools():
                "The key is long gone. The habit of wearing it was not."),
         ],
         "Houndmaster Sable": [
-            mk("Houndmaster's Barbed Lash", "main_hand", "of the Monkey", 31,
+            mk("Houndmaster's Barbed Claw", "main_hand", "of the Monkey", 31,
                "The hounds learned it faster than the recruits did.", weapon_type="fist_weapon"),
             mk("Kennelmaster's Studded Hide", "chest", "of Agility", 31,
                "Bite marks, inside and out.", armor_type="leather"),

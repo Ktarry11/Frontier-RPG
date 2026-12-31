@@ -116,7 +116,7 @@ def pools():
                "The stave held. Everything that was wrapped around it did not.", weapon_type="bow"),
             mk("Drowned Shelf Wrappings", "chest", "of the Sorcerer", 37,
                "Still laced the way he laced them, and still on him.", armor_type="cloth"),
-            mk("Nobody-Came-Down Greaves", "legs", "of the Bear", 37,
+            mk("Lost Expedition Greaves", "legs", "of the Bear", 37,
                "They knew where he fell. That was never the problem.", armor_type="plate"),
         ],
         "Veilspeaker Zul'Rath": [

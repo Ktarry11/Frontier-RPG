@@ -16,11 +16,11 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Gardener's Shadow": [("Gardening Gloves, Eighty Years Old", "hands", A, "leather", "rogue_crit"), ("Kneeler", "legs", A, "plate", "bulwark"), ("Hat With a Hole for the Sun", "head", A, "cloth", "high_healer"), ("Twine Belt", "waist", A, "mail", "hunter")],
-    "The Seed, Which Has Its Own Ideas": [("Very First Leaf", "off_hand", P, "shield", "bulwark"), ("Seed-Coat", "chest", A, "leather", "rogue_crit"), ("Staff That's Still Deciding", "main_hand", P, "staff", "arcane_crit"), ("Mantle of New Bark", "shoulder", A, "mail", "mail_caster")],
+    "The Gardener's Shadow": [("Old Gardening Gloves", "hands", A, "leather", "rogue_crit"), ("Kneeler's Leggings", "legs", A, "plate", "bulwark"), ("Skylight Hat", "head", A, "cloth", "high_healer"), ("Twine Belt", "waist", A, "mail", "hunter")],
+    "The Seed, Which Has Its Own Ideas": [("First Leaf Shield", "off_hand", P, "shield", "bulwark"), ("Seed-Coat", "chest", A, "leather", "rogue_crit"), ("Shifting Staff", "main_hand", P, "staff", "arcane_crit"), ("Mantle of New Bark", "shoulder", A, "mail", "mail_caster")],
 }
 TRINKETS = {
-    "The Seed, Which Has Its Own Ideas": ("Acorn, Point Up", "t_health", "You've put it in your pocket the other way round four times, and it's always turned over.",
+    "The Seed, Which Has Its Own Ideas": ("Balanced Acorn", "t_health", "You've put it in your pocket the other way round four times, and it's always turned over.",
         pct("on_damage_taken", 12, 5, "my18_acorn", "Stands Up Straight", 4, {"armor_pct": 14}, "When you're struck you have a 12% chance to stand up straight: 14% more armor for 4 turns. Can't happen again for 5 turns.")),
 }
 LORE = {NEXT: "If a tree grows down, and there's another one next to it, then they meet at the bottom. There are four of them here with their heads together. Somebody's been coming down to keep it tidy. She'd always say that she was only going to the shops."}

@@ -221,7 +221,7 @@ POOLS = {
         ("Cold Anvil Pauldrons", "shoulder", "of the Defender", ("a", "plate"), "str_physical"),
         ("Chain-Smith's Gloves", "hands", "of the Prophet", ("a", "cloth"), "spi_healer")],
     "Queen Asvra the Frostcrowned": [
-        ("Frostcrown Sceptre", "main_hand", "of the Sorcerer", ("w", "mace_1h"), "int_caster"),
+        ("Frostcrown Scepter", "main_hand", "of the Sorcerer", ("w", "mace_1h"), "int_caster"),
         ("Queen's Glacier Train", "back", "of the Restorer", None, "spi_healer"),
         ("Throne-Guard Breastplate", "chest", "of the Champion", ("a", "plate"), "str_physical"),
         ("Asvra's Hunting Bow", "ranged", "of the Hunt", ("w", "bow"), "agi_physical")],

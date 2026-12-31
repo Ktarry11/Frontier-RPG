@@ -420,25 +420,25 @@ def build(Q, k, explore, fetch, deliver, carry):
 #: (tools/caverns_quests.py FINALES): made by hand, item level 67
 FINALES = {
     "cv_a_ribbon_on_the_bell": [
-        ("Bell-Clapper", "main_hand", "mace_1h", "t_parry", "It rang once, and everybody in the lodge put down their spoons."), ("Selwen's Rope", "waist", "leather", "a_crithit", "She wore it round her for a week, in case the sea remembered."),
+        ("Iron Bell Clapper", "main_hand", "mace_1h", "t_parry", "It rang once, and everybody in the lodge put down their spoons."), ("Selwen's Rope", "waist", "leather", "a_crithit", "She wore it round her for a week, in case the sea remembered."),
         ("Shawl of the Last Evening", "back", "cloth", "w_mp5", "It's warm from the sun, and it always will be."), ("Glass-Walker's Boots", "feet", "mail", "h_haste", "Keep moving, that's all they want."), ("Sea-Glass Signet", "ring", "accessory", "c_hit", "Somebody said 'one more minute'.")],
     "cv_a_very_good_year": [
-        ("Alderman's Sash", "waist", "cloth", "c_crit", "It was let out a good many times, and then it was let out again."), ("Truncheon, Confiscated", "main_hand", "mace_1h", "w_haste", "It's been cleaned."), ("Desk Sergeant's Breastplate", "chest", "plate", "t_health", "It's got a pen holder."),
-        ("Ten-Minute Joke", "neck", "accessory", "a_haste", "It's about the Governor. You had to be there."), ("Highway Robber's Leggings", "legs", "leather", "a_pen", "Nobody'd thought of it for a thousand years.")],
+        ("Alderman's Sash", "waist", "cloth", "c_crit", "It was let out a good many times, and then it was let out again."), ("Confiscated Truncheon", "main_hand", "mace_1h", "w_haste", "It's been cleaned."), ("Desk Sergeant's Breastplate", "chest", "plate", "t_health", "It's got a pen holder."),
+        ("Jester's Pendant", "neck", "accessory", "a_haste", "It's about the Governor. You had to be there."), ("Highway Robber's Leggings", "legs", "leather", "a_pen", "Nobody'd thought of it for a thousand years.")],
     "cv_quieter_than_it_should_be": [
-        ("Pool-Sweeper", "main_hand", "staff", "w_crit", "It's a broom. He'd want you to use it."), ("Torn-Ear's Mantle", "shoulder", "leather", "a_big", "She slept under the apple trees."), ("Beekeeper's Veil", "head", "mail", "h_both", "You can hear them in it, if you're quiet."),
+        ("Pool Sweeper's Staff", "main_hand", "staff", "w_crit", "It's a broom. He'd want you to use it."), ("Torn-Ear's Mantle", "shoulder", "leather", "a_big", "She slept under the apple trees."), ("Beekeeper's Veil", "head", "mail", "h_both", "You can hear them in it, if you're quiet."),
         ("Thoma's Wet Boots", "feet", "cloth", "c_haste", "He takes them off, by the pool."), ("Wall-Watch Shield", "off_hand", "shield", "t_dodge", "It was left leaning on the wall, squared up.")],
     "cv_her_bowl": [
-        ("Mother Halka's Good Spoon", "off_hand", "tome", "w_pure", "It's a book of recipes, really. There's a spoon in it to keep the place."), ("Packed for the Road", "back", "cloth", "a_crit", "She knew it when she saw her girl's face."),
-        ("Best Spear on the Street", "main_hand", "polearm", "a_penhaste", "Rekka left it by the door so that she'd have to come back for it."), ("Banner-Cloth Gloves", "hands", "plate", "p_big", "They were a flag, and they're much more use now.")],
+        ("Mother Halka's Good Spoon", "off_hand", "tome", "w_pure", "It's a book of recipes, really. There's a spoon in it to keep the place."), ("Packed Bedroll", "back", "cloth", "a_crit", "She knew it when she saw her girl's face."),
+        ("Champion's Street Spear", "main_hand", "polearm", "a_penhaste", "Rekka left it by the door so that she'd have to come back for it."), ("Banner-Cloth Gloves", "hands", "plate", "p_big", "They were a flag, and they're much more use now.")],
     "cv_the_terms": [
-        ("The Ninth Clause", "ring", "accessory", "c_shfr", "It's in the same size of writing as the rest."), ("Valcourt's Robes of Office", "chest", "cloth", "c_bighaste", "He's kept them pressed. He can't think why."), ("What Was Spilled", "main_hand", "sword_1h", "s_haste", "It was a poetic sort of a phrase."),
-        ("Signatory's Gauntlets", "hands", "plate", "t_block", "There's a mark on the right thumb that won't come off."), ("Three Nights' Reading", "head", "leather", "w_crit", "There must have been a word.")],
+        ("Ninth Clause Signet", "ring", "accessory", "c_shfr", "It's in the same size of writing as the rest."), ("Valcourt's Robes of Office", "chest", "cloth", "c_bighaste", "He's kept them pressed. He can't think why."), ("Bloodspill Blade", "main_hand", "sword_1h", "s_haste", "It was a poetic sort of a phrase."),
+        ("Signatory's Gauntlets", "hands", "plate", "t_block", "There's a mark on the right thumb that won't come off."), ("Scholar's Reading Cap", "head", "leather", "w_crit", "There must have been a word.")],
 }
 EPIC_FINALE = ("cv_worth_turning_round_for", [
-    ("Boots on the Good Carpet", "feet", "leather", "a_bighaste", "You left every door open behind you."),
-    ("The Best Glasses, Broken", "off_hand", "tome", "c_big", "There were twelve. She'll have counted."),
-    ("What She Was Humming", "neck", "accessory", "any_healmp", "He's got it in his head now, and he's furious."),
-    ("On Her List", "shoulder", "plate", "s_bighit", "It's a very long list, and she's in no hurry."),
-    ("Looked Up For", "ring", "accessory", "any_tank", "It went cold at the other end of the house."),
+    ("Polished Hall Boots", "feet", "leather", "a_bighaste", "You left every door open behind you."),
+    ("Broken Spectacles Case", "off_hand", "tome", "c_big", "There were twelve. She'll have counted."),
+    ("Music Box Locket", "neck", "accessory", "any_healmp", "He's got it in his head now, and he's furious."),
+    ("Quartermaster's Shoulders", "shoulder", "plate", "s_bighit", "It's a very long list, and she's in no hurry."),
+    ("Stargazer's Band", "ring", "accessory", "any_tank", "It went cold at the other end of the house."),
 ])

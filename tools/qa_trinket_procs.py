@@ -137,7 +137,7 @@ def check_load():
     print("\n3. load")
     from entities.item import Item
     items = {}
-    for name in ("The Unbanked Fire", "Running-Dry Charm", "Articles of the Southsea"):
+    for name in ("Unbanked Ember", "Running-Dry Charm", "Articles of the Southsea"):
         item, path = build(name)
         if item is None:
             fail(f"{name}: not found in any loot table")
@@ -235,9 +235,9 @@ def check_fire(items):
     print("\n5. fire")
 
     # The Unbanked Fire - a real damaging spell, through Ability.use.
-    if "The Unbanked Fire" in items:
+    if "Unbanked Ember" in items:
         c = hero("Mage")
-        wear(c, certain(items["The Unbanked Fire"]))
+        wear(c, certain(items["Unbanked Ember"]))
         foe, engine = fight(c)
         c.current_mana = c.mana
         before = c.combat_spell_power  # what casts see (entities/power_scale.py)
@@ -252,21 +252,21 @@ def check_fire(items):
             if foe.current_health < hp:
                 break
         else:
-            fail("The Unbanked Fire: 40 Frostbolts and not one landed - the rig, not the trinket")
+            fail("Unbanked Ember: 40 Frostbolts and not one landed - the rig, not the trinket")
         blaze = [e for e in c.active_effects if e.effect_id == "unbanked_fire_blaze"]
         if not blaze:
-            fail("The Unbanked Fire: a damaging spell landed and Uninsured Blaze never appeared")
+            fail("Unbanked Ember: a damaging spell landed and Uninsured Blaze never appeared")
         elif abs((c.combat_spell_power - before) - 40 * __import__("combat.world_curve", fromlist=["x"]).world_scale(c.level)) > 0.6 * __import__("combat.world_curve", fromlist=["x"]).world_scale(c.level):
             # The sheet shows the item scale since 15 Nov (40 reads as 75); combat sees 40 x the world curve at the
             # wearer's level (combat/world_curve.py, the same day), like every other source of spell power.
-            fail(f"The Unbanked Fire: spell power moved by {c.combat_spell_power - before:.1f} in combat, expected "
+            fail(f"Unbanked Ember: spell power moved by {c.combat_spell_power - before:.1f} in combat, expected "
                  f"40 x the world curve")
         else:
-            ok(f"The Unbanked Fire: Frostbolt lands, Uninsured Blaze adds 40 spell power "
+            ok(f"Unbanked Ember: Frostbolt lands, Uninsured Blaze adds 40 spell power "
                f"({before} -> {c.spell_power})")
         # The internal cooldown is real: a second spell straight after must not refresh it.
         if not item_effects(c) or item_effects(c)[0].proc_icd_remaining <= 0:
-            fail("The Unbanked Fire: fired with no internal cooldown set")
+            fail("Unbanked Ember: fired with no internal cooldown set")
 
     # Running-Dry Charm - a real hit, through take_damage.
     if "Running-Dry Charm" in items:

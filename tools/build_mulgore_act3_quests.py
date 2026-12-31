@@ -111,7 +111,7 @@ REWARDS = {
          "The hammer that drove the last spike. It still rings if you tap it on stone."),
     ]),
     "mq3_the_midwife_of_hooks": (70, [
-        ("The Midwife's Delivering Hook", "main_hand", "weapon", "fist_weapon", "assassin",
+        ("Midwife's Hook", "main_hand", "weapon", "fist_weapon", "assassin",
          "Shaped for drawing things up out of the ground, and very good at it."),
         ("Cord of the Last Delivery", "waist", "armor", "cloth", "shadow",
          "Knotted from what she wore. Nothing climbed out of the pit after you took it."),

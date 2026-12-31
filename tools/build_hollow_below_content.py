@@ -242,7 +242,7 @@ POOLS = {
     "Kharzul the Unburied": [
         ("Kharzul's Barrow Lance", "two_hand", "of the Executioner", ("w", "polearm"), "str_physical"),
         ("Unburied Warlord's Girdle", "waist", "of the Dawn", ("a", "plate"), "spi_healer"),
-        ("Old Kraal Hexbinder", "main_hand", "of the Witchfire", ("w", "dagger"), "int_caster"),
+        ("Kraal Hexbinder's Knife", "main_hand", "of the Witchfire", ("w", "dagger"), "int_caster"),
         ("Rider's Barrow Cloak", "back", "of the Hunt", None, "agi_int_hybrid")],
     "Spiritcaller Yorga": [
         ("Spiritcaller's Well-Staff", "two_hand", "of the Wellspring", ("w", "staff"), "spi_healer"),
@@ -275,7 +275,7 @@ POOLS = {
         ("Tharaz's Sunken Crown", "head", "of the Gladiator", ("a", "plate"), "str_physical"),
         ("Court Silks of the First City", "chest", "of the Invoker", ("a", "cloth"), "int_caster"),
         ("Royal Lancer's Leggings", "legs", "of the Sharpshooter", ("a", "mail"), "agi_physical"),
-        ("Sceptre of the Forgotten King", "main_hand", "of the Dawn", ("w", "mace_1h"), "spi_healer")],
+        ("Forgotten King's Scepter", "main_hand", "of the Dawn", ("w", "mace_1h"), "spi_healer")],
     "The Blackened Oracle": [
         ("Blackened Oracle's Veil", "head", "of the Void", ("a", "cloth"), "int_caster"),
         ("Black Mirror Buckler", "off_hand", "of the Physician", ("w", "shield"), "spi_healer"),

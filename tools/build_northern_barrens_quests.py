@@ -127,7 +127,7 @@ def quests():
         ("The captain's down, and the beach is ours again. Come back in a week; there'll be a drink with your name on it."),
         [R(16, "Saltspray's Tricorn", "head", "of the Duelist", "A battered pirate hat, still damp. It's taller than it looks.", "leather"),
          R(16, "Beachmaster's Grudge-Blade", "main_hand", "of the Champion", "A heavy cutlass. It's a pirate's. It doesn't care whose pocket it's in.", "sword_1h"),
-         R(16, "Harbour-Keeper's Seal", "neck", "of the Whale", "A brass pendant with a cannon stamped on it. Cold to the touch, warm to the conscience."),
+         R(16, "Harborkeeper's Seal", "neck", "of the Whale", "A brass pendant with a cannon stamped on it. Cold to the touch, warm to the conscience."),
          R(16, "Southsea Buccaneer's Pistol", "ranged", "of the Bandit", "A flintlock with a stolen engraving. It has fewer opinions than its former owner.", "gun")],
         xp=1080, gold=4200, span=3))
 
@@ -141,7 +141,7 @@ def quests():
         ("They circle first and bite after. Keep your back to something solid. A cliff, a tent, anything."),
         ("They've stopped howling. I never realised how much of the night they filled. Take this."),
         [R(17, "Oasis Scout's Leather Cap", "head", "of the Wolf", "Sun-bleached leather with a flap for the neck. It smells strongly of dog.", "leather"),
-         R(17, "Hound-Tamer's Chain-Whip", "main_hand", "of the Beast", "A light chain on a leather grip. Excellent for persuading things that bite.", "mace_1h"),
+         R(17, "Hound-Tamer's Chain", "main_hand", "of the Beast", "A light chain on a leather grip. Excellent for persuading things that bite.", "mace_1h"),
          R(17, "Watcher's Dust-Wrap", "wrist", "of the Eagle", "Cloth wrapping against grit. You'll never lose track of your own hands again.", "cloth")],
         nxt="nb_curved_blades"))
     a(Q("nb_curved_blades", "Curved Blades", G, 17,
@@ -567,7 +567,7 @@ def quests():
          "fight her with the whole flock watching."),
         ("The Matriarch's dead. The roost is silent, and the earth is quiet. I'll sing the spirits home. "
          "Take this, and my thanks."),
-        [R(20, "Matriarch's Down-Mantle", "shoulder", "of the Restorer", "A soft white mantle woven from the Matriarch's own down. It hums with a lullaby.", "cloth"),
+        [R(20, "Matriarch's Down Mantle", "shoulder", "of the Restorer", "A soft white mantle woven from the Matriarch's own down. It hums with a lullaby.", "cloth"),
          R(20, "Roost-Breaker's Maul", "main_hand", "of the Gladiator", "A heavy two-handed maul with a nest-twig handle. It's rough, but it hits.", "mace_2h"),
          R(20, "Gorge-Warden's Greaves", "legs", "of the Bastion", "Mail greaves with feathered trim. They keep you steady on a cliff.", "mail"),
          R(20, "Earthcaller's Eagle-Eye Amulet", "neck", "of the Eagle", "A carved eagle of grey stone. Its eyes glow faintly when something circles above.")],

@@ -411,7 +411,7 @@ BOSS_POOLS = {
         ("Stone-Stare Hood", "head", "of the Tiger", ("a", "leather"), "agi_physical"),
         ("Toppled Warden's Girdle", "waist", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
     "The Horse Queen": [
-        ("Horse Queen's Bridle-Whip", "main_hand", "of the Monkey", ("w", "sword_1h"), "agi_physical"),
+        ("Horse Queen's Bridle Blade", "main_hand", "of the Monkey", ("w", "sword_1h"), "agi_physical"),
         ("Stampede Greaves", "feet", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),
         ("Buried Rider's Mantle", "shoulder", "of the Invoker", ("a", "cloth"), "int_caster"),
         ("Grave-Horse Leggings", "legs", "of the Hunt", ("a", "mail"), "agi_physical")],
@@ -419,7 +419,7 @@ BOSS_POOLS = {
         ("Tarqitai's Golden Lance", "main_hand", "of the Champion", ("w", "polearm"), "str_physical"),
         ("Gilded Rider's Coat", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("First Rider's Bow", "ranged", "of the Tiger", ("w", "bow"), "agi_physical"),
-        ("Old Kings' Gold Torque", "neck", "of the Sorcerer", None, "int_caster")],
+        ("Old King's Gold Torc", "neck", "of the Sorcerer", None, "int_caster")],
     "Scaldmaw the Clutchkeeper": [
         ("Scaldmaw Scale Spaulders", "shoulder", "of the Bear", ("a", "plate"), "str_physical"),
         ("Clutchkeeper's Wraps", "wrist", "of the Physician", ("a", "cloth"), "spi_healer"),
@@ -434,7 +434,7 @@ BOSS_POOLS = {
         ("Vaelathra's Black Fang", "main_hand", "of the Sorcerer", ("w", "dagger"), "int_caster"),
         ("Brood Mother's Scale Breastplate", "chest", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),
         ("Clutch-Burned Treads", "feet", "of the Monkey", ("a", "leather"), "agi_physical"),
-        ("Heart of the Scorch", "neck", "of the Owl", None, "spi_healer")],
+        ("Scorched Heart Pendant", "neck", "of the Owl", None, "spi_healer")],
 }
 
 #: gathering for the three maps (tools/qa_gathering_legality.py holds the tiers to the band)

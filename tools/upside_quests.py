@@ -164,7 +164,7 @@ QUESTS = [
       "Take a big breath. An' don' let it help you.",
       "It let go? It come down off de ceilin'?\n\nI went back in dis mornin'. It's sittin' on de bottom now, or on de top. It give me a little wave. I been t'inkin' about it. I say to it, 'Maybe you was right, mon. How would I know?' An' it smile, but it always smile, so dat don' tell me nothin'.",
       R),
-    Q("upd_little_ones_low", "There's Nothing Wrong With It", ULRIKA, "Nursery-Keeper's", 32, 33,
+    Q("upd_little_ones_low", "Perfectly Good Shield", ULRIKA, "Nursery-Keeper's", 32, 33,
       "They've stopped growing. You can see it in the leaves. There's one over there who's started to lean, he's trying to get his head down to the ground, he wants to be like his father. I found him yesterday with a branch in the mud. "
       "It's what people *say*. The squirrels sit up there on the big ones, and they make remarks. I don't speak squirrel, but you can tell. And there are boars who come through every night and knock one of them flat, and they don't even look round. I've been up with them till all hours. I'm reading to them. It's a book about an orchard. Would you chase that lot off? They're only small. They need somebody big to be on their side for once.",
       [kill("Red Squirrel With Opinions", 5, zone=R), kill("Boar, Mostly Moss", 5, zone=R)],

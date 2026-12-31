@@ -250,13 +250,13 @@ POOLS = {
     "Anchor-Marshal Corvan Sael": [
         ("Marshal's Crystal Staff", "two_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
         ("Seized Anchor Pauldrons", "shoulder", "of the Gorilla", ("a", "plate"), "str_int_hybrid"),
-        ("Ascendant Edict", "off_hand", "of the Prophet", ("w", "tome"), "spi_healer"),
+        ("Edict of Ascension", "off_hand", "of the Prophet", ("w", "tome"), "spi_healer"),
         ("Sael's Command Belt", "waist", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
     "The Unmoored": [
         ("Unmoored Wraps", "wrist", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Gravityless Treads", "feet", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Void-Hollowed Helm", "head", "of the Bear", ("a", "plate"), "str_physical"),
-        ("Nothing-to-Hold Pendant", "neck", "of the Prophet", None, "spi_healer")],
+        ("Weightless Pendant", "neck", "of the Prophet", None, "spi_healer")],
     "Old Ballast": [
         ("Ballast-Stone Bulwark", "off_hand", "of the Bear", ("w", "shield"), "str_physical"),
         ("Dropfield Salvager's Cloak", "back", "of the Monkey", None, "agi_physical"),

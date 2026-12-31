@@ -15609,7 +15609,7 @@ RECRUITS["wyatt_ranger"] = dict(
             where="the foot of the Needle in the slot canyons"),
     },
     quests=[
-        dict(id="rq_wyatt_the_other_end", title="The Other End of the Rope", giver="kg_river_guide",
+        dict(id="rq_wyatt_the_other_end", title="Rope End Belt", giver="kg_river_guide",
              turn_in="kg_tf_earth_grandpa", zone="Kargath",
              desc=("Wyatt Sorensen guided climbers out of Moab for fourteen years, and for twenty he climbed with one "
                    "partner, Dev Kessler, who belayed him up everything that ever mattered. They were on Castleton "

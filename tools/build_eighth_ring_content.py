@@ -148,7 +148,7 @@ POOLS = {
         ("Cable-Burned Gauntlets", "hands", "of the Defender", ("a", "plate"), "str_physical"),
         ("Crystal Cutter's Loupe", "neck", "of the Sorcerer", None, "int_caster")],
     "The Old Bellwether": [
-        ("The Bellwether's Bell", "off_hand", "of the Physician", ("w", "tome"), "spi_healer"),
+        ("Bellwether's Bell", "off_hand", "of the Physician", ("w", "tome"), "spi_healer"),
         ("Ringgoat Wool Mantle", "shoulder", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
         ("Horn-Hilted Dirk", "main_hand", "of the Assassin", ("w", "dagger"), "agi_physical"),
         ("Pasture-Stone Girdle", "waist", "of the Champion", ("a", "plate"), "str_physical")],
@@ -163,7 +163,7 @@ POOLS = {
         ("Court-Robed Leggings", "legs", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
         ("Eighth Ring Chain Coif", "head", "of the Eagle", ("a", "mail"), "str_int_hybrid")],
     "The Eighth Anchor": [
-        ("Splinter of the Ring's Anchor", "ranged", "of the Sorcerer", ("w", "wand"), "int_caster"),
+        ("Ring Anchor Wand", "ranged", "of the Sorcerer", ("w", "wand"), "int_caster"),
         ("Cracked Anchor Shield", "off_hand", "of the Defender", ("w", "shield"), "str_physical"),
         ("Anchor-Crystal Cloak", "back", "of the Monkey", None, "agi_physical"),
         ("Socket-Stone Vestments", "chest", "of the Restorer", ("a", "cloth"), "spi_healer")],

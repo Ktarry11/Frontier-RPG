@@ -32,14 +32,14 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Lookout, Who's Still Shouting": [("Cupped Hands", "hands", A, "mail", "hunter"), ("Hood With the Ears Cut Out", "head", A, "leather", "rogue_crit"), ("Boots That Never Came Down", "feet", A, "plate", "bulwark"), ("Shawl for the Long Watch", "shoulder", A, "cloth", "spirit_healer")],
-    "What He Was Shouting About": [("Spar It Took Off in Passing", "two_hand", P, "polearm", "strength_crit"), ("Wide White Underside", "back", A, None, "agility"), ("Hauberk of the Second Look", "chest", A, "mail", "storm"), ("Leggings of the Shadow Going Over", "legs", A, "cloth", "frost")],
-    "The Lint, Three Hundred Years of It": [("Pin That Was in There", "main_hand", P, "dagger", "caster_crit"), ("Belt Full of Fluff", "waist", A, "cloth", "high_healer"), ("Wristguards Picked Clean", "wrist", A, "leather", "bear"), ("Clinging Pauldrons", "shoulder", A, "plate", "strength_haste")],
-    "The Letter He Was Meant to Carry": [("Letter-Opener for a Giant's Post", "two_hand", P, "sword_2h", "vanguard"), ("Gloves With Ink on Them", "hands", A, "cloth", "arcane_crit"), ("Band of Red Sealing-Wax", "ring", A, None, "high_healer"), ("Satchel-Strap Girdle", "waist", A, "leather", "feral")],
-    "The Tithe-Man, One in Ten": [("Ledger of Nine Columns", "off_hand", P, "tome", "shadow"), ("Counting-House Slippers", "feet", A, "cloth", "haste_caster"), ("Chalk-Marked Legguards", "legs", A, "plate", "tank"), ("Chain With a Tenth Link", "neck", A, None, "hunter_precise")],
-    "Everybody's Tenth": [("Scythe-Blade, a Tenth of the Harvest", "main_hand", P, "axe_1h", "strength_hit"), ("Robe of Nine Different Weathers", "chest", A, "cloth", "nature"), ("Tenth Man's Mantle", "shoulder", A, "mail", "mail_caster"), ("Bracers Made of Everybody's Buttons", "wrist", A, "plate", "crusader")],
-    "The Dresser, Who Can't Get It Flat": [("Pick That's Worn to a Stub", "main_hand", P, "mace_1h", "tide_healer"), ("Knee-Pads of Forty Years", "legs", A, "leather", "agility"), ("Eye-Shield, White With Dust", "head", A, "plate", "strength_crit"), ("Ring He Took Off to Work", "ring", A, None, "tank_any")],
-    "The Old Pair, Still Grinding": [("Half of the Nether Stone", "off_hand", P, "shield", "bulwark"), ("Greatmaul Off the Runner's Rim", "two_hand", P, "mace_2h", "strength_haste"), ("Hood With Flour in the Seams", "head", A, "cloth", "holy"), ("Belt of the Deep Furrow", "waist", A, "mail", "hunter")],
+    "The Lookout, Who's Still Shouting": [("Cupped Hands", "hands", A, "mail", "hunter"), ("Ear-Slit Hood", "head", A, "leather", "rogue_crit"), ("High Leaper's Boots", "feet", A, "plate", "bulwark"), ("Night Vigil Shawl", "shoulder", A, "cloth", "spirit_healer")],
+    "What He Was Shouting About": [("Broken Ship's Spar", "two_hand", P, "polearm", "strength_crit"), ("White Underbelly Cloak", "back", A, None, "agility"), ("Hauberk of the Second Look", "chest", A, "mail", "storm"), ("Passing Shadow Leggings", "legs", A, "cloth", "frost")],
+    "The Lint, Three Hundred Years of It": [("Hidden Pin Dagger", "main_hand", P, "dagger", "caster_crit"), ("Belt Full of Fluff", "waist", A, "cloth", "high_healer"), ("Wristguards Picked Clean", "wrist", A, "leather", "bear"), ("Clinging Pauldrons", "shoulder", A, "plate", "strength_haste")],
+    "The Letter He Was Meant to Carry": [("Giant's Letter Opener", "two_hand", P, "sword_2h", "vanguard"), ("Inky Gloves", "hands", A, "cloth", "arcane_crit"), ("Band of Red Sealing-Wax", "ring", A, None, "high_healer"), ("Satchel-Strap Girdle", "waist", A, "leather", "feral")],
+    "The Tithe-Man, One in Ten": [("Ledger of Nine Columns", "off_hand", P, "tome", "shadow"), ("Counting-House Slippers", "feet", A, "cloth", "haste_caster"), ("Chalk-Marked Legguards", "legs", A, "plate", "tank"), ("Ten-Link Chain", "neck", A, None, "hunter_precise")],
+    "Everybody's Tenth": [("Harvest Scythe-Axe", "main_hand", P, "axe_1h", "strength_hit"), ("Robe of Nine Different Weathers", "chest", A, "cloth", "nature"), ("Tenth Man's Mantle", "shoulder", A, "mail", "mail_caster"), ("Button-Covered Bracers", "wrist", A, "plate", "crusader")],
+    "The Dresser, Who Can't Get It Flat": [("Worn-Down Pick", "main_hand", P, "mace_1h", "tide_healer"), ("Old Mason's Knee-Pads", "legs", A, "leather", "agility"), ("Dusty Eye-Shield", "head", A, "plate", "strength_crit"), ("Workman's Wedding Ring", "ring", A, None, "tank_any")],
+    "The Old Pair, Still Grinding": [("Nether Stone Half", "off_hand", P, "shield", "bulwark"), ("Wheel Rim Maul", "two_hand", P, "mace_2h", "strength_haste"), ("Floury Baker's Hood", "head", A, "cloth", "holy"), ("Belt of the Deep Furrow", "waist", A, "mail", "hunter")],
 }
 TRINKETS = {
     "What He Was Shouting About": ("Lookout's Tin Horn", "a_ap", "It's only got the one note, and it carries for nine miles, and nobody's ever turned round.",
@@ -48,7 +48,7 @@ TRINKETS = {
         pct("on_damage_cast", 12, 5, "my24_seal", "It Can't Wait", 4, {"spell_power": 116, "haste": 48}, "Your damaging spells have a 12% chance to grant 116 Spell Power and 4% more haste for 4 turns. Can't happen again for 5 turns.")),
     "Everybody's Tenth": ("Tenth of a Loaf", "w_crit", "It's warm. You've cut a bit off it every day, and there's always been that much left.",
         hot("on_heal_cast", 16, 5, "my24_loaf", "There's Enough to Go Round", 5, 1.9, "Your heals have a 16% chance to mend the ally again over 5 turns. Can't happen again for 5 turns.")),
-    "The Old Pair, Still Grinding": ("Pebble From Between the Stones", "t_block", "It went in as big as a cow. It's round, and it's smooth, and it isn't going to get any smaller.",
+    "The Old Pair, Still Grinding": ("Millstone Pebble", "t_block", "It went in as big as a cow. It's round, and it's smooth, and it isn't going to get any smaller.",
         pct("on_damage_taken", 12, 5, "my24_pebble", "Can't Be Ground Any Finer", 4, {"armor_pct": 14}, "When you're struck you have a 12% chance to harden: 14% more armor for 4 turns. Can't happen again for 5 turns.")),
 }
 LORE = {

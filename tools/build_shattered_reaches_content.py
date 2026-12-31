@@ -399,7 +399,7 @@ DEEP_POOLS = {
     FINAL: [
         ("Underjaw Greatfang", "two_hand", "of the Champion", ("w", "axe_2h"), "str_physical"),
         ("Deep-Cloud Shroud", "chest", "of the Invoker", ("a", "cloth"), "int_caster"),
-        ("Veyl's Last Anchor-Shard", "neck", "of the Physician", None, "spi_healer"),
+        ("Veyl's Anchor Shard", "neck", "of the Physician", None, "spi_healer"),
         ("Grip-of-the-Below Gauntlets", "hands", "of the Hunt", ("a", "mail"), "agi_physical")],
 }
 

@@ -190,7 +190,7 @@ POOLS = {
         ("Pearl Crown of the Siren", "head", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Four-Armed Bracers", "wrist", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Siren-Scale Leggings", "legs", "of the Prophet", ("a", "mail"), "spi_healer"),
-        ("Ssiriss's Coral Sceptre", "main_hand", "of the Invoker", ("w", "mace_1h"), "int_caster")],
+        ("Ssiriss's Coral Scepter", "main_hand", "of the Invoker", ("w", "mace_1h"), "int_caster")],
     "The Drowned Chamberlain": [
         ("Chamberlain's Ledger", "off_hand", "of the Physician", ("w", "tome"), "spi_healer"),
         ("Ring of the Palace Keys", "ring", "of the Wolf", None, "agi_int_hybrid"),
@@ -207,7 +207,7 @@ POOLS = {
         ("Seaweed-Wrapped Pauldrons", "shoulder", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Oathkeeper's Mantle", "shoulder", "of the Sorcerer", ("a", "cloth"), "int_caster")],
     "Magistrix Elaria the Undying": [
-        ("Elaria's Blue Flame", "main_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
+        ("Elaria's Blueflame Staff", "main_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
         ("Robes of the Undying", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
         ("Wellspring Gauntlets", "hands", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Magistrix's Sash", "waist", "of the Invoker", ("a", "cloth"), "int_caster")],

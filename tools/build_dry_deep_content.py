@@ -120,7 +120,7 @@ POOLS = {
         ("Roofbearer's Hauberk", "chest", "armor", "mail", "agi_int_hybrid"),
         ("Drained Sea Leggings", "legs", "armor", "leather", "agi_physical"),
         ("Mantle of the Long Dark", "shoulder", "armor", "cloth", "int_caster"),
-        ("The Floor's Share", "main_hand", "weapon", "mace_2h", "str_physical"),
+        ("Seabed Maul", "main_hand", "weapon", "mace_2h", "str_physical"),
     ]),
     "Old Dry-Eye": (50, [
         ("Old Shoreline Greaves", "feet", "armor", "plate", "str_int_hybrid"),
@@ -145,7 +145,7 @@ POOLS = {
         ("Nestsilk Robe", "chest", "armor", "cloth", "spi_healer"),
         ("Crawlerhide Cowl", "head", "armor", "leather", "agi_int_hybrid"),
         ("Broodshell Legguards", "legs", "armor", "mail", "str_physical"),
-        ("Mother's Mandible", "main_hand", "weapon", "sword_1h", "agi_physical"),
+        ("Brood-Mother's Mandible", "main_hand", "weapon", "sword_1h", "agi_physical"),
     ]),
 }
 

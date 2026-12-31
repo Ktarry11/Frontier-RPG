@@ -66,7 +66,7 @@ The Coin You Kept | Spend It = law:blood_price:18 | Flip It = g:crit_chance:4 | 
 A Door Drawn in Chalk | Push = law:if_spell_after_blade_dmg:16; law:if_spell_after_blade_heal:16 | Pull = law:if_blade_after_spell_dmg:16 | Knock = law:if_debut_dmg:13 | Rub It Out = g:magic_damage_taken_pct:-6
 The Weather Inside | Fog = g:dodge:4 | Thunder = @crit 28 1 > splash 26 | Drizzle = g:hot_star:11; r:mp5:5 | Clear = law:if_whole_dmg:10; law:if_whole_heal:10
 What the Fire Left | Nails = r:armor:240; law:thorns:8 | A Spoon = law:kill_heal:6 | The Hearth = g:fire_damage_pct:6; r:hp5:10 | You = law:death_save:28
-The Borrowed Hour | From Tomorrow = law:if_early_dmg:14; law:if_early_heal:14 | From Yesterday = law:recall:7 | From Somebody = law:if_borrowed_dmg:15; law:if_borrowed_heal:15 | Give It Back = @kill 100 0 > turn all 1
+Borrowed Hourglass | From Tomorrow = law:if_early_dmg:14; law:if_early_heal:14 | From Yesterday = law:recall:7 | From Somebody = law:if_borrowed_dmg:15; law:if_borrowed_heal:15 | Give It Back = @kill 100 0 > turn all 1
 A Song Without the Words | Hum It = law:party_heal:4 | Whistle It = law:party_dmg:3 | Tap It = law:every_third:24 | Forget It = law:if_change_dmg:10; law:if_change_heal:10
 The Patient Knife | Wait = law:if_late_dmg:13 | Wait Longer = law:if_weary_dmg:20 | Now = law:if_winded_dmg:12 | Too Late = g:low_health_damage_pct:14
 Nobody's Shield | Pick It Up = law:if_board_taken:6; g:block:2 | Polish It = law:if_shielded_dmg:12 | Hand It On = law:party_taken:3 | Hit Them With It = law:if_board_dmg:8; g:threat_generation_pct:8
@@ -169,7 +169,7 @@ The Coldest Kitchen | Knife = law:if_dual_dmg:9 | Pan = law:if_board_dmg:9; law:
 The Diver's Last Breath | In = law:if_brim_dmg:13; law:if_brim_heal:13 | Hold = law:per_turns_taken:1 | Pearl = g:crit_damage_pct:10 | Up = law:second_wind:30
 The Road That Forgot | Where = law:if_debut_dmg:13; law:if_debut_heal:13 | Who = law:if_lone_dmg:11 | When = law:recall:7 | Why = g:all_damage:3; g:healing_done_star:3
 The Queen's Spare Teeth | Gold = r:crit_rating:34; r:attack_power:8 | Bone = r:stamina:14 | Wood = r:spirit:10; r:hp5:8 | Sharp = @crit 32 1 > leech 28
-The Mountain's Little Brother | Push = law:if_front_dmg:10; g:threat_generation_pct:6 | Stand = r:armor:280 | Roll = g:aoe_damage:11 | Grow = law:per_turns_taken:1; law:per_turns_dmg:1
+The Mountain Pebble | Push = law:if_front_dmg:10; g:threat_generation_pct:6 | Stand = r:armor:280 | Roll = g:aoe_damage:11 | Grow = law:per_turns_taken:1; law:per_turns_dmg:1
 The Drum Nobody Hit | Once = law:first_strike:55 | Twice = law:if_again_dmg:11; law:if_again_heal:11 | A Third Time = law:every_third:26 | Put Your Ear on It = law:pulse:3
 The Thief Who Left Things | A Knife = g:physical_damage:5; g:crit_chance:1 | A Loaf = law:selfish:22 | A Note = g:spell_damage:5 | The Door Open = law:if_early_heal:17; law:if_early_dmg:12
 The Swimming Cathedral | Nave = law:if_wide_heal:11 | Spire = law:if_narrow_dmg:9; law:if_narrow_heal:9 | Crypt = g:shadow_damage_pct:5; g:holy_damage_pct:5 | Bells = law:every_fourth:38

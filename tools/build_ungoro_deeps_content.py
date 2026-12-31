@@ -187,19 +187,19 @@ POOLS = {
         ("Threnn's Labelling Wand", "ranged", "of the Archmage", w("wand"), I), ("Curator's Padded Gloves", "hands", "of the Physician", a("cloth"), H),
         ("Pinboard Bulwark", "off_hand", "of the Stalwart", w("shield"), S), ("Belt of Corked Vials", "waist", "of the Nightstalker", a("leather"), A)],
     "The Discard": [
-        ("Somebody's Antlers", "head", "of the Hunt", a("mail"), AI), ("Patchwork Hide Robe", "chest", "of the Grave", a("cloth"), I),
-        ("Heap-Pulled Greatbone", "two_hand", "of the Breaker", w("mace_2h"), S), ("Ring of Mismatched Teeth", "ring", "of the Viper", None, A)],
+        ("Lost Antlers", "head", "of the Hunt", a("mail"), AI), ("Patchwork Hide Robe", "chest", "of the Grave", a("cloth"), I),
+        ("Tar Pit Greatbone", "two_hand", "of the Breaker", w("mace_2h"), S), ("Ring of Mismatched Teeth", "ring", "of the Viper", None, A)],
     "Specimen Forty-One": [
-        ("Lock of the Forty-First Cell", "trinket", "of the Defender", None, S), ("Unworn Wing-Leather Vest", "chest", "of the Tempest", a("leather"), A),
+        ("Forty-First Cell Lock", "trinket", "of the Defender", None, S), ("Unworn Wing-Leather Vest", "chest", "of the Tempest", a("leather"), A),
         ("Cage-Bar Staff", "two_hand", "of the Grove", w("staff"), H), ("Shed Quill Mantle", "shoulder", "of the Stormcaller", a("mail"), I)],
     "Vanguard Ix'zara": [
         ("Ix'zara's Forelimb", "main_hand", "of the Quickblade", w("sword_1h"), A), ("Breachplate Legguards", "legs", "of the Juggernaut", a("plate"), S),
         ("Breach-Amber Signet", "ring", "of the Lifebloom", None, H), ("Tunnel-Dark Cowl", "head", "of the Void", a("cloth"), I)],
     "The Twin Weights": [
-        ("The Lighter Weight", "off_hand", "of the Moon", w("tome"), I), ("The Heavier Weight", "main_hand", "of the Vanquisher", w("mace_1h"), S),
+        ("Lighter Weight", "off_hand", "of the Moon", w("tome"), I), ("Heavier Weight", "main_hand", "of the Vanquisher", w("mace_1h"), S),
         ("Beam-Walker's Slippers", "feet", "of the Restorer", a("cloth"), H), ("Counterbalance Girdle", "waist", "of the Marksman", a("mail"), A)],
     "The Arbiter of Kinds": [
-        ("Scale-Pan of the Arbiter", "trinket", "of the Oracle", None, H), ("Struck-Out Name", "back", "of the Maelstrom", None, I),
+        ("Scale-Pan of the Arbiter", "trinket", "of the Oracle", None, H), ("Struck-Out Name Cloak", "back", "of the Maelstrom", None, I),
         ("Arbiter's Stone Pauldrons", "shoulder", "of the Crusade", a("plate"), SI), ("Kind-Splitter", "two_hand", "of the Berserker", w("axe_2h"), S)],
     "The First Entry": [
         ("First Page of the List", "off_hand", "of the Spring Tide", w("tome"), H), ("Rough-Draft Gauntlets", "hands", "of the Reaver", a("plate"), S),
@@ -211,7 +211,7 @@ POOLS = {
         ("Blazerunner's Heel", "trinket", "of the Skirmisher", None, A), ("Scorched Track Leggings", "legs", "of the Pyre", a("cloth"), I),
         ("Lap-Marker Totem", "ranged", "of the Tidecaller", w("totem"), I), ("Fire-Run Pauldrons", "shoulder", "of the Warlord", a("plate"), S)],
     "Magmaplate": [
-        ("Plate Off the Beast", "off_hand", "of the Bulwark", w("shield"), S), ("Slag-Studded Jerkin", "chest", "of the Bandit", a("leather"), A),
+        ("Armored Beast Plate", "off_hand", "of the Bulwark", w("shield"), S), ("Slag-Studded Jerkin", "chest", "of the Bandit", a("leather"), A),
         ("Warm Stone Pendant", "neck", "of the Hierophant", None, H), ("Molten-Edged Cleaver", "main_hand", "of the Gladiator", w("axe_1h"), S)],
     "Smotherpitch": [
         ("Pitch-Sealed Hood", "head", "of the Witchfire", a("cloth"), I), ("Smotherpitch's Sticky Grips", "hands", "of the Assassin", a("leather"), A),

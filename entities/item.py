@@ -4,6 +4,9 @@ Items are generated procedurally by loot_generator.py using JSON-defined
 armor types, weapon types, stat templates, rarity tiers, and slot weights
 (see data/items/*.json and docs/EQUIPMENT_SYSTEM_DESIGN.md).
 """
+import json
+from functools import lru_cache
+from pathlib import Path
 
 
 def whole(value):
@@ -107,6 +110,29 @@ def item_effect(name, slot):
     if not fx or (fx.get("slot") and slot and fx["slot"] != slot):
         return None
     return fx
+
+
+@lru_cache(maxsize=1)
+def _renamed():
+    try:
+        return json.loads((Path(__file__).resolve().parent.parent / "data/items/renamed.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def new_name(name):
+    """What a piece of gear is called now. 5,700 of them got plainer names on 31 Dec 2026, and a save from before that has the old ones."""
+    return _renamed().get(name, name)
+
+
+@lru_cache(maxsize=1)
+def _was():
+    return {new: old for old, new in _renamed().items()}
+
+
+def seed_name(name):
+    """The name a piece's sockets are rolled from: what it was called first, so a new name never moves its sockets or its stats."""
+    return _was().get(name, name)
 
 
 class Item:
@@ -483,7 +509,7 @@ class Item:
         """Deserialize from save data."""
         item = cls(
             item_id=data["item_id"],
-            name=data["name"],
+            name=new_name(data["name"]),
             slot=data["slot"],
             item_level=data["item_level"],
             # a kit never makes a legendary (world/upgrade_manager.KIT_RARITY_CAP, Kyle 15 Nov 2026: "A kit

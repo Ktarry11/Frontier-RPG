@@ -95,12 +95,12 @@ FACTION = {
                                "Hive Digger": [10, "revered"], "Hive Shieldhead": [10, "revered"], "Hive Longleg": [10, "revered"],
                                "Row Spitter": [10, "revered"], "Hive Wasp": [10, "revered"]}},
 }
-HONORED = {FID: [("unj_stone_of_your_own", "Stone of Your Own", "neck", "armor", None, "tank", 40,
+HONORED = {FID: [("unj_stone_of_your_own", "Birthstone Pendant", "neck", "armor", None, "tank", 40,
                   "A small grey stone on a blue string. It isn't magic. Hold it when it's dark, and say whose it is.")]}
 REVERED = {FID: [
     ("unj_white_shell_cuirass", "White Shell Cuirass", "chest", "armor", "plate", "bulwark", 64,
      "They shed twice a year, and it's rude to ask whose this was. She's delighted that you're wearing it."),
-    ("unj_robe_with_too_many_sleeves", "Robe With Too Many Sleeves", "chest", "armor", "cloth", "spirit_healer", 62,
+    ("unj_robe_with_too_many_sleeves", "Many-Sleeved Robe", "chest", "armor", "cloth", "spirit_healer", 62,
      "The first one had six sleeves. They looked at you for a while and took four of them off, and you can see where."),
     ("unj_quiet_step_boots", "Quiet-Step Boots", "feet", "armor", "leather", "agility", 56,
      "Made for somebody with two feet by somebody who had to keep checking."),
@@ -108,16 +108,16 @@ REVERED = {FID: [
      "The wide plates over the ears were a listener's own idea, and nobody else was allowed to help."),
     ("unj_carry_belt", "Water-Carrier's Belt", "waist", "armor", "mail", "hunter", 52,
      "It holds a pot steady at a run. The one who made it has carried eleven thousand pots, and has counted them."),
-    ("unj_ring_that_fits_one", "Ring That Fits One", "ring", "armor", None, "caster", 55,
+    ("unj_ring_that_fits_one", "Perfectly Fitted Ring", "ring", "armor", None, "caster", 55,
      "They couldn't see what a ring was for. Then Mina told them that you only give it to one person."),
 ]}
 EXALTED = {FID: [
-    ("unj_no", "No", "main_hand", "weapon", "fist_weapon", "agility", 310,
+    ("unj_no", "Fist of Refusal", "main_hand", "weapon", "fist_weapon", "agility", 310,
      "Broken-Left's lost arm, given an edge and a grip. It has a name, and the name's the best word there is."),
-    ("unj_staff_of_each_one", "Bell of Each One", "main_hand", "weapon", "mace_1h", "spirit_healer", 320,
+    ("unj_staff_of_each_one", "Hand-Cast Bell Mace", "main_hand", "weapon", "mace_1h", "spirit_healer", 320,
      "It's a handbell, and they'd never seen one, so it's made to hit things with. There are forty marks cut into it by forty different hands. One of the marks was made by somebody else, for the one who "
      "couldn't be there."),
-    ("unj_the_first_word", "The First Word", "off_hand", "weapon", "tome", "spirit_caster", 290,
+    ("unj_the_first_word", "Primer of the First Word", "off_hand", "weapon", "tome", "spirit_caster", 290,
      "It's a book with one letter in it, very large, on every page. Tenth-of-Many learned to write on it."),
 ]}
 #: (id, trade, name, slot, kind, type, identity, flavour, icon): the icon is the pack's, for no crafted epic shares one

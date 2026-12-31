@@ -79,7 +79,7 @@ QUESTS = [
       "You'll want to roll them. Don't you go lifting with your back.",
       "That's seven loaves, that is. That's seven people who'll have something for their supper.\n\nYou're looking at it. You've gone quiet. It's grand stuff, isn't it? My grandfather's was half the size.\n\nYou're going to ask me how we do it. Everybody does, in the end. Come and sit on the step with me, and I'll tell you, and you can make up your own mind.",
       R, nxt="snv_what_goes_on_it"),
-    Q("snv_what_goes_on_it", "A Spoon to the Acre", TORKEL, "Plain-Dealer's", 60, 60,
+    Q("snv_what_goes_on_it", "Farmer's Almanac", TORKEL, "Plain-Dealer's", 60, 60,
       "You've seen the jars on the rack there, by the stable. You'll have seen them in other places, if you've been about. People don't hide them. "
       "I'd sooner you had it from me. I've noticed that the ones from down below go a funny color when they hear, and then they stop eating, and Aud takes it to heart. I don't know what you've got down there that you put on your fields. It might be something worse. I've never been, so I'll not say. But I've done this for forty-four years, and I've done it properly, and I've fed whoever came to the door, and I sleep all right. I sleep all right most of the time. You ask me what you like. I've only got the one thing that I'm ashamed of, and it's this year's, and you'd better have that as well. It's sitting in my barn.",
       [ask("what", "without", "acre")],

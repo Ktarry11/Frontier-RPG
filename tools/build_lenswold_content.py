@@ -235,7 +235,7 @@ POOLS = {
         ("Clockwork Seed Pouch", "trinket", "of Intellect", None, "int_caster")],
     "The Thing in Case Twelve": [
         ("Specimen Jar Lid", "off_hand", "of the Owl", ("w", "shield"), "str_int_hybrid"),
-        ("Case Twelve Label", "neck", "of Intellect", None, "int_caster"),
+        ("Specimen Label Pendant", "neck", "of Intellect", None, "int_caster"),
         ("Brine-Soaked Wraps", "wrist", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Glass-Shard Shiv", "main_hand", "of Agility", ("w", "dagger"), "agi_physical")],
     "The Underside Mother": [

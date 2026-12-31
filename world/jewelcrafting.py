@@ -31,6 +31,7 @@ import random
 from functools import lru_cache
 from pathlib import Path
 
+from entities.item import seed_name
 from world import signatures
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -174,7 +175,7 @@ def one_more(item):
     if ss and getattr(item, "raid_tier", None) == "unbound" and not any(s.get("extra") for s in ss):
         import zlib
         weights = TEMPLATE_COLOURS[_template_of(item)]
-        colour = random.Random(zlib.crc32(f"unbound:{item.name}".encode())).choices(list(weights), weights=list(weights.values()))[0]
+        colour = random.Random(zlib.crc32(f"unbound:{seed_name(item.name)}".encode())).choices(list(weights), weights=list(weights.values()))[0]
         ss.append({"color": colour, "gem": None, "extra": True})
     return item
 
@@ -298,7 +299,7 @@ def socket_authored(item, seed=None):
     if getattr(item, "required_level", 1) < SOCKET_LEVEL or item.rarity not in AUTHORED_RARITIES \
             or item.slot in NO_SOCKETS:
         return item
-    key = seed or (f"set:{item.set_id}:{item.slot}" if getattr(item, "set_id", None) else f"item:{item.name}")
+    key = seed or (f"set:{item.set_id}:{item.slot}" if getattr(item, "set_id", None) else f"item:{seed_name(item.name)}")
     h = zlib.crc32(key.encode("utf-8"))
     if h % 100 >= AUTHORED_SHARE:
         return item

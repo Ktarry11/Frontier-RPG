@@ -392,11 +392,11 @@ POOLS = {
     # ---- the rares
     "The Wagon Driver": [
         ("Coachman's Greatcoat", "chest", "of the Wolf", ("a", "leather"), "agi_int_hybrid"),
-        ("Reins of the Crash", "waist", "of the Bear", ("a", "plate"), "str_physical"),
-        ("Coachwhip", "main_hand", "of the Tiger", ("w", "sword_1h"), "agi_physical"),
+        ("Crash Survivor's Reins", "waist", "of the Bear", ("a", "plate"), "str_physical"),
+        ("Coachwhip Blade", "main_hand", "of the Tiger", ("w", "sword_1h"), "agi_physical"),
         ("Driver's Lantern Hood", "head", "of the Physician", ("a", "cloth"), "spi_healer")],
     "Mog'grak the Twice-Born": [
-        ("Twice-Born Maul", "main_hand", "of the Bear", ("w", "mace_2h"), "str_physical"),
+        ("Reborn Maul", "main_hand", "of the Bear", ("w", "mace_2h"), "str_physical"),
         ("Grosh'gok Chieftain's Belt", "waist", "of the Hunt", ("a", "mail"), "agi_physical"),
         ("Little One's Charm", "neck", "of the Prophet", None, "spi_healer"),
         ("Swollen Hide Gloves", "hands", "of the Monkey", ("a", "leather"), "agi_physical")],
@@ -443,7 +443,7 @@ POOLS = {
         ("Stopped Watch Pendant", "neck", "of the Owl", None, "spi_healer"),
         ("Mykola's Scarf", "back", "of the Sorcerer", None, "int_caster")],
     EZ_FINAL: [
-        ("Heart of the Wound", "off_hand", "of the Prophet", ("w", "idol"), "spi_healer"),
+        ("Wounded Heart Idol", "off_hand", "of the Prophet", ("w", "idol"), "spi_healer"),
         ("Black Glass Greatsword", "main_hand", "of the Bear", ("w", "sword_2h"), "str_physical"),
         ("Foot-Fused Leggings", "legs", "of the Sorcerer", ("a", "cloth"), "int_caster")],
 }

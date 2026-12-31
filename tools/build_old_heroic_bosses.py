@@ -83,7 +83,7 @@ POOLS = {
         ("Pit-Drummer's Mallet", "main_hand", "of the Champion", ("w", "mace_1h"), "str_physical"),
         ("Vent-Scorched Wraps", "wrist", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Drumskin Jerkin", "chest", "of the Monkey", ("a", "leather"), "agi_physical"),
-        ("Trogg-Bone Fetish", "neck", "of the Physician", None, "spi_healer")],
+        ("Troggbone Fetish", "neck", "of the Physician", None, "spi_healer")],
     "The Dreamed Serpent": [
         ("Dreamscale Leggings", "legs", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
         ("Sleepwalker's Staff", "two_hand", "of the Prophet", ("w", "staff"), "spi_healer"),
