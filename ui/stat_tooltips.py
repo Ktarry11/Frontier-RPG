@@ -183,10 +183,12 @@ def stat_tooltip(member, stat_id):
     if stat_id == "retaliation":
         from combat import force as _force
         from combat.retaliation import more
-        lines = [(f"Retaliation {_force.shown(member):,}", "title"), ("In Payback Stance, about how hard you hit back at whoever hits you, before their armor. A dodge or a parry hits back for half.", "body"),
-                 ("It grows with your weapon and Attack Power, and with your Force in a fight.", "dim")]
+        n = _force.shown(member)
+        lines = [(f"Retaliation {n:,}", "title"), (f"While you're in Payback Stance, an enemy that hits you takes {n:,} damage, reduced by its armor.", "body"),
+                 (f"If you dodge or parry the attack, it takes {int(n * _force.RIPOSTE):,} damage instead.", "body"),
+                 ("Your weapon damage, Attack Power and Force all increase this.", "dim")]
         if more(member) > 0:
-            lines.append((f"  +{more(member) * 100:.0f}% from gear, gems and runes", "good"))
+            lines.append((f"Your gear, gems and runes increase it by {more(member) * 100:.0f}%.", "good"))
         return lines
     if stat_id == "expertise":
         from entities.monster import expertise_of

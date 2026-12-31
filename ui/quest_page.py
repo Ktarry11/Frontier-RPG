@@ -326,7 +326,7 @@ class QuestPage(Leaves):
         def below(y):
             """What there is to do and what it pays. It's always there to see, however long they talk."""
             if todo:
-                self._pen(screen, "What to do", (X, y), size=17, bold=True, colour=GILT)
+                self._pen(screen, "Objectives", (X, y), size=17, bold=True, colour=GILT)
                 y += 26
                 for line in todo:
                     self._tick_box(screen, X + 2, y + 2)
@@ -334,7 +334,7 @@ class QuestPage(Leaves):
             for line in extra:
                 y = self._para(screen, line, X + 28, y, WIDE - 30, size=14, colour=INK_BLUE, step=20)
             y += 8
-            self._pen(screen, "What you'll get" + (", and one of these" if choices else ""), (X, y), size=17, bold=True, colour=GILT)
+            self._pen(screen, "Rewards", (X, y), size=17, bold=True, colour=GILT)
             y = self._earnings(screen, quest, y + 27)
             if choices:
                 self._faces_at(screen, y - 48)
@@ -365,7 +365,7 @@ class QuestPage(Leaves):
         start = FOOT - 14 - tall
         self._speech(screen, pygame.Rect(X - 2, top, WIDE - 8, start - top - 12), quest.turn_in_text)
         self._line(screen, start - 8)
-        self._pen(screen, "Your reward" + (", and you can pick one of these" if choices else ""), (X, start), size=17, bold=True, colour=GILT)
+        self._pen(screen, "Choose your reward" if choices else "Rewards", (X, start), size=17, bold=True, colour=GILT)
         y = self._earnings(screen, quest, start + 27)
         if choices:
             self._faces_at(screen, y - 48)
@@ -378,7 +378,7 @@ class QuestPage(Leaves):
     def _page_gear(self, screen):
         quest = self.active_quest
         self._title_line(screen, "Take your pick", quest.title if len(quest.title) < 44 else "")
-        self._pen(screen, "You can only have one of them. The faces on a card are who could use it.", (X, PAGE.y + 78), size=15, colour=INK_SOFT)
+        self._pen(screen, "You can only choose one. The faces show who can use it.", (X, PAGE.y + 78), size=15, colour=INK_SOFT)
         for i, r in enumerate(self.gear_choice_rects[:len(quest.gear_choices)]):
             self._reward_card(screen, quest.gear_choices[i], r, big=True)
         self._faces_at(screen, PAGE.y + 70)

@@ -667,13 +667,13 @@ class CursePanel:
             cy = rect.y + 18
             r.draw_text(screen, K.name(cid), (rect.x + 20, cy), color=(235, 150, 130), size="large")
             cy += 50
-            r.draw_text(screen, "What it does", (rect.x + 20, cy), color=GOLD, size="small")
+            r.draw_text(screen, "Effect", (rect.x + 20, cy), color=GOLD, size="small")
             cy += 24
             for part in _wrap(r.font_normal, K.text(cid), rect.w - 40):
                 r.draw_text(screen, part, (rect.x + 20, cy), color=TEXT)
                 cy += 26
             cy += 14
-            r.draw_text(screen, "What it pays", (rect.x + 20, cy), color=GOLD, size="small")
+            r.draw_text(screen, "Rewards", (rect.x + 20, cy), color=GOLD, size="small")
             cy += 24
             for part in _wrap(r.font_normal, K.pays(cid), rect.w - 40):
                 r.draw_text(screen, part, (rect.x + 20, cy), color=(170, 220, 160))

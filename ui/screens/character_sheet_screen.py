@@ -300,8 +300,8 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
                           INK_GREEN if more > 0 else INK, tip=name)
         b = self._title(screen, x2, y, half, "Defense")
         derived = stats["derived_stats"]
-        for name, value, tip in (("Armor", f"{d['armor']}", "armor"), ("  takes off weapon blows", f"{player.get_physical_reduction_percent():.1f}%", "armor"),
-                                 ("Magic Resistance", f"{d['magic_resistance']}", "magic_resistance"), ("  takes off spells", f"{player.get_magic_reduction_percent():.1f}%", "magic_resistance"),
+        for name, value, tip in (("Armor", f"{d['armor']}", "armor"), ("  damage reduction", f"{player.get_physical_reduction_percent():.1f}%", "armor"),
+                                 ("Magic Resistance", f"{d['magic_resistance']}", "magic_resistance"), ("  damage reduction", f"{player.get_magic_reduction_percent():.1f}%", "magic_resistance"),
                                  ("Dodge", derived["dodge"], "dodge"), ("Block", derived["block"], "block"), ("Parry", derived["parry"], "parry")):
             b = self._row(screen, x2, b, half, name, value, tip=tip)
         from combat import force as _force
@@ -322,7 +322,7 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
             from world import constellation as _sky
             self.prestige_button = pygame.Rect(L.right - 170, L.bottom - 36, 168, 36)
             n = _sky.left(player)
-            said = f"{n} point{'s' if n != 1 else ''} to spend in the sky" if n > 0 else f"Prestige {player.prestige_level}" if player.prestige_level else "The stars you'll light one day"
+            said = f"{n} point{'s' if n != 1 else ''} to spend in the sky" if n > 0 else f"Prestige {player.prestige_level}" if player.prestige_level else "Unlocks when you prestige"
             self._pen(screen, said, (L.x + 2, L.bottom - 28), size=13, colour=INK_GREEN if n > 0 else INK_SOFT)
             self.renderer.draw_button(screen, self.prestige_button, "Constellation", color=(70, 90, 130))
 
@@ -351,7 +351,7 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
                           INK_RED if pct < 0 else INK, tip=f"resist_{name.lower()}")
         # HIT: Hit and Spell Hit against their caps, then every chance at your level and against a boss three levels up (Kyle,
         # 15 Nov 2026). The off hand's is the white swing's, the only attack that pays for the second weapon.
-        y = self._title(screen, x, max(a, b) + 12, R.width - 4, "Landing a blow")
+        y = self._title(screen, x, max(a, b) + 12, R.width - 4, "Hit Chance")
         rows = (("Hit", derived["hit_rating"], "hit_rating"), ("Spell Hit", derived["spell_hit_rating"], "spell_hit_rating"), ("Main Hand", derived["hit_main_hand"], "hit_main_hand"),
                 ("Off Hand", derived["hit_off_hand"], "hit_off_hand"), ("Abilities", derived["hit_ability"], "hit_ability"), ("Spells", derived["hit_spell"], "hit_spell"),
                 ("Ranged", derived["hit_ranged"], "hit_ranged"), ("Spell Penetration", derived["spell_penetration"], "spell_penetration"),
@@ -366,7 +366,7 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
         lists what they can/can't equip"). Asked of entities/proficiency.py, the same rules the Gear screen turns things away by."""
         from entities.proficiency import equip_lists
         can, cannot, notes = equip_lists(player)
-        y = self._title(screen, x, y, wide, "What you can wear and hold")
+        y = self._title(screen, x, y, wide, "Armor and Weapons")
         lines = [(f"{label}: {', '.join(names)}", INK_GREEN) for label, names in can if names]
         lines += [(f"Not {', '.join(names)}", INK_RED) for _label, names in cannot if names]
         lines += [(note, INK_FAINT) for note in notes]

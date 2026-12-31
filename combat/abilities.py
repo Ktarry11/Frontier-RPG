@@ -1479,7 +1479,7 @@ class Ability:
             from combat import force as _force
             back = _force.shown(caster)
             if back >= 1:
-                lines.append(f"Your Retaliation hits for about {int(back)} with your gear")
+                lines.append(f"Your Retaliation deals about {int(back):,} damage with your gear")
         # what it will roughly do for THIS caster (estimate_line)
         if self.effect_type not in ("buff", "debuff") or self.absorb or self.absorb_pct_max_health:
             est = self.estimate_line(caster)

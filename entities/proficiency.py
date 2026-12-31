@@ -239,16 +239,16 @@ def equip_lists(character):
             (yes if can_wear_weapon_type(cls, wt) else no).append(plural)
     notes = []
     if anybody:
-        notes.append(f"Anybody can hold {' and '.join(anybody)}.")
+        notes.append(f"Any class can use {' and '.join(anybody)}.")
     if can_dual_wield(character):
-        notes.append("Can hold a one-handed weapon in each hand.")
+        notes.append("Can dual wield.")
     elif dual_wield_level(character):
         specs = _load_weapon_types()["dual_wield"][cls]
         specs = specs.get("specs", "all") if isinstance(specs, dict) else specs
-        who = "" if specs == "all" else " in " + " or ".join(s.split("_", len(cls.split()))[-1].replace("_", " ").title() for s in specs)
-        notes.append(f"Learns to hold a weapon in each hand at level {dual_wield_level(character)}{who}.")
+        who = "" if specs == "all" else " as " + " or ".join(s.split("_", len(cls.split()))[-1].replace("_", " ").title() for s in specs)
+        notes.append(f"Learns to dual wield at level {dual_wield_level(character)}{who}.")
     else:
-        notes.append("Can't hold a weapon in each hand.")
+        notes.append("Can't dual wield.")
     return ([("Armor", [a.title() for a in armor]), ("Weapons", yes)],
             [("Armor", [a.title() for a in ARMOR_LADDER if a not in armor]), ("Weapons", no)], notes)
 

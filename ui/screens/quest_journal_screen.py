@@ -519,7 +519,7 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
                 y = self._shows_on_map(screen, view, None, self._hand_in(quest), R.x + 4, y, view.width - 10, colour=INK_RED, bold=True) + 8
             todo = [o for o in quest.objectives if o.objective_type != ObjectiveType.STORY]
             if todo:
-                self._pen(screen, "What to do", (R.x + 4, y), size=16, bold=True)
+                self._pen(screen, "Objectives", (R.x + 4, y), size=16, bold=True)
                 y += 26
             for o in todo:
                 talk = o.objective_type == ObjectiveType.DIALOGUE
@@ -581,7 +581,7 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
         R = self._book().right
         player = self.state_manager.player
         level = party_average_level(self.state_manager.get_party(), fallback=player.level if player else 1)   # what it'll pay at
-        self._pen(screen, "What it pays", (R.x + 4, y), size=16, bold=True)
+        self._pen(screen, "Rewards", (R.x + 4, y), size=16, bold=True)
         y += 26
         party = self.state_manager.get_party()
         learning = any(getattr(m, "level", 0) < 60 for m in party.members + party.bench)
@@ -605,9 +605,9 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
             except Exception:                                   # noqa: BLE001
                 choices = []
         if not choices:
-            self._pen(screen, "And a choice of gear.", (R.x + 4, y), size=13, colour=INK_SOFT)
+            self._pen(screen, "You can also choose one item.", (R.x + 4, y), size=13, colour=INK_SOFT)
             return y + 24
-        self._pen(screen, "And one of these:", (R.x + 4, y), size=13, colour=INK_SOFT)
+        self._pen(screen, "Choose one:", (R.x + 4, y), size=13, colour=INK_SOFT)
         y += 22
         gap = 10
         card_w = (wide - gap) // 2
