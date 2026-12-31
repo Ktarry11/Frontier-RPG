@@ -38,7 +38,7 @@ THE ADMIRALTY YARDS rule: Overtime (the deadline: the longer it runs, the harder
   Master Loftsman Severin Ash  Taking Your Measure (a jumping mark, dispel) and Draw Up a Construct (adds)  heroic: Lofted Lines
   Commodore Ilona Sarth (wing last) Order (brace), Quench (interrupt), Spatter (adds), Every Furnace (soak); heroic: Pour
   Gantry-Captain Sefton Morrow  Kicked Off the Gantry (burst) and his marines (kill them)  heroic: Swing the Boom
-  Battery-Master Ysolde Vantry  Broadside (brace a row) and Fire as She Bears (interrupt)  heroic: Run Out the Guns
+  Battery-Master Ysolde Vantry  Broadside (brace a row) and Open Fire (interrupt)  heroic: Run Out the Guns
   Ensign Commander Vellan Shrike Marked for the Lancers (dispel) and Lancer's Riposte (brace)       heroic: For the Fleet
   The Anchor Heart         Throw Off Shards (adds) and Dragging Weight (curse)               heroic: Every Anchor
   Rear Admiral Corvina Sallow (wing last) Irons for the Lot (dispel), Clearance (brace), Marines (adds), Broadside (soak); heroic: Midsummer
@@ -423,10 +423,10 @@ class GantryCaptainMorrow(RouteBoss):
 
 @boss("Battery-Master Ysolde Vantry")
 class BatteryMasterVantry(RouteBoss):
-    """Broadside on a row (brace) and Fire as She Bears (interrupt). Heroic: Run Out the Guns (adds)."""
+    """Broadside on a row (brace) and Open Fire (interrupt). Heroic: Run Out the Guns (adds)."""
     KIT = (0.9, 0.6)     # heroic x0.75 on 18 Dec 2026 (richer kits)
     MECHS = [M("row", "Broadside", every=(5, 4), first=2, turns=2, power=(0.16, 0.65), school="fire"),
-             M("cast", "Fire as She Bears", every=(6, 5), first=4, window=2, power=(0.16, 0.7), school="fire"),
+             M("cast", "Open Fire", every=(6, 5), first=4, window=2, power=(0.16, 0.7), school="fire"),
              M("summon", "Run Out the Guns", heroic=True, every=(0, 7), creature="Rootcutter Gunner", count=(0, 2),
                hp=(0.0, 0.05), damage=(0.0, 0.6))]
 

@@ -71,7 +71,7 @@ class TheUnwritten(LastOne):
 # ================================================================ THE NEXT ONE
 @boss("The Governess")
 class TheGoverness(WingBoss):
-    MECHS = [_wall("Stands Up Very Straight", first=6), _row("Six Arms, One Row", first=4), _doom("Written in the Little Book", school="nature", dispel="poison", first=2), _cast("Calls the Next One", school="nature", first=5)]
+    MECHS = [_wall("Stands Up Very Straight", first=6), _row("Six Arms", first=4), _doom("Written in the Little Book", school="nature", dispel="poison", first=2), _cast("Calls the Next One", school="nature", first=5)]
 
 
 @boss("The Princess, Ever So Pleased to Meet You")

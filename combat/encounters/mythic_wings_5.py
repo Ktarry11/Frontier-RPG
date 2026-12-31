@@ -64,7 +64,7 @@ class TheShip(LastOne):
 # ================================================================ THE LAST VINTAGE
 @boss("The Keeper of the Cellar")
 class TheTreader(WingBoss):
-    MECHS = [_blow("Drops a Cask on You"), _row("Bursts a Row of Casks", school="nature", first=2), _stack("Lees in the Wound", school="nature", dispel="disease", first=4), _again("Tops Up the Cask", first=5)]
+    MECHS = [_blow("Drops a Cask on You"), _row("Bursts a Row of Casks", school="nature", first=2), _stack("Sour Wine in the Wound", school="nature", dispel="disease", first=4), _again("Tops Up the Cask", first=5)]
 
 
 @boss("What the Wine Remembers")

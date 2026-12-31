@@ -2,7 +2,7 @@
 Erythra's fights (tools/erythra_data.py, docs/erythra_brief.md): the Warmworks (29-30), the Long Flue (27-28) and the Cold Cellar (28-29).
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
-  Foreman Nix Brisk, Paid by the Ton   Calls Up a Shift, adds; Docks Your Pay, a cast (interrupt it). Heroic: Over the Side With It, a row
+  Foreman Nix Brisk, Paid by the Ton   Calls Up a Shift, adds; Docks Your Pay, a cast (interrupt it). Heroic: Thrown Overboard, a row
   The Big Shovel                       Drops a Ton on You, a warned blow; Digs You Out, takes somebody out (break them free). Heroic: Blade Gets Stuck in You, stacks on the tank
   The White That Got In                Breathes Out, spreads (dispel the magic); Freezes the Floor, holds. Heroic: Can't Feel Your Hands, slows the healer
   Madam Merrick, Who Owns the Warm     Takes It Back, a healing absorb; Bill, Payable Now, a doom (dispel the magic); below 50% she's put her furs down and she's quicker. Heroic: Every Lamp Out, everybody braces
@@ -19,7 +19,7 @@ from combat.encounters.patterns import M, Patterned
 class ForemanNixBrisk(Patterned):
     KIT = (0.85, 0.95)
     MECHS = [M("summon", "Calls Up a Shift", every=(8, 7), first=3, creature="Press-Hand", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)), M("cast", "Docks Your Pay", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="arcane", punish=(3, 9)),
-             M("row", "Over the Side With It", heroic=True, every=(0, 5), first=4, turns=2, power=(0, 1.1))]
+             M("row", "Thrown Overboard", heroic=True, every=(0, 5), first=4, turns=2, power=(0, 1.1))]
 
 
 @boss("The Big Shovel")

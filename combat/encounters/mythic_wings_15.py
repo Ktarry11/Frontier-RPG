@@ -16,4 +16,4 @@ class TheManWhoTurnedRound(WingBoss):
 @boss("The Road, Coming the Other Way")
 class TheRoadItself(LastOne):
     PHASE_LINES = ("It's found its feet. There are about nine thousand of them, and they've all started off at once.", "All the lanterns have gone out, one after another, from the bottom of the hill to the top. You can still hear it coming.")
-    MECHS = [_row("Goes Straight Over You", first=3), _stack("Blisters", school="physical", first=2), _soak("The Whole Hill Comes Down With It", school="nature", first=6), _summon("Somebody It Picked Up on the Way", "Walker, Heading Home", phase=2), _wild("Nearly Where It Started")]
+    MECHS = [_row("Goes Straight Over You", first=3), _stack("Blisters", school="physical", first=2), _soak("The Whole Hill Comes Down With It", school="nature", first=6), _summon("Somebody It Picked Up on the Way", "Walker, Heading Home", phase=2), _wild("Almost Home")]

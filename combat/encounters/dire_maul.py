@@ -19,7 +19,7 @@ THE WARPWOOD QUARTER
                          Heroic: Spoiled Blood, jumping (cure the disease).
   Alzzin (last)          Three shapes. Bark: every blow that lands is answered (stop hitting him). From 65%, the wolf:
                          stacks on the tank (someone else covers them). From 30%, himself, harder every turn. Heroic:
-                         Fragment of the Garden, a doom.
+                         Garden Fragment, a doom.
   Isalien (heroic)       Moonfire Rain on a row, and her Starsworn stand with her: they have to fall together.
 
 THE CAPITAL GARDENS
@@ -31,7 +31,7 @@ THE CAPITAL GARDENS
   Chamberlain Ilveran    Seating Plan holds someone (heal them free); Table Manners: every blow that lands is answered
                          (stop hitting him). Heroic: The Last Course, shared by everyone (all brace).
   Immol'thar             His eyes go for the healer (pull them off); Trample the Pylons, a warned blow that carries
-                         (brace). Heroic: Portal of the Prison stacks on the tank (dispel the magic).
+                         (brace). Heroic: Prison Portal stacks on the tank (dispel the magic).
   Prince Tortheldrin     Three phases. Arcane Mirror: spells come back (hold them); A Thousand Years Owed, a doom (remove
   (last)                 the curse); from 30%, harder every turn. Heroic: Pylon Failure (interrupt it).
   Revanchion (heroic)    Wears What You Throw: spells come back; Shade of the Fire, stacks on the tank (cover them).
@@ -134,7 +134,7 @@ class AlzzinTheWildshaper(DireMaulBoss):
              M("vuln", "Wolf's Weight", phase=2, every=(2, 2), first=2, per=(0.08, 0.15), cap=(4, 4),
                power=(0.7, 1.4), spill=(0.35, 0.6), punish=(5, 12)),
              M("ramp", "No Shape at All", phase=3, per=(6, 9), cap=(6, 6)),
-             M("doom", "Fragment of the Garden", heroic=True, every=(0, 6), first=4, turns=(0, 3), power=(0.0, 1.2),
+             M("doom", "Garden Fragment", heroic=True, every=(0, 6), first=4, turns=(0, 3), power=(0.0, 1.2),
                spill=(0.0, 0.5), dispel="magic", school="nature", punish=(0, 12))]
 
 
@@ -199,7 +199,7 @@ class Immolthar(DireMaulBoss):
     MECHS = [M("fixate", "Eyes of Immol'thar", every=(5, 4), first=3, creatures=["Eye of Immol'thar"]),
              M("blow", "Trample the Pylons", at="tank", every=(5, 4), first=2, turns=2, power=(1.4, 2.7),
                spill=(0.35, 0.45), punish=(5, 10)),
-             M("stack", "Portal of the Prison", heroic=True, at="tank", every=(0, 2), first=2, cap=(0, 5),
+             M("stack", "Prison Portal", heroic=True, at="tank", every=(0, 2), first=2, cap=(0, 5),
                lasts=(8, 8), power=(0.0, 0.18), dispel="magic", school="shadow", answer="dispel it (magic)")]
 
 

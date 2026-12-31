@@ -14,7 +14,7 @@ bosses ask for the same pair of things.
   The Thirteenth Guest (last) Main Course on whoever's lowest (heal through it); Between Courses: every blow's answered (stop hitting her); from 65%, the other twelve get up and go for the
                               healer (pull them off); from 30%, she's stopped using the cutlery, harder every turn. Shows You Her Teeth, stacks on the tank (cover them)
   The Last of the Tide        Comes In All at Once (all brace); In Your Lungs, a healing absorb (heal them free); Riptide takes a next turn (be braced); Salt in It, stacks on the back row
-  The One Holding (last)      A Little Bit Gets Out, a row (brace); Pressed to the Wall (burst them free); from 65%, what's left of the sea comes to help (kill them); from 30%, it can't hold it any longer
+  The One Holding (last)      Small Leak, a row (brace); Pressed to the Wall (burst them free); from 65%, what's left of the sea comes to help (kill them); from 30%, it can't hold it any longer
                               (a race). Cold Spot slows the healer (poison)
   Miss Ondine Fell            Your Card, Please (interrupt her); Final Notice, a doom (curse); No Talking sends spells back (hold them); Next! goes for the healer (pull them off)
   The Longest Overdue (last)  Throws the Book (brace); Knows How It Ends, stacks on the back row (dispel the magic); from 65%, Read That Bit Again gives him his health back (interrupt it); from 30%, two
@@ -71,7 +71,7 @@ class OldScald(WingBoss):
 @boss("What Was Asleep on the Bottom")
 class AsleepOnTheBottom(LastOne):
     PHASE_LINES = ("The crust splits, and bits of it get up and walk.", "It's wide awake now, and it isn't happy about it.")
-    MECHS = [_soak("Rolls Onto You"), _vuln("Can't Get Comfortable"), _absorb("Blanket of Fire", school="fire", first=4), _summon("Bits of the Bed", "Crust-Walker", phase=2), _wild("Wide Awake")]
+    MECHS = [_soak("Rolls Onto You"), _vuln("Can't Get Comfortable"), _absorb("Blanket of Fire", school="fire", first=4), _summon("Flying Bedposts", "Crust-Walker", phase=2), _wild("Wide Awake")]
 
 
 # ================================================================ THE WAKING SIDE
@@ -108,7 +108,7 @@ class TheLastOfTheTide(WingBoss):
 @boss("The One Holding Its Breath")
 class HoldingItsBreath(LastOne):
     PHASE_LINES = ("What's left of the sea comes round the corner to help.", "It can't hold it any longer.")
-    MECHS = [_row("A Little Bit Gets Out", first=2, school="frost"), _remove("Pressed to the Wall", first=4), _slow("Cold Spot", school="frost"), _summon("Comes to Help", "Leftover Water", phase=2), _wild("Can't Hold It")]
+    MECHS = [_row("Small Leak", first=2, school="frost"), _remove("Pressed to the Wall", first=4), _slow("Cold Spot", school="frost"), _summon("Comes to Help", "Leftover Water", phase=2), _wild("Can't Hold It")]
 
 
 # ================================================================ LATE RETURNS
@@ -120,7 +120,7 @@ class MissFell(WingBoss):
 @boss("The Longest Overdue")
 class TheLongestOverdue(LastOne):
     PHASE_LINES = ("He loses his place, and he goes back a page.", "He's got two pages left.")
-    MECHS = [_blow("Throws the Book"), _stack("Knows How It Ends"), _spread("Footnotes", school="arcane"), _again("Read That Bit Again", phase=2, first=5), _wild("Two Pages Left")]
+    MECHS = [_blow("Throws the Book"), _stack("Knows How It Ends"), _spread("Footnotes", school="arcane"), _again("Read That Bit Again", phase=2, first=5), _wild("Almost Finished")]
 
 
 # ================================================================ THE CONFESSIONAL

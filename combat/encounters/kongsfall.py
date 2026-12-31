@@ -34,7 +34,7 @@ class TheRegent(Patterned):
     KIT = (0.60, 0.94)
     PHASES = (0.5,)
     PHASE_LINES = ("There's a snap, and another, and all of the gold strings come down round her in a heap. She ought to have fallen over. She turns her painted face toward you, and she takes a step by herself.",)
-    MECHS = [M("stack", "Razor Sleeves", at="tank", every=(3, 3), first=2, cap=(3, 4), lasts=(8, 8), power=(0.06, 0.14), dispel="bleed"), M("blow", "Pull the Long String", at="tank", every=(7, 6), first=4, turns=2, power=(0.95, 1.95), spill=(0.2, 0.4)), M("ramp", "Nobody Holding Her Up", phase=2, per=(3, 4), cap=(6, 6)),
+    MECHS = [M("stack", "Razor Sleeves", at="tank", every=(3, 3), first=2, cap=(3, 4), lasts=(8, 8), power=(0.06, 0.14), dispel="bleed"), M("blow", "Pull the Long String", at="tank", every=(7, 6), first=4, turns=2, power=(0.95, 1.95), spill=(0.2, 0.4)), M("ramp", "Falling Down", phase=2, per=(3, 4), cap=(6, 6)),
              M("hold", "Takes Your Hand", heroic=True, every=(0, 7), first=3, count=(0, 1), turns=(0, 2), power=(0, 0.3))]
 
 

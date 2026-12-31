@@ -4,7 +4,7 @@ Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The Grouper in the Shaft       Opens Its Mouth, takes somebody out (break them free); Turns Round, a row. Heroic: Swallows the Lamp, slows the healer
   Ganger Holt Slade              Lights the Fuse, a cast (interrupt it); Get Back to Work, calls hands (kill them); Slab on a Hook, a warned blow. Heroic: Docks Your Pay, a doom (dispel the curse)
-  Ninety-One Needles             Lets Them All Go, everybody braces; One in Each of You, stacks on the back (dispel the poison). Heroic: Curls Up, a wall (stop hitting it)
+  Ninety-One Needles             Lets Them All Go, everybody braces; One for Each of You, stacks on the back (dispel the poison). Heroic: Curls Up, a wall (stop hitting it)
   The Anchor Nobody Weighed      Lets Out Chain, holds somebody; Drops, a warned blow; It Gets Heavier. Heroic: Drags, a row
   The Last Wet Fathom            Comes Up the Walls, everybody braces; Gets Into Everything, spreads (dispel the magic); below 65% it calls the soft ones; below 30% it's running out. Heroic: Undertow, a healing absorb
   The Light at the Bottom (heroic)  Come and See, takes somebody's turn; Goes Out, a cast; below 50% it's all teeth
@@ -34,7 +34,7 @@ class GangerSlade(Patterned):
 @boss("Ninety-One Needles")
 class NinetyOneNeedles(Patterned):
     KIT = (0.64, 0.92)
-    MECHS = [M("soak", "Lets Them All Go", every=(6, 6), first=4, turns=2, power=(0.65, 1.65), school="nature"), M("stack", "One in Each of You", at="back", every=(4, 3), first=2, cap=(3, 4), lasts=(8, 8), power=(0.07, 0.16), dispel="poison", school="nature"),
+    MECHS = [M("soak", "Lets Them All Go", every=(6, 6), first=4, turns=2, power=(0.65, 1.65), school="nature"), M("stack", "One for Each of You", at="back", every=(4, 3), first=2, cap=(3, 4), lasts=(8, 8), power=(0.07, 0.16), dispel="poison", school="nature"),
              M("wall", "Curls Up", heroic=True, every=(0, 6), first=5, power=(0, -0.6), turns=2, thorns=(0, 0.28))]
 
 
@@ -52,7 +52,7 @@ class TheLastWetFathom(Patterned):
     PHASE_LINES = ("It goes back up the walls, and it takes all the small soft things with it, and it holds them behind it. You can see them looking out. It thinks that you've come with the pump.",
                    "There isn't much of it left. It's about up to your knees. It comes at you anyway, all of it at once, and it's making a noise like a shell does when you put your ear to it.")
     MECHS = [M("soak", "Comes Down the Walls", every=(6, 6), first=4, turns=2, power=(0.62, 1.6), school="frost"), M("spread", "Gets Into Everything", every=(5, 4), first=2, power=(0.05, 0.12), dispel="magic", school="frost"),
-             M("summon", "The Soft Ones Come Out", phase=2, every=(8, 7), first=1, creature="Trench Hag, Still Soft", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)), M("ramp", "Every Drop", phase=3, per=(4, 5), cap=(4, 5)),
+             M("summon", "Soft Shells", phase=2, every=(8, 7), first=1, creature="Trench Hag, Still Soft", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)), M("ramp", "Every Drop", phase=3, per=(4, 5), cap=(4, 5)),
              M("absorb", "Undertow", heroic=True, every=(0, 7), first=5, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.42), school="frost")]
 
 

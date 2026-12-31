@@ -5,7 +5,7 @@ Several mechanics on normal; heroic keeps them, harder, and adds one.
   Long-Tail and Company              They Take a Vote, adds; Everybody Bite, a row; below 50% it's unanimous, and it hits harder every turn. Heroic: Knotted Up in It, holds somebody
   The Weevil in the Good Sack        Through the Seam, a warned blow; Flour in the Air, spreads (dispel the disease); Backs Into the Sack, a shell that bursts (break it). Heroic: Eaten Hollow, a doom
   The Hay Devil in the Loft          Picks You Up, takes somebody out (break them free); Round It Comes, a row; below 50% faster and faster. Heroic: Straw Like Needles, spreads
-  The Flail That Nobody's Holding    Up Goes the Swipple, a blow that you can see coming for three turns; Threshed, extra damage taken by the tank, stacking; Everybody Off the Floor, everybody braces. Heroic: He Never Left Off, builds every turn
+  The Flail That Nobody's Holding    Up Goes the Flail, a blow that you can see coming for three turns; Threshed, extra damage taken by the tank, stacking; Everybody Off the Floor, everybody braces. Heroic: Never Stops, builds every turn
   The Old Woman of the Last Sheaf    Is That All?, a cast (interrupt it); Tie the Ribbon On, stacks (dispel); below 65% the red ones come to her; below 30% the beat's in the floor, everybody braces. Heroic: Leans to the North, holds somebody
   Mistress Soot, Who Sleeps on the Sacks   Plays With You, takes somebody out; Pounce, a warned blow; Fetches You a Present, adds. Heroic all through
   The Gentleman in the Velvet Coat   After You, holds somebody; The Ceiling, Sir, everybody braces. Heroic: Lights Out in the Library, slows the healer
@@ -43,8 +43,8 @@ class TheHayDevilInTheLoft(Patterned):
 @boss("The Flail That Nobody's Holding")
 class TheFlailThatNobodysHolding(Patterned):
     KIT = (0.84, 0.94)
-    MECHS = [M("blow", "Up Goes the Swipple", at="tank", every=(7, 6), first=3, turns=3, power=(1.25, 2.3), spill=(0.25, 0.45)), M("vuln", "Threshed", at="tank", every=(3, 2), first=2, per=(0.1, 0.12), cap=(4, 4), power=(0.8, 1.3), spill=(0.3, 0.5)), M("soak", "Everybody Off the Floor", every=(8, 7), first=5, turns=2, power=(0.6, 1.6)),
-             M("ramp", "He Never Left Off", heroic=True, per=(0, 3), cap=(0, 8))]
+    MECHS = [M("blow", "Up Goes the Flail", at="tank", every=(7, 6), first=3, turns=3, power=(1.25, 2.3), spill=(0.25, 0.45)), M("vuln", "Threshed", at="tank", every=(3, 2), first=2, per=(0.1, 0.12), cap=(4, 4), power=(0.8, 1.3), spill=(0.3, 0.5)), M("soak", "Everybody Off the Floor", every=(8, 7), first=5, turns=2, power=(0.6, 1.6)),
+             M("ramp", "Never Stops", heroic=True, per=(0, 3), cap=(0, 8))]
 
 
 @boss("The Old Woman of the Last Sheaf")

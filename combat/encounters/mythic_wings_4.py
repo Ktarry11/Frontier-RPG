@@ -46,7 +46,7 @@ class TheStampMan(WingBoss):
 @boss("The Letter You Didn't Send")
 class TheUnsentLetter(LastOne):
     PHASE_LINES = ("Everything that you said instead comes crawling out of the margins.", "It's going to say it. It's going to say it out loud.")
-    MECHS = [_blow("Crossed Out"), _spread("Regret", dispel="curse", first=2), _doom("And Another Thing You Never Said", first=5), _summon("Everything You Did Say", "Words in Ink", phase=2), _wild("Out Loud")]
+    MECHS = [_blow("Crossed Out"), _spread("Regret", dispel="curse", first=2), _doom("Everything You Never Said", first=5), _summon("Everything You Did Say", "Words in Ink", phase=2), _wild("Out Loud")]
 
 
 # ================================================================ THE ACORN
@@ -64,7 +64,7 @@ class TheTree(LastOne):
 # ================================================================ THE OTHER LIGHT
 @boss("The Keeper of the Other Light")
 class TheOtherKeeper(WingBoss):
-    MECHS = [_blow("Boathook, Downwards"), _slow("Right in Your Eyes", dispel="magic", school="holy", first=4), _row("Oil on the Stairs", first=2), _cast("Don't Look Down", first=5)]
+    MECHS = [_blow("Boathook"), _slow("Right in Your Eyes", dispel="magic", school="holy", first=4), _row("Oil on the Stairs", first=2), _cast("Don't Look Down", first=5)]
 
 
 @boss("What It Was a Signal For")
@@ -100,13 +100,13 @@ class TheWord(LastOne):
 # ================================================================ THE TOPIARY
 @boss("The Gardener, Who Kept Clipping")
 class TheClipper(WingBoss):
-    MECHS = [_blow("Off With That Bit"), _remove("Tied to a Cane", first=4), _spread("Greenfly in Your Collar", school="nature", dispel="disease"), _row("Along the Top", first=5)]
+    MECHS = [_blow("Pruned"), _remove("Tied to a Cane", first=4), _spread("Greenfly in Your Collar", school="nature", dispel="disease"), _row("Along the Top", first=5)]
 
 
 @boss("What the Garden Wanted to Be")
 class TheHedge(LastOne):
     PHASE_LINES = ("The cygnets have turned their heads round.", "It's let itself go. It's all thorns, and it isn't a swan any more.")
-    MECHS = [_soak("Falls On You, All of It"), _wall("Thorns It Wasn't Allowed to Have", first=4), _slow("Roots Round Your Wrists", dispel="disease", school="nature", first=5), _summon("Cygnets", "Unclipped Topiary", phase=2), _wild("Lets Itself Go Entirely")]
+    MECHS = [_soak("Falls On You, All of It"), _wall("Hidden Thorns", first=4), _slow("Roots Round Your Wrists", dispel="disease", school="nature", first=5), _summon("Cygnets", "Unclipped Topiary", phase=2), _wild("Lets Itself Go Entirely")]
 
 
 # ================================================================ THE CRADLE

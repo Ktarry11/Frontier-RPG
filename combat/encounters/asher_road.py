@@ -2,7 +2,7 @@
 The fights on Asher's road (tools/build_asher_road.py): one at the end of each meeting. He's in the party for all of them, and he hits hard, so they
 stand up to a good deal. One thing to deal with at fifteen, and two or three after that.
 
-  Gorrakh          Takes What It Was Promised, a warned blow on the tank (brace)
+  Gorrakh          Blood Price, a warned blow on the tank (brace)
   Velkoris         Makes You an Offer, a cast (interrupt it); Your Name at the Bottom, a doom (dispel the magic)
   Questioner Tull  Asks You Nicely, a cast (interrupt it)
   Captain Frey     Clears the Road, a row (brace)
@@ -16,7 +16,7 @@ from combat.encounters.patterns import M, Patterned
 @boss("Gorrakh, Who Was Promised")
 class Gorrakh(Patterned):
     KIT = (0.9, 0.9)
-    MECHS = [M("blow", "Takes What It Was Promised", at="tank", every=(4, 4), first=2, turns=2, power=(0.7, 1.2))]
+    MECHS = [M("blow", "Blood Price", at="tank", every=(4, 4), first=2, turns=2, power=(0.7, 1.2))]
 
 
 @boss("Velkoris the Buyer")

@@ -11,7 +11,7 @@ THE HALL OF SORTING (53-55): a machine that keeps asking you what you are
   The Discard            Bits of Everything come loose (kill them); Something Else's Venom, jumping (cure the disease).
                          Heroic: The Whole Heap, shared by everyone (all brace).
   Specimen Forty-One     Never Been Out, a warned blow that carries (brace); Quills: every blow that lands is answered
-                         (stop hitting it). Heroic: Forty Before Me, stacks on the tank (cover them).
+                         (stop hitting it). Heroic: Last of Forty, stacks on the tank (cover them).
   Vanguard Ix'zara       Swarmers go for the healer (pull them off); Dragged Below (burst them free). Heroic: Resin Shell
                          sends spells back (hold them).
   The Twin Weights       They're level, and they have to fall together; Tip the Beam, stacks on the tank (cover them).
@@ -81,7 +81,7 @@ class SpecimenFortyOne(UngoroBoss):
     MECHS = [M("blow", "Never Been Out", at="tank", every=(5, 4), first=3, turns=2, power=(1.3, 2.4), spill=(0.3, 0.45),
                punish=(4, 10)),
              M("wall", "Quills", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.15, 0.3)),
-             M("vuln", "Forty Before Me", heroic=True, every=(0, 2), first=2, per=(0.0, 0.15), cap=(0, 4),
+             M("vuln", "Last of Forty", heroic=True, every=(0, 2), first=2, per=(0.0, 0.15), cap=(0, 4),
                power=(0.0, 1.3), spill=(0.0, 0.5), punish=(0, 10))]
 
 

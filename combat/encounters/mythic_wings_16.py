@@ -16,4 +16,4 @@ class TheFuller(WingBoss):
 @boss("Plain Linen")
 class PlainLinen(LastOne):
     PHASE_LINES = ("All the strips on the grass lift up at one end, one after another, as if somebody'd called their names.", "It's wrapped itself round twice. You can't see where the green stops. You look down, and your hands have gone very pale.")
-    MECHS = [_remove("Wrapped Up", first=3), _spread("Color Coming Out of You", dispel="magic", school="holy", first=4), _soak("Comes Down Over Everybody", school="holy", first=6), _summon("Another Pair of Hands", "Fuller's Hand", phase=2), _wild("Not a Mark on It")]
+    MECHS = [_remove("Wrapped Up", first=3), _spread("Color Coming Out of You", dispel="magic", school="holy", first=4), _soak("Comes Down Over Everybody", school="holy", first=6), _summon("Another Pair of Hands", "Fuller's Hand", phase=2), _wild("Unmarked")]

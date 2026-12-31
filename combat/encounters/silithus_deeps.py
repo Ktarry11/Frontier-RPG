@@ -194,5 +194,5 @@ class NinthOfMany(SilithusBoss):
     PHASE_LINES = ("Ninth-of-Many stops singing. \"I,\" it says, very quietly. \"I. I. I.\" Then the hive takes hold of it again.",)
     MECHS = [M("vuln", "Sung Through", every=(3, 2), first=2, per=(0.1, 0.18), cap=(5, 4), power=(0.7, 1.5), spill=(0.35, 0.6),
                school="nature", punish=(5, 10)),
-             M("drain", "We", at="lowest", every=(4, 3), first=3, power=(0.5, 0.9), school="shadow"),
+             M("drain", "We Are One", at="lowest", every=(4, 3), first=3, power=(0.5, 0.9), school="shadow"),
              M("ramp", "Back in the Voice", phase=2, per=(7, 9), cap=(6, 6))]

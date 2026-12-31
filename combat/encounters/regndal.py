@@ -7,7 +7,7 @@ Several mechanics on normal; heroic keeps them, harder, and adds one.
   The Frog Who Sings Bass              Hits the Low One, everybody braces; Takes a Breath, a cast (interrupt it); The Rest of the Choir, adds. Heroic: Ringing in Your Ears, stacks on the tank
   The Serpent on the Rain Stair        All the Way to the Top, a row; Up Two and Down One, a cast (interrupt it); below 50% it goes round faster, builds. Heroic: Wet Through, slows the healer (dispel)
   Ragnfrid, Who's Still Waiting        Is That You?, a warned blow on the tank that leaves it open; She Asks, a cast (interrupt it); below 65% the rain comes up, a row; below 30% she drops the bowl, everybody braces. Heroic: Her Sisters, adds
-  Everything Anybody Threw Away        Hits You With a Wardrobe, a warned blow; And the Letters, a doom (dispel); All of It, at Once, everybody braces; below 50% it builds every turn. Heroic all through
+  Everything Anybody Threw Away        Hits You With a Wardrobe, a warned blow; Flying Letters, a doom (dispel); All of It, at Once, everybody braces; below 50% it builds every turn. Heroic all through
   The Drop That Can't Decide           Up, a row; Makes Up Its Mind, everybody braces. Heroic: Takes You Along, holds somebody
   The Ape Who Throws It Back           Throws the Anvil, a warned blow; Everything Off the Shelf, a row. Heroic: Has Another One Ready, builds every turn
 """
@@ -62,7 +62,7 @@ class EverythingAnybodyThrewAway(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
     PHASE_LINES = ("There's a cradle going round in it. There's a sword that somebody's snapped over their knee, and there's a whole table, laid for six. It's going faster. You can hear people talking, and they've all got their voices down.",)
-    MECHS = [M("blow", "Hits You With a Wardrobe", at="tank", every=(5, 5), first=2, turns=2, power=(1.0, 2.0), spill=(0.3, 0.4)), M("doom", "And the Letters", every=(7, 7), first=3, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.5), dispel="magic", school="shadow"), M("soak", "All of It, at Once", every=(7, 6), first=5, turns=2, power=(0.60, 1.5)), M("ramp", "Everybody's, Now", phase=2, per=(3, 3), cap=(6, 6))]
+    MECHS = [M("blow", "Hits You With a Wardrobe", at="tank", every=(5, 5), first=2, turns=2, power=(1.0, 2.0), spill=(0.3, 0.4)), M("doom", "Flying Letters", every=(7, 7), first=3, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.5), dispel="magic", school="shadow"), M("soak", "All of It, at Once", every=(7, 6), first=5, turns=2, power=(0.60, 1.5)), M("ramp", "Everybody's, Now", phase=2, per=(3, 3), cap=(6, 6))]
 
 
 @boss("The Drop That Can't Decide")

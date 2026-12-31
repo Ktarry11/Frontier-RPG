@@ -37,14 +37,14 @@ class TheLetter(LastOne):
 # ================================================================ THE TENTH PART
 @boss("The Tithe-Man, One in Ten")
 class TheTitheMan(WingBoss):
-    MECHS = [_drain("Takes His Tenth", school="shadow", first=2), _doom("You're the Tenth", dispel="curse", school="shadow", first=3), _blow("Stamps It Paid", first=4), _reflect("Marks It Return to Sender", first=6)]
+    MECHS = [_drain("Takes His Tenth", school="shadow", first=2), _doom("Number Ten", dispel="curse", school="shadow", first=3), _blow("Stamps It Paid", first=4), _reflect("Marks It Return to Sender", first=6)]
 
 
 @boss("Everybody's Tenth")
 class EverybodysTenth(LastOne):
     PHASE_LINES = ("It's found nine more bits of itself, up on the rafters. There's a door in there now, and half a boat, and somebody's still in the boat.",
                    "It's looked down the aisle, at the nine bays. You can see it doing the sum. It's put out something like a hand.")
-    MECHS = [_soak("Tenth of an Avalanche", school="frost", first=4), _row("Tenth of a Stampede", first=3), _remove("Put In With the Rest", school="nature", first=5), _summon("Next in the Line", "Tenth Sheep", phase=2), _wild("Wants the Other Nine")]
+    MECHS = [_soak("Small Avalanche", school="frost", first=4), _row("Small Stampede", first=3), _remove("Put In With the Rest", school="nature", first=5), _summon("Next in the Line", "Tenth Sheep", phase=2), _wild("Wants the Other Nine")]
 
 
 # ================================================================ THE OLD PAIR

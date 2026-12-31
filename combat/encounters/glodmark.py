@@ -3,13 +3,13 @@ Glodmark's fights (tools/glodmark_data.py, docs/glodmark_brief.md): the Linkwork
 Step 3, so there's more going on at once. Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The Bellows                          In, a shell while it breathes in (break it before it's full), and Out, everybody braces; Creaks at the Seams, a row. Heroic: Sparks in It, spreads (dispel)
-  The Hammer                           One, a warned blow; Two, a row; and In Between the Two, everybody braces. Heroic: Faster, builds every turn
+  The Hammer                           One, a warned blow; Two, a row; and Caught Between Them, everybody braces. Heroic: Faster, builds every turn
   Groa, on Her Third Shift             Left Hand, a warned blow that leaves the tank open; I'll Just Finish This, a cast (interrupt it); More Hands Down Here, adds; below 40% she's nearly done, builds. Heroic: Puts You on the Line, holds somebody
   What's in the Crack                  Gets In at the Join, a doom (dispel); Turns Over, everybody braces; White Heat, stacks on the tank (dispel). Heroic: Goes Down Another Yard, a row
-  Brynjulf, Master of the Works        Puts His Back Into It, a warned blow; True as a Die, a cast (interrupt it); Not a Mark on It, a shell that bursts (break it); below 65% he rings for the third shift, adds; below 30% he can hear it, everybody braces. Heroic: Nine Years' Work, stacks on the tank (stop the bleed)
+  Brynjulf, Master of the Works        Puts His Back Into It, a warned blow; True as a Die, a cast (interrupt it); Unmarked, a shell that bursts (break it); below 65% he rings for the third shift, adds; below 30% he can hear it, everybody braces. Heroic: Nine Years' Work, stacks on the tank (stop the bleed)
   The Fire From the Mountain           Leans to the West, a row; Wants It Back, everybody braces; Hot Under Your Feet, a doom (dispel); below 50% builds every turn. Heroic all through
   The Smoke That Won't Go Up           Lies Down on You, slows the healer (dispel); Piles In Underneath, everybody braces. Heroic: Down Your Throat, a cast (interrupt it)
-  The Barrel From the Good Year        Off Goes the Bung, a warned blow; Goes to Your Knees First, a row. Heroic: Gets Better With Age, builds every turn
+  The Barrel From the Good Year        Off Goes the Bung, a warned blow; Weak Knees, a row. Heroic: Gets Better With Age, builds every turn
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -25,7 +25,7 @@ class TheBellows(Patterned):
 @boss("The Hammer, With Nobody on the End of It")
 class TheHammer(Patterned):
     KIT = (0.73, 0.94)
-    MECHS = [M("blow", "One", at="tank", every=(6, 6), first=2, turns=2, power=(0.92, 2.0), spill=(0.2, 0.4)), M("row", "Two", every=(6, 6), first=4, turns=1, power=(0.42, 1.05)), M("soak", "In Between the Two", every=(6, 6), first=5, turns=2, power=(0.56, 1.5)),
+    MECHS = [M("blow", "One", at="tank", every=(6, 6), first=2, turns=2, power=(0.92, 2.0), spill=(0.2, 0.4)), M("row", "Two", every=(6, 6), first=4, turns=1, power=(0.42, 1.05)), M("soak", "Caught Between Them", every=(6, 6), first=5, turns=2, power=(0.56, 1.5)),
              M("ramp", "Faster", heroic=True, per=(0, 3), cap=(0, 7))]
 
 
@@ -51,7 +51,7 @@ class Brynjulf(Patterned):
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("\"I've got work to *do*,\" says Brynjulf. He reaches up behind him without looking, and he pulls a chain. A long way down there's a whistle, and somebody shouts, \"Third shift!\"",
                    "He's hit something. It wasn't you. He stops, with his head on one side. It goes 'ting,' and it goes 'ting.' \"No,\" says Brynjulf. \"No, there's nothing *wrong* with it.\"")
-    MECHS = [M("blow", "Puts His Back Into It", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4)), M("cast", "True as a Die", every=(6, 5), first=3, window=2, power=(0.34, 0.95), school="fire", punish=(3, 9)), M("absorb", "Not a Mark on It", every=(11, 9), first=5, fill=(0.12, 0.22), turns=(4, 4), burst=(0.18, 0.38), school="fire"),
+    MECHS = [M("blow", "Puts His Back Into It", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4)), M("cast", "True as a Die", every=(6, 5), first=3, window=2, power=(0.34, 0.95), school="fire", punish=(3, 9)), M("absorb", "Unmarked", every=(11, 9), first=5, fill=(0.12, 0.22), turns=(4, 4), burst=(0.18, 0.38), school="fire"),
              M("summon", "Rings for the Third Shift", phase=2, every=(8, 7), first=1, creature="Third-Shift Smith", count=(1, 2), hp=(0.05, 0.06), damage=(0.4, 0.5)), M("soak", "He Can Hear It", phase=3, every=(6, 5), first=1, turns=2, power=(0.62, 1.6), school="fire"), M("stack", "Nine Years' Work", heroic=True, at="tank", every=(0, 3), first=3, cap=(0, 4), lasts=(0, 8), power=(0, 0.14), dispel="bleed")]
 
 
@@ -72,4 +72,4 @@ class TheSmokeThatWontGoUp(Patterned):
 @boss("The Barrel From the Good Year")
 class TheBarrelFromTheGoodYear(Patterned):
     KIT = (0.88, 0.98)
-    MECHS = [M("blow", "Off Goes the Bung", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4), school="nature"), M("row", "Goes to Your Knees First", every=(6, 5), first=4, turns=2, power=(0.42, 1.0), school="nature"), M("ramp", "Gets Better With Age", heroic=True, per=(0, 3), cap=(0, 7))]
+    MECHS = [M("blow", "Off Goes the Bung", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4), school="nature"), M("row", "Weak Knees", every=(6, 5), first=4, turns=2, power=(0.42, 1.0), school="nature"), M("ramp", "Gets Better With Age", heroic=True, per=(0, 3), cap=(0, 7))]

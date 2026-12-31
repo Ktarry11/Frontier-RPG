@@ -35,6 +35,7 @@ marksman, Zombie Bear as a boar - with their own authored kits loading for
 nobody. CreatureManager._reject_dead_kit_key now raises on the dead key at
 load time; its docstring has the full history.
 """
+from combat.enemy_words import said
 import json
 import random
 from pathlib import Path
@@ -445,7 +446,7 @@ class MonsterAbility:
         self._summoned = [m for m in getattr(self, "_summoned", []) if m.is_alive()] + made
         engine.summon_enemies(caster, made)
         who = made[0].name if len(made) == 1 else f"{len(made)} {self._plural(made[0].name)}"
-        return True, f"{caster.name} uses {self.name} and calls in {who}!"
+        return True, said(caster.name, self.name) + f" and calls in {who}!"
 
     def use(self, caster, target, party=None, engine=None):
         """See _use. EVERYDAY SWINGS UNDER TEMPO (Kyle, 5 Dec 2026, "B: no dead turns, today's difficulty"): a
@@ -526,7 +527,7 @@ class MonsterAbility:
         if self.kind == "damage":
             targets = self._resolve_targets(target)
             if not targets:
-                return True, f"{caster.name} uses {self.name}, but there's no one there!"
+                return True, said(caster.name, self.name) + ", but there's no one there!"
             # The caster's own outgoing-damage multiplier, after the flat
             # power swing and before the AoE penalty - the same order the
             # player side uses (flat bonus folded in, then percentages).
@@ -561,10 +562,10 @@ class MonsterAbility:
                 if first_actual is None:
                     first_actual = actual
             if self.is_aoe and len(targets) > 1:
-                msg = f"{caster.name} uses {self.name} on {getattr(self, '_aoe_label', 'everyone')} ({', '.join(lines)})!"
+                msg = (said(caster.name, self.name, getattr(self, '_aoe_label', 'everyone'))
+                       + f" ({', '.join(lines)})!")
             else:
-                msg = (f"{caster.name} uses {self.name} on "
-                       f"{targets[0].name} for {first_actual} damage!")
+                msg = said(caster.name, self.name, targets[0].name) + f" for {first_actual} damage!"
             if self.lifesteal > 0 and total > 0:
                 healed = max(1, int(total * self.lifesteal))
                 caster.heal(healed)
@@ -580,7 +581,7 @@ class MonsterAbility:
         if self.kind == "dot":
             targets = self._resolve_targets(target)
             if not targets:
-                return True, f"{caster.name} uses {self.name}, but there's no one there!"
+                return True, said(caster.name, self.name) + ", but there's no one there!"
             # Baked in at APPLICATION time, not at tick time: the debuff on
             # the caster when it cast is what sizes the DoT, and the tick
             # path (StatusEffect.tick) has no reference back to the caster
@@ -599,8 +600,8 @@ class MonsterAbility:
                     source_name=caster.name)
                 msgs.append(t.apply_status_effect(effect))
             if self.is_aoe and len(targets) > 1:
-                return True, f"{caster.name} uses {self.name} on {getattr(self, '_aoe_label', 'everyone')}. {' '.join(msgs)}"
-            return True, f"{caster.name} uses {self.name}. {msgs[0]}"
+                return True, said(caster.name, self.name, getattr(self, '_aoe_label', 'everyone')) + f". {' '.join(msgs)}"
+            return True, said(caster.name, self.name, targets[0].name) + f". {msgs[0]}"
 
         # buff / debuff
         if self.self_only:

@@ -31,13 +31,13 @@ class TheOrganist(WingBoss):
 class TheLullaby(LastOne):
     PHASE_LINES = ("It's got to the place where it stops. It's stopped. You can hear all three of them breathing in, and it's gone right back to the beginning, a good deal louder.",
                    "The pipes have joined in by themselves, all seven, and the floor's rocking. You've got to be awake. It's very important that you're awake.")
-    MECHS = [_hold("Rocks You in Its Arms", school="arcane", first=3), _cast("Hush, Now", school="arcane", first=2), _drain("The Verse About the Sea", school="arcane", first=5), _summon("Somebody Takes the Top Line", "Very High Note", phase=2), _wild("Round Again From the Beginning")]
+    MECHS = [_hold("Rocks You in Its Arms", school="arcane", first=3), _cast("Hush, Now", school="arcane", first=2), _drain("The Verse About the Sea", school="arcane", first=5), _summon("High Harmony", "Very High Note", phase=2), _wild("Round Again From the Beginning")]
 
 
 # ================================================================ NUMBER THREE
 @boss("Number Two, Who Hasn't Finished")
 class NumberTwo(WingBoss):
-    MECHS = [_cast("And That Brings Me to My Second Point", school="arcane", first=2), _slow("Your Eyes Are Closing", dispel="magic", school="arcane", first=3), _row("Hands Out the Notes", first=4), _stack("Heading by Heading", school="arcane", dispel="magic", first=5)]
+    MECHS = [_cast("My Second Point", school="arcane", first=2), _slow("Your Eyes Are Closing", dispel="magic", school="arcane", first=3), _row("Hands Out the Notes", first=4), _stack("Heading by Heading", school="arcane", dispel="magic", first=5)]
 
 
 @boss("Number Three, Who Asked for More Time")

@@ -14,7 +14,7 @@ while the crowd is watching, the champion feeds on the roar and hits harder. Kee
   Zul'gar Hammerfall        Sets His Feet: a two-handed blow at someone other than the tank, two turns out (shield
                             them). Heroic: at the tank instead, and Shears the Plate leaves them open.
   Jen'shala, the House      Two light phases: from 60%, Gives the Rim a Show, she plays to the crowd and the house
-  Favourite (last)          sends in two pit fighters; from 25%, What the House Paid For, much harder hits, a race.
+  Favourite (last)          sends in two pit fighters; from 25%, Playing for Keeps, much harder hits, a race.
                             Heroic: Breaks the Guard at the tank (brace).
 
 THE DEEP BLOOM. The rule: spores, in the Deep Bloom's own fight only since the 18 Dec 2026 audit. Every few boss turns the bloom breathes spores over one row, a poison that a cure
@@ -28,7 +28,7 @@ takes off.
   Errata                    Compounding Error: harder every turn until a stun or interrupt corrects it. Heroic: Printed
                             As Written, a shield every few turns.
   The Deep Bloom (last)     Three phases: Reaching Through, someone in the back row dragged to the front and poisoned;
-                            from 60%, The Whole Network Answers, spore scribes that shield it; from 25%, What It Has
+                            from 60%, Network Burst, spore scribes that shield it; from 25%, What It Has
                             Learned, harder every turn.
 
 THE BLOODSAIL RAIDER (audited 18 Dec 2026). The rule, powder kegs, runs in Greave's fight only: every few boss turns
@@ -236,7 +236,7 @@ class ZulgarHammerfall(Encounter):
 
 @boss("Jen'shala, the House Favourite")
 class JenshalaHouseFavourite(Encounter):
-    OWNS = ("Breaks the Guard", "Gives the Rim a Show", "What the House Paid For")
+    OWNS = ("Breaks the Guard", "Gives the Rim a Show", "Playing for Keeps")
     # Breaks the Guard only on heroic (the 18 Dec 2026 audit): Vek'tar asks the Arena's tank for the defensive, so the
     # normal fight is the pit fighters and the race
     NORMAL = {"every": 4, "guard": 0, "paid": 40, "pit": 0.06, "kit_damage": 1.25}
@@ -261,9 +261,9 @@ class JenshalaHouseFavourite(Encounter):
             self.say(f"{self.boss.name} plays to the rim, and the house sends two pit fighters in.")
         if self.crossed(0.25, "paid"):
             self.phase = 3
-            self.effect_on(self.boss, "enc_paid", "What the House Paid For", 99,
+            self.effect_on(self.boss, "enc_paid", "Playing for Keeps", 99,
                            stat_mods={"damage_dealt_pct": self.v("paid")}, kind="buff")
-            warn(self.engine, "paid", "What the House Paid For: much harder hits, race her", None, tank_of(self.engine))
+            warn(self.engine, "paid", "Playing for Keeps: much harder hits, race her", None, tank_of(self.engine))
         if self.v("guard") and not self.telegraphed("guard") and self.every(self.v("every"), 2):
             t = tank_of(self.engine) or self.pick()
             if t:
@@ -452,7 +452,7 @@ class Errata(Encounter):
 
 @boss("The Deep Bloom")
 class TheDeepBloomBoss(Encounter):
-    OWNS = ("Reaching Through", "The Whole Network Answers", "What It Has Learned")
+    OWNS = ("Reaching Through", "Network Burst", "It Learns")
     NORMAL = {"every": 5, "reach": 0.04, "shield": -0.25, "learn": 6}
     HEROIC = {"every": 4, "reach": 0.09, "shield": -0.3, "learn": 10}
     ATLAS = (
@@ -475,9 +475,9 @@ class TheDeepBloomBoss(Encounter):
             self.say(f"{self.boss.name} has learned enough.")
         if self.phase == 3:
             self.learned += 1
-            self.effect_on(self.boss, "enc_learned", f"What It Has Learned x{self.learned}", 99,
+            self.effect_on(self.boss, "enc_learned", f"It Learns x{self.learned}", 99,
                            stat_mods={"damage_dealt_pct": self.learned * self.v("learn")}, kind="buff")
-            warn(self.engine, "learned", f"What It Has Learned: harder every turn ({self.learned})")
+            warn(self.engine, "learned", f"It Learns: harder every turn ({self.learned})")
         if self.every(self.v("every"), 2):
             back = [a for a in self.allies() if _row_of(a) == "back"]
             t = random.choice(back) if back else self.pick()

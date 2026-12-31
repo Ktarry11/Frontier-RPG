@@ -42,7 +42,7 @@ class Steingrund(Hunt):
     ATLAS = (("Too High Up", "While he's standing he takes {pct:high} less damage. Break both of his legs, with {hp:limb} health each, and he's down for {v:down} turns, and he takes all of it. Then he gets up on two more."),
              ("He's Only Walking", "Every 3 turns that he's on his feet, everyone takes {dmg:stomp} damage, halved if they're braced."),
              ("Two Hands", "Below 60% health it's his arms that hold him up. Every turn that either's still whole, 1 person's swept off their feet for {dmg:sweep} damage and into the other row."),
-             ("Chin on the Fourth Field", "Below 25% health he doesn't get up again. He breathes on 2 people a turn for {dmg:mouth} Nature damage."))
+             ("Poison Breath", "Below 25% health he doesn't get up again. He breathes on 2 people a turn for {dmg:mouth} Nature damage."))
 
     def begin(self):
         self.limbs, self.down = [], 0
@@ -360,7 +360,7 @@ class Amberis(Hunt):
     PHASES = (0.66, 0.3)
     PHASE_LINES = ("She stamps. All along the furrow, things begin to knock on the insides of their eggs.", "\"*Mine,*\" says the whole field. It's the only word they've got. They've been saving it.")
     SCENES = {1: "hu_barley", 2: "hu_barley_swarm", 3: "hu_barley_royal"}
-    MECHS = [M("blow", "Length of the Sting", every=4, first=2, at="tank", turns=2, power=1.1, school="nature", answer="defensive cooldown"), M("stack", "Venom, Honeyed", every=4, first=3, at="tank", cap=4, power=0.035, school="nature", dispel="poison")]
+    MECHS = [M("blow", "Long Sting", every=4, first=2, at="tank", turns=2, power=1.1, school="nature", answer="defensive cooldown"), M("stack", "Honeyed Venom", every=4, first=3, at="tank", cap=4, power=0.035, school="nature", dispel="poison")]
     EGG, HATCH, DRONE, STUCK, DRIP, POLLEN, RAGE = 0.018, 3, 0.02, 0.022, 0.06, 0.07, 8
     NORMAL = {"egg": EGG, "hatch": HATCH, "drone": DRONE, "stuck": STUCK, "drip": DRIP, "pollen": POLLEN, "rage": RAGE}
     ATLAS = (("Knocking From Inside", "Every 6 turns she lays 3 Nest Eggs with {hp:egg} health each. Any that are left after {v:hatch} turns hatch into Drones of Amberis, with {hp:drone} health each."),
@@ -434,12 +434,12 @@ class Cindrak(Hunt):
     OPEN = "One of the stars has been getting bigger all evening. It's got a tail. It's got *wings.* It comes in low over the Bare Point with a long tearing noise, and it lands, and all of the stone it's standing on goes white, and then red."
     PHASE_LINES = ("He rears up, and he sings one note at the sky, and something up there turns its head.", "Every star over Kongsfall's moving.")
     SCENES = {1: "hu_comet", 2: "hu_comet_falling", 3: "hu_comet_all"}
-    MECHS = [M("blow", "Bite With a Long Run at It", every=4, first=2, at="tank", turns=2, power=1.2, answer="defensive cooldown"), M("spread", "Cinders That Won't Go Out", every=6, first=3, power=0.05, dispel="magic", school="fire")]
+    MECHS = [M("blow", "Running Bite", every=4, first=2, at="tank", turns=2, power=1.2, answer="defensive cooldown"), M("spread", "Cinders That Won't Go Out", every=6, first=3, power=0.05, dispel="magic", school="fire")]
     HOT, COLD, STAR, LAND, PIECES, GROUND = 0.12, 0.12, 0.05, 0.95, 0.25, 0.035
     NORMAL = {"hot": HOT, "cold": COLD, "star": STAR, "land": LAND, "pieces": PIECES, "ground": GROUND}
     ATLAS = (("Hot at One End", "Every turn the row at his head takes {dmg:hot} Fire damage, and the row at his tail takes {dmg:cold} Frost damage. He turns round every 3 turns."),
              ("Something's Falling", "Every 6 turns a star starts to fall, with {hp:star} health, and it lands 3 turns later: {dmg:land} Fire damage to everyone, halved if they're braced. Break it up first and it's only pieces, for {dmg:pieces}."),
-             ("Where It Landed", "Every star that lands whole leaves the ground alight: {dmg:ground} Fire damage to everyone a turn for the rest of the fight, and more for each one."),
+             ("Burning Ground", "Every star that lands whole leaves the ground alight: {dmg:ground} Fire damage to everyone a turn for the rest of the fight, and more for each one."),
              ("Every Star", "Below 66% health they fall every 5 turns, and below 33% it's 2 at a time."))
 
     def begin(self):
@@ -602,7 +602,7 @@ class Mahagan(Hunt):
     HOWDAH, TRAMPLE, VOLLEY, MARK, FLURRY = 0.07, 0.4, 0.3, 0.12, 0.3
     NORMAL = {"howdah": HOWDAH, "trample": TRAMPLE, "volley": VOLLEY, "mark": MARK, "flurry": FLURRY}
     ATLAS = (("Castle on His Back", "There's a Red Howdah with {hp:howdah} health. While it's up there are archers in it, and 2 people take {dmg:volley} damage every other turn."),
-             ("Doesn't Stop for Rows", "Every 4 turns he winds up and runs down a whole row: {dmg:trample} damage, halved if they're braced. It's always the row that did him the most damage."),
+             ("Trample a Row", "Every 4 turns he winds up and runs down a whole row: {dmg:trample} damage, halved if they're braced. It's always the row that did him the most damage."),
              ("She Fights on Foot", "At 50% health he lies down, and it's Kesara. Every turn she marks 1 person with a spear, for {dmg:mark} damage a turn until somebody hits her harder than anybody else did."),
              ("Nine Cities", "Below 20% health she throws 3 times a turn, for {dmg:flurry} damage each, at whoever's nearest to falling."))
 
@@ -636,7 +636,7 @@ class Mahagan(Hunt):
                 return True
             if self.every(4, 2) and not self.telegraphed("run"):
                 self.way = max(self.done, key=self.done.get)
-                self.telegraph("run", None, 2, f"Doesn't Stop for Rows: the {self.way} row braces")
+                self.telegraph("run", None, 2, f"Trample a Row: the {self.way} row braces")
             if self.adds("howdah") and self.turns % 2:
                 for a in random.sample(self.people(), min(2, len(self.people()))):
                     self.strike(a, self.VOLLEY)

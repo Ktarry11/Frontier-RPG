@@ -4,7 +4,7 @@ The Long Shadow's bosses: the Drover's Boot (29-31), the Dropped Crook and the C
 (ordinary, heroic) pairs. What each asks of a group:
   Cobb                  Nails You Down, a blow for the tank (defend); Blacking, a slow on the healer (dispel the magic). Heroic: One More Pair of Hands, kobolds
   The Stone From His Boot Rolls Underfoot, a row (brace); Rubbed Raw, stacks on the back row (dispel the poison). Heroic: Won't Budge, a wall
-  The Tongue            And Another Thing Entirely, a cast (interrupt it); Talked to a Standstill, somebody's held (burst them free). Heroic: Puts Words in Your Mouth, steals a buff
+  The Tongue            Change of Subject, a cast (interrupt it); Talked to a Standstill, somebody's held (burst them free). Heroic: Twisted Words, steals a buff
   The Long Shadow       One Hand Comes Down, a soak (share it); Stands on Yours, somebody's held by their own shadow (burst them free); below 45% scraps of shadow (kill them) and it's
                         nearly on its feet. Heroic: Out Like a Light, a curse that goes off (dispel it)
   The Road              (heroic only) Nine Hundred Miles, a blow; Footsore, stacks on the back row (dispel the disease); Round the Next Bend, a row
@@ -34,9 +34,9 @@ class StoneInTheShoe(Patterned):
 @boss("The Echo, Which Won't Stop")
 class Tongue(Patterned):
     KIT = (0.9, 0.95)
-    MECHS = [M("cast", "And Another Thing Entirely", every=(6, 4), first=2, window=2, power=(0.24, 0.85), school="shadow", punish=(2, 9)),
+    MECHS = [M("cast", "Change of Subject", every=(6, 4), first=2, window=2, power=(0.24, 0.85), school="shadow", punish=(2, 9)),
              M("remove", "Talked to a Standstill", every=(7, 6), first=4, turns=(3, 3), free=(0.08, 0.1), dot=(0.16, 0.42), school="shadow"),
-             M("steal", "Puts Words in Your Mouth", heroic=True, every=(0, 6), first=5, turns=(0, 2), punish=(0, 8))]
+             M("steal", "Twisted Words", heroic=True, every=(0, 6), first=5, turns=(0, 2), punish=(0, 8))]
 
 
 @boss("The Long Shadow, Getting Up")

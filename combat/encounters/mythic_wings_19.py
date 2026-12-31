@@ -17,4 +17,4 @@ class TheVeryBottomStep(WingBoss):
 class TheLastStepButOne(LastOne):
     PHASE_LINES = ("It's got taller. There's a parlor on top of it now, with the fire still going, and they've come out onto the hearth with their trowels to see what the noise is.",
                    "It's reached up. There's light all down the front of it, and all the doors have come open at once, every one of them, on nothing.")
-    MECHS = [_row("Goes Up by One", first=3), _doom("You're the Next One", dispel="magic", school="holy", first=4), _spread("Mortar on Your Skin", dispel="disease", first=2), _wall("Pointed All the Way Round", first=6), _summon("The Night Shift Comes On", "Mason on the Night Shift", phase=2), _blow("Drops the Whole Flight", first=1, phase=3)]
+    MECHS = [_row("Goes Up by One", first=3), _doom("You're the Next One", dispel="magic", school="holy", first=4), _spread("Mortar on Your Skin", dispel="disease", first=2), _wall("Spikes All Around", first=6), _summon("The Night Shift Comes On", "Mason on the Night Shift", phase=2), _blow("Drops the Whole Flight", first=1, phase=3)]

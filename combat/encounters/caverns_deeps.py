@@ -5,10 +5,10 @@ dungeon's last boss has three phases.
 
 THE MAKERS' YARD: whoever made the animals has gone home
   The Offcut             Swings Whatever's Loose (brace); More Bits (kill them); Badly Stuck On, stacks on the back row (dispel the magic)
-  Legs, Assorted         Trodden On, a row (brace); All of Them at Once, stacks on the tank (cover them); Tangled Up In It (burst them free)
+  Legs, Assorted         Trodden On, a row (brace); Everybody at Once, stacks on the tank (cover them); Tangled Up In It (burst them free)
   The Horse That Was     Wants the Water, on whoever's lowest (heal through it); Thrashing: every blow's answered (stop hitting it); Pond Fever, jumping (disease)
   Meant to Be a Fish
-  The Colour That Got    Still Wet slows the healer (poison); Every Colour There Is sends spells back (hold them); A Colour You Haven't Got a Name For, a doom (curse)
+  The Colour That Got    Still Wet slows the healer (poison); Every Colour There Is sends spells back (hold them); Nameless Colour, a doom (curse)
   Out
   The Kiln, Still Hot    The Door's Open (all brace); Hotter (a race); Baked In, a healing absorb (heal them free)
   The Wheel              Round Again (interrupt it); Thrown Off the Wheel takes someone's next turn (be braced); Wet Clay, stacks on the tank (cover them)
@@ -127,7 +127,7 @@ class TheOffcut(AgeDeep):
 
 @boss("Legs, Assorted")
 class LegsAssorted(AgeDeep):
-    MECHS = [_row("Trodden On", first=2), _vuln("All of Them at Once", first=3), _remove("Tangled Up In It", first=5)]
+    MECHS = [_row("Trodden On", first=2), _vuln("Everybody at Once", first=3), _remove("Tangled Up In It", first=5)]
 
 
 @boss("The Horse That Was Meant to Be a Fish")
@@ -137,7 +137,7 @@ class TheHorseFish(AgeDeep):
 
 @boss("The Colour That Got Out")
 class TheColour(AgeDeep):
-    MECHS = [_slow("Still Wet"), _reflect("Every Colour There Is"), _doom("A Colour You Haven't Got a Name For", first=4, school="arcane")]
+    MECHS = [_slow("Still Wet"), _reflect("Every Colour There Is"), _doom("Nameless Colour", first=4, school="arcane")]
 
 
 @boss("The Kiln, Still Hot")
@@ -155,7 +155,7 @@ class TheFirstDraft(AgeDeep):
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("The First Attempt holds up its own hand and counts the fingers. It gets a different answer. It pulls two smaller ones out of its side to see if they know.",
                    "\"Like this,\" says the First Draft. It's got your voice nearly right. \"Is it like this? Is it like this?\"")
-    MECHS = [_blow("Like This?"), _summon("Copies of a Copy", "Eyeless Try", phase=2), _wild("Nearly Right"), _again("Start Over", school="nature")]
+    MECHS = [_blow("Clumsy Swing"), _summon("Copies of a Copy", "Eyeless Try", phase=2), _wild("Nearly Right"), _again("Start Over", school="nature")]
 
 
 # ============================================================================== THE HOUR THAT STUCK
@@ -311,4 +311,4 @@ class WhatTheCitySatOn(AgeDeep):
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("It opens an eye. The eye's as wide as a cart, and there's a street reflected in it. Things that have been living on it start to climb down.",
                    "It's getting up. Dust comes down from the ceiling, and a long way above you somebody's shop sign falls off the wall.")
-    MECHS = [_soak("It Rolls Over", first=2), _fix("What Lives on It", "Cave-Blind Wyvern", phase=2), _wild("Waking Up"), _doom("Two Hundred Years of Rent", first=4, school="nature")]
+    MECHS = [_soak("It Rolls Over", first=2), _fix("Barnacles and Worse", "Cave-Blind Wyvern", phase=2), _wild("Waking Up"), _doom("Two Hundred Years of Rent", first=4, school="nature")]

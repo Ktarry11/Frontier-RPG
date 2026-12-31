@@ -2,7 +2,7 @@
 The Low Sky's fights (tools/low_sky_data.py, docs/low_sky_brief.md): the Cabinet of Stars (47-50), the Flue's corker (46) and Auntie (48). As Dustwallow's: several mechanics on normal,
 and heroic keeps them, harder, and adds one.
 
-  The Night Porter        Boots You Out, a warned blow (brace); Lamp in Your Face slows the healer (dispel the magic); Rings the Bell, more porters (kill them). Heroic: No Admittance, he answers every blow (stop)
+  The Night Porter        Thrown Out, a warned blow (brace); Lamp in Your Face slows the healer (dispel the magic); Rings the Bell, more porters (kill them). Heroic: No Admittance, he answers every blow (stop)
   Miss Pinn               Pinned, holds somebody (burst them free); Your Number, a doom (dispel the magic); Mind the Glass, a cast (interrupt). Heroic: Filed Under You, spells come back (hold them)
   The Jar                 Fumes, stacks on the back row (cure the poison); Spills, a row (brace); below 40% it's fizzing over, faster every turn. Heroic: Lid On, a healing absorb
   Wouldn't Keep Still     Batters the Glass, all brace; Wing-Dust, jumps (dispel the magic); below 40% pulls the pin out, a race. Heroic: Straight Through You, takes a next turn
@@ -18,7 +18,7 @@ from combat.encounters.patterns import M, Patterned
 
 @boss("The Night Porter")
 class NightPorter(Patterned):
-    MECHS = [M("blow", "Boots You Out", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 2.2), spill=(0.25, 0.45)),
+    MECHS = [M("blow", "Thrown Out", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 2.2), spill=(0.25, 0.45)),
              M("slow", "Lamp in Your Face", at="healer", every=(6, 4), first=2, power=(35, 50), turns=(3, 4), dispel="magic", school="holy"),
              M("summon", "Rings the Bell", every=(9, 8), first=5, creature="Under-Porter", count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.55)),
              M("wall", "No Admittance", heroic=True, every=(0, 6), first=4, power=(0, -0.6), turns=2, thorns=(0, 0.25))]
@@ -50,7 +50,7 @@ class WouldntKeepStill(Patterned):
     PHASE_LINES = ("He gets hold of the pin, and he pulls it out, and he hits you with it.",)
     MECHS = [M("soak", "Batters the Glass", every=(6, 5), first=3, turns=2, power=(0.8, 1.9), school="physical"),
              M("spread", "Wing Dust", every=(5, 4), first=2, power=(0.2, 0.4), dispel="magic", school="arcane"),
-             M("vuln", "Pin It Pulled Out", phase=2, every=(3, 2), first=1, per=(0.05, 0.1), cap=(4, 5), power=(0.6, 1.2), spill=(0.0, 0.3), punish=(5, 10)),
+             M("vuln", "Loose Pin", phase=2, every=(3, 2), first=1, per=(0.05, 0.1), cap=(4, 5), power=(0.6, 1.2), spill=(0.0, 0.3), punish=(5, 10)),
              M("steal", "Straight Through You", heroic=True, every=(0, 6), first=4, turns=(0, 2), punish=(0, 8))]
 
 

@@ -52,7 +52,7 @@ class TheCuckoo(Patterned):
 class TheOneThatJumped(Patterned):
     MECHS = [M("row", "Six Ways Down", every=(5, 4), first=2, turns=2, power=(0.8, 1.2), school="nature"),
              M("vuln", "Slipstream", every=(3, 2), first=3, per=(0.08, 0.12), cap=(5, 4), power=(0.7, 1.1), spill=(0.35, 0.5), punish=(5, 10)),
-             M("cast", "Nobody Came", every=(6, 6), first=5, window=2, power=(0.3, 0.4), effect="rewind", turns=(2, 3), school="nature", punish=(4, 6))]
+             M("cast", "Empty Room", every=(6, 6), first=5, window=2, power=(0.3, 0.4), effect="rewind", turns=(2, 3), school="nature", punish=(4, 6))]
 
 
 @boss("The Clapper")

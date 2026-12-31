@@ -17,7 +17,7 @@ class Grub(WingBoss):
 @boss("Gordok, the First One")
 class Gordok(LastOne):
     PHASE_LINES = ("They've got up off the spikes to see it. They're cheering, and it isn't for you.", "He's stopped laughing. He's thrown the chair away, so that he's got both hands.")
-    MECHS = [_soak("Stamps the Marble Flat"), _vuln("King Hit, Backhand"), _remove("Sat On", school="physical", first=4), _summon("Come and Watch This", "King for a Week", phase=2), _wild("Bored Again")]
+    MECHS = [_soak("Stamps the Marble Flat"), _vuln("Royal Backhand"), _remove("Sat On", school="physical", first=4), _summon("Come and Watch This", "King for a Week", phase=2), _wild("Bored Again")]
 
 
 # ================================================================ THE LOCKED GARDEN
@@ -41,7 +41,7 @@ class Aelthir(WingBoss):
 @boss("Who They Were Talking To")
 class WhoTheyWereTalkingTo(LastOne):
     PHASE_LINES = ("The beds have started to come down out of the dark, one after another, very quietly, like snow.", "It's stopped asking. It's telling you now, and it's in your voice, and it's getting to the part that you'd left out.")
-    MECHS = [_soak("Turns the Whole Night Over", school="shadow"), _reflect("You Said That Already", first=5), _doom("What You Didn't Say", school="shadow", dispel="curse", first=2), _summon("They've All Come Down", "Sleeper Who Went All the Way Down", phase=2), _wild("Tell It the Beginning")]
+    MECHS = [_soak("Turns the Whole Night Over", school="shadow"), _reflect("You Said That Already", first=5), _doom("Unspoken Words", school="shadow", dispel="curse", first=2), _summon("They've All Come Down", "Sleeper Who Went All the Way Down", phase=2), _wild("Tell It the Beginning")]
 
 
 # ================================================================ THE HOUSE WITH A LIGHT ON
@@ -89,7 +89,7 @@ class ColonelAdjutantIvenMarr(WingBoss):
 @boss("The Armor She Left Standing")
 class TheArmorSheLeftStanding(LastOne):
     PHASE_LINES = ("The dust sheets have all come off. There was somebody sitting in every one of those chairs.", "The light behind the visor's gone white. It's got one hand up to the side of its helmet, as if it was listening to somebody a very long way off.")
-    MECHS = [_blow("The Blade That Isn't There", school="arcane"), _wall("Closes the Visor", first=6), _doom("Told You Something in Confidence", school="arcane", dispel="magic", first=2), _summon("Officers of the Watch", "Lancer Who Didn't Go North", phase=2), _wild("Hold Until She's Back")]
+    MECHS = [_blow("Invisible Blade", school="arcane"), _wall("Closes the Visor", first=6), _doom("Whispered Secret", school="arcane", dispel="magic", first=2), _summon("Officers of the Watch", "Lancer Who Didn't Go North", phase=2), _wild("Hold Until She's Back")]
 
 
 # ================================================================ SURVEY CAMP NINE

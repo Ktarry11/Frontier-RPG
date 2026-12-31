@@ -68,7 +68,7 @@ DEADWIND AND DAWNHAVEN (Dawnhaven's are the first bosses anyone meets, 3-9, so t
   Warden Isilien         Back Where You Belong, takes somebody (burst them free); Nobody Comes In, a warned blow (brace).
   Sea-Witch Ilthessa     Another Sip mends her (interrupt it); Down the Terraces, on a row (brace).
   Old Saltspine          Pulls His Legs In: every blow that lands is answered (stop hitting him); the little ones go for the healer (pull them off).
-  The Starved Light      Any Light at All, a healing absorb (heal them free); Goes Dark, shared by everyone (all brace).
+  The Starved Light      One Last Light, a healing absorb (heal them free); Goes Dark, shared by everyone (all brace).
   Archivist Lorethas     The Same Page (interrupt it); See Below, shades (kill them).
 AZSHARA
   Haldarr the Hornlord   Off the Chain: more of them (kill them); Mind the Horns: a warned blow (brace).
@@ -92,11 +92,11 @@ THE SEARING GORGE
   Emberwyrm              Cinders Under the Skin: jumps (dispel the disease); Out of the Vents: they go for the healer (pull them off).
   Obsidion               The Lake Comes Up: on a row (brace); Glazed Over: a healing absorb (heal them free).
 CAELORA: THE CROWNLANDS, THE ROOTDARK, THE WHITE EXPANSE
-  Sovereign              The Others Come Out: more of them (kill them); Not His Family: a warned blow (brace).
+  Sovereign              The Others Come Out: more of them (kill them); Strangers: a warned blow (brace).
   Lord-Warden Ilvane Kes Burns a Seal: (interrupt it); Voted Down: slows the healer (dispel the curse).
   The Sporebound Warden  Grown Over: takes somebody (burst them free); It Gets In the Lungs: jumps (dispel the disease).
   Old Linkjaw            Chews Right Through: stacks on the tank (cover them); The Chain Goes Slack: shared by everyone (all brace).
-  Hesk the Wardenbane    Where the Line Broke: on a row (brace); Up From the Breach: they go for the healer (pull them off).
+  Hesk the Wardenbane    Broken Line: on a row (brace); Up From the Breach: they go for the healer (pull them off).
   The Wellstone's Warden Stands Its Post: every blow that lands is answered (stop hitting); Draws on the Stone: mends the boss (interrupt it).
   The Crystal Queen      They Fetch for Her: more of them (kill them); Not for Sharing: a warned blow (brace).
 CAELORA: THE SHARDCUT, THE CANOPY, THE COFFER RING, THE LENSWOLD
@@ -123,7 +123,7 @@ THE WORLD TREE AND AURELION'S SKY
   Stormwright Yrvald     Lets Out Some Slack: on a row (brace); The Storm Takes to You: jumps (dispel the magic).
   The Bellows-Warden     Full Draught: shared by everyone (all brace); Clinker in the Lungs: jumps (dispel the disease).
   Salvage-Master Corin H Get It Crated: more of them (kill them); Crated Up: takes somebody (burst them free).
-  The Unsung             What Nobody Sang: (interrupt it); Stuck on One Note: slows the healer (dispel the magic).
+  The Unsung             Silent Verse: (interrupt it); Stuck on One Note: slows the healer (dispel the magic).
   The Seedbed Warden     Off the Beds: a warned blow (brace); Planted Out: a healing absorb (heal them free).
   The Black Lattice      Grows Into You: a doom (dispel the magic); Every Facet at Once: every blow that lands is answered (stop hitting).
   The Last Governor      Tries the Starter Again: mends the boss (interrupt it); Blows Every Valve: shared by everyone (all brace).
@@ -185,9 +185,9 @@ DRYWHISKER DEEPS
   The Pick-Mother        That One, Boys: they go for the healer (pull them off); Swings With Both Arms: on a row (brace).
   What They Dug Into     Fills You Up: a healing absorb (heal them free); The Sump Comes In: shared by everyone (all brace).
 THE FIRST CAVES (Durotar, Deathknell and the Echo Isles, 5-16; one plain thing at a time)
-  Yarrog Baneshadow      Another One Through, familiars (kill them); Has Another Go at the Circle (interrupt it).
+  Yarrog Baneshadow      Another One Through, familiars (kill them); Tries the Circle Again (interrupt it).
   Gorge the Corpsegrinder  Down the Back, a warned blow (brace); Something in the Sand jumps (cure the poison).
-  Thunder Broodmother    That One's Hatching (kill it); Everything the Rod Took, on a row (brace).
+  Thunder Broodmother    That One's Hatching (kill it); Stored Lightning, on a row (brace).
   Captain Thalenvorde    Broadside, shared by everyone (all brace); In the Brig With You, takes somebody (burst them free).
   Neru Fireblade         Heats You Up First, stacks on the tank (cover them); Throws the Whole Forge, on a row (brace).
   Gazz'uz                Signed For, a doom (dispel the magic); Calls Up the Rest of It mends him (interrupt it).
@@ -224,13 +224,13 @@ THE DEEP CAVES (the thirteen from the Howling Barrows to the Frostward Descent, 
   Saltback               Crusted Over: every blow that lands is answered (stop hitting it); Through the Crust, a warned blow (brace).
   Riftjaw                Both Jaws, stacks on the tank (cover them); Spits It Back jumps (cure the poison).
   Shardmaw               Splinters, on a row (brace); Bites Off a Piece, stacks on the tank (cover them).
-  The Prism Warden       Sends It Back: spells come back (hold them); Six Ways at Once (interrupt it).
+  The Prism Warden       Sends It Back: spells come back (hold them); Six Tentacles (interrupt it).
   Heartgrown             Grows Another Face mends it (interrupt it); Set in the Wall, takes somebody (burst them free).
   Rimehowl               Howls the Ice Down, on a row (brace); Cold Right Through slows the healer (dispel the magic).
   Snowmaw                Digs You In, takes somebody (burst them free); Falls On You, a warned blow (brace).
   The Last Drift         Snowed Under, a healing absorb (heal them free); Whites Out (interrupt it).
-  Yearmaw                The Flood Comes Early, shared by everyone (all brace); A Year's Worth of Hungry, stacks on the tank (cover them).
-  The Leavings           What the Water Left, shamblers (kill them); Silt in Your Mouth jumps (cure the disease).
+  Yearmaw                The Flood Comes Early, shared by everyone (all brace); Very Hungry, stacks on the tank (cover them).
+  The Leavings           Drowned Remains, shamblers (kill them); Silt in Your Mouth jumps (cure the disease).
   Old Saltbed            Turns Over in Bed, a warned blow (brace); Lies Still: every blow that lands is answered (stop hitting it).
   Hoarfang               Breath You Can See, on a row (brace); Carries You Off, takes somebody (burst them free).
   The Frozen Cartographer  Puts You on the Map, a doom (dispel the magic); Asks You the Way (interrupt it).
@@ -590,7 +590,7 @@ class OldSaltspine(FirstCaveBoss):
 
 @boss("The Starved Light")
 class TheStarvedLight(FirstCaveBoss):
-    MECHS = [M("absorb", "Any Light at All", every=(7, 6), first=2, fill=(0.12, 0.26), turns=(4, 4), burst=(0.15, 0.6), school="arcane",
+    MECHS = [M("absorb", "One Last Light", every=(7, 6), first=2, fill=(0.12, 0.26), turns=(4, 4), burst=(0.15, 0.6), school="arcane",
                punish=(3, 8)),
              M("soak", "Goes Dark", every=(6, 5), first=4, turns=2, power=(1.0, 2.4), school="shadow")]
 
@@ -720,7 +720,7 @@ class Obsidion(OldCaveBoss):
 @boss("Sovereign")
 class Sovereign(OldCaveBoss):
     MECHS = [M("summon", "The Others Come Out", creature="Grotto Lynx", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
-             M("blow", "Not His Family", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+             M("blow", "Strangers", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
 
 
 @boss("Lord-Warden Ilvane Kestrane")
@@ -745,7 +745,7 @@ class OldLinkjaw(OldCaveBoss):
 
 @boss("Hesk the Wardenbane")
 class HeskTheWardenbane(OldCaveBoss):
-    MECHS = [M("row", "Where the Line Broke", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical"),
+    MECHS = [M("row", "Broken Line", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical"),
              M("fixate", "Up From the Breach", every=(5, 4), first=3, creatures=["Breach Broodling"])]
 
 
@@ -897,7 +897,7 @@ class SalvageMasterCorinHask(OldCaveBoss):
 
 @boss("The Unsung")
 class TheUnsung(OldCaveBoss):
-    MECHS = [M("cast", "What Nobody Sang", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="arcane", punish=(3, 8)),
+    MECHS = [M("cast", "Silent Verse", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="arcane", punish=(3, 8)),
              M("slow", "Stuck on One Note", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="magic")]
 
 
@@ -1243,7 +1243,7 @@ class WhatTheyDugInto(OldCaveBoss):
 @boss("Yarrog Baneshadow")
 class YarrogBaneshadow(FirstCaveBoss):
     MECHS = [M("summon", "Another One Through", creature="Vile Familiar", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
-             M("cast", "Has Another Go at the Circle", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="shadow", punish=(3, 8))]
+             M("cast", "Tries the Circle Again", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="shadow", punish=(3, 8))]
 
 
 @boss("Gorge the Corpsegrinder")
@@ -1255,7 +1255,7 @@ class GorgeTheCorpsegrinder(FirstCaveBoss):
 @boss("Thunder Broodmother")
 class ThunderBroodmother(FirstCaveBoss):
     MECHS = [M("summon", "That One's Hatching", creature="Static Hatchling", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
-             M("row", "Everything the Rod Took", every=(6, 4), first=3, turns=2, power=(0.25, 1.0), school="nature")]
+             M("row", "Stored Lightning", every=(6, 4), first=3, turns=2, power=(0.25, 1.0), school="nature")]
 
 
 @boss("Captain Thalenvorde")
@@ -1473,7 +1473,7 @@ class Shardmaw(OldCaveBoss):
 @boss("The Prism Warden")
 class ThePrismWarden(OldCaveBoss):
     MECHS = [M("reflect", "Sends It Back", every=(6, 5), first=3, turns=(2, 2), power=(0.3, 0.8)),
-             M("cast", "Six Ways at Once", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="arcane", punish=(3, 8))]
+             M("cast", "Six Tentacles", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="arcane", punish=(3, 8))]
 
 
 @boss("Heartgrown")
@@ -1503,12 +1503,12 @@ class TheLastDrift(OldCaveBoss):
 @boss("Yearmaw")
 class Yearmaw(OldCaveBoss):
     MECHS = [M("soak", "The Flood Comes Early", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost"),
-             M("vuln", "A Year's Worth of Hungry", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+             M("vuln", "Very Hungry", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
 
 
 @boss("The Leavings")
 class TheLeavings(OldCaveBoss):
-    MECHS = [M("summon", "What the Water Left", creature="Saltbound Shambler", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+    MECHS = [M("summon", "Drowned Remains", creature="Saltbound Shambler", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
              M("spread", "Silt in Your Mouth", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
 
 

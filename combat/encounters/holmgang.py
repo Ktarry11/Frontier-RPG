@@ -1,12 +1,12 @@
 """
-Holmgang's fights (tools/holmgang_data.py, docs/holmgang_brief.md): the Losers' Hall (60), What Was Sworn and the Shield Cellar.
+Holmgang's fights (tools/holmgang_data.py, docs/holmgang_brief.md): the Losers' Hall (60), Broken Oath and the Shield Cellar.
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   Brynja, Who Was Winning              That One Counts, a warned blow; Third Shield, a shell that bursts (break it); below 40% she's winning again, she hits harder every turn. Heroic: The Wet Patch, holds somebody
   Every Sword That Was Ever Dropped    Point Down, a row; Rings on the Glass, a cast (interrupt it); Another One Gets Up, adds. Heroic: Old Cuts, stacks on the tank (stop the bleed)
-  Ivar and Ingvar                      It Was About a Horse, a warned blow; You Started It, a doom (dispel); below 50% they remember it was you, everybody braces. Heroic: And Another Thing, builds every turn
+  Ivar and Ingvar                      Old Grudge, a warned blow; You Started It, a doom (dispel); below 50% they remember it was you, everybody braces. Heroic: And Another Thing, builds every turn
   The First Duelist                    The First Stroke, a warned blow on the tank that leaves it open; Shows You How It's Done, a row; below 45% she stops, and it's a cast (interrupt it). Heroic: If I Beat You, a doom
-  Hrolf, Who's Never Lost              Forty Years at It, a warned blow on the tank that leaves it open; Hazel Rods, holds somebody; Waits for You to Get Up, a shell that bursts (break it); below 60% he stops being kind about it, a row; below 25% come on then, everybody braces. Heroic: Ottar's Shield, adds
+  Hrolf, Who's Never Lost              Forty Years, a warned blow on the tank that leaves it open; Hazel Rods, holds somebody; Waits for You to Get Up, a shell that bursts (break it); below 60% he stops being kind about it, a row; below 25% come on then, everybody braces. Heroic: Ottar's Shield, adds
   The Lake, Coming Back In             Up to Your Knees, builds every turn; Over Your Head, everybody braces; Cold Right Through, spreads (dispel); below 50% it finds the door, a row. Heroic all through
   The Oath That Nobody Kept            Comes Due, a doom (dispel); On My Mother's Life, a cast (interrupt it). Heroic: Says It Again, builds every turn
   The Shield That Got Up and Left      Edge On, a warned blow; Shuts Up Tight, a shell that bursts (break it). Heroic: The Rest of the Shelf, adds
@@ -36,7 +36,7 @@ class IvarAndIngvar(Patterned):
     KIT = (0.80, 0.95)
     PHASES = (0.5,)
     PHASE_LINES = ("\"It was *him*!\" says Ivar. \"It was!\" says Ingvar. They're both pointing at you. They look so happy that it's almost a shame.",)
-    MECHS = [M("blow", "It Was About a Horse", at="tank", every=(5, 5), first=2, turns=2, power=(0.92, 2.0), spill=(0.2, 0.4)), M("doom", "You Started It", every=(8, 7), first=4, turns=(3, 3), power=(0.5, 1.0), spill=(0.25, 0.5), dispel="magic"), M("soak", "Both of Them, at You", phase=2, every=(6, 5), first=1, turns=2, power=(0.60, 1.6)),
+    MECHS = [M("blow", "Old Grudge", at="tank", every=(5, 5), first=2, turns=2, power=(0.92, 2.0), spill=(0.2, 0.4)), M("doom", "You Started It", every=(8, 7), first=4, turns=(3, 3), power=(0.5, 1.0), spill=(0.25, 0.5), dispel="magic"), M("soak", "Both of Them, at You", phase=2, every=(6, 5), first=1, turns=2, power=(0.60, 1.6)),
              M("ramp", "And Another Thing", heroic=True, per=(0, 3), cap=(0, 7))]
 
 
@@ -55,8 +55,8 @@ class HrolfWhosNeverLost(Patterned):
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("Hrolf's stopped smiling. He rolls his shoulders, one and then the other. \"I've been letting people get up,\" he says. \"I think that's been the trouble. I'm not going to help you. You've got to *do* it.\"",
                    "He's down on one knee. He looks at his knee, as if he'd never seen it from there. \"Come on, then,\" says Hrolf, and there's water running down his face. \"Come *on*. You're nearly there.\"")
-    MECHS = [M("vuln", "Forty Years at It", at="tank", every=(4, 3), first=2, per=(0.07, 0.12), cap=(3, 4), power=(0.75, 1.35), spill=(0.3, 0.5)), M("hold", "Hazel Rods", every=(8, 7), first=3, count=(1, 1), turns=(2, 2), power=(0.12, 0.3)), M("absorb", "Waits for You to Get Up", every=(11, 8), first=5, fill=(0.10, 0.22), turns=(4, 4), burst=(0.18, 0.40)),
-             M("row", "Stops Being Kind About It", phase=2, every=(5, 5), first=1, turns=2, power=(0.46, 1.1)), M("soak", "Come On, Then", phase=3, every=(6, 5), first=1, turns=2, power=(0.62, 1.6)), M("summon", "Ottar's Shield", heroic=True, every=(0, 8), first=4, creature="Second Who Stayed", count=(0, 1), hp=(0, 0.07), damage=(0, 0.5))]
+    MECHS = [M("vuln", "Forty Years", at="tank", every=(4, 3), first=2, per=(0.07, 0.12), cap=(3, 4), power=(0.75, 1.35), spill=(0.3, 0.5)), M("hold", "Hazel Rods", every=(8, 7), first=3, count=(1, 1), turns=(2, 2), power=(0.12, 0.3)), M("absorb", "Waits for You to Get Up", every=(11, 8), first=5, fill=(0.10, 0.22), turns=(4, 4), burst=(0.18, 0.40)),
+             M("row", "Out of Patience", phase=2, every=(5, 5), first=1, turns=2, power=(0.46, 1.1)), M("soak", "Come On, Then", phase=3, every=(6, 5), first=1, turns=2, power=(0.62, 1.6)), M("summon", "Ottar's Shield", heroic=True, every=(0, 8), first=4, creature="Second Who Stayed", count=(0, 1), hp=(0, 0.07), damage=(0, 0.5))]
 
 
 @boss("The Lake, Coming Back In")

@@ -4,12 +4,12 @@ Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The Ringer Who Can't Let Go      Swings the Great Bell, everybody braces; Up With the Rope, takes somebody out (break them free). Heroic: Still in Your Teeth, slows the healer
   The Choir, All Breathing In      The Long Note, a cast (interrupt it); Descant, spreads (dispel the magic); below 50% more of them stand up. Heroic: Amen, a row
-  The Organ With the River in It   All the Stops Out, a row; Low Pipe, stacks on the tank; Heroic: Fills Up, a healing absorb
+  The Organ With the River in It   Full Organ, a row; Low Pipe, stacks on the tank; Heroic: Fills Up, a healing absorb
   The Sexton Who Dug Up            Spade, Flat, a warned blow; Measures You, a doom (dispel the curse); Heroic: Fills It In, holds somebody
   The Bishop Who's Building a Stair  Drops a Course, everybody braces; Higher, louder each time; below 65% he calls the masons; below 30% he can see the light. Heroic: Reads You the Lesson, a cast
   Whoever's Been Answering (heroic) Yours Sincerely, a doom (dispel the magic); Come to the Window, takes somebody's turn; Pulls the Bucket Down, takes somebody out; below 50% it's stopped pretending
   Somebody's Best Hat              Pins, stacks (dispel the poison); Tries You On, takes somebody's turn. Heroic: Wants to Go Out, faster each time
-  The Pike Who's Had Every Wish    Takes the Coin Back, a warned blow; Be Careful What You Ask For, a doom (dispel the curse). Heroic: All of Them at Once, everybody braces
+  The Pike Who's Had Every Wish    Takes the Coin Back, a warned blow; Be Careful What You Ask For, a doom (dispel the curse). Heroic: Everybody at Once, everybody braces
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -34,7 +34,7 @@ class TheChoir(Patterned):
 @boss("The Organ With the River in It")
 class TheOrgan(Patterned):
     KIT = (0.66, 0.95)
-    MECHS = [M("row", "All the Stops Out", every=(5, 4), first=3, turns=2, power=(0.42, 1.1), school="frost"), M("stack", "Low Pipe", at="tank", every=(4, 3), first=2, cap=(4, 4), lasts=(8, 8), power=(0.08, 0.16), dispel="magic", school="frost"),
+    MECHS = [M("row", "Full Organ", every=(5, 4), first=3, turns=2, power=(0.42, 1.1), school="frost"), M("stack", "Low Pipe", at="tank", every=(4, 3), first=2, cap=(4, 4), lasts=(8, 8), power=(0.08, 0.16), dispel="magic", school="frost"),
              M("absorb", "Fills Up", heroic=True, every=(0, 7), first=5, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.42), school="frost")]
 
 
@@ -74,4 +74,4 @@ class SomebodysBestHat(Patterned):
 class ThePike(Patterned):
     KIT = (0.88, 0.98)
     MECHS = [M("blow", "Takes the Coin Back", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4)), M("doom", "Be Careful What You Ask For", every=(8, 7), first=4, turns=(3, 3), power=(0.6, 1.0), spill=(0.3, 0.5), dispel="curse", school="arcane"),
-             M("soak", "All of Them at Once", heroic=True, every=(0, 7), first=5, turns=2, power=(0, 1.6), school="arcane")]
+             M("soak", "Everybody at Once", heroic=True, every=(0, 7), first=5, turns=2, power=(0, 1.6), school="arcane")]

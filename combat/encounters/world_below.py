@@ -51,7 +51,7 @@ class TheKhanUnderfoot(Patterned):
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("He stamps, once, and it's answered. There are riders getting up all round the edge of the light, and none of them have got their eyes open.", "He's put both of his hands down flat, and the whole ring goes out. It's all in him now. You can see it moving under his skin, and he's smiling, and he's warm.")
     MECHS = [M("row", "Trample", every=(5, 4), first=3, turns=2, power=(0.42, 1.1)), M("doom", "Put Out", every=(8, 7), first=4, turns=(3, 3), power=(0.6, 1.0), spill=(0.3, 0.5), dispel="curse", school="shadow"), M("summon", "His Riders Get Up", phase=2, every=(8, 7), first=1, creature="Kolkar, Let Go", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
-             M("ramp", "Every Fire in the Barrens", phase=3, per=(5, 8), cap=(6, 6)), M("blow", "Matches You Step for Step", heroic=True, at="tank", every=(0, 5), first=2, turns=2, power=(0, 2.0), spill=(0, 0.4))]
+             M("ramp", "Wildfire", phase=3, per=(5, 8), cap=(6, 6)), M("blow", "Matches You Step for Step", heroic=True, at="tank", every=(0, 5), first=2, turns=2, power=(0, 2.0), spill=(0, 0.4))]
 
 
 @boss("The First Dark")

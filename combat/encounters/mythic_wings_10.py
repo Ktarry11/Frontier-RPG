@@ -11,13 +11,13 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 # ================================================================ THE SIGNAL LOFT
 @boss("Signalman Peder Lunt")
 class SignalmanPederLunt(WingBoss):
-    MECHS = [_slow("Lamp in the Eyes", dispel="magic", school="holy", first=2), _cast("Every Shutter Open", school="fire", first=5), _steal("Sent Down the Ladder", first=6), _blow("Brings the Lever Round")]
+    MECHS = [_slow("Lamp in the Eyes", dispel="magic", school="holy", first=2), _cast("Full Lamplight", school="fire", first=5), _steal("Sent Down the Ladder", first=6), _blow("Brings the Lever Round")]
 
 
 @boss("Every Answer They Never Got")
 class EveryAnswerTheyNeverGot(LastOne):
     PHASE_LINES = ("The door's gone in. There are three of the garrison in it, and one of them's picked up a sheet, and he's reading it.", "It isn't angry. It's only got louder. It's a whole season of somebody saying that they're coming.")
-    MECHS = [_hold("Made to Read Them", school="arcane", first=4), _spread("A Thousand Small Cuts", school="physical", dispel="bleed", first=2), _absorb("Folds Itself Up", school="arcane", first=6), _summon("Message for the Castellan", "Runner With Nowhere to Run", phase=2), _wild("All of Them at Once")]
+    MECHS = [_hold("Forced to Read", school="arcane", first=4), _spread("A Thousand Small Cuts", school="physical", dispel="bleed", first=2), _absorb("Folds Itself Up", school="arcane", first=6), _summon("Message for the Castellan", "Runner With Nowhere to Run", phase=2), _wild("Everybody at Once")]
 
 
 # ================================================================ THE NINTH PIER
@@ -71,13 +71,13 @@ class WhatFellInTheSpring(LastOne):
 # ================================================================ THE PRISONERS' DECK
 @boss("Doctor Emmeline Voight, Below")
 class DoctorEmmelineVoight(WingBoss):
-    MECHS = [_absorb("Table Between You", school="physical", first=6), _doom("Down for the Morning List", school="nature", dispel="poison", first=2), _vuln("Knows Where the Tendon Is"), _cast("Hot Iron", school="fire", first=5)]
+    MECHS = [_absorb("Table Between You", school="physical", first=6), _doom("Morning Surgery", school="nature", dispel="poison", first=2), _vuln("Knows Where the Tendon Is"), _cast("Hot Iron", school="fire", first=5)]
 
 
 @boss("Captain Matthias Oram, Nineteen Years")
 class CaptainMatthiasOram(LastOne):
     PHASE_LINES = ("There's a rattle, all down the deck. They've stood up. They don't know who you are, either.", "He's got his hand flat on the timber. The whole ship's heeled over, and she's done it because he asked.")
-    MECHS = [_blow("Nineteen Years of It"), _wall("Back to the Bulkhead", first=6), _row("Chain Across the Deck", first=5), _summon("On Your Feet, Lads", "Pressed Hand, Chained", phase=2), _wild("Takes Her Back")]
+    MECHS = [_blow("Nineteen Years"), _wall("Back to the Bulkhead", first=6), _row("Chain Across the Deck", first=5), _summon("On Your Feet, Lads", "Pressed Hand, Chained", phase=2), _wild("Takes Her Back")]
 
 
 # ================================================================ THE FAR LANDING
@@ -89,7 +89,7 @@ class TheFerrymanOfTheLake(WingBoss):
 @boss("Who the Boat Was For")
 class WhoTheBoatWasFor(LastOne):
     PHASE_LINES = ("The line's moved up. They've been waiting for so long, and they're holding out their coppers, and they don't mind who's in front.", "It's put one foot on this side of the lake. It's never had to come and fetch them before.")
-    MECHS = [_soak("Kneels on the Landing", school="fire"), _stack("Turning to Stone", school="fire", dispel="magic", first=2), _reflect("Smooth as Black Glass", first=5), _summon("Next in the Line", "Passenger, All Ash", phase=2), _wild("Nine Thousand in an Afternoon")]
+    MECHS = [_soak("Kneels on the Landing", school="fire"), _stack("Turning to Stone", school="fire", dispel="magic", first=2), _reflect("Smooth as Black Glass", first=5), _summon("Next in the Line", "Passenger, All Ash", phase=2), _wild("Speed Record")]
 
 
 # ================================================================ THE CLEAN DEN

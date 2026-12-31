@@ -28,13 +28,13 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 # ================================================================ THE BALL OF WOOL
 @boss("The Wildcat in the Wall")
 class TheKitten(WingBoss):
-    MECHS = [_blow("Has You by the Throat"), _steal("Off Into the Wall", first=6), _row("Runs Along the Beam", first=5), _stack("Wildcat Bites", school="nature", dispel="disease", first=2)]
+    MECHS = [_blow("Has You by the Throat"), _steal("Off Into the Wall", first=6), _row("Along the Beam", first=5), _stack("Wildcat Bites", school="nature", dispel="disease", first=2)]
 
 
 @boss("The Rat King, Tied by the Tails")
 class TheKnot(LastOne):
     PHASE_LINES = ("They've screamed, and the wall's answered. There are feet coming from every side.", "They've stopped pulling against each other. All eleven of them want the same thing.")
-    MECHS = [_soak("All Eleven Together"), _remove("Wound in Their Tails", school="physical", first=4), _absorb("Bunches Up", school="physical", first=6), _summon("Calls Them Out of the Wall", "Nest of Pinkies", phase=2), _wild("One Mind")]
+    MECHS = [_soak("Eleven Rats at Once"), _remove("Wound in Their Tails", school="physical", first=4), _absorb("Bunches Up", school="physical", first=6), _summon("Calls Them Out of the Wall", "Nest of Pinkies", phase=2), _wild("One Mind")]
 
 
 # ================================================================ THE FOURTH LEAF

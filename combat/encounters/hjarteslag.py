@@ -60,7 +60,7 @@ class TheSilence(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
     PHASE_LINES = ("You shout something, and you don't hear it. You can't hear your own feet. You can't hear your heart, and you put your hand there to see.",)
-    MECHS = [M("slow", "Hush of the World", at="healer", every=(8, 7), first=2, power=(30, 45), turns=(3, 4), dispel="magic", school="shadow"), M("soak", "Nothing At All", every=(7, 6), first=5, turns=2, power=(0.60, 1.5), school="shadow"), M("doom", "Swallowed Sound", every=(8, 7), first=3, turns=(3, 3), power=(0.5, 1.0), spill=(0.25, 0.5), dispel="magic", school="shadow"), M("ramp", "Longer Than the Last One", phase=2, per=(3, 3), cap=(6, 6))]
+    MECHS = [M("slow", "Hush of the World", at="healer", every=(8, 7), first=2, power=(30, 45), turns=(3, 4), dispel="magic", school="shadow"), M("soak", "Nothing At All", every=(7, 6), first=5, turns=2, power=(0.60, 1.5), school="shadow"), M("doom", "Swallowed Sound", every=(8, 7), first=3, turns=(3, 3), power=(0.5, 1.0), spill=(0.25, 0.5), dispel="magic", school="shadow"), M("ramp", "Longer Breath", phase=2, per=(3, 3), cap=(6, 6))]
 
 
 @boss("Gnawmother")

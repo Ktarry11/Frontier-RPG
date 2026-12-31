@@ -2,7 +2,7 @@
 
   Thora, Who Turns the Spit            The Handle Comes Round, a row down the front; Out of My Kitchen, a warned blow on the tank; Hot Fat, a burn to dispel. Heroic: slows the healer
   The Boar, Third Helping              Hasn't Finished, he heals up behind a shield unless it's broken; Off the Dish, everybody braces; below 40% it kicks, faster and faster. Heroic: a bleed on the tank
-  Ketil and Kol, Who Haven't Let Go    With the Other Hand, somebody's held; The Table Goes, a row; below 50% they both look up, and there's a ramp. Heroic: spread
+  Ketil and Kol, Who Haven't Let Go    Other Hand, somebody's held; The Table Goes, a row; below 50% they both look up, and there's a ramp. Heroic: spread
   The Skald With One More Verse        One More Verse, a long cast (interrupt it); Everybody Now, a soak; Where Was I, he builds. Heroic: a doom
   King Eystein, Who Said He'd Carve    Carves, a warned blow that leaves the tank open; Everybody Bangs the Table, a row; More Guests, adds; below 60% Sit Down, somebody's held; below 30% he carves, everybody braces. Heroic: The Question, a doom
   The Boar, the Next Morning           Every Night, and Every Morning, builds every turn; Remembers, a row; below 50% Gets Up Again, a shield. Heroic all through
@@ -34,7 +34,7 @@ class KetilAndKol(Patterned):
     KIT = (0.84, 0.95)
     PHASES = (0.5,)
     PHASE_LINES = ("\"Is that somebody?\" says Ketil. \"Don't look,\" says Kol, \"that's what he *wants*.\" They've neither of them moved their heads. Then they both look, at the same time, and there's a crack, and it's the table.",)
-    MECHS = [M("hold", "With the Other Hand", every=(8, 6), first=3, count=(1, 1), turns=(2, 2), power=(0.12, 0.3)), M("row", "The Table Goes", every=(5, 5), first=2, turns=2, power=(0.42, 1.1)), M("ramp", "Best of Three", phase=2, per=(3, 5), cap=(5, 5)),
+    MECHS = [M("hold", "Other Hand", every=(8, 6), first=3, count=(1, 1), turns=(2, 2), power=(0.12, 0.3)), M("row", "The Table Goes", every=(5, 5), first=2, turns=2, power=(0.42, 1.1)), M("ramp", "Best of Three", phase=2, per=(3, 5), cap=(5, 5)),
              M("spread", "Splinters", heroic=True, every=(0, 4), first=4, power=(0, 0.11), dispel="bleed")]
 
 
@@ -60,7 +60,7 @@ class TheBoarTheNextMorning(Patterned):
     KIT = (0.72, 0.84)
     PHASES = (0.5,)
     PHASE_LINES = ("It goes down. You hear all of the forks go down as well, one after another. Nobody breathes. There's a green light coming up through the bones, and it's getting up, and it isn't looking at the plates. It's looking at the *people*.",)
-    MECHS = [M("ramp", "Every Night, and Every Morning", per=(2, 2), cap=(6, 6)), M("row", "Remembers", every=(5, 5), first=2, turns=2, power=(0.42, 1.0), school="nature"), M("absorb", "Gets Up Again", phase=2, every=(9, 7), first=1, fill=(0.12, 0.24), turns=(4, 4), burst=(0.18, 0.40), school="nature"), M("spread", "Eight Hundred and Twelve Years", every=(6, 5), first=4, power=(0.04, 0.10), dispel="disease", school="nature")]
+    MECHS = [M("ramp", "Every Night, and Every Morning", per=(2, 2), cap=(6, 6)), M("row", "Remembers", every=(5, 5), first=2, turns=2, power=(0.42, 1.0), school="nature"), M("absorb", "Gets Up Again", phase=2, every=(9, 7), first=1, fill=(0.12, 0.24), turns=(4, 4), burst=(0.18, 0.40), school="nature"), M("spread", "Eight Hundred Years", every=(6, 5), first=4, power=(0.04, 0.10), dispel="disease", school="nature")]
 
 
 @boss("What Lives on the Smoke")

@@ -89,7 +89,7 @@ class Ixwani(Patterned):
 @boss("Everybody Who Landed")
 class EverybodyWhoLanded(Patterned):
     KIT = (0.74, 0.76)
-    MECHS = [M("vuln", "A Lot of Hands on You", every=(3, 2), first=2, per=(0.05, 0.1), cap=(4, 4), power=(0.55, 1.15), spill=(0.15, 0.42), punish=(5, 10)),
+    MECHS = [M("vuln", "Grabbing Hands", every=(3, 2), first=2, per=(0.05, 0.1), cap=(4, 4), power=(0.55, 1.15), spill=(0.15, 0.42), punish=(5, 10)),
              M("soak", "All of Them Shout", every=(7, 6), first=4, turns=2, power=(0.85, 1.75), school="shadow"),
              M("summon", "Somebody Gets Loose", every=(10, 8), first=6, creature="Fallen Axe-Bearer", count=(1, 1), hp=(0.05, 0.06), damage=(0.35, 0.5)),
              M("slow", "They All Want to Tell You", heroic=True, at="healer", every=(0, 6), first=5, power=(0, 50), turns=(0, 4), dispel="curse", school="shadow")]
@@ -101,7 +101,7 @@ class Malkiri(Patterned):
     MECHS = [M("doom", "You've Been Chosen", every=(7, 6), first=3, turns=(3, 3), power=(0.5, 1.0), spill=(0.2, 0.5), dispel="curse", school="shadow"),
              M("row", "Walks You to the Edge", every=(6, 5), first=2, turns=2, power=(0.5, 1.15), school="shadow"),
              M("cast", "Something Kind", every=(9, 7), first=6, window=2, power=(0.32, 0.85), school="holy", punish=(3, 9)),
-             M("reflect", "Turn Your Face Up", heroic=True, every=(0, 8), first=5, turns=2, power=(0, 0.4))]
+             M("reflect", "Blinding Light", heroic=True, every=(0, 8), first=5, turns=2, power=(0, 0.4))]
 
 
 @boss("Somebody Who's Still Falling")

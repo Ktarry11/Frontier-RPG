@@ -721,7 +721,7 @@ class Himmelhval(NightBoss):
     NORMAL = {"missed": MISSED, "heard": HEARD, "shock": SHOCK, "all": ALL, "white": WHITE, "hotter": HOTTER, "ends": ENDS}
     ATLAS = (("Three Notes", "From 66% health she sings 3 notes, 1 a turn, and then rests for 2 turns. Blue wants 2 people braced or shielded. Green wants somebody healed. Gold wants 3 different people to hit her. Answer it before her next turn and everyone takes "
                              "{dmg:heard} Nature damage. Miss it and it's {dmg:missed}."),
-             ("Sung Back to Her", "Answer all 3 notes and she stops to listen: she takes {pct:all} more damage for 2 turns."),
+             ("Sung Back", "Answer all 3 notes and she stops to listen: she takes {pct:all} more damage for 2 turns."),
              ("Storm Round Her", "From 66% health, lightning hits 2 people every turn for {dmg:shock} Nature damage."),
              ("Gone White", "Below 33% health everyone takes {dmg:white} Nature damage a turn, and {dmg:hotter} more each turn after. She doesn't rest between songs."),
              ("Something in the North", "At {pct:ends} health there's a light a very long way off, and she stops."))
@@ -793,7 +793,7 @@ class Himmelhval(NightBoss):
             if self.n >= len(self.song):
                 if self.good >= len(self.song):
                     self.effect_on(self.boss, "tn_listens", "Listening", 2, stat_mods={"damage_taken_pct": self.ALL})
-                    self.say("All of it's been Sung Back to Her. She's holding quite still.")
+                    self.say("All of it's been Sung Back. She's holding quite still.")
                 self.song, self.rest = [], 0 if self.phase >= 3 else 2
         elif self.rest > 0:
             self.rest -= 1
@@ -997,7 +997,7 @@ class HerLightning(NightTrash):
 class LastHarpooner(NightTrash):
     """There's nothing on the end of the line, and he's still throwing."""
     HELLO = ("\"I've nearly got her,\" says the harpooner. There's nobody left on the wall but him. \"I've nearly *got* her.\"",)
-    MECHS = [M("ramp", "Faster Now", per=8, cap=6), M("blow", "At Anything That Moves", every=4, first=3, at="other", turns=2, power=0.4)]
+    MECHS = [M("ramp", "Faster Now", per=8, cap=6), M("blow", "Blind Rage", every=4, first=3, at="other", turns=2, power=0.4)]
 
 
 @boss("Echo of the Song")

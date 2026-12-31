@@ -6,7 +6,7 @@ Several mechanics on normal; heroic keeps them, harder, and adds one.
   The Great Spur Wheel, Off Its Shaft  Rolls Down the Floor, a row; Goes Round Again, a shell that bursts (break it); Teeth in Teeth, stacks on the tank. Heroic: Caught by the Sleeve, holds somebody
   The Damsel, Who Never Stops Talking  And Another Thing, a cast (interrupt it); Shakes You, extra damage taken by the tank; below 50% she's found somebody to talk to, adds. Heroic: Won't Let You Get a Word In, slows the healer
   The Dust, Waiting for a Candle       In Your Lungs, spreads (dispel); Whoomp, everybody braces; below 50% it's thicker, and it hits harder every turn. Heroic: A Spark, a doom
-  The Runner                           Nine Harps of Teeth, a warned blow; Nothing Under Him, a shell that bursts; below 60% the red's running, a row; below 30% he keeps its time, everybody braces. Heroic: Drawn In, holds somebody
+  The Runner                           Rows of Teeth, a warned blow; Nothing Under Him, a shell that bursts; below 60% the red's running, a row; below 30% he keeps its time, everybody braces. Heroic: Drawn In, holds somebody
   Nobody Said When                     A Bit More, builds every turn; Up to Your Knees, a row; Salt in It, spreads (dispel). Heroic all through
   Everything That Nobody Heard         All Talking at Once, a cast (interrupt it); Words Get Away, adds. Heroic: Listen to Me, holds somebody
   The Old Dog Otter                    Cracks You on a Stone, a warned blow; Whistles, adds. Heroic: Sits on You, holds somebody
@@ -18,7 +18,7 @@ from combat.encounters.patterns import M, Patterned
 @boss("The Eel in the Wheel-Pit")
 class TheEelInTheWheelPit(Patterned):
     KIT = (0.76, 0.92)
-    MECHS = [M("hold", "Round the Wheel and Back", every=(8, 6), first=3, count=(1, 1), turns=(2, 2), power=(0.12, 0.3)), M("blow", "Up Through the Grating", at="tank", every=(5, 5), first=2, turns=2, power=(0.92, 2.0), spill=(0.2, 0.4)), M("spread", "Warm as a Bath", every=(6, 4), first=4, power=(0.04, 0.12), dispel="magic", school="shadow"),
+    MECHS = [M("hold", "Around the Wheel", every=(8, 6), first=3, count=(1, 1), turns=(2, 2), power=(0.12, 0.3)), M("blow", "Up Through the Grating", at="tank", every=(5, 5), first=2, turns=2, power=(0.92, 2.0), spill=(0.2, 0.4)), M("spread", "Warm as a Bath", every=(6, 4), first=4, power=(0.04, 0.12), dispel="magic", school="shadow"),
              M("ramp", "It Keeps Time", heroic=True, per=(0, 3), cap=(0, 7))]
 
 
@@ -53,8 +53,8 @@ class TheRunner(Patterned):
     PHASES = (0.6, 0.3)
     PHASE_LINES = ("He lifts. It's only about the width of a finger, and there's a red light under him, all the way round. It's running out of the grooves, and it's running toward the north.",
                    "He's slowed down. He's going round, and he stops, and he's going round, and he stops. You know what that is, and so does the floor.")
-    MECHS = [M("blow", "Nine Harps of Teeth", at="tank", every=(6, 5), first=2, turns=2, power=(0.95, 2.1), spill=(0.2, 0.4)), M("absorb", "Nothing Under Him", every=(10, 8), first=5, fill=(0.12, 0.26), turns=(4, 4), burst=(0.18, 0.42), school="shadow"), M("row", "The Red's Running", phase=2, every=(5, 5), first=1, turns=2, power=(0.42, 1.1), school="shadow"),
-             M("soak", "Keeps Its Time", phase=3, every=(6, 5), first=1, turns=2, power=(0.6, 1.6), school="shadow"), M("hold", "Drawn In by the Eye", heroic=True, every=(0, 6), first=4, count=(0, 2), turns=(0, 2), power=(0, 0.3))]
+    MECHS = [M("blow", "Rows of Teeth", at="tank", every=(6, 5), first=2, turns=2, power=(0.95, 2.1), spill=(0.2, 0.4)), M("absorb", "Nothing Under Him", every=(10, 8), first=5, fill=(0.12, 0.26), turns=(4, 4), burst=(0.18, 0.42), school="shadow"), M("row", "The Red's Running", phase=2, every=(5, 5), first=1, turns=2, power=(0.42, 1.1), school="shadow"),
+             M("soak", "Keeps Its Time", phase=3, every=(6, 5), first=1, turns=2, power=(0.6, 1.6), school="shadow"), M("hold", "Hypnotic Eye", heroic=True, every=(0, 6), first=4, count=(0, 2), turns=(0, 2), power=(0, 0.3))]
 
 
 @boss("Nobody Said When")

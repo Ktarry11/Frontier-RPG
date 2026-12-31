@@ -127,7 +127,7 @@ class TheLure(Leviathan):
                    "It's dark, and then there are four lights again. You can hear the jaws this time.")
     MECHS = [M("blow", "The Mouth Closes", every=4, at="tank", turns=1, power=0.85, open=0.25,
                answer="defensive cooldown"),
-             M("cast", "A Light Like Theirs", every=5, power=0.45, school="arcane"),
+             M("cast", "False Light", every=5, power=0.45, school="arcane"),
              M("reflect", "The Lure Turns", every=7, turns=2, power=0.12),
              M("drain", "Feeding in the Dark", phase=3, every=4, at="lowest", power=0.4, school="arcane"),
              M("soak", "The Plains Go Dark", every=6, turns=2, power=1.6, school="arcane")]

@@ -2,7 +2,7 @@
 Nordglim's fights (tools/nordglim_data.py, docs/nordglim_brief.md): the Unlit (60), Under the Drum and Old Hibbe's Sleep.
 Step 3. Several mechanics on normal; heroic keeps them, harder, and adds one.
 
-  The Footprints                       One Comes Down on You, a warned blow; Goes Round You Twice, holds somebody; And the Other One, everybody braces. Heroic: They Were Here Before You, a row
+  The Footprints                       One Comes Down on You, a warned blow; Goes Round You Twice, holds somebody; The Other Fist, everybody braces. Heroic: They Were Here Before You, a row
   What Comes In Under the Door         Finds the Gap, a doom (dispel); In Your Bones, slows the healer (dispel); Has the Door Off, a cast (interrupt it). Heroic: Everybody's Ankles, spreads (dispel)
   The Moth That Ate the Lamps          Straight at the Light, a warned blow; Lamps Come Up, adds; Full to Bursting, a shell that bursts (break it). Heroic: Soot Off Its Wings, a row
   The Wolf at the Back of the Line     Looks Left, a warned blow that leaves the tank open; Looks Right, a row; below 45% it catches up, builds. Heroic: Never Took Its Eyes Off You, a doom (dispel)
@@ -18,7 +18,7 @@ from combat.encounters.patterns import M, Patterned
 @boss("The Footprints With Nobody in Them")
 class TheFootprints(Patterned):
     KIT = (0.57, 0.94)
-    MECHS = [M("blow", "One Comes Down on You", at="tank", every=(5, 5), first=2, turns=2, power=(0.92, 2.0), spill=(0.2, 0.4)), M("hold", "Goes Round You Twice", every=(8, 7), first=3, count=(1, 1), turns=(2, 2), power=(0.12, 0.3), school="frost"), M("soak", "And the Other One", every=(7, 6), first=5, turns=2, power=(0.56, 1.5), school="frost"),
+    MECHS = [M("blow", "One Comes Down on You", at="tank", every=(5, 5), first=2, turns=2, power=(0.92, 2.0), spill=(0.2, 0.4)), M("hold", "Goes Round You Twice", every=(8, 7), first=3, count=(1, 1), turns=(2, 2), power=(0.12, 0.3), school="frost"), M("soak", "The Other Fist", every=(7, 6), first=5, turns=2, power=(0.56, 1.5), school="frost"),
              M("row", "They Were Here Before You", heroic=True, every=(0, 5), first=4, turns=2, power=(0, 1.0), school="frost")]
 
 

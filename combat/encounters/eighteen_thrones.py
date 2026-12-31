@@ -288,7 +288,7 @@ class Arnbjorn(King):
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("He bangs the stick on the marsh, twice, as if he were calling somebody in. Hands come up.", "He's sinking. He's been sinking for eight hundred years, and he's got as far as his beard. \"It's quite all right,\" says Arnbjorn. \"It's warm.\"")
     SCENES = {1: "et_mire", 2: "et_mire_hands", 3: "et_mire_deep"}
-    MECHS = [M("blow", "Crook Round the Ankle", every=5, first=2, at="tank", turns=2, power=1.2, answer="defensive cooldown"), M("stack", "Marsh Fever", every=3, first=2, at="tank", cap=5, power=0.03, school="nature", dispel="disease")]
+    MECHS = [M("blow", "Shepherd's Crook", every=5, first=2, at="tank", turns=2, power=1.2, answer="defensive cooldown"), M("stack", "Marsh Fever", every=3, first=2, at="tank", cap=5, power=0.03, school="nature", dispel="disease")]
     LIGHT, LAST, KIND, WRONG, GAS, HANDS, HOLD, SINK = 0.02, 3, 0.16, 0.3, 0.42, 0.02, 0.07, 0.05
     NORMAL = {"light": LIGHT, "last": LAST, "kind": KIND, "wrong": WRONG, "gas": GAS, "hands": HANDS, "hold": HOLD, "sink": SINK}
     ATLAS = (("Three Lights in the Marsh", "Every 6 turns there are 3 lights, with {hp:light} health each. The Kind Light heals everyone for {pct:kind} of their health when it goes out by itself, after {v:last} turns. If you put it out then everyone takes {dmg:wrong} Nature damage."),
@@ -359,11 +359,11 @@ class Roald(King):
     PHASES = (0.66, 0.33)
     PHASE_LINES = ("\"You're not going until that's finished,\" says Roald. Along both of the walls, the sheaves stand up.", "\"There's *plenty!*\" he shouts, and he's thrown the flail right through the table. \"There's got to be plenty! I said that there'd be plenty!\"")
     SCENES = {1: "et_table", 2: "et_table_gold", 3: "et_table_bare"}
-    MECHS = [M("blow", "Flail Round the Back of the Shield", every=4, first=2, at="tank", turns=2, power=1.3, answer="defensive cooldown"), M("row", "Threshing", every=5, first=3, turns=2, power=0.46)]
+    MECHS = [M("blow", "Around the Shield", every=4, first=2, at="tank", turns=2, power=1.3, answer="defensive cooldown"), M("row", "Threshing", every=5, first=3, turns=2, power=0.46)]
     HELP, OVER, BURST, SHEAF, IN, FEED = 8, 5, 0.6, 0.026, 3, 0.02
     NORMAL = {"help": HELP, "over": OVER, "burst": BURST, "sheaf": SHEAF, "in": IN, "feed": FEED}
     ATLAS = (("Another Helping", "Every 2 turns he fills everybody's plate. A helping's {v:help}% more damage done, and {v:help}% more damage taken, and it stays. Brace, and you've said no, and you put 2 back."),
-             ("Couldn't Manage It", "At {v:over} helpings you burst: {dmg:burst} damage, and a good deal of it goes on whoever's next to you."),
+             ("Too Full", "At {v:over} helpings you burst: {dmg:burst} damage, and a good deal of it goes on whoever's next to you."),
              ("The Sheaves Stand Up", "From 66% health, every 6 turns 2 Standing Sheaves get up, with {hp:sheaf} health each. Any that's still up {v:in} turns later is brought in, and he heals for {pct:feed} of his health."),
              ("Nobody Leaves Hungry", "Below 33% health he serves every turn."))
     HEARD = "\"They've all had some,\" you tell him. \"Everyone has. And there's a chair.\" \"Everyone?\" says Roald. He counts you. He looks at the chair for a long time. Then he sits down in it, last of all, and somebody passes him a spoon."
@@ -388,7 +388,7 @@ class Roald(King):
                     same = [b for b in self.people() if b is not a and _row(b) == _row(a)]
                     if same:
                         self.strike(random.choice(same), self.BURST * 0.4)
-                    self.say_next("burst", f"{a.name} Couldn't Manage It.", f"{a.name} ought to have said no to the pudding.", f"And there goes {a.name}.")
+                    self.say_next("burst", f"{a.name} Too Full.", f"{a.name} ought to have said no to the pudding.", f"And there goes {a.name}.")
                 self._fill(a)
             self.say_next("serve", "\"Another Helping?\" says Roald. He doesn't wait to hear.", "Round he comes again with the ladle.", "\"You're all *bones,*\" says Roald.")
         for m in list(self.sheaves):
@@ -707,7 +707,7 @@ class AurvaldOld(King):
     NORMAL = {"glare": GLARE, "lamp": LAMP, "dim": DIM, "dark": DARK, "twice": TWICE, "top": TOP}
     ATLAS = (("One in Every Window", "It gets brighter every turn. Everyone takes {dmg:glare} Holy damage a turn for every step that it's at past 2. Every 3 turns he lights another Lamp of Lysby, with {hp:lamp} health, and it's a step brighter for each that's up."),
              ("Turn It Down", "Put a lamp out, and it's {v:dim} steps darker."),
-             ("What the Light Kept Off", "At 0 it's dark, and there's something in it: 1 person takes {dmg:dark} Shadow damage, and he's frightened, and deals {v:twice}% more until it's light again."),
+             ("Afraid of the Dark", "At 0 it's dark, and there's something in it: 1 person takes {dmg:dark} Shadow damage, and he's frightened, and deals {v:twice}% more until it's light again."),
              ("Like a Kettle", "Below 33% health it gets brighter twice as fast."))
     HEARD = "\"She says that she was very good to say so,\" you tell him, \"and that it *was* too bright. You can turn it down.\" \"Is she asleep?\" says Aurvald. Everybody is. He goes round the lamps, one at a time, with two fingers. He leaves one on. \"I'll stay up,\" he says, very quietly, \"just in case.\""
 
@@ -771,8 +771,8 @@ class Vardulf(King):
     NORMAL = {"grip": GRIP, "squeeze": SQUEEZE, "haul": HAUL, "round": ROUND, "hang": HANG, "lean": LEAN, "song": SONG}
     ATLAS = (("Not Letting Go", "Every 5 turns a Chain Hand gets hold of 1 person, with {hp:grip} health. They can't act, and they take {dmg:squeeze} damage a turn, until it's broken. From 65% health it's 2 people."),
              ("All Together, Heave", "Every 6 turns he pulls the whole back row into the front for 2 turns, and everyone takes {dmg:haul} damage, halved if they're braced."),
-             ("Another Turn Round His Arm", "Each turn he deals {v:round}% more damage. An interrupt or a stun makes him lose his grip, and he starts from nothing."),
-             ("Somebody Will Have to Tell Him", "He can't fall while he's still holding on. At the end he hangs on for {v:hang} turns, and everyone takes {dmg:lean} damage a turn, and it's {dmg:song} less for every person who's healed or braced since his last one."))
+             ("Tighter Chain", "Each turn he deals {v:round}% more damage. An interrupt or a stun makes him lose his grip, and he starts from nothing."),
+             ("Hanging On", "He can't fall while he's still holding on. At the end he hangs on for {v:hang} turns, and everyone takes {dmg:lean} damage a turn, and it's {dmg:song} less for every person who's healed or braced since his last one."))
     HEARD = "Somebody starts it. It's the tenth verse, the one that he scratched on a stone where nobody'd see. Then you've all got it. *You can let go. You did what you said. You can let go now.* \"Is it done?\" says Vardulf. He opens his hand. It takes him a very long time, a finger at a time, and he looks at it as though it were somebody else's."
 
     def begin(self):
@@ -815,7 +815,7 @@ class Vardulf(King):
         if self.hanging is None:
             self.hanging = self.HANG
             self.effect_on(self.boss, "et_hang", "Hanging On", 99, kind="buff", stat_mods={"damage_taken_pct": -1.0})
-            self.say("He's finished. He's got nothing left at all, and he hasn't let go. He's hanging off the end of it by the one arm. Somebody Will Have to Tell Him. Hold on until he hears you.")
+            self.say("He's finished. He's got nothing left at all, and he hasn't let go. He's hanging off the end of it by the one arm. Hanging On. Hold on until he hears you.")
         if self.hanging > 0:
             self._hang()
             return True
@@ -881,7 +881,7 @@ class Nobody(King):
     ATLAS = (("Sigvat's Anchor", "Down to 75% health he throws it at a row every 3 turns, for {dmg:anchor} Frost damage, halved if they're braced, and it drags 1 of them into the other one."),
              ("Aurvald's Lamp", "From 75% health it burns everyone for {dmg:lamp} Holy damage a turn, and more every turn. Do {hp:out} damage to him in a turn and it goes out, and he has to light it again."),
              ("Haldan's Hammer", "From 50% health he brings it down on whoever's got the most health left, for {dmg:hammer} Fire damage, halved if they're braced, and {dmg:splash} to everybody next to them. He says who."),
-             ("Whatever You Let Go Of", "All the way through, whenever a good thing wears off one of you, he's got it: {v:holds}% more damage for 3 turns, up to 5 times."),
+             ("Borrowed Strength", "All the way through, whenever a good thing wears off one of you, he's got it: {v:holds}% more damage for 3 turns, up to 5 times."),
              ("Nothing Left to Hold", "Below 25% health he hits 2 people every turn for {dmg:bare} Shadow damage, and he's 25% quicker."))
     HEARD = "\"Whatever anybody else lets go of,\" you say to him. \"They've let go. You can as well.\" The hands turn over, and they're empty. \"Then who's got it?\" says Nobody's King. You don't know what to say. Somebody puts a hand in his. After a moment, it holds on."
 
@@ -976,7 +976,7 @@ class Oath(King):
     PHASES = (0.7, 0.35)
     PHASE_LINES = ("**\"ALL OF US,\"** says the Oath, and it puts the chain round everybody in the room.", "There's a crack in it, all the way down, and there's light coming out. One of the voices has stopped. You can hear somebody behind you, quite quietly, saying, \"I'd like to take mine back.\"")
     SCENES = {1: "et_oath", 2: "et_oath_chain", 3: "et_oath_breaking"}
-    MECHS = [M("blow", "What Was Sworn", every=4, first=2, at="tank", turns=2, power=1.35, school="arcane", answer="defensive cooldown"), M("cast", "All Eighteen at Once", phase=1, every=7, first=4, effect="aoe", power=0.5, school="arcane", window=2)]
+    MECHS = [M("blow", "Broken Oath", every=4, first=2, at="tank", turns=2, power=1.35, school="arcane", answer="defensive cooldown"), M("cast", "All Eighteen at Once", phase=1, every=7, first=4, effect="aoe", power=0.5, school="arcane", window=2)]
     FACET, EDGE, GLASS, BOUND, EVEN, SNAP, VOICE, BLAST, OUT, STAND = 0.03, 0.12, 0.3, 0.1, 0.35, 0.55, 4, 0.2, 0.4, 0.3
     NORMAL = {"facet": FACET, "edge": EDGE, "glass": GLASS, "bound": BOUND, "even": EVEN, "snap": SNAP, "voice": VOICE, "blast": BLAST, "out": OUT, "stand": STAND}
     ATLAS = (("Three Faces of It", "Down to 70% health, every 6 turns it puts up 3 Facets, with {hp:facet} health each. Each one throws light at 1 person a turn, for {dmg:edge} Arcane damage, and it takes {pct:glass} less damage while any of them's up."),
@@ -1228,7 +1228,7 @@ class MireOx(Courtier):
 class StrawReaper(Courtier):
     """There's a scarecrow in every field in Sunnavang. This is the one that they're modeled on."""
     HELLO = ("\"Shoo,\" says the scarecrow.",)
-    MECHS = [M("row", "Low, Along the Ground", every=4, first=1, turns=2, power=0.26)]
+    MECHS = [M("row", "Low Sweep", every=4, first=1, turns=2, power=0.26)]
 
     def boss_turn(self):
         low = min(self.allies(), key=lambda a: a.current_health / max(1, a.health), default=None)
@@ -1285,7 +1285,7 @@ class StormLancer(Courtier):
     """Hit him hard, and it comes back up the sword."""
     ELITE = True
     HELLO = ("\"Stand clear of the king,\" says the lancer, and there's a blue spark going round and round his spurs.",)
-    MECHS = [M("blow", "Lance With the Weather On", every=5, first=2, at="tank", turns=2, power=0.5, school="nature")]
+    MECHS = [M("blow", "Storm Lance", every=5, first=2, at="tank", turns=2, power=0.5, school="nature")]
 
     def tick(self, actor):
         lost, self.seen = self.__dict__.get("seen", self.boss.current_health) - self.boss.current_health, self.boss.current_health

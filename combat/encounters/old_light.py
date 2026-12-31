@@ -47,7 +47,7 @@ class WhatLooksUp(Patterned):
     PHASE_LINES = ("It stops doing what you're doing. It looks down between its own feet, and there's somebody there as well.",)
     MECHS = [M("remove", "Palm to Palm", every=(7, 6), first=3, turns=(3, 3), free=(0.07, 0.09), dot=(0.18, 0.4), school="frost"),
              M("reflect", "Does What You Do", every=(8, 6), first=5, turns=2, power=(0.2, 0.4)),
-             M("summon", "There's One of Each of You", phase=2, every=(8, 7), first=1, creature="Reflection With Nobody Over It", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
+             M("summon", "Your Doubles", phase=2, every=(8, 7), first=1, creature="Reflection With Nobody Over It", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
              M("doom", "Knows You by Name", heroic=True, every=(0, 6), first=4, turns=(3, 3), power=(0, 1.0), spill=(0, 0.5), dispel="curse", school="shadow")]
 
 
@@ -57,7 +57,7 @@ class TheMoonYouHad(Patterned):
     MECHS = [M("row", "High Tide", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="arcane"),
              M("stack", "Pulls at You", at="back", every=(4, 3), first=2, cap=(3, 3), lasts=(8, 8), power=(0.08, 0.15), dispel="magic", school="arcane", answer="dispel it (magic)"),
              M("slow", "White in the Face", at="healer", every=(7, 6), first=5, power=(35, 50), turns=(3, 4), dispel="magic", school="arcane"),
-             M("absorb", "There's No Air on It", heroic=True, every=(0, 7), first=4, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.42), school="arcane")]
+             M("absorb", "No Air", heroic=True, every=(0, 7), first=4, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.42), school="arcane")]
 
 
 @boss("Captain Lowell Pruitt")
@@ -80,7 +80,7 @@ class TheLastNight(Patterned):
     MECHS = [M("soak", "Lights Out", every=(6, 5), first=2, turns=2, power=(1.1, 1.7), school="shadow"),
              M("doom", "One Goes Out", every=(7, 6), first=4, turns=(3, 3), power=(0.6, 1.0), spill=(0.3, 0.5), dispel="magic", school="shadow"),
              M("absorb", "Getting Thin", every=(8, 7), first=5, fill=(0.2, 0.26), turns=(4, 4), burst=(0.3, 0.42), school="shadow"),
-             M("summon", "Whole Streets of It", phase=2, every=(8, 7), first=1, creature="Blackout", count=(1, 1), hp=(0.06, 0.06), damage=(0.4, 0.55))]
+             M("summon", "Streets of Fog", phase=2, every=(8, 7), first=1, creature="Blackout", count=(1, 1), hp=(0.06, 0.06), damage=(0.4, 0.55))]
 
 
 @boss("The Reef, Remembering")
@@ -96,7 +96,7 @@ class GoesAtDawn(Patterned):
     KIT = (0.76, 0.78)
     PHASES = (0.4,)
     PHASE_LINES = ("It's gone quiet. Your ears pop. It isn't dawn, and it's stopped caring.",)
-    MECHS = [M("soak", "Three Years' Worth of Steam", every=(6, 5), first=3, turns=2, power=(0.9, 1.9), school="fire"),
+    MECHS = [M("soak", "Built-Up Steam", every=(6, 5), first=3, turns=2, power=(0.9, 1.9), school="fire"),
              M("vuln", "Scalded", every=(4, 3), first=2, per=(0.05, 0.1), cap=(3, 4), power=(0.5, 1.1), spill=(0.2, 0.4), punish=(4, 9)),
              M("ramp", "Any Minute Now", phase=2, per=(3, 5), cap=(4, 5)),
              M("slow", "Lost in the Steam", heroic=True, at="healer", every=(0, 5), first=4, power=(0, 50), turns=(0, 4), dispel="magic", school="fire")]

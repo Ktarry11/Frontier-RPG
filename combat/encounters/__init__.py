@@ -133,7 +133,7 @@ def _load():
     from combat.encounters import haugland  # noqa: F401  (Thunvald: the Long Barrow, the Hanging Graves and the Crowned Sett)
     from combat.encounters import stenhald  # noqa: F401  (Thunvald: the Long Feast, the Chimney Stair and Under the Boards)
     from combat.encounters import regndal  # noqa: F401  (Thunvald, step 2: the Rain-Wives' Hall, Where It Turns Round and Inside Old Drip)
-    from combat.encounters import holmgang  # noqa: F401  (Thunvald, step 2: the Losers' Hall, What Was Sworn and the Shield Cellar)
+    from combat.encounters import holmgang  # noqa: F401  (Thunvald, step 2: the Losers' Hall, Broken Oath and the Shield Cellar)
     from combat.encounters import stenmel  # noqa: F401  (Thunvald, step 2: Behind the Face, Under the Dune and the Reject Pile)
     from combat.encounters import tordenvik  # noqa: F401  (Thunvald, step 2: the Jar House, Where It Went In and Where the Thunder Goes)
     from combat.encounters import myrvann  # noqa: F401  (Thunvald, step 2: the Sunk Muster, Where It Grows Back and the Hollow Bank)

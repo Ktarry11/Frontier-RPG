@@ -18,7 +18,7 @@ class TheFullBowl(WingBoss):
 class TheRainSheAskedFor(LastOne):
     PHASE_LINES = ("It's coming down on both sides of you, and it isn't touching you. There's a gap in it about the size of a woman in a good dress.",
                    "It's seen that you're not her. It's stopped falling. It's only hanging there, every drop of it, all the way up.")
-    MECHS = [_row("In Sheets", school="frost", first=2), _soak("All of It at the One Time", school="frost", first=4), _slow("Soaked to the Bone", dispel="magic", school="frost", first=3), _summon("Drips Off the Roof", "Drop That's Got Something to Say", phase=2), _wild("The Whole Sky of It")]
+    MECHS = [_row("In Sheets", school="frost", first=2), _soak("All at One Time", school="frost", first=4), _slow("Soaked to the Bone", dispel="magic", school="frost", first=3), _summon("Drips Off the Roof", "Drop That's Got Something to Say", phase=2), _wild("The Whole Sky")]
 
 
 # ================================================================ THE WINNERS' ROOM
@@ -31,13 +31,13 @@ class TheManWhoDoesTheCups(WingBoss):
 class EverybodyWhoWasRight(LastOne):
     PHASE_LINES = ("They've all stood up. They've each got a hand on your shoulder, and they're each telling you where you went wrong.",
                    "Somebody downstairs has started a song. You can see them hear it. They've all turned round to look at the door, and then they've looked at you.")
-    MECHS = [_vuln("Shows You Where You Went Wrong", first=2), _cast("I Think You'll Find", school="holy", first=3), _wall("Can't Be Told", first=5), _summon("And in Second Place", "Second Place", phase=2), _wild("Best of Five Hundred")]
+    MECHS = [_vuln("Shows You Where You Went Wrong", first=2), _cast("I Think You'll Find", school="holy", first=3), _wall("Can't Be Told", first=5), _summon("And in Second Place", "Second Place", phase=2), _wild("One More Round")]
 
 
 # ================================================================ THE BACK OF HIS MIND
 @boss("The Name That He Nearly Had")
 class TheNearlyName(WingBoss):
-    MECHS = [_steal("Takes the Word Out of Your Mouth", first=4), _slow("Um", dispel="magic", school="arcane", first=2), _cast("It's Geoffrey, Isn't It", school="arcane", first=3), _vuln("You've Got One of Those Faces", first=5)]
+    MECHS = [_steal("Takes the Word Out of Your Mouth", first=4), _slow("Um", dispel="magic", school="arcane", first=2), _cast("Wrong Name", school="arcane", first=3), _vuln("You've Got One of Those Faces", first=5)]
 
 
 @boss("What He Came In Here For")

@@ -5,7 +5,7 @@ Several mechanics on normal; heroic keeps them, harder, and adds one.
   The Hand on the Doorstep             Makes a Fist, a warned blow; Picks You Up, holds somebody; Drums Its Fingers, a cast (interrupt it). Heroic: Flicks You Off, a row
   The Wheel That Nobody's Stopped      Takes an Edge Off You, stacks on the tank (stop the bleed); Sparks, a row; below 50% it's going faster, builds. Heroic: Grit in Everything, spreads (dispel)
   The Foreman, Set in Plaster          Drops the Bag on You, everybody braces; Sets Hard, a shell that bursts (break it); He Wants You to Hold the End, a doom (dispel). Heroic: The Night Shift, adds
-  The King's Own Opinion               And Another Thing I Did, a cast (interrupt it); Thinks Very Highly of Himself, builds every turn; below 50% he looks at you, a warned blow on the tank that leaves it open. Heroic: Thinks Poorly of You, slows the healer (dispel)
+  The King's Own Opinion               Long List of Deeds, a cast (interrupt it); Thinks Very Highly of Himself, builds every turn; below 50% he looks at you, a warned blow on the tank that leaves it open. Heroic: Thinks Poorly of You, slows the healer (dispel)
   The First of Her                     Holds Your Chin, holds somebody; Is It This One?, a doom (dispel); Takes It Down Off the Shelf, a shell that bursts (break it); below 60% the others come to look, adds; below 25% she takes her hands away, everybody braces. Heroic: Tries Yours On, a warned blow on the tank that leaves it open
   The Chain-Master                     Throws the Anchor, a warned blow; Round Your Ankles, holds somebody; below 50% the other face shows through, everybody braces. Builds every turn. Heroic all through
   What the Wind Was Making             All of It Lets Go, everybody braces; Starts Again on the Face, a cast (interrupt it). Heroic: Bits of Everybody, spreads (dispel)
@@ -43,7 +43,7 @@ class TheKingsOwnOpinion(Patterned):
     KIT = (0.76, 0.94)
     PHASES = (0.5,)
     PHASE_LINES = ("It's stopped talking. It's looked at you, properly, out of its own eye, and you can see it make up its mind.",)
-    MECHS = [M("cast", "And Another Thing I Did", every=(5, 5), first=2, window=2, power=(0.34, 0.95), school="arcane", punish=(3, 9)), M("ramp", "Thinks Very Highly of Himself", per=(2, 3), cap=(5, 6)), M("vuln", "Looks Down on You", phase=2, at="tank", every=(4, 3), first=1, per=(0.07, 0.12), cap=(3, 4), power=(0.7, 1.3), spill=(0.3, 0.5), school="arcane"),
+    MECHS = [M("cast", "Long List of Deeds", every=(5, 5), first=2, window=2, power=(0.34, 0.95), school="arcane", punish=(3, 9)), M("ramp", "Thinks Very Highly of Himself", per=(2, 3), cap=(5, 6)), M("vuln", "Looks Down on You", phase=2, at="tank", every=(4, 3), first=1, per=(0.07, 0.12), cap=(3, 4), power=(0.7, 1.3), spill=(0.3, 0.5), school="arcane"),
              M("slow", "Thinks Poorly of You", heroic=True, at="healer", every=(0, 6), first=3, power=(0, 45), turns=(0, 4), dispel="magic", school="arcane")]
 
 

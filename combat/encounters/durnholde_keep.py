@@ -15,7 +15,7 @@ Every heroic (level 60) adds a twist.
                                them. Heroic: Throat-Tearer, a bleed on whoever the pack caught.
   Magister Yvaine (28)         Yvaine's Hex on the healer (dispel the magic). Heroic: Leech Arcana, gathered; drains the
                                casters' mana and heals her (interrupt it).
-  The Turnkey (29)             Still Turning the Lock: gathered on someone; if it lands they're locked out of the fight for
+  The Turnkey (29)             Locked Out: gathered on someone; if it lands they're locked out of the fight for
                                two turns (interrupt it). Heroic: the lock takes two.
   Baron Aliden Perenolde (30,  Two light phases: Bleed the Lowlands on everyone (heal through it); from 25%, his blade
   last)                        at full fury (the tank braces). Heroic: Call the Syndicate at 60% (kill them), and the
@@ -256,7 +256,7 @@ class MagisterYvaine(Encounter):
 
 @boss("The Turnkey")
 class TheTurnkey(Encounter):
-    OWNS = ("Still Turning the Lock",)
+    OWNS = ("Locked Out",)
     NORMAL = {"every": 4, "turns": 2, "takes": 1}
     HEROIC = {"every": 4, "turns": 3, "takes": 2, "kit_damage": 2.6}
     ATLAS = (
@@ -277,7 +277,7 @@ class TheTurnkey(Encounter):
             pool = [a for a in self.allies() if a is not tank]
             who = random.sample(pool, min(self.v("takes"), len(pool))) if pool else []
             if who:
-                self.gather("Still Turning the Lock", window=2, who=who)
+                self.gather("Locked Out", window=2, who=who)
                 warn(self.engine, "lock", f"The lock turns on {', '.join(a.name for a in who)}: interrupt it", 2,
                      who[0])
                 return True

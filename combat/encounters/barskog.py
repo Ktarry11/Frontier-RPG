@@ -4,7 +4,7 @@ Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The First Hound                    By the Sleeve, holds somebody; Brings the Others, adds; Herds You Back, a row. Heroic: Won't Be Told, builds every turn
   The Man Who Blows the Horn         One Long Note, a cast (interrupt it); Bangs on the Floor, a warned blow; below 50% louder every turn. Heroic: Everybody Comes, adds
-  Three Who Came In Together         I'll Tell It, a cast (interrupt it); Hand in Hand, spreads (dispel); No, It Was Like This, everybody braces; below 60% they're all talking. Heroic: Holds On to You, holds somebody
+  Three Who Came In Together         I'll Tell It, a cast (interrupt it); Hand in Hand, spreads (dispel); Shouting Match, everybody braces; below 60% they're all talking. Heroic: Holds On to You, holds somebody
   The Stag They've Never Caught      Off Over the Tables, takes somebody out (break them free); Lights in Your Eyes, slows the healer (dispel); Down Come the Antlers, a warned blow. Heroic: Nearly Had Him, builds every turn
   The Green Huntsman                 Arrow With a Lamp on It, a row; Holly, stacks on the tank (dispel); below 65% he calls them in; below 30% he starts to count, everybody braces. Heroic: Is It You?, a doom
   What Puts the Lamps Out            No Sound, slows the healer; Pinched Out, a doom; Gone Dark, everybody braces; below 50% there's hardly a light left. Heroic all through
@@ -36,7 +36,7 @@ class ThreeWhoCameInTogether(Patterned):
     KIT = (0.84, 0.94)
     PHASES = (0.6,)
     PHASE_LINES = ("\"It was *you* who said left,\" says the one in the middle. There's a dreadful silence. And then they're all three talking at once, and not one of them's let go of the others' hands.",)
-    MECHS = [M("cast", "I'll Tell It", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="arcane", punish=(3, 9)), M("spread", "Hand in Hand", every=(5, 4), first=3, power=(0.05, 0.12), dispel="magic", school="frost"), M("soak", "No, It Was Like This", every=(8, 7), first=5, turns=2, power=(0.6, 1.6), school="arcane"), M("ramp", "All at Once", phase=2, per=(4, 5), cap=(5, 5)),
+    MECHS = [M("cast", "I'll Tell It", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="arcane", punish=(3, 9)), M("spread", "Hand in Hand", every=(5, 4), first=3, power=(0.05, 0.12), dispel="magic", school="frost"), M("soak", "Shouting Match", every=(8, 7), first=5, turns=2, power=(0.6, 1.6), school="arcane"), M("ramp", "All at Once", phase=2, per=(4, 5), cap=(5, 5)),
              M("hold", "Holds On to You", heroic=True, every=(0, 6), first=4, count=(0, 2), turns=(0, 2), power=(0, 0.3), school="frost")]
 
 

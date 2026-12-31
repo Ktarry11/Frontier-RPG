@@ -23,7 +23,7 @@ hits them harder until a magic dispel takes the brand off.
   Houndmaster Loksey        Set the Dogs: the hounds his kit calls go for someone until the tank taunts them off.
                             Heroic: Let Them Feed, every hound alive drives him harder.
   Archivist Dana Mercer     Hush: gathered; if it lands every caster is silenced for two turns (interrupt it). Heroic:
-                            The Whole Stack Comes Down, a shelf on a row two turns out.
+                            Falling Shelf, a shelf on a row two turns out.
   Curator Halbrecht         Under Glass: someone cased out of the fight until the party breaks it with damage. Heroic:
                             the monks his kit calls guard him while they stand.
   Arcanist Doan (last)      Three phases: Polymorph on the healer (a magic dispel ends it); from 60%, Silence of the
@@ -469,7 +469,7 @@ class HoundmasterLoksey(Encounter):
 
 @boss("Archivist Dana Mercer")
 class ArchivistDanaMercer(Encounter):
-    OWNS = ("Hush", "The Whole Stack Comes Down")
+    OWNS = ("Hush", "Falling Shelf")
     NORMAL = {"every": 5, "hush": 2, "stack": 0}
     HEROIC = {"every": 4, "hush": 3, "stack": 0.9, "stack_every": 5, "kit_damage": 1.5}
     ATLAS = (

@@ -3,11 +3,11 @@ Haugland's fights (tools/haugland_data.py, docs/haugland_brief.md): the Long Bar
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The Doorkeeper, Who Wants Your Name  Shuts It on You, a warned blow; You're on the List, a doom; Fills the Door, a shell that bursts (break it). Heroic: Writes You Down Twice, slows the healer
-  Two Kings in the One Bed             Over the Line, a row; It Was Dug for Me, a cast (interrupt it); below 50% they're both awake, he hits harder every turn. Heroic: Has All the Blankets, spreads (dispel)
+  Two Kings in the One Bed             Over the Line, a row; Open Grave, a cast (interrupt it); below 50% they're both awake, he hits harder every turn. Heroic: Has All the Blankets, spreads (dispel)
   The Show of Hands                    Shakes Yours, holds somebody; All Those in Favor, everybody braces; Every One of Them, adds. Heroic: Won't Let Go, stacks on the tank
   The Worm on the Grave Goods          Breathes on You, a row; Coin Under Every Scale, a shell that bursts (break it); Grave Rot, spreads (dispel); below 40% something's missing, everybody braces. Heroic: Counts It Again, builds every turn
   King Skuli, Who's Got the Votes      And How's the Knee?, a warned blow on the tank that leaves it open; Calls In a Favor, adds; below 60% he shakes everybody's hand, holds somebody; below 30% he gets up, everybody braces. Heroic: A Promise, a doom
-  The Teller, Who's Still Counting     Four Hundred and Seven, builds every turn; Loses His Place, a cast (interrupt it); below 50% strikes you off, a doom. Heroic all through
+  The Teller, Who's Still Counting     Losing Count, builds every turn; Loses His Place, a cast (interrupt it); below 50% strikes you off, a doom. Heroic all through
   What's Been at the Ropes             Swings Across, a row; Lets Go of the Rope, a warned blow. Heroic: Drops What It's Holding, everybody braces
   The Badger With the Crown On         Whole Weight of the Crown, a warned blow; The Court, adds. Heroic: Sits On What's His, holds somebody
 """
@@ -27,7 +27,7 @@ class TwoKings(Patterned):
     KIT = (0.84, 0.97)
     PHASES = (0.5,)
     PHASE_LINES = ("\"You've woken him up!\" says the one on the left. \"You've woken *me* up,\" says the one on the right. They've both sat up. They look at each other, and then, for the first time in a thousand years, they look at somebody else.",)
-    MECHS = [M("row", "Over the Line", every=(5, 5), first=2, turns=2, power=(0.42, 1.1), school="arcane"), M("cast", "It Was Dug for Me", every=(6, 5), first=3, window=2, power=(0.32, 0.9), school="arcane", punish=(3, 9)), M("ramp", "Both of Them, for Once", phase=2, per=(3, 5), cap=(5, 5)),
+    MECHS = [M("row", "Over the Line", every=(5, 5), first=2, turns=2, power=(0.42, 1.1), school="arcane"), M("cast", "Open Grave", every=(6, 5), first=3, window=2, power=(0.32, 0.9), school="arcane", punish=(3, 9)), M("ramp", "Working Together", phase=2, per=(3, 5), cap=(5, 5)),
              M("spread", "Has All the Blankets", heroic=True, every=(0, 4), first=4, power=(0, 0.11), dispel="magic", school="frost")]
 
 
@@ -62,7 +62,7 @@ class TheTeller(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
     PHASE_LINES = ("\"Two hundred and ninety-nine,\" he says. \"Three hundred.\" He looks at the table. He looks under it. He looks at you, and he takes the lid off his pen.",)
-    MECHS = [M("ramp", "Four Hundred and Seven", per=(2, 2), cap=(6, 6)), M("cast", "Loses His Place", every=(5, 5), first=2, window=2, power=(0.34, 0.9), school="shadow", punish=(3, 9)), M("row", "All Down the Page", every=(6, 5), first=4, turns=2, power=(0.42, 1.0), school="shadow"), M("doom", "Strikes You Off", phase=2, every=(7, 7), first=1, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.5), dispel="magic", school="shadow")]
+    MECHS = [M("ramp", "Losing Count", per=(2, 2), cap=(6, 6)), M("cast", "Loses His Place", every=(5, 5), first=2, window=2, power=(0.34, 0.9), school="shadow", punish=(3, 9)), M("row", "Down the Page", every=(6, 5), first=4, turns=2, power=(0.42, 1.0), school="shadow"), M("doom", "Strikes You Off", phase=2, every=(7, 7), first=1, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.5), dispel="magic", school="shadow")]
 
 
 @boss("What's Been at the Ropes")

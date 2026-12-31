@@ -13,7 +13,7 @@ healer.
                             Heroic: Weighted Hem, a slow on the healer (magic dispel).
   Powder-Master Juss Wick   The Whole Hulk Goes Up, a long cast on everyone (interrupt it), and Linstock, stacks on the
                             tank (someone else covers them). Heroic: Live Powder, spells come back.
-  Quartermaster Nadd Kell   Everything Is Logged (hold the burst while he's logging) and Held for Court, a healing
+  Quartermaster Nadd Kell   Keeping a Record (hold the burst while he's logging) and Held for Court, a healing
                             absorb (heal them free). Heroic: Short Measure, spiked rum slowing the healer (cure it).
   Captain Ardessa Rake      Three phases: Ardessa's Curse, a doom (decurse it); from 60%, Bilge Rot jumping between the
   (last)                    party (cure the disease); from 25%, Twenty Years at Anchor, harder every turn. Heroic:
@@ -21,10 +21,10 @@ healer.
 
 THE MOTHER VEIN (audited 18 Dec 2026). The rule, firedamp, runs in Vask's fight only: every few boss turns the gas
 builds, announced; while it hangs in the tunnel any fire spell sets it off on the whole party. Hold your fire.
-  Pitboss Grebble Vask      The firedamp, and Eleven Months of This, stacks on the tank (someone else covers them).
+  Pitboss Grebble Vask      The firedamp, and Losing Patience, stacks on the tank (someone else covers them).
                             Heroic: THE WAGE BILL, one blow shared by everyone (all brace).
   The Sump                  Silt and Standing Water, a stacking silt (magic dispel), and Held Under, a healing absorb
-                            (heal them free). Heroic: What the Pumps Could Not Hold (interrupt it).
+                            (heal them free). Heroic: Burst Pumps (interrupt it).
   Glassmaw (last)           Three phases: Every Face a Mirror (casters hold) and Glass Lunge (brace the marked); from
                             60%, lattice hounds (kill them) and Swallow the Light (interrupt it); from 25%, Every Edge,
                             harder every turn. Heroic: Glass Rain on one row (brace).
@@ -35,10 +35,10 @@ their mana (interrupt it).
   Resonance                 The draw, and Standing Wave on one row (brace). Heroic: Resonance's Hex, a doom (decurse).
   The Siphon                Siphon's Ward (hold the burst) and Running Dry, a slow on the healer (magic dispel). Heroic:
                             Lift the Water, stacks on the tank (someone else covers them).
-  The Standing Wave         Held Upright, a healing absorb (heal them free), and Water Does Not Do This, shared by
+  The Standing Wave         Held Upright, a healing absorb (heal them free), and Impossible Wave, shared by
                             everyone (all brace). Heroic: Held Like Glass, spells come back.
   The Thirst (last)         Three phases: Thirst at the weakest (shield them); from 60%, Dry Rot jumping between the
-                            party (cure the poison); from 25%, Three Years of Drinking, harder every turn. Heroic: Drink
+                            party (cure the poison); from 25%, Rising Thirst, harder every turn. Heroic: Drink
                             the Room (interrupt it).
 
 THE GALLEON (audited 18 Dec 2026; one dungeon of three floors, no answer repeats). The rule, broadsides, runs in
@@ -51,9 +51,9 @@ Felk's fight only: every few boss turns the guns run out, two turns' warning; ev
                             Door (hold the burst). Heroic: Keelwarden's Curse, a doom (decurse).
   Fleet-Captain Orin Dace   Run Him Through at the lowest (shield them) and Blackwater Edge, a poison that jumps (cure
                             it). Heroic: harder, and every miss counts.
-  Admiral Hedessa Crane     Three phases: Still the Blood, someone frozen for a turn (a magic dispel frees them; never
-  (last)                    the healer on normal); from 60%, The Cold Off the Water, a chill on everyone that deepens
-                            each turn (up to five times); from 25%, The Fleet Does Not Strike, a ward every few turns
+  Admiral Hedessa Crane     Three phases: Frozen Blood, someone frozen for a turn (a magic dispel frees them; never
+  (last)                    the healer on normal); from 60%, Deepening Cold, a chill on everyone that deepens
+                            each turn (up to five times); from 25%, No Surrender, a ward every few turns
                             and much harder hits.
 """
 import random
@@ -158,7 +158,7 @@ class PowderMasterJussWick(Patterned):
 
 @boss("Quartermaster Nadd Kell")
 class QuartermasterNaddKell(Patterned):
-    """Everything Is Logged: for three turns he writes down every hit he takes, then pays a share of it back across
+    """Keeping a Record: for three turns he writes down every hit he takes, then pays a share of it back across
     the party (hold the burst). Held for Court: someone impounded in a healing absorb (heal them free). Heroic: Short
     Measure, spiked rum that slows the healer (cure the poison)."""
     NORMAL = {"every": 6, "turns": 3, "share": 0.25}
@@ -173,10 +173,10 @@ class QuartermasterNaddKell(Patterned):
 
     def __init__(self, engine, boss):
         super().__init__(engine, boss)
-        self.OWNS = self.OWNS + ("Everything Is Logged", "The Share-Out")
+        self.OWNS = self.OWNS + ("Keeping a Record", "The Share-Out")
 
     def atlas_names(self):
-        return ("Everything Is Logged",) + super().atlas_names()
+        return ("Keeping a Record",) + super().atlas_names()
 
     def start(self):
         super().start()
@@ -197,7 +197,7 @@ class QuartermasterNaddKell(Patterned):
         elif self.every(self.v("every"), 2):
             self.logging, self.logged = self.v("turns"), 0
             self.last_hp = self.boss.current_health
-            warn(self.engine, "logged", "Everything Is Logged: every hit comes back, hold the burst", self.logging)
+            warn(self.engine, "logged", "Keeping a Record: every hit comes back, hold the burst", self.logging)
             self.say(f"{self.boss.name} opens his ledger. Everything is logged.")
             return True
         return super().boss_turn()
@@ -275,7 +275,7 @@ class PitbossGrebbleVask(Patterned):
     again and again, eleven months of it, until someone else covers them. Heroic: THE WAGE BILL, one blow shared by
     everyone (all brace)."""
     KIT = (0.85, 1.0)
-    MECHS = [M("vuln", "Eleven Months of This", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(1.0, 1.6),
+    MECHS = [M("vuln", "Losing Patience", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(1.0, 1.6),
                spill=(0.4, 0.6), punish=(8, 15)),
              M("soak", "THE WAGE BILL", heroic=True, every=(0, 6), first=4, turns=(0, 2), power=(0, 2.6))]
 
@@ -283,14 +283,14 @@ class PitbossGrebbleVask(Patterned):
 @boss("The Sump")
 class TheSump(Patterned):
     """Silt and Standing Water, a cold silt that stacks on someone (a magic dispel takes it), and Held Under, someone
-    pulled under the water until healing brings them up (heal them free). Heroic: What the Pumps Could Not Hold,
+    pulled under the water until healing brings them up (heal them free). Heroic: Burst Pumps,
     gathered on everyone (interrupt it)."""
     KIT = (1.35, 1.0)
     MECHS = [M("stack", "Silt and Standing Water", every=(3, 3), at="other", cap=(3, 3), lasts=(8, 8),
                power=(0.025, 0.04), school="frost", dispel="magic", answer="a magic dispel takes it"),
              M("absorb", "Held Under", every=(6, 6), first=4, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
                school="frost", punish=(8, 15)),
-             M("cast", "What the Pumps Could Not Hold", heroic=True, every=(0, 7), first=5, window=(0, 2),
+             M("cast", "Burst Pumps", heroic=True, every=(0, 7), first=5, window=(0, 2),
                power=(0, 0.4), school="frost", punish=(0, 12))]
 
 
@@ -375,12 +375,12 @@ class TheSiphon(Patterned):
 
 @boss("The Standing Wave")
 class TheStandingWave(Patterned):
-    """Held Upright: someone held in the water until healing brings them out (a healing absorb). Water Does Not Do This:
+    """Held Upright: someone held in the water until healing brings them out (a healing absorb). Impossible Wave:
     the whole wave leans on the party, shared (everyone braces). Heroic: Held Like Glass, spells come back."""
     KIT = (0.6, 1.0)
     MECHS = [M("absorb", "Held Upright", every=(6, 5), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
                school="frost", punish=(8, 15)),
-             M("soak", "Water Does Not Do This", every=(5, 5), first=2, turns=(2, 2), power=(0.9, 1.8), school="frost"),
+             M("soak", "Impossible Wave", every=(5, 5), first=2, turns=(2, 2), power=(0.9, 1.8), school="frost"),
              M("reflect", "Held Like Glass", heroic=True, every=(0, 6), first=5, turns=(0, 2), power=(0, 0.3))]
 
 
@@ -388,7 +388,7 @@ class TheStandingWave(Patterned):
 class TheThirst(Patterned):
     """Three phases. Thirst: it marks whoever's weakest and drinks from them a turn later (shield them; unbraced, it
     pulls from their row too). From 60%, Dry Rot, a rot that jumps from one of the party to the next (cure the
-    poison). From 25%, Three Years of Drinking, harder every turn. Heroic: Drink the Room, gathered (interrupt it)."""
+    poison). From 25%, Rising Thirst, harder every turn. Heroic: Drink the Room, gathered (interrupt it)."""
     PHASES = (0.6, 0.25)
     KIT = (1.15, 1.0)
     PHASE_LINES = ("The air goes dry. Something in your mouth starts to rot.",
@@ -397,7 +397,7 @@ class TheThirst(Patterned):
                school="arcane", punish=(8, 15)),
              M("spread", "Dry Rot", phase=2, every=(4, 3), first=1, power=(0.05, 0.08), dispel="poison",
                school="nature"),
-             M("ramp", "Three Years of Drinking", phase=3, per=(6, 10), cap=(6, 6)),
+             M("ramp", "Rising Thirst", phase=3, per=(6, 10), cap=(6, 6)),
              M("cast", "Drink the Room", heroic=True, every=(0, 6), first=4, window=(0, 2), power=(0, 0.45),
                school="arcane", punish=(0, 12))]
 
@@ -477,7 +477,7 @@ class FleetCaptainOrinDace(Patterned):
 
 @boss("Admiral Hedessa Crane")
 class AdmiralHedessaCrane(Encounter):
-    OWNS = ("Still the Blood", "The Cold Off the Water", "The Fleet Does Not Strike")
+    OWNS = ("Frozen Blood", "Deepening Cold", "No Surrender")
     NORMAL = {"every": 5, "freeze": 1, "count": 1, "cold": 0.012, "cold_cap": 5, "ward": 0.05, "ward_every": 4, "fleet": 25,
               "kit_damage": 2.5}
     HEROIC = {"every": 5, "freeze": 1, "count": 1, "cold": 0.022, "cold_cap": 5, "ward": 0.08, "ward_every": 4, "fleet": 35, "kit_damage": 0.9}
@@ -496,21 +496,21 @@ class AdmiralHedessaCrane(Encounter):
             self.say("The cold comes up off the water and into the cabin.")
         if self.crossed(0.25, "p3"):
             self.phase = 3
-            self.effect_on(self.boss, "enc_fleet", "The Fleet Does Not Strike", 99,
+            self.effect_on(self.boss, "enc_fleet", "No Surrender", 99,
                            stat_mods={"damage_dealt_pct": self.v("fleet")}, kind="buff")
             self.say("\"The fleet does not strike its colours.\"")
-            warn(self.engine, "fleet", "The Fleet Does Not Strike: much harder hits, break her wards", None)
+            warn(self.engine, "fleet", "No Surrender: much harder hits, break her wards", None)
         if self.phase >= 2:
             self.cold = min(self.v("cold_cap"), self.cold + 1)
             self.hit_all(self.v("cold") * self.cold, "frost")
-            warn(self.engine, "cold", f"The Cold Off the Water: deeper every turn ({self.cold})")
+            warn(self.engine, "cold", f"Deepening Cold: deeper every turn ({self.cold})")
         if self.phase == 3 and self.every(self.v("ward_every"), 1):
             self.effect_on(self.boss, "enc_crane_ward", "Hedessa's Ward", 99, kind="buff",
                            absorb=int(self.boss.max_health * self.v("ward")))
         if self.every(self.v("every"), 2):
             for t in _some(self, self.v("count")):
-                self.effect_on(t, "enc_still_blood", "Still the Blood", self.v("freeze"), is_stun=True, dispel="magic")
-            warn(self.engine, "still", "Still the Blood: a magic dispel frees them", self.v("freeze"))
+                self.effect_on(t, "enc_still_blood", "Frozen Blood", self.v("freeze"), is_stun=True, dispel="magic")
+            warn(self.engine, "still", "Frozen Blood: a magic dispel frees them", self.v("freeze"))
             self.say(f"{self.boss.name} stills the blood in your veins.")
             return True
         return False

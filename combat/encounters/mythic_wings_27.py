@@ -24,7 +24,7 @@ class TheLinkThatCracked(LastOne):
 # ================================================================ WHAT IT'S DREAMING ABOUT
 @boss("The Sheep It's Been Counting")
 class TheCountedSheep(WingBoss):
-    MECHS = [_slow("Getting Sleepy", dispel="magic", school="nature", first=2), _row("Over the Gate and Over You", first=3), _absorb("Eleven Million and Five", school="nature", first=5), _blow("Doesn't Bother With the Gate", first=4)]
+    MECHS = [_slow("Getting Sleepy", dispel="magic", school="nature", first=2), _row("Over the Gate and Over You", first=3), _absorb("Stampeding Sheep", school="nature", first=5), _blow("Doesn't Bother With the Gate", first=4)]
 
 
 @boss("The Summer It Dreams About")
@@ -44,13 +44,13 @@ class TheWardenWhoKeptOne(WingBoss):
 class TheDrawing(LastOne):
     PHASE_LINES = ("It's put you in. You're down in the corner, and it's a fair likeness, and it's just got out the rubber.",
                    "The paper's run out, and it's gone on. There are hills where the wall was. There's a wind, and it smells of grass, and it's drawing the rest of the hut.")
-    MECHS = [_remove("Paints You Out", school="arcane", first=4), _row("One Long Stroke", school="arcane", first=2), _spread("Runs in the Wet", school="shadow", dispel="magic", first=3), _summon("Comes Down Off the Hill", "Drawing of a Goat", phase=2), _wild("The Whole View")]
+    MECHS = [_remove("Paints You Out", school="arcane", first=4), _row("One Long Stroke", school="arcane", first=2), _spread("Running Dye", school="shadow", dispel="magic", first=3), _summon("Comes Down Off the Hill", "Drawing of a Goat", phase=2), _wild("The Whole View")]
 
 
 # ================================================================ THE WOOL BASKET
 @boss("The Cat Who Got At It")
 class TheWoolCat(WingBoss):
-    MECHS = [_hold("Between Both Paws", school="physical", first=3), _vuln("Kneads You", first=2), _blow("Off the Top of the Basket", first=4), _reflect("Swears at You", first=6)]
+    MECHS = [_hold("Between Both Paws", school="physical", first=3), _vuln("Kneads You", first=2), _blow("Off the Top", first=4), _reflect("Swears at You", first=6)]
 
 
 @boss("The Ball of Wool, All of It")

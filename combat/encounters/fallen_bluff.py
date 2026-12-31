@@ -528,7 +528,7 @@ class TannersFlayer(BluffTrash):
 class TrophyStalker(BluffTrash):
     """It hangs on its post like the rest of the trophies until somebody's looking the other way."""
     HELLO = ("One of the trophies blinks.", "You count the skins on the posts as you go by, and there's one too many.")
-    MECHS = [M("blow", "Out of the Hides", every=4, first=1, at="back", turns=2, power=0.35, answer="brace")]
+    MECHS = [M("blow", "Ambush", every=4, first=1, at="back", turns=2, power=0.35, answer="brace")]
 
     def start(self):
         super().start()
@@ -656,7 +656,7 @@ class WheelHand(BluffTrash):
     """It works the Engine, it's paid by the turn, and it isn't stopping for you."""
     ELITE = True
     HELLO = ("\"Mind the wheel,\" says the {name}, without stopping. \"We've not had an accident in three days.\"",)
-    MECHS = [M("ramp", "Behind on the Count", per=6, cap=8),
+    MECHS = [M("ramp", "Falling Behind", per=6, cap=8),
              M("soak", "Mind Your Backs", every=6, first=3, turns=2, power=0.9)]
 
 
@@ -858,14 +858,14 @@ class VisionDrinker(BluffBoss):
                    "The Vision-Drinker stops blinking.")
     MECHS = [M("row", "Gaze", every=5, first=2, turns=2, power=0.45, school="arcane", stun=True),
              M("blow", "Swallow", every=4, first=1, at="tank", turns=2, power=0.8, answer="defensive cooldown")]
-    SHORT = {"name": "It's Already Seen This", "turns": 3, "guard": 0.8, "reward": 0.0,
+    SHORT = {"name": "Seen It Coming", "turns": 3, "guard": 0.8, "reward": 0.0,
              "job": "it's named the move each of you is about to make. Use a different one"}
     EYE_HP, EYES, DRY, SIP, STUNG, FED = 0.03, 6, 30, 0.15, 0.08, 0.13
     NORMAL = {"eye": EYE_HP, "dry": DRY, "sip": SIP, "stung": STUNG, "fed": FED}
     ATLAS = (("Loose Eyes", "Every 6 turns 2 eyes with {hp:eye} health drop off it and attack on their own."),
              ("Long Drink", "Magic. Every 5 turns, 1 person deals {v:dry}% less damage and healing until it's dispelled, and "
                             "loses {pct:sip} of their mana."),
-             ("It's Already Seen This", "At 66% and 33% health it writes the last move each person used over their head. "
+             ("Seen It Coming", "At 66% and 33% health it writes the last move each person used over their head. "
                                         "Everyone who uses a different move on their next turn makes it take {pct:stung} more "
                                         "damage for 3 turns. Everyone who repeats theirs makes it deal {dmg:fed} Arcane damage "
                                         "to the whole party. Below 33% health it Gazes every 3 turns."))
@@ -898,7 +898,7 @@ class VisionDrinker(BluffBoss):
             self._strip(actor, "fb_seen")
             if same:
                 self.fed += 1
-                self.say(f"{actor.name} does exactly what it said, and it drinks that too. It's Already Seen This.")
+                self.say(f"{actor.name} does exactly what it said, and it drinks that too. Seen It Coming.")
             else:
                 self.fooled += 1
                 self.say(f"It hadn't seen {actor.name} do that. An eye bursts.")
@@ -952,7 +952,7 @@ class MourningMother(Tracker):
     PHASE_LINES = ("\"Come here,\" she says, and one of you is already inside the cloak.",
                    "\"You're cold,\" she says. The cloak opens again.")
     MECHS = [M("blow", "Great Arms", every=4, first=1, at="tank", turns=2, power=0.95, answer="defensive cooldown"),
-             M("row", "All Her Arms", every=6, first=5, turns=2, power=0.4)]
+             M("row", "Many Arms", every=6, first=5, turns=2, power=0.4)]
     SHORT = {"name": "Come Here", "turns": 3, "guard": 0.3, "reward": 0.0, "fights": True,
              "job": "whoever's in the cloak attacks what's in there with them, twice"}
     WEEP, GROWS, HAND, KEPT, BLOWS, INSIDE, HELD, WON = 0.03, 0.004, 0.028, 0.05, 2, 0.2, 0.5, 0.06
@@ -1694,9 +1694,9 @@ class Cairne(Tracker):
                               "his health. Stop both and he takes 30% more damage for 2 turns."),
              ("The Light Goes", "From 25% health, everyone takes {dmg:light} Shadow damage every turn, and {dmg:darker} more each "
                                 "turn after."),
-             ("What's Left of the Rises", "From 25% health, every 4 turns he does one of 3 things: a warned hit on a row, a "
+             ("Last of the Bluffs", "From 25% health, every 4 turns he does one of 3 things: a warned hit on a row, a "
                                           "Grabbing Hand, or {dmg:bleed} damage a turn for 4 turns to 2 people (Magic)."),
-             ("The Last of It", "At 5% health he pulls everyone in. After 2 turns everyone takes {dmg:last} Shadow damage, halved "
+             ("One Last Pull Together", "At 5% health he pulls everyone in. After 2 turns everyone takes {dmg:last} Shadow damage, halved "
                                 "for anyone braced or shielded."))
 
     def begin(self):
@@ -1815,16 +1815,16 @@ class Cairne(Tracker):
         if n == 0 and not self.telegraphed("loose_chain"):
             m = next(m for m in self.MECHS if m.name == "Loose Chain")
             self._begin(m)
-            self.say("What's Left of the Rises comes up in his hands, a lodge and half a bridge.")
+            self.say("Last of the Bluffs comes up in his hands, a lodge and half a bridge.")
             return False
         if n == 1:
             self.grab(1, "Grabbing Hand", self.HAND, dot=self.HOLD, label="Grabbing Hands")
             return True
         pool = self.others()
         for a in random.sample(pool, min(2, len(pool))):
-            self.effect_on(a, "fb_hooks", "What's Left of the Rises", 4, kind="dot", potency=self.set_damage(self.BLEED),
+            self.effect_on(a, "fb_hooks", "Last of the Bluffs", 4, kind="dot", potency=self.set_damage(self.BLEED),
                            dispel="magic")
-        self.say("He throws What's Left of the Rises, a handful of hooks and roots, and it sticks in two of you.")
+        self.say("He throws Last of the Bluffs, a handful of hooks and roots, and it sticks in two of you.")
         return True
 
     # ---------------------------------------------------------------- the second head
@@ -1905,11 +1905,11 @@ class Cairne(Tracker):
         due = self.tele_due("last") if self.telegraphed("last") else None
         if due:
             self.hit_all(self.LAST, "shadow", braced_halves=True)
-            self.say("The Last of It. The sun in his chest shuts, with all of you up against it.")
+            self.say("One Last Pull Together. The sun in his chest shuts, with all of you up against it.")
             return True
         if self.crossed(self.LAST_AT, "last"):
             self.boss._looks_like = "Cairne, the Last of Him"
-            self.telegraph("last", None, 2, "The Last of It on everyone: brace, or finish him")
+            self.telegraph("last", None, 2, "One Last Pull Together on everyone: brace, or finish him")
             self.say("\"Come in, come in,\" says Cairne. \"Mind the step.\" And the whole rock leans toward him.")
             return True
         return bool(self.telegraphed("last"))

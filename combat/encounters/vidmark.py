@@ -3,11 +3,11 @@ Vidmark's fights (tools/vidmark_data.py, docs/vidmark_brief.md): the Hollow Reev
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   Grimulf, Who Minds the Boot        Shuts You In the Heel, takes somebody out (break them free); Hobnails, a warned blow. Heroic: Rings for the Night Shift, adds
-  The Draft in His Knee              Every Door in the Shin, a row; Got Into Your Collar, slows somebody (dispel); below 50% it's found the crack, and it blows harder. Heroic: Off the Ladder, everybody braces
+  The Draft in His Knee              Kick in the Shin, a row; Got Into Your Collar, slows somebody (dispel); below 50% it's found the crack, and it blows harder. Heroic: Off the Ladder, everybody braces
   Keeper Aldis of the Polish         We Don't Speak of It, a cast (interrupt it); Second Coat, she goes hard and bright (break it); below 50% Up the Ladders, adds. Heroic: Rubs You Out, a doom
   The Heart They Gave Him            Beats, a row, twice as often below 50%; Skips One, everybody braces; Blood of the Stone, spreads (dispel). Heroic: Can't Get Your Breath, holds somebody
   What He'd Rather You Didn't Know   Don't Read That, a cast (interrupt it); Turns His Back, the healer's slowed; below 65% the deeds come down off the wall; below 30% he tells you, and it's worse every turn. Heroic: Look at Me Instead, a doom
-  What's Nesting in His Eye          Branch of Lightning, a warned blow; Down the Bridge of His Nose, takes somebody out; Flash Off the Lid, spreads. Heroic all through
+  What's Nesting in His Eye          Branch of Lightning, a warned blow; Down the Bridge of His Nose, takes somebody out; Flash of Light, spreads. Heroic all through
   The Bear That She Let In           Hugs, holds somebody; Where Are They All?, a row. Heroic: Calls the Little Ones, adds
   The Stroke He Didn't Strike        It's Still Up There, a very big blow that you can see coming for three turns; Finds the Grain, extra damage taken by the tank, stacking. Heroic: Chips Everywhere, spreads
 """
@@ -27,7 +27,7 @@ class TheDraftInHisKnee(Patterned):
     KIT = (0.85, 0.95)
     PHASES = (0.5,)
     PHASE_LINES = ("There's a wad of old fleece goes past your ear, and then there's a good deal more of it. It's got the crack open. You can see grass through it, and it's a very long way down.",)
-    MECHS = [M("row", "Every Door in the Shin", every=(5, 5), first=2, turns=2, power=(0.42, 1.1), school="nature"), M("slow", "Got Into Your Collar", at="healer", every=(6, 5), first=4, power=(25, 45), turns=(3, 4), dispel="magic", school="frost"), M("ramp", "Blowing Harder", phase=2, per=(3, 5), cap=(5, 5)),
+    MECHS = [M("row", "Kick in the Shin", every=(5, 5), first=2, turns=2, power=(0.42, 1.1), school="nature"), M("slow", "Got Into Your Collar", at="healer", every=(6, 5), first=4, power=(25, 45), turns=(3, 4), dispel="magic", school="frost"), M("ramp", "Blowing Harder", phase=2, per=(3, 5), cap=(5, 5)),
              M("soak", "Off the Ladder", heroic=True, every=(0, 7), first=5, turns=2, power=(0, 1.6), school="nature")]
 
 
@@ -55,7 +55,7 @@ class WhatHedRatherYouDidntKnow(Patterned):
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("\"Look at *that,*\" it says. \"Look what I did there!\" It's pointing at the walls. There's a bear, and there's a bridge, and there's a man lifting up a horse, and they've all started to climb down.",
                    "It's stopped trying to get in between you and the writing. It puts its hands down. It says it out loud, and it's only a small voice. \"It was noon,\" it says. \"I could hear him behind me.\"")
-    MECHS = [M("cast", "Don't Read That", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="shadow", punish=(3, 9)), M("slow", "Turns His Back", at="healer", every=(7, 6), first=4, power=(25, 45), turns=(3, 4), dispel="magic", school="shadow"), M("summon", "Everything Else He Did", phase=2, every=(8, 7), first=1, creature="Carved Deed", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
+    MECHS = [M("cast", "Don't Read That", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="shadow", punish=(3, 9)), M("slow", "Turns His Back", at="healer", every=(7, 6), first=4, power=(25, 45), turns=(3, 4), dispel="magic", school="shadow"), M("summon", "Other Crimes", phase=2, every=(8, 7), first=1, creature="Carved Deed", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
              M("ramp", "Says It Out Loud", phase=3, per=(5, 8), cap=(6, 6)), M("doom", "Look at Me Instead", heroic=True, every=(0, 7), first=5, turns=(0, 3), power=(0, 1.0), spill=(0, 0.5), dispel="magic", school="shadow")]
 
 
@@ -64,7 +64,7 @@ class WhatsNestingInHisEye(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
     PHASE_LINES = ("There's a *peep* from behind the lashes. She looks round at it, and she looks at you, and every feather that she's got stands up with a spark on the end of it.",)
-    MECHS = [M("blow", "Branch of Lightning", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4), school="nature"), M("remove", "Down the Bridge of His Nose", every=(8, 6), first=4, turns=(3, 3), free=(0.06, 0.09), dot=(0.12, 0.38)), M("spread", "Flash Off the Lid", every=(5, 4), first=3, power=(0.05, 0.12), dispel="magic", school="nature"),
+    MECHS = [M("blow", "Branch of Lightning", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4), school="nature"), M("remove", "Down the Bridge of His Nose", every=(8, 6), first=4, turns=(3, 3), free=(0.06, 0.09), dot=(0.12, 0.38)), M("spread", "Flash of Light", every=(5, 4), first=3, power=(0.05, 0.12), dispel="magic", school="nature"),
              M("ramp", "Not Near the Chicks", phase=2, per=(4, 5), cap=(5, 5))]
 
 

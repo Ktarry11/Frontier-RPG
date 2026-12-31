@@ -17,7 +17,7 @@ class TheDigger(WingBoss):
 @boss("The Rest of the Clay")
 class TheRestOfTheClay(LastOne):
     PHASE_LINES = ("It's stopped, with the spade up. It thought that it heard somebody shout. It was only you.", "It's got a face. It's got it nearly right. It's somebody that you know.")
-    MECHS = [_reflect("Has a Go at Being You", first=5), _absorb("Folds Over on Itself", school="nature", first=6), _stack("Drying on Your Skin", school="nature", dispel="magic", first=2), _summon("Tries Again, Smaller", "Lump With One Good Arm", phase=2), _wild("Finish Me")]
+    MECHS = [_reflect("Has a Go at Being You", first=5), _absorb("Folds Over on Itself", school="nature", first=6), _stack("Drying on Your Skin", school="nature", dispel="magic", first=2), _summon("Smaller Copies", "Lump With One Good Arm", phase=2), _wild("Finish Me")]
 
 
 # ================================================================ THE MUSEUM

@@ -8,7 +8,7 @@ adds one.
   The Undertow          Pulls You Under, somebody's held (burst them free); Cold Shock, slows the healer (dispel the magic); Drags the Floor Out, all brace. Heroic: Out of Breath, a healing absorb
   The Big One           Leans Right In, all brace; Somebody Was Talking, a cast (interrupt it); Soaked to the Skin, stacks on the back row (dispel the magic); below 45% a siren comes to sing the next bit
                         (kill her) and it leans in further. Heroic: Holds Its Breath, spells come back (hold them)
-  The Seventh Wave      (heroic only) Doesn't Stop for Anybody, a soak (share it); Sixth, Fifth, Fourth, a vulnerability on the tank; Swept Off, a doom (dispel the magic)
+  The Seventh Wave      (heroic only) Doesn't Stop for Anybody, a soak (share it); Countdown, a vulnerability on the tank; Swept Off, a doom (dispel the magic)
   Old Thump             The Loud Bit Again, a blow for the tank; Everybody Clap, a row (brace); he gets quicker. Heroic: Boom in Your Ears, a slow on the healer (dispel the magic)
   The Eel               One Long Chord, a cast (interrupt it); Squeezes, somebody's held (burst them free). Heroic: Wrong Notes, stacks on the back row (dispel the magic)
 """
@@ -59,7 +59,7 @@ class BigOne(Patterned):
 class SeventhWave(Patterned):
     KIT = (0.76, 0.76)
     MECHS = [M("soak", "Doesn't Stop for Anybody", every=(6, 5), first=2, turns=2, power=(1.1, 1.7), school="frost"),
-             M("vuln", "Sixth, Fifth, Fourth", every=(3, 2), first=3, per=(0.05, 0.1), cap=(4, 4), power=(0.6, 1.2), spill=(0.2, 0.45), punish=(5, 10)),
+             M("vuln", "Countdown", every=(3, 2), first=3, per=(0.05, 0.1), cap=(4, 4), power=(0.6, 1.2), spill=(0.2, 0.45), punish=(5, 10)),
              M("doom", "Swept Off", every=(7, 6), first=5, turns=(3, 3), power=(0.6, 1.0), spill=(0.3, 0.5), dispel="magic", school="frost")]
 
 

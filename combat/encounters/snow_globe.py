@@ -6,7 +6,7 @@ last of them has a small twist near the end.
   The Flea              Comes Down Hard, a blow for the tank (defend). Heroic: Itchy, stacks on the back row (dispel the disease)
   The Bell              Rings and Rings, a row (brace). Heroic: Wakes Her Up, all brace
   The Burr              Hooked, somebody's held (burst them free); below 35% it digs in. Heroic: Grows Over You, a healing absorb
-  The Mouse             (heroic only) Gets Away With You, a soak (share it); Isn't Where You Hit It, spells come back (hold them); Turns Round, a blow
+  The Mouse             (heroic only) Gets Away With You, a soak (share it); Wasn't There, spells come back (hold them); Turns Round, a blow
   The Nutcracker        Clack, Clack, a blow for the tank. Heroic: Salutes, a wall (stop hitting so hard)
   The Joke              Tells It Again, a row (brace). Heroic: You Had to Be There, a doom (curse)
 """
@@ -42,7 +42,7 @@ class Burr(Patterned):
 class DreamMouse(Patterned):
     KIT = (0.9, 1.15)
     MECHS = [M("soak", "Gets Away With You", every=(6, 5), first=2, turns=2, power=(1.0, 1.7), school="shadow"),
-             M("reflect", "Isn't Where You Hit It", every=(7, 6), first=4, turns=2, power=(0.2, 0.4)),
+             M("reflect", "Wasn't There", every=(7, 6), first=4, turns=2, power=(0.2, 0.4)),
              M("blow", "Turns Round", at="tank", every=(7, 6), first=5, turns=2, power=(1.4, 2.2), spill=(0.3, 0.45))]
 
 

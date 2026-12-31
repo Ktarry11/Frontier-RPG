@@ -2,13 +2,13 @@
 Myrvann's fights (tools/myrvann_data.py, docs/myrvann_brief.md): the Sunk Muster (60), Where It Grows Back and the Hollow Bank.
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
-  The Signpost That Got In First       Left, a row; The Other Left, another row right behind it; You Can't Miss It, a warned blow. Heroic: Sends You Round the Long Way, slows the healer (dispel)
+  The Signpost That Got In First       Left, a row; The Other Left, another row right behind it; Easy Target, a warned blow. Heroic: Sends You Round the Long Way, slows the healer (dispel)
   The Butter                           Slides Over You, a warned blow; Gets on Everything, stacks on the tank (dispel); Gone Solid, a shell that bursts (break it). Heroic: Half a Ton of It, everybody braces
   Sergeant Hauk                        Calls Your Name, a doom (dispel); Two Hundred and Four, All Present, a cast that brings some of them (interrupt it); Attention, everybody braces. Heroic: Marks You Absent, holds somebody
   The Nail That Kept On Growing        Point First, a warned blow on the tank that leaves it open; Flakes, a row; Another Coat, builds every turn below 50%. Heroic: Rust Gets In, stacks on the tank (stop the bleed)
   The Recruiter                        It's an Honor, a cast (interrupt it); Takes You by the Shoulder, a warned blow; You've Got the Hands for It, a doom (dispel); below 65% the muster gets up, adds; below 30% he won't hear no, everybody braces. Heroic: It Runs in the Family, spreads (dispel)
   The Wrong Pool, From Underneath      Pulls the Floor Off, everybody braces; Shows You How Far, a doom (dispel); Leans In, a cast (interrupt it); below 50% builds every turn. Heroic all through
-  What Comes Back by Morning           And the Arm's Back, a warned blow; Monday's, a shell that bursts (break it); builds all through. Heroic: Tuesday's, a row
+  What Comes Back by Morning           Regrown Arm, a warned blow; Monday's, a shell that bursts (break it); builds all through. Heroic: Tuesday's, a row
   The Eel Who Knows Where Everybody Went   Goes Round You Twice, holds somebody; Turns Over in Her Sleep, everybody braces. Heroic: Somebody's Buttons, a row
 """
 from combat.encounters import boss
@@ -18,7 +18,7 @@ from combat.encounters.patterns import M, Patterned
 @boss("The Signpost That Got In First")
 class TheSignpostThatGotInFirst(Patterned):
     KIT = (0.68, 0.94)
-    MECHS = [M("row", "Left", every=(7, 6), first=2, turns=1, power=(0.40, 1.0), school="nature"), M("row", "The Other Left", every=(7, 6), first=3, turns=1, power=(0.44, 1.05), school="nature"), M("blow", "You Can't Miss It", at="tank", every=(5, 5), first=4, turns=2, power=(0.92, 2.0), spill=(0.2, 0.4)),
+    MECHS = [M("row", "Left", every=(7, 6), first=2, turns=1, power=(0.40, 1.0), school="nature"), M("row", "The Other Left", every=(7, 6), first=3, turns=1, power=(0.44, 1.05), school="nature"), M("blow", "Easy Target", at="tank", every=(5, 5), first=4, turns=2, power=(0.92, 2.0), spill=(0.2, 0.4)),
              M("slow", "Sends You Round the Long Way", heroic=True, at="healer", every=(0, 6), first=3, power=(0, 45), turns=(0, 4), dispel="magic", school="nature")]
 
 
@@ -66,7 +66,7 @@ class TheWrongPool(Patterned):
 @boss("What Comes Back by Morning")
 class WhatComesBackByMorning(Patterned):
     KIT = (0.88, 0.98)
-    MECHS = [M("blow", "And the Arm's Back", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4)), M("absorb", "Monday's", every=(9, 8), first=4, fill=(0.12, 0.24), turns=(4, 4), burst=(0.18, 0.40), school="fire"), M("row", "Tuesday's", heroic=True, every=(0, 5), first=3, turns=2, power=(0, 1.0), school="fire")]
+    MECHS = [M("blow", "Regrown Arm", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4)), M("absorb", "Monday's", every=(9, 8), first=4, fill=(0.12, 0.24), turns=(4, 4), burst=(0.18, 0.40), school="fire"), M("row", "Tuesday's", heroic=True, every=(0, 5), first=3, turns=2, power=(0, 1.0), school="fire")]
 
 
 @boss("The Eel Who Knows Where Everybody Went")

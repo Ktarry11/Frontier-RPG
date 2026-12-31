@@ -41,7 +41,7 @@ class UsherMeloue(WingBoss):
 @boss("The Ninth Lamp, Still Gold")
 class TheNinthLamp(LastOne):
     PHASE_LINES = ("She's stopped, and she's put her ear to the door at the end. She says, 'One of them's still awake.'", "It's got up on its toes. There's gold coming through the bricks, and there are people out in the street, and they've all turned round.")
-    MECHS = [_cast("Every Lamp They Ever Lit", school="holy", first=5), _spread("Paint on Your Hands", school="holy", dispel="magic", first=2), _absorb("Eight Lights Round One", school="holy", first=6), _summon("Something at the Window", "Lamp That Leans on the Glass", phase=2), _wild("It Won't Go Out")]
+    MECHS = [_cast("Every Lamp They Ever Lit", school="holy", first=5), _spread("Paint on Your Hands", school="holy", dispel="magic", first=2), _absorb("Ring of Lights", school="holy", first=6), _summon("Something at the Window", "Lamp That Leans on the Glass", phase=2), _wild("It Won't Go Out")]
 
 
 # ================================================================ THE GIFT HOUSE
@@ -89,13 +89,13 @@ class OldHashka(WingBoss):
 @boss("The First Mother of the Herd")
 class TheFirstMotherOfTheHerd(LastOne):
     PHASE_LINES = ("He's got off the ground, and he's whistling. There's a good deal of heavy breathing out there, all round the edge of the firelight.", "The grass has gone green under her feet, and it isn't a good green. She's calling, and something underneath is calling back, just a little bit after.")
-    MECHS = [_wall("Stands Over Them", first=6), _soak("Whole Herd's Moving"), _cast("Lows in the Dark", school="frost", first=5), _summon("They've Come to Her", "Grey Bull of the Outer Herd", phase=2), _wild("It's Doing Her Voice")]
+    MECHS = [_wall("Stands Over Them", first=6), _soak("Whole Herd's Moving"), _cast("Lows in the Dark", school="frost", first=5), _summon("They've Come to Her", "Grey Bull of the Outer Herd", phase=2), _wild("Copied Voice")]
 
 
 # ================================================================ THE SLIPWAY
 @boss("Coxswain Joss Tull")
 class CoxswainJossTull(WingBoss):
-    MECHS = [_row("Runs Her Straight Down the Slip", first=4), _hold("Hand Under the Keel", school="physical", first=3), _absorb("Turns the Boat Over on Himself", school="physical", first=6), _stack("Pull, and Pull, and Pull", school="physical", dispel="magic", first=2)]
+    MECHS = [_row("Runs Her Straight Down the Slip", first=4), _hold("Hand Under the Keel", school="physical", first=3), _absorb("Turns the Boat Over on Himself", school="physical", first=6), _stack("Keep Pulling", school="physical", dispel="magic", first=2)]
 
 
 @boss("The Ninth Wave")

@@ -16,4 +16,4 @@ class TheWhirl(WingBoss):
 @boss("Something Rich and Strange")
 class SomethingRichAndStrange(LastOne):
     PHASE_LINES = ("It changes. It was green, and now it's rose, and there are a great many hands in it, and every one of them's waving.", "There's a bell. It's coming from inside it, and it's very slow, and you find that you've been counting.")
-    MECHS = [_doom("Those Are Pearls", dispel="magic", school="arcane", first=2), _spread("Turning to Coral", dispel="disease", school="nature", first=3), _cast("Rings the Knell", school="arcane", first=5), _hold("Of Your Bones", school="nature", first=4), _summon("More of the Crew", "Rib That's Coral Now", phase=2), _wild("Every Hour, on the Hour")]
+    MECHS = [_doom("Those Are Pearls", dispel="magic", school="arcane", first=2), _spread("Turning to Coral", dispel="disease", school="nature", first=3), _cast("Rings the Knell", school="arcane", first=5), _hold("Made of Your Bones", school="nature", first=4), _summon("More of the Crew", "Rib That's Coral Now", phase=2), _wild("Every Hour, on the Hour")]

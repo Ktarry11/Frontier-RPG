@@ -5,7 +5,7 @@ has one mechanic on normal and no phases; the last one gets a small late twist. 
   The Herald of Nobody in Particular  Sit Down: somebody has to (dispel the magic). Heroic: Pray Silence, a cast (interrupt it)
   Mother Suet, Who Does the Ham       It's Turned: the ham gets up (kill it). Heroic: Food Poisoning, stacks on the tank (cure the poison)
   Old Bell-Rope                       One for Every Year: a row (brace). Heroic: Deafened slows the healer (curse)
-  The Weeping Committee               Set Each Other Off: jumps from one to the next (dispel the magic). Heroic: Good Cry, a healing absorb (heal them free)
+  The Weeping Committee               Chain Reaction: jumps from one to the next (dispel the magic). Heroic: Good Cry, a healing absorb (heal them free)
   The Stand-In                      The Real Sword: a warned blow on the tank (brace). Below 35%, he forgets his lines. Heroic: Front Row (kill them), That's My Line sends spells back (hold them)
   The First Funeral (heroic)          Everybody Kneels (all brace); Nine People Came, a doom (curse); Under the Lid (burst them free)
   The Landlord of the Cheap Seats     Takes It Out of You: whoever's lowest pays (heal through it). Heroic: Double Rent, stacks on the back row (dispel the magic)
@@ -35,7 +35,7 @@ class OldBellRope(Patterned):
 
 @boss("The Weeping Committee")
 class WeepingCommittee(Patterned):
-    MECHS = [M("spread", "Set Each Other Off", every=(4, 3), first=2, power=(0.12, 0.45), dispel="magic", school="frost"),
+    MECHS = [M("spread", "Chain Reaction", every=(4, 3), first=2, power=(0.12, 0.45), dispel="magic", school="frost"),
              M("absorb", "Good Cry", heroic=True, every=(0, 6), first=4, fill=(0, 0.28), turns=(4, 4), burst=(0, 0.6), school="frost")]
 
 

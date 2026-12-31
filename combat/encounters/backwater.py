@@ -68,5 +68,5 @@ class Convenience(Patterned):
 @boss("The Landlord of the Low Tide")
 class Landlord(Patterned):
     MECHS = [M("blow", "Rent Is Due", at="tank", every=(5, 4), first=2, turns=2, power=(0.75, 2.2), spill=(0.15, 0.4)),
-             M("slow", "Seven Days' Notice", at="healer", every=(6, 5), first=4, power=(30, 50), turns=(3, 4), dispel="curse", school="shadow"),
+             M("slow", "Eviction Notice", at="healer", every=(6, 5), first=4, power=(30, 50), turns=(3, 4), dispel="curse", school="shadow"),
              M("summon", "Bailiffs", heroic=True, every=(0, 7), first=4, creature="Paying Tenant", count=(0, 2), hp=(0, 0.05), damage=(0, 0.55))]

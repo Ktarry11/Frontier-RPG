@@ -17,4 +17,4 @@ class TheFlakeThatDidntLand(WingBoss):
 class TheQuietBeforeTheKnock(LastOne):
     PHASE_LINES = ("You can't hear your own feet. You say something, and you see somebody's head turn, and there's no sound to it at all.",
                    "It's leaned right down over you. You know that there's a number, and you know that it's your turn to say it, and you can't think what it was.")
-    MECHS = [_blow("Presses Down", first=2), _hold("Stopped Where You Stood", school="frost", first=3), _doom("Never Came", dispel="curse", school="frost", first=4), _summon("It's Got In Behind You", "White, Coming Over the Roof", phase=2), _row("From the North", school="frost", first=5), _wild("Four Hundred and Thirty")]
+    MECHS = [_blow("Presses Down", first=2), _hold("Stopped Where You Stood", school="frost", first=3), _doom("Never Came", dispel="curse", school="frost", first=4), _summon("It's Got In Behind You", "White, Coming Over the Roof", phase=2), _row("From the North", school="frost", first=5), _wild("Rising Heat")]

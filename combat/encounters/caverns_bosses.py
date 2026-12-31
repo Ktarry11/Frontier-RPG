@@ -348,7 +348,7 @@ class TheFarseer(AgeBoss):
              M("cast", "Be Louder", every=5, first=3, power=0.45, school="nature"),
              M("reflect", "He Hears It Back", every=8, first=6, turns=2, power=0.12),
              M("hold", "Listen", every=7, first=4, count=1, turns=1),
-             M("drain", "Used to Be Here", phase=3, every=4, at="lowest", power=0.4, school="arcane"),
+             M("drain", "Fading Memory", phase=3, every=4, at="lowest", power=0.4, school="arcane"),
              M("soak", "Where Is Everybody", every=7, turns=2, power=1.6, school="nature")]
     SHORT = {"name": "Empty Chairs", "turns": 4, "guard": 0.9, "reward": 0.45, "open": "Somebody Came",
              "job": "everybody breaks their own chair"}
@@ -431,7 +431,7 @@ class TheLastWarchief(AgeBoss):
              M("absorb", "Held to Account", every=8, first=6, turns=4, fill=0.22, burst=0.6, school="shadow"),
              M("timer", "The Roof's Coming Down", phase=3, after=4, per=7, cap=6),
              M("soak", "For the Horde", every=7, turns=2, power=1.7)]
-    SHORT = {"name": "The Challenge", "turns": 4, "guard": 0.0, "reward": 0.4, "open": "Down on One Knee",
+    SHORT = {"name": "The Challenge", "turns": 4, "guard": 0.0, "reward": 0.4, "open": "Heavy Kneel",
              "job": "only the one he's named can hurt him: keep them alive"}
     NEED, DUEL, LOST, EVERY, SHOUT = 0.045, 0.3, 0.06, 6, 0.26
     NORMAL = {"need": NEED, "duel": DUEL, "lost": LOST, "every": EVERY, "shout": SHOUT}
@@ -515,7 +515,7 @@ class MorrigansChampion(AgeBoss):
              M("steal", "Pulled to His Feet", every=7, first=5, turns=1),
              M("doom", "On Her List", phase=2, every=8, first=6, turns=3, power=0.8, school="shadow", dispel="curse"),
              M("ramp", "He Can't Put It Down", phase=3, per=8, cap=7),
-             M("soak", "It All Runs Downhill", every=7, turns=2, power=1.7, school="shadow")]
+             M("soak", "Landslide", every=7, turns=2, power=1.7, school="shadow")]
     SHORT = {"name": "Somebody Has to Pay", "turns": 4, "guard": 0.6, "reward": 0.4, "open": "Slack Strings",
              "job": "be braced: whoever is splits the bill, and if nobody is then everyone pays all of it"}
     BILL, FULL, EVERY, STRINGS, STRING_HP, TUG = 1.5, 0.62, 6, 2, 0.022, 0.16

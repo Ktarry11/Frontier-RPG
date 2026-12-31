@@ -60,7 +60,7 @@ class ThePainting(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
     PHASE_LINES = ("It's gone right out over the edge of the frame. The room's full of cloud, and it's morning, and there isn't a hook or a rope anywhere in it. Somebody's painted a very small man in the corner, looking up, and he's only just seen her.",)
-    MECHS = [M("row", "Moonbreach", every=(6, 5), first=2, turns=2, power=(0.42, 1.0), school="arcane"), M("soak", "Skyfall Fluke", every=(7, 6), first=5, turns=2, power=(0.60, 1.5), school="arcane"), M("slow", "Song of the Upper Sky", at="healer", every=(8, 7), first=3, power=(30, 45), turns=(3, 4), dispel="magic", school="arcane"), M("ramp", "Before the Chain", phase=2, per=(3, 3), cap=(6, 6))]
+    MECHS = [M("row", "Moonbreach", every=(6, 5), first=2, turns=2, power=(0.42, 1.0), school="arcane"), M("soak", "Skyfall Fluke", every=(7, 6), first=5, turns=2, power=(0.60, 1.5), school="arcane"), M("slow", "Song of the Upper Sky", at="healer", every=(8, 7), first=3, power=(30, 45), turns=(3, 4), dispel="magic", school="arcane"), M("ramp", "Unchained", phase=2, per=(3, 3), cap=(6, 6))]
 
 
 @boss("The Crimson Undertow")

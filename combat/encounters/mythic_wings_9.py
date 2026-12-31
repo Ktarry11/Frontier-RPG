@@ -65,7 +65,7 @@ class TheClerkOfTheThirteenthSeat(WingBoss):
 @boss("What the Circle Asked For")
 class WhatTheCircleAskedFor(LastOne):
     PHASE_LINES = ("There's a chain gone, back in the kennel, and then there's another one.", "The moon's right down in the room with you. It's white, and there isn't anywhere that it doesn't reach.")
-    MECHS = [_remove("Dragged Round the Ring", school="physical", first=4), _vuln("Teeth in the Shield Arm"), _soak("Moon Comes Down the Well", school="arcane"), _summon("Lets the Kennel Out", "Hound From the Kennel", phase=2), _wild("Nobody Runs")]
+    MECHS = [_remove("Dragged Round the Ring", school="physical", first=4), _vuln("Teeth in the Shield Arm"), _soak("Moon in the Well", school="arcane"), _summon("Lets the Kennel Out", "Hound From the Kennel", phase=2), _wild("Nobody Runs")]
 
 
 # ================================================================ THE VOLUNTEERS' WARD

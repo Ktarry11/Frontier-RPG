@@ -6,8 +6,8 @@ Several mechanics on normal; heroic keeps them, harder, and adds one.
   The Afternoon, Let Out      Won't Go Down, spreads (dispel the magic); High Sun, everybody braces. Heroic: Too Hot to Move, slows the healer
   The Riddling Engine         Tips the Hopper, a warned blow; Through the Sieve, takes somebody out (break them free). Heroic: Shakes Loose, stacks on the tank
   Lady Honoria Ashlar         Going, Going, a doom (dispel the magic); Lifts the Lid, a cast (interrupt it); below 50% she's broken one open and she's quicker. Heroic: Reserve Price, a healing absorb
-  The Night Underneath        Fills the Hole Up, everybody braces; Feels About for You, a row; below 65% dark comes up off the seam; below 30% it's nearly at the top. Heroic: No Hand in Front of Your Face, takes somebody out
-  The Very First Evening      From This Side to That Side, a row; Comes Down Right Here, a warned blow; below 50% it's got the hang of it. Hasn't Been Done Before, a cast (interrupt it)
+  The Night Underneath        Fills the Hole Up, everybody braces; Feels About for You, a row; below 65% dark comes up off the seam; below 30% it's nearly at the top. Heroic: Pitch Dark, takes somebody out
+  The Very First Evening      Wide Sweep, a row; Comes Down Right Here, a warned blow; below 50% it's got the hang of it. Wild Experiment, a cast (interrupt it)
   The Guest Who Stayed On     One More With Me, holds somebody; Strikes Up the Band, a cast (interrupt it). Heroic: Dizzy, slows the healer
   Old Wednesday               Bites the Lamp Out, a warned blow; Ankle Deep, spreads (dispel the curse). Heroic: End of the Shift, a doom
 """
@@ -51,7 +51,7 @@ class TheNightUnderneath(Patterned):
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("Your lamp's still burning, and you can see it, and it isn't lighting anything up. There's something getting out of the seam behind you.", "It's up to your chest. It isn't in any hurry. High over your head there's a ring of red sky, and it's about as big as a plate.")
     MECHS = [M("soak", "Fills the Hole Up", every=(7, 6), first=3, turns=2, power=(0.6, 1.6), school="shadow"), M("row", "Feels About for You", every=(5, 4), first=2, turns=2, power=(0.42, 1.1), school="shadow"), M("summon", "Off the Seam", phase=2, every=(8, 7), first=1, creature="Dark Off the Seam", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
-             M("ramp", "Nearly at the Top", phase=3, per=(5, 8), cap=(6, 6)), M("remove", "No Hand in Front of Your Face", heroic=True, every=(0, 7), first=5, turns=(0, 3), free=(0, 0.09), dot=(0, 0.38), school="shadow")]
+             M("ramp", "Nearly at the Top", phase=3, per=(5, 8), cap=(6, 6)), M("remove", "Pitch Dark", heroic=True, every=(0, 7), first=5, turns=(0, 3), free=(0, 0.09), dot=(0, 0.38), school="shadow")]
 
 
 @boss("The Very First Evening")
@@ -59,8 +59,8 @@ class TheVeryFirstEvening(Patterned):
     KIT = (0.8, 0.82)
     PHASES = (0.5,)
     PHASE_LINES = ("It had been green, and it had been white, and for a moment it was plaid. Now it's gone red along the bottom, and it's stopped, and it's having a good look at itself.",)
-    MECHS = [M("row", "From This Side to That Side", every=(6, 5), first=3, turns=2, power=(0.42, 1.1), school="fire"), M("blow", "Comes Down Right Here", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4), school="fire"),
-             M("cast", "Hasn't Been Done Before", every=(7, 6), first=4, window=2, power=(0.34, 0.9), school="fire", punish=(3, 9)), M("ramp", "Getting the Hang of It", phase=2, per=(4, 5), cap=(5, 5))]
+    MECHS = [M("row", "Wide Sweep", every=(6, 5), first=3, turns=2, power=(0.42, 1.1), school="fire"), M("blow", "Comes Down Right Here", at="tank", every=(5, 5), first=2, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4), school="fire"),
+             M("cast", "Wild Experiment", every=(7, 6), first=4, window=2, power=(0.34, 0.9), school="fire", punish=(3, 9)), M("ramp", "Getting the Hang of It", phase=2, per=(4, 5), cap=(5, 5))]
 
 
 @boss("The Guest Who Stayed On")

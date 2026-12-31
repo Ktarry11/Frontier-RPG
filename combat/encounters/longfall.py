@@ -130,7 +130,7 @@ class Moragh(DeepBoss):
     PHASE_LINES = ("The light swings back, and it swings forward, and it's lovely. Somebody's put down their weapon.", "There's a second lamp. Then there's a third. It's the same fish. You hadn't seen how wide she was.")
     SCENES = {1: "lf_dark_lamp", 2: "lf_dark_lamp", 3: "lf_dark_three"}
     MECHS = [M("blow", "Jaws From Underneath", every=5, first=3, at="tank", turns=2, power=1.2, answer="defensive cooldown"),
-             M("row", "Gulp of the Whole Room", every=6, first=5, turns=2, power=0.5)]
+             M("row", "Huge Gulp", every=6, first=5, turns=2, power=0.5)]
     BITE, LAMP, DARK, COLD, FOLLOW, MORE = 0.5, 0.04, 2, 0.09, 6, 0.03
     NORMAL = {"bite": BITE, "lamp": LAMP, "dark": DARK, "cold": COLD, "follow": FOLLOW, "more": MORE}
     ATLAS = (("In the Light", "Whoever's done the most damage since her last turn is In the Light, and on her next turn she bites them for {dmg:bite} damage, halved if they're braced or shielded. Take turns."),
@@ -356,7 +356,7 @@ class Uthgar(DeepBoss):
     PHASE_LINES = ("He turns round with the chain in the one hand, and he throws with the other. The trident goes by you, and it goes into the keel as far as the barbs.", "\"Hold them for me,\" says Uthgar, and he spits on his palms. All over the floor there are hands coming up through the boards.")
     SCENES = {1: "lf_throne", 2: "lf_throne_still", 3: "lf_throne_hands"}
     MECHS = [M("blow", "Three at Once", every=4, first=2, at="tank", turns=2, power=1.3, answer="defensive cooldown"),
-             M("stack", "Four Miles of Water", every=3, first=1, at="tank", cap=5, power=0.03, school="frost", dispel="magic")]
+             M("stack", "Crushing Deep", every=3, first=1, at="tank", cap=5, power=0.03, school="frost", dispel="magic")]
     SHORT = {"name": "Trident, Stuck Fast", "turns": 3, "guard": 0.8, "reward": 0.35, "open": "Empty-Handed", "fights": True, "job": "break it off before he gets it out"}
     TURN, SWEEP, UNDER, SHAFT, PULL, BARE, HANDS, GRIP, HAND = 4, 0.3, 0.1, 0.055, 0.85, 20, 3, 0.06, 0.018
     NORMAL = {"turn": TURN, "sweep": SWEEP, "under": UNDER, "shaft": SHAFT, "pull": PULL, "bare": BARE, "hands": HANDS, "grip": GRIP, "hand": HAND}

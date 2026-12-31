@@ -11,7 +11,7 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 # ================================================================ THE OUTSIDE OF THE DOOR
 @boss("The One Who Knocks")
 class TheOneWhoKnocks(WingBoss):
-    MECHS = [_blow("Three and Then One", first=3), _slow("Cold Right Through His Coat", dispel="magic", school="frost", first=2), _fix("Is That Somebody?", "Hound That's Not Allowed In", first=4), _absorb("Pulls His Hood Up", school="frost", first=6)]
+    MECHS = [_blow("Broken Rhythm", first=3), _slow("Cold Right Through His Coat", dispel="magic", school="frost", first=2), _fix("Is That Somebody?", "Hound That's Not Allowed In", first=4), _absorb("Pulls His Hood Up", school="frost", first=6)]
 
 
 @boss("The Door That's Never Been Opened")
@@ -24,14 +24,14 @@ class TheDoorNeverOpened(LastOne):
 # ================================================================ THE FIRST GRAVE
 @boss("The Dog Who Dug It")
 class TheDogWhoDugIt(WingBoss):
-    MECHS = [_hold("In You Go", school="physical", first=3), _steal("Off With Your Good Glove", first=5), _row("Dirt Out Behind Him", school="nature", first=2), _vuln("Gets You by the Scruff", first=4)]
+    MECHS = [_hold("In You Go", school="physical", first=3), _steal("Stolen Glove", first=5), _row("Flying Dirt", school="nature", first=2), _vuln("Gets You by the Scruff", first=4)]
 
 
 @boss("The First One They Ever Put In")
 class TheFirstIn(LastOne):
     PHASE_LINES = ("He's standing. He's got a flower behind his ear, and he's looking round at the stones, and he's asked you what they're all for.",
                    "He's seen the barrow. He's understood it, all at once, all of the ones who came after. The ground's gone soft right up to the ring.")
-    MECHS = [_stack("Grown Over", school="nature", dispel="magic", first=2), _soak("Ground Settles", school="nature", first=4), _again("Asks You Again What Year It Is", first=5), _summon("They'd Like to Be Near Him", "Bearer With No Handles", phase=2), _wild("Everybody Gets Up")]
+    MECHS = [_stack("Grown Over", school="nature", dispel="magic", first=2), _soak("Ground Settles", school="nature", first=4), _again("Asks You Again What Year It Is", first=5), _summon("Loyal Hounds", "Bearer With No Handles", phase=2), _wild("Everybody Gets Up")]
 
 
 # ================================================================ UNDER THE TABLE

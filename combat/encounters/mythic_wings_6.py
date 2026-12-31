@@ -15,7 +15,7 @@ only ever met on a mythic run, four mechanics on a wing's first and three phases
   The Lodger                  Falls on You (brace); Shhh slows the healer (curse); One for the Road gives him his health back (interrupt him); Cabbage and Beer, jumping (disease)
   The Landlady                Out You Go (brace); Rent's Due, a doom (magic); from 65%, tenants (kill them); from 30%, she's put the lamp out. Sent to Your Room: somebody's held (magic)
   The Pilgrim Who Stayed   Drops It on His Foot, a row (brace); Swings You Round: somebody's held (burst them free); Dust in the Eyes slows the healer (poison); Puts His Back Into It, a wall (stop hitting so hard)
-  The Blow                    Still Falling (brace); Split, stacks on the tank (cover them); from 65%, shouts (kill them); from 30%, it's nearly down. The Other Side of It (all brace)
+  The Blow                    Still Falling (brace); Split, stacks on the tank (cover them); from 65%, shouts (kill them); from 30%, it's nearly down. The Far Side (all brace)
   The Toastmaster             To Absent Friends, a doom (magic); Do Sit Down takes a next turn (be braced); On and On, a cast (interrupt him); Bubbles Up Your Nose, stacks on the back row (magic)
   The Last Drop               Swings Over You (all brace); Drawn In, a healing absorb (heal them free); from 65%, ripples (kill them); from 30%, it's letting go. The Weight of It (brace)
 """
@@ -106,7 +106,7 @@ class TheLifter(WingBoss):
 @boss("The Blow That's Still Falling")
 class TheBlow(LastOne):
     PHASE_LINES = ("Somebody shouted, a very long time ago, and it's got here.", "It's nearly down. You can feel the whole of the canyon get out of the way.")
-    MECHS = [_blow("Still Falling"), _vuln("Split to the Haft"), _soak("The Other Side of It", first=5), _summon("The Whole Warband", "Echo of the Charge", phase=2), _wild("Nearly Down")]
+    MECHS = [_blow("Still Falling"), _vuln("Split to the Haft"), _soak("The Far Side", first=5), _summon("The Whole Warband", "Echo of the Charge", phase=2), _wild("Nearly Down")]
 
 
 # ================================================================ THE LAST DROP

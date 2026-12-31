@@ -11,14 +11,14 @@ The second eight mythic wings' sixteen bosses (tools/handbuilt_mythic_wings_2.py
   Matron Volta                Bedtime: somebody has to (dispel the magic); Hush, Now (interrupt her); Growing Pains, jumping (magic); They're Awake (kill them)
   The Storm That Wouldn't Break       Wants Picking Up (burst them free); Big Feet, a row (brace); from 65%, the others come to see (kill them); from 30%, it's having a tantrum. Static, stacks on the tank (cover them)
   The Grindstone              Down the Haft (all brace); Worn Thin, a healing absorb (heal them free); Grit slows the healer (disease); Put to the Wheel (a race)
-  The Axe                     What It Was Made For (brace); Split Down the Middle, a doom (curse); from 65%, the sharp side: every blow's answered (stop hitting it); from 30%, it swings itself.
+  The Axe                     Full Power (brace); Split Down the Middle, a doom (curse); from 65%, the sharp side: every blow's answered (stop hitting it); from 30%, it swings itself.
                               Off the Handle takes a next turn (be braced)
   The Invigilator          Register (interrupt him); Detention: somebody's held (dispel the magic); Pop Quiz sends spells back (hold them); Lines, stacks on the back row (dispel the magic)
   The Last Examiner    Must Try Harder, a doom (curse); Unannounced Visit takes a next turn (be braced); from 65%, the marking comes in (kill it); from 30%, he's closing the school. Red Ink: whoever's lowest (heal)
   The First Mistake           Doesn't Add Up (brace); Crossed Lines, jumping (magic); Rubbed Out (burst them free); Try That Again gives it its health back (interrupt it)
   The Ring Nobody Built       Falls Into Place, a row (brace); Load Test (all brace); from 65%, it takes the stone from you: a healing absorb (heal them free); from 30%, it's going up. Small Print slows the healer (curse)
   The Undertaker              Sized Up, stacks on the tank (cover them); In You Go (burst them free); Six Foot Down, a doom (curse); Shovels It In, a row (brace)
-  The One in Your Place          What You'd Have Done sends spells back (hold them); Takes Your Turn (be braced); from 65%, everybody's come (kill them); from 30%, it isn't ready to go. Better at It, a healing absorb (heal them free)
+  The One in Your Place          What You'd Have Done sends spells back (hold them); Takes Your Turn (be braced); from 65%, everybody's come (kill them); from 30%, it isn't ready to go. Better Than You, a healing absorb (heal them free)
   The Last Man Sent to Look   Bangs on the Hatch (interrupt him); Won't Let Go (burst them free); Tank Lung, jumping (disease); Drops the Lamp (brace)
   Number Nine                 To the Brim (all brace); Black Water, stacks on the back row (dispel the magic); from 65%, the ones it's got (kill them); from 30%, it's coming over the top. Face in the Water, a doom (curse)
 """
@@ -73,7 +73,7 @@ class TheGrindstone(WingBoss):
 @boss("The Axe That Was Here First")
 class TheAxe(LastOne):
     PHASE_LINES = ("It turns over, and it's got another side.", "There isn't any hand on it now.")
-    MECHS = [_blow("What It Was Made For"), _doom("Split Down the Middle", school="physical"), _steal("Off the Handle", first=5), _wall("The Sharp Side", phase=2, first=2), _wild("Swinging Free")]
+    MECHS = [_blow("Full Power"), _doom("Split Down the Middle", school="physical"), _steal("Off the Handle", first=5), _wall("The Sharp Side", phase=2, first=2), _wild("Swinging Free")]
 
 
 # ================================================================ THE STAFF ROOM
@@ -109,7 +109,7 @@ class TheUndertaker(WingBoss):
 @boss("The One in Your Place")
 class YourOwnGoodSelf(LastOne):
     PHASE_LINES = ("The mourners have put their hats back on. They've started to close in.", "It looks at the hole in the floor, and it looks at you.")
-    MECHS = [_reflect("Whatever You'd Have Done", power=(0.3, 0.55)), _steal("Takes Your Turn", first=5), _absorb("Better at It", school="holy", first=4, fill=(0.18, 0.22), burst=(0.25, 0.4)), _summon("Everybody's Come", "Black-Veiled Mourner", phase=2), _wild("Not Ready to Go")]
+    MECHS = [_reflect("Your Own Moves", power=(0.3, 0.55)), _steal("Takes Your Turn", first=5), _absorb("Better Than You", school="holy", first=4, fill=(0.18, 0.22), burst=(0.25, 0.4)), _summon("Everybody's Come", "Black-Veiled Mourner", phase=2), _wild("Not Ready to Go")]
 
 
 # ================================================================ TANK NINE
@@ -121,4 +121,4 @@ class TheLastMan(WingBoss):
 @boss("Nine, Up to the Brim")
 class NumberNine(LastOne):
     PHASE_LINES = ("There are faces in it, and some of them climb out.", "It's coming over the top.")
-    MECHS = [_soak("To the Brim", school="frost"), _stack("Black Water", school="frost"), _doom("Face in the Water", first=4, school="frost"), _summon("The Ones It's Got", "Search Party", phase=2), _wild("Over the Top")]
+    MECHS = [_soak("To the Brim", school="frost"), _stack("Black Water", school="frost"), _doom("Face in the Water", first=4, school="frost"), _summon("Lost Souls", "Search Party", phase=2), _wild("Over the Top")]

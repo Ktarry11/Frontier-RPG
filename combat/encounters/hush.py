@@ -4,7 +4,7 @@
   The Unlit Watch        Up the Corridor, all brace; Walks Over You, stacks on the tank (cover them). Heroic: Looking for the Lamp, holds somebody (burst them free)
   What Learned Its Name  Calls You Away, takes a next turn; Says It Better, a cast (interrupt it). Heroic: Everybody's Voice, spells come back (hold them)
   Lampwright Orrin       Hot Oil, stacks on the back row (dispel the magic); Don't Bring It Here, a cast (interrupt it). Heroic: One More Barrel, a doom (dispel the magic)
-  The Mouth              Breathes In, holds somebody (burst them free); Its Light Goes Out, a warned blow (brace); below 40% it comes right up and bites quicker, and the hounds run past. Heroic: Shuts, all brace
+  The Mouth              Breathes In, holds somebody (burst them free); Lights Out, a warned blow (brace); below 40% it comes right up and bites quicker, and the hounds run past. Heroic: Shuts, all brace
   The Last Lamp          (heroic) Too Bright, all brace; Burns Straight Up, a cast (interrupt it); Wants to Be Looked At, holds somebody (burst them free)
   The Milk That Got Up   Sets Around You, holds somebody (burst them free); Whole Bucket, all brace. Heroic: Sour, stacks on the back row (dispel the disease)
 """
@@ -50,9 +50,9 @@ class TheMouth(Patterned):
     PHASES = (0.4,)
     PHASE_LINES = ("Its light goes out. It's quite dark for a moment, and there's a sound like a very big door. Then you find that it's come right up out of the Black, and it's between you and the stairs.",)
     MECHS = [M("remove", "Breathes In", every=(7, 6), first=3, turns=(3, 3), free=(0.06, 0.07), dot=(0.16, 0.32), school="frost"),
-             M("blow", "Its Light Goes Out", at="tank", every=(5, 4), first=5, turns=2, power=(0.95, 1.95), spill=(0.2, 0.34)),
+             M("blow", "Lights Out", at="tank", every=(5, 4), first=5, turns=2, power=(0.95, 1.95), spill=(0.2, 0.34)),
              M("summon", "The Hounds Run Past", phase=2, every=(8, 7), first=1, creature="Door Hound", count=(1, 2), hp=(0.05, 0.05), damage=(0.35, 0.5)),
-             M("ramp", "Right Up Out of the Black", phase=2, per=(3, 4), cap=(4, 5)),
+             M("ramp", "Out of the Dark", phase=2, per=(3, 4), cap=(4, 5)),
              M("soak", "Shuts", heroic=True, every=(0, 6), first=4, turns=2, power=(0, 1.6), school="frost")]
 
 

@@ -391,7 +391,7 @@ class ShadowOfTethys(SunlessBoss):
     NORMAL = {"weight": WEIGHT, "crown_hp": CROWN_HP}
     ATLAS = (("The Weight", "Everyone takes {dmg:weight} Frost damage every turn, and {dmg:weight} more each turn "
                             "after that."),
-             ("Less of Their God, More of Him", "Deals 10% more damage below 66% health, and 25% more below 33%."),
+             ("Losing the God", "Deals 10% more damage below 66% health, and 25% more below 33%."),
              ("The Crown Slips", "At 66% and 33% health, he kneels for 3 turns, does nothing and takes 40% more "
                                  "damage. The crown beside him has {hp:crown_hp} health. Break it in time and The "
                                  "Weight starts again from nothing. Leave it and The Weight keeps growing."))
@@ -401,7 +401,7 @@ class ShadowOfTethys(SunlessBoss):
 
     def on_phase(self, phase):
         if phase in self.TORN:
-            self.effect_on(self.boss, "sun_torn", "Less of Their God, More of Him", 99, kind="buff",
+            self.effect_on(self.boss, "sun_torn", "Losing the God", 99, kind="buff",
                            stat_mods={"damage_dealt_pct": self.TORN[phase]})
         self.start_short()
 

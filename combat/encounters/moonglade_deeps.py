@@ -18,7 +18,7 @@ THE BARROW DENS (58-60): the sleepers have built a door out of their beds
 THE EMPTY GLADE (58-60): Moonglade with nobody in it
   The Long Way Round     Back Where You Started takes someone's next turn (be braced); Runs Straight Through You (a row, brace). Heroic: Lost
                          holds someone (burst them free).
-  Ysolde, Warden of      Somebody's Here, her hounds go for the healer (pull them off); The Changing of Nobody, stacks on the tank (cover
+  Ysolde, Warden of      Somebody's Here, her hounds go for the healer (pull them off); Empty Guard Post, stacks on the tank (cover
   Nobody                 them). Heroic: Halt in the Name of Nobody (interrupt it).
   Nobody's Garden        In Bloom, stacks on the back row (dispel the magic); Don't Pick the Flowers: every blow's answered (stop hitting it).
                          Heroic: Hay Fever, jumping (cure the disease).
@@ -179,8 +179,8 @@ class TheLongWayRound(MoongladeBoss):
 @boss("Ysolde, Warden of Nobody")
 class Ysolde(MoongladeBoss):
     KIT = (0.72, 0.9)
-    MECHS = [M("fixate", "Somebody's Here", every=(5, 4), first=2, creatures=["Green Dream Hound"]), _vuln("The Changing of Nobody", first=3),
-             _cast("Halt, in the Name of Nobody", every=(0, 5), first=4, school="nature", **H)]
+    MECHS = [M("fixate", "Somebody's Here", every=(5, 4), first=2, creatures=["Green Dream Hound"]), _vuln("Empty Guard Post", first=3),
+             _cast("Halt!", every=(0, 5), first=4, school="nature", **H)]
 
 
 @boss("Nobody's Garden")

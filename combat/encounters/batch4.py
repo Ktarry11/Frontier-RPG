@@ -577,12 +577,12 @@ class FlameOracleYsmel(B4):
 
 @boss("The Mountain's Heart")
 class TheMountainsHeart(B4):
-    """The Living Flame (the Emberdeep's rule) is its own blood, and Stone Through the Crack at the tank two turns out
+    """The Living Flame (the Emberdeep's rule) is its own blood, and Falling Stone at the tank two turns out
     (brace)."""
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     NORMAL = {"kit_health": 0.79}
     KIT = (1.7, 1.0)
-    MECHS = [M("blow", "Stone Through the Crack", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), spill=(0.3, 0.5),
+    MECHS = [M("blow", "Falling Stone", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), spill=(0.3, 0.5),
                punish=(8, 12), answer="defensive cooldown")]
 
 

@@ -4,11 +4,11 @@ Step 3. Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The Rope                             Tug, holds somebody; Takes Up the Slack, a warned blow; Gives Two Tugs, everybody braces. Heroic: Comes Undone, a row
   The Stove                            Clanks the Door at You, a warned blow; Won't Catch, a cast (interrupt it); below 50% it goes up all at once, a row every few turns. Heroic: Wet Wood, slows the healer (dispel)
-  The Guest                            Swings It Round the Bunks, a row; Has the Last of the Jam, a shell (break it before he's finished); This Is His Bunk, a warned blow. Heroic: Four Thousand and Eleven Nights, builds every turn
+  The Guest                            Swings It Round the Bunks, a row; Has the Last of the Jam, a shell (break it before he's finished); This Is His Bunk, a warned blow. Heroic: Four Thousand Nights, builds every turn
   The Avalanche                        Comes Through a Bit More, everybody braces; Down Your Neck, stacks on the tank (dispel); Bits of It Come Early, adds. Heroic: Somebody Shouted, a doom (dispel)
   Warden Ulfar                         Draws the Curtain, a warned blow that leaves the tank open; It's Only Cloud, a doom (dispel); Tears That Page Out, a cast (interrupt it); below 65% he calls the wardens, adds; below 30% the shutters come open behind him, everybody braces. Heroic: Nothing to See, spreads (dispel)
   The View                             All of It at Once, a cast (interrupt it); You're Very Small, a doom (dispel); Straight Down, everybody braces; below 50% builds every turn. Heroic all through
-  The Echo                             Before You'd Opened Your Mouth, a cast (interrupt it); Says It Louder, everybody braces. Heroic: Louder Than That, a row
+  The Echo                             Interruption, a cast (interrupt it); Says It Louder, everybody braces. Heroic: Louder Than That, a row
   The Hen                              Gets You Under a Wing, holds somebody; Settles Down on You, a warned blow. Heroic: Ruffles Up, a row
 """
 from combat.encounters import boss
@@ -35,7 +35,7 @@ class TheStove(Patterned):
 class TheGuest(Patterned):
     KIT = (0.71, 0.94)
     MECHS = [M("row", "Swings It Round the Bunks", every=(6, 5), first=2, turns=2, power=(0.42, 1.05)), M("absorb", "Has the Last of the Jam", every=(10, 8), first=4, fill=(0.12, 0.24), turns=(4, 4), burst=(0.18, 0.40)), M("blow", "This Is His Bunk", at="tank", every=(5, 5), first=3, turns=2, power=(0.95, 2.0), spill=(0.2, 0.4)),
-             M("ramp", "Four Thousand and Eleven Nights", heroic=True, per=(0, 3), cap=(0, 7))]
+             M("ramp", "Four Thousand Nights", heroic=True, per=(0, 3), cap=(0, 7))]
 
 
 @boss("The Avalanche, Held Up for Now")
@@ -66,7 +66,7 @@ class TheView(Patterned):
 @boss("The Echo That Said It First")
 class TheEcho(Patterned):
     KIT = (0.88, 0.98)
-    MECHS = [M("cast", "Before You'd Opened Your Mouth", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="frost", punish=(3, 9)), M("soak", "Says It Louder", every=(7, 6), first=4, turns=2, power=(0.58, 1.5), school="frost"), M("row", "Louder Than That", heroic=True, every=(0, 5), first=3, turns=2, power=(0, 1.0), school="frost")]
+    MECHS = [M("cast", "Interruption", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="frost", punish=(3, 9)), M("soak", "Says It Louder", every=(7, 6), first=4, turns=2, power=(0.58, 1.5), school="frost"), M("row", "Louder Than That", heroic=True, every=(0, 5), first=3, turns=2, power=(0, 1.0), school="frost")]
 
 
 @boss("The Hen Who Sat on a Hill")
