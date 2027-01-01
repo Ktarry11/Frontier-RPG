@@ -44,8 +44,7 @@ def apply_packs(zones):
 #: Kyle, 14 Nov 2026: "in dungeons enemies are in packs of 4 to 5...not individual! This is important
 #: for tempest isle and royal hive!" The hand-built dungeons wrote their trash as pack(...) groups of
 #: two or three, but only the flat list reached the spawn engine, so every one of them was a lone
-#: fight. They hand their groups to pad_packs() now, and it fills each to four or five.
-PACK_SIZES = (4, 5)
+#: fight. They hand their groups to pad_packs() now, and it fills each to its band's size (band_sizes, below).
 
 
 _BOSSES = None
@@ -65,14 +64,16 @@ def _is_boss(name):
     return name in _BOSSES
 
 
-def pad_packs(zone, packs, avoid=(), sizes=PACK_SIZES):
-    """Fill each authored pack to four or five (alternating), adding more of the pack's own kinds
+def pad_packs(zone, packs, avoid=(), sizes=None):
+    """Fill each authored pack to its dungeon's size (band_sizes: three or four below level 30, four or five from there
+    up, alternating; every dungeon got four or five until 31 Dec 2026, whatever its level), adding more of the pack's own kinds
     on open floor beside it. packs: [[(x, y, name, level), ...], ...]. avoid: tiles (portals,
     bosses) nobody may stand within five of. Deterministic. Returns the padded packs.
 
     A PACK WITH A BOSS IN IT IS A BOSS FIGHT, left as authored (5 Dec 2026, the dungeon screen,
     tools/sim_dungeon_runs.py): padding copies the pack's own members, so Gurbashi Arena's Rakjan the
     Ribcracker and his handler became two Rakjans and two Jin'shas, and no party won it."""
+    sizes = sizes or band_sizes(getattr(zone, "name", None))
     taken = {(x, y) for p in packs for (x, y, _n, _l) in p}
     out = []
     for i, pack in enumerate(packs):
@@ -123,8 +124,14 @@ ALSO_DUNGEONS = {"The Bloodsail Raider", "The Raider's Hold", "The Galleon's Wea
 BIG_PACKS_FROM = 30
 
 
+_LEVELS = None
+
+
 def band_sizes(name, levels=None):
     """(smallest, largest) pack for a dungeon, from its band in data/zones/zone_levels.json."""
+    global _LEVELS
+    if levels is None and _LEVELS is not None:
+        levels = _LEVELS
     if levels is None:
         try:
             with open(os.path.join(os.path.dirname(PACKS_PATH), "..", "zones", "zone_levels.json"),
@@ -132,9 +139,21 @@ def band_sizes(name, levels=None):
                 levels = json.load(f)
         except (OSError, ValueError):
             levels = {}
-        levels = levels.get("zones") or levels
+        levels = _LEVELS = levels.get("zones") or levels
     band = levels.get(name)
-    return (4, 5) if band and band[0] >= BIG_PACKS_FROM else (3, 4)
+    return (4, 5) if not band or band[0] >= BIG_PACKS_FROM else (3, 4)       # a raid's floors have no band: full size
+
+
+def _trim(pack, most):
+    """A pack cut to `most`, losing whoever there's most of first, so every kind in it stays."""
+    pack = list(pack)
+    if any(_is_boss(m[2]) for m in pack):
+        return pack
+    while len(pack) > most:
+        names = [m[2] for m in pack]
+        common = max(names, key=names.count)
+        del pack[len(names) - 1 - names[::-1].index(common)]
+    return pack
 
 
 def pad_to_bands(zones):
@@ -157,6 +176,10 @@ def pad_to_bands(zones):
         if not packs or not (is_dungeon(name) or name in ALSO_DUNGEONS):
             continue
         lo, hi = band_sizes(name, levels)
+        if hi < 5 and any(len(p) > hi for p in packs):         # and nothing bigger than the band allows
+            packs = [_trim(p, hi) for p in packs]
+            zone.trash_packs = packs
+            zone.trash_spawns = [m for p in packs for m in p]
         if all(len(p) >= lo for p in packs):
             continue
         avoid = [(b[0], b[1]) for b in (getattr(zone, "boss_positions", None) or [])]

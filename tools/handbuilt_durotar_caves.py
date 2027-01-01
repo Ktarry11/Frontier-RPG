@@ -43,6 +43,29 @@ SG_CHESTS = [(44, 6), (96, 44), (13, 46), (14, 82), (96, 75)]
 SG_POOLS = [(55, 70, 7.0, 3.4, 0.8), (88, 54, 5.0, 3.0, 1.4)]
 
 
+#: Its trash, in packs (31 Dec 2026). It was built like a cave, so what you met was rolled as you walked; it's a dungeon, and a friend of Kyle's noticed.
+#: Crabs and naga by the door, the crew round the wreck, crabs round Ironshell, and the shrine's own guard.
+CRAB, MYR, SIREN, CORAL, BUC, DECK = "Saltcrust Crab", "Naga Myrmidon", "Naga Siren", "Naga Coralspeaker", "Drowned Buccaneer", "Drowned Deckhand"
+SG_PACKS = [
+    (8, [(55, 78, CRAB), (52, 80, CRAB), (58, 80, CRAB)]),
+    (8, [(45, 69, MYR), (42, 71, SIREN), (48, 71, CRAB)]),
+    (8, [(66, 69, MYR), (63, 71, SIREN), (69, 71, MYR)]),
+    (9, [(31, 60, BUC), (28, 62, DECK), (34, 62, BUC)]),
+    (9, [(80, 60, CRAB), (77, 62, CRAB), (83, 62, SIREN)]),
+    (9, [(19, 77, SIREN), (16, 79, CORAL), (22, 79, MYR)]),
+    (9, [(82, 73, CRAB), (79, 75, CRAB), (85, 75, CORAL)]),
+    (9, [(33, 49, BUC), (30, 51, DECK), (36, 51, BUC)]),
+    (10, [(99, 53, CRAB), (96, 55, CRAB), (102, 55, CRAB), (99, 57, CRAB)]),
+    (10, [(18, 58, DECK), (15, 60, BUC), (21, 60, DECK)]),
+    (10, [(33, 34, MYR), (30, 36, SIREN), (36, 36, MYR)]),
+    (10, [(83, 36, MYR), (80, 38, CORAL), (86, 38, SIREN)]),
+    (11, [(46, 24, MYR), (43, 26, CORAL), (49, 26, SIREN), (46, 28, MYR)]),
+    (11, [(64, 24, SIREN), (61, 26, MYR), (67, 26, SIREN)]),
+    (11, [(43, 7, CORAL), (40, 9, MYR), (46, 9, MYR)]),
+    (11, [(67, 7, SIREN), (64, 9, MYR), (70, 9, CORAL)]),
+]
+
+
 def build_grotto():
     zone, L = _cave("Sunken Grotto of the Deep", 110, 95,
                     "A drowned sea-cave beneath Durotar's northeast coast, claimed by naga.", SG_PORTAL)
@@ -131,14 +154,20 @@ def build_grotto():
 
 
 # ======================================================== generate_* wrappers
-def _gen(build, slug):
+def _gen(build, slug, packs=()):
     zone, _ = build()
     register_baked(zone, BAKED.format(slug))
+    if packs:
+        from tools.cave_kit import nearest_floor
+        from world.dungeon_packs import attach_packs
+        zone.fixed_spawns = True
+        attach_packs(zone, [[(*nearest_floor(zone, x, y), who, lvl) for (x, y, who) in spots] for lvl, spots in packs],
+                     avoid=[SG_PORTAL] + [tuple(b[:2]) for b in zone.boss_positions])
     return zone
 
 
 def generate_sunken_grotto_of_the_deep():
-    return _gen(build_grotto, "grotto")
+    return _gen(build_grotto, "grotto", SG_PACKS)
 
 
 def ascii_preview(zone, step=2):

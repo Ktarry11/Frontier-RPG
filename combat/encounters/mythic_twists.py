@@ -578,6 +578,7 @@ TWISTS = {
     "Old Ironshell": _wall("Pulls Everything In", first=6),
     "Captain Silas Blackwake": _steal("Pressed Into the Crew", first=5),
     "Ves'thalla the Shrinekeeper": _doom("Promised to the Tide", school="frost", dispel="magic", first=4),
+    "Inkmaw": _row("Sweeping Tentacles", first=5),
     # ---------------------------------------------------------------- The Hanging Deep
     "Foreman Corvin Ash": _steal("Written Into the Ledger", first=5),
     "Old Galewing": _row("Comes Down Out of the Bell Tower", first=5),

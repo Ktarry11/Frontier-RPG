@@ -71067,6 +71067,17 @@
         "health": 1.0,
         "damage": 10
       }
+    },
+    "Inkmaw": {
+      "template": "beast_large",
+      "level_range": [
+        13,
+        13
+      ],
+      "is_boss": true,
+      "ability_kit": "inkmaw",
+      "boss_multiplier": 2.5,
+      "heroic_only": true
     }
   }
 }

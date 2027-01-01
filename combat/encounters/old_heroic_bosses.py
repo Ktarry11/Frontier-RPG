@@ -1,5 +1,5 @@
 """
-Heroic-only bosses in eighteen older dungeons (17 Dec 2026; tools/build_old_heroic_bosses.py places them and writes
+Heroic-only bosses in nineteen older dungeons (17 Dec 2026, the Grotto's 31 Dec; tools/build_old_heroic_bosses.py places them and writes
 their kits, loot and lore). docs/heroic_design.md's stage 3 always meant "now and then a heroic-only boss", and Kyle,
 17 Dec 2026: "heroics continue mechanisms of regular dungeon but an extra boss or two in Dungeons and old bosses have
 stronger + new mechanics".
@@ -29,6 +29,7 @@ fight on heroic, so the normal halves of their numbers are placeholders no fight
   Smokewing, Keeper of the Bargain (the Ordu)    Carried Into the Smoke (burst), Branded (tank stack, magic)
   Lecturer Morlaine Vosk (Scholomance)           Practical Demonstration (taunt), Final Examination (doom)
   Bellringer Aldous (Stratholme)                 The Tolling (magic), Answer the Bell (kill the ghosts)
+  Inkmaw (the Sunken Grotto)                     Dragged Under (burst), Ink Poison (tank stack, poison)
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -207,3 +208,13 @@ class BellringerAldous(HeroicOnly):
     KIT = (1.0, 0.75)
     MECHS = [M("spread", "The Tolling", every=(4, 3), first=2, power=(0.1, 0.25), dispel="magic", school="shadow"),
              M("adds", "Answer the Bell", creatures=("Ghostly Citizen",), guard=(-0.3, -0.2))]
+
+
+@boss("Inkmaw")
+class Inkmaw(HeroicOnly):
+    """Dragged Into the Kelp: someone held under until the party hurts it enough to let go (burst). Ink Poison: it
+    builds on whoever holds it until it's cured (cure the poison)."""
+    KIT = (1.0, 1.7)
+    MECHS = [M("remove", "Dragged Into the Kelp", every=(6, 5), first=4, turns=(3, 3), free=(0.1, 0.25), dot=(0.17, 1.9)),
+             M("stack", "Ink Poison", at="tank", every=(3, 2), first=2, cap=(4, 5), lasts=(8, 8), power=(0.03, 0.4),
+               dispel="poison", school="nature", answer="cure the poison")]

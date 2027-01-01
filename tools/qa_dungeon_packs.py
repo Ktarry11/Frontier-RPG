@@ -11,9 +11,11 @@ A dungeon gets its packs one of two ways: the older ones from data/dungeons/tras
 attached by world/dungeon_packs.apply_packs), the hand-built ones from their own builder (world/dungeon_packs.pad_packs).
 Either way the game reads zone.trash_packs. A dungeon that only has a flat zone.trash_spawns list spawns every mob as
 its own fight, which is the bug this check exists to stop. For every dungeon map with fixed spawns and any trash:
+  * it isn't left rolling its trash as you walk, like a cave (31 Dec 2026: the Sunken Grotto and three in Silverpine
+    were, and this check skipped them for it);
   * it has trash_packs, and every trash mob it has is in one;
   * no pack is smaller than its band allows: 3 below level 30 and 4 from 30 up, with one pack per dungeon allowed one
-    short (a nook only has room for so many).
+    short (a nook only has room for so many). Below 30 none is bigger than 4.
 Hidden maps are counted, never named.
 """
 import json
@@ -45,6 +47,9 @@ def main():
         if not (is_dungeon(n) or n in ALSO_DUNGEONS):
             continue
         if not getattr(t, "fixed_spawns", True):
+            checked += 1
+            hidden_bad += n in reg
+            bad.append(f"{label(n)}: its trash is random, like a cave's; a dungeon needs packs")
             continue
         flat = list(getattr(t, "trash_spawns", None) or [])
         packs = list(getattr(t, "trash_packs", None) or [])
@@ -52,7 +57,7 @@ def main():
             continue
         checked += 1
         band = levels.get(n)
-        smallest = 4 if band and band[0] >= BIG_PACKS_FROM else 3
+        smallest = 4 if not band or band[0] >= BIG_PACKS_FROM else 3
         problems = []
         if not packs:
             problems.append(f"{len(flat)} trash mobs and no packs: every one is a lone fight")
@@ -64,6 +69,9 @@ def main():
             # a pack with a boss in it is a boss fight, left as authored (world/dungeon_packs.pad_packs, 5 Dec 2026)
             from world.dungeon_packs import _is_boss
             short = sorted(len(p) for p in packs if len(p) < smallest and not any(_is_boss(m[2]) for m in p))
+            big = sorted(len(p) for p in packs if len(p) > 4 and not any(_is_boss(m[2]) for m in p))
+            if smallest == 3 and big:
+                problems.append(f"packs over 4: sizes {big}")
             if len(short) > 1 or (short and short[0] < smallest - 1):
                 problems.append(f"packs under {smallest}: sizes {short}")
         if problems:

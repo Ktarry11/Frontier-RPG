@@ -59,8 +59,30 @@ PLANS = {
 }
 
 CHESTS = [(24, 98), (106, 98), (75, 6), (20, 29), (16, 48)]
-PACKS = []        # its trash is random, from its table
-PLANS[NAME].update(region=REGION, slug=SLUG[NAME], baked=BAKED, desc=DESC[NAME], effects=EFFECTS, packs=PACKS, chests=CHESTS, fixed_spawns=False,
+# in packs, like every other dungeon's (31 Dec 2026: it was still rolling them as you walked, like a cave)
+HATCH, WEAVER, WARDEN, STALKER = "Lair Hatchling", "Silkbound Weaver", "Brood Warden", "Venom Stalker"
+PACKS = [
+    (17, [(65, 91, HATCH), (62, 93, HATCH), (68, 93, WEAVER)]),
+    (17, [(65, 77, HATCH), (62, 79, WEAVER), (68, 79, HATCH)]),
+    (17, [(53, 95, STALKER), (50, 97, HATCH), (56, 97, HATCH)]),
+    (17, [(65, 57, WARDEN), (62, 59, WEAVER), (68, 59, HATCH), (65, 61, HATCH)]),
+    (17, [(44, 57, HATCH), (41, 59, STALKER), (47, 59, HATCH)]),
+    (17, [(88, 57, WEAVER), (85, 59, HATCH), (91, 59, STALKER)]),
+    (18, [(31, 62, WARDEN), (28, 64, HATCH), (34, 64, HATCH)]),
+    (18, [(20, 80, HATCH), (17, 82, HATCH), (23, 82, HATCH), (20, 84, HATCH)]),
+    (18, [(24, 95, WEAVER), (21, 97, STALKER), (27, 97, HATCH)]),
+    (18, [(99, 62, STALKER), (96, 64, STALKER), (102, 64, WEAVER)]),
+    (18, [(111, 79, WEAVER), (108, 81, HATCH), (114, 81, WARDEN)]),
+    (18, [(106, 95, STALKER), (103, 97, HATCH), (109, 97, WEAVER)]),
+    (18, [(14, 38, WEAVER), (11, 40, STALKER), (17, 40, WARDEN)]),
+    (18, [(115, 38, STALKER), (112, 40, WARDEN), (118, 40, HATCH)]),
+    (19, [(36, 17, HATCH), (33, 19, HATCH), (39, 19, HATCH), (36, 21, WARDEN)]),
+    (19, [(95, 17, HATCH), (92, 19, HATCH), (98, 19, WEAVER), (95, 21, HATCH)]),
+    (19, [(65, 35, WARDEN), (62, 37, WEAVER), (68, 37, STALKER)]),
+    (19, [(50, 17, WARDEN), (47, 19, STALKER), (53, 19, WEAVER)]),
+    (19, [(80, 17, WARDEN), (77, 19, WEAVER), (83, 19, STALKER), (80, 21, STALKER)]),
+]
+PLANS[NAME].update(region=REGION, slug=SLUG[NAME], baked=BAKED, desc=DESC[NAME], effects=EFFECTS, packs=PACKS, chests=CHESTS,
                    door=PORTAL, size=(130, 116))
 KIT = CaveKit("widows_lair", PLANS)
 SKIPPED = KIT.E.SKIPPED

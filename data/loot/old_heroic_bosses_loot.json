@@ -1,5 +1,5 @@
 {
-  "_notes": "Boss loot for eighteen older dungeons' heroic-only bosses. ONE item per kill from the boss's four; item_level = boss level + 3 (a heroic run rebuilds it at 66). Hand-authored in tools/build_old_heroic_bosses.py.",
+  "_notes": "Boss loot for nineteen older dungeons' heroic-only bosses. ONE item per kill from the boss's four; item_level = boss level + 3 (a heroic run rebuilds it at 66). Hand-authored in tools/build_old_heroic_bosses.py.",
   "Grokk the Pit-Drummer": [
     {
       "name": "Pit-Drummer's Mallet",
@@ -1307,6 +1307,78 @@
       },
       "stat_template": "agi_physical",
       "item_id": "ohb_purge_day_cloak"
+    }
+  ],
+  "Inkmaw": [
+    {
+      "name": "Inkmaw's Beak",
+      "slot": "main_hand",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 5,
+        "agility": 5
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 46,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_inkmaws_beak"
+    },
+    {
+      "name": "Ink-Stained Robe",
+      "slot": "chest",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 26,
+      "stat_template": "int_caster",
+      "item_id": "ohb_ink_stained_robe"
+    },
+    {
+      "name": "Kelp Garden Belt",
+      "slot": "waist",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "stamina": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 18,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_kelp_garden_belt"
+    },
+    {
+      "name": "Octopus Eye Pendant",
+      "slot": "neck",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "strength": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "ohb_octopus_eye_pendant"
     }
   ]
 }

@@ -58,8 +58,33 @@ PLANS = {
 }
 
 CHESTS = [(14, 50), (132, 104), (136, 30), (63, 6), (86, 6)]
-PACKS = []        # its trash is random, from its table
-PLANS[NAME].update(region=REGION, slug=SLUG[NAME], baked=BAKED, desc=DESC[NAME], effects=EFFECTS, packs=PACKS, chests=CHESTS, fixed_spawns=False,
+# in packs, like every other dungeon's (31 Dec 2026: it was still rolling them as you walked, like a cave)
+CULT, BONE, MOON, WRAITH, WORGEN = "Shadowpine Cultist", "Altar Bonewalker", "Moonhowl Worgen", "Altar Wraith", "Worgen Warrior"
+PACKS = [
+    (18, [(75, 102, CULT), (72, 104, CULT), (78, 104, BONE)]),
+    (18, [(61, 104, MOON), (58, 106, WORGEN), (64, 106, MOON)]),
+    (18, [(94, 103, CULT), (91, 105, WRAITH), (97, 105, CULT)]),
+    (19, [(119, 102, MOON), (116, 104, MOON), (122, 104, WORGEN)]),
+    (19, [(47, 95, BONE), (44, 97, BONE), (50, 97, WRAITH)]),
+    (20, [(20, 88, BONE), (17, 90, CULT), (23, 90, BONE)]),
+    (20, [(24, 75, WRAITH), (21, 77, BONE), (27, 77, BONE)]),
+    (20, [(48, 77, CULT), (45, 79, BONE), (51, 79, WRAITH)]),
+    (21, [(78, 73, MOON), (75, 75, CULT), (81, 75, WORGEN)]),
+    (21, [(106, 88, MOON), (103, 90, WORGEN), (109, 90, MOON)]),
+    (21, [(97, 62, CULT), (94, 64, WRAITH), (100, 64, CULT)]),
+    (21, [(127, 64, CULT), (124, 66, CULT), (130, 66, WRAITH)]),
+    (21, [(112, 75, MOON), (109, 77, CULT), (115, 77, WORGEN)]),
+    (22, [(29, 54, BONE), (26, 56, MOON), (32, 56, BONE)]),
+    (22, [(14, 50, WRAITH), (11, 52, WRAITH), (17, 52, BONE)]),
+    (22, [(106, 39, WORGEN), (103, 41, MOON), (109, 41, CULT)]),
+    (22, [(135, 30, WORGEN), (132, 32, WORGEN), (138, 32, MOON)]),
+    (23, [(45, 27, WORGEN), (42, 29, MOON), (48, 29, WORGEN), (45, 31, CULT)]),
+    (23, [(56, 14, MOON), (53, 16, MOON), (59, 16, WRAITH)]),
+    (23, [(93, 30, WORGEN), (90, 32, MOON), (96, 32, CULT), (93, 34, MOON)]),
+    (23, [(98, 15, WORGEN), (95, 17, WORGEN), (101, 17, MOON)]),
+    (24, [(74, 34, CULT), (71, 36, CULT), (77, 36, WRAITH), (74, 38, CULT)]),
+]
+PLANS[NAME].update(region=REGION, slug=SLUG[NAME], baked=BAKED, desc=DESC[NAME], effects=EFFECTS, packs=PACKS, chests=CHESTS,
                    door=PORTAL, size=(150, 130))
 KIT = CaveKit("shadowpine_altar", PLANS)
 SKIPPED = KIT.E.SKIPPED

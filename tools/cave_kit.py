@@ -144,6 +144,12 @@ SHINES = {
 SHINE = {prop: k for k, props in SHINES.items() for prop in props}
 
 
+def nearest_floor(zone, x, y, far=7):
+    """The closest tile to (x, y) that you can stand on: for a pack on a map that isn't built by the kit."""
+    return min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-far, far + 1) for dx in range(-far, far + 1)
+                if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)))[1:]
+
+
 class CaveKit:
     def __init__(self, tag, plans, narrowest=5):
         spec = importlib.util.spec_from_file_location(f"cave_engine_{tag}", Path(__file__).with_name("handbuilt_dire_maul.py"))

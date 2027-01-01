@@ -3,7 +3,7 @@
 
     PYTHONPATH=. python3 tools/qa_heroic_only_spots.py
 
-data/dungeons/heroic_only_bosses.json (tools/build_old_heroic_bosses.py) places a heroic-only boss in each of eighteen
+data/dungeons/heroic_only_bosses.json (tools/build_old_heroic_bosses.py) places a heroic-only boss in each of nineteen
 older dungeons, whose maps are generated or baked, so tools/qa_heroic.py's hand-built map check can't see them. This
 loads the world the way the game does and, for every entry: the dungeon exists; the spot is walkable and reachable from
 its door; it's at least 10 tiles from every other boss; the boss is flagged heroic_only and is in the dungeon's table; a

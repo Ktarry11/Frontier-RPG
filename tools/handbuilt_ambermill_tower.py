@@ -61,8 +61,31 @@ PLANS = {
 }
 
 CHESTS = [(9, 38), (126, 6), (140, 18), (133, 39), (15, 103), (123, 103)]
-PACKS = []        # its trash is random, from its table
-PLANS[NAME].update(region=REGION, slug=SLUG[NAME], baked=BAKED, desc=DESC[NAME], effects=EFFECTS, packs=PACKS, chests=CHESTS, fixed_spawns=False,
+# in packs, like every other dungeon's (31 Dec 2026: it was still rolling them as you walked, like a cave)
+KIRIN, FMAGE, IMP, TOME, BLADE, ALCH = "Kirin Tor Mage", "Forsaken Mage", "Arcane-Bound Imp", "Tome Wraith", "Animated Spellblade", "Forsaken Alchemist"
+PACKS = [
+    (21, [(75, 116, BLADE), (72, 118, BLADE), (78, 118, TOME)]),
+    (21, [(50, 106, KIRIN), (47, 108, KIRIN), (53, 108, IMP)]),
+    (21, [(98, 106, FMAGE), (95, 108, FMAGE), (101, 108, ALCH)]),
+    (21, [(72, 103, TOME), (69, 105, BLADE), (75, 105, TOME)]),
+    (21, [(22, 111, KIRIN), (19, 113, TOME), (25, 113, IMP)]),
+    (21, [(130, 111, FMAGE), (127, 113, ALCH), (133, 113, TOME)]),
+    (21, [(46, 91, BLADE), (43, 93, TOME), (49, 93, BLADE)]),
+    (22, [(22, 76, KIRIN), (19, 78, IMP), (25, 78, KIRIN)]),
+    (22, [(58, 78, FMAGE), (55, 80, ALCH), (61, 80, FMAGE)]),
+    (22, [(24, 65, BLADE), (21, 67, KIRIN), (27, 67, IMP)]),
+    (22, [(59, 66, TOME), (56, 68, FMAGE), (62, 68, BLADE)]),
+    (22, [(13, 49, TOME), (10, 51, TOME), (16, 51, BLADE)]),
+    (22, [(70, 46, ALCH), (67, 48, FMAGE), (73, 48, FMAGE)]),
+    (22, [(110, 43, ALCH), (107, 45, ALCH), (113, 45, FMAGE)]),
+    (22, [(84, 50, BLADE), (81, 52, TOME), (87, 52, FMAGE)]),
+    (22, [(139, 46, ALCH), (136, 48, FMAGE), (142, 48, TOME)]),
+    (23, [(73, 31, BLADE), (70, 33, BLADE), (76, 33, TOME), (73, 35, BLADE)]),
+    (23, [(45, 16, KIRIN), (42, 18, KIRIN), (48, 18, IMP), (45, 20, BLADE)]),
+    (23, [(96, 14, FMAGE), (93, 16, FMAGE), (99, 16, ALCH), (96, 18, TOME)]),
+    (23, [(130, 16, KIRIN), (127, 18, TOME), (133, 18, IMP)]),
+]
+PLANS[NAME].update(region=REGION, slug=SLUG[NAME], baked=BAKED, desc=DESC[NAME], effects=EFFECTS, packs=PACKS, chests=CHESTS,
                    door=PORTAL, size=(150, 140))
 KIT = CaveKit("ambermill_tower", PLANS)
 SKIPPED = KIT.E.SKIPPED

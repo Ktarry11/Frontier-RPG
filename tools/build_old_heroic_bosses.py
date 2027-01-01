@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Heroic-only bosses for eighteen of the older dungeons (17 Dec 2026). Idempotent.
+"""Heroic-only bosses for nineteen of the older dungeons (17 Dec 2026; the Sunken Grotto's came 31 Dec). Idempotent.
 
     PYTHONPATH=. python3 tools/build_old_heroic_bosses.py [--dry]
 
@@ -75,6 +75,8 @@ ROSTER = {
                                ("Practical Demonstration", "Reanimated Corpse", 3)),
     "Bellringer Aldous": ("undead_caster", 59, "hb_bellringer", "banshee", "shadow", "Bell-Rope Lash", "Toll",
                           "Stratholme", (134, 72), ("Answer the Bell", "Ghostly Citizen", 2)),
+    "Inkmaw": ("beast_large", 13, "hb_inkmaw", "dn_rare_kraken", "physical", "Sucker Slap", "Eight-Armed Squeeze",
+               "Sunken Grotto of the Deep", (93, 78), None),
 }
 
 #: boss -> four (name, slot, suffix, (a|w, type) or None, template)
@@ -169,6 +171,11 @@ POOLS = {
         ("Tolling Bell Shield", "off_hand", "of the Defender", ("w", "shield"), "str_physical"),
         ("Belfry Silk Leggings", "legs", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Purge-Day Cloak", "back", "of the Hunt", None, "agi_physical")],
+    "Inkmaw": [
+        ("Inkmaw's Beak", "main_hand", "of the Tiger", ("w", "dagger"), "agi_physical"),
+        ("Ink-Stained Robe", "chest", "of the Sorcerer", ("a", "cloth"), "int_caster"),
+        ("Kelp Garden Belt", "waist", "of the Physician", ("a", "cloth"), "spi_healer"),
+        ("Octopus Eye Pendant", "neck", "of the Champion", None, "str_physical")],
 }
 
 LORE_TEXT = {
@@ -253,6 +260,9 @@ LORE_TEXT = {
                          "in the east hall. The tolling passes from one of the party to the next until it's "
                          "dispelled. The city's ghosts answer the bell and stand round him, and while they stand they "
                          "take the blows meant for him.",
+    "Inkmaw": "The Kelp Garden belongs to an old octopus the naga named Inkmaw, and they feed it so it leaves them alone. On "
+              "a heroic run it's hungry. It drags someone down into the kelp and holds them under until the party hurts "
+              "it enough to let go. Its ink is poison, and it builds up on whoever's holding it until somebody cures it.",
 }
 
 
@@ -372,7 +382,7 @@ def main():
                         "Written by tools/build_old_heroic_bosses.py.")}
     spots.update({r[7]: [[r[8][0], r[8][1], n]] for n, r in ROSTER.items()})
     SPOTS.write_text(json.dumps(spots, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    out = {"_notes": ("Boss loot for eighteen older dungeons' heroic-only bosses. ONE item per kill from the boss's "
+    out = {"_notes": ("Boss loot for nineteen older dungeons' heroic-only bosses. ONE item per kill from the boss's "
                       "four; item_level = boss level + 3 (a heroic run rebuilds it at 66). Hand-authored in "
                       "tools/build_old_heroic_bosses.py.")}
     out.update(loot)

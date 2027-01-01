@@ -59,7 +59,7 @@ PLANS = {
         chests=[(7, 79), (133, 79), (86, 12)], bits=[("den_rock_rubble", 1)],
         packs=[
             (58, [(62, 104, "Hearthglen Templar"), (78, 104, "Hearthglen Arbalest")]),
-            (58, [(44, 94, "Hearthglen Zealot"), (36, 92, "Hearthglen Templar")]),
+            (58, [(44, 94, "Hearthglen Zealot"), (36, 92, "Hearthglen Templar"), (40, 95, "Hearthglen Mastiff")]),
             (58, [(96, 94, "Hearthglen Cleric"), (104, 92, "Hearthglen Arbalest")]),
             (58, [(8, 80, "Hearthglen Mastiff"), (26, 80, "Hearthglen Mastiff")]),
             (58, [(114, 80, "Hearthglen Field Medic"), (132, 78, "Hearthglen Templar")]),
