@@ -336,7 +336,8 @@
       "hex_x": -5,
       "hex_y": 0,
       "effects": {
-        "ability_tinker_sticky_bomb_cooldown_pct": 0.12
+        "ability_tinker_sticky_bomb_cooldown_pct": 0.12,
+        "ability_tinker_sticky_bomb_damage": 0.03
       },
       "connected_to": [
         "tinker_mechanics_augmentor"
@@ -459,7 +460,7 @@
     {
       "talent_id": "tinker_mechanics_nano_repair_tech",
       "name": "Nano-Repair Tech",
-      "description": "Increases your pet's health by 1% per rank.",
+      "description": "Increases your pet's health by 10/20/30%. Your damage has a 33% chance per rank to heal you.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,

@@ -113,7 +113,7 @@ ROPE_HOOKS = (86, 140)        # where the Bloodscalp ropes come up over the edge
 SKYBONE_W = (59, 98)          # bronze caught on the west fork
 SKYBONE_E = (126, 93)         # an engine housing on the east fork
 FALLS = (92, 140)             # where the river falls off the Great Bough
-SAPWELL = (52, 68)            # inside the Knothollow: the vein of sap
+SAPWELL = (98, 91)            # inside the Knothollow: the vein of sap
 
 
 def build():

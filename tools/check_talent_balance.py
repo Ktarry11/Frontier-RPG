@@ -135,8 +135,12 @@ def main():
                 continue
             key = f"ability_{ab.ability_id}_cooldown"
             total = totals.get(key, 0)
-            if total >= base:
-                src = contributors.get(key, [])
+            # A talent that gives something else with every rank hasn't wasted one (31 Dec 2026): Improved Mortal Strike's third point still
+            # hits harder. tools/qa_talent_words.py fails a rank that changes nothing on its card.
+            src = contributors.get(key, [])
+            only = [n for _, n, _ in src if {k for t in c.talent_trees.values() for x in t.nodes.values() if x.name == n
+                                             for k in (x.effects or {}) if k != key} == set()]
+            if total >= base and (len(src) > 1 or only):
                 failures.append(
                     f"{cls}: {ab.name} cooldown base {base} but talents reduce it by "
                     f"{round(total, 2)} - ranks past {base - 1} are wasted ("

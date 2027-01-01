@@ -252,7 +252,8 @@
       "hex_x": -3,
       "hex_y": -2,
       "effects": {
-        "ability_templar_righteous_upheaval_cooldown_pct": 0.08
+        "ability_templar_righteous_upheaval_cooldown_pct": 0.08,
+        "ability_templar_righteous_upheaval_damage": 0.03
       },
       "connected_to": [
         "templar_zealot_zealotry"
@@ -512,7 +513,7 @@
     },
     {
       "talent_id": "templar_zealot_divine_fury",
-      "name": "Divine Fury",
+      "name": "Zealous Fury",
       "description": "Increases your physical critical strike chance by 2/4/6%. Your physical critical strikes deal 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 5,

@@ -348,19 +348,19 @@
       "level_min": 10,
       "level_max": 14,
       "prestige": 1,
-      "description": "Sit down here a minute. You've got the look of a recruit, and you've got the eyes of somebody who's drawn a pension. I had that myself, the first week after I woke up. I knew every drill in the book, and my knees bent the wrong way.\n\nI tell the young ones what the Scourge was like. They listen, and they nod, and then I see them practicing against straw. There's a whole company of the real thing still standing about in the east of Tirisfal, waiting for an order that's never going to come. I'd go myself. I've been told that I'm not to. Thin them out for me, and I'll bring the recruits up on to the wall to watch you do it.",
+      "description": "Sit down here a minute. You've got the look of a recruit, and you've got the eyes of somebody who's drawn a pension. I had that myself, the first week after I woke up. I knew every drill in the book, and my knees bent the wrong way.\n\nI tell the young ones what the Scourge was like. They listen, and they nod, and then I see them practicing against straw. There's a whole company of the real thing still standing about in the Scourge Cave, in the east of Tirisfal, waiting for an order that's never going to come. I'd go myself. I've been told that I'm not to. Thin them out for me, and I'll bring the recruits up on to the wall to watch you do it.",
       "objectives": [
         {
           "type": "kill",
           "target": "Scourge Warrior",
           "count": 6,
-          "zone": "eastern_tirisfal"
+          "zone": "scourge_cave"
         },
         {
           "type": "kill",
           "target": "Scourge Ghoul",
           "count": 6,
-          "zone": "eastern_tirisfal"
+          "zone": "scourge_cave"
         }
       ],
       "accept_text": "Take the ghouls first. They're faster, and nobody ever believes me.",
@@ -465,19 +465,19 @@
       "level_min": 30,
       "level_max": 34,
       "prestige": 1,
-      "description": "I told you that one of the jars knocked. I shouldn't have told anybody, but I did, and I ran, and I've been running ever since, on account of that being my job. Well, it's knocked again. It does it in threes.\n\nIt isn't the jar that worries me. It's that something down in the Depths has started knocking back. I can hear it through the floor of the lift. There are things loose down there that were jars themselves once, if you see what I mean, and they're trying to get to it. I'd like there to be a few less of them before I've got to go past with the next one.",
+      "description": "I told you that one of the jars knocked. I shouldn't have told anybody, but I did, and I ran, and I've been running ever since, on account of that being my job. Well, it's knocked again. It does it in threes.\n\nIt isn't the jar that worries me. It's that something down in the Plague Depths has started knocking back. I can hear it through the floor of the lift. There are things loose down there that were jars themselves once, if you see what I mean, and they're trying to get to it. I'd like there to be a few less of them before I've got to go past with the next one.",
       "objectives": [
         {
           "type": "kill",
           "target": "Failed Experiment",
           "count": 5,
-          "zone": "undercity"
+          "zone": "plague_depths"
         },
         {
           "type": "kill",
           "target": "Plague Spore",
           "count": 6,
-          "zone": "undercity"
+          "zone": "plague_depths"
         }
       ],
       "accept_text": "I'll be at the top of the stairs. I'll be *right* at the top.",

@@ -124,7 +124,7 @@
     },
     {
       "talent_id": "pyromancer_draconic_aspects_blessing",
-      "name": "Aspect's Blessing",
+      "name": "Aspect's Focus",
       "description": "Increases the critical strike chance of Echo of Nozdormu and Flames of Neltharion by 5/10/15%.",
       "node_type": "passive",
       "tier": 1,
@@ -501,7 +501,8 @@
       "hex_x": 0,
       "hex_y": 2,
       "effects": {
-        "ability_pyromancer_dragon_leap_cooldown_pct": 0.1
+        "ability_pyromancer_dragon_leap_cooldown_pct": 0.1,
+        "ability_pyromancer_dragon_leap_damage": 0.03
       },
       "connected_to": [
         "pyromancer_draconic_molten_fury"

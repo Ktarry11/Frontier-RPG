@@ -213,7 +213,8 @@
       "hex_y": -2,
       "effects": {
         "ability_ranger_crippling_shot_cooldown_pct": 0.13,
-        "ability_ranger_skullpiercer_cooldown_pct": 0.08
+        "ability_ranger_skullpiercer_cooldown_pct": 0.08,
+        "ability_ranger_skullpiercer_damage": 0.03
       },
       "connected_to": [
         "ranger_archery_pierced"
@@ -343,7 +344,7 @@
     {
       "talent_id": "ranger_archery_silent_but_deadly",
       "name": "Silent, But Deadly",
-      "description": "Your ranged attacks have a 20% chance to let your next Deadshot be used on a target at any health.",
+      "description": "Your ranged attacks have a 7/14/21% chance to let your next Deadshot be used on a target at any health.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

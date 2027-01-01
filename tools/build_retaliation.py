@@ -55,7 +55,7 @@ GRUDGE = ("Rune of the Grudge", "retaliation", (190, 50, 50), [({KEY: up / 100, 
 
 ROD = ["runed_copper_rod", "runed_silver_rod", "runed_golden_rod", "runed_truesilver_rod", "runed_arcanite_rod"]
 #: (skill, required level, title, the first rod that can do it, what it takes, tier, source by slot)
-SCROLL_RANKS = [("minor", 96, 20, "Lesser Retaliation", 1, {"strange_dust": 3, "greater_magic_essence": 1}, 1), ("plain", 190, 40, "Retaliation", 2, {"vision_dust": 4, "greater_mystic_essence": 1, "large_glowing_shard": 1}, 3),
+SCROLL_RANKS = [("minor", 96, 20, "Lesser Retaliation", 0, {"strange_dust": 3, "greater_magic_essence": 1}, 1), ("plain", 190, 40, "Retaliation", 2, {"vision_dust": 4, "greater_mystic_essence": 1, "large_glowing_shard": 1}, 3),
                 ("major", 288, 55, "Major Retaliation", 4, {"illusion_dust": 5, "greater_eternal_essence": 2, "large_brilliant_shard": 1}, 5), ("storm", 337, 60, "Stormborn Retaliation", 4, {"umbral_dust": 10, GLASS: 1, HERB: 5}, 7)]
 #: the slot: (how much of it, by rank, the scroll's picture, trainer or found by rank)
 SCROLL_SLOTS = {"chest": ((2, 3, 4, 5), "enchant_scroll_chest_sta_greater", "tdtd"), "gloves": ((1, 2, 3, 4), "enchant_scroll_gloves_agi_greater", "dtdt"), "shield": ((1, 2, 3, 4), "enchant_scroll_shield_block_greater", "tddt")}
@@ -66,7 +66,7 @@ def _back(n, chance, icd, name):
             "describe": f"When you're hit, there's a {chance}% chance to strike back for {n} damage. Can't happen again for {icd} turns."}
 
 
-BLADES = [("enchant_weapon_payback", "Payback", 247, 45, 3, {"dream_dust": 6, "greater_nether_essence": 2, "large_radiant_shard": 1}, 5, _back(70, 20, 2, "Payback"), "trainer"),
+BLADES = [("enchant_weapon_payback", "Payback", 247, 45, 3, {"dream_dust": 6, "greater_nether_essence": 2, "large_radiant_shard": 1}, 4, _back(70, 20, 2, "Payback"), "trainer"),
           ("enchant_weapon_greater_payback", "Greater Payback", 303, 60, 4, {"illusion_dust": 10, "greater_eternal_essence": 3, "nexus_crystal": 1}, 6, _back(120, 20, 2, "Greater Payback"), "drop"),
           ("enchant_weapon_and_one_back", "And One Back", 345, 60, 4, {"umbral_dust": 14, GLASS: 2, HERB: 6}, 7, _back(210, 20, 2, "And One Back"), "trainer")]
 

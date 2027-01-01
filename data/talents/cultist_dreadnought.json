@@ -148,7 +148,7 @@
     {
       "talent_id": "cultist_dreadnought_entropic_retaliation",
       "name": "Entropic Retaliation",
-      "description": "Blocking an attack sharpens you, increasing your physical critical strike chance by 5% for 4 turns. 20% chance per rank.",
+      "description": "Increases the threat you cause by 6/12/18/24/30%. Blocking an attack sharpens you, increasing your physical critical strike chance by 5% for 4 turns. 20% chance per rank.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -226,7 +226,8 @@
       "hex_x": 1,
       "hex_y": -2,
       "effects": {
-        "ability_cultist_void_strikes_cooldown_pct": 0.06
+        "ability_cultist_void_strikes_cooldown_pct": 0.06,
+        "ability_cultist_void_strikes_damage": 0.02
       },
       "connected_to": [
         "cultist_dreadnought_entropic_retaliation"

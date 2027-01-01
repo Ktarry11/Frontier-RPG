@@ -55,7 +55,7 @@ QUESTS = [
          "They went in, and somebody took the staff out from behind them. Then they're stuck. They're only stuck!\n\nBut that was months ago, and nobody's told the youngsters. They'll have come home one day, and there wasn't anybody there. They're only children, you know. They're just very, very large."),
     step(ID, 4, "The Stag in the North", SF, "maren", "ysmere",
          "I've been writing down what people tell me. The stag's been seen in Felwood, going from one dead glade to the next and calling. Wherever he goes, everything grows, and it doesn't stop growing. There's a village with a tree through every roof. And wherever the bear's been, there's a hole in the ground.\n\nThey never go to the same place. I think that each of them blames the other one. Go and tell Ysmere. She'll know what they're called.",
-         [look(SF, "Follow the stag through South Felwood: Hollowbark Glade, and then the Ruins of Constellas", [
+         [look(SF, "Follow the stag through Hollowbark Glade and then the Ruins of Constellas, in South Felwood", [
              (36, 146, 7, "It was a blighted glade a week ago, and now you can't get into it for roses. They've got thorns as long as your finger. Somewhere in the middle of it something's calling, two notes, very high, and then it waits for an answer."),
              (37, 100, 7, "He's standing on the broken arch, as tall as a house, with whole trees in his antlers. He looks right at you, and you can see that for a second he thinks you're somebody else. And then he can see that you aren't.")]),
           kill("Greywood Nightsaber", 6, SF)],

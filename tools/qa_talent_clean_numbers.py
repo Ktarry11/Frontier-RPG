@@ -60,14 +60,15 @@ def main():
             for k, v in effects.items():
                 real.update(C.totals(v, ranks, k))
             quoted = {float(m) for m in re.findall(r"(?<![\d.])(\d+(?:\.\d+)?)%", text)}
-            if effects and quoted and not (quoted & real):
+            if any(v != 1 for v in effects.values()) and quoted and not (quoted & real) and not node.get("proc"):      # a 1 is a switch, and a proc's odds are its own
                 untrue.append(f"{tree}: {node['name']}")
     if unclean:
         bad.append(f"{len(unclean)} talent value(s) are not a whole number per rank: {unclean[:6]}")
     if decimals:
         bad.append(f"{len(decimals)} description(s) quote a decimal percentage: {decimals[:4]}")
     # 3. nothing left for the cleaner
-    left = sum(C.fix_file(p, write=False)[0] + C.fix_file(p, write=False)[2]
+    # (values only: the card's words are worked out from the effects now, combat/talent_text.py, and tools/qa_talent_words.py reads those)
+    left = sum(C.fix_file(p, write=False)[0]
                for p in sorted(glob.glob("data/talents/*.json")))
     if left:
         bad.append(f"tools/clean_talent_numbers.py would still change {left} thing(s) - run it")

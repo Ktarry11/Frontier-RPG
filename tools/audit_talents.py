@@ -462,6 +462,7 @@ def main():
     for tid, n in T.items():
         for key, val in (n.get("effects") or {}).items():
             if not (_DYNAMIC_KEY.match(key) or key in LIVE
+                    or key.startswith("party_aura_") or key.endswith("_tank_targets")      # both built by name in combat/combat_engine.py
                     or key in _NAMED_LIVE
                     or _is_live_stat_conversion(key)
                     or _is_live_school_key(key)):
@@ -530,6 +531,7 @@ def main():
                 known = set(PROC_PAYLOADS) | {
                     "trigger", "chance", "icd", "ability_filter",
                     "require_form", "require_mechsuit", "school",
+                    "rank_scale",        # read by entities/character.py before the proc ever reaches the handler (combat/proc_text.at_rank)
                 }
                 for key in proc:
                     if key not in known:
@@ -676,7 +678,8 @@ def main():
 
         if eff and desc:
             dn = numbers(desc)
-            vals = effect_magnitudes(eff, n.get('max_points', 1))
+            # a switch ("tideweaver_endless_wave": 1) turns something on: it's not an amount, so there's nothing for the words to disagree with
+            vals = effect_magnitudes({k: v for k, v in eff.items() if v != 1}, n.get('max_points', 1))
             if vals and dn and not any(abs(x - y) <= max(0.011, 0.02 * max(x, y))
                                        for x in dn for y in vals):
                 if VAGUE.search(desc):

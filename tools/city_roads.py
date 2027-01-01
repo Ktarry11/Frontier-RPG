@@ -67,8 +67,8 @@ QUESTS = [
     # ------------------------------------------------------------------------------------------------ the Undercity
     q("sergeant_twice", "I've Fought Them Twice", "ucf_tf_veteran", "undercity", 10, 1,
       "Sit down here a minute. You've got the look of a recruit, and you've got the eyes of somebody who's drawn a pension. I had that myself, the first week after I woke up. I knew every drill in the book, and my knees bent the wrong way.\n\n"
-      "I tell the young ones what the Scourge was like. They listen, and they nod, and then I see them practicing against straw. There's a whole company of the real thing still standing about in the east of Tirisfal, waiting for an order that's never going to come. I'd go myself. I've been told that I'm not to. Thin them out for me, and I'll bring the recruits up on to the wall to watch you do it.",
-      [kill("Scourge Warrior", 6, "eastern_tirisfal"), kill("Scourge Ghoul", 6, "eastern_tirisfal")],
+      "I tell the young ones what the Scourge was like. They listen, and they nod, and then I see them practicing against straw. There's a whole company of the real thing still standing about in the Scourge Cave, in the east of Tirisfal, waiting for an order that's never going to come. I'd go myself. I've been told that I'm not to. Thin them out for me, and I'll bring the recruits up on to the wall to watch you do it.",
+      [kill("Scourge Warrior", 6, "scourge_cave"), kill("Scourge Ghoul", 6, "scourge_cave")],
       "Take the ghouls first. They're faster, and nobody ever believes me.",
       "They saw it. There wasn't a word out of them, all the way back down the stairs. Then young Hull asked me whether it was always that untidy.\n\nI told him yes. I've been trying to get somebody to ask me that for nine years.", None, POOL="wall"),
     q("too_cheerful", "Too Cheerful by Half", "ucf_tf_poet", "undercity", 9, 1,
@@ -79,8 +79,8 @@ QUESTS = [
       "She's got it inside her *hat*?\n\nI've always written about the spring, because it's the only thing that I was ever any good at. I thought that it'd be cruel, down here. It never crossed my mind that somebody might want to carry it about with them."),
     q("from_the_inside", "The Jar That Knocks", "ucf_tf_apoth_runner", "undercity", 30, 1,
       "I told you that one of the jars knocked. I shouldn't have told anybody, but I did, and I ran, and I've been running ever since, on account of that being my job. Well, it's knocked again. It does it in threes.\n\n"
-      "It isn't the jar that worries me. It's that something down in the Depths has started knocking back. I can hear it through the floor of the lift. There are things loose down there that were jars themselves once, if you see what I mean, and they're trying to get to it. I'd like there to be a few less of them before I've got to go past with the next one.",
-      [kill("Failed Experiment", 5, "undercity"), kill("Plague Spore", 6, "undercity")],
+      "It isn't the jar that worries me. It's that something down in the Plague Depths has started knocking back. I can hear it through the floor of the lift. There are things loose down there that were jars themselves once, if you see what I mean, and they're trying to get to it. I'd like there to be a few less of them before I've got to go past with the next one.",
+      [kill("Failed Experiment", 5, "plague_depths"), kill("Plague Spore", 6, "plague_depths")],
       "I'll be at the top of the stairs. I'll be *right* at the top.",
       "It's gone quiet. I went by with the tray, and there wasn't so much as a scratch.\n\nI knocked on the lid, just the once, to be friendly. It waited a bit. Then it knocked back, ever so gently. I don't think that it wanted to get out at all. I think that it was frightened of them too.", None, POOL="jar"),
     q("proper_stone", "A Proper Stone", "ucf_tf_deeps_lurker", "undercity", 9, 3,

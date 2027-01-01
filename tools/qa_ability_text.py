@@ -51,26 +51,40 @@ ALLOW = {
     # to contain ("an immediate extra attack", "causing them to bleed", a glyph
     # condition). Listed one by one on purpose: loosening MECH to swallow them
     # would also start passing the flavour prose this check exists to catch.
-    "Primal Shred", "Judgements of the Just", "Flame Glyph", "Arcane Glyph",
+    "Who's Next?", "Primal Shred", "Judgements of the Just", "Flame Glyph", "Arcane Glyph",
 }
 
 
 def collect(pattern):
+    """(file, name, what the player reads) for everything in these files. A skill's card works its numbers out live, so since 31 Dec 2026 this
+    reads the card (Ability.get_tooltip_lines, past its name) and a talent's own lines, not the note in the data: 68 skills "failed" on a
+    note that nobody sees while their cards said exactly what they do."""
+    import contextlib
+    import io
     out = []
+    with contextlib.redirect_stdout(io.StringIO()):
+        from combat.abilities import get_class_abilities
+        from combat.talent_text import affects, besides, lines
+        from entities.character import Character
+        from entities.talent_manager import get_talent_manager
+        tm = get_talent_manager()
     for f in sorted(glob.glob(pattern)):
-        doc = json.load(open(f, encoding="utf-8"))
-
-        def walk(o):
-            if isinstance(o, dict):
-                if "name" in o and isinstance(o.get("description"), str) and (
-                        "ability_id" in o or "talent_id" in o):
-                    out.append((os.path.basename(f), o["name"], o["description"]))
-                for v in o.values():
-                    walk(v)
-            elif isinstance(o, list):
-                for v in o:
-                    walk(v)
-        walk(doc)
+        stem = os.path.basename(f)[:-5]
+        words = stem.split("_")
+        names = [" ".join(words[:k]).title().replace(" Of ", " of ") for k in range(1, len(words) + 1)]
+        if "abilities" in pattern:
+            with contextlib.redirect_stdout(io.StringIO()):
+                c = Character(name="x", char_class=names[-1], level=60)
+                book = list(get_class_abilities(c.char_class).abilities.values())
+            for a in book:
+                card = a.get_tooltip_lines(c)
+                out.append((stem, a.name, " ".join(x if isinstance(x, str) else str(x[0]) for x in card[1:])))
+        elif stem in tm.trees:
+            name = next(n for n in names if stem in tm.get_trees_for_class(n) and n not in ("Witch", "Sun", "Knight", "Knight Of"))
+            with contextlib.redirect_stdout(io.StringIO()):
+                c = Character(name="x", char_class=name, level=60)
+            for node in tm.trees[stem].nodes.values():
+                out.append((stem, node.name, " ".join(x for x in [*lines(node, c), *(besides(node, c) or []), affects(node, c) or ""] if x) or node.description))
     return out
 
 

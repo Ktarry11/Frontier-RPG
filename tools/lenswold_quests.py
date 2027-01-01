@@ -35,8 +35,8 @@ LZ = "lenswold"
 LS = "lowstair"
 VAULTS = "specimen_vaults"
 UNDER = "undercroft"
-ACADEMY = "athenaeum_academy"
-SEALED = "athenaeum_sealed_wing"
+ACADEMY = "the_meridian_athenaeum"
+SEALED = "the_meridian_athenaeum"           # a floor of it: the whole dungeon counts (world/quest_manager.kill_counts_in)
 
 # ---- out on the slope
 PORTER, GARDENER, KEEPER, READER, DESERTER, ISAURA = "lz_landing_porter", "lz_gardener", "lz_specimen_keeper", \

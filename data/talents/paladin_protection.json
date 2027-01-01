@@ -185,7 +185,7 @@
       "hex_x": -3,
       "hex_y": -2,
       "effects": {
-        "ability_paladin_hammer_of_justice_cooldown": 2
+        "ability_paladin_hammer_of_justice_cooldown": 1
       },
       "_source": "WotLK row 2, NEW to our tree: 'Decreases the cooldown of your Hammer of Justice spell by 10/20 sec.' ability_<id>_cooldown is FLAT turns; 20 seconds re-derives as 4 turns over 2 ranks. talented_cooldown clamps at 1 turn so this cannot reach zero.",
       "connected_to": [
@@ -266,7 +266,7 @@
       "hex_y": 0,
       "effects": {
         "stamina_pct": 2.0,
-        "ability_paladin_divine_shield_cooldown": 2
+        "ability_paladin_divine_shield_cooldown": 1
       },
       "_source": "WotLK row 3, built with both halves: 'Increases your total Stamina by 2%/4%, reduces the cooldown of your Divine Shield and Divine Protection spells by 30/60 sec.' Divine Protection does not exist. Stacks with Guardian's Favor on Divine Shield, as the real pair does. The outgoing version was stamina_pct alone.",
       "connected_to": [

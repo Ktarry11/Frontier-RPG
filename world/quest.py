@@ -175,7 +175,8 @@ class QuestObjective:
 
     def step_at(self, x, y):
         """Standing at (x, y): what's said if that did something, or None. Each spot counts once for each time you walk up to it."""
-        on = next((i for i, s in enumerate(self.spots) if (x - s["x"]) ** 2 + (y - s["y"]) ** 2 <= float(s.get("r", 2)) ** 2), None)
+        near = [i for i, s in enumerate(self.spots) if (x - s["x"]) ** 2 + (y - s["y"]) ** 2 <= float(s.get("r", 2)) ** 2]
+        on = self.progress if self.progress in near else (near[0] if near else None)       # where two overlap, the one you're looking for
         if on is None or on == self._at_spot:
             self._at_spot = on
             return None

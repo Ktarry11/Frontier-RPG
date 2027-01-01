@@ -238,7 +238,8 @@
       "hex_x": 2,
       "hex_y": 0,
       "effects": {
-        "ability_cultist_obliteration_beam_cooldown_pct": 0.06
+        "ability_cultist_obliteration_beam_cooldown_pct": 0.06,
+        "ability_cultist_obliteration_beam_damage": 0.02
       },
       "connected_to": [
         "cultist_corruption_obliteration_beam"
@@ -563,7 +564,8 @@
       "hex_x": -4,
       "hex_y": 4,
       "effects": {
-        "unlock_ability": "cultist_shatter_void_rune"
+        "unlock_ability": "cultist_shatter_void_rune",
+        "ability_cultist_shatter_void_rune_damage": 0.05
       },
       "connected_to": [
         "cultist_corruption_psychic_suppression"

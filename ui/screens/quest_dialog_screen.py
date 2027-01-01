@@ -57,7 +57,8 @@ def _quest_item_name(item_id):
         # an item a quest HANDS you (grant_items) is named there and nowhere else, so every
         # "Deliver" objective was printing its id - "Deliver ab collapse log."
         # The harvest finds' starters (world/harvest_finds.py) begin quests from a gather, so they're named there.
-        sources = [root / "data/creatures/quest_drops.json", root / "data/gathering/harvest_finds.json"]
+        sources = [root / "data/creatures/quest_drops.json", root / "data/gathering/harvest_finds.json",
+                   root / "data/items/class_weapons.json"]          # what starts each class weapon's chain
         sources += sorted((root / "data/quests").glob("*.json"))
         for path in sources:
             try:

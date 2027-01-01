@@ -50,6 +50,12 @@ def main():
                 said = besides(node, c) or [f"Teaches {book[effects['unlock_ability']].name}."]
                 effects = {}
             text = " ".join(said)
+            # a rank that changes nothing on the card (31 Dec 2026: 30 talents had them, cooldowns that rounded to the same turn)
+            ladders = [x.split("/") for x in re.findall(r"\d+(?:\.\d+)?(?:/\d+(?:\.\d+)?)+", text)]
+            ladders = [x for x in ladders if len(x) == (node.max_points or 1)]
+            dead = [r + 1 for r in range(node.max_points or 1) if all(x[r] == (x[r - 1] if r else "0") for x in ladders)] if (node.max_points or 1) > 1 else []
+            if dead:
+                bad.append(f"{tid} | {node.name}: rank {dead} does nothing: {text}")
             where = f"{tid} | {node.name}"
             if only == tid:
                 print(f"{node.name} ({node.max_points}): {text}")

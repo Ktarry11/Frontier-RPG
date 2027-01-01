@@ -187,7 +187,8 @@
       "hex_x": 2,
       "hex_y": -4,
       "effects": {
-        "ability_witch_hunter_quickdraw_cooldown_pct": 0.12
+        "ability_witch_hunter_quickdraw_cooldown_pct": 0.12,
+        "ability_witch_hunter_quickdraw_damage": 0.03
       },
       "connected_to": [
         "witch_hunter_houndmaster_trapper"
@@ -350,7 +351,7 @@
     },
     {
       "talent_id": "witch_hunter_houndmaster_decimate",
-      "name": "Decimate",
+      "name": "Attack Dog Training",
       "description": "Your pet deals 3/6/9% more damage. Your attacks ignore 3/6/9% of an enemy's armor.",
       "node_type": "passive",
       "tier": 3,

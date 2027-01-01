@@ -28,7 +28,8 @@ def same_zone(target, zone):
     if not target or not zone:
         return False
     from world.zone_keys import zone_key
-    return target == zone or zone_key(target) == zone_key(zone)
+    # "The Storm-Well" is "storm-well" on the map and "storm_well" in its quest, which nobody could finish (31 Dec 2026)
+    return target == zone or zone_key(target).replace("-", "_") == zone_key(zone).replace("-", "_")
 
 def kill_counts_in(target, zone):
     """Does a kill in `zone` count for a quest that names `target`? A quest that names a dungeon means the whole of it: "scholomance" counts in "scholomance:_lower_halls". (Four class weapon chains and Himmelhval's own
