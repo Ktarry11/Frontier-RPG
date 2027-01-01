@@ -13,6 +13,8 @@ RENAMED = {
     "The Bucket": "The Frog's Well", "The Birthday": "The Birthday Table", "The Cracker": "The Midwinter Chest",
     "The Dropped Crook": "The Lambing Cave", "The Cowbell": "The Bell Cave", "The Big Drum": "The Thunder Hole",
     "The Squeezebox": "The Breathing Cave",
+    # 1 Jan 2027: a level 21-23 cave, and "The Pumphouse" is a level 11-14 dungeon on the other continent. Kyle took one for the other
+    "The Pump House": "The Millward Waterworks",
 }
 
 

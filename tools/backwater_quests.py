@@ -5,7 +5,7 @@ from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss, carry, deliver, gather
 
 VALLEY, HEAD = "The Backwater", "The Headwaters"
-V, U, C, P, M = "backwater", "headwaters", "first_spring", "pump_house", "old_mouth"
+V, U, C, P, M = "backwater", "headwaters", "first_spring", "millward_waterworks", "old_mouth"
 (NELL, QUIMBY, GRETA, CRANK, ABSALOM, REEVE, DORRIT, ISOLDE, TABITHA, GIDEON, UNA) = ("bkw_innkeeper", "bkw_shop", "bkw_smith", "bkw_miller", "bkw_ferry", "bkw_mayor", "bkw_cook", "bkw_herbs", "bkw_teacher", "bkw_fisher", "bkw_old")
 STOOK, MARTHA, EDWIN, ROSAMUND, SILAS, JORY = "bkw_road", "bkw_bank", "bkw_harbor", "bkw_cider", "bkw_salt", "bkw_falls"
 ALDITH, IFEOMA, SKIZZ, ANGUS, VOSS, MIRABEL, LUNN = "bkw_keeper", "bkw_scout", "bkw_smuggler", "bkw_shepherd", "bkw_captain", "bkw_engineer", "bkw_hillsroad"
@@ -143,7 +143,7 @@ QUESTS = [
       U, nxt="bkw_see_pump"),
     Q("bkw_see_pump", "See Pump", MIRABEL, "Cogwright", 21, 23,
       "You've come from the lady with the clock. We gave them that clock. My grandfather chose it! He put the pump in for nothing, you know. He'd seen the old people going up that hill in the snow with their cups, slipping about, and he cried, and he went home and he drew it. He called it the Convenience. He was so proud. It's been going for sixty years, and it won't stop now, I've written to it. It's pulling down as hard as it can, and she's pulling up. "
-      "It's going to crack this hill in half. The goblins have moved into the pump house for the warmth, and it's been running so long that the grit in it has got up and started to walk about. Get in there and stop it. You can break it. I'll tell my mother.",
+      "It's going to crack this hill in half. The goblins have moved into the waterworks for the warmth, and it's been running so long that the grit in it has got up and started to walk about. Get in there and stop it. You can break it. I'll tell my mother.",
       [boss("The Convenience", P), kill("Pump Fitter", 4, zone=P), kill("Grit in the Works", 4, zone=P)],
       "The red one's the stop, and it's been stuck since before I was born.",
       "It's gone quiet. I don't think that I've ever heard this hill without it.\n\nHe wasn't a bad man. He saw people doing something hard, and he fixed it, and he never asked them what it was for. I'm an engineer. I've done that. I've done it twice this year.",

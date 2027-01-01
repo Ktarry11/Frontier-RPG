@@ -4,7 +4,7 @@ Hand-built: the Backwater's dungeon and its two caves (docs/backwater_brief.md, 
 THE FIRST CUP (176x156), level 22-24. It's under Tarn's Head, and it's the jug that the river used to be poured out of. You come in at the foot, and you're a very small thing in it.
     The Foot (south)     The Drip Tray (west)  1 Mags Rustbucket     The Belly (the middle)  2 The Great Shoal     The Handle (east)  3 Captain Oakes
     The Neck     The Lip (north)  4 Old Mother Tarn     The Dry Shelf (heroic only, the north-west)  The First Drop
-THE PUMP HOUSE (112x116), level 21-23 .. a wheel lying on its back, with four spokes, and it's going round
+THE MILLWARD WATERWORKS (112x116), level 21-23 .. a wheel lying on its back, with four spokes, and it's going round
 THE OLD MOUTH (152x112), level 18-20 ... a sea cave with no sea in it, the shape of a crab, and there's a crab in it
 
 THE BUILDING is tools/cave_kit.py. Bake: PYTHONPATH=. python3 tools/cave_kit.py bake tools.handbuilt_home_backwater_deeps
@@ -13,7 +13,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 from tools.cave_kit import CaveKit, lobes, poly, rect, room
 from tools.handbuilt_mythic_wings import each, ring
 
-CUP, PUMP, MOUTH = "The First Spring", "The Pump House", "The Old Mouth"
+CUP, PUMP, MOUTH = "The First Spring", "The Millward Waterworks", "The Old Mouth"
 FLOORS = (CUP, PUMP, MOUTH)
 VALLEY, HEAD = "The Backwater", "The Headwaters"
 REGION = {CUP: HEAD, PUMP: HEAD, MOUTH: VALLEY}

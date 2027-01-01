@@ -55,7 +55,7 @@ ZONES = {
         doors=[("Silverpine South", (143, 127), (143, 130), "cave_entrances/ent_way_boardwalk", (7, 7), "The Backwater", (11, 79)),
                ("Western Hillsbrad", (129, 12), (129, 15), "cave_entrances/ent_way_covered_bridge", (7, 7), "The Headwaters", (213, 151)),
                ("The Backwater", (158, 10), (158, 17), "", (1, 1), "The Headwaters", (84, 196))],
-        biome="mythical_forest", backgrounds={"The Backwater": "hb_backwater", "The Headwaters": "hb_headwaters", "The First Spring": "cb_cistern_grotto", "The Pump House": "cb_undercroft", "The Old Mouth": "coast"}, effects="BACKWATER"),
+        biome="mythical_forest", backgrounds={"The Backwater": "hb_backwater", "The Headwaters": "hb_headwaters", "The First Spring": "cb_cistern_grotto", "The Millward Waterworks": "cb_undercroft", "The Old Mouth": "coast"}, effects="BACKWATER"),
     # a beach in the sky, and the tide's gone out (docs/slack_tide_brief.md)
     "The Slack Tide": dict(
         open={"The Slack Tide": "handbuilt_home_slack_tide", "The Thunderhead": "handbuilt_home_thunderhead"}, deeps="handbuilt_home_slack_tide_deeps", dungeon=("The Weather House",),

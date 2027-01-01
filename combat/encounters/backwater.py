@@ -1,5 +1,5 @@
 """
-The Backwater's fights (tools/backwater_data.py, docs/backwater_brief.md): the First Cup (22-24), the Convenience (23) in the Pump House and the Landlord (20) in the Old Mouth. A boss
+The Backwater's fights (tools/backwater_data.py, docs/backwater_brief.md): the First Cup (22-24), the Convenience (23) in the Millward Waterworks and the Landlord (20) in the Old Mouth. A boss
 has two mechanics on normal here, and the last one has a phase; heroic keeps them, harder, and adds one.
 
   Mags Rustbucket             Lead Boot Coming Down, a warned blow on the tank (brace); Bagged, holds somebody (burst them free). Heroic: Finders Keepers, takes a next turn (be braced)

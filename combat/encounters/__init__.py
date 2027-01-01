@@ -89,7 +89,7 @@ def _load():
     from combat.encounters import undelivered  # noqa: F401  (the Dead Letter Office and the Inkwell)
     from combat.encounters import dustwallow  # noqa: F401  (the Foundations, the Hag's Larder and the Emberden)
     from combat.encounters import low_sky  # noqa: F401  (the Cabinet of Stars, the Flue and the Spinning Room)
-    from combat.encounters import backwater  # noqa: F401  (the First Cup, the Pump House and the Old Mouth)
+    from combat.encounters import backwater  # noqa: F401  (the First Cup, the Millward Waterworks and the Old Mouth)
     from combat.encounters import slack_tide  # noqa: F401  (the Office of Tomorrow's Weather, the Puddle and the Still Middle)
     from combat.encounters import round_road  # noqa: F401  (the Eighty-Eighth, the Whirl and the Kitchen on the Pass)
     from combat.encounters import colorless  # noqa: F401  (the Vat House, the Hare Warren and the Ochre Pit)

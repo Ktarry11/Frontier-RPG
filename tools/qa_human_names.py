@@ -128,6 +128,14 @@ for cls in sorted({v["class"] for v in J("data/items/spec_gear.json").values()} 
             if not re.search(r"\d|a turn|resets?\b", says) and t.name not in TALENTS_OK:
                 fault("talent", f"{cls} {t.name}", f"no numbers: {says!r}")
 
+# two places nobody could tell apart (1 Jan 2027: a cave called The Pump House and a dungeon called The Pumphouse)
+places = {}
+for name in J("data/zones/zone_levels.json").get("zones", {}):
+    places.setdefault(re.sub(r"[^a-z]", "", re.sub(r"^the ", "", name.lower())), []).append(name)
+for names in places.values():
+    if len(names) > 1:
+        fault("place", " / ".join(names), "the same name, near enough")
+
 for b in bad[:60 if "--all" not in sys.argv else None]:
     print("  BAD", b)
 print(f"human names: {len(creatures)} creatures, {len(seen)} attacks, {len(gear)} pieces of gear, {talents} talents; {len(bad)} problem(s)")

@@ -997,25 +997,25 @@
       "zone": "headwaters",
       "level_min": 21,
       "level_max": 23,
-      "description": "You've come from the lady with the clock. We gave them that clock. My grandfather chose it! He put the pump in for nothing, you know. He'd seen the old people going up that hill in the snow with their cups, slipping about, and he cried, and he went home and he drew it. He called it the Convenience. He was so proud. It's been going for sixty years, and it won't stop now, I've written to it. It's pulling down as hard as it can, and she's pulling up. It's going to crack this hill in half. The goblins have moved into the pump house for the warmth, and it's been running so long that the grit in it has got up and started to walk about. Get in there and stop it. You can break it. I'll tell my mother.",
+      "description": "You've come from the lady with the clock. We gave them that clock. My grandfather chose it! He put the pump in for nothing, you know. He'd seen the old people going up that hill in the snow with their cups, slipping about, and he cried, and he went home and he drew it. He called it the Convenience. He was so proud. It's been going for sixty years, and it won't stop now, I've written to it. It's pulling down as hard as it can, and she's pulling up. It's going to crack this hill in half. The goblins have moved into the waterworks for the warmth, and it's been running so long that the grit in it has got up and started to walk about. Get in there and stop it. You can break it. I'll tell my mother.",
       "objectives": [
         {
           "type": "kill_boss",
           "target": "The Convenience",
           "count": 1,
-          "zone": "pump_house"
+          "zone": "millward_waterworks"
         },
         {
           "type": "kill",
           "target": "Pump Fitter",
           "count": 4,
-          "zone": "pump_house"
+          "zone": "millward_waterworks"
         },
         {
           "type": "kill",
           "target": "Grit in the Works",
           "count": 4,
-          "zone": "pump_house"
+          "zone": "millward_waterworks"
         }
       ],
       "accept_text": "The red one's the stop, and it's been stuck since before I was born.",
