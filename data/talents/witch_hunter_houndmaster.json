@@ -72,16 +72,18 @@
       "name": "Trapper",
       "description": "Reduces the cooldown of Inquisitor's Trap by 0/1/1 turns. Reduces the cooldown of Shadow Trap by 1/1/2 turns.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": -6,
+      "hex_y": -2,
       "effects": {
         "ability_witch_hunter_inquisitors_trap_cooldown_pct": 0.08,
         "ability_witch_hunter_shadow_trap_cooldown_pct": 0.08
       },
-      "connected_to": [],
+      "connected_to": [
+        "witch_hunter_houndmaster_kennel_master"
+      ],
       "_source": "CoA verbatim: 'Reduces the cooldown of your Trap spells by -25%.' Written out per ability because there is no key for a named group of abilities. POSITIVE is the reduction direction, which is the opposite of CoA's own '-25%' notation."
     },
     {
@@ -105,15 +107,13 @@
       "name": "Sharpshooter",
       "description": "Shadowblast returns 15 Focus.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "witch_hunter_houndmaster_expert_shot"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -191,7 +191,7 @@
         "ability_witch_hunter_quickdraw_damage": 0.03
       },
       "connected_to": [
-        "witch_hunter_houndmaster_trapper"
+        "witch_hunter_houndmaster_sharpshooter"
       ],
       "_source": "CoA: 'Reduces the cooldown of Quickdraw by 4 sec.' Quickdraw's CoA cooldown is 10 sec, so 4 sec is 40% of it; expressed as a percentage because cooldowns are counted in turns here and a flat 4 would round to one turn either way. Trimmed to 35% rather than 40% because Expulsion of Evil and Scent of Magic are already shortening this spec's cooldowns."
     },
@@ -209,7 +209,7 @@
         "ability_witch_hunter_quickdraw_crit_damage": 0.17
       },
       "connected_to": [
-        "witch_hunter_houndmaster_trapper"
+        "witch_hunter_houndmaster_sharpshooter"
       ],
       "_source": "CoA verbatim. ability_*_crit_damage is in the dynamic key family the engine resolves by name, and it is a FRACTION - unlike ability_*_crit beside it, which is a percent."
     },
@@ -221,7 +221,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -253,17 +253,17 @@
       "name": "Kennel Master",
       "description": "Your pet deals 3/6/9% more damage. Your pet has 4/8/12% more health.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -2,
+      "hex_x": -6,
+      "hex_y": -4,
       "effects": {
         "pet_damage": 0.03,
         "pet_health": 0.04
       },
       "connected_to": [
-        "witch_hunter_houndmaster_dark_ranger"
+        "witch_hunter_houndmaster_expert_shot"
       ],
       "_source": "CoA: 'Casting Unleash The Hounds now has a 25% chance to summon an additional Lesser Shadow Hound for 15 sec.' A proc COULD cast_ability the summon again, but that is a summon re-triggering its own trigger - the Rockslide self-chain pattern is fine for a damage spell and genuinely dangerous for a pet summon, since nothing caps how many hounds exist. Routed into the hounds you already have instead, which is the honest version of 'more hound'."
     },
@@ -275,7 +275,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "ability_witch_hunter_shadowblast_damage": 0.03,
@@ -295,7 +295,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -357,7 +357,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "pet_damage": 0.03,
@@ -376,7 +376,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {
         "ability_witch_hunter_darkslayer_damage": 0.05
@@ -394,7 +394,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "pet_damage": 0.03,
@@ -410,11 +410,11 @@
       "name": "Anguish",
       "description": "Your attacks have a 10% chance to make Darkflock ready again at once.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 0,
+      "hex_x": -2,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
         "witch_hunter_houndmaster_scent_of_magic"
@@ -468,7 +468,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -497,16 +497,16 @@
       "name": "Veiled in Darkness",
       "description": "Increases your Attack Power by 2/4/6%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 2,
+      "hex_x": 0,
+      "hex_y": 0,
       "effects": {
         "attack_power_pct": 2
       },
       "connected_to": [
-        "witch_hunter_houndmaster_silver_bullets"
+        "witch_hunter_houndmaster_coordinated_killing"
       ],
       "_source": "CoA: 'A veil of dark magic encircles you at all times, granting 5% increased Attack Power to party and raid members within 100 yds.' A talent effect applies to its own character and there is no aura mechanism, so the description says 'your' rather than promising the party a buff it will never receive. attack_power_pct takes percentage POINTS."
     },
@@ -518,7 +518,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "dot_damage": 0.03
@@ -543,7 +543,7 @@
         "ability_witch_hunter_shadow_trap_cooldown_pct": 0.07
       },
       "connected_to": [
-        "witch_hunter_houndmaster_anguish"
+        "witch_hunter_houndmaster_veiled_in_darkness"
       ],
       "_source": "CoA: '5 min cooldown. Arm yourself against evil, resetting the cooldown of all Traps and Decimate.' Frontier has no witch_hunter_rearmament ability to unlock, and a 5-minute reset button is not a shape this tree has, so it becomes a permanent cut to the same cooldowns it would have reset. Stacks with Trapper at tier 0, deliberately: both are 'traps come back faster' and together they are the trap build."
     },
@@ -555,7 +555,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -590,7 +590,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {
         "shadow_crit_damage_pct": 0.17

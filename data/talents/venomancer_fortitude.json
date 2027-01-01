@@ -205,11 +205,11 @@
       "name": "Alacrity",
       "description": "Chitin Rush quickens you, raising your dodge chance by 1% per stack for 2 turns, stacking 8 times.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 3,
-      "hex_y": -4,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
         "venomancer_fortitude_hardened_carapace"
@@ -240,16 +240,16 @@
       "name": "Adrenal Carapace",
       "description": "Exposed Flesh generates 7/14/21% more Rage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": -4,
       "effects": {
         "exposed_flesh_rage_pct": 0.07
       },
       "connected_to": [
-        "venomancer_fortitude_exposed_flesh"
+        "venomancer_fortitude_hardened_carapace"
       ],
       "_source": "PRESERVED from the shipped tree. `exposed_flesh_rage_pct` is NOT an engine key - it greps as dead - because it is read DYNAMICALLY BY NAME through get_talent_effect, from Exposed Flesh's own grant_resource.scale_talent_key (status_effects.py:1351). So one talent scales another talent's resource grant, read live on every proc, which means spending or unspending points here takes effect on the very next hit with no re-sync. It is the cleanest pattern in the class and trivially broken by 'cleaning up' either half - deleting this node would leave Exposed Flesh reading a key nothing grants, and deleting the scale_talent_key would leave this node dead. Authored at 0.1 over CoA's 2 ranks, which the rank policy then spreads across 3 as 0.0667 - so it still reaches the 20% ceiling the description states, verified at runtime. Writing max_points=2 does NOT keep it at 2 ranks: spread() rescales anything under 3 that it can divide, so the per-rank value shown in this file is not the shipped one. Only nodes already at 3+ ranks, or carrying small integers, are left alone."
     },
@@ -258,11 +258,11 @@
       "name": "Cunning",
       "description": "Increases the critical strike chance of Chitin Rush by 4/8/12%. Critical strikes with Chitin Rush deal 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -3,
-      "hex_y": -2,
+      "hex_y": 2,
       "effects": {
         "ability_venomancer_chitin_rush_crit": 4.0,
         "ability_venomancer_chitin_rush_crit_damage": 0.04
@@ -332,11 +332,11 @@
       "name": "Stubborn Exoskeleton",
       "description": "Stuns on you last 13/26/39% shorter.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 0,
+      "hex_x": 3,
+      "hex_y": -2,
       "effects": {
         "stun_duration_reduction_pct": 0.13
       },
@@ -350,17 +350,17 @@
       "name": "Drown In Poison",
       "description": "Venomtip Poison deals 5/10/15% more damage. Expulsion deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -3,
-      "hex_y": 0,
+      "hex_y": -2,
       "effects": {
         "ability_venomancer_venomtip_poison_damage": 0.05,
         "ability_venomancer_expulsion_damage": 0.04
       },
       "connected_to": [
-        "venomancer_fortitude_cunning"
+        "venomancer_fortitude_barbed_stinger"
       ],
       "_source": "CoA verbatim for both halves: 'Increases the damage of Venomtip Poison by 30%' and, from Potent Expulsion, 'Increases the damage dealt by Expulsion by 20%.' Both abilities exist in Frontier and both had DEAD UNLOCK NODES in the shipped tree - neither is requires_talent, so those nodes granted abilities the character already had. Merged into one node with real numbers."
     },
@@ -372,7 +372,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -407,7 +407,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -434,11 +434,11 @@
       "name": "Unbreakable",
       "description": "You take 2/4/6% less damage while below 35% health.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 2,
+      "hex_x": 3,
+      "hex_y": 0,
       "effects": {
         "low_health_damage_reduction_pct": 0.02,
         "low_health_threshold_pct": 0.35
@@ -456,7 +456,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "max_health_pct": 0.02
@@ -471,17 +471,17 @@
       "name": "Charmed Plating",
       "description": "Reduces all damage you take by 1/2/3%. Reduces the magic damage you take by 1/2/3%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 2,
+      "hex_x": -5,
+      "hex_y": 0,
       "effects": {
         "damage_taken_pct": -0.01,
         "magic_damage_taken_pct": -0.01
       },
       "connected_to": [
-        "venomancer_fortitude_wicked_poison"
+        "venomancer_fortitude_drown_in_poison"
       ],
       "_source": "CoA verbatim: 'Reduces damage taken by all party and raid members by -3%. Does not stack with similar effects. In addition, reduces your chance to be hit by spells by -2%.' A TALENT CANNOT REACH AN ALLY, so the 3% lands on the Venomancer and the description says 'you'. There is no recipient-side 'chance to be hit' key - hit lives on the attacker - so that half becomes magic damage taken, the live equivalent. BARE damage_taken_pct IS READ RAW so 3% is -0.03, while magic_damage_taken_pct as a TALENT effect is also a fraction where negative reduces."
     },
@@ -493,7 +493,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "ability_venomancer_chitin_rush_cooldown_pct": 0.08,
@@ -512,7 +512,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "death_threat_retention_pct": 0.03
@@ -530,7 +530,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -562,7 +562,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -584,7 +584,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 6,
       "effects": {
         "ability_venomancer_hivebreak_damage": 0.16,
@@ -633,7 +633,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "venomancer_harden"
@@ -652,7 +652,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_corrosion"
@@ -671,7 +671,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "venomancer_toxic_sludge"
@@ -690,13 +690,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "damage_taken_pct": -0.02
       },
       "connected_to": [
-        "venomancer_fortitude_alacrity"
+        "venomancer_fortitude_carapace_crash_unlock"
       ],
       "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     },

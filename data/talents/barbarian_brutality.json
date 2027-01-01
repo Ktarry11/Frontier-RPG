@@ -18,16 +18,18 @@
       "name": "Pure Power",
       "description": "Increases your expertise by 3/6/9. Smash deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -6,
+      "hex_x": 2,
+      "hex_y": -2,
       "effects": {
         "ability_barbarian_smash_damage": 0.05,
         "expertise": 3
       },
-      "connected_to": [],
+      "connected_to": [
+        "barbarian_brutality_maximum_carnage"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the damage of Smash by 15% and your expertise by 5.' PORTS EXACTLY, doubled - and the second half would have been dead a day earlier. `expertise` was read by NO engine code for most of this audit, because it reduces a target's dodge and parry and monsters had neither, which cost Guardian's Stalwart and Gladiator's Double Duty their text outright. Kyle had creature avoidance added on 5 Nov 2026 and it became a real stat. It is in PERCENTAGE POINTS and subtracts from dodge AND parry independently; the ability key is a FRACTION. Was a pure scalar on our side."
     },
     {
@@ -52,16 +54,18 @@
       "name": "Bloody Fighter",
       "description": "Increases the critical strike chance of Brutal Swing and Smash by 4/8/12%.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {
         "ability_barbarian_brutal_swing_crit": 4,
         "ability_barbarian_smash_crit": 4
       },
-      "connected_to": [],
+      "connected_to": [
+        "barbarian_brutality_thirst_for_battle"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Brutal Swing and Smash by 5%.' PORTS EXACTLY, doubled. This tree keys off crits six times (Relentless, Headlopper, Anger Issues, Sustaining Swings, Spiked Weapons, the capstone), so crit chance is its real currency. Per-ability crit keys are PERCENTAGE POINTS, unlike the damage keys above, which are fractions. Was a pure scalar on our side."
     },
     {
@@ -86,15 +90,13 @@
       "name": "Relentless",
       "description": "Your critical strikes restore 10 Energy.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "barbarian_brutality_reckless_movements"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_crit",
         "chance": 33,
@@ -111,15 +113,13 @@
       "name": "Thirst for Battle",
       "description": "Your attacks have a 25% chance to restore 15 Energy.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -4,
+      "hex_x": -4,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "barbarian_brutality_bloody_fighter"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 8,
@@ -136,11 +136,11 @@
       "name": "Crusher",
       "description": "Your attacks have a 20% chance to reset the cooldown of Crush.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -2,
+      "hex_x": -2,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "barbarian_brutality_relentless"
@@ -160,11 +160,11 @@
       "name": "Spiked Weapons",
       "description": "Your physical critical strikes deal 7/14/21% more damage. Your attacks ignore 33/66/99 of an enemy's armor.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -2,
+      "hex_x": -2,
+      "hex_y": -4,
       "effects": {
         "crit_damage_physical": 0.07,
         "armor_penetration": 33
@@ -179,14 +179,14 @@
       "name": "Headlopper",
       "description": "Your critical strikes open a bleed dealing damage over 3 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 0,
+      "hex_x": -2,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "barbarian_brutality_storm_of_steel"
+        "barbarian_brutality_spiked_weapons"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -210,14 +210,14 @@
       "name": "Horde Breaker",
       "description": "Your attacks have a 35% chance to wound the target, increasing their physical damage taken by 8% for 4 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": -4,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "barbarian_brutality_storm_of_steel"
+        "barbarian_brutality_bloody_fighter"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -246,7 +246,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -274,7 +274,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "attack_power_from_strength_pct": 0.08
@@ -292,7 +292,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "ability_barbarian_decapitate_crit": 6.0,
@@ -314,7 +314,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "strength_pct": 6.0
@@ -333,7 +333,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "ability_barbarian_barbaric_whirl_damage": 0.05
@@ -348,11 +348,11 @@
       "name": "Killing Spree",
       "description": "Killing Spree and Berserker Rush deal 6/12/18% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": 0,
       "effects": {
         "ability_barbarian_killing_spree_damage": 0.06,
         "ability_barbarian_berserker_rush_damage": 0.06
@@ -367,11 +367,11 @@
       "name": "Improved Storm of Steel",
       "description": "Storm of Steel deals 22% more damage. Storm of Steel lasts 2 turns longer.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": 0,
+      "hex_y": 2,
       "effects": {
         "ability_barbarian_storm_of_steel_damage": 0.22,
         "ability_barbarian_storm_of_steel_duration": 2
@@ -386,17 +386,17 @@
       "name": "Maximum Carnage",
       "description": "Increases your area damage by 7/14/21%. Unbridled Rage is 10/20/30% stronger.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 0,
-      "hex_y": 0,
+      "hex_y": -4,
       "effects": {
         "ability_barbarian_unbridled_rage_potency": 0.1,
         "aoe_damage": 0.07
       },
       "connected_to": [
-        "barbarian_brutality_crusher"
+        "barbarian_brutality_reckless_movements"
       ],
       "_source": "CoA: 'Casting Unbridled Rage now causes you to begin swinging your weapon around you dealing Physical damage to up to 5 nearby enemies over 5 seconds.' A follow-up AoE that starts when a buff is cast needs a per-ability proc trigger, which does not exist, so the node becomes flat damage on Unbridled Rage plus aoe_damage. aoe_damage is read at abilities.py:1600 ONLY when target_type is enemy_aoe, so it is genuinely scoped to area attacks rather than a stealth global - this spec has five (Whirling Advance, Barbaric Whirl, Brutal Swing, Crush, Keg Smash). Folded in CoA's Utter Devastation, whose consumable guaranteed crit has no mechanism. Both FRACTIONS. Was a pure scalar on our side."
     },
@@ -405,11 +405,11 @@
       "name": "Skullseeker",
       "description": "Increases your physical critical strike chance by 2/4/6%. Increases your Physical damage by 2/4/6%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 2,
+      "hex_x": -4,
+      "hex_y": 0,
       "effects": {
         "crit_chance_physical": 2.0,
         "physical_damage": 0.02
@@ -428,7 +428,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -527,7 +527,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "barbarian_hullbreaker"
@@ -546,7 +546,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "barbarian_outrage"

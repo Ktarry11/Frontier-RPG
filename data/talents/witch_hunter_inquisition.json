@@ -122,11 +122,11 @@
       "name": "Searing Hilt",
       "description": "Purifier's Edge quickens you, increasing your haste by 10% for 2 turns, and relights Flames of Sin.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -6,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "witch_hunter_inquisition_flames_of_sin"
@@ -227,11 +227,11 @@
       "name": "The Hunt Continues",
       "description": "Purifier's Edge costs 5/10/15% less.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -2,
       "effects": {
         "ability_witch_hunter_purifiers_edge_cost_pct": 0.05
       },
@@ -246,14 +246,14 @@
       "name": "Dawn",
       "description": "Your Fire abilities stoke the dawn, increasing your damage by 2% per stack for 2 turns, stacking 10 times.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -6,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_hunter_inquisition_purifiers_edge_training"
+        "witch_hunter_inquisition_flames_of_sin"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -375,18 +375,18 @@
       "name": "Scarlet Inquisitor",
       "description": "Inquisitor's Trap, Shadow Trap and Shadow Brand cost 17/34/51% less.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -2,
+      "hex_x": 4,
+      "hex_y": -4,
       "effects": {
         "ability_witch_hunter_inquisitors_trap_cost_pct": 0.17,
         "ability_witch_hunter_shadow_trap_cost_pct": 0.17,
         "ability_witch_hunter_shadow_brand_cost_pct": 0.17
       },
       "connected_to": [
-        "witch_hunter_inquisition_protector_of_darkshire"
+        "witch_hunter_inquisition_brooding_hatred"
       ],
       "_source": "CoA verbatim but for the resource: 'Reduces the mana cost of your Traps and Brands by -50%.' Written out per ability, since there is no key for a named group. POSITIVE reduces."
     },
@@ -616,11 +616,11 @@
       "name": "Heartstopper",
       "description": "Increases the critical strike chance of Stake by 6/12/18%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": 2,
+      "hex_x": 2,
+      "hex_y": 4,
       "effects": {
         "ability_witch_hunter_stake_crit": 6.0
       },
@@ -699,17 +699,17 @@
       "name": "Pyro Tonic",
       "description": "Increases your Fire damage by 3/6/9%. Your physical critical strikes deal 3/6/9% more damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 4,
+      "hex_x": 6,
+      "hex_y": 2,
       "effects": {
         "fire_spell_damage": 0.03,
         "crit_damage_physical": 0.03
       },
       "connected_to": [
-        "witch_hunter_inquisition_torch_the_wicked"
+        "witch_hunter_inquisition_hunter_flourish_unlock"
       ],
       "_source": "CoA: '2 min cooldown. Drink a fiery tonic, increasing your Fire damage dealt by 20% and your critical damage by 10% for 15 sec.' Frontier HAS a witch_hunter_pyro_tonic ability, so this node is not its unlock - no Witch Hunter ability carries requires_talent, so the whole class is learned by level. Built as the passive version of the same two numbers, since a 2-minute cooldown is not a shape this tree has.",
       "_classic_cap": "28 Nov 2026: fire_spell_damage 0.07 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
@@ -722,7 +722,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 6,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -773,13 +773,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_gaze_of_the_black_knight"
       },
       "connected_to": [
-        "witch_hunter_inquisition_heartstopper"
+        "witch_hunter_inquisition_torch_the_wicked"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "witch_hunter_gaze_of_the_black_knight"
@@ -836,7 +836,7 @@
         "unlock_ability": "witch_hunter_impale"
       },
       "connected_to": [
-        "witch_hunter_inquisition_heartstopper"
+        "witch_hunter_inquisition_monster_hunting"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "witch_hunter_impale"
@@ -855,7 +855,7 @@
         "unlock_ability": "witch_hunter_burrow_bolt"
       },
       "connected_to": [
-        "witch_hunter_inquisition_heartstopper"
+        "witch_hunter_inquisition_pyro_tonic"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "witch_hunter_burrow_bolt"

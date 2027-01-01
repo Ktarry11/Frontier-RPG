@@ -142,11 +142,11 @@
       "name": "Sacred Resistance",
       "description": "Reckoning hardens you, raising your armour by 15% for 5 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "templar_oathkeeper_paragon"
@@ -212,11 +212,11 @@
       "name": "Holy Warstaff",
       "description": "Reckoning deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "ability_templar_reckoning_damage": 0.04
       },
@@ -280,17 +280,17 @@
       "name": "Justicar of the Light",
       "description": "Reduces the cooldown of Benediction by 0/1/1 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {
         "ability_templar_benediction_cooldown_pct": 0.17,
         "ability_templar_benediction_healing": 0.03
       },
       "connected_to": [
-        "templar_oathkeeper_sacred_resistance"
+        "templar_oathkeeper_paragon"
       ],
       "_source": "CoA verbatim: 'Removes the cooldown from Benediction, but increases its Energy cost by 10.' A FULL COOLDOWN REMOVAL is expressible (1.0) but would make the tank's self-heal spammable, and NO KEY ADDS A COST - _cost_pct is positive-reduces, so CoA's downside cannot be charged in either direction. Priced at half the cooldown with no penalty, which is the honest middle."
     },
@@ -299,16 +299,16 @@
       "name": "Guardian of the Light",
       "description": "Temple Guardian heals for 9/18/27% more.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {
         "ability_templar_temple_guardian_healing": 0.09
       },
       "connected_to": [
-        "templar_oathkeeper_holy_warstaff"
+        "templar_oathkeeper_graceful_oath"
       ],
       "_source": "CoA verbatim: 'Casting Benediction now reduces the cost of your next Temple Guardian by -50% for 6 seconds.' Nothing discounts a named next cast, so the 50% is permanent. Temple Guardian is target_type 'party', so making it cheaper is real party value - the same reasoning as Zealot's Force of Golganneth node."
     },
@@ -454,7 +454,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "damage_taken_pct": -0.02
@@ -550,7 +550,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "dodge": 1,
@@ -569,7 +569,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "templar_tome_of_light",

@@ -83,11 +83,11 @@
       "name": "Teachings of Elune",
       "description": "Hand of Elune and Moonflow heal for 3/6/9/12/15% more.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": 0,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "ability_starcaller_hand_of_elune_healing": 0.03,
         "ability_starcaller_moonflow_healing": 0.03
@@ -438,16 +438,16 @@
       "name": "Blessed Starlight",
       "description": "Your healing skills cost 1/2/3/4/5% less.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": 0,
+      "hex_y": -4,
       "effects": {
         "healing_spell_cost_pct": 0.01
       },
       "connected_to": [
-        "starcaller_moon_priest_astral_knowledge"
+        "starcaller_moon_priest_moon_touch"
       ]
     },
     {
@@ -458,7 +458,7 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "ability_starcaller_prayer_of_elune_healing": 0.03
@@ -556,7 +556,10 @@
         "heal_threat_reduction_pct": 0.1
       },
       "icon_id": "priest_discipline_silent_resolve",
-      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py",
+      "connected_to": [
+        "starcaller_moon_priest_moon_priest_15"
+      ]
     }
   ]
 }

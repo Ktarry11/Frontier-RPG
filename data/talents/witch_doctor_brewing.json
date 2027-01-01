@@ -83,15 +83,17 @@
       "name": "Fresh Ingredients",
       "description": "Ingredient: Jungle Shrooms heals for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 7,
-      "hex_y": -6,
+      "hex_x": -7,
+      "hex_y": 2,
       "effects": {
         "ability_witch_doctor_ingredient_jungle_shrooms_healing": 0.04
       },
-      "connected_to": [],
+      "connected_to": [
+        "witch_doctor_brewing_mixologist"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the healing of your Jungle Shrooms from your Cauldron by 15%.' Doubled for the two ranks. 'From your Cauldron' is the loadout distinction CoA draws between a brewed and a thrown Ingredient, and there is no loadout state here - Jungle Shrooms is simply a party ability you cast, so the bonus applies whenever you cast it.",
       "_tuning": [
         "15 Nov 2026, class pass (Kyle: 'edit some of them hand by hand but DONT lose the cool CoA identity'): 5% -> 4% a rank (Jungle Shrooms stack)"
@@ -102,11 +104,11 @@
       "name": "Mixologist",
       "description": "Ingredient: Jungle Shrooms, Ingredient: Frog Bones and Ingredient: Bloodthistle heal for 3/6/9% more.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -7,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {
         "ability_witch_doctor_ingredient_jungle_shrooms_healing": 0.03,
         "ability_witch_doctor_ingredient_frog_bones_healing": 0.03,
@@ -122,18 +124,16 @@
       "name": "Plentiful Potions",
       "description": "Loa's Brew and Hexbreak cost 5/10/15% less.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -4,
+      "hex_x": 7,
+      "hex_y": -6,
       "effects": {
         "ability_witch_doctor_loas_brew_cost_pct": 0.05,
         "ability_witch_doctor_hexbreak_cost_pct": 0.05
       },
-      "connected_to": [
-        "witch_doctor_brewing_potent_mixes"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Reduces the cost of your Loa's Brew and Hexbreak by -10%.' Both abilities exist in Frontier. POSITIVE reduces, so CoA's minus sign is dropped - authoring -0.10 here would have RAISED the cost."
     },
     {
@@ -159,11 +159,11 @@
       "name": "Spice: Earthroot",
       "description": "Ingredient: Jungle Shrooms, Ingredient: Frog Bones, Ingredient: Bloodthistle and Voodoo Cauldron heal for 5/10/15% more.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -4,
+      "hex_x": -1,
+      "hex_y": 0,
       "effects": {
         "ability_witch_doctor_ingredient_jungle_shrooms_healing": 0.05,
         "ability_witch_doctor_ingredient_frog_bones_healing": 0.05,
@@ -190,7 +190,7 @@
         "ability_witch_doctor_spirit_in_a_bottle_healing": 0.04
       },
       "connected_to": [
-        "witch_doctor_brewing_fresh_ingredients"
+        "witch_doctor_brewing_plentiful_potions"
       ],
       "_source": "CoA verbatim: 'Increases the bonus healing scaling of Loa's Brew and Spirit in a Bottle by 15%.' There is no key for how much an ability scales with healing power - the coefficients live on the abilities - so it is expressed as healing, which is what the scaling buys. Spirit in a Bottle is an enemy-target ability in Frontier that heals on hit, so the key is still live."
     },
@@ -199,17 +199,17 @@
       "name": "Potion Boss",
       "description": "Potion Toss and Splash Potion heal for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -7,
-      "hex_y": -2,
+      "hex_x": 5,
+      "hex_y": -4,
       "effects": {
         "ability_witch_doctor_potion_toss_healing": 0.04,
         "ability_witch_doctor_splash_potion_healing": 0.04
       },
       "connected_to": [
-        "witch_doctor_brewing_mixologist"
+        "witch_doctor_brewing_presence_of_the_loa"
       ],
       "_source": "CoA verbatim: 'Increases the effectiveness of Potion Toss and your tossed Ingredients by 20%.' Splash Potion stands in for 'tossed Ingredients', since a thrown Ingredient is not a separate thing here - there is no loadout, so an Ingredient is only ever cast directly."
     },
@@ -218,14 +218,14 @@
       "name": "Splash On 'Em",
       "description": "Your heals bring Potion Toss and Splash Potion a turn closer to ready.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -5,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_brewing_mixologist"
+        "witch_doctor_brewing_spirit_healer"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -286,16 +286,16 @@
       "name": "Spice: Peacebloom",
       "description": "Stuns on you last 13/26/39% shorter.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -2,
+      "hex_x": -7,
+      "hex_y": -4,
       "effects": {
         "stun_duration_reduction_pct": 0.13
       },
       "connected_to": [
-        "witch_doctor_brewing_brewmaster"
+        "witch_doctor_brewing_spirit_healer"
       ],
       "_source": "CoA verbatim: 'Infuse your Cauldron with Spice: Peacebloom. Reduces the duration of roots, stuns, and snares against allies within 40 yds by -25%.' There is no party-aura mechanism, so the reduction lands on the Witch Doctor and the description says 'you' rather than promising an aura the engine will not deliver. Roots and snares are dropped from the description because the only key that exists, stun_duration_reduction_pct, is read solely against effects flagged is_stun (status_effects.py:699) - promising roots and snares would be text with no mechanic behind it. It is a FRACTION where POSITIVE reduces, floored so a stun can be shortened but never negated. CoA's 25% kept. My first draft invented 'cc_duration_taken_pct', which no engine code reads - caught by audit_talents."
     },
@@ -304,11 +304,11 @@
       "name": "Jungle Secrets",
       "description": "Loa's Brew splashes 35% of its healing onto the worst-off ally.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -7,
-      "hex_y": 0,
+      "hex_x": 3,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "witch_doctor_brewing_potion_boss"
@@ -332,11 +332,11 @@
       "name": "Unstable Concoction",
       "description": "Potion Toss splashes 40% of its healing across up to 3 nearby allies.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -5,
-      "hex_y": 0,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "witch_doctor_brewing_splash_on_em"
@@ -382,11 +382,11 @@
       "name": "Doctor of the Jungle",
       "description": "Ingredient: Jungle Shrooms heals for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": 0,
+      "hex_y": 4,
       "effects": {
         "ability_witch_doctor_ingredient_jungle_shrooms_healing": 0.04
       },
@@ -403,11 +403,11 @@
       "name": "Jungle Booms",
       "description": "Ingredient: Jungle Shrooms heals for 30% more.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -7,
-      "hex_y": 2,
+      "hex_x": 3,
+      "hex_y": 4,
       "effects": {
         "ability_witch_doctor_ingredient_jungle_shrooms_healing": 0.3
       },
@@ -424,11 +424,11 @@
       "name": "Mojo Wave",
       "description": "Mojo Beam reaches further, splashing 75% of its healing across up to 3 of the worst-off allies.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -5,
-      "hex_y": 2,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "witch_doctor_brewing_unstable_concoction"
@@ -482,16 +482,16 @@
       "name": "Base: Beast Blood",
       "description": "Reduces the Physical damage you take by 2/4/6%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 2,
+      "hex_x": -7,
+      "hex_y": -2,
       "effects": {
         "physical_damage_taken_pct": -0.02
       },
       "connected_to": [
-        "witch_doctor_brewing_doctor_mojo_beam_unlock"
+        "witch_doctor_brewing_spice_peacebloom"
       ],
       "_source": "CoA verbatim: 'Infuse your Cauldron with Beast Blood for 10 sec, causing 15% of the direct Physical damage taken by party and raid members within 40 yds to instead be dealt over time.' Converting a hit into a dot on someone else is not a mechanic here - nothing redirects or defers incoming damage - and there is no party aura. Built as straight physical mitigation for the Witch Doctor at CoA's 15%, which is the survivability the talent buys. As a TALENT effect physical_damage_taken_pct is a fraction where NEGATIVE reduces; inside a status effect the same key is divided by 100 and positive increases.",
       "_classic_cap": "28 Nov 2026: physical_damage_taken_pct -0.05 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
@@ -512,7 +512,7 @@
         "unlock_ability": "witch_doctor_voodoo_cauldron"
       },
       "connected_to": [
-        "witch_doctor_brewing_jungle_booms"
+        "witch_doctor_brewing_fresh_ingredients"
       ],
       "_source": "CoA verbatim: 'Place down a Voodoo Cauldron for 15 sec, increasing allies' healing received by 20% while near the cauldron. Allies within 15 yds are healed for 300+Heal*0.6 every 1.5 sec for 15 sec.' Frontier has Voodoo Cauldron as a castable party ability, so this talent empowers it. The healing-received aura has no party mechanism, so half of CoA's 20% lands on the Witch Doctor alone. AS A TALENT EFFECT healing_taken_pct is a FRACTION, so 10% is 0.10 - inside a status effect the same key is percentage POINTS. Authoring 10.0 here would have been 1000%, which is what shipped briefly on Bloodmage Eternal."
     },
@@ -521,14 +521,14 @@
       "name": "Loa's Blessing",
       "description": "Your heals bless you with the Loa's favour, raising your haste by 3% and the healing you receive by 3% for 5 turns, stacking 3 times.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 4,
+      "hex_x": 1,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "witch_doctor_brewing_base_crystal_water"
+        "witch_doctor_brewing_doctor_mojo_beam_unlock"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -557,16 +557,16 @@
       "name": "Sen'jin's Presence",
       "description": "Loa's Brew costs 7/14/21% less.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 4,
+      "hex_x": -5,
+      "hex_y": 2,
       "effects": {
         "ability_witch_doctor_loas_brew_cost_pct": 0.07
       },
       "connected_to": [
-        "witch_doctor_brewing_doctor_arcane_brew_unlock"
+        "witch_doctor_brewing_mojo_wave"
       ],
       "_source": "CoA: 'Casting Potion Toss and Spirit in a Bottle now reduce the cast time of your next 2 Loa's Brews by 20% for 10 sec.' Three things fail at once: no cast times, no charge counter, and no payload that discounts a later specific cast. Rerouted to a flat cost reduction on the same ability at CoA's 20%, which is the throughput the talent buys. POSITIVE reduces."
     },
@@ -578,7 +578,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": 6,
       "effects": {
         "crit_chance_spell": 6.0,
@@ -609,7 +609,7 @@
         "crit_damage_spell": 0.2
       },
       "connected_to": [
-        "witch_doctor_brewing_doctor_of_the_jungle"
+        "witch_doctor_brewing_spice_earthroot"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
     },
@@ -773,7 +773,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_doctor_master_mixologist"
@@ -798,7 +798,10 @@
         "heal_threat_reduction_pct": 0.1
       },
       "icon_id": "priest_discipline_silent_resolve",
-      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py",
+      "connected_to": [
+        "witch_doctor_brewing_mojo_addiction"
+      ]
     }
   ]
 }

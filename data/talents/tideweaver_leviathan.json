@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -0.8,
+      "hex_x": -3,
       "hex_y": -6,
       "effects": {
         "armor_pct": 3
@@ -36,7 +36,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -0.4,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "tideweaver_blood_pct": 0.05
@@ -52,7 +52,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0.4,
+      "hex_x": 1,
       "hex_y": -6,
       "effects": {
         "stamina_pct": 3
@@ -68,7 +68,7 @@
       "tier": 0,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 0.8,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "damage_taken_pct": -0.02
@@ -81,11 +81,11 @@
       "name": "Barnacle Growth",
       "description": "Barnacle Skin's shell absorbs 5% more per rank.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -0.8,
-      "hex_y": -4,
+      "hex_x": -3,
+      "hex_y": -2,
       "effects": {
         "tideweaver_shell_pct": 0.05
       },
@@ -102,7 +102,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -0.4,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "threat_generation_pct": 0.05
@@ -120,7 +120,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0.4,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "spell_power_from_spirit_pct": 0.05,
@@ -139,7 +139,7 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 0.8,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "ability_tideweaver_bellow_of_the_deep_cooldown": 1
@@ -157,7 +157,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -0.4,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "tideweaver_overflow": 0.1
@@ -175,7 +175,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0.0,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "tideweaver_coral_plating"
@@ -190,16 +190,16 @@
       "name": "Undertow Grip",
       "description": "Leviathan's Grip deals 5% more damage per rank, and with it more threat.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0.4,
-      "hex_y": -2,
+      "hex_x": -3,
+      "hex_y": -4,
       "effects": {
         "ability_tideweaver_leviathans_grip_damage": 0.05
       },
       "connected_to": [
-        "tideweaver_leviathan_undertow_strength"
+        "tideweaver_leviathan_hide_like_stone"
       ],
       "icon_id": "tideweaver_leviathan_undertow_grip"
     },
@@ -211,7 +211,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 0.8,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "tideweaver_restless_heal": 0.03
@@ -229,7 +229,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -0.8,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "tideweaver_swollen_armor": 2,
@@ -248,7 +248,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -0.4,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "tideweaver_bleed_taunts": 1
@@ -266,7 +266,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0.0,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "tideweaver_low_tide_dr": 0.02
@@ -284,7 +284,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0.4,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "armor_from_spirit_pct": 0.5
@@ -302,7 +302,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -0.4,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "tideweaver_wake_of_the_hill"
@@ -320,7 +320,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0.0,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "ability_tideweaver_shed_the_hide_cooldown": 1
@@ -338,7 +338,7 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 0.4,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "ability_tideweaver_brine_tremor_damage": 0.1
@@ -356,7 +356,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0.8,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "magic_damage_taken_pct": -0.02
@@ -374,7 +374,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -0.8,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "tideweaver_second_skin_heal": 0.08
@@ -392,7 +392,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -0.4,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "damage_taken_pct": -0.01
@@ -410,7 +410,7 @@
       "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 0.0,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "ability_tideweaver_call_of_the_leviathan_cooldown": 1
@@ -428,7 +428,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0.4,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "max_health_pct": 0.02
@@ -446,7 +446,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -0.8,
+      "hex_x": 1,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "tideweaver_the_hill_rises"
@@ -464,7 +464,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -0.4,
+      "hex_x": 3,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "tideweaver_unsinkable"
@@ -482,7 +482,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0.4,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {
         "tideweaver_crest_dr": 0.1
@@ -500,7 +500,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0.8,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "tideweaver_old_as_the_ocean": 0.3

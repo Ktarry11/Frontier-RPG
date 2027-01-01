@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "ability_shaman_healing_wave_healing": 0.03
@@ -36,7 +36,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "ability_shaman_strength_of_earth_totem_cost_pct": 0.05,
@@ -62,7 +62,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 1, NEW to our tree: 'You have a 33%-100% chance to instantly gain mana as if you consumed a Water Shield Orb when you gain a critical effect from your healing spells.' Built on the real trigger with the real chance curve. Orb consumption is not expressible - there is no charge system - so grant_resource delivers a flat 120, since it takes no pct_max.",
@@ -87,7 +87,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {
         "threat_generation_pct": -0.05
@@ -105,7 +105,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "ability_shaman_healing_wave_cost_pct": 0.02,
@@ -125,7 +125,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "shaman_tidal_force"
@@ -146,12 +146,12 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 1, NEW to our tree: 'Reduces your target's physical damage taken by 3%-10% for 15 sec after getting a critical effect from one of your healing spells.' Built with the real 10% and the real 15 seconds (4 turns). on_target is False because a talent-sourced effect cannot be aimed at the heal's recipient, so the shaman carries it - a real departure. Inside a status effect physical_damage_taken_pct is PERCENTAGE POINTS, unlike the BARE damage_taken_pct in the same position, which is read raw.",
       "connected_to": [
-        "shaman_restoration_tidal_force"
+        "shaman_restoration_totemic_focus"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -183,7 +183,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "ability_shaman_healing_wave_healing": 0.08
@@ -198,11 +198,11 @@
       "name": "Restorative Totems",
       "description": "Mana Spring Totem and Mana Tide Totem are 7/14/21% stronger.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -2,
+      "hex_x": 0,
+      "hex_y": 2,
       "effects": {
         "ability_shaman_mana_spring_totem_potency": 0.07,
         "ability_shaman_mana_tide_totem_potency": 0.07
@@ -220,7 +220,7 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "crit_chance_spell": 1.0
@@ -238,7 +238,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "shaman_natures_swiftness"
@@ -256,7 +256,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "stun_duration_reduction_pct": 0.1
@@ -271,17 +271,17 @@
       "name": "Purification",
       "description": "Increases your healing by 2/4/6/8/10%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -2,
+      "hex_y": -2,
       "effects": {
         "healing_done": 0.02
       },
       "_source": "WotLK row 3, built verbatim: 'Increases the effectiveness of your healing spells by 2%-10%.' healing_done is a FRACTION and is the global healing multiplier. It is Cleanse Spirit's prerequisite in the real tree, preserved below.",
       "connected_to": [
-        "shaman_restoration_tidal_mastery"
+        "shaman_restoration_healing_grace"
       ]
     },
     {
@@ -292,7 +292,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "shaman_earthliving_weapon"
@@ -310,7 +310,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "low_health_healing_pct": 0.06,
@@ -329,14 +329,14 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "crit_chance_spell": 2.0
       },
       "_source": "WotLK row 4, NEW to our tree: 'Increases the critical effect chance of your spells by 2%/4%, and increases the chance to apply the Earthliving heal effect.' Earthliving Weapon does not exist. The crit half is built verbatim.",
       "connected_to": [
-        "shaman_restoration_restorative_totems"
+        "shaman_restoration_natures_blessing"
       ]
     },
     {
@@ -347,14 +347,14 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "shaman_mana_tide_totem"
       },
       "_source": "WotLK row 4, kept - the ONLY unlock for shaman_mana_tide_totem, which is requires_talent. The real talent requires Restorative Totems, which connected_to reproduces. NOTE this ability was fixed earlier in the same session: it was target_type 'self', so a Restoration shaman's signature mana cooldown refilled only its own bar, against a real spell that restores mana 'to group members within 30 yards'. It is now party-targeted and sits in the Water element slot.",
       "connected_to": [
-        "shaman_restoration_restorative_totems"
+        "shaman_restoration_earthliving_weapon"
       ]
     },
     {
@@ -362,11 +362,11 @@
       "name": "Nature's Blessing",
       "description": "You gain Healing Power equal to 5/10/15% of your Intellect.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 2,
+      "hex_x": -2,
+      "hex_y": 0,
       "effects": {
         "healing_power_from_intellect_pct": 0.05
       },
@@ -383,7 +383,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "shaman_cleanse_spirit"
@@ -401,7 +401,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "_source": "WotLK row 5, NEW to our tree: 'When you critically heal with your Healing Wave, Lesser Healing Wave or Riptide you summon an Ancestral spirit to heal the lowest health party or raid member for 10%-30% of the amount healed.' Built with smart_heal, which is the engine's real 'heal whoever needs it most' payload and one of only three payloads that can read a triggering amount - so this is as close to the real talent as the engine gets. The amount is flat rather than a percentage of the heal.",
@@ -423,7 +423,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "shaman_earth_shield"
@@ -441,14 +441,14 @@
       "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "ability_shaman_earth_shield_cooldown": 1
       },
       "_source": "WotLK row 5, NEW to our tree: 'Increases the amount of charges for your Earth Shield by 2, and increases the healing done by your Earth Shield by 10%/20%.' The healing half is built verbatim; charges do not exist. The real talent requires Earth Shield, reproduced. USES _healing.",
       "connected_to": [
-        "shaman_restoration_earth_shield"
+        "shaman_restoration_cleanse_spirit"
       ]
     },
     {
@@ -459,7 +459,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {},
       "_source": "WotLK row 5: 'When you cast Chain Heal or Riptide, you have a 20%-100% chance to lower the cast time of your Healing Wave spell by 30% and increase its critical effect chance.' DEPARTURE - no cast times, so a shorter cast becomes haste. Chain Heal does not exist, so only Riptide is in the filter. The real chance curve is kept. Ranked by chance, since a proc's payload does not scale with points.",
@@ -493,7 +493,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "shaman_riptide"
@@ -511,7 +511,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "shaman_call_of_ancestors"

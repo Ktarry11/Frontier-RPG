@@ -17,16 +17,18 @@
       "name": "Improved Concussive Shot",
       "description": "Concussive Shot lasts 1/2 turns longer.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -6,
+      "hex_x": -4,
+      "hex_y": 0,
       "effects": {
         "ability_hunter_concussive_shot_duration": 1
       },
       "_source": "WotLK row 0: 'Increases the duration of your Concussive Shot's daze effect by 1/2 sec.' Built as duration. Daze itself has no engine equivalent, but the ability already exists with its own effect, so extending it is faithful. Kept from the outgoing tree, corrected from 3 ranks to the real 2.",
-      "connected_to": []
+      "connected_to": [
+        "hunter_marksmanship_concussive_barrage"
+      ]
     },
     {
       "talent_id": "hunter_marksmanship_focused_aim",
@@ -36,7 +38,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "hit_rating": 1.0
@@ -52,7 +54,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1.0
@@ -65,18 +67,16 @@
       "name": "Careful Aim",
       "description": "You gain ranged Attack Power equal to 33/66/99% of your Intellect.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": -4,
+      "hex_y": -6,
       "effects": {
         "ranged_ap_from_intellect_pct": 0.33
       },
       "_source": "WotLK row 1, built verbatim: 'Increases your ranged attack power by an amount equal to 33%-100% of your total Intellect.' A REAL stat conversion and this tree's best talent - ranged_ap is a valid STAT_CONVERSION_TARGET and intellect a valid source. MEASURED LIVE at +29 ranged attack power off 29 Intellect, so the key is a RAW MULTIPLIER and not a percentage; authoring 100 would have granted a hundred times the hunter's Intellect. The outgoing node was a proc with an empty effects dict.",
-      "connected_to": [
-        "hunter_marksmanship_improved_concussive_shot"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "hunter_marksmanship_go_for_the_throat",
@@ -91,7 +91,7 @@
       "effects": {},
       "_source": "WotLK row 1: 'Your ranged critical hits cause your pet to generate 25/50 Focus.' DEPARTURE - pets have NO RESOURCE in this engine, so there is no Focus to generate, and a talent effect cannot reach the pet in any case. The buff lands on the hunter. NOTE the stat_mod is damage_dealt_pct in PERCENTAGE POINTS: all_damage would be SILENT DEAD DATA inside a status effect, read through the talent channel while status stat_mods go to get_status_stat_mod. Kept as a proc from the outgoing tree.",
       "connected_to": [
-        "hunter_marksmanship_improved_concussive_shot"
+        "hunter_marksmanship_focused_aim"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -202,11 +202,11 @@
       "name": "Improved Stings",
       "description": "Serpent Sting deals 10/20/30% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {
         "ability_hunter_serpent_sting_damage": 0.1
       },
@@ -285,11 +285,11 @@
       "name": "Combat Experience",
       "description": "Increases your Agility and Intellect by 2/4%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": 0,
+      "hex_y": -2,
       "effects": {
         "agility_pct": 2.0,
         "intellect_pct": 2.0
@@ -325,7 +325,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 4: 'Your critical Aimed, Steady and Chimera Shots cause the target to bleed for 10%/20%/30% of the damage dealt over 8 sec.' Built as a real bleed on the real trigger. Percentage-of-damage is not available to a dot payload - potency is a FLAT PER-TURN number, where an ABILITY rank's effect_value is the TOTAL and gets divided - so 45 a turn over 3 turns (8 seconds) stands in. The ability_filter is omitted because on_crit already requires a crit and restricting it would exclude the auto-shot crits this tree is built to produce. Kept as a proc from the outgoing tree.",
@@ -354,7 +354,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "hunter_trueshot_aura"
@@ -375,7 +375,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "crit_chance_physical": 1.0,
@@ -397,7 +397,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "ability_hunter_multi_shot_crit": 4.0,
@@ -445,7 +445,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "ability_hunter_steady_shot_damage": 0.01,
@@ -467,7 +467,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {},
       "_source": "WotLK row 5, NEW to our tree: 'Your Steady Shot hits have a 5%/10%/15% chance to increase the damage done by your next Aimed Shot, Arcane Shot or Chimera Shot by 15%.' Built with the real chance curve, the real ability_filter on Steady Shot, and the real 15%. Scoping the BUFF to three specific abilities is not possible - a status effect's stat_mods apply to everything - so it lifts all damage for 2 turns instead.",
@@ -501,7 +501,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "hunter_chimera_shot"
@@ -519,7 +519,7 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "unlock_ability": "hunter_aimed_shot"
@@ -535,12 +535,14 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "hunter_silencing_shot"
       },
-      "connected_to": [],
+      "connected_to": [
+        "hunter_marksmanship_trueshot_aura"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     },
     {
@@ -551,12 +553,14 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "hunter_scatter_shot"
       },
-      "connected_to": [],
+      "connected_to": [
+        "hunter_marksmanship_barrage"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]

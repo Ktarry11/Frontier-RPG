@@ -184,11 +184,11 @@
       "name": "Sun's Gift",
       "description": "Increases the damage of Valkyr's Calling by 14%, and its casts restore 4% of your maximum mana.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": 2,
+      "hex_y": 4,
       "effects": {
         "ability_sun_cleric_valkyrs_calling_damage": 0.14
       },
@@ -215,14 +215,14 @@
       "name": "Divine Retribution",
       "description": "Your damaging spells have a 25% chance to bank Holy power in the target, unleashing it over 3 turns.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 4,
+      "hex_x": -2,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "sun_cleric_valkyrie_sun_gift"
+        "sun_cleric_valkyrie_path_to_glory"
       ],
       "_source": "CoA handoff doc confirmed: 'Banks 25% of damage dealt to a target, unleashing it as AoE Holy damage after a delay.' Valkyrie's real stored-damage burst payoff.",
       "proc": {
@@ -249,7 +249,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "sun_cleric_valkyrs_calling"
@@ -469,11 +469,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "sun_cleric_valkyrie_sun_gift"
+        "sun_cleric_valkyrie_knight_of_dawn"
       ],
       "_source": "CoA handoff doc: 'Parrying restores health + boosts next parry chance.'",
       "proc": {
@@ -501,7 +501,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "ability_sun_cleric_glorious_execution_damage": 0.14

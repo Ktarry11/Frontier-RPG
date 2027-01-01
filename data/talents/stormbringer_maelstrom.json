@@ -50,16 +50,18 @@
       "name": "Torrential Rage",
       "description": "Torrential Wrath and Stormflow deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -6,
+      "hex_x": -4,
+      "hex_y": -2,
       "effects": {
         "ability_stormbringer_torrential_wrath_damage": 0.05,
         "ability_stormbringer_stormflow_damage": 0.05
       },
-      "connected_to": [],
+      "connected_to": [
+        "stormbringer_maelstrom_unbridled_flow"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the damage of Torrential Wrath and Stormflow by 15%.' Doubled for the two ranks and authored as the full-investment ceiling. Both abilities exist in Frontier."
     },
     {
@@ -103,11 +105,11 @@
       "name": "Prodigy of Lei Shen",
       "description": "Increases the critical strike chance of Stormflow by 5/10/15%.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {
         "ability_stormbringer_stormflow_crit": 5.0
       },
@@ -121,11 +123,11 @@
       "name": "Blessing of Lei Shen",
       "description": "Stormflow heals you for 25% of the damage it deals.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "stormbringer_maelstrom_cloudsurfer"
@@ -148,16 +150,16 @@
       "name": "Undertow",
       "description": "Increases the critical strike chance of Drown by 10/20/30%.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -4,
+      "hex_x": -2,
+      "hex_y": -2,
       "effects": {
         "ability_stormbringer_drown_crit": 10.0
       },
       "connected_to": [
-        "stormbringer_maelstrom_torrential_rage"
+        "stormbringer_maelstrom_lethal_current"
       ],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Drown by 25%.' Doubled for the two ranks."
     },
@@ -166,18 +168,16 @@
       "name": "Raining and Pouring",
       "description": "Critical strikes with Torrential Wrath and Electrocute deal 10/20/30% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": -6,
       "effects": {
         "ability_stormbringer_torrential_wrath_crit_damage": 0.1,
         "ability_stormbringer_electrocute_crit_damage": 0.1
       },
-      "connected_to": [
-        "stormbringer_maelstrom_disciple_of_thorim"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the critical damage of your Torrential Wrath and Electrocute by 30%.' Ports exactly. ability_*_crit_damage is a FRACTION, while ability_*_crit on the two nodes beside it is a PERCENT - the same tree carries both."
     },
     {
@@ -185,11 +185,11 @@
       "name": "Conduit",
       "description": "Your frost spells leave the target taking 4% more spell damage per stack for 3 turns, stacking 4 times.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "stormbringer_maelstrom_hydro_powered"
@@ -226,14 +226,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_stormbringer_drown_cooldown_pct": 0.12,
         "ability_stormbringer_drown_damage": 0.03
       },
       "connected_to": [
-        "stormbringer_maelstrom_prodigy_of_lei_shen"
+        "stormbringer_maelstrom_amped_flow"
       ],
       "_source": "CoA verbatim: 'Reduces the cooldown of Drown by -15 sec.' Expressed as a percentage because CoA's 15 seconds is measured against a 1-minute cooldown that does not exist in those units here. POSITIVE reduces, so CoA's minus sign is dropped."
     },
@@ -242,16 +242,16 @@
       "name": "Flow of Wrath",
       "description": "Increases your spell critical strike chance by 2/4/6%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": 4,
+      "hex_y": -4,
       "effects": {
         "crit_chance_spell": 2.0
       },
       "connected_to": [
-        "stormbringer_maelstrom_blessing_of_lei_shen"
+        "stormbringer_maelstrom_hydro_powered"
       ],
       "_source": "CoA verbatim: 'Increases your critical strike chance by 15% against enemies affected by Drown.' No effect key reads whether a target carries a debuff, so the condition is dropped and CoA's 15% applies always. Drown is a 1-minute cooldown rather than a rotational debuff, so this IS a real buff over CoA's version rather than a formality - stated rather than hidden, and it sits at tier 2 accordingly.",
       "_classic_cap": "28 Nov 2026: crit_chance_spell 5 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
@@ -261,11 +261,11 @@
       "name": "Voltaic Mastery",
       "description": "Deluge deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -2,
+      "hex_x": -2,
+      "hex_y": 2,
       "effects": {
         "ability_stormbringer_deluge_damage": 0.05
       },
@@ -279,11 +279,11 @@
       "name": "Kinetic Energy",
       "description": "Your spells charge you, raising your spell critical strike chance by 2% per stack for 3 turns, stacking 3 times.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
         "stormbringer_maelstrom_raining_and_pouring"
@@ -311,16 +311,16 @@
       "name": "Lethal Current",
       "description": "Increases the critical strike chance of Electrocute by 5/10/15%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 0,
+      "hex_x": -2,
+      "hex_y": -4,
       "effects": {
         "ability_stormbringer_electrocute_crit": 5.0
       },
       "connected_to": [
-        "stormbringer_maelstrom_washed_away"
+        "stormbringer_maelstrom_cloudsurfer"
       ],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Electrocute by 30% against enemies below 20% health.' THERE IS NO EXECUTE GATE AVAILABLE TO A TALENT - execute_threshold is an ABILITY property and high_health_damage_threshold_pct is a dead key - so the condition cannot be expressed. Priced at 25% total rather than CoA's 60% over two ranks, because it now applies at every health level instead of only the last fifth."
     },
@@ -332,7 +332,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "ability_stormbringer_drown_damage": 0.05
@@ -347,16 +347,16 @@
       "name": "Unbridled Flow",
       "description": "Shock deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 0,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {
         "ability_stormbringer_shock_damage": 0.04
       },
       "connected_to": [
-        "stormbringer_maelstrom_kinetic_energy"
+        "stormbringer_maelstrom_whirling_maelstrom"
       ],
       "_source": "CoA's level 30 passive: 'Damage dealt by Shock is now increased by 15% while channeling Stormflow.' THERE IS NO CHANNELLING - a cast resolves within a turn - so the gate cannot exist. CoA's 15% is granted permanently. This is the first of three talents whose whole condition is 'while channeling Stormflow' (with Storm Synergy and Amped Flow); Storm Synergy is not built at all, since 'Electrocute can be used while channeling' has nothing left once channelling is gone."
     },
@@ -365,14 +365,14 @@
       "name": "Amped Flow",
       "description": "Shock splashes 75% of its damage onto 1 nearby enemy.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": 0,
+      "hex_x": 0,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "stormbringer_maelstrom_drown_unlock"
+        "stormbringer_maelstrom_raining_and_pouring"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -429,7 +429,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "stormbringer_stormcloud"
@@ -467,7 +467,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "ability_stormbringer_electrocute_damage": 0.09
@@ -482,11 +482,11 @@
       "name": "Conductor In Charge",
       "description": "Increases all the damage you deal by 1/2/3%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 2,
+      "hex_x": -2,
+      "hex_y": 0,
       "effects": {
         "all_damage": 0.01
       },
@@ -533,7 +533,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -556,7 +556,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "ability_stormbringer_torrential_wrath_damage": 0.07
@@ -574,7 +574,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -612,7 +612,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "stormbringer_megawatt_missile"
@@ -637,7 +637,7 @@
         "unlock_ability": "stormbringer_drown"
       },
       "connected_to": [
-        "stormbringer_maelstrom_conduit"
+        "stormbringer_maelstrom_flow_of_wrath"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "stormbringer_drown"

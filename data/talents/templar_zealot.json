@@ -90,15 +90,17 @@
       "name": "Radiance",
       "description": "Vindication deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -6,
+      "hex_x": -1,
+      "hex_y": -4,
       "effects": {
         "ability_templar_vindication_damage": 0.04
       },
-      "connected_to": [],
+      "connected_to": [
+        "templar_zealot_martial_paladin"
+      ],
       "_source": "CoA verbatim: 'Reduces the Energy cost of Vindication by -5.' CoA's Templar spends Energy; Frontier's spends COMBO, which is a real primary resource with six abilities generating 20 each - so there IS a cost to reduce. A flat 5 is expressed as a percentage because costs differ per rank. POSITIVE reduces."
     },
     {
@@ -155,17 +157,15 @@
       "name": "Blade Sermon",
       "description": "Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -4,
+      "hex_x": 5,
+      "hex_y": -6,
       "effects": {
         "all_damage": 0.02
       },
-      "connected_to": [
-        "templar_zealot_martial_paladin"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the Weapon Damage dealt by Zealotry by 10%.' Zealotry is a PROC PAYLOAD here, not an ability, so there is no ability_*_damage key for it - and no key scales a proc's damage_flat. Doubled for the two ranks and applied as all_damage, which does reach the proc's payload through the normal damage path."
     },
     {
@@ -268,7 +268,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "ability_templar_righteous_upheaval_damage": 0.09
@@ -353,7 +353,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "ability_templar_condemn_crit": 4
@@ -390,7 +390,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "ability_templar_chastise_damage": 0.05
@@ -427,7 +427,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "ability_templar_testament_of_fortitude_cooldown_pct": 0.1,
@@ -467,7 +467,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -519,7 +519,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {
         "crit_chance_physical": 2.0,
@@ -540,7 +540,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 5,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "templar_norgannons_wrath",
@@ -565,7 +565,7 @@
         "unlock_ability": "templar_vindication"
       },
       "connected_to": [
-        "templar_zealot_radiance"
+        "templar_zealot_blade_sermon"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "templar_vindication"

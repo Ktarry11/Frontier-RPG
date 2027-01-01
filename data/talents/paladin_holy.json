@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "mp5": 5
@@ -36,7 +36,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "ability_paladin_seal_of_righteousness_duration": 1
@@ -52,7 +52,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {
         "ability_paladin_holy_light_healing": 0.04,
@@ -72,7 +72,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "paladin_aura_mastery"
@@ -93,7 +93,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "intellect_pct": 2.0
@@ -111,7 +111,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 1: 'After getting a critical effect from your Flash of Light, Holy Light, or Holy Shock heal spell you have a 20%-100% chance to gain mana equal to 30% of the base cost of the spell.' Built as the real mechanic with the real chance curve. Mana-as-a-percentage-of-the-spell's-cost is not available to a proc payload - grant_resource takes a FLAT amount, with no pct_max - so 150 is a fixed return. on_crit is not restricted to heals by an ability_filter because listing the three heals would exclude Holy Shock's damage mode, which the real talent also counts. Kept as a proc from the outgoing tree.",
@@ -137,14 +137,14 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {
         "stun_duration_reduction_pct": 0.15
       },
       "_source": "WotLK row 1, NEW to our tree: 'Reduces the duration of all Fear and Disorient effects by 15%/30%.' DEPARTURE - there is no Fear and no Disorient; is_stun is this engine's only incapacitate, so the reduction applies to that instead. stun_duration_reduction_pct is a FRACTION, not points, and it floors a stun at 1 turn so it can shorten but never negate.",
       "connected_to": [
-        "paladin_holy_divine_intellect"
+        "paladin_holy_spiritual_focus"
       ]
     },
     {
@@ -152,11 +152,11 @@
       "name": "Improved Lay on Hands",
       "description": "Reduces the cooldown of Lay on Hands by 3/6 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -4,
+      "hex_x": 4,
+      "hex_y": 4,
       "effects": {
         "ability_paladin_lay_on_hands_cooldown": 3
       },
@@ -170,17 +170,17 @@
       "name": "Improved Concentration Aura",
       "description": "Reduces the magic damage you take by 2/4/6%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": 0,
+      "hex_y": -4,
       "effects": {
         "magic_damage_taken_pct": -0.02
       },
       "_source": "WotLK row 2: 'Increases the effect of your Concentration Aura by an additional 5%-15% and while any Aura is active reduces the duration of any Silence or Interrupt effect used against you by 50%.' DEPARTURE - no aura system, no silence, no interrupt. Stacks with Aura Mastery one row above, as the real pair does through the aura it improves. The outgoing version was stun_duration_reduction_pct, which is Unyielding Faith's job in the real tree.",
       "connected_to": [
-        "paladin_holy_healing_light"
+        "paladin_holy_spiritual_focus"
       ]
     },
     {
@@ -191,7 +191,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "healing_taken_pct": 0.05
@@ -209,7 +209,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "paladin_divine_favor"
@@ -230,7 +230,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "ability_paladin_blessing_of_wisdom_potency": 0.1
@@ -248,7 +248,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_paladin_holy_light_crit": 4,
@@ -256,7 +256,7 @@
       },
       "_source": "WotLK row 2, built verbatim across both real spells: 'Increases the critical effect chance of your Holy Light and Holy Shock spells by 2%/4%/6%.' The outgoing version was 4% per rank on Holy Light alone. ability_<id>_crit is PERCENTAGE POINTS.",
       "connected_to": [
-        "paladin_holy_improved_lay_on_hands"
+        "paladin_holy_divine_intellect"
       ]
     },
     {
@@ -267,14 +267,14 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "ability_paladin_cleanse_cost": 10
       },
       "_source": "WotLK row 2: 'Reduces the mana cost of Hand of Freedom, Hand of Sacrifice and Hand of Salvation by 15%/30%...' DEPARTURE - none of the three Hand spells exist here. Cleanse is the paladin's remaining utility spell, so the cost cut lands there. Kept from the outgoing tree. ability_<id>_cost is FLAT.",
       "connected_to": [
-        "paladin_holy_improved_lay_on_hands"
+        "paladin_holy_gentle_light"
       ]
     },
     {
@@ -282,11 +282,11 @@
       "name": "Purifying Power",
       "description": "Cleanse and Consecration cost 5/10% less. Reduces the cooldown of Exorcism by 1 turn.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -6,
+      "hex_y": -2,
       "effects": {
         "ability_paladin_cleanse_cost_pct": 0.05,
         "ability_paladin_consecration_cost_pct": 0.05,
@@ -294,7 +294,7 @@
       },
       "_source": "WotLK row 3, built verbatim: 'Reduces the mana cost of your Cleanse, Purify and Consecration spells by 5%/10% and reduces the cooldown of your Exorcism and Holy Wrath spells by 16%/33%.' Purify and Holy Wrath do not exist; the rest is real. _cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION. The outgoing version was Holy Shock damage, which is nothing to do with this talent.",
       "connected_to": [
-        "paladin_holy_divine_favor"
+        "paladin_holy_healing_light"
       ]
     },
     {
@@ -305,7 +305,7 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "crit_chance_spell": 1.0
@@ -323,7 +323,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "ability_paladin_holy_light_cost": 5
@@ -341,7 +341,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 4: 'Your Cleanse spell has a 10%/20%/30% chance to increase the target's resistance to Disease, Magic and Poison by 30% for 10 sec.' Built as the real mechanic with the real chance and the real 10 seconds (3 turns). Per-school dispel resistances do not exist, so it becomes magic damage reduction. MIND THE SIGN AND UNIT: inside a status effect magic_damage_taken_pct is PERCENTAGE POINTS (so -10.0 is -10%), the opposite convention to the same key as a talent effect, where it is a fraction. on_target is False because a talent-sourced effect cannot be aimed at the Cleanse's target. The outgoing version was flat healing_done.",
@@ -376,7 +376,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "paladin_holy_shock"
@@ -391,17 +391,17 @@
       "name": "Blessed Life",
       "description": "Reduces all damage you take by 2/4/6%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 2,
+      "hex_x": -6,
+      "hex_y": 0,
       "effects": {
         "damage_taken_pct": -0.02
       },
       "_source": "WotLK row 4, NEW to our tree: 'All attacks against you have a 4%/7%/10% chance to cause half damage.' DEPARTURE - a proc on on_damage_taken fires AFTER the hit resolves and cannot reduce the damage that triggered it, so a chance-to-halve cannot be built. Delivered as a smaller permanent reduction, which is the same expected value shape without the variance. damage_taken_pct is read RAW on both sides.",
       "connected_to": [
-        "paladin_holy_holy_power"
+        "paladin_holy_purifying_power"
       ]
     },
     {
@@ -412,7 +412,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "spell_power_from_intellect_pct": 0.04
@@ -430,7 +430,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "paladin_divine_illumination"
@@ -451,7 +451,7 @@
       "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "_source": "WotLK row 5: 'Your Holy Shock critical hits reduce the cast time of your next Flash of Light by 0.75/1.5 sec or increase the critical chance of your next Holy Light by 10%/20%.' The SECOND clause is real and buildable, so that is the one built, at the real 20%; the cast-time clause has nothing to act on. ability_filter on Holy Shock is exact. 'Next spell' becomes a 2-turn window, since nothing consumes a buff on use. The real talent requires Holy Shock, reproduced. Kept as a proc from the outgoing tree.",
@@ -485,7 +485,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "ability_paladin_judgement_damage": 0.05
@@ -518,17 +518,17 @@
       "name": "Enlightened Judgements",
       "description": "Increases your chance to hit with spells by 2/4%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 4,
+      "hex_x": 0,
+      "hex_y": 2,
       "effects": {
         "spell_hit_rating": 2.0
       },
       "_source": "WotLK row 5: 'Increases the range of your Judgement of Light and Judgement of Wisdom spells by 10/30 yards and increases your chance to hit by 2%/4%.' The hit half is built verbatim - range does not exist. hit_rating is PERCENTAGE POINTS and is NOT a valid STAT_CONVERSION_TARGET, so it can be granted directly like this but never converted into. The outgoing version was Judgement damage, which is Judgements of the Pure's job.",
       "connected_to": [
-        "paladin_holy_holy_guidance"
+        "paladin_holy_holy_power"
       ],
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): now spell hit (its spec deals mostly spells)"
@@ -542,7 +542,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "paladin_beacon_of_light"
@@ -581,13 +581,16 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {
         "heal_threat_reduction_pct": 0.1
       },
       "icon_id": "priest_discipline_silent_resolve",
-      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py",
+      "connected_to": [
+        "paladin_holy_seals_of_the_pure"
+      ]
     }
   ]
 }

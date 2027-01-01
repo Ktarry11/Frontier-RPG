@@ -34,17 +34,19 @@
       "name": "Mark of Death",
       "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Deathchaser deals 3/6/9% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -6,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {
         "ability_reaper_deathchaser_damage": 0.03,
         "hit_rating": 1,
         "spell_hit_rating": 1
       },
-      "connected_to": [],
+      "connected_to": [
+        "reaper_soul_spirit_render"
+      ],
       "_source": "CoA: 'Increases the damage dealt by Deathchaser by 15% and your hit chance by 3%.' BOTH HALVES PORT EXACTLY. `hit_rating` is live and in PERCENTAGE POINTS - note it is only invalid as a CONVERSION TARGET (the 'hit rating from Spirit' half of seven nodes across six classes had to be dropped for that reason), not as a flat bonus. Was a pure scalar on our side. The ability key is a FRACTION, hit_rating is points: two conventions in one dict, which is this project's default state.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
@@ -73,16 +75,18 @@
       "name": "Deathwail",
       "description": "Wraithblade costs 17/34/51% less. Ghastly Screech costs 7/14/21% less.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": 4,
+      "hex_y": -2,
       "effects": {
         "ability_reaper_wraithblade_cost_pct": 0.17,
         "ability_reaper_ghastly_screech_cost_pct": 0.07
       },
-      "connected_to": [],
+      "connected_to": [
+        "reaper_soul_deathchaser_unlock"
+      ],
       "_source": "CoA: 'Reduces the Runic Power cost of Wraithblade by -50%.' CoA's Runic Power is our mana (every Reaper ability is resource_type mana), so this ports as written. Folded in CoA's Ravenous Thirst ('Reduces the Runic Power cost of Ghastly Screech and Soul Strike by 10') so the node is not a one-ability pick; Soul Strike is left out because Spectre's Call already buffs it. *_cost_pct keys are FRACTIONS and POSITIVE MEANS A REDUCTION. Wraithblade generates 25 souls, the most of any generator, so halving its cost is the spec's economy talent. Was a pure scalar on our side."
     },
     {
@@ -108,15 +112,13 @@
       "name": "Soul Generator",
       "description": "Your critical strikes generate 10 souls and restore 15 mana.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "reaper_soul_mark_of_death"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_crit",
         "chance": 33,
@@ -140,7 +142,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "reaper_soul_deathwail"
+        "reaper_soul_soul_generator"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -330,7 +332,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "low_health_damage_pct": 0.06
@@ -346,17 +348,15 @@
       "name": "Soulforged Weaponry",
       "description": "Increases your Physical damage by 4/8/12%.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": -2,
+      "hex_y": -6,
       "effects": {
         "physical_damage": 0.04
       },
-      "connected_to": [
-        "reaper_soul_spirit_render"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your off-hand weapon damage by 25%. While dual-wielding, your auto attacks now have a 8% chance to make your next Murder free of cost.' NEITHER CLAUSE IS BUILDABLE AS WRITTEN: there is no off-hand damage key (the engine's weapon roll does not separate hands), and nothing intercepts a resource SPEND - only grants - so 'free of cost' has no hook. Nor does anything read whether the character is dual-wielding. Rebuilt as a flat physical damage bonus, which is what +25% off-hand amounts to for a dual-wielder. physical_damage is a FRACTION."
     },
     {
@@ -385,7 +385,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "ability_reaper_spectre_stride_damage": 0.05,
@@ -404,7 +404,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "ability_reaper_reliquary_of_the_lost_cooldown_pct": 0.1,
@@ -423,7 +423,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -445,7 +445,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "reaper_endbringer",
@@ -511,7 +511,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "reaper_corporeal_flay"
@@ -530,7 +530,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "reaper_soulspear"
@@ -546,16 +546,16 @@
       "name": "Shadow Wraith",
       "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": -2,
+      "hex_x": -2,
+      "hex_y": -4,
       "effects": {
         "crit_chance_physical": 1.0
       },
       "connected_to": [
-        "reaper_soul_deathchaser_unlock"
+        "reaper_soul_soulforged_weaponry"
       ],
       "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }

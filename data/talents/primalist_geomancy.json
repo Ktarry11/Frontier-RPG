@@ -72,13 +72,15 @@
       "name": "Trembling Rage",
       "description": "Seismic Tremor generates 2 additional Rage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": 0,
+      "hex_y": 2,
       "effects": {},
-      "connected_to": [],
+      "connected_to": [
+        "primalist_geomancy_therazanes_blessing"
+      ],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -114,18 +116,16 @@
       "name": "One With The Earth",
       "description": "Increases the damage of Stoneshard and Geode Barrage by 12%, and Stoneshard restores 4% of your maximum mana.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {
         "ability_primalist_stoneshard_damage": 0.04,
         "ability_primalist_geode_barrage_damage": 0.04
       },
-      "connected_to": [
-        "primalist_geomancy_earthshaping"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -219,7 +219,7 @@
         "unlock_ability": "primalist_magma_fissure"
       },
       "connected_to": [
-        "primalist_geomancy_trembling_rage"
+        "primalist_geomancy_one_with_the_earth"
       ],
       "_source": "CoA: 'Stomp the ground and unleash a wave of earth and stone in a 20 yd line that knocks all enemies to the side and deals Fire damage, piercing absorption effects. Your next spell within 6 seconds is instant cast.' The line, the knockback and the instant-cast rider are all gone - no positioning, no cast times. Kept from the previous tree."
     },
@@ -228,11 +228,11 @@
       "name": "Everlasting Rage",
       "description": "Seismic Tremor lasts 1/2 turns longer.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": 4,
-      "hex_y": -4,
+      "hex_y": 2,
       "effects": {
         "ability_primalist_seismic_tremor_duration": 1
       },
@@ -246,11 +246,11 @@
       "name": "Cataclysm",
       "description": "Casting Stoneshard has a 10% chance to make your Seismic spells ready again at once.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -2,
+      "hex_x": 4,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
         "primalist_geomancy_one_with_the_earth"
@@ -277,14 +277,14 @@
       "name": "Rockslide",
       "description": "Stoneshard has a 15% chance to cast a second time.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "primalist_geomancy_blessing_of_therazane"
+        "primalist_geomancy_earthshaping"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -327,7 +327,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_geomancy_everlasting_rage"
+        "primalist_geomancy_cataclysm"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -349,7 +349,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "ability_primalist_terrasurge_crit": 8.0
@@ -364,11 +364,11 @@
       "name": "Stone Tosser",
       "description": "You gain spell power equal to 6/12/18% of your Intellect.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": 0,
+      "hex_y": -2,
       "effects": {
         "spell_power_from_intellect_pct": 0.06
       },
@@ -383,11 +383,11 @@
       "name": "Geomolding",
       "description": "Seismic Tremor's damage over time builds Geomolding, increasing your damage dealt by 3% per stack.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": 0,
+      "hex_y": 4,
       "effects": {},
       "connected_to": [
         "primalist_geomancy_quake"
@@ -418,16 +418,16 @@
       "name": "Magmatism",
       "description": "Magma Fissure deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": 0,
+      "hex_x": -4,
+      "hex_y": -2,
       "effects": {
         "ability_primalist_magma_fissure_damage": 0.04
       },
       "connected_to": [
-        "primalist_geomancy_volcanic_blast"
+        "primalist_geomancy_rockslide"
       ],
       "_source": "CoA: 'Reduces the cooldown of Eruption by 15 sec and causes Magma Geodes to deal 30% more damage to enemies above 75% health.' Frontier has no Eruption ability, so that half is dropped, and Magma Geodes are routed to Magma Fissure, the Fire area spell we do have. The above-75%-health CONDITION is dropped too: there is no high-health damage key - low_health_healing_pct is the only recipient-health conditional in the engine and it is heal-side - and the first draft invented high_health_damage_threshold_pct, which the audit correctly called dead. Repriced 30% -> 20% because it now applies unconditionally."
     },
@@ -439,7 +439,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_golem_form"
@@ -454,11 +454,11 @@
       "name": "Cave Dweller",
       "description": "Increases your maximum Mana by 3/6/9%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": 2,
+      "hex_y": 0,
       "effects": {
         "max_mana_pct": 0.03
       },
@@ -472,11 +472,11 @@
       "name": "Earth Pummeling",
       "description": "Geode Barrage makes the target 3% easier to critically hit with spells for 4 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 2,
+      "hex_x": -4,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "primalist_geomancy_stone_tosser"
@@ -510,7 +510,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "ability_primalist_seismic_tremor_damage": 0.2
@@ -528,16 +528,16 @@
       "name": "Therazane's Blessing",
       "description": "Your damage over time effects deal 3/6/9% more damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": 4,
+      "hex_x": 0,
+      "hex_y": 0,
       "effects": {
         "dot_damage": 0.03
       },
       "connected_to": [
-        "primalist_geomancy_rock_shower_unlock"
+        "primalist_geomancy_stone_tosser"
       ],
       "_source": "CoA: 'Level 50 Passive. Allows the periodic damage dealt by Seismic Tremor, Seismic Crash, and Earthquake to critically strike.' Whether DoT ticks can crit is an engine-wide rule, not a per-character bonus, so it is not a talent effect at all. Rebuilt as DoT damage, which is the same intent - make this spec's periodic damage matter - through a key that is live. dot_damage is unconditionally live, unlike the flavour-specific bleed_dot_damage, which resolves for no ability in the game."
     },
@@ -586,7 +586,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_mountain_fury"
@@ -605,7 +605,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_rock_shower"

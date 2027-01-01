@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "parry": 1.0
@@ -36,7 +36,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "all_ability_cost_pct": 0.02
@@ -52,7 +52,7 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {
         "ability_paladin_judgement_damage": 0.08
@@ -70,7 +70,7 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 1: 'Gives the Paladin's damaging attacks a chance to reduce the target's attack power by 23/46 for 10 sec.' Built with the real -46 and the real 10 seconds (3 turns). attack_power on a monster or inside a status effect is FLAT, and it is one of the eight stat_mods a MONSTER can actually read - which matters, because a debuff the enemy cannot read does nothing. Kept as a proc from the outgoing tree.",
@@ -100,7 +100,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "crit_chance_physical": 1.0
@@ -118,7 +118,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "crit_chance_physical": 1.0
@@ -136,14 +136,14 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {
         "ability_paladin_blessing_of_might_potency": 0.12
       },
       "_source": "WotLK row 1: 'Increases the attack power bonus of your Blessing of Might by 12%/25%.' Built verbatim over the real 2 ranks; the outgoing version had 5 ranks of 8%, reaching 40%. ability_<id>_potency scales the ability's own stat_mods.",
       "connected_to": [
-        "paladin_retribution_conviction"
+        "paladin_retribution_deflection"
       ]
     },
     {
@@ -154,14 +154,14 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "paladin_seal_of_command"
       },
       "_source": "WotLK row 1, kept - the ONLY unlock for paladin_seal_of_command, which is requires_talent.",
       "connected_to": [
-        "paladin_retribution_conviction"
+        "paladin_retribution_deflection"
       ]
     },
     {
@@ -172,14 +172,14 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {
         "hit_rating": 1.0
       },
       "_source": "WotLK row 1: 'Reduces the duration of all Disarm effects by 25%/50% and increases movement and mounted movement speed by 8%/15%.' DEPARTURE - no movement speed and no Disarm duration modifier. Delivered as accuracy, the nearest offensive equivalent of closing on a target. Kept from the outgoing tree, corrected from 1.5 to 1 per rank.",
       "connected_to": [
-        "paladin_retribution_seal_of_command"
+        "paladin_retribution_benediction"
       ]
     },
     {
@@ -190,7 +190,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 2: 'All criticals against you cause 10%/20% of the damage taken to the attacker as well.' DEPARTURE on the trigger - there is no on-crit-TAKEN event, only on_damage_taken, so icd 1 holds it to once a turn. Percentage-of-damage-taken reflection is also unavailable: of the three payloads that read the triggering amount (bonus_pct, leech_pct, smart heals), none reflects, so damage_flat 30 is a fixed return typed as Holy. Kept as a proc from the outgoing tree.",
@@ -213,7 +213,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "physical_damage": 0.02
@@ -231,7 +231,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "crit_chance_physical": 1.0,
@@ -251,7 +251,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "all_damage": 0.03
@@ -269,7 +269,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "all_damage": 0.01
@@ -287,7 +287,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {},
       "_source": "WotLK row 3: 'Gives you a 1%-3% bonus to Physical and Holy damage you deal for 30 sec after dealing a critical strike from a weapon swing, spell, or ability. This effect stacks up to 3 times.' Built with the real 3% at full effect and 30 seconds as 4 turns. STACKING IS DROPPED: max_stacks exists on StatusEffect but NOTHING in this engine reads a stack count, so a 3-stack version would be indistinguishable from a 1-stack one. Ranked by chance, since a proc's payload does not scale with points. The real talent requires Conviction, reproduced. Kept as a proc from the outgoing tree.",
@@ -318,7 +318,7 @@
       "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "stun_duration_reduction_pct": 0.15
@@ -336,7 +336,7 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "ability_paladin_judgement_damage": 0.05,
@@ -356,7 +356,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "paladin_repentance"
@@ -374,7 +374,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "ability_paladin_judgement_crit": 6.0,
@@ -382,7 +382,7 @@
       },
       "_source": "WotLK row 4, built verbatim with both halves: 'Increases the critical strike chance of all Judgements capable of a critical hit by 6%-18% and reduces threat caused by all actions by 10%-30%.' ability_<id>_crit is PERCENTAGE POINTS and threat_generation_pct is a FRACTION. The outgoing version was crit on Crusader Strike with no threat clause. The real talent requires Repentance, reproduced.",
       "connected_to": [
-        "paladin_retribution_repentance"
+        "paladin_retribution_divine_purpose"
       ]
     },
     {
@@ -393,7 +393,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 4, NEW to our tree: 'Your damaging Judgement spells have a 33%-100% chance to grant the Replenishment effect to up to 10 party or raid members, granting mana regeneration equal to 1% of their maximum mana per 10 sec.' DEPARTURE - a talent effect can never reach an ally, so the mana goes to the paladin. The real chance curve is kept exactly. grant_resource takes a FLAT amount with no pct_max, so 200 is a fixed return rather than a percentage of the pool.",
@@ -419,11 +419,11 @@
       "name": "Sanctified Wrath",
       "description": "Increases the critical strike chance of Hammer of Wrath by 25/50%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 2,
+      "hex_x": 2,
+      "hex_y": 4,
       "effects": {
         "ability_paladin_hammer_of_wrath_crit": 25.0
       },
@@ -437,17 +437,17 @@
       "name": "Swift Retribution",
       "description": "Increases your haste by 1/2/3%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 4,
+      "hex_x": 6,
+      "hex_y": 2,
       "effects": {
         "haste": 1.0
       },
       "_source": "WotLK row 5: 'Your auras also increase casting, ranged and melee attack speeds by 1%-3%.' DEPARTURE - no aura system and a talent effect cannot reach an ally, so the real 3% applies to the paladin. haste is PERCENTAGE POINTS. The outgoing version was a proc.",
       "connected_to": [
-        "paladin_retribution_the_art_of_war"
+        "paladin_retribution_vengeance"
       ]
     },
     {
@@ -458,7 +458,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "_source": "WotLK row 5: 'When your Judgement, Crusader Strike and Divine Storm spells deal a critical strike, your target will take 10%-30% additional damage over 8 sec.' Built as a real Holy dot. Percentage-of-damage scaling is not available to a proc payload - potency is a FLAT PER-TURN number, where an ABILITY rank's effect_value is the TOTAL and gets divided - so 45 a turn over 3 turns (8 seconds) is a fixed bleed. The ability_filter is omitted deliberately: on_crit already requires a crit, and restricting to the three abilities would exclude the weapon-swing crits the tree's other talents are built to produce. Kept as a proc from the outgoing tree.",
@@ -487,7 +487,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "spell_power_from_ap_pct": 0.1
@@ -505,7 +505,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "paladin_divine_storm"

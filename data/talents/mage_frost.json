@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -7,
       "hex_y": -6,
       "effects": {},
       "_source": "WotLK row 0: 'Gives your Chill effects a 5%/10%/15% chance to freeze the target for 5 sec.' Built as a real stun - is_stun is this engine's only incapacitate and is exactly what 'freeze the target' means. DEPARTURE on the source: there are no Chill effects to attach to, so it fires on any Frost damage cast. icd 1 holds it to once a turn. The outgoing node had an EMPTY effects dict and no proc - it did nothing for 3 points.",
@@ -60,36 +60,36 @@
       "name": "Ice Floes",
       "description": "Reduces the cooldown of Frost Nova and Icy Veins by 1/2/3 turns. Reduces the cooldown of Cone of Cold by 1/2/2 turns.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -6,
+      "hex_x": 5,
+      "hex_y": -4,
       "effects": {
         "ability_mage_frost_nova_cooldown": 1,
         "ability_mage_cone_of_cold_cooldown": 1,
         "ability_mage_icy_veins_cooldown": 1
       },
       "_source": "WotLK row 0, NEW to our tree: 'Reduces the cooldown of your Frost Nova, Cone of Cold, Ice Block and Icy Veins spells by 7%/13%/20%.' Ice Block does not exist; the other three do. Authored as FLAT turns rather than the real percentage because _cooldown_pct would compound awkwardly across three different cooldowns. talented_cooldown clamps at 1 turn.",
-      "connected_to": []
+      "connected_to": [
+        "mage_cryotherapist_cryobolt"
+      ]
     },
     {
       "talent_id": "mage_frost_ice_shards",
       "name": "Ice Shards",
       "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -7,
-      "hex_y": -4,
+      "hex_x": -1,
+      "hex_y": -6,
       "effects": {
         "crit_damage_spell": 0.2
       },
       "_source": "Standardised 6 Nov: every caster tree carries one 5-point spell-crit-damage talent worth +100% at full rank, matching priest_shadow's Shadow Power and shaman_elemental's Elemental Fury (both WoW-accurate). Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.'",
-      "connected_to": [
-        "mage_frost_frostbite"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "mage_frost_piercing_ice",
@@ -114,11 +114,11 @@
       "name": "Frost Warding",
       "description": "Ice Barrier lasts 1/2 turns longer.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -4,
+      "hex_x": -1,
+      "hex_y": 2,
       "effects": {
         "ability_mage_ice_barrier_duration": 1
       },
@@ -135,7 +135,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "mage_icy_veins"
@@ -153,7 +153,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "all_ability_cost_pct": 0.02,
@@ -161,7 +161,7 @@
       },
       "_source": "WotLK row 1 ('Precision'): 'Reduces the mana cost and increases your chance to hit with spells by 1%/2%/3%.' Built with BOTH halves, where the outgoing version had hit_rating alone. The display name keeps the outgoing tree's 'Elemental Precision' so nothing referring to it by name breaks. all_ability_cost_pct is a FRACTION where POSITIVE IS A REDUCTION and FLIPS to points inside a status effect.",
       "connected_to": [
-        "mage_frost_ice_floes"
+        "mage_cryotherapist_cryobolt"
       ],
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): now spell hit (its spec deals mostly spells)"
@@ -172,11 +172,11 @@
       "name": "Permafrost",
       "description": "Blizzard lasts 1/2/3 turns longer.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 3,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "ability_mage_blizzard_duration": 1
       },
@@ -193,7 +193,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -7,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_mage_ice_lance_damage": 0.08,
@@ -209,18 +209,18 @@
       "name": "Frost Channeling",
       "description": "Your skills cost 3/6/9% less. You cause 3/6/9% less threat.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": -1,
+      "hex_y": -4,
       "effects": {
         "all_ability_cost_pct": 0.03,
         "threat_generation_pct": -0.03
       },
       "_source": "WotLK row 2, built verbatim with both halves: 'Reduces the mana cost of all spells by 4%/7%/10% and reduces the threat caused by your Frost spells by 4%/7%/10%.' There is no per-school threat key, only the global threat_generation_pct, which is a FRACTION. Stacks with Elemental Precision on cost. The outgoing version was flat per-ability cost cuts.",
       "connected_to": [
-        "mage_frost_piercing_ice"
+        "mage_frost_ice_shards"
       ]
     },
     {
@@ -231,14 +231,14 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "mage_cold_snap"
       },
       "_source": "WotLK row 2, kept - the ONLY unlock for mage_cold_snap, which is requires_talent. It is Ice Barrier's and Cold as Ice's prerequisite in the real tree, both preserved below.",
       "connected_to": [
-        "mage_frost_frost_warding"
+        "mage_frost_frost_channeling"
       ]
     },
     {
@@ -246,17 +246,17 @@
       "name": "Shatter",
       "description": "Increases your spell critical strike chance by 2/4/6%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": -7,
+      "hex_y": -4,
       "effects": {
         "crit_chance_spell": 2.0
       },
       "_source": "WotLK row 2: 'Increases the critical strike chance of all your spells against frozen targets by 17%/34%/50%.' DEPARTURE - NOTHING in this engine reads a debuff on the target, so 'against frozen targets' cannot be checked. Delivered unconditionally at a far smaller value, since it is now always on rather than situational. Frost's whole frozen-target identity runs into this wall - see also Fingers of Frost and Deep Freeze. The outgoing node had an EMPTY effects dict.",
       "connected_to": [
-        "mage_frost_icy_veins"
+        "mage_frost_frostbite"
       ]
     },
     {
@@ -264,11 +264,11 @@
       "name": "Improved Cone of Cold",
       "description": "Cone of Cold deals 12/24/36% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": 0,
       "effects": {
         "ability_mage_cone_of_cold_damage": 0.12
       },
@@ -285,14 +285,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "spell_damage_taken_pct": -0.02
       },
       "_source": "WotLK row 2, built verbatim: 'Reduces the damage taken from all spells by 2%/4%/6%.' spell_damage_taken_pct is a FRACTION as a talent effect and NEGATIVE reduces. The outgoing version used low_health_damage_reduction_pct AND low_health_threshold_pct, which is a different talent entirely (Fiery Payback, in Fire) and put this class one node from a summing-threshold breach.",
       "connected_to": [
-        "mage_frost_permafrost"
+        "mage_frost_ice_floes"
       ]
     },
     {
@@ -300,18 +300,18 @@
       "name": "Cold as Ice",
       "description": "Reduces the cooldown of Cold Snap and Ice Barrier by 1/2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 0,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {
         "ability_mage_cold_snap_cooldown": 1,
         "ability_mage_ice_barrier_cooldown": 1
       },
       "_source": "WotLK row 3, NEW to our tree: 'Reduces the cooldown of your Cold Snap, Ice Barrier and Summon Water Elemental spells by 10%/20%.' Summon Water Elemental does not exist. The real talent requires Cold Snap, which connected_to reproduces.",
       "connected_to": [
-        "mage_frost_cold_snap"
+        "mage_frost_piercing_ice"
       ]
     },
     {
@@ -319,11 +319,11 @@
       "name": "Winter's Chill",
       "description": "Increases your Frost damage by 1/2/3/4/5%. Increases the critical strike chance of Frostbolt by 2/4/6/8/10%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -7,
+      "hex_y": -2,
       "effects": {
         "ability_mage_frostbolt_crit": 2,
         "frost_spell_damage": 0.01
@@ -341,7 +341,7 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 4, NEW to our tree: 'Gives your Ice Barrier spell a 50%/100% chance to freeze all enemies within 10 yds for 8 sec when it is destroyed.' DEPARTURE on the trigger - there is no event for an absorb shield being CONSUMED or an effect EXPIRING, so it fires when the barrier is CAST instead. A 1-turn stun rather than 8 seconds, because a stun that lands on cast rather than on break is far easier to arrange. The real talent requires Ice Barrier, which connected_to reproduces.",
@@ -372,7 +372,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "mage_ice_barrier"
@@ -390,7 +390,7 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "ability_mage_frostbolt_damage": 0.05,
@@ -409,7 +409,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -7,
       "hex_y": 2,
       "effects": {
         "frost_spell_damage": 0.01
@@ -432,7 +432,7 @@
       "effects": {},
       "_source": "WotLK row 4: 'Gives your Chill effects a 7%/15% chance to grant you the Fingers of Frost effect, which treats your next 2 spells as if the target were frozen.' DEPARTURE - nothing reads whether a target is frozen, so 'as if frozen' has no referent. What being frozen BUYS in the real game is Shatter's enormous crit bonus, so this grants crit chance directly - which is the same payoff by the only route the engine has. 'Next 2 spells' becomes a 2-turn window. The outgoing node had an EMPTY effects dict.",
       "connected_to": [
-        "mage_frost_arctic_winds"
+        "mage_frost_improved_cone_of_cold"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -490,7 +490,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "ability_mage_frostbolt_damage": 0.03,
@@ -509,7 +509,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "mage_deep_freeze"
@@ -530,16 +530,14 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "cryo_convert_frostbolt": 1,
         "unlock_ability": "mage_cryotherapy_stance"
       },
       "_source": "KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost rebuild of 5 Nov 2026 - same talent_id, effects, proc, values, tier, column, links and icon_id. NOT a WotLK talent. The whole branch was verified live before anything was touched: cryo_convert_frostbolt and cryo_convert_ice_lance are read at character.py:1928 and turn the mage's nukes into smart-heals; on_heal_cast and on_damage_cast are real triggers; smart_heal is a real payload; healing_done_pct inside a status effect is read at abilities.py:1661. This is the entry point of the healing branch and the reason the Cryotherapist works at all.",
-      "connected_to": [
-        "mage_cryotherapist_spirit_frost"
-      ],
+      "connected_to": [],
       "icon_id": "mage_cryotherapist_cryobolt",
       "_tuning": [
         "3 Dec 2026, Kyle: \"frostbolt needs to cost way way way more when it gets cryotherapy ... give cryotherapist a 'stance' ... Like a T0 talent\". Teaches the Cryotherapy stance (combat/forms.py); the heal only works in it."
@@ -559,9 +557,7 @@
         "cryo_convert_ice_lance": 1
       },
       "_source": "KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost rebuild of 5 Nov 2026 - same talent_id, effects, proc, values, tier, column, links and icon_id. NOT a WotLK talent. The whole branch was verified live before anything was touched: cryo_convert_frostbolt and cryo_convert_ice_lance are read at character.py:1928 and turn the mage's nukes into smart-heals; on_heal_cast and on_damage_cast are real triggers; smart_heal is a real payload; healing_done_pct inside a status effect is read at abilities.py:1661. The second entry point; both feed Spirit Frost.",
-      "connected_to": [
-        "mage_cryotherapist_spirit_frost"
-      ],
+      "connected_to": [],
       "icon_id": "mage_cryotherapist_cryolance"
     },
     {
@@ -572,12 +568,12 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 7,
       "hex_y": -4,
       "effects": {},
       "_source": "KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost rebuild of 5 Nov 2026 - same talent_id, effects, proc, values, tier, column, links and icon_id. NOT a WotLK talent. The whole branch was verified live before anything was touched: cryo_convert_frostbolt and cryo_convert_ice_lance are read at character.py:1928 and turn the mage's nukes into smart-heals; on_heal_cast and on_damage_cast are real triggers; smart_heal is a real payload; healing_done_pct inside a status effect is read at abilities.py:1661. Its effects dict is empty and all its work is in the proc, which is legitimate.",
       "connected_to": [
-        "mage_cryotherapist_cryotherapy"
+        "mage_cryotherapist_cryolance"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -602,14 +598,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 7,
       "hex_y": -2,
       "effects": {
         "healing_done": 0.05
       },
       "_source": "KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost rebuild of 5 Nov 2026 - same talent_id, effects, proc, values, tier, column, links and icon_id. NOT a WotLK talent. The whole branch was verified live before anything was touched: cryo_convert_frostbolt and cryo_convert_ice_lance are read at character.py:1928 and turn the mage's nukes into smart-heals; on_heal_cast and on_damage_cast are real triggers; smart_heal is a real payload; healing_done_pct inside a status effect is read at abilities.py:1661. Carries BOTH effects and a proc, which the engine supports and which this node is the clearest example of in the project.",
       "connected_to": [
-        "mage_cryotherapist_keystone"
+        "mage_cryotherapist_spirit_frost"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -627,15 +623,14 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 7,
       "hex_y": 0,
       "effects": {
         "healing_done": 0.1
       },
       "_source": "KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost rebuild of 5 Nov 2026 - same talent_id, effects, proc, values, tier, column, links and icon_id. NOT a WotLK talent. The whole branch was verified live before anything was touched: cryo_convert_frostbolt and cryo_convert_ice_lance are read at character.py:1928 and turn the mage's nukes into smart-heals; on_heal_cast and on_damage_cast are real triggers; smart_heal is a real payload; healing_done_pct inside a status effect is read at abilities.py:1661. The branch's keystone - the node that turns a Frost mage into a healer rather than a mage who sometimes heals.",
       "connected_to": [
-        "mage_cryotherapist_frozen_light",
-        "mage_cryotherapist_lesser_frozen_light"
+        "mage_cryotherapist_cryotherapy"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -658,7 +653,7 @@
       "effects": {},
       "_source": "KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost rebuild of 5 Nov 2026 - same talent_id, effects, proc, values, tier, column, links and icon_id. NOT a WotLK talent. The whole branch was verified live before anything was touched: cryo_convert_frostbolt and cryo_convert_ice_lance are read at character.py:1928 and turn the mage's nukes into smart-heals; on_heal_cast and on_damage_cast are real triggers; smart_heal is a real payload; healing_done_pct inside a status effect is read at abilities.py:1661. healing_done_pct inside a status effect is the status-channel healing key, read at abilities.py:1661 in PERCENTAGE POINTS - correct here, and NOT the same as healing_done, which is talent-channel only and would be dead in this position.",
       "connected_to": [
-        "mage_cryotherapist_icy_penance"
+        "mage_frost_improved_cone_of_cold"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -682,15 +677,15 @@
       "name": "Lesser Frozen Light",
       "description": "Your heals have a 33% chance per rank to grant Lesser Frozen Light for 2 turns, increasing your healing done by 10%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 7,
-      "hex_y": 2,
+      "hex_x": -1,
+      "hex_y": 0,
       "effects": {},
       "_source": "KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost rebuild of 5 Nov 2026 - same talent_id, effects, proc, values, tier, column, links and icon_id. NOT a WotLK talent. The whole branch was verified live before anything was touched: cryo_convert_frostbolt and cryo_convert_ice_lance are read at character.py:1928 and turn the mage's nukes into smart-heals; on_heal_cast and on_damage_cast are real triggers; smart_heal is a real payload; healing_done_pct inside a status effect is read at abilities.py:1661. The multi-rank sibling of Frozen Light, ranked by chance - which is the only thing a talent proc can scale with points.",
       "connected_to": [
-        "mage_cryotherapist_icy_penance"
+        "mage_frost_arctic_reach"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -717,14 +712,14 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 7,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "mage_icy_penance"
       },
       "_source": "KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost rebuild of 5 Nov 2026 - same talent_id, effects, proc, values, tier, column, links and icon_id. NOT a WotLK talent. The whole branch was verified live before anything was touched: cryo_convert_frostbolt and cryo_convert_ice_lance are read at character.py:1928 and turn the mage's nukes into smart-heals; on_heal_cast and on_damage_cast are real triggers; smart_heal is a real payload; healing_done_pct inside a status effect is read at abilities.py:1661. MANDATORY: the ONLY unlock for mage_icy_penance, which is requires_talent.",
       "connected_to": [
-        "mage_cryotherapist_frostfall"
+        "mage_cryotherapist_frozen_light"
       ],
       "icon_id": "mage_cryotherapist_icy_penance"
     },
@@ -736,13 +731,15 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 7,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "mage_frostfall"
       },
       "_source": "KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost rebuild of 5 Nov 2026 - same talent_id, effects, proc, values, tier, column, links and icon_id. NOT a WotLK talent. The whole branch was verified live before anything was touched: cryo_convert_frostbolt and cryo_convert_ice_lance are read at character.py:1928 and turn the mage's nukes into smart-heals; on_heal_cast and on_damage_cast are real triggers; smart_heal is a real payload; healing_done_pct inside a status effect is read at abilities.py:1661. MANDATORY: the ONLY unlock for mage_frostfall, which is requires_talent. It is the branch's capstone and the tree's tier-6 node, which is why the real Frost capstone Deep Freeze sits at tier 5.",
-      "connected_to": [],
+      "connected_to": [
+        "mage_cryotherapist_icy_penance"
+      ],
       "icon_id": "mage_cryotherapist_frostfall"
     },
     {
@@ -753,7 +750,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -9,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "mage_blizzard"
@@ -771,12 +768,14 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -7,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "mage_summon_water_elemental"
       },
-      "connected_to": [],
+      "connected_to": [
+        "mage_frost_chilled_to_the_bone"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]

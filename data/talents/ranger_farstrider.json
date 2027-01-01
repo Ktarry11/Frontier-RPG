@@ -35,17 +35,19 @@
       "name": "Blow the Horns!",
       "description": "Reduces the cooldown of Horn of War, Horn of Alacrity and Battle Screech by 1/2/3 turns.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -6,
+      "hex_x": -3,
+      "hex_y": 0,
       "effects": {
         "ability_ranger_horn_of_war_cooldown_pct": 0.12,
         "ability_ranger_horn_of_alacrity_cooldown_pct": 0.12,
         "ability_ranger_battle_screech_cooldown_pct": 0.12
       },
-      "connected_to": [],
+      "connected_to": [
+        "ranger_farstrider_survivalist"
+      ],
       "_source": "CoA over 2 ranks: 'Reduces the cooldown of Horn spells by -25%.' PORTS EXACTLY and is the clearest example of why this tree works: Horn of War, Horn of Alacrity and Battle Screech are already target_type 'party' ABILITIES in our data (abilities.py:2064 resolves 'party' to all living allies), so the talent modifies a real party aura instead of trying to BE one - which a talent effect can never do. CoA's own Blow the Horns! exists for exactly that purpose. Raised to 35% since the shared-cooldown clause ('All Ranger's Horn spells share a cooldown') has no mechanism and the three run independently. FRACTIONS where POSITIVE MEANS A REDUCTION. Was a pure scalar on our side."
     },
     {
@@ -89,11 +91,11 @@
       "name": "Survivalist",
       "description": "Reduces the cooldown of Survival Potion by 1/2/2 turns. Survival Potion heals for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -4,
+      "hex_x": -1,
+      "hex_y": -2,
       "effects": {
         "ability_ranger_survival_potion_cooldown_pct": 0.1,
         "ability_ranger_survival_potion_healing": 0.04
@@ -108,15 +110,13 @@
       "name": "Quel'dorei Poison",
       "description": "Your ranged attacks have a 35% chance to poison the target for 3 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -4,
+      "hex_x": -1,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "ranger_farstrider_cunning"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 12,
@@ -139,14 +139,14 @@
       "name": "Gutpiercer",
       "description": "Your attacks have a 25% chance to lower the target's resistances and leave them taking 4% more magic damage for 3 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -2,
+      "hex_x": -5,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "ranger_farstrider_survivalist"
+        "ranger_farstrider_cunning"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -172,11 +172,11 @@
       "name": "Forest Fighter",
       "description": "Reduces the cooldown of Woodland Arrow by 0/0/1 turns. Reduces the cooldown of Emerald Arrow by 0/1/1 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": 1,
+      "hex_y": -4,
       "effects": {
         "ability_ranger_woodland_arrow_cooldown_pct": 0.12,
         "ability_ranger_emerald_arrow_cooldown_pct": 0.12,
@@ -184,7 +184,7 @@
         "ability_ranger_emerald_arrow_damage": 0.03
       },
       "connected_to": [
-        "ranger_farstrider_windrunners_reach"
+        "ranger_farstrider_scavenger"
       ],
       "_source": "CoA: 'Your Skullpiercers or Emerald Arrows used with 5 stacks of Advantage now reduce the cooldown of Woodland Arrow by 5 sec.' The Advantage gate cannot be built (nothing reads a stack count) and there is no per-ability proc trigger, so the conditional cooldown reduction becomes a flat one on both arrows. Folded in CoA's War Falconer, which reduces Falcon's Call - an ability we do not have the positioning for. FRACTIONS where POSITIVE MEANS A REDUCTION. Was a pure scalar on our side."
     },
@@ -193,11 +193,11 @@
       "name": "War Falconer",
       "description": "Your pet deals 4/8/12% more damage. Your pet has 8/16/24% more armor.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": 3,
+      "hex_y": -2,
       "effects": {
         "pet_damage": 0.04,
         "pet_armor": 0.08
@@ -215,7 +215,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -247,7 +247,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "ability_ranger_falconstrike_crit": 3.0,
@@ -283,7 +283,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -305,7 +305,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "ability_ranger_thalassian_brand_damage": 0.22,
@@ -324,7 +324,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "damage_taken_pct": -0.02,
@@ -350,7 +350,7 @@
         "ranged_ap_from_agility_pct": 0.07
       },
       "connected_to": [
-        "ranger_farstrider_blow_the_horns"
+        "ranger_farstrider_quel_dorei_poison"
       ],
       "_source": "CoA over 2 ranks: 'Increases the range of your ranged abilities by 5 yds. In addition, your critical strike chance against Undead, Beasts, and Dragonkin is increased by 2%.' Range has no meaning here and NOTHING READS A CREATURE TYPE - no effect key or proc condition inspects a monster's family, which also killed Hunting Tactics' poison check and Brigand's weapon gates. So the crit becomes unconditional (doubled for the two ranks) and the range half is replaced by a real conversion: ranged_ap is in STAT_CONVERSION_TARGETS and agility in SOURCES. crit_chance_physical is PERCENTAGE POINTS; the conversion key is a FRACTION. Was a pure scalar on our side."
     },
@@ -381,7 +381,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "dot_damage": 0.05
@@ -433,7 +433,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -458,7 +458,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -480,7 +480,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 3,
       "hex_y": 6,
       "effects": {
         "ability_ranger_horn_of_war_cooldown_pct": 0.3,
@@ -528,7 +528,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "ranger_whipvine_arrow"

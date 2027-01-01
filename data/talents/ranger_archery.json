@@ -35,16 +35,18 @@
       "name": "Improved Serrated Shot",
       "description": "Serrated Shot deals 16% more damage. Serrated Shot lasts 2 turns longer.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -6,
+      "hex_x": -6,
+      "hex_y": -4,
       "effects": {
         "ability_ranger_serrated_shot_damage": 0.16,
         "ability_ranger_serrated_shot_duration": 2
       },
-      "connected_to": [],
+      "connected_to": [
+        "ranger_archery_devastating_shots"
+      ],
       "_source": "CoA: 'Increases the damage of Serrated Shot by 30%.' The damage ports exactly. The duration is added from CoA's A Quick Demise ('Auto shots have a 20% chance to extend Serrated Shot by 2 sec'), whose proc form cannot be built - no payload extends a LIVE effect's duration - but whose intent lands as a flat extension. THAT IS A REAL DAMAGE INCREASE on a dot, not a dilution: abilities.py:2777 derives per-turn damage from the ability's OWN base duration, so a talent extension adds TICKS at full value. Serrated Shot goes 3 -> 5 turns. SMALL INTEGER IN TURNS, so talent_ranks.spread() refuses to rank this node."
     },
     {
@@ -118,7 +120,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "ranger_archery_improved_serrated_shot"
+        "ranger_archery_neurotoxin_arrow"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -143,7 +145,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "ranger_archery_improved_serrated_shot"
+        "ranger_archery_neurotoxin_arrow"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -170,7 +172,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "crit_chance_physical": 2.0,
@@ -229,7 +231,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -312,7 +314,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "physical_damage": 0.03,
@@ -349,7 +351,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -403,7 +405,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "ability_ranger_poison_quiver_potency": 0.08,
@@ -420,18 +422,16 @@
       "name": "Neurotoxin Arrow",
       "description": "Stuns on you last 13/26/39% shorter. Neurotoxin Arrow deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -4,
+      "hex_x": -2,
+      "hex_y": -6,
       "effects": {
         "ability_ranger_neurotoxin_arrow_damage": 0.05,
         "stun_duration_reduction_pct": 0.13
       },
-      "connected_to": [
-        "ranger_archery_devastating_shots"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Shoot at an enemy's throat with a toxin-laced arrow, dealing Nature damage and silencing them for 1 sec. Duration increased by 1 sec per stack of Advantage.' The ability already exists in our data. THERE IS NO SILENCE OR INTERRUPT KEY anywhere in this engine - the same gap that killed Reaper's Sever and Brigand's Throatpunch - and The stacking effect itself is buildable (max_stacks is honoured) but NOTHING READS A STACK COUNT anywhere in this engine, so the per-stack scaling is dropped and the node lands on the flat value CoA's typical stack count comes to. So the node becomes a damage boost plus the one crowd-control key that IS read: stun_duration_reduction_pct, checked solely against is_stun effects (status_effects.py:699), which inverts CoA's direction but is the only CC mechanic available. BOTH KEYS ARE FRACTIONS - I authored stun_duration_reduction_pct as percentage points on Chronomancer's Timemage and audit_talents caught it as 1000%; there is no way to infer the convention from the name."
     },
     {
@@ -442,7 +442,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {},
       "connected_to": [

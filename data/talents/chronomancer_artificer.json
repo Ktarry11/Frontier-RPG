@@ -68,16 +68,18 @@
       "name": "Hyperwand",
       "description": "Your critical strikes deal 5/10/15% more damage. Shatter Echo deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": 4,
+      "hex_y": -2,
       "effects": {
         "ability_chronomancer_shatter_echo_damage": 0.05,
         "crit_damage_pct": 0.05
       },
-      "connected_to": [],
+      "connected_to": [
+        "chronomancer_artificer_melt_reality_unlock"
+      ],
       "_source": "CoA: 'Increases the damage and critical damage of your Shatter Echo by 30%.' The damage half is per-ability and exact. There is no per-ability critical-damage key paired with a per-ability damage key (crit_damage is global or by school), so the crit half becomes crit_damage_pct at a lower value, since it now applies to everything. crit_damage_pct is read at abilities.py:1438 and is a FRACTION. Was a pure scalar on our side."
     },
     {
@@ -123,15 +125,13 @@
       "name": "Temporal Convergence",
       "description": "Your ranged attacks have a 40% chance to reset the cooldown of Wand of Time.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "chronomancer_artificer_wand_expert"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 13,
@@ -168,7 +168,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -193,14 +193,14 @@
       "name": "Erode Armaments",
       "description": "Your ranged attacks have a 40% chance to sap the target's weapons, reducing the damage they deal for 2 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": -2,
+      "hex_x": 0,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "chronomancer_artificer_melt_reality_unlock"
+        "chronomancer_artificer_wand_expert"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -388,7 +388,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "chronomancer_paradox_cannon"
@@ -433,7 +433,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "ability_chronomancer_unstable_chronoglass_cooldown_pct": 0.17
@@ -451,7 +451,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "ability_chronomancer_shatter_echo_damage": 0.05,
@@ -470,7 +470,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "spell_damage": 0.03,

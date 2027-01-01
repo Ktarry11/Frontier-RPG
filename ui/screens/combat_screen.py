@@ -1370,7 +1370,12 @@ class CombatScreen(BaseScreen):
             elif not ok:
                 self.message_log.append(f"{consumable.name} needs an enemy to throw it at.")
             return ok
-        return consumable.use(actor, self.message_log, party=self._bandage_party(consumable))
+        # the whole party goes with it: a Storied item that heals "everyone in your party" only healed whoever used it (1 Jan 2027)
+        party = [a for a in engine.living_allies() if a not in engine.pets] if engine is not None else None
+        ok = consumable.use(actor, self.message_log, party=self._bandage_party(consumable) or party)
+        if not ok:
+            self.message_log.append(consumable.why_not(in_a_fight=True))
+        return ok
 
     def _used_up(self, actor, consumable):
         """The last of a stack comes off every bar it's on and out of the bags: two people can share one stack."""

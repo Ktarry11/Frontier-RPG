@@ -361,11 +361,11 @@
       "name": "Holy Tempest",
       "description": "Righteous Tempest splashes 40% of its damage onto up to 3 nearby enemies.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": 0,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
         "templar_crusader_tyrs_blessing"
@@ -468,16 +468,16 @@
       "name": "Whirling Tempest",
       "description": "Increases your haste by 3/6/9%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 2,
+      "hex_x": -2,
+      "hex_y": 0,
       "effects": {
         "haste": 3
       },
       "connected_to": [
-        "templar_crusader_holy_tempest"
+        "templar_crusader_tyrs_blessing"
       ],
       "_source": "CoA verbatim: 'While Righteous Tempest is active you gain 20% increased movement speed.' MOVEMENT SPEED IS NOT MODELLED and there is no 'while active' gate either. Rerouted to haste, which is what speed means in a turn-based fight - acting more often. NOT a faithful copy and flagged as such."
     },
@@ -534,7 +534,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "ability_templar_righteous_lunge_crit": 2,
@@ -557,7 +557,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -588,7 +588,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "ability_templar_scarlet_hammer_damage": 0.27,

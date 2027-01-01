@@ -104,11 +104,11 @@
       "name": "Bane of Witches",
       "description": "Heartseeking Bolt leaves you dealing 10% more damage for 3 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -4,
+      "hex_x": -3,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "witch_hunter_boltslinger_mechanized_crossbows"
@@ -139,11 +139,11 @@
       "name": "One Shot",
       "description": "Increases the critical strike chance of Heartseeking Bolt by 4/8/12%.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -4,
+      "hex_x": 1,
+      "hex_y": -2,
       "effects": {
         "ability_witch_hunter_heartseeking_bolt_crit": 4.0
       },
@@ -176,11 +176,11 @@
       "name": "Kingdom Hearts",
       "description": "Heartseeking Bolt returns 20 Focus.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 3,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "witch_hunter_boltslinger_heartless"
@@ -204,11 +204,11 @@
       "name": "Neverending Pursuit",
       "description": "Critical strikes with Damnation refund 40 Focus.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -4,
+      "hex_x": 3,
+      "hex_y": 4,
       "effects": {},
       "connected_to": [
         "witch_hunter_boltslinger_arbalist"
@@ -232,14 +232,14 @@
       "name": "Strafing Shot",
       "description": "Your critical strikes splash 25% of the damage onto up to 3 nearby enemies as shadow damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": 5,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_hunter_boltslinger_bane_of_witches"
+        "witch_hunter_boltslinger_arbalist"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -268,14 +268,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_witch_hunter_heartseeking_bolt_damage": 0.04,
         "ability_witch_hunter_damnation_damage": 0.04
       },
       "connected_to": [
-        "witch_hunter_boltslinger_one_shot"
+        "witch_hunter_boltslinger_crossbow_expert"
       ],
       "_source": "CoA: 'Damage dealt by Heartseeking Bolt and Damnation is increased by 15%, doubled against Undead or Demons or enemies affected by Shadow Trap.' The doubling is dropped: no effect key reads the target's creature type, and none reads whether it carries a specific debuff. CoA's base 15% kept rather than splitting the difference, since the condition is what the doubling was priced for."
     },
@@ -284,16 +284,16 @@
       "name": "Tormenting the Tormented",
       "description": "Increases the critical strike chance of Tormentor by 4/8/12%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": -4,
       "effects": {
         "ability_witch_hunter_tormentor_crit": 4
       },
       "connected_to": [
-        "witch_hunter_boltslinger_crossbow_expert"
+        "witch_hunter_boltslinger_heartless"
       ],
       "_source": "CoA: 'Level 50 Passive. Your Tormentor can now critically strike.' Whether a DoT's ticks can crit is an engine-wide rule rather than a per-character bonus, so there is nothing for a talent effect to set. Rebuilt as crit chance on the ability, which is the same intent - make Tormentor's damage swing - through a key that is live."
     },
@@ -302,11 +302,11 @@
       "name": "Witching Bolt",
       "description": "Increases the critical strike chance of Damnation by 4/8/12%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -2,
+      "hex_x": -1,
+      "hex_y": 4,
       "effects": {
         "ability_witch_hunter_damnation_crit": 4
       },
@@ -320,17 +320,17 @@
       "name": "Enchanted Bolts",
       "description": "Increases your spell damage by 2/4/6%. Your attacks ignore 3/6/9% of an enemy's armor.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -2,
+      "hex_x": -3,
+      "hex_y": -4,
       "effects": {
         "spell_damage": 0.02,
         "armor_penetration_pct": 3
       },
       "connected_to": [
-        "witch_hunter_boltslinger_kingdom_hearts"
+        "witch_hunter_boltslinger_rapid_reload"
       ],
       "_source": "CoA verbatim: 'Increases your Magic damage dealt by 5% and your Armor penetration by 10%.' armor_penetration_pct takes percentage POINTS while spell_damage beside it is a fraction, which is exactly the kind of pairing that ships at 100x or 1/100th if taken on trust."
     },
@@ -342,7 +342,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -377,7 +377,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "ability_witch_hunter_witchbane_damage": 0.04
@@ -392,17 +392,17 @@
       "name": "Resourceful Pursuit",
       "description": "Tormentor and Damnation cost 7/14/21% less.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -5,
+      "hex_y": -4,
       "effects": {
         "ability_witch_hunter_tormentor_cost_pct": 0.07,
         "ability_witch_hunter_damnation_cost_pct": 0.07
       },
       "connected_to": [
-        "witch_hunter_boltslinger_tormenting_the_tormented"
+        "witch_hunter_boltslinger_mechanized_crossbows"
       ],
       "_source": "CoA verbatim but for the resource: 'Reduces the Rage cost of Tormentor and Damnation by -20%.' The previous tree used the FLAT _cost keys (3 Focus), which is a different and much smaller thing on a 100-point pool."
     },
@@ -411,16 +411,16 @@
       "name": "Bringing the Law",
       "description": "Increases the critical strike chance of Shadowblast by 4/8/12%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 0,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {
         "ability_witch_hunter_shadowblast_crit": 4
       },
       "connected_to": [
-        "witch_hunter_boltslinger_witching_bolt"
+        "witch_hunter_boltslinger_resourceful_pursuit"
       ],
       "_source": "CoA verbatim. Shadowblast is the filler shot, so crit on it feeds Strafing Shot's splash at tier 2."
     },
@@ -432,7 +432,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -468,11 +468,11 @@
       "name": "Evasive",
       "description": "Twilight Frenzy leaves you taking 20% less damage for 2 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 2,
+      "hex_x": 5,
+      "hex_y": 4,
       "effects": {},
       "connected_to": [
         "witch_hunter_boltslinger_arbalest_mastery"
@@ -503,17 +503,17 @@
       "name": "Escape Artist",
       "description": "Reduces the cooldown of Vault by 0/1/1 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 2,
+      "hex_x": 3,
+      "hex_y": 0,
       "effects": {
         "ability_witch_hunter_vault_cooldown": 0.34,
         "dodge": 1.0
       },
       "connected_to": [
-        "witch_hunter_boltslinger_relentless"
+        "witch_hunter_boltslinger_kingdom_hearts"
       ],
       "_source": "CoA verbatim but for the resource: 'Your Daring Escape now resets the cooldown of Vault and generates 10 Rage.' Rage -> Focus. on_cast rather than on_damage_cast, because Daring Escape is a self buff and deals no damage - filtering a damage trigger to it would have been a proc that never fired, which is the quiet way this kind of node dies.",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -526,7 +526,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "haste": 2,
@@ -542,11 +542,11 @@
       "name": "Hunter's Cadence",
       "description": "Your damage over time effects deal 3/6/9% more damage.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 2,
+      "hex_x": -5,
+      "hex_y": 0,
       "effects": {
         "dot_damage": 0.03
       },
@@ -560,16 +560,16 @@
       "name": "Contract Killing",
       "description": "Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 4,
+      "hex_x": 1,
+      "hex_y": 2,
       "effects": {
         "all_damage": 0.02
       },
       "connected_to": [
-        "witch_hunter_boltslinger_evasive"
+        "witch_hunter_boltslinger_relentless"
       ],
       "_source": "CoA: 'Increases damage dealt against enemies above 75% health and below 35% health by 15%.' Both windows are recipient-health conditions on DAMAGE, and the only recipient-health key in the engine is low_health_healing_pct, which is heal-side. So the condition is dropped and 15% cut to 10% for applying to everything - CoA's version misses the middle of a health bar entirely, which is most of a boss fight."
     },
@@ -578,11 +578,11 @@
       "name": "Heavy Crossbows",
       "description": "Increases the damage of Darkslayer by 27%, and your Heartseeking Bolt and Darkslayer have a 25% chance to strike again.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 4,
+      "hex_x": 3,
+      "hex_y": 2,
       "effects": {
         "ability_witch_hunter_darkslayer_damage": 0.09
       },
@@ -609,7 +609,7 @@
       "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "ability_witch_hunter_pavise_duration": 1,
@@ -625,11 +625,11 @@
       "name": "Slayer",
       "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 4,
+      "hex_x": -5,
+      "hex_y": 2,
       "effects": {
         "crit_chance_physical": 1
       },
@@ -646,7 +646,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -682,7 +682,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "witch_hunter_witching_shroud"
@@ -707,7 +707,7 @@
         "unlock_ability": "witch_hunter_heartseeking_bolt"
       },
       "connected_to": [
-        "witch_hunter_boltslinger_neverending_pursuit"
+        "witch_hunter_boltslinger_strafing_shot"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "witch_hunter_heartseeking_bolt"
@@ -720,7 +720,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_rearmament"
@@ -739,7 +739,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "witch_hunter_collect_bounty"
@@ -758,7 +758,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_grimshade_arbalest"

@@ -306,11 +306,11 @@
       "name": "Pilfering",
       "description": "Increases the damage of Dirty Blades by 9%, and your attacks have a 30% chance to heal you for 20% of the damage dealt.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 0,
-      "hex_y": 2,
+      "hex_y": 4,
       "effects": {
         "ability_ranger_dirty_blades_potency": 0.03
       },
@@ -352,16 +352,16 @@
       "name": "Marked for Death",
       "description": "You deal 6/12/18% more damage to enemies below 35% health.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 0,
-      "hex_y": 4,
+      "hex_y": 2,
       "effects": {
         "low_health_damage_pct": 0.06
       },
       "connected_to": [
-        "ranger_brigand_pilfering"
+        "ranger_brigand_ambuscade"
       ],
       "_source": "CoA: 'While you have daggers equipped, direct critical strikes on enemies below 35% health now have a chance to allow the use of abilities as if you were in Elude for 5 seconds.' CoA gates this on a weapon type (polearm or daggers). NOTHING READS WEAPON TYPE anywhere in this engine, and there is no off-hand damage key either, so the condition is dropped and the node priced for the unconditional version. Eleven of Brigand's 39 CoA talents carry such a gate. 'As if you were in Elude' has no mechanism either - nothing grants a pseudo-state that other abilities test. What survives is the execute framing, built with low_health_damage_pct (the key added 6 Nov 2026 for the 48 CoA talents across 18 classes worded this way). THIS NODE DOES NOT SET low_health_threshold_pct: Archery's One Shot, One Kill owns it for the whole class at CoA's 20%, that key SUMS across talents, and a character can spend in several Ranger trees - a second setter would push the window to 40%. Asserted in main() and enforced class-wide by tools/qa_summing_thresholds.py. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"

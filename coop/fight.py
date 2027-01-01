@@ -368,7 +368,8 @@ class HostFight:
             if where not in ("hotbar", "extra") or not 0 <= slot < len(bar):
                 return
             item = bar[slot]
-            before = getattr(item, "quantity", 0)
+            left = "charges" if getattr(item, "storied", None) else "quantity"          # a Storied one is never used up, it runs out of charges
+            before = getattr(item, left, 0)
             if screen._picks_who(item):                      # a bandage: they've picked who it's for
                 target = self.by_num(msg.get("target")) if msg.get("target") is not None else None
                 if target is None:
@@ -378,7 +379,7 @@ class HostFight:
                 screen._use_extra_slot(slot)
             else:
                 screen._use_hotbar_slot(slot)
-            spent = before - getattr(item, "quantity", before)
+            spent = before - getattr(item, left, before)
             if spent > 0:
                 key = (actor._coop_slot, where, slot)
                 self.used.setdefault(peer.id, {})

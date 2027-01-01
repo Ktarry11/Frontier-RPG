@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "threat_generation_pct": -0.1
@@ -50,7 +50,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "all_ability_cost_pct": 0.01,
@@ -70,7 +70,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "ability_mage_arcane_explosion_damage": 0.03,
@@ -90,7 +90,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "armor_from_intellect_pct": 0.5
@@ -108,7 +108,7 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "fire_resistance": 10,
@@ -131,7 +131,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_mage_arcane_explosion_damage": 0.02,
@@ -151,7 +151,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 1: 'Gives you a 2%-10% chance of entering a Clearcasting state after any damage spell hits a target. The Clearcasting state reduces the mana cost of your next damage spell by 100%.' Built with the real chance curve and the real Clearcasting name. 'Next spell' becomes a 2-turn window, at 40% rather than 100%, because a window is more generous than a single cast. MIND THE FLIP: all_ability_cost_pct is PERCENTAGE POINTS inside a status effect and a FRACTION as a talent effect. It is Arcane Potency's trigger in the real tree.",
@@ -182,14 +182,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "spirit_pct": 4
       },
       "_source": "WotLK row 1, NEW to our tree, built verbatim: 'Increases your total Spirit by 4%/7%/10%.' spirit_pct is PERCENTAGE POINTS, read off `bonuses` at character.py and divided by 100.",
       "connected_to": [
-        "mage_arcane_arcane_concentration"
+        "mage_arcane_arcane_stability"
       ]
     },
     {
@@ -200,14 +200,14 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "mage_focus_magic"
       },
       "_source": "WotLK row 1, NEW to our tree: 'Increases the target's chance to critically hit with spells by 3%. When the target critically hits, the caster gains 3% spell crit for 10 sec.' DEPARTURE on the source only - A TALENT EFFECT CAN NEVER REACH AN ALLY and no trigger reports an ally's crit, so it fires on the MAGE'S OWN crit. But the real talent's SHAPE is a proc, so it is built as one rather than flattened: the real 3% for the real 10 seconds (3 turns), self-sustaining off your own crits exactly as the real version self-sustains off the target's.",
       "connected_to": [
-        "mage_arcane_arcane_concentration"
+        "mage_arcane_arcane_stability"
       ],
       "_tuning": [
         "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches mage_focus_magic."
@@ -218,11 +218,11 @@
       "name": "Arcane Shielding",
       "description": "Mana Shield is 15/30% stronger.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -2,
+      "hex_x": -3,
+      "hex_y": 0,
       "effects": {
         "ability_mage_mana_shield_potency": 0.15
       },
@@ -236,11 +236,11 @@
       "name": "Improved Counterspell",
       "description": "Reduces the cooldown of Counterspell by 1/2 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": -3,
+      "hex_y": 2,
       "effects": {
         "ability_mage_counterspell_cooldown": 1
       },
@@ -257,7 +257,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "mage_presence_of_mind"
@@ -275,7 +275,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "mana_regen_while_casting": 0.17
@@ -294,7 +294,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "low_health_damage_pct": 0.04
@@ -312,7 +312,7 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "intellect_pct": 3.0
@@ -327,17 +327,17 @@
       "name": "Prismatic Cloak",
       "description": "Reduces all damage you take by 2/4/6%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": -3,
+      "hex_y": -2,
       "effects": {
         "damage_taken_pct": -0.02
       },
       "_source": "WotLK row 3, NEW to our tree: 'Reduces all damage taken by 2%/4%/6% and reduces the fade time of your Invisibility spell.' The mitigation half is built verbatim; Invisibility does not exist. damage_taken_pct is read RAW on both sides.",
       "connected_to": [
-        "mage_arcane_arcane_shielding"
+        "mage_arcane_magic_absorption"
       ]
     },
     {
@@ -348,7 +348,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "spell_damage": 0.01,
@@ -364,15 +364,15 @@
       "name": "Arcane Potency",
       "description": "Presence of Mind increases your spell critical strike chance by 15% per rank for 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 0,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 3: 'Increases the critical strike chance of your next damaging spell by 15%/30% after gaining Clearcasting or casting Presence of Mind.' Built as the real PROC rather than flattened into permanent crit, because the real talent's shape is a trigger and a window. The Presence-of-Mind half is exact via ability_filter; the Clearcasting half cannot be built, since nothing reads whether the ACTOR carries a specific buff. 'Next spell' becomes a 2-turn window - nothing consumes a buff on use - and the payload is the real 30%, not rank-scaled, because a proc's payload does not scale with points. The real talent requires Presence of Mind, reproduced.",
       "connected_to": [
-        "mage_arcane_presence_of_mind"
+        "mage_arcane_arcane_fortitude"
       ],
       "proc": {
         "trigger": "on_cast",
@@ -404,7 +404,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 4, NEW to our tree: 'When your Mana Shield, Frost Ward, Fire Ward, or Ice Barrier absorbs damage your spell damage is increased by 5%-15% for 10 sec.' DEPARTURE on the trigger - there is no event for an absorb being consumed - so it fires when the shield is CAST. The two real shields are in the filter. 10 seconds is 3 turns. NOTE the stat_mod is damage_dealt_pct in PERCENTAGE POINTS: spell_damage would be SILENT DEAD DATA here, because it is read through the talent channel and a status effect's stat_mods go to get_status_stat_mod.",
@@ -441,7 +441,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "spell_power_from_intellect_pct": 0.03
@@ -456,11 +456,11 @@
       "name": "Netherwind Presence",
       "description": "Increases your haste by 2/4/6%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 2,
+      "hex_x": -5,
+      "hex_y": 0,
       "effects": {
         "haste": 2.0
       },
@@ -506,7 +506,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "crit_damage_spell": 0.2
@@ -524,7 +524,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "mage_arcane_barrage"
@@ -545,12 +545,14 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "mage_arcane_power"
       },
-      "connected_to": [],
+      "connected_to": [
+        "mage_arcane_mind_mastery"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     },
     {
@@ -566,7 +568,9 @@
       "effects": {
         "unlock_ability": "mage_slow"
       },
-      "connected_to": [],
+      "connected_to": [
+        "mage_arcane_arcane_meditation"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]

@@ -21,7 +21,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "crit_chance_spell_from_spirit_pct": 0.05
@@ -37,7 +37,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "spirit_pct": 5.0
@@ -54,7 +54,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "ability_pyromancer_kindle_cost_pct": 0.05,
@@ -68,16 +68,18 @@
       "name": "Spirit of Fire",
       "description": "Inferno Barrier and Volcanic Shell last 1 turn longer.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -6,
+      "hex_x": -6,
+      "hex_y": -2,
       "effects": {
         "ability_pyromancer_inferno_barrier_duration": 1,
         "ability_pyromancer_volcanic_shell_duration": 1
       },
-      "connected_to": [],
+      "connected_to": [
+        "pyromancer_flameweaving_lifebinders_fire"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the effectiveness of your absorption effects by 20%.' Doubled for the two ranks. THERE IS NO GLOBAL ABSORB-SCALING KEY: my first draft invented absorb_effectiveness_pct, which audit_talents rejected as read by no engine code. shield_pct and absorb_pct_max_health are PAYLOAD fields on a proc, not character stats, so the only live way to scale an absorb is per-ability through ability_*_potency - which is what Phoenix Dive uses at tier 3. Written out across the spec's two other absorbs, Inferno Barrier and Volcanic Shell, so the three absorb nodes cover different abilities rather than stacking on one."
     },
     {
@@ -88,7 +90,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "healing_power_pct": 4
@@ -101,15 +103,13 @@
       "name": "Soothing Flames",
       "description": "Kindle and Cinderheart leave a lingering warmth, healing the target over 2 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "pyromancer_flameweaving_fiery_faith"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 33,
@@ -137,7 +137,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
@@ -169,11 +169,11 @@
       "name": "Concentrated Fire",
       "description": "Cleansing Flames heals for 4/8/12% more. Cleansing Flames deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": 0,
       "effects": {
         "ability_pyromancer_cleansing_flames_healing": 0.04,
         "ability_pyromancer_cleansing_flames_damage": 0.04
@@ -191,7 +191,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
@@ -220,13 +220,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "ability_pyromancer_ember_touch_crit": 4
       },
       "connected_to": [
-        "pyromancer_flameweaving_spirit_of_fire"
+        "pyromancer_flameweaving_soothing_flames"
       ],
       "_source": "CoA verbatim: 'Increases the critical strike chance of Ember Touch by 10%.' Ports exactly - Ember Touch exists in Frontier. ability_*_crit is a PERCENT."
     },
@@ -238,7 +238,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_pyromancer_inferno_barrier_cooldown_pct": 0.1,
@@ -254,14 +254,14 @@
       "name": "Lifebinder's Fire",
       "description": "Your heals stoke the fire, raising your healing done by 3% per stack for 3 turns, stacking 5 times.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -2,
+      "hex_x": -6,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "pyromancer_flameweaving_rekindle"
+        "pyromancer_flameweaving_fiery_faith"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -286,14 +286,14 @@
       "name": "Ashen Priest",
       "description": "Your critical heals restore mana.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": -2,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "pyromancer_flameweaving_concentrated_fire"
+        "pyromancer_flameweaving_scorching_spirit"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -315,7 +315,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_pyromancer_kindle_cost_pct": 0.07,
@@ -331,11 +331,11 @@
       "name": "Burning Crescendo",
       "description": "Phoenix Egg heals for 7/14/21% more.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 0,
+      "hex_x": 0,
+      "hex_y": 2,
       "effects": {
         "ability_pyromancer_phoenix_egg_healing": 0.07
       },
@@ -352,7 +352,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "ability_pyromancer_phoenix_dive_duration": 1
@@ -367,16 +367,16 @@
       "name": "Lucifron's Rage",
       "description": "Increases your spell damage by 3/6/9%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 0,
+      "hex_x": -2,
+      "hex_y": -2,
       "effects": {
         "spell_damage": 0.03
       },
       "connected_to": [
-        "pyromancer_flameweaving_sageweaving"
+        "pyromancer_flameweaving_ashen_priest"
       ],
       "_source": "CoA verbatim: 'Effective healing done by your Phoenix now causes allies to deal additional Fire damage with all attacks for 6 seconds.' A TALENT CANNOT GIVE ALLIES A DAMAGE BONUS, and a proc cannot apply an effect to allies either - apply_effect reaches the caster or the trigger's target only. So the damage lands on the Pyromancer and the description says 'your own'. There is no per-school damage key, so Fire becomes spell_damage; this spec casts almost nothing else.",
       "_classic_cap": "28 Nov 2026: spell_damage 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
@@ -386,11 +386,11 @@
       "name": "Offering of Executus",
       "description": "Phoenix Egg splashes 50% of its healing across up to 3 of the worst-off allies.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": 0,
+      "hex_x": 4,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
         "pyromancer_flameweaving_cinderheart_unlock"
@@ -417,13 +417,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "pyromancer_kaels_command"
       },
       "connected_to": [
-        "pyromancer_flameweaving_burning_crescendo"
+        "pyromancer_flameweaving_unfathomably_hot"
       ],
       "_source": "CoA verbatim: 'Command your Phoenix to go dormant for 10 sec. While dormant, it radiates healing to nearby allies every 2 sec.' LOAD-BEARING UNLOCK: pyromancer_kaels_command carries requires_talent, so without this node it is unobtainable forever. It is also target_type 'party', so the radiated healing genuinely reaches every living ally. Kept at tier 4 exactly where the shipped tree had it, preserving Pyromancer's 4/5/6 pattern."
     },
@@ -432,16 +432,16 @@
       "name": "Neltharion's Resolve",
       "description": "Stuns on you last 13/26/39% shorter.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 2,
+      "hex_x": 6,
+      "hex_y": 0,
       "effects": {
         "stun_duration_reduction_pct": 0.13
       },
       "connected_to": [
-        "pyromancer_flameweaving_burning_crescendo"
+        "pyromancer_flameweaving_cinderheart_unlock"
       ],
       "_source": "CoA verbatim: 'Place Neltharion's resolve on all party members, warding them against fear. The next fear effect used against the target will fail, using up the ward.' THERE IS NO FEAR KEY AND NO WARD MECHANISM - a one-shot immunity that consumes itself has no equivalent, cc_immune is permanent while it lasts, and a talent cannot reach allies. Frontier HAS Neltharion's Resolve as an ability and it is not gated. Re-pointed at the one crowd-control key that exists, stun_duration_reduction_pct, read solely against effects flagged is_stun. A FRACTION where POSITIVE reduces. NOT a faithful copy - fear and stun are different things - and flagged as such."
     },
@@ -450,16 +450,16 @@
       "name": "Unfathomably Hot!",
       "description": "Cleansing Flames heals for 5/10/15% more.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 2,
+      "hex_x": -6,
+      "hex_y": 0,
       "effects": {
         "ability_pyromancer_cleansing_flames_healing": 0.05
       },
       "connected_to": [
-        "pyromancer_flameweaving_phoenix_dive_mastery"
+        "pyromancer_flameweaving_spirit_of_fire"
       ],
       "_source": "CoA verbatim: 'Each tick of Cleansing Flames now generates 5 additional Heat.' Heat does not exist, so there is nothing to generate. Rerouted to the healing of the same ability, stacking with Concentrated Fire at tier 1 - which is what more Heat would have been spent on."
     },
@@ -471,7 +471,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "pyromancer_sunstrider_array"
@@ -489,7 +489,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -515,7 +515,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -6,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "pyromancer_roaring_pyre",
@@ -534,13 +534,13 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
       },
       "connected_to": [
-        "pyromancer_flameweaving_offering_of_executus"
+        "pyromancer_flameweaving_concentrated_fire"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
     },
@@ -552,7 +552,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "pyromancer_cindergrip"
@@ -571,7 +571,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "pyromancer_cinderheart"
@@ -590,13 +590,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "pyromancer_essence_of_malygos"
       },
       "connected_to": [
-        "pyromancer_flameweaving_offering_of_executus"
+        "pyromancer_flameweaving_neltharions_resolve"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "pyromancer_essence_of_malygos"
@@ -609,13 +609,16 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {
         "heal_threat_reduction_pct": 0.1
       },
       "icon_id": "priest_discipline_silent_resolve",
-      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py",
+      "connected_to": [
+        "pyromancer_flameweaving_from_the_ashes"
+      ]
     }
   ]
 }

@@ -53,17 +53,19 @@
       "name": "Uniting Voice",
       "description": "Reduces the cooldown of Ancestral Roar by 1/1/2 turns. Reduces the cooldown of Warband by 1/2/4 turns. Ancestral Roar heals for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -6,
+      "hex_x": -5,
+      "hex_y": 0,
       "effects": {
         "ability_barbarian_ancestral_roar_cooldown_pct": 0.12,
         "ability_barbarian_warband_cooldown_pct": 0.12,
         "ability_barbarian_ancestral_roar_healing": 0.04
       },
-      "connected_to": [],
+      "connected_to": [
+        "barbarian_ancestry_ancestral_wisdom"
+      ],
       "_source": "CoA: 'Casting Ancestral Roar now increases haste of party and raid members by 5% for 20 sec. Does not stack with similar effects. Critical strikes extend the duration of the buff by 1 sec.' THE PARTY HASTE IS REAL BUT NOT FROM A TALENT - a talent effect can never reach an ally. barbarian_ancestral_fury and barbarian_warband already carry party haste and healing as target_type 'party' ABILITIES (abilities.py:2064 resolves 'party' to all living allies), so this talent does what a talent can: make them available more often. The extend-on-crit clause cannot be built either - no payload extends a LIVE effect's duration. Ancestral Roar is effect_type heal, so its buff takes ability_<id>_HEALING; _damage on a heal does nothing while passing every check. Was a pure scalar on our side."
     },
     {
@@ -89,11 +91,11 @@
       "name": "Ancestral Wisdom",
       "description": "Ancestral Fury and Frozen Blades are 12/24/36% stronger. Reduces the cooldown of Splash Zone and Clanlord's Totem by 1/3/4 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "ability_barbarian_ancestral_fury_potency": 0.12,
         "ability_barbarian_frozen_blades_potency": 0.12,
@@ -110,11 +112,11 @@
       "name": "Icebound Ancestry",
       "description": "Increases the critical strike chance of Breath of the North, Hodir's Wrath and Frozen Tankard by 3/6/9%.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -4,
+      "hex_x": 1,
+      "hex_y": -2,
       "effects": {
         "ability_barbarian_breath_of_the_north_crit": 3.0,
         "ability_barbarian_hodirs_wrath_crit": 3.0,
@@ -130,14 +132,14 @@
       "name": "Cold Brew",
       "description": "Your critical strikes restore 12 Energy.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -2,
+      "hex_x": 5,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "barbarian_ancestry_ice_cold_bubbles"
+        "barbarian_ancestry_frost_giants_fury"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -155,17 +157,17 @@
       "name": "The Spins",
       "description": "Your pet deals 4/8/12% more damage. Your pet has 5/10/15% more health.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -2,
+      "hex_x": -1,
+      "hex_y": -4,
       "effects": {
         "pet_damage": 0.04,
         "pet_health": 0.05
       },
       "connected_to": [
-        "barbarian_ancestry_ancestral_wisdom"
+        "barbarian_ancestry_drinking_frenzy"
       ],
       "_source": "CoA: 'Casting Keg Smash now causes your Honored Ancestor to perform an Ancestral Whirl attack upon nearby enemies.' Barbarian genuinely summons - barbarian_ancestors_call is a real summon_pet ability - so pet_damage/pet_health/pet_armor are legal keys here, which tools/qa_pet_keys.py exists to police after Witch Doctor Shadow Hunting shipped three on a class that summons nothing. But PETS NEVER FIRE PROCS (no fire_proc_trigger anywhere in entities/pet.py), nothing reads a live pet count, and no proc can apply an effect to a pet, so the Honored Ancestor's own behaviour cannot be changed - only its scaling. So an ancestor that mimics your abilities cannot be built, and the node becomes flat pet scaling - the same intent (your ancestor matters more) through the only keys that reach it. Folded in CoA's Drunken Frenzy ('Unbridled Rage now increases your Honored Ancestor's Physical damage by 15%') and Ale of The God-King's empowerment, both of which fail the same way. Both FRACTIONS. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: pet_health 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -175,11 +177,11 @@
       "name": "Liquid Courage",
       "description": "Reduces all damage you take by 2/4/6%. Increases your maximum health by 3/6/9%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 0,
+      "hex_x": 3,
+      "hex_y": -2,
       "effects": {
         "damage_taken_pct": -0.02,
         "max_health_pct": 0.03
@@ -194,14 +196,14 @@
       "name": "Blind Stupor",
       "description": "Your attacks have a 35% chance to daze the target, weakening their attacks for 4 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 0,
+      "hex_x": -5,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "barbarian_ancestry_cold_brew"
+        "barbarian_ancestry_trip_to_the_alehouse"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -229,7 +231,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -260,7 +262,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "ability_barbarian_unbridled_rage_cooldown_pct": 0.12,
@@ -279,7 +281,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "ability_barbarian_ramhorn_rage_cooldown_pct": 0.13,
@@ -301,7 +303,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "ability_barbarian_war_cry_cooldown_pct": 0.13,
@@ -321,7 +323,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "armor_pct": 3,
@@ -339,11 +341,11 @@
       "name": "Ice Cold Bubbles",
       "description": "Increases your Frost damage by 2/4/6%. Frozen Tankard deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -4,
+      "hex_x": -3,
+      "hex_y": 0,
       "effects": {
         "frost_spell_damage": 0.02,
         "ability_barbarian_frozen_tankard_damage": 0.05
@@ -359,15 +361,13 @@
       "name": "Cheers!",
       "description": "Your healing spells have a 30% chance to mend your most wounded ally.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": 1,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "barbarian_ancestry_drinking_frenzy"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 10,
@@ -406,7 +406,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "ability_barbarian_savage_revelry_healing": 0.06,
@@ -425,7 +425,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {
         "all_ability_cost_pct": 0.1,
@@ -473,7 +473,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "barbarian_hodirs_wrath"
@@ -498,7 +498,7 @@
         "unlock_ability": "barbarian_breath_of_the_north"
       },
       "connected_to": [
-        "barbarian_ancestry_icebound_ancestry"
+        "barbarian_ancestry_cold_brew"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "barbarian_breath_of_the_north"
@@ -549,7 +549,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "barbarian_splash_zone"
@@ -568,7 +568,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "barbarian_clanlords_totem"
@@ -587,7 +587,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "barbarian_drunken_frenzy"

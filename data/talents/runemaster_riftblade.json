@@ -48,16 +48,18 @@
       "name": "Swift Etching",
       "description": "Increases melee attack speed and critical strike chance by 1% per rank. Once Hurricane has finished striking, your runes stay sharp: Haste is increased by 15% and physical critical strike chance by 10% for 2 turns.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": -2,
+      "hex_y": 0,
       "effects": {
         "haste": 1.0,
         "crit_chance_physical": 1.0
       },
-      "connected_to": [],
+      "connected_to": [
+        "runemaster_riftblade_rift_resonance"
+      ],
       "_source": "CoA Riftblade tooltip: 'After Hurricane ends, your melee attack speed is increased by 15% and critical strike chance by 10% for 10 seconds.' The sidekick solo rotation names it directly - 'Keep Hurricane rolling for its multi-strike and the Swift Etching haste/crit window after it ends' - so this is Riftblade's node and Riftblade's trigger. The node previously carried only the flat stat half, which is why a copy of the Hurricane window had been authored in the Engravement tree, where Hurricane is unobtainable. The flat half is kept so the node is never dead before Hurricane is taken, and the window is the real mechanic on top. Hurricane runs a 6-turn cooldown, so a 2-turn window is roughly CoA's uptime.",
       "proc": {
         "trigger": "on_damage_cast",
@@ -99,19 +101,17 @@
       "name": "Frost Spectre",
       "description": "Increases your Frost damage by 3/6/9/12/15%. Increases the critical strike chance of Smolder and Primordial Blast by 2/4/6/8/10%.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {
         "ability_runemaster_smolder_crit": 2,
         "ability_runemaster_primordial_blast_crit": 2,
         "frost_damage_pct": 0.03
       },
-      "connected_to": [
-        "runemaster_riftblade_elemental_assassin"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "runemaster_riftblade_augurs_shield",
@@ -144,7 +144,7 @@
         "unlock_ability": "runemaster_frost_blade"
       },
       "connected_to": [
-        "runemaster_riftblade_swift_etching"
+        "runemaster_riftblade_frost_spectre"
       ]
     },
     {
@@ -172,7 +172,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "runemaster_smolder"
@@ -208,7 +208,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "runemaster_hoarfrost"
@@ -241,16 +241,16 @@
       "name": "Echoing Ward",
       "description": "Reduces the cooldown of Augur's Shield by 1 turn.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": 2,
+      "hex_x": 0,
+      "hex_y": -2,
       "effects": {
         "ability_runemaster_augurs_shield_cooldown_pct": 0.2
       },
       "connected_to": [
-        "runemaster_riftblade_hoarfrost"
+        "runemaster_riftblade_aspect_of_the_rune_knight"
       ],
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
     },
@@ -312,11 +312,11 @@
       "name": "Magebreaker",
       "description": "Hurricane has a 10% chance per rank to break the magic coiled around you, reducing Magic damage taken by 15% for 3 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -2,
+      "hex_x": -2,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
         "runemaster_riftblade_aspect_of_the_rune_knight"
@@ -345,14 +345,14 @@
       "name": "Runic Omen",
       "description": "Runeblade has a 20% chance per rank to call a runic omen, dealing 25% extra damage and granting 1 Rune.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": 6,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "runemaster_riftblade_magebreaker"
+        "runemaster_riftblade_spellfire_runes"
       ],
       "_source": "CoA handoff doc: 'every third Runeblade restores resources + hits harder via Runic Omen/Surging Slash.' This spec's core resource-return identity.",
       "proc": {
@@ -377,7 +377,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -415,14 +415,14 @@
       "name": "Spellfire Runes",
       "description": "Runeblade has a 12% chance per rank to ignite your blade, striking with a free Smolder. Cannot occur more than once per turn.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 0,
+      "hex_x": 6,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "runemaster_riftblade_smolder"
+        "runemaster_riftblade_augurs_shield_passive"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -442,7 +442,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -495,7 +495,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "crit_chance_physical": 2.0
@@ -511,16 +511,16 @@
       "name": "Pierce Resistances",
       "description": "Increases your Arcane, Fire, Frost and Nature damage by 3/6/9%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -2,
+      "hex_x": -6,
+      "hex_y": -4,
       "effects": {
         "arcane_fire_frost_nature_damage_pct": 0.03
       },
       "connected_to": [
-        "runemaster_riftblade_frost_spectre_bonus"
+        "runemaster_riftblade_elemental_assassin"
       ]
     },
     {
@@ -528,11 +528,11 @@
       "name": "Elder Runes",
       "description": "Hoarfrost deals 10% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -2,
+      "hex_x": 0,
+      "hex_y": 2,
       "effects": {
         "ability_runemaster_hoarfrost_damage": 0.1
       },
@@ -550,7 +550,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -581,11 +581,11 @@
       "name": "Melting Runes",
       "description": "Increases your Fire and Frost damage by 5% per rank. Hoarfrost melts what it touches, reducing the Armor of enemies it strikes by 40 for 3 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 6,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {
         "fire_frost_damage_pct": 0.05
       },
@@ -619,13 +619,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "runemaster_ice_rune"
       },
       "connected_to": [
-        "runemaster_riftblade_elder_magi_rune"
+        "runemaster_riftblade_echo_rune"
       ],
       "_source": "Confirmed screenshot: Lvl 12, 'Requires Frozen Target. Unleash a frost rune at an enemy, stunning them for 4 sec. Affected enemies are considered Frozen.'"
     },
@@ -654,7 +654,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "runemaster_runic_power"
@@ -684,16 +684,16 @@
       "name": "Rift Resonance",
       "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 2,
+      "hex_x": -4,
+      "hex_y": -2,
       "effects": {
         "crit_damage_spell": 0.2
       },
       "connected_to": [
-        "runemaster_riftblade_ice_rune_talent"
+        "runemaster_riftblade_augurs_shield"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
     },
@@ -705,7 +705,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "runemaster_spellblades"
@@ -724,7 +724,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "runemaster_prismatic_blade"
@@ -743,7 +743,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "runemaster_elder_magi_rune"

@@ -68,16 +68,18 @@
       "name": "Protraction",
       "description": "Wilt and Spore last 1 turn longer.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": -6,
+      "hex_y": -2,
       "effects": {
         "ability_venomancer_wilt_duration": 1,
         "ability_venomancer_spore_duration": 1
       },
-      "connected_to": [],
+      "connected_to": [
+        "venomancer_venom_envenom"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the duration of your Venomancer periodic damage effects by 3 sec.' No key names a group of effects, so the spec's two real dots are written out. 3 sec is a turn. The small integers keep this node out of the rank policy's reach - a duration cannot be divided across ranks (see tools/talent_ranks.rankable())."
     },
     {
@@ -101,15 +103,13 @@
       "name": "Fungal Growth",
       "description": "Your spells have a 35% chance to leave the target taking 2% more spell damage per stack for 10 turns, stacking 10 times.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "venomancer_venom_shadras_gift"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 12,
@@ -133,11 +133,11 @@
       "name": "Rotting Away",
       "description": "Wilt has a 15% chance to strike again as shadow damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "venomancer_venom_acid_bolt"
@@ -159,11 +159,11 @@
       "name": "Wilting Away",
       "description": "Wilt splashes 60% of its damage onto 1 nearby enemy.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 0,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "venomancer_venom_rotpriest"
@@ -197,7 +197,7 @@
         "ability_venomancer_venom_bolt_cost_pct": 0.07
       },
       "connected_to": [
-        "venomancer_venom_protraction"
+        "venomancer_venom_fungal_growth"
       ],
       "_source": "CoA verbatim: 'Reduces the cast time of Venom Bolt by -0.3 sec.' There are no cast times here, so nothing of this talent survives as written. Rerouted to cost, which is what a shorter cast buys. POSITIVE reduces."
     },
@@ -206,11 +206,11 @@
       "name": "Necessary Preparations",
       "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Wilt deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -4,
+      "hex_x": 4,
+      "hex_y": 0,
       "effects": {
         "ability_venomancer_wilt_damage": 0.04,
         "spell_hit_rating": 1,
@@ -232,7 +232,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_venomancer_mycosis_damage": 0.09,
@@ -258,7 +258,7 @@
         "ability_venomancer_mycosis_damage": 0.05
       },
       "connected_to": [
-        "venomancer_venom_rotting_away"
+        "venomancer_venom_infestation"
       ],
       "_source": "CoA verbatim: 'Increases Mycosis's damage through Fungal Growth stacks by 5%.' A talent modifying how another talent scales off a third effect's stack count fails three ways over. Granted as flat damage on the same ability, deliberately stacking with the node above it, as CoA's two do."
     },
@@ -267,14 +267,14 @@
       "name": "Lethargy",
       "description": "Wilt leaves the enemy 3% less likely to hit and taking 5% more damage for 3 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -2,
+      "hex_x": 6,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_wilting_away"
+        "venomancer_venom_spore_unlock"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -303,14 +303,14 @@
       "name": "A Pit of Snakes",
       "description": "Serpent's Fang feeds the pit, raising your damage by 5% per stack for 3 turns, stacking 3 times.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -2,
+      "hex_x": -6,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_envenom"
+        "venomancer_venom_shadras_gift"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -338,14 +338,14 @@
       "name": "Blightfang",
       "description": "Serpent's Fang bursts, splashing 40% of its damage onto up to 3 nearby enemies.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": 0,
+      "hex_x": 6,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_mycosis"
+        "venomancer_venom_serpents_embrace"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -367,16 +367,16 @@
       "name": "Venom Saturation",
       "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": 0,
+      "hex_y": -4,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "venomancer_venom_captivation"
+        "venomancer_venom_rotpriest"
       ],
       "_source": "CoA verbatim: 'Increases the damage of your poison effects by 25% against enemies above 50% health.' No effect key reads a target's health percentage - high_health_damage_threshold_pct is a dead key, confirmed earlier in this audit - so the condition is dropped and CoA's 25% applies always. dot_damage is the live key for 'poison effects', since nothing names a poison group.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -386,11 +386,11 @@
       "name": "Septic Trauma",
       "description": "Wilt lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 0,
+      "hex_x": -6,
+      "hex_y": 2,
       "effects": {
         "ability_venomancer_wilt_duration": 1
       },
@@ -404,14 +404,14 @@
       "name": "Infestation",
       "description": "Your spells have a 10% chance to ready Serpent's Fang again.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": 0,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_spore_unlock"
+        "venomancer_venom_acid_bolt"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -428,11 +428,11 @@
       "name": "Decay",
       "description": "Decay deals 7/14/21% more damage. Reduces the cooldown of Decay by 0/1/1 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": 2,
+      "hex_x": 4,
+      "hex_y": -2,
       "effects": {
         "ability_venomancer_decay_damage": 0.07,
         "ability_venomancer_decay_cooldown_pct": 0.08
@@ -450,7 +450,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -480,7 +480,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -514,7 +514,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "haste": 1,
@@ -533,7 +533,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -562,7 +562,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "venomancer_weaver_form"
@@ -580,7 +580,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -612,7 +612,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -647,7 +647,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": 4,
       "hex_y": 6,
       "effects": {
         "dot_damage": 0.15,
@@ -674,7 +674,7 @@
         "unlock_ability": "venomancer_spore"
       },
       "connected_to": [
-        "venomancer_venom_necessary_preparations"
+        "venomancer_venom_blightfang"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "venomancer_spore"
@@ -687,7 +687,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_venoxis_fang"
@@ -706,7 +706,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_web_wrap"
@@ -725,7 +725,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "crit_chance_spell": 1.0
@@ -743,7 +743,7 @@
       "tier": 6,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "all_ability_cost_pct": 0.03

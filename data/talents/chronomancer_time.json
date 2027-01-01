@@ -84,15 +84,17 @@
       "name": "Carbon Dating",
       "description": "Epoch heals for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -6,
+      "hex_x": 1,
+      "hex_y": -4,
       "effects": {
         "ability_chronomancer_epoch_healing": 0.04
       },
-      "connected_to": [],
+      "connected_to": [
+        "chronomancer_time_time_wizard"
+      ],
       "_source": "CoA: 'Each stack of Sands of Time now also increases the healing of your Epoch by 10%.' The per-stack scaling is unbuildable (nothing reads a stack count), so it lands as a flat 20% on the same ability - which is what CoA's two stacks amount to. Was a pure scalar on our side. A FRACTION."
     },
     {
@@ -161,7 +163,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "chronomancer_aeon_of_renewal"
@@ -179,7 +181,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -209,11 +211,11 @@
       "name": "A Ripple In Time",
       "description": "Your critical heals have a 40% chance to reduce the cooldown of Ripple by 2 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 5,
-      "hex_y": -2,
+      "hex_y": 4,
       "effects": {},
       "connected_to": [
         "chronomancer_time_overcorrection"
@@ -236,16 +238,16 @@
       "name": "Time Beacon",
       "description": "Accelerated Recovery lasts 3 turns longer.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": 5,
+      "hex_y": -2,
       "effects": {
         "ability_chronomancer_accelerated_recovery_duration": 3
       },
       "connected_to": [
-        "chronomancer_time_aeon_of_renewal"
+        "chronomancer_time_overcorrection"
       ],
       "_source": "CoA over 2 ranks: 'Increases the duration of effects applied by your Aeons by 4 sec.' The Aeon scoping cannot be built (nothing reads which Aeon is active, and the Aeons' effects live on their own abilities), so it is pointed at the spec's actual HoT. 4 sec -> 3 turns, close enough at ~3 sec per turn given Accelerated Recovery runs 7. THIS NODE WOULD HAVE BEEN A TRAP BEFORE 6 Nov 2026: the HoT branch divided its fixed total by the talented duration, so +3 turns meant the same healing spread thinner - Accelerated Recovery measured 7 turns x 29 (203 total) unmodified and 11 x 18 (198) with a +4 talent. Now per-turn derives from the base duration and this is +3 ticks at full value. A SMALL INTEGER IN TURNS, so talent_ranks.spread() refuses to rank it - which is correct; a per-rank duration of one turn is the smallest unit there is."
     },
@@ -257,7 +259,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "chronomancer_aeon_of_oblivion"
@@ -306,11 +308,11 @@
       "name": "Orderly Protector",
       "description": "Your healing spells have a 20% chance to reset the cooldown of Fabric of Time.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 2,
+      "hex_x": 3,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "chronomancer_time_time_beacon"
@@ -386,7 +388,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "ability_chronomancer_aeon_of_protection_cooldown_pct": 0.13,
@@ -459,7 +461,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "chronomancer_time_carbon_dating"
+        "chronomancer_time_unnoticed_moments"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -504,7 +506,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 3,
       "hex_y": 6,
       "effects": {
         "hot_duration_pct": 0.35,
@@ -553,7 +555,7 @@
         "unlock_ability": "chronomancer_hasten"
       },
       "connected_to": [
-        "chronomancer_time_a_ripple_in_time"
+        "chronomancer_time_time_beacon"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "chronomancer_hasten"
@@ -563,16 +565,16 @@
       "name": "Rippling Power",
       "description": "Increases your Spirit by 4/8/12%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 4,
+      "hex_x": -1,
+      "hex_y": 2,
       "effects": {
         "spirit_pct": 4
       },
       "connected_to": [
-        "chronomancer_time_compounded_moment"
+        "chronomancer_time_aeon_of_oblivion"
       ],
       "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     },
@@ -599,16 +601,17 @@
       "name": "Unnoticed Moments",
       "description": "Your healing causes 10/20/30% less threat.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -4,
+      "hex_x": 5,
+      "hex_y": -6,
       "effects": {
         "heal_threat_reduction_pct": 0.1
       },
       "icon_id": "priest_discipline_silent_resolve",
-      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py",
+      "connected_to": []
     }
   ]
 }

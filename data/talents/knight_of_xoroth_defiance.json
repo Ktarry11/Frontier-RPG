@@ -243,7 +243,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -268,7 +268,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "pet_health": 0.05,
@@ -285,11 +285,11 @@
       "name": "Improved Sacrificial Circle",
       "description": "Sacrificial Circle heals for 9/18/27% more. Reduces the cooldown of Sacrificial Circle by 1/1/2 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": 0,
       "effects": {
         "ability_knight_of_xoroth_sacrificial_circle_healing": 0.09,
         "ability_knight_of_xoroth_sacrificial_circle_cooldown_pct": 0.08
@@ -329,14 +329,14 @@
       "name": "Demon's Breath",
       "description": "Your critical strikes with Shieldgore erupt for fire damage and grant 1 Deathfire.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 0,
+      "hex_x": 5,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_defiance_imp_gang_boss"
+        "knight_of_xoroth_defiance_warden_of_hellfire"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -359,11 +359,11 @@
       "name": "Infernal Bulwark",
       "description": "Unleash Pestilence raises your block value by 20% for 6 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -3,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
         "knight_of_xoroth_defiance_impcaller"
@@ -397,7 +397,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "ability_knight_of_xoroth_skulltaker_damage": 0.05,
@@ -435,7 +435,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -478,7 +478,7 @@
         "spell_damage": 0.01
       },
       "connected_to": [
-        "knight_of_xoroth_defiance_infernal_bulwark"
+        "knight_of_xoroth_defiance_stoke_the_flames"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -508,16 +508,16 @@
       "name": "Speed Demon",
       "description": "Increases your haste by 3/6/9%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 2,
+      "hex_x": -3,
+      "hex_y": 0,
       "effects": {
         "haste": 3
       },
       "connected_to": [
-        "knight_of_xoroth_defiance_stoke_the_flames"
+        "knight_of_xoroth_defiance_impcaller"
       ],
       "_source": "CoA verbatim: 'Your Suffuse now increases your movement speed by 20%.' MOVEMENT SPEED IS NOT MODELLED and there is no 'while Suffuse is active' gate either. Rerouted to haste, which is what speed means in a turn-based fight - acting more often. NOT a faithful copy and flagged as such, the same treatment as Templar Crusader's Whirling Tempest."
     },
@@ -549,7 +549,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "threat_generation_pct": 0.1,
@@ -588,13 +588,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "knight_of_xoroth_curse_of_xoroth"
       },
       "connected_to": [
-        "knight_of_xoroth_defiance_sacrificial_circle"
+        "knight_of_xoroth_defiance_hellfire_imp_mastery"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "knight_of_xoroth_curse_of_xoroth"
@@ -607,7 +607,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "knight_of_xoroth_suffuse"
@@ -651,7 +651,7 @@
         "unlock_ability": "knight_of_xoroth_sacrificial_circle"
       },
       "connected_to": [
-        "knight_of_xoroth_defiance_sacrificial_circle"
+        "knight_of_xoroth_defiance_demons_breath"
       ],
       "icon_id": "knight_of_xoroth_sacrificial_circle",
       "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
@@ -664,7 +664,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "knight_of_xoroth_legions_presence"

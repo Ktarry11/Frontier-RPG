@@ -18,18 +18,20 @@
       "name": "A Hero's Tale",
       "description": "Song of Steel, Inspiring Presence, Standard of Valiance and Champion's Presence cost 7/14/21% less.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -6,
+      "hex_x": 1,
+      "hex_y": 2,
       "effects": {
         "ability_guardian_song_of_steel_cost_pct": 0.07,
         "ability_guardian_inspiring_presence_cost_pct": 0.07,
         "ability_guardian_standard_of_valiance_cost_pct": 0.07,
         "ability_guardian_champions_presence_cost_pct": 0.07
       },
-      "connected_to": [],
+      "connected_to": [
+        "guardian_inspiration_legion_commander"
+      ],
       "_source": "CoA over 2 ranks: 'Increases your Energy regeneration by 10%.' THERE IS NO RESOURCE REGENERATION KEY - energy_regen, energy_regen_pct and resource_regen_pct are all read by nothing. Rerouted to the cost of the four party auras, which is what more Energy buys a support: the auras up more often. POSITIVE reduces."
     },
     {
@@ -102,17 +104,17 @@
       "name": "Battle Bard",
       "description": "Ballad of Steel and Song of Battle deal 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -4,
+      "hex_x": 5,
+      "hex_y": -2,
       "effects": {
         "ability_guardian_ballad_of_steel_damage": 0.04,
         "ability_guardian_song_of_battle_damage": 0.04
       },
       "connected_to": [
-        "guardian_inspiration_a_heros_tale"
+        "guardian_inspiration_into_the_fray"
       ],
       "_source": "CoA verbatim: 'Increases the damage of your Ballads by 15%.' CoA's Inspiring Leader node transforms Pulverize and Broad Sweep into Ballads, which no key does - nothing replaces one ability with another - so 'Ballads' is read as the two songs Frontier actually has: Ballad of Steel (enemy damage) and Song of Battle (enemy_aoe dot)."
     },
@@ -121,17 +123,15 @@
       "name": "Soundwave",
       "description": "Sound of War deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -4,
+      "hex_x": -5,
+      "hex_y": -6,
       "effects": {
         "ability_guardian_sound_of_war_damage": 0.04
       },
-      "connected_to": [
-        "guardian_inspiration_leading_the_march"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim. Sound of War is an enemy_aoe ability in Frontier rather than CoA's triggered event, which is why five talents in this tree hang off its cast instead of off 'triggering' it."
     },
     {
@@ -139,11 +139,11 @@
       "name": "Powerful Voice",
       "description": "Increases the critical strike chance of Ballad of Steel and Song of Battle by 4/8/12%.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "ability_guardian_ballad_of_steel_crit": 4,
         "ability_guardian_song_of_battle_crit": 4
@@ -180,11 +180,11 @@
       "name": "Minstrel",
       "description": "Casting a Ballad quickens you, raising your haste by 3% per stack for 3 turns, stacking 3 times.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -4,
+      "hex_x": 3,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "guardian_inspiration_spirit_of_battle"
@@ -216,14 +216,14 @@
       "name": "Into The Fray",
       "description": "Sound of War carries you forward, granting an extra attack once per turn.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": 5,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "guardian_inspiration_battle_bard"
+        "guardian_inspiration_spirit_of_battle"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -241,16 +241,16 @@
       "name": "Pied Piper",
       "description": "Ram deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {
         "ability_guardian_ram_damage": 0.04
       },
       "connected_to": [
-        "guardian_inspiration_powerful_voice"
+        "guardian_inspiration_dragonslayer"
       ],
       "_source": "CoA verbatim: 'Triggering a Sound of War now increases damage of your next Ram by 20% for 15 sec.' No payload empowers a 'next' specific cast - the same wall as the Witch Doctor's Sen'jin's Presence and Dambala's Lethality - so CoA's 20% is permanent. Stronger than CoA's, stated rather than hidden."
     },
@@ -259,11 +259,11 @@
       "name": "Knight's Song",
       "description": "Increases your armor by 10%. Song of Steel lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -2,
+      "hex_x": -1,
+      "hex_y": 2,
       "effects": {
         "ability_guardian_song_of_steel_duration": 1,
         "armor_pct": 10.0
@@ -279,14 +279,14 @@
       "name": "Dissonance",
       "description": "Sound of War has a 25% chance to leave enemies taking 5% more magic damage for 3 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -2,
+      "hex_x": -5,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "guardian_inspiration_minstrel"
+        "guardian_inspiration_soundwave"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -317,7 +317,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "ability_guardian_champions_presence_duration": 1,
@@ -333,11 +333,11 @@
       "name": "Banner of Swiftness",
       "description": "Increases your haste by 5%. Song of Steel lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 0,
+      "hex_x": 5,
+      "hex_y": 2,
       "effects": {
         "ability_guardian_song_of_steel_duration": 1,
         "haste": 5.0
@@ -352,14 +352,14 @@
       "name": "Reverberations",
       "description": "Ram sets the air ringing, dealing magic damage over 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -3,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "guardian_inspiration_pied_piper"
+        "guardian_inspiration_leading_the_march"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -385,14 +385,14 @@
       "name": "Elegant Combat",
       "description": "Casting a Ballad has a 20% chance to ready Ram again.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 1,
-      "hex_y": 0,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "guardian_inspiration_knights_song"
+        "guardian_inspiration_pied_piper"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -413,11 +413,11 @@
       "name": "Stand Your Ground!",
       "description": "Reduces the Physical damage you take by 6%. Standard of Valiance lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 2,
+      "hex_x": 3,
+      "hex_y": 4,
       "effects": {
         "ability_guardian_standard_of_valiance_duration": 1,
         "physical_damage_taken_pct": -0.06
@@ -433,11 +433,11 @@
       "name": "Warbringer's Manuscript",
       "description": "Your critical strikes bring Hero's March a turn closer to ready.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 2,
+      "hex_x": 5,
+      "hex_y": 4,
       "effects": {},
       "connected_to": [
         "guardian_inspiration_banner_of_swiftness"
@@ -460,11 +460,11 @@
       "name": "Bard's Manuscript",
       "description": "Reduces the cooldown of Hero's March by 1/3/4 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 2,
+      "hex_x": -3,
+      "hex_y": 4,
       "effects": {
         "ability_guardian_heros_march_cooldown_pct": 0.13
       },
@@ -478,11 +478,11 @@
       "name": "Echoes of War",
       "description": "Sound of War echoes, striking again for magic damage.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 2,
+      "hex_x": -1,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "guardian_inspiration_elegant_combat"
@@ -504,18 +504,18 @@
       "name": "Legion Commander",
       "description": "Harrowing Melody is 17/34/51% stronger. Ballad of Steel and Song of Battle deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 4,
+      "hex_x": 1,
+      "hex_y": 0,
       "effects": {
         "ability_guardian_harrowing_melody_potency": 0.17,
         "ability_guardian_ballad_of_steel_damage": 0.05,
         "ability_guardian_song_of_battle_damage": 0.05
       },
       "connected_to": [
-        "guardian_inspiration_stand_your_ground"
+        "guardian_inspiration_elegant_combat"
       ],
       "_source": "CoA verbatim: 'The damage increase of Harrowing Melody now affects an additional 2 Ballad casts and guarantees them to critically strike and deal 100% more damage.' A GUARANTEED CRIT HAS NO KEY - crit at 100 would be a permanent stat, not a one-shot - and 'an additional 2 casts' needs a charge counter. Both halves are paid as flat damage on the abilities involved, which is what the combination delivered."
     },
@@ -524,14 +524,14 @@
       "name": "War Drums",
       "description": "Sound of War has a 40% chance to beat twice, striking again for magic damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 4,
+      "hex_x": -5,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "guardian_inspiration_bards_manuscript"
+        "guardian_inspiration_powerful_voice"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -550,18 +550,18 @@
       "name": "Field Commander",
       "description": "Increases all the damage you deal by 4%. Song of Steel and Inspiring Presence last 1 turn longer.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 4,
+      "hex_x": -3,
+      "hex_y": 2,
       "effects": {
         "ability_guardian_song_of_steel_duration": 1,
         "ability_guardian_inspiring_presence_duration": 1,
         "all_damage": 0.04
       },
       "connected_to": [
-        "guardian_inspiration_ballad_of_the_dragonslayer_unlock"
+        "guardian_inspiration_spellcasters_decree_unlock"
       ],
       "_source": "CoA verbatim: 'Placing a Standard causes your next Song of Steel to unleash an additional unique effect. Spellwarding... Might... Rallying... Recovery...' A random or chosen pick from a table of four party auras is not expressible: apply_effect takes one effect or a list but nothing chooses among them, and a talent cannot reach an ally regardless. Rebuilt as duration on the two party auras CoA names here plus the Guardian's own damage. The small integer durations keep this node out of the rank policy."
     },
@@ -573,7 +573,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 6,
       "effects": {
         "ability_guardian_song_of_steel_duration": 1,
@@ -598,7 +598,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "guardian_voice_of_an_angel"
@@ -623,7 +623,7 @@
         "unlock_ability": "guardian_soldiers_decree"
       },
       "connected_to": [
-        "guardian_inspiration_knights_song"
+        "guardian_inspiration_minstrel"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "guardian_soldiers_decree"
@@ -636,7 +636,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "guardian_spellcasters_decree"

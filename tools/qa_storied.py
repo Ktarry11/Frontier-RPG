@@ -128,6 +128,10 @@ def _used(S, sid, d):
         m.current_health, m.current_mana = max(1, m.health // 4), 0
     if "revive" in i.does:
         friend.current_health = 0
+    if "cure=" in i.does:                                   # with nothing to cure it says so and keeps its charge (1 Jan 2027)
+        from combat.status_effects import EffectType, StatusEffect
+        school = i.does.split("cure=")[1].split(",")[0].split("+")[0]
+        p.apply_status_effect(StatusEffect("qa_ill", "Something Nasty", EffectType.DEBUFF, 5, real_time_seconds=None, dispel_type=school))
     log = []
     if not i.use(p, log, enemies=[foe], party=[p, friend]) or not log:
         bad.append(f"{d['name']}: nothing happens")

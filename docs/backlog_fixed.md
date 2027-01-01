@@ -8,6 +8,12 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 1 Jan 2027 (evening): items on the bar, and talents before their skills
+
+- **Clicking a Storied item on the skills bar closed the game** (William, the Trogg's Throwing Rock). The fight hands an item the party and Storied items didn't take it. Fixed in `world/storied_uses.py`.
+- **Every usable thing checked the same way** (Kyle: "Fix other on use items that'd follow similar paths"): `tools/qa_bar_items.py` uses all 965 from the number keys, the click-only slots and the bags. It also turned up: Storied items that heal or buff the whole party only reached whoever used them in a fight; cures were used up with nothing to cure; revives, the Recall Beacon and carried curios did nothing and said nothing; in co-op a friend's Storied charges never went down.
+- **Talents that opened long before their skill** (William on Storm Temper, then Kyle): 225 opened more than 3 levels early. `tools/fix_talent_order.py` moved talents within 84 trees, 5 are left that nothing could change places with. Storm Temper is learned at 14 (was 18), Withering Venom at 18 (was 20). A talent's box says when its skill is learned if you don't have it yet. `tools/qa_talent_order.py` keeps it that way. Run `fix_talent_order.py --write` after any tool that rebuilds a tree.
+
 ## 31 Dec 2026 (GitHub's history)
 
 - **The old pictures are out of GitHub's history** (Kyle: "Sure. Go for that. We download the zip each time"): 145,216 old versions of pictures, 6.18 GB, which takes the whole history from 9.7 GB to 3.93 GB. Every commit is still there, and so is every version of the code, the data and the writing, every picture that's in the game, and all 807 painted sheets on `art-sources`. Commit ids from before today have changed, so an old id in a doc won't be found. An old commit may show an earlier version of a picture, or be missing one. **Never push from a copy made before 31 Dec 2026**: it'd bring the old pictures back.

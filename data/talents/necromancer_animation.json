@@ -55,18 +55,20 @@
       "name": "Forbidden Technique",
       "description": "Reduces the cooldown of Animate: Skeletal Archers by 0/1/1 turns. Reduces the cooldown of Animate: Plaguefather and Animate: Bone Wraith by 1/1/2 turns. Reduces the cooldown of Animate: Tomb King by 1/3/4 turns.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": 6,
+      "hex_y": -4,
       "effects": {
         "ability_necromancer_animate_skeletal_archers_cooldown_pct": 0.12,
         "ability_necromancer_animate_plaguefather_cooldown_pct": 0.12,
         "ability_necromancer_animate_bone_wraith_cooldown_pct": 0.12,
         "ability_necromancer_animate_tomb_king_cooldown_pct": 0.12
       },
-      "connected_to": [],
+      "connected_to": [
+        "necromancer_animation_scourge_disciple"
+      ],
       "_source": "CoA: 'Casting Command spells now reduces the cooldown of your Animates by -1 sec.' The proc form cannot be built - 'Command spells' is not a category the engine knows and there is no per-ability proc trigger - so it becomes a flat reduction on all four Animates. Folded in CoA's Runic Animation, which reduces the same cooldowns by -20%. FRACTIONS where POSITIVE MEANS A REDUCTION; talented_cooldown floors at 1 turn, so stacking cannot make these spammable. Was a pure scalar on our side."
     },
     {
@@ -91,17 +93,15 @@
       "name": "Ghoul Mastery",
       "description": "Increases your pets' damage by a further 12%, and your damaging spells have a 12% chance to grant you 25% haste for 3 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {
         "pet_damage": 0.04
       },
-      "connected_to": [
-        "necromancer_animation_sepulchral_might"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 7,
@@ -125,11 +125,11 @@
       "name": "Summoner",
       "description": "Sacrifice Undead costs 8/16/24% less. Reduces the cooldown of Sacrifice Undead by 0/1/1 turns. Sacrifice Undead heals for 5/10/15% more.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": 0,
       "effects": {
         "ability_necromancer_sacrifice_undead_cost_pct": 0.08,
         "ability_necromancer_sacrifice_undead_cooldown_pct": 0.08,
@@ -145,14 +145,14 @@
       "name": "Bone King",
       "description": "Your damaging spells have a 20% chance to make your next spell free.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -2,
+      "hex_x": 0,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "necromancer_animation_depravity"
+        "necromancer_animation_sepulchral_might"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -180,7 +180,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -213,7 +213,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "ability_necromancer_animate_skeletal_archers_damage": 0.07,
@@ -232,7 +232,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -263,7 +263,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "pet_armor": 0.13,
@@ -283,7 +283,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -316,7 +316,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "armor_pct": 3,
@@ -388,7 +388,7 @@
         "pet_health": 0.05
       },
       "connected_to": [
-        "necromancer_animation_summoner"
+        "necromancer_animation_forbidden_technique"
       ],
       "_source": "CoA: 'Your Crypt Swarm now bounces to 2 additional nearby enemies, at 30% reduced value per enemy struck.' NOTHING ADDS TARGETS TO AN ABILITY, so both the upside and the stated drawback are dropped together and the node becomes flat damage plus aoe_damage. aoe_damage is read at abilities.py:1600 only when target_type is enemy_aoe, so it is genuinely scoped to area attacks - this spec has five. Crypt Swarm is the biggest Life Force generator at 20. Both FRACTIONS. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: pet_health 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -398,17 +398,17 @@
       "name": "Army of the Dead",
       "description": "Your pet has 10/20/30% more armor. Increases your spell critical strike chance by 2/4/6%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": -6,
+      "hex_y": -2,
       "effects": {
         "pet_armor": 0.1,
         "crit_chance_spell": 2
       },
       "connected_to": [
-        "necromancer_animation_mindless_fury"
+        "necromancer_animation_depravity"
       ],
       "_source": "CoA: 'While only 1 Abomination is active, the critical strike chance of your Ghouls is increased by 10% and haste by 10%.' CoA scales this off HOW MANY MINIONS ARE ACTIVE. Nothing reads a live pet count anywhere in this engine, so the per-pet scaling cannot exist. Built as the flat value CoA's typical minion count comes to. And even with a count, no talent key reaches a pet's crit chance or haste - pets scale off pet_damage, pet_health and pet_armor and nothing else. So the crit moves to the caster and the pet half becomes armour, which Anti-Magic Shell also supplies. pet_armor is a FRACTION; crit_chance_spell is PERCENTAGE POINTS. Was a pure scalar on our side."
     },
@@ -420,7 +420,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "ability_necromancer_ghoulify_duration": 1,
@@ -441,7 +441,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -468,7 +468,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "pet_damage": 0.14,
@@ -492,7 +492,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -510,7 +510,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "necromancer_unholy_frenzy"

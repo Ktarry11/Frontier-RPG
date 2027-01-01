@@ -171,11 +171,11 @@
       "name": "The Antidote",
       "description": "Rejuvenating Venom lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": -2,
       "effects": {
         "ability_venomancer_rejuvenating_venom_duration": 1
       },
@@ -189,11 +189,11 @@
       "name": "Ritualistic",
       "description": "Casting Green Salve restores some of your mana.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -4,
+      "hex_x": 4,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "venomancer_vizier_venom_glands"
@@ -218,17 +218,17 @@
       "name": "Alkahest",
       "description": "Alkahest heals for 7/14/21% more. Reduces the cooldown of Alkahest by 0/0/1 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -2,
+      "hex_x": 4,
+      "hex_y": -4,
       "effects": {
         "ability_venomancer_alkahest_healing": 0.07,
         "ability_venomancer_alkahest_cooldown_pct": 0.08
       },
       "connected_to": [
-        "venomancer_vizier_fangbinder"
+        "venomancer_vizier_advisors_perfidy"
       ],
       "_source": "CoA verbatim: 'Bless an ally with Shadra's grace, healing them and extending the duration of Shadra's Prayer on them by 9 sec. 2 Charges, 12 sec recharge.' Frontier HAS Alkahest, so this is not its unlock - the shipped tree's unlock node for it did nothing, since Alkahest is not requires_talent. THERE IS NO CHARGE SYSTEM, so the two charges become a shorter cooldown, and the duration extension on another effect has no payload. POSITIVE on a _cooldown_pct reduces."
     },
@@ -240,7 +240,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -268,7 +268,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -297,16 +297,16 @@
       "name": "Shadra's Presence",
       "description": "Increases the healing you receive by 3/6/9%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -2,
+      "hex_x": 6,
+      "hex_y": -4,
       "effects": {
         "healing_taken_pct": 0.03
       },
       "connected_to": [
-        "venomancer_vizier_the_antidote"
+        "venomancer_vizier_venom_glands"
       ],
       "_source": "CoA verbatim: 'Allies within 100 yds receive 6% more healing. Does not stack with similar effects. In addition, your Antivenom now dispels 1 additional effect.' A TALENT CANNOT REACH AN ALLY - get_talent_effects() reads only the character's own trees - so the 6% lands on the Venomancer and the description says 'you'. No key changes how many effects a dispel removes. AS A TALENT EFFECT healing_taken_pct is a FRACTION, so 6% is 0.06; inside a status effect the same key is percentage POINTS, which is the flip that briefly shipped 1000% on Bloodmage Eternal."
     },
@@ -318,7 +318,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -345,7 +345,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -373,7 +373,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "ability_venomancer_green_salve_healing": 0.04
@@ -409,7 +409,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -437,7 +437,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "ability_venomancer_shadras_balm_duration": 1,
@@ -456,7 +456,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -485,7 +485,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -512,7 +512,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -540,7 +540,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "venomancer_vizier_form_ability"
@@ -558,7 +558,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -614,7 +614,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "ability_venomancer_mending_mist_healing": 0.16
@@ -666,13 +666,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "venomancer_spore"
       },
       "connected_to": [
-        "venomancer_vizier_ritualistic"
+        "venomancer_vizier_soothing_venoms"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "venomancer_spore"
@@ -691,7 +691,7 @@
         "unlock_ability": "venomancer_mycosis"
       },
       "connected_to": [
-        "venomancer_vizier_ritualistic"
+        "venomancer_vizier_shadras_presence"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "venomancer_mycosis"
@@ -742,7 +742,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "venomancer_unity"
@@ -767,7 +767,10 @@
         "heal_threat_reduction_pct": 0.1
       },
       "icon_id": "priest_discipline_silent_resolve",
-      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py",
+      "connected_to": [
+        "venomancer_vizier_fang_blessing"
+      ]
     }
   ]
 }

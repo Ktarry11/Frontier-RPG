@@ -153,11 +153,11 @@
       "name": "Sprocket Loaded",
       "description": "Casting Makeshift Dynamite resets the cooldown of your Mechsuit abilities.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "tinker_mechanics_cogmaster"
@@ -208,11 +208,11 @@
       "name": "Arclight Adept",
       "description": "Critical strikes with Mechsuit: Laser Beam and Mechsuit: Combustion deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -4,
+      "hex_x": 1,
+      "hex_y": 2,
       "effects": {
         "ability_tinker_mechsuit_laser_beam_crit_damage": 0.05,
         "ability_tinker_mechsuit_combustion_crit_damage": 0.05
@@ -246,11 +246,11 @@
       "name": "Turbo Guns",
       "description": "Mechsuit: Combustion deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": 0,
+      "hex_x": 3,
+      "hex_y": 4,
       "effects": {
         "ability_tinker_mechsuit_combustion_damage": 0.04
       },
@@ -267,11 +267,11 @@
       "name": "Flak Guns",
       "description": "Critical strikes with Mechsuit: Combustion deal 5/10/15% more damage. Mechsuit: Combustion deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": -2,
+      "hex_y": 4,
       "effects": {
         "ability_tinker_mechsuit_combustion_crit_damage": 0.05,
         "ability_tinker_mechsuit_combustion_damage": 0.04
@@ -286,14 +286,14 @@
       "name": "Engine Augmentation",
       "description": "For 3 turns after entering your Mechsuit, all damage you deal scavenges 3 Scrap.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_mechanical_synergy"
+        "tinker_mechanics_junker"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -312,16 +312,16 @@
       "name": "Augmentor",
       "description": "Increases your haste by 3/6/9%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": -1,
+      "hex_y": -4,
       "effects": {
         "haste": 3
       },
       "connected_to": [
-        "tinker_mechanics_defensive_utility"
+        "tinker_mechanics_cogmaster"
       ],
       "_source": "CoA: 'While Piercing Augmentation or Aether Augmentation is active, your ranged haste is increased by 10%.' Haste here makes you act more often on the turn meter rather than cast faster, which is the correct translation of the intent."
     },
@@ -330,11 +330,11 @@
       "name": "Bombs? BOMBS!",
       "description": "Reduces the cooldown of Sticky Bomb by 0/1/1 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 0,
+      "hex_x": 1,
+      "hex_y": -2,
       "effects": {
         "ability_tinker_sticky_bomb_cooldown_pct": 0.12,
         "ability_tinker_sticky_bomb_damage": 0.03
@@ -349,14 +349,14 @@
       "name": "Flame Jets",
       "description": "While in your Mechsuit, Scrap Shot and Makeshift Dynamite set the target alight, burning them for 3 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -3,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_flak_guns"
+        "tinker_mechanics_mechanical_synergy"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -387,11 +387,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_flak_guns"
+        "tinker_mechanics_build_mechsuit"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -444,11 +444,11 @@
       "name": "Augmechtation",
       "description": "Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 2,
+      "hex_x": 1,
+      "hex_y": 0,
       "effects": {
         "all_damage": 0.02
       },
@@ -462,11 +462,11 @@
       "name": "Nano-Repair Tech",
       "description": "Increases your pet's health by 10/20/30%. Your damage has a 33% chance per rank to heal you.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 2,
+      "hex_x": -3,
+      "hex_y": 0,
       "effects": {
         "pet_health": 0.1
       },
@@ -486,14 +486,14 @@
       "name": "Junkyard Loiter",
       "description": "Your Mechsuit abilities plant a sticky bomb on the target, at most once every turn.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 4,
+      "hex_x": -5,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_nano_repair_tech"
+        "tinker_mechanics_flame_jets"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -512,11 +512,11 @@
       "name": "Haywired State!",
       "description": "Casting a Mechsuit ability sends your construct haywire for 2 turns, making its attacks chain to nearby enemies.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 4,
+      "hex_x": -1,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
         "tinker_mechanics_augmechtation"
@@ -551,7 +551,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 6,
       "effects": {
         "ability_tinker_mechsuit_laser_beam_damage": 0.4,
@@ -598,7 +598,7 @@
         "unlock_ability": "tinker_mechsuit_form"
       },
       "connected_to": [
-        "tinker_mechanics_arclight_adept"
+        "tinker_mechanics_engine_augmentation"
       ],
       "_source": "The gateway for the whole mechsuit kit: the two abilities below require the form, and several nodes in this tree carry require_mechsuit. Same tier as before the rebuild. MOVED TO TIER 2 (Kyle, 24 Nov 2026: \"We need to move around mech suit ability for tinkerer. Currently Tier 3 which is late. Lets do Tier 2.\"): it swapped places with Turbo Guns, which took its tier 3 spot. The suit's first rank came down from level 24 to 18, the level Makeshift Dynamite (the only source of the Scrap it costs, also tier 2) arrives."
     },
@@ -652,7 +652,7 @@
         "unlock_ability": "tinker_curb_stomp"
       },
       "connected_to": [
-        "tinker_mechanics_turbo_guns"
+        "tinker_mechanics_arclight_core"
       ],
       "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too.",
       "icon_id": "tinker_curb_stomp"

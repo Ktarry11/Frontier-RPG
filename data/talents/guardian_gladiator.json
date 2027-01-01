@@ -118,11 +118,11 @@
       "name": "Legionnaire",
       "description": "Critical strikes with Centurion Strike and Reprisal deal 7/14/21% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -3,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {
         "ability_guardian_centurion_strike_crit_damage": 0.07,
         "ability_guardian_reprisal_crit_damage": 0.07
@@ -137,11 +137,11 @@
       "name": "Crashing Force",
       "description": "Centurion Strike and Reprisal deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {
         "ability_guardian_centurion_strike_damage": 0.05,
         "ability_guardian_reprisal_damage": 0.05
@@ -198,17 +198,17 @@
       "name": "Tactical Combat",
       "description": "Your shield blocks 5/10/15% more damage. Increases your chance to block by 1/2/3%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": -1,
+      "hex_y": -4,
       "effects": {
         "block_value_pct": 0.05,
         "block": 1
       },
       "connected_to": [
-        "guardian_gladiator_polearm_training"
+        "guardian_gladiator_sword_training"
       ],
       "_source": "CoA over 2 ranks: 'Increases your block value by 8% and chance to block by 2%.' Doubled for the two ranks. A DPS spec wanting block is not a mistake here - Shield Combat, the spec's level 40 passive, turns block rating into attack power. TWO UNITS: block_value_pct is a raw FRACTION on both sides of the talent/status divide, while `block` is a PERCENT added to the base chance; block_chance is DEAD."
     },
@@ -217,18 +217,18 @@
       "name": "Waste No Movement",
       "description": "Broad Sweep, Spear Throw and Centurion Strike cost 5/10/15% less.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": -3,
+      "hex_y": -4,
       "effects": {
         "ability_guardian_broad_sweep_cost_pct": 0.05,
         "ability_guardian_spear_throw_cost_pct": 0.05,
         "ability_guardian_centurion_strike_cost_pct": 0.05
       },
       "connected_to": [
-        "guardian_gladiator_crashing_force"
+        "guardian_gladiator_built_different"
       ],
       "_source": "CoA verbatim: 'Reduces the Energy cost of Broad Sweep, Spear Throw, and Centurion Strike by -5.' A flat 5 Energy is expressed as a percentage because costs differ per ability and per rank. POSITIVE reduces, so CoA's minus sign is dropped."
     },
@@ -274,11 +274,11 @@
       "name": "Supremacy",
       "description": "Centurion Strike resets the cooldown of Reprisal.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 0,
+      "hex_x": -1,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
         "guardian_gladiator_tactical_combat"
@@ -304,7 +304,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "ability_guardian_raise_shield_duration": 1
@@ -322,7 +322,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -354,14 +354,14 @@
       "name": "Deadly Blow",
       "description": "Centurion Strike and Broad Sweep leave the enemy bleeding for physical damage over 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 0,
+      "hex_x": -1,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_myrmidon"
+        "guardian_gladiator_tactical_combat"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -395,7 +395,7 @@
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_supremacy"
+        "guardian_gladiator_bulwark_rush"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -420,14 +420,14 @@
       "name": "No Escape",
       "description": "Ram brings Battle Rush three turns closer to ready.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 2,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_bulwark_rush"
+        "guardian_gladiator_polearm_training"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -453,7 +453,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -541,7 +541,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "ability_guardian_spear_throw_damage": 0.08
@@ -559,7 +559,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "ability_guardian_broad_sweep_cost_pct": 0.07
@@ -590,7 +590,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {
         "ability_guardian_final_verdict_damage": 0.27

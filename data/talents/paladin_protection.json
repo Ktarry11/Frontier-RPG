@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "healing_done": 0.01,
@@ -37,7 +37,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "strength_pct": 3.0
@@ -89,11 +89,11 @@
       "name": "Guardian's Favor",
       "description": "Reduces the cooldown of Divine Shield by 1/2 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -4,
+      "hex_x": 5,
+      "hex_y": 4,
       "effects": {
         "ability_paladin_divine_shield_cooldown": 1
       },
@@ -110,7 +110,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "damage_taken_pct": -0.02
@@ -128,14 +128,14 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "dodge": 1.0
       },
       "_source": "WotLK row 1: 'Increases your chance to dodge by 1%-5%.' Built verbatim and kept from the outgoing tree.",
       "connected_to": [
-        "paladin_protection_guardians_favor"
+        "paladin_protection_divine_strength"
       ]
     },
     {
@@ -153,7 +153,7 @@
       },
       "_source": "WotLK row 1: 'Increases your armor value from items by 2%-10% and reduces the duration of all movement slowing effects by 30%.' Armour half built verbatim; movement slowing does not exist. armor_pct is a FRACTION. Combined with Improved Devotion Aura this tree contributes 16 against check_talent_balance's class ceiling of 60.",
       "connected_to": [
-        "paladin_protection_improved_righteous_fury"
+        "paladin_protection_divine_strength"
       ]
     },
     {
@@ -161,17 +161,17 @@
       "name": "Divine Guardian",
       "description": "Increases your maximum health by 5/10%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": -1,
+      "hex_y": -4,
       "effects": {
         "max_health_pct": 0.05
       },
       "_source": "WotLK row 2: 'When Divine Sacrifice is activated, your party and raid members within 30 yards take 10%/20% reduced damage for 6 sec.' DEPARTURE - a talent effect can never reach an ally. Delivered as the paladin's own durability. max_health_pct is a FRACTION read at character.py:1411 WITHOUT dividing by 100 - verified live. The real talent requires Divine Sacrifice, which connected_to reproduces. The outgoing version was a tier-6 node that ALSO authored low_health_threshold_pct alongside Ardent Defender's copy, summing the shared threshold above 1.0.",
       "connected_to": [
-        "paladin_protection_divine_sacrifice"
+        "paladin_protection_divinity"
       ]
     },
     {
@@ -240,7 +240,7 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 2: 'Gives you a 2%-10% chance after blocking or being hit by any damaging attack that the next 4 weapon swings within 8 sec will generate an additional attack.' Built as the real mechanic at the real chance curve. extra_attack is a BOOLEAN - exactly one extra attack, no count - so 'the next 4 swings' collapses to one, which is the engine's ceiling. Kept as a proc from the outgoing tree.",
@@ -259,11 +259,11 @@
       "name": "Sacred Duty",
       "description": "Increases your Stamina by 2/4%. Reduces the cooldown of Divine Shield by 2/4 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -3,
+      "hex_y": 4,
       "effects": {
         "stamina_pct": 2.0,
         "ability_paladin_divine_shield_cooldown": 1
@@ -278,17 +278,17 @@
       "name": "One-Handed Weapon Specialization",
       "description": "Increases your Physical damage by 3/6/9%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 0,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {
         "physical_damage": 0.03
       },
       "_source": "WotLK row 3: 'Increases all damage you deal when a one-handed melee weapon is equipped by 3%-10%.' Built minus the weapon gate - there is no weapon-type key. Corrected from the outgoing 5 ranks to the real 3. physical_damage is a FRACTION.",
       "connected_to": [
-        "paladin_protection_improved_devotion_aura"
+        "paladin_protection_stoicism"
       ]
     },
     {
@@ -296,17 +296,17 @@
       "name": "Spiritual Attunement",
       "description": "Restores 5/10 Mana every turn.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 2,
+      "hex_x": -1,
+      "hex_y": 0,
       "effects": {
         "mp5": 5
       },
       "_source": "WotLK row 4, NEW to our tree: 'A passive ability that gives the Paladin mana when healed by other friendly targets' spells. The amount of mana gained is equal to 5%/10% of the amount healed.' DEPARTURE - there is no on-healed trigger; the proc vocabulary has on_heal_CAST (the caster's own) and nothing that fires on RECEIVING a heal. Delivered as flat mana regeneration, which is the same resource by a different route. mp5 is FLAT.",
       "connected_to": [
-        "paladin_protection_sacred_duty"
+        "paladin_protection_blessing_of_sanctuary"
       ]
     },
     {
@@ -314,17 +314,17 @@
       "name": "Redoubt",
       "description": "Increases your block chance by 5% per rank, and being struck raises it further for 2 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 2,
+      "hex_x": -5,
+      "hex_y": 0,
       "effects": {
         "block": 5.0
       },
       "_source": "WotLK row 4, built with BOTH halves - a node may carry effects AND a proc: 'Requires Shields. Increases your block value by 10%-30% and damaging melee and ranged attacks against you have a 10% chance to increase your chance to block by 30%.' DEPARTURE on the first half - block_value_pct is DEAD DATA (probed, zero read sites), so it grants block CHANCE instead of block value. The proc half is verbatim: the real 10% chance and the real +30% block. Weapon gate dropped. Kept as a proc from the outgoing tree.",
       "connected_to": [
-        "paladin_protection_sacred_duty"
+        "paladin_protection_one_handed_weapon_specialization"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -350,7 +350,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "paladin_holy_shield"
@@ -371,7 +371,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "low_health_damage_reduction_pct": 0.07
@@ -389,7 +389,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "expertise": 2.0,
@@ -409,7 +409,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "spell_power_from_strength_pct": 0.2
@@ -427,7 +427,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "paladin_avengers_shield"
@@ -445,7 +445,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "damage_taken_pct": -0.01,
@@ -453,7 +453,7 @@
       },
       "_source": "WotLK row 5: 'Reduces all damage taken by 1%/2%/3% and grants your Avenger's Shield a 100% chance to silence your targets for 3 sec.' The mitigation half is verbatim; there is no silence key. The Avenger's Shield damage clause is carried over from the outgoing version, which had it at 15% per rank. The real talent requires Avenger's Shield, reproduced.",
       "connected_to": [
-        "paladin_protection_avengers_shield"
+        "paladin_protection_guarded_by_the_light"
       ]
     },
     {
@@ -461,17 +461,17 @@
       "name": "Guarded by the Light",
       "description": "Reduces the magic damage you take by 3/6%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 4,
+      "hex_x": -1,
+      "hex_y": 2,
       "effects": {
         "spell_damage_taken_pct": -0.03
       },
       "_source": "WotLK row 5: 'Reduces spell damage taken by 3%/6% and gives a 100% chance to refresh the duration of your Divine Plea when you hit an enemy.' The mitigation half is verbatim; Divine Plea does not exist and nothing can refresh another effect's duration anyway. spell_damage_taken_pct is a FRACTION as a talent effect and NEGATIVE reduces. Kept from the outgoing tree, corrected from 3 ranks to the real 2.",
       "connected_to": [
-        "paladin_protection_ardent_defender"
+        "paladin_protection_spiritual_attunement"
       ]
     },
     {
@@ -479,17 +479,17 @@
       "name": "Judgements of the Just",
       "description": "Reduces the cooldown of your Hammer of Justice by 1 turn per rank, and your Judgement slows the target's attacks for 2 turns.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": 4,
+      "hex_x": -5,
+      "hex_y": 2,
       "effects": {
         "ability_paladin_hammer_of_justice_cooldown": 1
       },
       "_source": "WotLK row 5, built with BOTH halves: 'Reduces the cooldown of your Hammer of Justice by 5/10 sec, increases the duration of your Seal of Justice effect by 1 sec and your Judgement spells also reduce the melee attack speed of the target.' Seal of Justice does not exist. The attack-speed reduction is the real mechanic and becomes haste -20 on the target. Stacks with Improved Hammer of Justice. This talent is in RETRIBUTION in our outgoing data; the real game puts it in Protection, which is where it sits now.",
       "connected_to": [
-        "paladin_protection_ardent_defender"
+        "paladin_protection_redoubt"
       ],
       "proc": {
         "trigger": "on_cast",
@@ -517,7 +517,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "paladin_hammer_of_the_righteous"
@@ -538,7 +538,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "paladin_blessing_of_kings"

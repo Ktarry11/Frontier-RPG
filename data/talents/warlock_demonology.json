@@ -17,16 +17,18 @@
       "name": "Improved Demon Armor",
       "description": "Demon Armor is 10/20% stronger.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -6,
+      "hex_x": 6,
+      "hex_y": 0,
       "effects": {
         "ability_warlock_demon_armor_potency": 0.1
       },
       "_source": "WotLK row 0 'Improved Healthstone': 'Increases the amount of Health restored by your Healthstone by 10%/20%.' HEALTHSTONES DO NOT EXIST - there is no item-creation system at all - so the node is retargeted onto Demon Armor, the Demonology defensive that does exist, keeping the 10%-per-rank shape. ability_<id>_potency scales the ability's own stat_mods, which for Demon Armor is its armor grant. It stacks with Demonic Aegis, as the real tree's two separate armour talents do.",
-      "connected_to": []
+      "connected_to": [
+        "warlock_demonology_improved_health_funnel"
+      ]
     },
     {
       "talent_id": "warlock_demonology_improved_imp",
@@ -36,7 +38,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "pet_damage": 0.1
@@ -52,7 +54,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "stamina_pct": 3.0
@@ -68,7 +70,7 @@
       "tier": 0,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {},
       "_source": "WotLK row 0: 'Your summoned demon heals you for 15%/30% of the damage you deal.' DEPARTURE ON THE SOURCE, which is forced: PETS NEVER FIRE PROCS - entities/pet.py contains no fire_proc_trigger at all - so nothing a demon does can be a trigger. Note the real talent's direction is already inverted (the demon heals YOU off YOUR damage), so this rides the warlock's own swings, the nearest real trigger. leech_pct is one of only three payloads that read the triggering hit's amount. 5% rather than 15% because a warlock swinging a staff is a last resort, not a rotation. CHANCE IS 50, NOT 100: only a proc's CHANCE scales with points, never its payload, so a 2-rank node at 100% would give rank 2 nothing - check_talent_balance.py caught exactly that in the first draft. 50 x 2 = 100 at full rank.",
@@ -85,17 +87,17 @@
       "name": "Improved Health Funnel",
       "description": "Health Funnel heals for 10/20% more.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -4,
+      "hex_x": 6,
+      "hex_y": -2,
       "effects": {
         "ability_warlock_health_funnel_healing": 0.1
       },
       "_source": "WotLK row 1, built verbatim: 'Increases the amount of health transferred by your Health Funnel spell by 10%/20%.' warlock_health_funnel EXISTS, so this is one of the few Demonology nodes that needs no translation at all. USES _healing, not _potency or _damage - Health Funnel's content is a heal, and _damage here would be SILENT DEAD DATA, the mistake that left 18 talents dead across four classes.",
       "connected_to": [
-        "warlock_demonology_improved_healthstone"
+        "warlock_demonology_soul_link"
       ]
     },
     {
@@ -103,18 +105,16 @@
       "name": "Demonic Brutality",
       "description": "Your pet deals 3/6/9% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": -6,
+      "hex_y": -6,
       "effects": {
         "pet_damage": 0.03
       },
       "_source": "WotLK row 1: 'Increases the critical strike chance of your Felguard's Cleave and the effect of Intercept.' The Felguard does not exist, pet_crit IS DEAD (measured on a live pet - no attribute moved), and there is no charge system for Intercept. All three halves blocked, so it becomes the one pet key that works. Second of six.",
-      "connected_to": [
-        "warlock_demonology_improved_imp"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "warlock_demonology_fel_vitality",
@@ -124,7 +124,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "max_health_pct": 0.03,
@@ -143,7 +143,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "pet_damage": 0.04
@@ -161,7 +161,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "warlock_soul_link"
@@ -182,14 +182,14 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "warlock_fel_domination"
       },
       "_source": "WotLK row 2: 'Your next Imp, Voidwalker, Succubus, Felhunter or Felguard Summoning spell has its casting time reduced by 5.5 sec and its Mana cost reduced by 50%.' DEPARTURE - there is no next-cast-modifier mechanic at all (no cast counter, no streak, no accumulator). The first draft made it a shorter cooldown on all four summons AND ALL FOUR KEYS WERE DEAD - every warlock_summon_* ability has cooldown 0, so the node did NOTHING AT ALL. Caught by tools/qa_ability_scoped_fields.py, which exists because audit_talents checks unit conventions and probe --audit-all only checks the ability EXISTS; both passed this. Summoning here is free, instant and off cooldown, so the real talent has NO CONTENT TO PORT in any form. It is retargeted onto the demon itself. pet_armor rather than pet_damage deliberately: pet_damage already carries six talents and reaches +104% in this tree, and pet_armor carries one.",
       "connected_to": [
-        "warlock_demonology_soul_link"
+        "warlock_demonology_demonic_embrace"
       ],
       "_tuning": [
         "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches warlock_fel_domination."
@@ -200,11 +200,11 @@
       "name": "Demonic Aegis",
       "description": "Demon Armor is 10/20/30% stronger.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -4,
+      "hex_x": 4,
+      "hex_y": 0,
       "effects": {
         "ability_warlock_demon_armor_potency": 0.1
       },
@@ -218,11 +218,11 @@
       "name": "Unholy Power",
       "description": "Your pet deals 4/8/12/16/20% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {
         "pet_damage": 0.04
       },
@@ -236,17 +236,17 @@
       "name": "Master Summoner",
       "description": "Your pet has 10/20% more health.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -2,
+      "hex_x": -6,
+      "hex_y": -4,
       "effects": {
         "pet_health": 0.1
       },
       "_source": "WotLK row 3: 'Reduces the casting time of your summoning spells by 2/4 sec and the Mana cost by 20%/40%.' No cast times, so only the mana half survives, at 10% per rank rather than 20% because summoning is a one-off rather than a rotational cost. THE FIRST DRAFT DID EXACTLY THAT AND ALL FOUR KEYS WERE DEAD: every warlock_summon_* ability has cost 0 on every rank, so there was nothing to reduce and the node did nothing. Same cause and same catch as Fel Domination above (tools/qa_ability_scoped_fields.py). Summoning is free AND instant AND off cooldown, so both of this tree's summoning talents have no content in this engine and both are retargeted onto the demon. pet_health, not pet_damage, for the pile-up reason given on Fel Domination. Mana Feed and Master Conjuror, the other two real talents on these rows, are DROPPED: demons have no resource, and Firestone and Spellstone are items in a game with no item-creation system.",
       "connected_to": [
-        "warlock_demonology_improved_succubus"
+        "warlock_demonology_demonic_brutality"
       ]
     },
     {
@@ -254,11 +254,11 @@
       "name": "Master Demonologist",
       "description": "Your pet deals 3/6/9/12/15% more damage. Reduces all damage you take by 1/2/3/4/5%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": -4,
+      "hex_y": -2,
       "effects": {
         "pet_damage": 0.03,
         "damage_taken_pct": -0.01
@@ -273,15 +273,15 @@
       "name": "Molten Core",
       "description": "Your Immolate and Corruption have a 5% chance per rank to raise your spell damage by 10% for 3 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 0,
+      "hex_x": -2,
+      "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 5: 'Your shadow and fire damage spells have a 6%-18% chance to increase your spell damage by 6% and reduce the cast time of Soul Fire.' KEPT AS A PROC because the real text IS proc-shaped - this is the Mage Arcane lesson, where flattening proc-shaped talents made the tree worse. Soul Fire does not exist, so only the spell-damage half lands, and the filter is the warlock's one fire dot and one shadow dot. The chance IS rank-scaled by the engine (capped at 100, only when max_points > 1) while the PAYLOAD IS NOT, which is the project's existing multi-rank proc idiom. NOTE the stat_mod is damage_dealt_pct in PERCENTAGE POINTS - spell_damage here would be SILENT DEAD DATA inside a status effect, which is the single most common bug class in this project.",
       "connected_to": [
-        "warlock_demonology_master_demonologist"
+        "warlock_demonology_improved_imp"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -337,7 +337,7 @@
       },
       "_source": "WotLK row 6: an ACTIVE ability granting your current demon a different buff depending on which demon it is - Imp gets haste, Voidwalker health, Succubus invisibility, Felguard a stun break. FOUR separate blockers: there is no warlock_demonic_empowerment ability to unlock, nothing branches on which pet is active, pet_haste is DEAD, and there is no stealth system. Reduced to a passive giving every demon the two things that do work. Sixth of six, and the most compromised node in the tree - it is a 1-point node doing a passive's job, which is honest about how little survived.",
       "connected_to": [
-        "warlock_demonology_demonic_resilience"
+        "warlock_demonology_demonic_aegis"
       ],
       "_tuning": [
         "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches warlock_demonic_empowerment."
@@ -388,14 +388,14 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "low_health_damage_pct": 0.1
       },
       "_source": "WotLK row 7: 'When your Shadow Bolt, Incinerate or Soul Fire hits a target at or below 35% health, the cast time of your next Soul Fire is reduced by 20%/40%.' Soul Fire and Incinerate do not exist and there are no cast times either way, so THE EXECUTE-RANGE CONDITION is what is kept - it is the talent's whole identity. low_health_damage_pct reads the TARGET's health with a DEFAULT 0.35 THRESHOLD, which is exactly the real talent's 35%, so low_health_threshold_pct is NOT authored - the kit refuses that key outright because it is UNSCALED, SUMS across talents, and is SHARED with the actor-reading reduction key. These values are FRACTIONS and PER RANK: 0.15 on a 3-point node measured as 45% on a live rogue earlier this session.",
       "connected_to": [
-        "warlock_demonology_demonic_tactics"
+        "warlock_demonology_demonic_aegis"
       ]
     },
     {
@@ -406,7 +406,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "crit_chance": 1.0
@@ -424,7 +424,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "ability_warlock_metamorphosis_cooldown": 1
@@ -442,14 +442,14 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {
         "spell_damage": 0.02
       },
       "_source": "WotLK row 9: 'Your summoned demon grants you and your party spell power equal to 2%-10% of your own.' A TALENT EFFECT CAN NEVER REACH AN ALLY - only a PARTY-TARGETED ABILITY can (abilities.py:2064) - so the party half is unbuildable and the raid-buff identity is lost. The self half is kept as direct spell damage rather than a conversion, because spell_power from spell_power is circular. A genuine loss, and one for the list of things a real party-buff talent channel would restore.",
       "connected_to": [
-        "warlock_demonology_improved_demonic_tactics"
+        "warlock_demonology_decimation"
       ]
     },
     {
@@ -460,7 +460,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "warlock_metamorphosis"
@@ -478,7 +478,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -496,12 +496,14 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "warlock_summon_felguard"
       },
-      "connected_to": [],
+      "connected_to": [
+        "warlock_demonology_demonic_fury"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]

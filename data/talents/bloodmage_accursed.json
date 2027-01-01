@@ -38,16 +38,18 @@
       "name": "Rage",
       "description": "You gain spell power equal to 5/10/15% of your Attack Power. Reave deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -6,
+      "hex_x": 0,
+      "hex_y": 4,
       "effects": {
         "spell_power_from_ap_pct": 0.05,
         "ability_bloodmage_reave_damage": 0.04
       },
-      "connected_to": [],
+      "connected_to": [
+        "bloodmage_accursed_endure_the_curse"
+      ],
       "_source": "CoA over 2 ranks: 'Increases your spell damage by 15% of your attack power and the damage dealt by Reave by 10%.' The conversion is live - spell_power is a target and 'ap' is in STAT_CONVERSION_SOURCES, which is what makes this spec's melee feed its health-costed spells. Node id is rage_talent because 'rage' alone reads as the resource."
     },
     {
@@ -104,15 +106,13 @@
       "name": "Puncturing Fangs",
       "description": "Bloodmoon Blast returns 9 Rage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": -2,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "bloodmage_accursed_barely_human"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -139,7 +139,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "bloodmage_accursed_rage_talent"
+        "bloodmage_accursed_puncturing_fangs"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -231,11 +231,11 @@
       "name": "Accursed Form",
       "description": "Taking a Cursed Form sharpens you for 4 turns, increasing your attack power and leaving your strikes cutting healing on the target.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
         "bloodmage_accursed_puncturing_fangs"
@@ -390,14 +390,14 @@
       "name": "Shadow Pact",
       "description": "Your blood spells shield you for 25% of the damage they deal.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": -4,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "bloodmage_accursed_terrorizer"
+        "bloodmage_accursed_accursed_form"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -490,14 +490,14 @@
       "name": "Bloodsurge",
       "description": "Taking a Cursed Form enrages you, increasing your Shadow damage and spell critical strike chance by 20% for 4 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 2,
+      "hex_x": -2,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "bloodmage_accursed_cursed_blood"
+        "bloodmage_accursed_terrorizer"
       ],
       "proc": {
         "trigger": "on_cast",
@@ -605,7 +605,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -637,17 +637,17 @@
       "name": "Veinburst",
       "description": "Veinburst deals 7/14/21% more damage. Critical strikes with Veinburst deal 8/16/24% more damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 4,
+      "hex_x": -4,
+      "hex_y": 2,
       "effects": {
         "ability_bloodmage_veinburst_damage": 0.07,
         "ability_bloodmage_veinburst_crit_damage": 0.08
       },
       "connected_to": [
-        "bloodmage_accursed_dark_sigil"
+        "bloodmage_accursed_cursed_blood"
       ],
       "_source": "CoA's Veinburst: 'Blast an enemy, dealing Shadow damage. Deals 25% increased damage to bleeding targets.' Frontier has the ability already, so this is not an unlock. The bleeding condition has no key, so the 25% is moved into crit damage instead of being granted unconditionally on top of the base - which would have been the same number twice. ability_*_crit_damage is a FRACTION while ability_*_crit is a percent.",
       "_tuning": [
@@ -702,7 +702,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "ability_bloodmage_bloodbolt_damage": 0.14,

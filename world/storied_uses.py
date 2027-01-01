@@ -116,7 +116,9 @@ class StoriedUse(Consumable):
         return self.does.startswith("toy")
 
     # ------------------------------------------------------------ using it
-    def can_use(self, character):
+    def can_use(self, character, party=None):
+        """party is for bandages (entities/consumable.py). The fight hands it to whatever's on the bar, and this didn't take it, so clicking one closed
+        the game (William, 1 Jan 2027, with the Trogg's Throwing Stone)."""
         kinds = [k for k, _v in _parse(self.does)]
         if character.level < self.required_level or (self.charges <= 0 and not self.toy):
             return False
@@ -124,7 +126,7 @@ class StoriedUse(Consumable):
             return True
         return getattr(character, "current_health", 1) > 0 and character.consumable_cooldown <= 0
 
-    def use(self, character, combat_log=None, enemies=None, party=None):
+    def use(self, character, combat_log=None, enemies=None, party=None, on=None):
         if not self.can_use(character):
             return False
         from combat.status_effects import StatusEffect
@@ -138,12 +140,12 @@ class StoriedUse(Consumable):
         def heal(who, share):
             before = who.current_health
             who.heal(max(1, int(who.health * share / 100)))
-            return who.current_health - before
+            return int(round(who.current_health - before))
 
         def mana(who, share):
             had = getattr(who, "current_mana", 0) or 0
             who.current_mana = min(getattr(who, "mana", 0) or 0, had + int((getattr(who, "mana", 0) or 0) * share / 100))
-            return who.current_mana - had
+            return int(round(who.current_mana - had))
         for kind, v in _parse(self.does):
             if kind == "heal":
                 said.append(f"+{heal(character, self.pct(v))} health")
@@ -174,6 +176,9 @@ class StoriedUse(Consumable):
                 schools = set(v.split("+"))
                 gone = [e for e in list(getattr(character, "active_effects", []) or []) if getattr(e, "dispel_type", None) in schools or (
                     "bleed" in schools and getattr(e, "effect_type", None) == "dot" and str(getattr(e, "damage_school", "") or "physical") == "physical")]
+                if not gone and len(_parse(self.does)) == 1:      # a charge isn't spent on nothing
+                    self._last_refusal = f"{character.name} has nothing for {self.name} to cure."
+                    return False
                 for e in gone:
                     character._discard_effect(e) if hasattr(character, "_discard_effect") else character.active_effects.remove(e)
                 said.append(", ".join(sorted({e.name for e in gone})) + " gone" if gone else "nothing to cure")
@@ -200,6 +205,7 @@ class StoriedUse(Consumable):
                 from world.travel_manager import get_travel_manager
                 tm = get_travel_manager()
                 if tm.hearth_ready():
+                    self._last_refusal = "Your hearthstone is ready already."
                     return False
                 tm.hearth_steps_left = 0
                 said.append("your hearthstone is ready")

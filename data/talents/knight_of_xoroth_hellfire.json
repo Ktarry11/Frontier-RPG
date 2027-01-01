@@ -74,17 +74,19 @@
       "name": "To Ashes",
       "description": "Increases the critical strike chance of Skulltaker, Warbringer and Meatsaw by 1/2/3%.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": -2,
+      "hex_y": -4,
       "effects": {
         "ability_knight_of_xoroth_skulltaker_crit": 1.0,
         "ability_knight_of_xoroth_warbringer_crit": 1.0,
         "ability_knight_of_xoroth_meatsaw_crit": 1.0
       },
-      "connected_to": [],
+      "connected_to": [
+        "knight_of_xoroth_hellfire_cinderblade"
+      ],
       "_source": "CoA verbatim: 'Increases the critical strike chance of abilities that spend Demonfire by 5%.' Demonfire is Frontier's DEATHFIRE and real, but no key names 'abilities that spend it' as a group, so CoA's three spenders are written out - the same treatment as War's Murderous Might. CoA's 5% kept."
     },
     {
@@ -92,15 +94,17 @@
       "name": "Improved Seeking Flame",
       "description": "Increases the critical strike chance of Seeking Flame by 4/8/12%.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": -6,
+      "hex_x": 2,
+      "hex_y": -4,
       "effects": {
         "ability_knight_of_xoroth_seeking_flame_crit": 4.0
       },
-      "connected_to": [],
+      "connected_to": [
+        "knight_of_xoroth_hellfire_invasion"
+      ],
       "_source": "CoA verbatim: 'Increases the critical strike chance of Seeking Flame by 20%.' Ports exactly - Seeking Flame exists in Frontier and is a Deathfire generator."
     },
     {
@@ -126,17 +130,15 @@
       "name": "Invasion",
       "description": "Increases all the damage you deal by 3/6/9%.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {
         "all_damage": 0.03
       },
-      "connected_to": [
-        "knight_of_xoroth_hellfire_cinderblade"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'All Fire damage dealt is increased by 10% to enemies above 80% health.' Doubled for the two ranks. TWO WALLS: there is no per-school damage key, and NO EFFECT KEY READS A TARGET'S HEALTH PERCENTAGE. So it becomes all_damage applying always - broader and more reliable than CoA's, stated rather than hidden. This spec deals almost nothing but fire and shadowflame, so the school widening costs little."
     },
     {
@@ -181,17 +183,15 @@
       "name": "Seeking Flame",
       "description": "Seeking Flame deals 7/14/21% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -4,
+      "hex_x": 4,
+      "hex_y": -6,
       "effects": {
         "ability_knight_of_xoroth_seeking_flame_damage": 0.07
       },
-      "connected_to": [
-        "knight_of_xoroth_hellfire_to_ashes"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Seeking Flame. 20 Rage. 6 sec cooldown. Generates 1 Demonfire. Sear an enemy, dealing Fire damage.' Frontier HAS Seeking Flame and it is NOT gated, so this cannot be its unlock. Built as damage and cooldown on the real ability. CoA's Grotesque ('while Hellfire Form is active, Seeking Flame has no cooldown') needs a 'while active' gate that no key provides, and is folded in here as the cooldown reduction rather than built separately."
     },
     {
@@ -208,7 +208,7 @@
         "pet_damage": 0.04
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_flamewrath"
+        "knight_of_xoroth_hellfire_seeking_flame"
       ],
       "_source": "CoA verbatim: 'Increases the Fire damage dealt by your Hellfire Imp by 30% against enemies above 80% maximum health.' PET_DAMAGE IS LIVE ON THIS CLASS - Knight of Xoroth genuinely summons (call_hellfire_imp, call_hellfire_abyssal, summon_greater_imp all carry summon fields), so the key reaches something real. That is not true of most classes: the same key would have been dead data on the Witch Doctor and Venomancer, which is what tools/qa_pet_keys.py checks. The health-threshold condition cannot be read, so CoA's 30% applies always."
     },
@@ -217,11 +217,11 @@
       "name": "Calamity",
       "description": "Unleash Pestilence deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -2,
+      "hex_x": -2,
+      "hex_y": 2,
       "effects": {
         "ability_knight_of_xoroth_unleash_pestilence_damage": 0.05
       },
@@ -238,7 +238,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_knight_of_xoroth_skulltaker_damage": 0.04,
@@ -258,7 +258,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "ability_knight_of_xoroth_sever_damage": 0.05
@@ -311,14 +311,14 @@
       "name": "Infernal Pummeling",
       "description": "Melt leaves the enemy taking 10% more damage for 4 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": 0,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_hellfire_calamity"
+        "knight_of_xoroth_hellfire_hellmaw"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -349,7 +349,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -446,16 +446,16 @@
       "name": "Hellbringer",
       "description": "Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 2,
+      "hex_x": -4,
+      "hex_y": 0,
       "effects": {
         "all_damage": 0.02
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_rain_of_chaos"
+        "knight_of_xoroth_hellfire_infernal_pummeling"
       ],
       "_source": "CoA verbatim: 'Increases the all damage dealt by party and raid members by 3%. Does not stack with similar effects.' A TALENT CANNOT REACH AN ALLY - get_talent_effects() reads only the character's own trees - so the 3% lands on the Knight and the description says 'you'. Raised to 10% because it covers one character instead of five, the same reasoning as the Witch Doctor's Spirit of Battle."
     },
@@ -545,7 +545,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "ability_knight_of_xoroth_hellstorm_damage": 0.22,

@@ -271,6 +271,22 @@ class Consumable:
             return False  # One quiver at a time
         return True
 
+    def why_not(self, in_a_fight=False):
+        """What to say when using it did nothing."""
+        kind, mine = self.consumable_type, getattr(self, "_last_refusal", None)
+        self._last_refusal = None
+        if mine:
+            return mine
+        if kind == "revive" and in_a_fight:
+            return f"{self.name} can't be used in a fight."
+        if kind == "explosive":
+            return f"{self.name} needs an enemy to throw it at."
+        if kind == "curio":
+            return f"{self.name} works while you carry it. There's nothing to use."
+        if (self._data() or {}).get("resets_hearth"):
+            return "Your hearthstone is ready already."
+        return f"{self.name} had no effect."
+
     def bomb_damage(self, level=None):
         """What an Engineering explosive does to each enemy, thrown by a character of this level: its authored
         number on the world curve at the thrower's level, like a potion (combat/world_curve.py)."""
@@ -490,12 +506,15 @@ class Consumable:
                 return ("bleed" in schools and getattr(e, "effect_type", None) == EffectType.DOT
                         and str(getattr(e, "damage_school", "physical") or "physical") == "physical")
             gone = [e for e in list(getattr(character, "active_effects", []) or []) if cured(e)]
+            if not gone:                                    # it used to be drunk for nothing
+                self._last_refusal = f"{character.name} has nothing for {self.name} to cure."
+                return False
             for e in gone:
                 if hasattr(character, "_discard_effect"):
                     character._discard_effect(e)
                 else:
                     character.active_effects.remove(e)
-            names = ", ".join(sorted({e.name for e in gone})) or "nothing to cure"
+            names = ", ".join(sorted({e.name for e in gone}))
             log_msg = f"{self._verb()} {self.name}: {names}"
 
         elif self.consumable_type == "bandage":

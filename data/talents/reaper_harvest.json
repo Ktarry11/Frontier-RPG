@@ -35,15 +35,17 @@
       "name": "Maw Knight",
       "description": "Increases the critical strike chance of Doomrend by 4/8/12%.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": -6,
+      "hex_y": -2,
       "effects": {
         "ability_reaper_doomrend_crit": 4
       },
-      "connected_to": [],
+      "connected_to": [
+        "reaper_harvest_souls_for_the_slaughter"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Doomrend by 5%.' PORTS EXACTLY, doubled for the two ranks. Doomrend generates 15 souls and is the opener this tree keeps coming back to - three later nodes read it. Was a pure scalar on our side. Per-ability crit keys are PERCENTAGE POINTS, unlike the damage keys above, which are fractions; the two sit side by side all over this project and read opposite ways."
     },
     {
@@ -101,15 +103,13 @@
       "name": "Red Wake",
       "description": "Your critical strikes generate 10 additional souls.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": -2,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "reaper_harvest_bountiful_harvest"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_crit",
         "chance": 33,
@@ -162,11 +162,11 @@
       "name": "Crimson Death",
       "description": "Your critical strikes have a 25% chance to strike again with Slaughter, free of cost.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": -2,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "reaper_harvest_red_wake"
@@ -235,14 +235,14 @@
       "name": "Souls for the Slaughter",
       "description": "Your critical strikes increase your physical damage by 20% for 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "reaper_harvest_crimson_death"
+        "reaper_harvest_bountiful_harvest"
       ],
       "proc": {
         "trigger": "on_crit",

@@ -559,7 +559,7 @@ class InventoryScreen(BaseScreen):
             if consumable.quantity <= 0 and consumable in pool:
                 pool.remove(consumable)
         else:
-            self.equip_error = f"{consumable.name} had no effect."
+            self.equip_error = (getattr(consumable, "last_said", None) if consumable.consumable_type == "tent" else None) or consumable.why_not()
         self.equip_error_timer = 3.0
 
     def _use_revive(self, subject, consumable):

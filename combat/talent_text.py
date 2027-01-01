@@ -154,3 +154,26 @@ def affects(node, character):
     if not names or all(said(n) for n in names):
         return ""
     return "Works on " + (names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]) + "."
+
+
+def skills_named(node, character):
+    """The skills of its own class a talent is about, as the book has them: the ones its line names, and the ones its effects or trigger work on."""
+    text = " ".join([*lines(node, character), affects(node, character)])
+    named = {}
+    for a in character.ability_book.get_all_abilities():
+        if a.ranks and a.name not in (node.name, "Attack") and re.search(r"\b" + re.escape(a.name) + r"\b", text):
+            named[a.name] = a
+    return [a for n, a in named.items() if not any(n != other and n in other for other in named)]
+
+
+def not_yet(node, character):
+    """"Storm Temper is learned at level 14." for a talent whose skills aren't yours yet, or ''. William, 1 Jan 2027: "At level 15 I get a talent for
+    storm temper but at level 17 I still don't have that temper". Nothing once one of the skills it names is yours."""
+    if (node.effects or {}).get("unlock_ability"):
+        return ""
+    named = skills_named(node, character)
+    if not named or any(a.is_learned or a.requires_talent for a in named):
+        return ""
+    first = min(named, key=lambda a: a.ranks[0]["level_req"])
+    level = first.ranks[0]["level_req"]
+    return f"{first.name} is learned at level {level}." if level > character.level else ""

@@ -70,16 +70,18 @@
       "name": "Black Magic",
       "description": "Bane of Chaos and Ruin deal 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -6,
+      "hex_x": 1,
+      "hex_y": -4,
       "effects": {
         "ability_felsworn_bane_of_chaos_damage": 0.04,
         "ability_felsworn_ruin_damage": 0.04
       },
-      "connected_to": [],
+      "connected_to": [
+        "felsworn_infernal_hidden_power"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the damage of your Bane of Chaos and Ruin by 10%.' PORTS EXACTLY, both abilities, doubled. Bane of Chaos is a shadow spell_dot that generates 20 felfury; Ruin is the spec's Shadowflame nuke. Both FRACTIONS. Was a pure scalar on our side."
     },
     {
@@ -112,17 +114,15 @@
       "name": "Nether Spirit",
       "description": "You gain spell critical strike rating equal to 7/14/21% of your Spirit.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -4,
+      "hex_x": 3,
+      "hex_y": -6,
       "effects": {
         "crit_chance_spell_from_spirit_pct": 0.07
       },
-      "connected_to": [
-        "felsworn_infernal_hidden_power"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases your spell critical strike rating by 20% of your Spirit.' PORTS EXACTLY - crit_chance_spell is in STAT_CONVERSION_TARGETS and spirit is in SOURCES, a legal pair that four other trees in this project already use. Spirit is this spec's secondary stat (Hidden Power converts it to spell damage too), so the two nodes compound. A FRACTION. Was a pure scalar on our side."
     },
     {
@@ -187,11 +187,11 @@
       "name": "Infernal Summoner",
       "description": "Your damaging spells have a 10% chance to reset the cooldown of Infernal.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": 0,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
         "felsworn_infernal_cursed_flames"
@@ -250,11 +250,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "felsworn_infernal_infernal_summoner"
+        "felsworn_infernal_shadow_magi"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -279,18 +279,18 @@
       "name": "Unphased",
       "description": "Increases your Shadow and Fire damage by 2/4/6%. Your spells ignore 7/14/21 of an enemy's resistance.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 2,
+      "hex_x": -1,
+      "hex_y": 0,
       "effects": {
         "spell_penetration": 7,
         "shadow_spell_damage": 0.02,
         "fire_spell_damage": 0.02
       },
       "connected_to": [
-        "felsworn_infernal_malice_of_guldan"
+        "felsworn_infernal_cursed_flames"
       ],
       "_source": "CoA level 40 passive: 'Increases your spell penetration by 20, scaling with your level. In addition, reduces spell pushback suffered from damaging attacks by 50% while Inner Demon is active.' The penetration PORTS EXACTLY: spell_penetration is a FLAT rating fed into a real attribute (character.py:1382) and read attacker-side by both Character and Monster take_damage against magic_resistance, so it works today - and it is one of the talents that will pay for Kyle's shelved per-school resistance system. Spell pushback does not exist as a mechanic, and CoA gates this on INNER DEMON BEING ACTIVE, and nothing reads whether another effect is live. Dropped, with the value priced unconditional. Five Infernal talents carry this gate. The level-scaling clause is dropped: talent effects do not scale with character level. Was a pure scalar on our side."
     },
@@ -515,7 +515,7 @@
         "unlock_ability": "felsworn_bane_of_chaos"
       },
       "connected_to": [
-        "felsworn_infernal_black_magic"
+        "felsworn_infernal_nether_spirit"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "felsworn_bane_of_chaos"

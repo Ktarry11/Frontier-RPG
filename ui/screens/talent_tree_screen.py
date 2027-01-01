@@ -741,8 +741,8 @@ class TalentTreeScreen:
         else:
             # said once, with every rank's number in it (combat/talent_text.py; Kyle, 24 Dec 2026, on Blood Craze giving its chance
             # four times: "How can we deal with this redundancy")
-            from combat.talent_text import affects, lines as talent_says
-            for line in [*talent_says(node, self.character), affects(node, self.character)]:
+            from combat.talent_text import affects, lines as talent_says, not_yet
+            for line in [*talent_says(node, self.character), affects(node, self.character), not_yet(node, self.character)]:
                 if line:
                     tooltip_lines.extend(self._wrap(self._glued(line), TOOLTIP_BODY_W))
         required, current = tree.tier_requirements.get(node.tier, 0), tree.total_points_spent()

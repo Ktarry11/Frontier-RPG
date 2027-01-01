@@ -50,13 +50,15 @@
       "name": "Starburst Invigoration",
       "description": "Starburst has a 20% chance per rank to invigorate you, restoring 10 Energy.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {},
-      "connected_to": [],
+      "connected_to": [
+        "starcaller_moon_guard_moon_guard_passive"
+      ],
       "proc": {
         "trigger": "on_cast",
         "chance": 20,
@@ -91,18 +93,16 @@
       "name": "Crystal Shield",
       "description": "Increases your Stamina by 2/4/6/8/10%. You gain spell power equal to 5/10/15/20/25% of your Attack Power.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {
         "stamina_pct": 2.0,
         "spell_power_from_ap_pct": 0.05
       },
-      "connected_to": [
-        "starcaller_moon_guard_moon_guard_passive"
-      ],
+      "connected_to": [],
       "_source": "spell_damage_taken_pct: -0.07 REMOVED 2026-10-28 on Kyle's direction to follow the CoA reference over earlier guidance. I added it that morning on the brief that Moon Guard is a magic tank, and it was wrong three ways: the real CoA Crystal Shield is 'Level 30 Passive. Increases your Stamina by 10% and increases your spell damage by 25% of your attack power' with no mitigation clause at all; -7% x 5 ranks gave this spec -35% magic damage taken, seven times the magic reduction in the entire Starcaller class tree (Constellation Barrier -5%, Mu'sha's Resilience -15% Arcane only); and it was never in the node's own tooltip, so a player could not see it.\n\nMoon Guard is CoA's 'Closest to Protection Paladin' - a PARRY and BLOCK tank whose damage comes FROM avoidance (Moonflares fire on avoided attacks, Nebula seeds stars on blocks, parries refund Energy and strike back). Its stat priority is Defense > Stamina > Hit/Expertise > Parry > Dodge > Block. Its survivability now comes from those procs actually firing on blocks and parries, which they could not before the on_block/on_parry triggers existed. Magnitudes here match CoA: 2% x 5 = 10% Stamina, 5% x 5 = 25% of attack power as spell power."
     },
     {
@@ -117,7 +117,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "starcaller_moon_guard_starburst_invigoration"
+        "starcaller_moon_guard_crystal_shield"
       ],
       "proc": {
         "trigger": "on_avoid",
@@ -139,7 +139,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "starcaller_starburst"
@@ -190,7 +190,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_chosen_of_the_moon"
@@ -227,7 +227,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "starcaller_moonlit_bulwark"
@@ -381,7 +381,7 @@
       "tier": 2,
       "max_points": 4,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -412,7 +412,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "starcaller_shrouded_stars"

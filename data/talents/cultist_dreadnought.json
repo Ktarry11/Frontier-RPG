@@ -220,11 +220,11 @@
       "name": "Shadowy Symbiosis",
       "description": "Reduces Void Strikes' cooldown by 6% per rank, and your critical strikes feed you 5 Insanity, no more than once per turn.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": 0,
       "effects": {
         "ability_cultist_void_strikes_cooldown_pct": 0.06,
         "ability_cultist_void_strikes_damage": 0.02
@@ -250,7 +250,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "cultist_void_strikes"
@@ -265,14 +265,14 @@
       "name": "Deep Secrets",
       "description": "Spending Insanity on Wrath of the Black Empire, Hammer of Twilight, Entropic Slam, Eldritch Shock, Void Strikes or Dreadnought restores 2% of your maximum mana.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 0,
+      "hex_x": 1,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "cultist_dreadnought_horrifying_presence_unlock"
+        "cultist_dreadnought_test_of_pride"
       ],
       "_source": "CoA handoff doc confirmed: 'Level 30 Passive. Each Insanity point reduces instant spell/ability mana cost.' This spec's mana-sustain solution.",
       "proc": {
@@ -302,11 +302,11 @@
       "name": "Void-Enhanced Shield",
       "description": "Increases your block value by 3% per rank. Spending Insanity has a 20% chance per rank to harden your guard, granting 5% block chance and 60 armor for 3 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 2,
+      "hex_x": -1,
+      "hex_y": 0,
       "effects": {
         "block_value_pct": 0.03,
         "block": 3.0
@@ -348,7 +348,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_bulwark_of_shadow"
@@ -366,7 +366,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "cultist_eldritch_bastion"
@@ -402,7 +402,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_armageddon"
@@ -453,11 +453,11 @@
       "name": "Embodiment of Y'Shaarj",
       "description": "Bulwark of Shadow absorbs 6% more damage per rank. When you take damage, Y'Shaarj stirs and grants you 40 spell power for 3 turns, no more than once every 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": -5,
-      "hex_y": 0,
+      "hex_y": 4,
       "effects": {
         "ability_cultist_bulwark_of_shadow_potency": 0.06
       },
@@ -494,7 +494,7 @@
         "unlock_ability": "cultist_void_monstrosity_form"
       },
       "connected_to": [
-        "cultist_dreadnought_embodiment_of_yshaarj"
+        "cultist_dreadnought_void_strikes"
       ],
       "_source": "CoA handoff doc confirmed: 'Level 40 Passive. Sheds mortal form into a void monstrosity, reducing damage taken.'"
     },
@@ -503,17 +503,17 @@
       "name": "Blessing of Y'Shaarj",
       "description": "Increases the damage of Armageddon and Entropic Slam by 3% per rank. Each enemy you slay leaves Y'Shaarj's blessing on you, increasing all damage you deal by 3% for 3 turns.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 4,
+      "hex_x": -1,
+      "hex_y": 2,
       "effects": {
         "ability_cultist_armageddon_damage": 0.03,
         "ability_cultist_entropic_slam_damage": 0.03
       },
       "connected_to": [
-        "cultist_dreadnought_strength_of_the_black_empire"
+        "cultist_dreadnought_void_enhanced_shield"
       ],
       "_source": "CoA tooltip confirmed: 'Level 50 Passive. While transformed into void monstrosity, boosts damage dealt further.'",
       "proc": {
@@ -596,7 +596,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "cultist_dark_infusion"
@@ -621,7 +621,7 @@
         "spell_damage_taken_pct": -0.02
       },
       "connected_to": [
-        "cultist_dreadnought_shadowy_symbiosis"
+        "cultist_dreadnought_deep_secrets"
       ],
       "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }

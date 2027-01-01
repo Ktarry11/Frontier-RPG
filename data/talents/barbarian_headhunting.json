@@ -18,11 +18,11 @@
       "name": "Strong Arm",
       "description": "Increases your chance to hit by 1/2/3%. Headhunter's Spear, Impaling Spear and Javelin Toss deal 5/10/15% more damage. Maiming Spear is 8/16/24% stronger.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": -6,
+      "hex_y": -2,
       "effects": {
         "ability_barbarian_headhunters_spear_damage": 0.05,
         "ability_barbarian_maiming_spear_potency": 0.08,
@@ -30,7 +30,9 @@
         "ability_barbarian_javelin_toss_damage": 0.05,
         "hit_rating": 1.0
       },
-      "connected_to": [],
+      "connected_to": [
+        "barbarian_headhunting_manhunter"
+      ],
       "_source": "CoA: 'Increases the damage of Spears by 15% and your hit chance by 3%.' PORTS EXACTLY, doubled. 'SPEARS' IS A CoA ABILITY CATEGORY AND THE ENGINE HAS NO SUCH CONCEPT - there is no ability-group key - so all five spear abilities are written out individually. That matters: a single ability_barbarian_spears_* key would have been silent dead data, since the lookup is ability_<exact id>_damage. hit_rating is live as a FLAT bonus in PERCENTAGE POINTS; it is only invalid as a CONVERSION target. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
@@ -104,15 +106,13 @@
       "name": "Puncture Wounds",
       "description": "Your critical strikes open a bleed dealing damage over 3 turns, stacking up to 3 times.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": -4,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "barbarian_headhunting_strong_arm"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_crit",
         "chance": 33,
@@ -136,11 +136,11 @@
       "name": "Spear Thrower",
       "description": "Your ranged attacks have a 30% chance to reset the cooldown of Headhunter's Spear.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -4,
+      "hex_x": -2,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "barbarian_headhunting_gruesome"
@@ -160,11 +160,11 @@
       "name": "Furious Berserker",
       "description": "Your critical strikes restore 12 Energy and heal you.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
         "barbarian_headhunting_puncture_wounds"
@@ -197,7 +197,7 @@
         "ability_barbarian_berserker_axe_crit": 3
       },
       "connected_to": [
-        "barbarian_headhunting_spear_thrower"
+        "barbarian_headhunting_furious_berserker"
       ],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Spears and Berserker Axe by 8% against bleeding targets.' The crit ports (doubled) but THE CONDITION DOES NOT: nothing reads whether a target is bleeding, or carries any other debuff, which also cost Ranger's Serrations and Corrosive Poison and Necromancer's Fiend their conditionals. Kept unconditional rather than shipping something that silently never fires. Written per ability because 'Spears' is a CoA category with no engine equivalent. Per-ability crit keys are PERCENTAGE POINTS. Was a pure scalar on our side."
     },
@@ -254,18 +254,18 @@
       "name": "No Survivors",
       "description": "Maiming Spear, Gutspiller and Impaling Spear last 2 turns longer.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 2,
+      "hex_x": -4,
+      "hex_y": 0,
       "effects": {
         "ability_barbarian_maiming_spear_duration": 2,
         "ability_barbarian_gutspiller_duration": 2,
         "ability_barbarian_impaling_spear_duration": 2
       },
       "connected_to": [
-        "barbarian_headhunting_payback"
+        "barbarian_headhunting_strong_arm"
       ],
       "_source": "CoA: 'Increases the duration of Axe Twirling, Maiming Spear, and Barbed Spear by 5 sec.' 5 sec -> 2 turns. Barbed Spear is a ranged_damage ability with no duration and Axe Twirling is a self-buff, so Gutspiller and Impaling Spear - the spec's two dots - take their place, where the extension is worth far more: +2 TURNS ON A DOT ADDS TICKS AT FULL PER-TURN VALUE, because abilities.py:2777 derives per_turn from the ability's OWN base duration rather than the talented one. Both go 3 -> 5 turns and their totals rise by two thirds. Maiming Spear keeps its extension as a debuff. SMALL INTEGERS IN TURNS, so talent_ranks.spread() refuses to rank this node - correct, since a third of a turn per rank reads as nothing. Was a pure scalar on our side."
     },
@@ -277,7 +277,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -299,14 +299,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "all_ability_cost_pct": 0.03,
         "ranged_ap_from_agility_pct": 0.07
       },
       "connected_to": [
-        "barbarian_headhunting_spite"
+        "barbarian_headhunting_skullseeker"
       ],
       "_source": "CoA: 'Casting Unbridled Rage now grants you 30 Energy and it now also removes the Energy cost of your Spirit spells while active.' The grant needs a per-ability proc trigger and the cost waiver needs both an active-effect read and a 'Spirit spells' category, none of which exist - and nothing waives a cost outright. So it becomes a flat cost reduction, which is the reliable version of the same intent. Folded in CoA's Power Tosser ('damage dealt by Throw Weapon now scales with your Agility') as a real conversion: ranged_ap is in STAT_CONVERSION_TARGETS and agility in SOURCES, a legal pair that reaches every ranged ability rather than one. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION; the conversion key is a fraction too.",
       "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
@@ -326,7 +326,7 @@
         "crit_damage_pct": 0.08
       },
       "connected_to": [
-        "barbarian_headhunting_spite"
+        "barbarian_headhunting_skullseeker"
       ],
       "_source": "CoA level 50 passive: 'Damage dealt by Throw Weapon now scales with your Agility.' Built as the conversion rather than a per-ability scaling coefficient, which no key reaches - the ability keys are _damage, _healing, _crit, _crit_damage, _cost, _cooldown, _duration and _potency, and none touch how an ability scales off a stat. Stacks with Raging Spirit to 45% of Agility as ranged attack power, which is this spec's whole stat identity. crit_damage_pct is read at abilities.py:1438 and is a FRACTION, as is the conversion key."
     },
@@ -335,11 +335,11 @@
       "name": "Skullseeker",
       "description": "Increases your physical critical strike chance by 2/4/6%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 4,
+      "hex_x": -2,
+      "hex_y": 2,
       "effects": {
         "crit_chance_physical": 2.0
       },
@@ -373,11 +373,11 @@
       "name": "Manhunter",
       "description": "Increases your physical critical strike chance by 2/4/6%. Increases your Physical damage by 3/6/9%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {
         "crit_chance_physical": 2,
         "physical_damage": 0.03
@@ -392,11 +392,11 @@
       "name": "Brutal Form",
       "description": "Ancestral Roar and Savage Revelry heal for 5/10/15% more.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": 0,
+      "hex_y": 2,
       "effects": {
         "ability_barbarian_ancestral_roar_healing": 0.05,
         "ability_barbarian_savage_revelry_healing": 0.05
@@ -411,11 +411,11 @@
       "name": "Spite",
       "description": "Javelin Toss deals 6/12/18% more damage.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 2,
+      "hex_x": -4,
+      "hex_y": 4,
       "effects": {
         "ability_barbarian_javelin_toss_damage": 0.06
       },
@@ -432,7 +432,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {
         "dot_damage": 0.15
@@ -495,7 +495,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "barbarian_ancestral_keg"

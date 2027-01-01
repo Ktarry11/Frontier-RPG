@@ -199,11 +199,11 @@
       "name": "Rabid",
       "description": "Reduces the cooldown of Blood Howl by 1/1/2 turns. Reduces the cooldown of Night Hunter's Howl by 0/1/1 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": -2,
       "effects": {
         "ability_bloodmage_blood_howl_cooldown_pct": 0.08,
         "ability_bloodmage_night_hunters_howl_cooldown_pct": 0.08
@@ -267,16 +267,16 @@
       "name": "Coated In Blood",
       "description": "Increases your armor by 3/6/9%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": 2,
+      "hex_y": -4,
       "effects": {
         "armor_pct": 3
       },
       "connected_to": [
-        "bloodmage_eternal_coated_in_darkness"
+        "bloodmage_eternal_vitality_talent"
       ],
       "_source": "CoA: 'Increases the effectiveness of Blood Pact by 50%.' There is no ability-effectiveness multiplier key, and Blood Pact is a self buff whose stat_mods a talent cannot edit. Rebuilt as armour, which is what Blood Pact grants. Also carries CoA's Bloodguard ('increases the duration of Blood Pact by 4 sec'), which ability_*_duration does not reach on an activated buff.",
       "_classic_cap": "28 Nov 2026: armor_pct 7 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
@@ -289,7 +289,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -324,7 +324,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "bloodmage_eternal_rabid"
+        "bloodmage_eternal_coated_in_blood"
       ],
       "proc": {
         "trigger": "on_cast",
@@ -399,7 +399,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "bloodmage_monstrous_hunger"

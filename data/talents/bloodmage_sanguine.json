@@ -74,16 +74,18 @@
       "name": "Blood Banquet",
       "description": "Valanar's Vengeance and Taldaram's Torment deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": -2,
+      "hex_y": -4,
       "effects": {
         "ability_bloodmage_valanars_vengeance_damage": 0.05,
         "ability_bloodmage_taldarams_torment_damage": 0.05
       },
-      "connected_to": [],
+      "connected_to": [
+        "bloodmage_sanguine_cunning_of_atherann"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the damage of Valanar's Vengeance and Taldaram's Torment by 15%.' Already a scalar in CoA."
     },
     {
@@ -167,19 +169,17 @@
       "name": "The Cup Runneth Over",
       "description": "Bloodmoon Blast, Taldaram's Torment and Bloodbolt deal 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {
         "ability_bloodmage_bloodmoon_blast_damage": 0.04,
         "ability_bloodmage_taldarams_torment_damage": 0.04,
         "ability_bloodmage_bloodbolt_damage": 0.04
       },
-      "connected_to": [
-        "bloodmage_sanguine_cunning_of_atherann"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the spell power scaling of Bloodmoon Blast, Taldaram's Torment and Bloodbolt by 20%.' There is no key for how much an ability scales with spell power - the coefficients live on the abilities - so it is expressed as damage, which is what the scaling buys."
     },
     {
@@ -187,11 +187,11 @@
       "name": "Blood Parasites",
       "description": "Taldaram's Torment returns 8 Rage and makes the target easier to critically hit.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -4,
+      "hex_x": -2,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "bloodmage_sanguine_darkfallens_embrace"
@@ -235,7 +235,7 @@
         "ability_bloodmage_bloodbolt_crit": 5.0
       },
       "connected_to": [
-        "bloodmage_sanguine_blood_banquet"
+        "bloodmage_sanguine_the_cup_runneth_over"
       ],
       "_source": "CoA: 'Your Bloodbolt is now guaranteed to critically strike on enemies affected by Taldaram's Torment.' No effect key reads whether the target carries a debuff, so the condition is dropped - and shipped as a large bonus rather than an unconditional ability_*_crit of 100.0, which is what the literal reading would be and would be a permanent guaranteed crit on the filler."
     },
@@ -276,16 +276,16 @@
       "name": "Lifedrinker",
       "description": "Vampiric Fang deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -2,
+      "hex_x": 0,
+      "hex_y": -4,
       "effects": {
         "ability_bloodmage_vampiric_fang_damage": 0.05
       },
       "connected_to": [
-        "bloodmage_sanguine_hematoma"
+        "bloodmage_sanguine_darkfallens_embrace"
       ],
       "_source": "CoA verbatim. Vampiric Fang is the Thirst dump, so this and Dominion of Blood below are the two nodes that make spending Vitality worth banking it."
     },
@@ -297,7 +297,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_bloodmage_vampiric_fang_healing": 0.09
@@ -319,7 +319,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "bloodmage_sanguine_blood_parasites"
+        "bloodmage_sanguine_lifedrinker"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -352,7 +352,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "ability_bloodmage_valanars_vengeance_crit": 4,
@@ -409,7 +409,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -470,7 +470,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 6,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -558,7 +558,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "haste": 1
@@ -662,7 +662,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "spell_damage": 0.03
@@ -698,7 +698,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {
         "spell_power_from_spirit_pct": 0.3
@@ -763,7 +763,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "bloodmage_gorge"
@@ -782,7 +782,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "bloodmage_bloodthorns"

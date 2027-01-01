@@ -93,15 +93,17 @@
       "name": "It's Da Voodoo",
       "description": "Shadowflare deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -6,
+      "hex_x": -1,
+      "hex_y": -2,
       "effects": {
         "ability_witch_doctor_shadowflare_damage": 0.05
       },
-      "connected_to": [],
+      "connected_to": [
+        "witch_doctor_voodoo_overflowing_juju"
+      ],
       "_source": "CoA verbatim. Shadowflare is the spec's enemy_aoe nuke, so this is its area damage node."
     },
     {
@@ -109,15 +111,13 @@
       "name": "Puppeteer's Threads",
       "description": "Your damaging spells leave threads in the target, unravelling for shadow damage over 3 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -4,
+      "hex_x": 5,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "witch_doctor_voodoo_voodoo_power"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -200,11 +200,11 @@
       "name": "Jin'do's Wrath",
       "description": "Increases the critical strike chance of Hexfire by 5/10/15%. Critical strikes with Hexfire deal 8/16/24% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -4,
+      "hex_x": 1,
+      "hex_y": 0,
       "effects": {
         "ability_witch_doctor_hexfire_crit": 5.0,
         "ability_witch_doctor_hexfire_crit_damage": 0.08
@@ -219,14 +219,14 @@
       "name": "Hollow Spirit",
       "description": "Shadowflare and Hexfire leave the target taking 3% more spell damage for 4 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -4,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_its_da_voodoo"
+        "witch_doctor_voodoo_growing_malice"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -255,11 +255,11 @@
       "name": "Ritual Hexing",
       "description": "Bad Juju, Malefic Wrath and Hexfire deal 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": 5,
+      "hex_y": -4,
       "effects": {
         "ability_witch_doctor_bad_juju_damage": 0.04,
         "ability_witch_doctor_malefic_wrath_damage": 0.04,
@@ -275,16 +275,16 @@
       "name": "Growing Malice",
       "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -2,
+      "hex_x": -5,
+      "hex_y": -4,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "witch_doctor_voodoo_loa_spirits"
+        "witch_doctor_voodoo_voodoo_power"
       ],
       "_source": "CoA: 'Each tick of Hex of Malice increases the damage of the next tick on the enemy by 3%, stacking 10 times.' A per-tick ramp needs a periodic trigger, which this engine does not have, and a dot cannot read its own previous tick. Ten stacks of 3% is 30%, granted flat - which loses CoA's build-up but lands on the same ceiling, and applies to Shadow Puppets and Puppeteer's Threads too rather than Hex of Malice alone.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.1 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -294,14 +294,14 @@
       "name": "Hexplosion",
       "description": "Your critical strikes send you into a hexplosion, increasing your haste by 20% for 2 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_overflowing_juju"
+        "witch_doctor_voodoo_zalazanes_malice"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -345,11 +345,11 @@
       "name": "Beware Da Voodoo",
       "description": "Mimic Ward lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -2,
+      "hex_x": 1,
+      "hex_y": 4,
       "effects": {
         "ability_witch_doctor_mimic_ward_duration": 1
       },
@@ -363,11 +363,11 @@
       "name": "Malignant",
       "description": "Bad Juju and Hexfire spread the hex, splashing 40% of their damage onto up to 2 nearby enemies.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 0,
+      "hex_x": 3,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "witch_doctor_voodoo_ritual_hexing"
@@ -393,11 +393,11 @@
       "name": "Voodoo Strings",
       "description": "Bad Juju strikes again, lashing the target for nature damage over 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -3,
-      "hex_y": 0,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "witch_doctor_voodoo_growing_malice"
@@ -429,7 +429,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -459,7 +459,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -494,7 +494,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -535,7 +535,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "ability_witch_doctor_hex_of_malice_duration": 2
@@ -553,7 +553,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "witch_doctor_voice_of_bwonsamdi"
@@ -582,7 +582,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "all_damage": 0.01
@@ -600,7 +600,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "ability_witch_doctor_shadowflare_damage": 0.09
@@ -632,7 +632,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -664,11 +664,11 @@
       "name": "The Price of Power",
       "description": "Increases your Spirit by 5/10/15%. Increases your spell damage by 3/6/9%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": 4,
+      "hex_x": -3,
+      "hex_y": 2,
       "effects": {
         "spirit_pct": 5.0,
         "spell_damage": 0.03
@@ -687,7 +687,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 5,
       "hex_y": 6,
       "effects": {
         "ability_witch_doctor_malefic_wrath_damage": 0.16,
@@ -728,7 +728,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "witch_doctor_death_draught"
@@ -753,7 +753,7 @@
         "unlock_ability": "witch_doctor_shadow_puppets"
       },
       "connected_to": [
-        "witch_doctor_voodoo_hollow_spirit"
+        "witch_doctor_voodoo_ritual_hexing"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "witch_doctor_shadow_puppets"
@@ -766,13 +766,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "witch_doctor_war_golem"
       },
       "connected_to": [
-        "witch_doctor_voodoo_beware_da_voodoo"
+        "witch_doctor_voodoo_doctor_shadow_puppets_unlock"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "witch_doctor_war_golem"
@@ -782,16 +782,16 @@
       "name": "Encroaching Night",
       "description": "Increases your spell critical strike chance by 1/2/3%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": 2,
+      "hex_x": -3,
+      "hex_y": 0,
       "effects": {
         "crit_chance_spell": 1.0
       },
       "connected_to": [
-        "witch_doctor_voodoo_doctor_war_golem_unlock"
+        "witch_doctor_voodoo_voodoo_strings"
       ],
       "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }

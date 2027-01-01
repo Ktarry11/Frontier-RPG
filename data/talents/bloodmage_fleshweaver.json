@@ -21,7 +21,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -7,
       "hex_y": -6,
       "effects": {
         "spell_power_from_spirit_pct": 0.1
@@ -38,7 +38,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -3,
       "hex_y": -6,
       "effects": {
         "haste": 2
@@ -54,7 +54,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "healing_power_pct": 2
@@ -70,7 +70,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "ability_bloodmage_claw_sweep_damage": 0.04,
@@ -86,15 +86,17 @@
       "name": "Blood Redistribution",
       "description": "Fleshcraft heals for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -6,
+      "hex_x": 5,
+      "hex_y": -2,
       "effects": {
         "ability_bloodmage_fleshcraft_healing": 0.04
       },
-      "connected_to": [],
+      "connected_to": [
+        "bloodmage_fleshweaver_vampiric_fang_unlock"
+      ],
       "_source": "CoA verbatim: 'Increases the maximum health restored by Fleshcraft by 25%.' ability_*_healing is the key a heal reads - for a long time only _damage was looked up, which silently broke every talent authored the correct way, so both work now and _healing is the name that belongs here."
     },
     {
@@ -102,15 +104,13 @@
       "name": "Dark Liturgy",
       "description": "Bloodmoon Blast and Bloodbolt spill 25% of their damage onto up to 4 allies as healing.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -4,
+      "hex_x": 7,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "bloodmage_fleshweaver_gift_of_lanathel"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -131,11 +131,11 @@
       "name": "Spice of Life",
       "description": "Your periodic spells return 8 Rage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": -3,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "bloodmage_fleshweaver_consolidation"
@@ -161,11 +161,11 @@
       "name": "Dissipation",
       "description": "Reduces the cooldown of Fleshcraft by 2/3/5 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -4,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {
         "ability_bloodmage_fleshcraft_cooldown_pct": 0.17
       },
@@ -182,7 +182,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_bloodmage_sanguine_mend_crit": 4,
@@ -201,7 +201,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
@@ -228,11 +228,11 @@
       "name": "Dark Essence",
       "description": "Crimson Tide washes healing over up to 5 allies.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -2,
+      "hex_x": 7,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "bloodmage_fleshweaver_dark_liturgy"
@@ -256,14 +256,14 @@
       "name": "Excess Blood",
       "description": "Your heals have a 10% chance to leave the target mending for 2 more turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -2,
+      "hex_x": -5,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "bloodmage_fleshweaver_spice_of_life"
+        "bloodmage_fleshweaver_gift_of_lanathel"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -293,11 +293,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "bloodmage_fleshweaver_dissipation"
+        "bloodmage_fleshweaver_sanguine_scion"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -328,7 +328,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -353,16 +353,16 @@
       "name": "Flesh Foundry",
       "description": "You gain spell critical strike rating equal to 5/10/15% of your Spirit.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -2,
+      "hex_x": -7,
+      "hex_y": -4,
       "effects": {
         "crit_chance_spell_from_spirit_pct": 0.05
       },
       "connected_to": [
-        "bloodmage_fleshweaver_raging_hunger"
+        "bloodmage_fleshweaver_gift_of_lanathel"
       ],
       "_source": "CoA: 'Your critical strikes now reduce the cooldown of Fleshcraft and the duration of Sated on the target by 4 sec. In addition, increases your critical strike rating by 15% of your Spirit.' The conversion half is live - crit_chance_spell is in STAT_CONVERSION_TARGETS and spirit is a source - and is the half worth having on a Spirit-stacking healer. The cooldown rider would need a second proc; Dissipation at tier 1 already shortens Fleshcraft."
     },
@@ -371,16 +371,16 @@
       "name": "Vampyr's Kiss",
       "description": "Vampyr's Kiss leaves the target bleeding for 5 turns and taking 15% more damage over time.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": 0,
+      "hex_x": -3,
+      "hex_y": -4,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "bloodmage_fleshweaver_dark_essence"
+        "bloodmage_fleshweaver_consolidation"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -410,7 +410,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -438,7 +438,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -470,7 +470,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -502,7 +502,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "all_damage": 0.02,
@@ -521,7 +521,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -552,7 +552,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -582,7 +582,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -7,
       "hex_y": 2,
       "effects": {
         "heal_cost_pct": 0.1
@@ -600,7 +600,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -627,7 +627,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -662,7 +662,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -7,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -694,7 +694,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "dot_damage": 0.05,
@@ -714,7 +714,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -743,7 +743,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -761,13 +761,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "bloodmage_atheranns_anguish"
       },
       "connected_to": [
-        "bloodmage_fleshweaver_blood_redistribution"
+        "bloodmage_fleshweaver_heart_rupturer"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "bloodmage_atheranns_anguish"
@@ -780,7 +780,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -7,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "bloodmage_malediction"
@@ -799,13 +799,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "bloodmage_vampiric_fang"
       },
       "connected_to": [
-        "bloodmage_fleshweaver_blood_redistribution"
+        "bloodmage_fleshweaver_heart_rupturer"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "bloodmage_vampiric_fang"
@@ -818,7 +818,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "bloodmage_blood_craving"
@@ -837,7 +837,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "bloodmage_gorge"
@@ -856,7 +856,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "bloodmage_bloodthorns"
@@ -875,13 +875,16 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 7,
       "hex_y": -4,
       "effects": {
         "heal_threat_reduction_pct": 0.1
       },
       "icon_id": "priest_discipline_silent_resolve",
-      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py",
+      "connected_to": [
+        "bloodmage_fleshweaver_dark_liturgy"
+      ]
     }
   ]
 }

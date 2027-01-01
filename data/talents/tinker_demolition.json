@@ -266,7 +266,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -301,7 +301,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_tinker_sticky_bomb_damage": 0.05,
@@ -317,11 +317,11 @@
       "name": "Duobombers",
       "description": "Build: Spider Bomb deals 18/36/54% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": 0,
       "effects": {
         "ability_tinker_spider_bomb_damage": 0.18
       },
@@ -335,14 +335,14 @@
       "name": "Grenadier",
       "description": "When napalm reaches 5 stacks the target ignites, taking Fire damage over 3 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 0,
+      "hex_x": 5,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "tinker_demolition_drone_striker"
+        "tinker_demolition_rocket_launcher"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -368,7 +368,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -395,7 +395,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -428,7 +428,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "ability_tinker_rocket_launcher_crit": 20.0
@@ -446,7 +446,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "ability_tinker_sticky_bomb_damage": 0.04,
@@ -465,7 +465,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "attack_power_pct": 2
@@ -483,7 +483,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "spell_power_from_agility_pct": 0.17
@@ -501,7 +501,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -525,7 +525,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {
         "ability_tinker_scrap_shot_damage": 0.45,
@@ -588,7 +588,7 @@
         "unlock_ability": "tinker_spider_bomb"
       },
       "connected_to": [
-        "tinker_demolition_duobombers"
+        "tinker_demolition_grenadier"
       ],
       "_source": "Duobombers doubles this ability's damage, so it has to be learnable in the same tree. Same tier as before."
     },
@@ -618,7 +618,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "tinker_rockadier"

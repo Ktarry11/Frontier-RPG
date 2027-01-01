@@ -17,33 +17,37 @@
       "name": "Improved Fire Blast",
       "description": "Reduces the cooldown of Fire Blast by 1/2 turns.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -6,
+      "hex_x": -1,
+      "hex_y": -2,
       "effects": {
         "ability_mage_fire_blast_cooldown": 1
       },
       "_source": "WotLK row 0: 'Reduces the cooldown of your Fire Blast spell by 0.5/1 sec.' Built verbatim as cooldown. ability_<id>_cooldown is FLAT turns and talented_cooldown clamps at 1, so it cannot reach zero.",
-      "connected_to": []
+      "connected_to": [
+        "mage_fire_world_in_flames"
+      ]
     },
     {
       "talent_id": "mage_fire_incineration",
       "name": "Incineration",
       "description": "Increases the critical strike chance of Fire Blast and Cone of Cold by 4/8/12%.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -6,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {
         "ability_mage_fire_blast_crit": 4,
         "ability_mage_cone_of_cold_crit": 4
       },
       "_source": "WotLK row 0: 'Increases the critical strike chance of your Fire Blast, Scorch, Arcane Blast and Cone of Cold spells by 2%/4%/6%.' Built verbatim for the two that exist. ability_<id>_crit is PERCENTAGE POINTS.",
-      "connected_to": []
+      "connected_to": [
+        "mage_fire_critical_mass"
+      ]
     },
     {
       "talent_id": "mage_fire_improved_fireball",
@@ -53,7 +57,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "ability_mage_fireball_damage": 0.03
@@ -66,16 +70,14 @@
       "name": "Ignite",
       "description": "Your critical strikes set the target burning for 3 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": -4,
+      "hex_x": -1,
+      "hex_y": -6,
       "effects": {},
       "_source": "WotLK row 1: 'Your critical strikes from Fire damage spells cause the target to burn for an additional 8%-40% of your spell's damage over 4 sec.' THE TREE'S ENGINE, and almost exactly buildable: on_crit applying a dot is native here. Percentage-of-the-triggering-damage is not available to a dot payload - potency is a FLAT PER-TURN number, where an ABILITY rank's effect_value is the TOTAL and gets divided - so 50 a turn over 3 turns stands in. Ranked by chance, since a proc's payload does not scale with points.",
-      "connected_to": [
-        "mage_fire_improved_fire_blast"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_crit",
         "chance": 20,
@@ -95,16 +97,14 @@
       "name": "Impact",
       "description": "Your damaging spells have a 3% chance per rank to stun the target.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": -5,
+      "hex_y": -6,
       "effects": {},
       "_source": "WotLK row 1: 'Gives your damaging spells a 3%/7%/10% chance to cause the next Fire Blast you cast to stun the target for 2 sec.' Built with the real chance curve and a real stun - is_stun is this engine's only incapacitate. DEPARTURE on the delivery: 'the next Fire Blast you cast' needs a buff that is consumed on use, which does not exist, so the stun lands directly. icd 2 keeps it from being permanent control.",
-      "connected_to": [
-        "mage_fire_improved_fire_blast"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 3,
@@ -126,7 +126,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_mage_pyroblast_crit": 2.0,
@@ -135,7 +135,7 @@
       },
       "_source": "WotLK row 1, built verbatim for the three real spells that exist: 'Increases the critical strike chance of your Flamestrike, Pyroblast, Blast Wave, Dragon's Breath and Living Bomb spells by 2%/4%/6%.' Living Flame is this kit's Living Bomb. Feeds Ignite, which is the point.",
       "connected_to": [
-        "mage_fire_incineration"
+        "mage_fire_ignite"
       ]
     },
     {
@@ -146,14 +146,14 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "mage_pyroblast"
       },
       "_source": "WotLK row 1, kept - the ONLY unlock for mage_pyroblast, which is requires_talent. It is Blast Wave's prerequisite in the real tree, preserved below.",
       "connected_to": [
-        "mage_fire_incineration"
+        "mage_fire_ignite"
       ]
     },
     {
@@ -164,7 +164,7 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "threat_generation_pct": -0.1
@@ -182,7 +182,7 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "stun_duration_reduction_pct": 0.15
@@ -197,11 +197,11 @@
       "name": "Playing with Fire",
       "description": "Increases your spell damage by 1/2/3%. Increases the magic damage you take by 1/2/3%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -2,
+      "hex_x": -3,
+      "hex_y": -4,
       "effects": {
         "spell_damage": 0.01,
         "spell_damage_taken_pct": 0.01
@@ -216,17 +216,17 @@
       "name": "Critical Mass",
       "description": "Increases your spell critical strike chance by 2/4/6%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": -5,
+      "hex_y": -4,
       "effects": {
         "crit_chance_spell": 2.0
       },
       "_source": "WotLK row 2: 'Increases the critical strike chance of your Fire spells by 2%/4%/6%.' crit_chance_spell covers all spells rather than one school - there is no per-school crit key - and every spell this tree cares about is Fire anyway. It is Combustion's prerequisite, preserved below.",
       "connected_to": [
-        "mage_fire_world_in_flames"
+        "mage_fire_impact"
       ]
     },
     {
@@ -237,7 +237,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "mage_blast_wave"
@@ -255,7 +255,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 2, NEW to our tree: 'Your spell criticals will refund 10%/20%/30% of their base mana cost.' Built on the real trigger. A refund proportional to the spell's cost is not available - grant_resource takes a FLAT amount with no pct_max - so 120 stands in, with the chance carrying the rank curve.",
@@ -281,7 +281,7 @@
       "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "_source": "WotLK row 3, NEW to our tree: 'Gives you a 5%/10% chance when hit by a melee or ranged attack to increase your movement speed by 50% and dispel all movement impairing effects.' DEPARTURE - there is no movement speed and no movement impairment. Moving faster becomes acting faster. haste inside status stat_mods is PERCENTAGE POINTS.",
@@ -312,7 +312,7 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "fire_spell_damage": 0.02
@@ -330,7 +330,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "crit_chance_spell": 1.0,
@@ -349,7 +349,7 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "low_health_damage_reduction_pct": 0.1
@@ -367,7 +367,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "mage_combustion"
@@ -385,7 +385,7 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "low_health_damage_pct": 0.06
@@ -403,7 +403,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "ability_mage_fireball_damage": 0.04,
@@ -422,7 +422,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "crit_damage_spell": 0.2
@@ -440,7 +440,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {},
       "_source": "WotLK row 5: 'Any time you score 2 non-periodic spell criticals IN A ROW using Fireball, Fire Blast, Scorch, Living Bomb or Frostfire Bolt, you have a 33%-100% chance your next Pyroblast spell is instant cast.' DEPARTURE, and the biggest one in the Mage: nothing in this engine remembers the previous cast's outcome - there is no cast counter, no streak and no accumulator - so 'two criticals in a row' cannot be detected. It fires on a single crit instead, and since there are no cast times either, the payoff is damage rather than an instant Pyroblast. NOTE the stat_mod is damage_dealt_pct in PERCENTAGE POINTS: spell_damage would be SILENT DEAD DATA here, read through the talent channel while a status effect's stat_mods go to get_status_stat_mod.",
@@ -471,7 +471,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "mage_living_bomb"
@@ -492,12 +492,14 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "mage_dragons_breath"
       },
-      "connected_to": [],
+      "connected_to": [
+        "mage_fire_empowered_fire"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]

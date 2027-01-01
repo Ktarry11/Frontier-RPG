@@ -171,7 +171,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "ability_felsworn_azzinoths_assault_damage": 0.04
@@ -202,14 +202,14 @@
       "name": "Demonic Machinations",
       "description": "Your critical strikes open a bleed dealing damage over 3 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 0,
+      "hex_x": -4,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "felsworn_slayer_fel_instincts"
+        "felsworn_slayer_burning_rage"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -236,11 +236,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "felsworn_slayer_glaiving"
+        "felsworn_slayer_demonic_machinations"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -255,11 +255,11 @@
       "name": "Pit Lord's Strength",
       "description": "Annihilation is 10/20/30% stronger. Annihilan Strike deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 2,
+      "hex_x": -2,
+      "hex_y": 0,
       "effects": {
         "ability_felsworn_annihilation_potency": 0.1,
         "ability_felsworn_annihilan_strike_damage": 0.05
@@ -301,7 +301,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "felsworn_oblivion"
@@ -373,11 +373,11 @@
       "name": "Glaiving",
       "description": "Fury Unleashed and Glaiving deal 7/14/21% more damage. Fury Unleashed costs 10/20/30% less.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": 0,
+      "hex_y": 2,
       "effects": {
         "ability_felsworn_fury_unleashed_damage": 0.07,
         "ability_felsworn_glaiving_damage": 0.07,
@@ -396,7 +396,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "ability_felsworn_felhoof_charge_cooldown_pct": 0.12,
@@ -435,7 +435,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "ability_felsworn_fury_unleashed_cooldown_pct": 0.13
@@ -469,7 +469,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {
         "physical_damage": 0.15,
@@ -497,7 +497,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "felsworn_illidans_guile"

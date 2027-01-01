@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {},
       "_source": "WotLK row 0: 'Your finishing moves have a 4% chance per combo point to restore 25 energy.' Built faithfully now that the Rogue has combo points. Per-combo-point chance is not expressible - nothing reads a live resource amount - so the chance is per RANK instead, reaching 100% at 5 points exactly as the real talent does at 5 combo points. ability_filter restricts it to the six real finishers; the energy amount is the real 25. A proc's chance scales with points_spent, its payload does not, which is why chance carries the rank curve.",
@@ -48,18 +48,20 @@
       "name": "Master of Deception",
       "description": "Ambush and Garrote deal 7/14/21% more damage. Cheap Shot lasts 1/2/3 turns longer.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -6,
+      "hex_x": -6,
+      "hex_y": -2,
       "effects": {
         "ability_rogue_ambush_damage": 0.07,
         "ability_rogue_garrote_damage": 0.07,
         "ability_rogue_cheap_shot_duration": 1
       },
       "_source": "WotLK row 0: 'Reduces the chance enemies have to detect you while in Stealth mode.' DEPARTURE - this engine has no stealth at all: no stealth state, no detection roll, no break event. The talent's PURPOSE is that you get to open on your terms, so it pays out on the three openers instead. The outgoing version already did this for two of them at 5 ranks; corrected to the real 3 ranks and extended to Cheap Shot.",
-      "connected_to": []
+      "connected_to": [
+        "rogue_subtlety_heightened_senses"
+      ]
     },
     {
       "talent_id": "rogue_subtlety_opportunity",
@@ -69,7 +71,7 @@
       "tier": 0,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "ability_rogue_backstab_damage": 0.1,
@@ -87,29 +89,27 @@
       "name": "Sleight of Hand",
       "description": "Reduces the chance that enemies strike you critically by 1/2%.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": -6,
       "effects": {
         "crit_taken_reduction": 1.0
       },
       "_source": "WotLK row 1: 'Reduces the chance you are critically hit by melee and ranged attacks by 1%/2% and increases the threat reduction of your Feint ability by 10%/20%.' The crit half is exact - crit_taken_reduction is real, read at abilities.py:1317 in PERCENTAGE POINTS. The Feint-threat half is dropped: threat reduction is only expressible globally via threat_generation_pct, and there is no per-ability threat key, so scoping it to Feint is impossible. The outgoing version was flat dodge, which is a different stat entirely.",
-      "connected_to": [
-        "rogue_subtlety_relentless_strikes"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "rogue_subtlety_elusiveness",
       "name": "Elusiveness",
       "description": "Reduces the cooldown of Vanish and Blind by 2/4 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -4,
+      "hex_x": -6,
+      "hex_y": 0,
       "effects": {
         "ability_rogue_vanish_cooldown": 2,
         "ability_rogue_blind_cooldown": 2
@@ -127,7 +127,7 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "ability_rogue_blind_cost_pct": 0.25,
@@ -146,7 +146,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "rogue_ghostly_strike"
@@ -167,7 +167,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "ability_rogue_vanish_cooldown": 1,
@@ -175,7 +175,7 @@
       },
       "_source": "WotLK row 1: 'Increases your speed while stealthed by 5%/15% and reduces the cooldown of your Stealth ability by 2/6 sec.' DEPARTURE - no stealth and no movement speed. Both halves are about getting back into position sooner, so it pays out on the two abilities that do that here. Stacks with Elusiveness on Vanish, as the real pair does on Stealth.",
       "connected_to": [
-        "rogue_subtlety_ghostly_strike"
+        "rogue_subtlety_sleight_of_hand"
       ]
     },
     {
@@ -183,11 +183,11 @@
       "name": "Serrated Blades",
       "description": "Your attacks ignore 3/6/9% of an enemy's armor. Rupture deals 10/20/30% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 7,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": 0,
       "effects": {
         "armor_penetration_pct": 3.0,
         "ability_rogue_rupture_damage": 0.1
@@ -202,11 +202,11 @@
       "name": "Setup",
       "description": "Dodging an attack has a 33% chance per rank to award you a combo point.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -2,
+      "hex_x": -2,
+      "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 3: 'Gives you a 33%/66%/100% chance to add a combo point to your target after dodging their attack or fully resisting one of their spells. This cannot happen more than once per second.' Built faithfully - on_dodge is a real trigger, the chance curve is exact, and icd 1 is the once-per-second clause. The resist half is dropped: there is no full-resist event. The outgoing version was a WORKING proc, not dead data - 15% per rank on_damage_taken granting 10% dodge - a sensible substitute for a class that had no combo points to award. Replaced because the real mechanic is now available, not because the old one was broken.",
       "connected_to": [
@@ -227,17 +227,17 @@
       "name": "Heightened Senses",
       "description": "Reduces the magic damage you take by 2/4%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {
         "magic_damage_taken_pct": -0.02
       },
       "_source": "WotLK row 4: 'Increases your Stealth detection and reduces the chance you are hit by spells and ranged attacks by 2%/4%.' DEPARTURE - no stealth, and no caster-side miss chance for INCOMING attacks (hit_chance_spell is set once in Character.__init__ and is a dead talent key). Avoiding spell damage is expressed as taking less of it. magic_damage_taken_pct is a FRACTION as a talent effect and NEGATIVE reduces, the opposite sign to its meaning inside a status effect. The outgoing version was flat hit_rating, which is an OFFENSIVE stat - the talent was making the rogue hit harder, not survive better.",
       "connected_to": [
-        "rogue_subtlety_elusiveness"
+        "rogue_subtlety_relentless_strikes"
       ]
     },
     {
@@ -248,7 +248,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 3, built verbatim: the real ability list, the real 33%-per-rank curve to 100%, and a real extra combo point. The outgoing version was a flat 4-energy cost cut on Backstab, which is not this talent in any respect.",
@@ -278,7 +278,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "rogue_preparation"
@@ -296,7 +296,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "ability_rogue_ambush_crit": 25.0
@@ -314,7 +314,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "ability_rogue_cheap_shot_cost": 10,
@@ -323,7 +323,7 @@
       },
       "_source": "WotLK row 4, built verbatim - both halves, the real 10 Energy and the real 10% per rank. low_health_damage_pct reads the TARGET's health (abilities.py:1642) and DEFAULTS to a 35% threshold, which is exactly what the real talent says, so low_health_threshold_pct is deliberately NOT authored here: it is UNSCALED, SUMS across talents, and is shared with Cheat Death's actor-side conditional. See the module docstring. The outgoing version was flat damage on Cheap Shot and Kidney Shot with no conditional at all.",
       "connected_to": [
-        "rogue_subtlety_serrated_blades"
+        "rogue_subtlety_ghostly_strike"
       ]
     },
     {
@@ -334,14 +334,14 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 9,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "rogue_hemorrhage"
       },
       "_source": "WotLK row 4, kept - a real unlock of a real ability, and the real talent also requires Serrated Blades, which connected_to reproduces. rogue_hemorrhage is now a combo generator, matching 'Awards 1 combo point.' The real 10-charge physical-damage debuff is not expressible - there is no charge system - so the ability stays the dot it already is.",
       "connected_to": [
-        "rogue_subtlety_serrated_blades"
+        "rogue_subtlety_deadliness"
       ]
     },
     {
@@ -349,11 +349,11 @@
       "name": "Master of Subtlety",
       "description": "Opening with Ambush, Garrote or Cheap Shot has a 33% chance per rank to increase all your damage by 10% for 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -4,
+      "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 5, NEW to our tree: 'Attacks made while stealthed and for 6 seconds after breaking stealth cause an additional 4%/7%/10% damage.' DEPARTURE on the trigger only - there is no stealth, so the window opens when you USE an opener, which is the moment stealth would have broken. The payoff is the real 10% for the real 6 seconds (2 turns). Ranked by CHANCE rather than magnitude because a talent proc's chance scales with points_spent and its payload does not - so 4/7/10% at a fixed chance is not authorable, while 33/66/100% of a fixed 10% is, and reaches the same place at full rank.",
       "connected_to": [
@@ -385,17 +385,17 @@
       "name": "Deadliness",
       "description": "Increases your Attack Power by 2/4/6/8/10%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 0,
+      "hex_x": 6,
+      "hex_y": -4,
       "effects": {
         "attack_power_pct": 2.0
       },
       "_source": "WotLK row 5, built verbatim - this one really is a pure scalar in the real game too, 2% attack power per rank over 5 ranks, and is kept as such. attack_power_pct is PERCENTAGE POINTS (audit_talents caught this being authored as 0.06 elsewhere in the project).",
       "connected_to": [
-        "rogue_subtlety_initiative"
+        "rogue_subtlety_opportunity"
       ]
     },
     {
@@ -406,7 +406,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "dodge": 1.0
@@ -424,7 +424,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "rogue_premeditation"
@@ -445,7 +445,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "agility_pct": 3.0,
@@ -454,7 +454,7 @@
       },
       "_source": "WotLK row 7, built verbatim including the real 3% Agility that the outgoing version omitted entirely (it was 4% damage on two abilities and nothing else). agility_pct is PERCENTAGE POINTS. The real talent requires Premeditation, which connected_to reproduces.",
       "connected_to": [
-        "rogue_subtlety_premeditation"
+        "rogue_subtlety_serrated_blades"
       ]
     },
     {
@@ -465,7 +465,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "low_health_damage_reduction_pct": 0.1
@@ -483,12 +483,12 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 7: 'Your Ambush and Backstab hits have a 50%/100% chance to unbalance a target, increasing the time between their melee and ranged attacks by 20%, and reducing movement speed by 50% for 8 sec.' Built faithfully apart from movement speed, which does not exist. The real ability list, the real 50%-per-rank curve, and the real 20% attack slow as haste -20 on the target. 8 seconds is 2 turns. The outgoing version was a flat 12% Backstab damage bonus.",
       "connected_to": [
-        "rogue_subtlety_cheat_death"
+        "rogue_subtlety_serrated_blades"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -517,7 +517,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "_source": "WotLK row 8: 'When anyone in your group critically hits with a damage or healing spell or ability, you have a 33%/66%/100% chance to gain a combo point on your current target. This effect cannot occur more than once every second.' DEPARTURE on the source only - on_crit fires for the ROGUE's own crits; a talent effect can never reach an ally and no trigger reports a party member's crit. Everything else is exact, including icd 1 for the once-per-second clause. The outgoing version was a WORKING proc - 25% per rank on_crit for 20 Energy - the same combo-points-do-not-exist substitution as Setup and Premeditation. All three are replaced because the resource arrived, not because they were broken.",
@@ -542,7 +542,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "rogue_shadowstep"
@@ -563,7 +563,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "ability_rogue_backstab_cost": 4,
@@ -583,7 +583,7 @@
       "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {
         "ability_rogue_kick_cooldown": 1,
@@ -603,7 +603,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "rogue_shadow_dance"

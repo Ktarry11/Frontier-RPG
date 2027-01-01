@@ -17,16 +17,18 @@
       "name": "Improved Curse of Agony",
       "description": "Curse of Agony deals 5/10% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -6,
+      "hex_x": -6,
+      "hex_y": -2,
       "effects": {
         "ability_warlock_curse_of_agony_damage": 0.05
       },
       "_source": "WotLK row 0, built verbatim: 'Increases the damage done by your Curse of Agony by 5%/10%.' The outgoing tree had this as 'Amplify Curse' with a 1-point stub; Amplify Curse is a separate real talent, built below.",
-      "connected_to": []
+      "connected_to": [
+        "warlock_affliction_shadow_embrace"
+      ]
     },
     {
       "talent_id": "warlock_affliction_suppression",
@@ -58,7 +60,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "ability_warlock_corruption_damage": 0.03
@@ -71,18 +73,16 @@
       "name": "Improved Curse of Weakness",
       "description": "Curse of Weakness is 10/20% stronger.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": -6,
-      "hex_y": -4,
+      "hex_y": -6,
       "effects": {
         "ability_warlock_curse_of_weakness_potency": 0.1
       },
       "_source": "WotLK row 1, built verbatim: 'Increases the amount of attack power reduced by your Curse of Weakness by 10%/20%.' ability_<id>_potency scales the ability's own stat_mods, which is the right key for a debuff whose whole content is an attack-power reduction. Note attack_power on a monster is FLAT and is one of only eight stat_mods a MONSTER can read, so this debuff really does land.",
-      "connected_to": [
-        "warlock_affliction_improved_curse_of_agony"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "warlock_affliction_improved_fear",
@@ -99,7 +99,7 @@
       },
       "_source": "WotLK row 1: 'Causes your Fear spell to inflict a Nightmare on the target when the fear effect ends.' DEPARTURE - there is no trigger on an effect EXPIRING, which is the same gap that blocks Living Bomb for the Mage. Delivered as Fear lasting longer instead. ability_<id>_duration is FLAT turns and POSITIVE EXTENDS.",
       "connected_to": [
-        "warlock_affliction_improved_curse_of_agony"
+        "warlock_affliction_improved_curse_of_weakness"
       ]
     },
     {
@@ -147,7 +147,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "ability_warlock_curse_of_weakness_cooldown": 1,
@@ -165,11 +165,11 @@
       "name": "Soul Siphon",
       "description": "Drain Life deals 10/20% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": 4,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "ability_warlock_drain_life_damage": 0.1
       },
@@ -212,11 +212,11 @@
       "name": "Shadow Embrace",
       "description": "Your Shadow Bolt leaves the target taking 5% more damage for 3 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": -6,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 2: 'Your Shadow Bolt and Haunt spells apply the Shadow Embrace effect, increasing all shadow periodic damage dealt to the target by 1%-5%.' Haunt does not exist. Built with the real 5% as a general damage-taken debuff, since there is no shadow-periodic-specific taken key. BARE damage_taken_pct is read RAW on both sides, so 0.05 is 5%, and it is one of only eight stat_mods a MONSTER can read. Kept as a proc from the outgoing tree.",
       "connected_to": [
@@ -245,15 +245,15 @@
       "name": "Nightfall",
       "description": "Your Corruption and Drain Life have a 2% chance per rank to increase your damage by 25% for 2 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -2,
+      "hex_x": 2,
+      "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 2: 'Gives your Corruption and Drain Life spells a 2%/4% chance to cause you to enter a Shadow Trance state after damaging the opponent. The Shadow Trance state reduces the casting time of your next Shadow Bolt spell by 100%.' DEPARTURE - no cast times, so an instant Shadow Bolt is not expressible. The real ability pair, chance and Shadow Trance name are kept, and the payoff becomes damage. NOTE the stat_mod is damage_dealt_pct in PERCENTAGE POINTS: spell_damage would be SILENT DEAD DATA inside a status effect.",
       "connected_to": [
-        "warlock_affliction_improved_fear"
+        "warlock_affliction_suppression"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -326,14 +326,14 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "shadow_spell_damage": 0.02
       },
       "_source": "WotLK row 3, built verbatim: 'Increases the damage dealt or life drained by your Shadow spells by 2%-10%.' USES THE PER-SCHOOL KEY DELIBERATELY. shadow_spell_damage is built as f'{school}_spell_damage' at abilities.py:1371, so a literal grep cannot see it - the family that caused arcane_spell_damage to be WRONGLY declared dead in this project. It is LIVE and correct for a school-scoped talent. The outgoing version granted FLAT shadow_spell_power, which is a different stat. The real talent requires Siphon Life, which connected_to reproduces.",
       "connected_to": [
-        "warlock_affliction_siphon_life"
+        "warlock_affliction_soul_harvest"
       ]
     },
     {
@@ -344,7 +344,7 @@
       "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {
         "pet_damage": 0.05
@@ -380,7 +380,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 4, built almost verbatim: 'When you deal damage with Corruption, you have 6% chance to increase your spell casting speed by 6%-20% for 10 sec.' The real trigger, real ability_filter, real 6% chance and real 20% at full rank. The chance is NOT rank-scaled because the real talent scales its MAGNITUDE, and a proc's payload cannot scale with points - so the payload carries the full value. 10 seconds is 2 turns. Kept as a proc from the outgoing tree.",
@@ -451,7 +451,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {
         "ability_warlock_drain_life_damage": 0.1,
@@ -470,7 +470,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "warlock_unstable_affliction"
@@ -488,7 +488,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "ability_warlock_corruption_damage": 0.03,
@@ -507,14 +507,14 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {
         "dot_damage": 0.1
       },
       "_source": "WotLK row 5: 'Grants the periodic damage from your Corruption and Unstable Affliction spells the ability to critically hit.' DEPARTURE, AND THE BIGGEST ONE IN THIS TREE: DOTS NEVER ROLL CRIT in this engine - there is no mechanism at all, and status_effects.py applies a dot tick with a bare take_damage call that has no crit roll in it. The talent's entire content is unbuildable, so it becomes flat dot damage, which delivers roughly the same expected value without the variance. dot_damage is a FRACTION. The real talent requires Unstable Affliction, reproduced.",
       "connected_to": [
-        "warlock_affliction_unstable_affliction"
+        "warlock_affliction_withering_agony"
       ]
     },
     {
@@ -525,7 +525,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "warlock_haunt"
@@ -546,7 +546,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -564,12 +564,14 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 6,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "warlock_curse_of_exhaustion"
       },
-      "connected_to": [],
+      "connected_to": [
+        "warlock_affliction_shadow_mastery"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]

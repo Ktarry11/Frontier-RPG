@@ -68,11 +68,11 @@
       "name": "Virulent Resonance",
       "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Widowmaker, Rotfang and Facemelter deal 2/4/6% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -6,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {
         "ability_venomancer_widowmaker_damage": 0.02,
         "ability_venomancer_rotfang_damage": 0.02,
@@ -80,7 +80,9 @@
         "spell_hit_rating": 1,
         "hit_rating": 1.0
       },
-      "connected_to": [],
+      "connected_to": [
+        "venomancer_stalking_deadly_kiss"
+      ],
       "_source": "CoA verbatim: 'Increases the effectiveness of Brood Marks by 10% and your hit chance by 5%.' Brood Marks do not exist, so 'effectiveness of Brood Marks' becomes the damage of the three abilities that consumed them - which is what mark effectiveness bought. The 5% hit ports exactly and partly covers what Prowler lost.",
       "_tuning": [
         "15 Nov 2026, class pass (Kyle: 'edit some of them hand by hand but DONT lose the cool CoA identity'): description said 10%; the data is 2% a rank (6% at 3)",
@@ -93,15 +95,17 @@
       "name": "Venomagus",
       "description": "Withering Venom deals 7/14/21% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -6,
+      "hex_x": 1,
+      "hex_y": -2,
       "effects": {
         "ability_venomancer_withering_venom_damage": 0.07
       },
-      "connected_to": [],
+      "connected_to": [
+        "venomancer_stalking_acidfang"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the damage of Blight Venom by 20%.' Blight Venom exists in Frontier but as a SELF BUFF (effect_type buff, target_type self) - one of the Venoms the class applies to itself - so it has no damage to increase. Re-pointed at Withering Venom, the spec's real damaging venom, at the doubled two-rank value."
     },
     {
@@ -109,17 +113,15 @@
       "name": "Vile Fangs",
       "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -4,
+      "hex_x": 3,
+      "hex_y": -6,
       "effects": {
         "dot_damage": 0.05
       },
-      "connected_to": [
-        "venomancer_stalking_prowler"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Periodic damage dealt now has a 10% chance to generate a Brood Mark.' BROOD MARKS DO NOT EXIST - there is no combo-point system and no resource to grant (Venomancer's secondary is None), so a mark generator has nothing to generate. Rerouted to the periodic damage the talent keys on, which keeps it in the same part of the rotation.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
@@ -128,17 +130,15 @@
       "name": "Potency",
       "description": "Increases the damage of Venom Fang by 9%, and it leaves the target taking 3% more spell damage for 5 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -4,
+      "hex_x": 5,
+      "hex_y": -6,
       "effects": {
         "ability_venomancer_venom_fang_damage": 0.03
       },
-      "connected_to": [
-        "venomancer_stalking_boding_dread"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -165,11 +165,11 @@
       "name": "Withered",
       "description": "Withering Venom deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "ability_venomancer_withering_venom_damage": 0.04
       },
@@ -183,14 +183,14 @@
       "name": "Corrosive Toxin",
       "description": "Withering Venom bursts for shadow damage as it takes hold.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 3,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "venomancer_stalking_virulent_resonance"
+        "venomancer_stalking_essence_of_decay"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -216,7 +216,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_stalking_venomagus"
+        "venomancer_stalking_potency"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -244,11 +244,11 @@
       "name": "Acidfang",
       "description": "Your critical strikes sharpen your fangs, raising your haste by 2% per stack for 5 turns, stacking 10 times.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": 1,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
         "venomancer_stalking_vile_fangs"
@@ -276,11 +276,11 @@
       "name": "Essence of Decay",
       "description": "Your critical strikes spray decay, striking again for shadow damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
         "venomancer_stalking_potency"
@@ -299,17 +299,17 @@
       "name": "Deadly Kiss",
       "description": "Critical strikes with Widowmaker and Venom Fang deal 17/34/51% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": -3,
+      "hex_y": -4,
       "effects": {
         "ability_venomancer_widowmaker_crit_damage": 0.17,
         "ability_venomancer_venom_fang_crit_damage": 0.17
       },
       "connected_to": [
-        "venomancer_stalking_withered"
+        "venomancer_stalking_boding_dread"
       ],
       "_source": "CoA verbatim: 'Increases critical damage dealt by Widow's Kiss, Widowmaker and Venom Fang by 50% against Poisoned targets.' There is no key reading whether a target is Poisoned - no effect key reads a target's debuffs at all - and this spec poisons everything anyway, so the condition was nearly always true. Widow's Kiss is not a separate ability. CoA's 50% kept. ability_*_crit_damage is a FRACTION."
     },
@@ -318,11 +318,11 @@
       "name": "Lethality",
       "description": "Increases the critical strike chance of Widowmaker by 6/12/18%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 3,
-      "hex_y": -2,
+      "hex_y": 0,
       "effects": {
         "ability_venomancer_widowmaker_crit": 6.0
       },
@@ -339,7 +339,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "ability_venomancer_widowmaker_damage": 0.11
@@ -354,11 +354,11 @@
       "name": "Rotting Sores",
       "description": "Your damage over time effects deal 5/10/15% more damage. Rotfang deals 11/22/33% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -5,
+      "hex_y": 2,
       "effects": {
         "ability_venomancer_rotfang_damage": 0.11,
         "dot_damage": 0.05
@@ -373,11 +373,11 @@
       "name": "Shadra's Seance",
       "description": "Facemelter deals 9/18/27% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 0,
+      "hex_x": -3,
+      "hex_y": 4,
       "effects": {
         "ability_venomancer_facemelter_damage": 0.09
       },
@@ -391,16 +391,16 @@
       "name": "Virulent Opening",
       "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": 0,
+      "hex_x": -1,
+      "hex_y": -4,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "venomancer_stalking_nerubian_sting_unlock"
+        "venomancer_stalking_glory_to_shadra"
       ],
       "_source": "CoA verbatim: 'Increases the periodic damage dealt by your Facemelter and Rotfang by 30% while the enemy is above 75% health.' No effect key reads a target's health percentage, so the condition is dropped. There is no key for one ability's periodic damage as distinct from its direct damage either, so CoA's 30% lands on dot_damage generally.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.1 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -413,7 +413,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -445,7 +445,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -469,18 +469,18 @@
       "name": "Caustic",
       "description": "Widowmaker deals 3/6/9% more damage. Reduces the cooldown of Rotfang by 0/1/1 turns. Reduces the cooldown of Facemelter by 0/0/1 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": 2,
+      "hex_y": 0,
       "effects": {
         "ability_venomancer_widowmaker_damage": 0.03,
         "ability_venomancer_rotfang_cooldown_pct": 0.07,
         "ability_venomancer_facemelter_cooldown_pct": 0.07
       },
       "connected_to": [
-        "venomancer_stalking_rotting_sores"
+        "venomancer_stalking_withered"
       ],
       "_source": "CoA verbatim: 'Reduces the cooldown of Noxious Empowerment by -60 sec.' FRONTIER HAS NO NOXIOUS EMPOWERMENT ability, so the target cannot exist. Re-pointed at the three Spider Form finishers, which is where a Stalking Venomancer wants cooldown. POSITIVE reduces."
     },
@@ -489,17 +489,17 @@
       "name": "Death Spray",
       "description": "Venom Fang and Nerubian Sting cost 7/14/21% less.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 2,
+      "hex_x": -5,
+      "hex_y": 0,
       "effects": {
         "ability_venomancer_venom_fang_cost_pct": 0.07,
         "ability_venomancer_nerubian_sting_cost_pct": 0.07
       },
       "connected_to": [
-        "venomancer_stalking_shadras_seance"
+        "venomancer_stalking_virulent_resonance"
       ],
       "_source": "CoA verbatim: 'Periodic damage dealt now has a 5% chance to remove the Energy cost from your next Venom Fang or Widow's Kiss within 8 seconds and increase its damage by 20%. Can occur only once every 2 sec.' Periodic damage has no trigger and nothing makes a named next cast free, so the chance-based discount becomes a flat one on the two builders - the same resource outcome, reliably."
     },
@@ -511,7 +511,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "ability_venomancer_widowmaker_damage": 0.04,
@@ -557,18 +557,18 @@
       "name": "Shadra's Favour",
       "description": "Widowmaker, Rotfang and Facemelter deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 5,
-      "hex_y": 4,
+      "hex_y": 2,
       "effects": {
         "ability_venomancer_widowmaker_damage": 0.05,
         "ability_venomancer_rotfang_damage": 0.05,
         "ability_venomancer_facemelter_damage": 0.05
       },
       "connected_to": [
-        "venomancer_stalking_lifeblood_unlock"
+        "venomancer_stalking_lethality"
       ],
       "_source": "CoA's Blistering Fangs: 'Casting spells that consume Brood Marks now refunds 30 Energy when used with at least 5 Brood Marks on your target.' Brood Marks do not exist, there is no Energy to refund (Venomancer's secondary resource is None), and no key reads a mark count - so nothing of this talent survives. Renamed and rebuilt as finisher damage, which is what spending five marks bought. NOT a faithful copy and flagged as such; CoA's own name is kept out of it because the mechanic bears no resemblance."
     },
@@ -637,7 +637,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_rotfang"
@@ -656,7 +656,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_lifeblood"

@@ -203,7 +203,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "tinker_nanobot_reconstruction"
@@ -221,7 +221,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "crit_chance_spell": 1
@@ -236,11 +236,11 @@
       "name": "Macro Designer",
       "description": "Med Pack lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": 0,
       "effects": {
         "ability_tinker_med_pack_duration": 1
       },
@@ -347,17 +347,17 @@
       "name": "Stim Shots",
       "description": "Repair Shot and Emergency Heal heal for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 0,
+      "hex_x": 5,
+      "hex_y": -2,
       "effects": {
         "ability_tinker_repair_shot_healing": 0.04,
         "ability_tinker_emergency_heal_healing": 0.04
       },
       "connected_to": [
-        "tinker_invention_fine_tuning"
+        "tinker_invention_triage_protocol"
       ],
       "_source": "CoA: 'Your Stim Augmentation now heals for an additional 10% of the amount healed.' Routed onto the heals themselves rather than onto the splash: the splash is sized from the triggering heal, so raising the heal raises the splash with it, and there is no key that reaches a proc's own pct."
     },
@@ -613,7 +613,7 @@
         "unlock_ability": "tinker_battery_swap"
       },
       "connected_to": [
-        "tinker_invention_macro_designer"
+        "tinker_invention_stim_shots"
       ],
       "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too.",
       "icon_id": "tinker_battery_swap"
@@ -651,7 +651,10 @@
         "heal_threat_reduction_pct": 0.1
       },
       "icon_id": "priest_discipline_silent_resolve",
-      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py",
+      "connected_to": [
+        "tinker_invention_field_medic"
+      ]
     }
   ]
 }

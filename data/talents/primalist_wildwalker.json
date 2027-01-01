@@ -67,15 +67,17 @@
       "name": "Pulverize",
       "description": "Increases the critical strike chance of Totemic Smash by 4/8/12%.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -6,
+      "hex_x": -2,
+      "hex_y": -2,
       "effects": {
         "ability_primalist_totemic_smash_crit": 4.0
       },
-      "connected_to": [],
+      "connected_to": [
+        "primalist_wildwalker_wild_rage"
+      ],
       "_source": "CoA verbatim: 'Increases the critical strike chance of Totemic Smash by 10%.' ability_*_crit is a PERCENT. CoA has a second, different talent also called Pulverize - see pulverizing_strikes below, renamed so the tree does not show the word twice."
     },
     {
@@ -83,15 +85,17 @@
       "name": "Wild Rage",
       "description": "Rylak's Bite costs 33/66/99% less.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -6,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {
         "ability_primalist_rylaks_bite_cost_pct": 0.33
       },
-      "connected_to": [],
+      "connected_to": [
+        "primalist_wildwalker_raptor_talons_passive"
+      ],
       "_source": "CoA verbatim: 'Removes the Rage cost of Rylak's Bite.' A full 1.0 reduction, and POSITIVE is the reduction direction - talented_cost does cost * (1 - pct). Authored negative it would have DOUBLED the cost, which is the mistake eight talents in this project already made."
     },
     {
@@ -117,15 +121,13 @@
       "name": "Rips and Tears",
       "description": "Your weapon swings generate 2 extra Rage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": 6,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "primalist_wildwalker_raptor_talons_passive"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 33,
@@ -169,7 +171,7 @@
         "unlock_ability": "primalist_spirit_beast_master"
       },
       "connected_to": [
-        "primalist_wildwalker_pulverize"
+        "primalist_wildwalker_primal_resurgence"
       ],
       "_source": "The pet itself, so everything pet-side in this tree depends on it. Kept from the previous tree."
     },
@@ -178,15 +180,13 @@
       "name": "Primal Resurgence",
       "description": "Seismic Crash generates 10 additional Rage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "primalist_wildwalker_wild_rage"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -227,7 +227,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -262,7 +262,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "primalist_raptor_talons"
@@ -280,7 +280,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "ability_primalist_seismic_crash_damage": 0.02,
@@ -297,17 +297,17 @@
       "name": "Packmaster",
       "description": "Your pet deals 3/6/9% more damage. Your pet has 5/10/15% more health.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -2,
+      "hex_x": 6,
+      "hex_y": -4,
       "effects": {
         "pet_damage": 0.03,
         "pet_health": 0.05
       },
       "connected_to": [
-        "primalist_wildwalker_totem_warrior"
+        "primalist_wildwalker_rips_and_tears"
       ],
       "_source": "Not a CoA node by this name, but it is the shape every one of CoA's pet-scaling talents has to take here: pet_damage, pet_health and pet_armor are the only three keys entities/pet.py reads off its owner. Carries CoA's Fury of the Wild ('when you cast a Boon, you cast it on your pet at 50% effectiveness'), which is not buildable as written - a talent cannot make an ability fire twice at different targets. Fractions, not points.",
       "_classic_cap": "28 Nov 2026: pet_health 0.06 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -341,7 +341,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -368,7 +368,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -400,7 +400,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "max_health_pct": 0.02
@@ -452,7 +452,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -484,7 +484,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -530,7 +530,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -555,7 +555,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "crit_chance_physical": 1.0
@@ -573,7 +573,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 6,
       "effects": {
         "aoe_damage": 0.3
@@ -591,7 +591,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "primalist_natures_call"
@@ -610,7 +610,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "primalist_ursocs_bellow"
@@ -629,7 +629,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_wildaxe"

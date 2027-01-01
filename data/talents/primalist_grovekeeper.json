@@ -226,11 +226,11 @@
       "name": "Improved Seismic Wave",
       "description": "Seismic Wave deals 20% more damage. Seismic Wave heals for 20% more.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -5,
-      "hex_y": -2,
+      "hex_y": 0,
       "effects": {
         "ability_primalist_seismic_wave_damage": 0.2,
         "ability_primalist_seismic_wave_healing": 0.2
@@ -251,7 +251,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -285,7 +285,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "heal_cost_pct": 0.04
@@ -300,11 +300,11 @@
       "name": "Nature's Blessing",
       "description": "Seismic Wave leaves its healing working, mending the target for 3 more turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "primalist_grovekeeper_eternally_chosen"
@@ -332,16 +332,16 @@
       "name": "Crashing Out",
       "description": "Seismic Crash deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": 0,
+      "hex_x": 5,
+      "hex_y": -2,
       "effects": {
         "ability_primalist_seismic_crash_damage": 0.05
       },
       "connected_to": [
-        "primalist_grovekeeper_seismic_wave"
+        "primalist_grovekeeper_eternally_chosen"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Seismic Crash by 30%.' Already a scalar in CoA, so it stays one. Also carries CoA's Tears of the Earthmother ('increases the amount of targets hit by Seismic Spike by 4'), which has no key - target counts are a property of the ability, not a talent bonus - and names an ability Frontier does not have."
     },
@@ -350,14 +350,14 @@
       "name": "Elemental Cascade",
       "description": "Critical strikes with Wildclaw wash healing over your most wounded ally.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_earths_guidance"
+        "primalist_grovekeeper_battleweaver"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -378,7 +378,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "primalist_sacred_grove"
@@ -400,7 +400,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_natures_blessing"
+        "primalist_grovekeeper_crashing_out"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -435,7 +435,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -472,7 +472,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -502,7 +502,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "magic_damage_taken_pct": -0.02,
@@ -522,7 +522,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -554,7 +554,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -589,7 +589,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "low_mana_healing_pct": 0.02
@@ -607,7 +607,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "ability_primalist_seismic_crash_damage": 0.05,
@@ -627,7 +627,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -719,7 +719,10 @@
         "heal_threat_reduction_pct": 0.1
       },
       "icon_id": "priest_discipline_silent_resolve",
-      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py",
+      "connected_to": [
+        "primalist_grovekeeper_tranquil_mind"
+      ]
     }
   ]
 }

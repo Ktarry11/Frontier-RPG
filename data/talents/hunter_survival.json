@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "all_damage": 0.01
@@ -56,7 +56,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "stamina_pct": 2.0
@@ -69,11 +69,11 @@
       "name": "Entrapment",
       "description": "Your traps have a 20% chance per rank to hold the target fast for 1 turn.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {},
       "_source": "WotLK row 1: 'When your Frost Trap or Snake Trap are triggered you entrap all afflicted targets, preventing them from moving for 4 sec.' DEPARTURE - neither named trap exists, and 'when triggered' has no event (nothing fires on a trap being sprung). It fires on the trap being CAST instead, against the two traps we have. Preventing movement becomes is_stun, this engine's only incapacitate. The outgoing version extended Freezing Trap's duration.",
       "connected_to": [
@@ -101,11 +101,11 @@
       "name": "Trap Mastery",
       "description": "Explosive Trap deals 10/20/30% more damage. Freezing Trap lasts 1/2/3 turns longer.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {
         "ability_hunter_explosive_trap_damage": 0.1,
         "ability_hunter_freezing_trap_duration": 1
@@ -141,7 +141,7 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "damage_taken_pct": -0.02,
@@ -158,17 +158,17 @@
       "name": "Hunter vs. Wild",
       "description": "You gain Attack Power equal to 10/20/30% of your Stamina.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -2,
+      "hex_x": -2,
+      "hex_y": -4,
       "effects": {
         "attack_power_from_stamina_pct": 0.1
       },
       "_source": "WotLK row 2, built verbatim: 'Increases you and your pet's attack power and ranged attack power equal to 10%-30% of your total Stamina.' A REAL stat conversion - attack_power is a valid STAT_CONVERSION_TARGET and stamina a valid source. MEASURED LIVE at +14 attack power, so the key is a RAW MULTIPLIER and not a percentage (character.py:1551). The pet half cannot be built - a talent effect cannot reach the pet, which reads only pet_damage/health/armor from its owner. The real talent requires Survivalist, which connected_to reproduces and which is the Stamina that feeds this. The outgoing node was a proc with an empty effects dict.",
       "connected_to": [
-        "hunter_survival_entrapment"
+        "hunter_survival_improved_tracking"
       ]
     },
     {
@@ -176,11 +176,11 @@
       "name": "T.N.T",
       "description": "Explosive Trap, Explosive Shot and Black Arrow deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": -4,
+      "hex_y": 4,
       "effects": {
         "ability_hunter_explosive_trap_damage": 0.05,
         "ability_hunter_explosive_shot_damage": 0.05,
@@ -196,17 +196,17 @@
       "name": "Killer Instinct",
       "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -2,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {
         "crit_chance_physical": 1.0
       },
       "_source": "WotLK row 2, built verbatim: 'Increases your critical strike chance with all attacks by 1%/2%/3%.' The outgoing version granted per-ability crit. It is Wyvern Sting's prerequisite in the real tree, preserved below.",
       "connected_to": [
-        "hunter_survival_deflection"
+        "hunter_survival_improved_tracking"
       ]
     },
     {
@@ -214,11 +214,11 @@
       "name": "Lock and Load",
       "description": "Your traps have a 33% chance per rank to reset the cooldown of your Explosive Shot.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -2,
+      "hex_x": 4,
+      "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 2: 'You have a 100% chance when you trap a target with Freezing Trap, Freezing Arrow or Frost Trap to generate 2 charges of Lock and Load, causing your next 2 Explosive Shots to cost no mana and trigger no cooldown.' Built with the real spirit via reset_cooldown, a real proc payload (status_effects.py:1207), fired off the traps we have. Charges do not exist and 'when you trap a target' has no event, so it fires on the cast. Kept as a proc from the outgoing tree.",
       "connected_to": [
@@ -240,11 +240,11 @@
       "name": "Lightning Reflexes",
       "description": "Increases your Agility by 3/6/9/12/15%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": 0,
+      "hex_y": -2,
       "effects": {
         "agility_pct": 3.0
       },
@@ -258,11 +258,11 @@
       "name": "Resourcefulness",
       "description": "Explosive Trap, Freezing Trap and Black Arrow cost 20/40/60% less. Reduces the cooldown of Explosive Trap by 1/2/2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 0,
+      "hex_x": 2,
+      "hex_y": 2,
       "effects": {
         "ability_hunter_explosive_trap_cost_pct": 0.2,
         "ability_hunter_freezing_trap_cost_pct": 0.2,
@@ -271,7 +271,7 @@
       },
       "_source": "WotLK row 3, built verbatim: 'Reduces the mana cost of all traps, melee abilities and Black Arrow by 20%-60% and reduces the cooldown.' There are no melee abilities in this kit to cover. Kept from the outgoing tree, which used the FLAT _cost key.",
       "connected_to": [
-        "hunter_survival_lock_and_load"
+        "hunter_survival_counterattack"
       ]
     },
     {
@@ -279,15 +279,15 @@
       "name": "Expose Weakness",
       "description": "Your critical strikes raise your attack power for 3 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 2,
+      "hex_x": 0,
+      "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 4: 'Your ranged criticals have a 100% chance to grant you Expose Weakness, increasing your attack power by an amount equal to 10%-30% of your Agility for 7 sec.' Built on the real trigger. Scaling a PROC's payload from a stat is not possible - stat conversions are a talent-effect mechanism, not a payload one - so attack_power 120 is flat. attack_power inside a status effect is FLAT and is summed from active effects like any gear bonus. The real talent requires Lightning Reflexes, reproduced. Kept as a proc from the outgoing tree.",
       "connected_to": [
-        "hunter_survival_lightning_reflexes"
+        "hunter_survival_deflection"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -313,7 +313,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 4: 'Your successful ranged attacks have a 10% chance to increase your critical strike chance with all attacks by 2%-10% for 8 sec.' Built with the real 10% trigger chance - note the chance is NOT rank-scaled here, because the real talent scales its MAGNITUDE and a proc's payload cannot scale with points. So the payload carries the full 10% and the chance stays at the real flat 10%. 8 seconds is 3 turns. The outgoing node was a 1-point proc.",
@@ -344,7 +344,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "hunter_wyvern_sting"
@@ -359,18 +359,18 @@
       "name": "Noxious Stings",
       "description": "Serpent Sting deals 5/10/15% more damage. Reduces the cooldown of Wyvern Sting by 1/2/3 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 2,
+      "hex_x": -4,
+      "hex_y": -2,
       "effects": {
         "ability_hunter_serpent_sting_damage": 0.05,
         "ability_hunter_wyvern_sting_cooldown": 1
       },
       "_source": "WotLK row 4: 'If Wyvern Sting is dispelled, the dispeller is also afflicted by Wyvern Sting, and increases all damage done by your Stings by 5%/10%/15%.' There is no dispel trigger, so only the damage half is built - verbatim, across both real Stings. The real talent requires Wyvern Sting, reproduced. Kept from the outgoing tree.",
       "connected_to": [
-        "hunter_survival_wyvern_sting"
+        "hunter_survival_killer_instinct"
       ]
     },
     {
@@ -378,15 +378,15 @@
       "name": "Thrill of the Hunt",
       "description": "Your critical strikes have a 33% chance per rank to restore 6% of your maximum mana.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": 2,
+      "hex_x": 2,
+      "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 4: 'Gives you a 33%-100% chance to regain 40% of the mana cost of any shot when it critically hits.' Built with the real chance curve on the real trigger. A refund proportional to the shot's cost is not available - grant_resource takes a FLAT amount with no pct_max - so 150 stands in. It is Hunting Party's prerequisite, preserved below. Kept as a proc from the outgoing tree.",
       "connected_to": [
-        "hunter_survival_resourcefulness"
+        "hunter_survival_deflection"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -407,7 +407,7 @@
       "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "crit_chance_physical": 2.0
@@ -425,7 +425,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "hunter_black_arrow"
@@ -443,7 +443,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "agility_pct": 1.0,
@@ -459,11 +459,11 @@
       "name": "Sniper Training",
       "description": "Increases the critical strike chance of Aimed Shot by 5/10/15%. Aimed Shot deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 4,
+      "hex_x": -4,
+      "hex_y": 2,
       "effects": {
         "ability_hunter_aimed_shot_crit": 5.0,
         "ability_hunter_aimed_shot_damage": 0.04
@@ -499,12 +499,14 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "hunter_counterattack"
       },
-      "connected_to": [],
+      "connected_to": [
+        "hunter_survival_thrill_of_the_hunt"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]

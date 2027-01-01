@@ -17,16 +17,18 @@
       "name": "Improved Aspect of the Hawk",
       "description": "Aspect of the Hawk is 10/20/30/40/50% stronger.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -6,
+      "hex_x": 2,
+      "hex_y": -4,
       "effects": {
         "ability_hunter_aspect_of_the_hawk_potency": 0.1
       },
       "_source": "WotLK row 0: 'While Aspect of the Hawk is active, all normal ranged attacks have a 2%-10% chance of increasing ranged attack speed by 15% for 8 sec.' DEPARTURE - a talent cannot attach a proc that is conditional on another buff being active, because nothing reads whether the ACTOR carries a specific effect. Delivered as the aspect simply being better. ability_<id>_potency scales its own stat_mods. Kept from the outgoing tree, which used _duration instead.",
-      "connected_to": []
+      "connected_to": [
+        "hunter_beast_mastery_endurance_training"
+      ]
     },
     {
       "talent_id": "hunter_beast_mastery_endurance_training",
@@ -36,7 +38,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "pet_health": 0.02,
@@ -53,14 +55,14 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "all_damage": 0.02
       },
       "_source": "WotLK row 1: 'All damage caused by you is increased by 1%/2% while your pet is active.' DEPARTURE on the condition only - NOTHING reads whether a pet is currently out - so the damage is unconditional at the real per-rank value. The outgoing node had an EMPTY effects dict and no proc.",
       "connected_to": [
-        "hunter_beast_mastery_improved_aspect_of_the_hawk"
+        "hunter_beast_mastery_unleashed_fury"
       ]
     },
     {
@@ -71,7 +73,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {
         "pet_armor": 0.13,
@@ -79,7 +81,7 @@
       },
       "_source": "WotLK row 1, built verbatim with both halves: 'Increases the armor rating of your pets by 13%-40% and your armor contribution from items by 3%-10%.' This is the one talent in the whole WotLK data set with NO description in the source file - the text was filled from knowledge and marked as such in data/reference/wotlk_worksheets/hunter.md, so it is the one second-hand line in 741 talents. pet_armor is a FRACTION read at pet.py:146.",
       "connected_to": [
-        "hunter_beast_mastery_improved_aspect_of_the_hawk"
+        "hunter_beast_mastery_unleashed_fury"
       ]
     },
     {
@@ -87,18 +89,16 @@
       "name": "Unleashed Fury",
       "description": "Your pet deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -4,
+      "hex_x": -4,
+      "hex_y": -6,
       "effects": {
         "pet_damage": 0.03
       },
       "_source": "WotLK row 1, built verbatim: 'Increases the damage done by your pets by 3%-15%.' pet_damage is a FRACTION read at pet.py:139 and is the single most important key in this tree. The outgoing version granted the HUNTER's Steady Shot damage, which is not this talent at all.",
-      "connected_to": [
-        "hunter_beast_mastery_endurance_training"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "hunter_beast_mastery_improved_revive_pet",
@@ -108,7 +108,7 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "ability_hunter_revive_pet_cooldown": 1,
@@ -127,7 +127,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 2: 'While your pet is active, you and your pet will regenerate 1%/2% of total health every 10 sec., and increases healing done to you and your pet.' DEPARTURE - nothing reads whether a pet is active, and a talent effect cannot reach the PET either (the pet reads only the three scaling keys from its owner). Delivered as a self-hot every third turn. Kept as a proc from the outgoing tree.",
@@ -159,7 +159,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_hunter_mend_pet_healing": 0.1,
@@ -178,7 +178,7 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "pet_damage": 0.03
@@ -196,7 +196,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "pet_damage": 0.03
@@ -214,7 +214,7 @@
       "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "pet_damage": 0.05
@@ -232,7 +232,7 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "pet_damage": 0.04
@@ -250,7 +250,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "dodge": 1.0,
@@ -269,7 +269,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "all_damage": 0.01
@@ -287,12 +287,12 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 4: 'When your pet scores a critical hit with a special ability, you have a 50%/100% chance to instantly regenerate 10% of your total mana.' DEPARTURE on the trigger - PETS NEVER FIRE PROCS, so a pet's crit cannot be detected. It fires on the HUNTER's crit instead. grant_resource takes a FLAT amount with no pct_max, so 100 stands in for 10% of the pool. The real talent requires Ferocious Inspiration, reproduced. Kept as a proc from the outgoing tree.",
       "connected_to": [
-        "hunter_beast_mastery_ferocious_inspiration"
+        "hunter_beast_mastery_frenzy"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -313,7 +313,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "haste": 4.0,
@@ -332,7 +332,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "ability_hunter_aspect_of_the_hawk_cooldown": 1,
@@ -351,7 +351,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "all_damage": 0.1
@@ -369,7 +369,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "pet_damage": 0.04
@@ -387,7 +387,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {},
       "_source": "WotLK row 5: 'You have a 20%-60% chance when you critically hit with Arcane Shot, Steady Shot or Kill Shot to cause your pet's next 2 special attacks to critically hit.' DEPARTURE - a talent effect cannot reach the PET (it reads only pet_damage/health/armor from its owner) and pet crit is dead data besides, so the buff lands on the HUNTER. The trigger and chance curve are real. NOTE the stat_mod is damage_dealt_pct in PERCENTAGE POINTS: all_damage would be SILENT DEAD DATA inside a status effect. Kept as a proc from the outgoing tree.",
@@ -418,7 +418,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 6,
       "effects": {
         "ability_hunter_steady_shot_damage": 0.05,
@@ -456,12 +456,14 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "hunter_bestial_wrath"
       },
-      "connected_to": [],
+      "connected_to": [
+        "hunter_beast_mastery_cobra_strikes"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     },
     {
@@ -472,12 +474,14 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "hunter_intimidation"
       },
-      "connected_to": [],
+      "connected_to": [
+        "hunter_beast_mastery_improved_aspect_of_the_hawk"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]

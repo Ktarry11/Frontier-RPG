@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "attack_power_pct": 2
@@ -36,7 +36,7 @@
       "tier": 0,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "ability_warrior_battle_shout_duration": 1,
@@ -53,7 +53,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1.0
@@ -66,11 +66,11 @@
       "name": "Improved Cleave",
       "description": "Cleave deals 15/30/45% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -5,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {
         "ability_warrior_cleave_damage": 0.15
       },
@@ -84,11 +84,11 @@
       "name": "Improved Demoralizing Shout",
       "description": "Demoralizing Shout is 8/16/24/32/40% stronger.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": -3,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "ability_warrior_demoralizing_shout_potency": 0.08
       },
@@ -102,11 +102,11 @@
       "name": "Piercing Howl",
       "description": "Intimidating Shout lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {
         "ability_warrior_intimidating_shout_duration": 1
       },
@@ -192,17 +192,17 @@
       "name": "Dual Wield Specialization",
       "description": "Your off-hand weapon deals 5/10/15/20/25% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": -5,
-      "hex_y": -2,
+      "hex_y": -4,
       "effects": {
         "offhand_damage_pct": 0.05
       },
       "_source": "WotLK row 2: 'Increases the damage done by your offhand weapon by 5%-25%.' DEPARTURE - there is no off-hand in this engine and no off-hand damage key. An off-hand carries roughly a third of a dual-wielder's damage, so +25% off-hand is on the order of +8% total; 1% per rank reaching 5% is deliberately UNDER that, because the conversion is an estimate. The outgoing version was a proc.",
       "connected_to": [
-        "warrior_fury_improved_cleave"
+        "warrior_fury_armored_to_the_teeth"
       ],
       "_tuning": [
         "15 Nov 2026: was {'all_damage': 0.01} - a stand-in from when the off hand barely mattered. Now Classic's: off-hand damage +5% a rank (the off hand swings beside every special since 15 Nov)."
@@ -213,17 +213,17 @@
       "name": "Precision",
       "description": "Increases your chance to hit by 1/2/3%.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -2,
+      "hex_x": -1,
+      "hex_y": -4,
       "effects": {
         "hit_rating": 1.0
       },
       "_source": "WotLK row 2: 'Increases your chance to hit with melee weapons by 1%/2%/3%.' Built verbatim and kept from the outgoing tree. hit_rating is PERCENTAGE POINTS and is NOT a valid STAT_CONVERSION_TARGET - it can be granted directly but never converted into from another stat.",
       "connected_to": [
-        "warrior_fury_improved_demoralizing_shout"
+        "warrior_fury_booming_voice"
       ]
     },
     {
@@ -231,11 +231,11 @@
       "name": "Improved Execute",
       "description": "Execute costs 2/4 less Rage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": -2,
+      "hex_y": 2,
       "effects": {
         "ability_warrior_execute_cost": 2
       },
@@ -252,7 +252,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "warrior_death_wish"
@@ -270,15 +270,15 @@
       "name": "Enrage",
       "description": "Being struck has a 6% chance per rank to enrage you, increasing all your damage by 10% for 4 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -2,
+      "hex_x": -3,
+      "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 2: 'Gives you a 6%-30% chance to receive a 10% damage bonus for 12 sec after being the victim of a damaging attack. This effect does not stack with Wrecking Crew.' Built verbatim including the real 6%-per-rank curve to 30%, the real 10%, and the real 12 seconds (4 turns). THE NON-STACKING CLAUSE IS REAL AND NOW ENFORCED: both this and Arms' Wrecking Crew carry exclusive_group 'warrior_enrage', so applying either drops the other (status_effects.py:717) - the same one-at-a-time mechanism the Tinker's ammo rounds use. The outgoing version was a proc with no exclusivity, so an Arms/Fury hybrid could hold both.",
       "connected_to": [
-        "warrior_fury_blood_craze"
+        "warrior_fury_armored_to_the_teeth"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -302,11 +302,11 @@
       "name": "Improved Intercept",
       "description": "Reduces the cooldown of Intercept by 1/2 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": 5,
-      "hex_y": -2,
+      "hex_y": 4,
       "effects": {
         "ability_warrior_intercept_cooldown": 1
       },
@@ -320,11 +320,11 @@
       "name": "Improved Berserker Rage",
       "description": "Your Berserker Rage generates 20 Rage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": -3,
+      "hex_y": 4,
       "effects": {},
       "_source": "WotLK row 3, NEW to our tree: 'The Berserker Rage ability will generate 10/20 rage when used.' Built as the real mechanic with the real 20 rage; the chance carries the rank curve to 100% because a proc's payload does not scale with points. A talent cannot modify an ability's own `generates` block, and rage_generation_pct is dead data.",
       "connected_to": [
@@ -348,11 +348,11 @@
       "name": "Flurry",
       "description": "Your critical strikes have a 20% chance per rank to quicken your attacks by 25% for 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 0,
+      "hex_x": 1,
+      "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 3: 'Increases your attack speed by 5%-25% for your next 3 swings after dealing a melee critical strike.' Built with the real 25% at full rank. 'Next 3 swings' is not expressible - nothing counts swings or consumes a buff on use - so it is a 2-turn window instead. Ranked by chance because a proc's payload does not scale. haste inside status stat_mods is PERCENTAGE POINTS. Kept as a proc from the outgoing tree.",
       "connected_to": [
@@ -379,11 +379,11 @@
       "name": "Intensify Rage",
       "description": "Reduces the cooldown of Bloodrage, Berserker Rage and Recklessness by 1/2/3 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 2,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {
         "ability_warrior_bloodrage_cooldown": 1,
         "ability_warrior_berserker_rage_cooldown": 1,
@@ -391,7 +391,7 @@
       },
       "_source": "WotLK row 4: 'Reduces the cooldown of your Bloodrage, Berserker Rage, Recklessness and Death Wish abilities by 11%/22%/33%.' All three real abilities that exist here are covered; Death Wish is a talent rather than an ability in our build. Authored as FLAT turns rather than the real percentage because _cooldown_pct would compound awkwardly across three different cooldowns. The outgoing version covered two of the three.",
       "connected_to": [
-        "warrior_fury_improved_berserker_rage"
+        "warrior_fury_dual_wield_specialization"
       ]
     },
     {
@@ -399,15 +399,15 @@
       "name": "Furious Attacks",
       "description": "Your swings have a 25% chance per rank to reduce healing on the target by 25% for 3 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 2,
+      "hex_x": -1,
+      "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 4: 'Your normal melee attacks have a chance to reduce all healing done to the target by 25% for 10 sec. This can stack up to 2 times.' Built with the real 25% and the real 10 seconds (3 turns). Stacking is dropped - max_stacks exists on StatusEffect but nothing in this engine READS a stack count, so a 2-stack version would be indistinguishable from a 1-stack one. healing_taken_pct is one of the eight stat_mods a MONSTER can actually read, and inside a status effect it is PERCENTAGE POINTS. Kept as a proc from the outgoing tree.",
       "connected_to": [
-        "warrior_fury_improved_berserker_rage"
+        "warrior_fury_precision"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -432,7 +432,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "warrior_bloodthirst"
@@ -447,11 +447,11 @@
       "name": "Improved Whirlwind",
       "description": "Whirlwind deals 10/20% more damage.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 2,
+      "hex_x": 1,
+      "hex_y": 4,
       "effects": {
         "ability_warrior_whirlwind_damage": 0.1
       },
@@ -465,18 +465,18 @@
       "name": "Improved Berserker Stance",
       "description": "Increases your Strength by 4/8/12/16/20%. You cause 2/4/6/8/10% less threat.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": 2,
+      "hex_x": 5,
+      "hex_y": -2,
       "effects": {
         "strength_pct": 4.0,
         "threat_generation_pct": -0.02
       },
       "_source": "WotLK row 4, NEW to our tree: 'Increases Strength by 4%-20% and reduces threat caused by 2%-10% while in Berserker Stance.' BUILT WITH THE REAL STANCE CONDITION, which makes this the first talent in the project to use require_form for a STANCE rather than a shapeshift. A talent's require_form is checked against both current_form and current_stance (abilities.py:812), and combat/stances.py defines battle/defensive/berserker, so 'while in Berserker Stance' is expressible exactly as written instead of being dropped or made unconditional. strength_pct is PERCENTAGE POINTS (read at character.py:1262 off `bonuses`, divided by 100) and threat_generation_pct is a FRACTION.",
       "connected_to": [
-        "warrior_fury_flurry"
+        "warrior_fury_commanding_presence"
       ],
       "require_form": "berserker"
     },
@@ -488,7 +488,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {},
       "_source": "WotLK row 5, NEW to our tree: 'Removes any Immobilization effects and refreshes the cooldown of your Intercept ability.' The Intercept reset is real and built with reset_cooldown (status_effects.py:1207). Immobilisation does not exist to remove. DEPARTURE on the trigger - the real talent is an activated ability and we have none, so it fires reactively with icd 5 to keep it a cooldown rather than a permanent reset.",
@@ -507,17 +507,17 @@
       "name": "Rampage",
       "description": "Increases your physical critical strike chance by 5%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 4,
+      "hex_x": -3,
+      "hex_y": 2,
       "effects": {
         "crit_chance_physical": 5.0
       },
       "_source": "WotLK row 5: 'Increases ranged and melee critical hit chance of all party and raid members within 100 yds by 5%.' DEPARTURE - A TALENT EFFECT CAN NEVER REACH AN ALLY in this engine; only a party-targeted ABILITY can (abilities.py:2064). So the real 5% applies to the warrior alone. Kept from the outgoing tree, which was 4%. The real talent requires Bloodthirst, which connected_to reproduces.",
       "connected_to": [
-        "warrior_fury_bloodthirst"
+        "warrior_fury_improved_cleave"
       ]
     },
     {
@@ -525,18 +525,18 @@
       "name": "Unending Fury",
       "description": "Whirlwind and Bloodthirst deal 3/6/9/12/15% more damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": 1,
-      "hex_y": 4,
+      "hex_y": 2,
       "effects": {
         "ability_warrior_whirlwind_damage": 0.03,
         "ability_warrior_bloodthirst_damage": 0.03
       },
       "_source": "WotLK row 5, NEW to our tree: 'Increases the damage done by your Slam, Whirlwind and Bloodthirst abilities by 2%-10%.' Slam does not exist; the other two are built verbatim at the real 2% per rank.",
       "connected_to": [
-        "warrior_fury_bloodthirst"
+        "warrior_fury_piercing_howl"
       ]
     },
     {
@@ -544,15 +544,15 @@
       "name": "Bloodsurge",
       "description": "Your Heroic Strike, Bloodthirst and Whirlwind have a 20% chance per rank to grant an extra attack.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 4,
+      "hex_x": -5,
+      "hex_y": 2,
       "effects": {},
       "_source": "WotLK row 5: 'Your Heroic Strike, Bloodthirst, and Whirlwind hits have a 7%/13%/20% chance of making your next Slam instant for 5 sec.' DEPARTURE - there is no Slam ability and no cast-time system, so 'makes your next Slam instant' has nothing to act on. The real ability list is kept exactly and the payoff becomes an extra attack, which is the nearest thing to a free follow-up swing. extra_attack is a BOOLEAN. The real talent requires Bloodthirst, reproduced.",
       "connected_to": [
-        "warrior_fury_bloodthirst"
+        "warrior_fury_improved_cleave"
       ],
       "proc": {
         "trigger": "on_cast",

@@ -52,16 +52,18 @@
       "name": "Consuming Blade",
       "description": "Increases your expertise by 3/6/9. Increases the critical strike chance of Gore by 10/20/30%.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -6,
+      "hex_x": 4,
+      "hex_y": -4,
       "effects": {
         "ability_knight_of_xoroth_gore_crit": 10.0,
         "expertise": 3
       },
-      "connected_to": [],
+      "connected_to": [
+        "knight_of_xoroth_war_absolutism"
+      ],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Gore by 25% and your expertise by 5.' Doubled for the two ranks. BOTH HALVES PORT because creature avoidance went in on Kyle's call earlier today - before that `expertise` reduced a target dodge and parry that did not exist, and Guardian's Stalwart and Gladiator's Double Duty both had to drop it. Expertise is in PERCENTAGE POINTS and strips the target's dodge AND parry independently."
     },
     {
@@ -69,17 +71,19 @@
       "name": "Murderous Might",
       "description": "Skulltaker, Warbringer and Meatsaw deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": -6,
+      "hex_y": -4,
       "effects": {
         "ability_knight_of_xoroth_skulltaker_damage": 0.05,
         "ability_knight_of_xoroth_warbringer_damage": 0.05,
         "ability_knight_of_xoroth_meatsaw_damage": 0.05
       },
-      "connected_to": [],
+      "connected_to": [
+        "knight_of_xoroth_war_fiend"
+      ],
       "_source": "CoA verbatim: 'Increases the base damage of abilities that spend Demonfire by 25%.' Demonfire is Frontier's DEATHFIRE and it exists as a real secondary resource - but no key names 'abilities that spend' it as a group, so CoA's three spenders are written out: Skulltaker, Warbringer and Meatsaw. CoA's 25% kept."
     },
     {
@@ -167,7 +171,7 @@
         "ability_knight_of_xoroth_gore_damage": 0.03
       },
       "connected_to": [
-        "knight_of_xoroth_war_consuming_blade"
+        "knight_of_xoroth_war_bringer_of_destruction"
       ],
       "_source": "CoA's level 20 passive: 'Damaging abilities that spend Demonfire now refresh a charge of Gore.' THERE IS NO CHARGE SYSTEM - abilities have a cooldown, not a pool of charges - so there is no charge to refresh. Re-pointed at Gore's cooldown, which is the single-charge equivalent, the same translation as Guardian Gladiator's Supremacy and Venomancer Vizier's Melioration."
     },
@@ -176,17 +180,15 @@
       "name": "Fiend",
       "description": "Infernal Strike costs 10/20/30% less.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": -4,
+      "hex_y": -6,
       "effects": {
         "ability_knight_of_xoroth_infernal_strike_cost_pct": 0.1
       },
-      "connected_to": [
-        "knight_of_xoroth_war_murderous_might"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Casting Sever now removes the cost of your next Infernal Strike.' NOTHING MAKES A NAMED NEXT CAST FREE - no charge counter and no payload that discounts a later specific ability - so the discount becomes permanent at 30% rather than total on one cast. POSITIVE reduces."
     },
     {
@@ -194,15 +196,13 @@
       "name": "Bringer of Destruction",
       "description": "Taking a critical hit grants you 1 Deathfire and 5 Rage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "knight_of_xoroth_war_absolutism"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_taken",
         "chance": 33,
@@ -266,11 +266,11 @@
       "name": "Boundless Fury",
       "description": "Unleash Pestilence deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": -2,
+      "hex_y": 2,
       "effects": {
         "ability_knight_of_xoroth_unleash_pestilence_damage": 0.05
       },
@@ -284,11 +284,11 @@
       "name": "Screamin' Demon",
       "description": "Reduces the cooldown of Unleash Pestilence by 1/1/2 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": -2,
+      "hex_x": 0,
+      "hex_y": 2,
       "effects": {
         "ability_knight_of_xoroth_unleash_pestilence_cooldown_pct": 0.1,
         "ability_knight_of_xoroth_unleash_pestilence_damage": 0.03
@@ -303,14 +303,14 @@
       "name": "Burning Blade",
       "description": "Your critical strikes send out searing fire.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 0,
+      "hex_x": 2,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_war_carver"
+        "knight_of_xoroth_war_murderous_might"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -326,11 +326,11 @@
       "name": "Hellsmelted",
       "description": "Burning Blade is 30% stronger. Burning Blade lasts 1 turn longer. Searing Blade deals 16% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": 0,
+      "hex_y": 4,
       "effects": {
         "ability_knight_of_xoroth_burning_blade_potency": 0.3,
         "ability_knight_of_xoroth_burning_blade_duration": 1,
@@ -346,16 +346,16 @@
       "name": "Burning Swings",
       "description": "Searing Blade deals 7/14/21% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 0,
+      "hex_x": -4,
+      "hex_y": 2,
       "effects": {
         "ability_knight_of_xoroth_searing_blade_damage": 0.07
       },
       "connected_to": [
-        "knight_of_xoroth_war_boundless_fury"
+        "knight_of_xoroth_war_warbringer"
       ],
       "_source": "CoA verbatim: 'Your Burning Blade now affects 4 additional attacks.' There is no attack counter to extend (see Burning Blade), so more attacks cannot be granted. Re-pointed at Searing Blade's damage, which is what four more burning swings delivered."
     },
@@ -364,16 +364,16 @@
       "name": "Hand of Doom",
       "description": "Sever deals 7/14/21% more damage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 4,
-      "hex_y": 0,
+      "hex_y": -2,
       "effects": {
         "ability_knight_of_xoroth_sever_damage": 0.07
       },
       "connected_to": [
-        "knight_of_xoroth_war_screamin_demon"
+        "knight_of_xoroth_war_consuming_blade"
       ],
       "_source": "CoA verbatim: 'Increases the Weapon Damage dealt by Sever by 10%, increased by 10% for each Demonfire you have active.' NOTHING READS A LIVE RESOURCE AMOUNT - the same wall that flattened Stormbringer's five Static talents and Pyromancer's Ember nodes - so the per-Demonfire scaling cannot exist. A realistic bank is three Demonfire, so 10% plus 3x10% is 40%, flat."
     },
@@ -382,11 +382,11 @@
       "name": "Decimation",
       "description": "Increases the critical strike chance of Skulltaker and Warbringer by 6/12/18%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 2,
+      "hex_x": 0,
+      "hex_y": 0,
       "effects": {
         "ability_knight_of_xoroth_skulltaker_crit": 6.0,
         "ability_knight_of_xoroth_warbringer_crit": 6.0
@@ -401,16 +401,16 @@
       "name": "Warbringer",
       "description": "Increases the damage of Warbringer by 21%, and it leaves the enemy receiving 30% less healing for 3 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 2,
+      "hex_x": -4,
+      "hex_y": 0,
       "effects": {
         "ability_knight_of_xoroth_warbringer_damage": 0.07
       },
       "connected_to": [
-        "knight_of_xoroth_war_hellsmelted"
+        "knight_of_xoroth_war_carver"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -438,11 +438,11 @@
       "name": "Conqueror's Will",
       "description": "Increases your critical strike chance by 3%, and your critical strikes leave the enemy taking 4% more physical damage for 6 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": 2,
+      "hex_x": 2,
+      "hex_y": 0,
       "effects": {
         "crit_chance_physical": 1
       },
@@ -475,7 +475,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "ability_knight_of_xoroth_skulltaker_damage": 0.09,
@@ -495,7 +495,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -523,7 +523,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "knight_of_xoroth_brimstone_bludgeon",
@@ -541,16 +541,16 @@
       "name": "Hellknight",
       "description": "Increases your Attack Power by 2/4/6%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 4,
-      "hex_y": 4,
+      "hex_y": 0,
       "effects": {
         "attack_power_pct": 2.0
       },
       "connected_to": [
-        "knight_of_xoroth_war_conquerors_will"
+        "knight_of_xoroth_war_hand_of_doom"
       ],
       "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }

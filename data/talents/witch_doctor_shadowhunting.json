@@ -53,17 +53,19 @@
       "name": "Village Wisdom",
       "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Reclamation deals 3/6/9% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -6,
+      "hex_x": -5,
+      "hex_y": -4,
       "effects": {
         "hit_rating": 1.0,
         "ability_witch_doctor_reclamation_damage": 0.03,
         "spell_hit_rating": 1
       },
-      "connected_to": [],
+      "connected_to": [
+        "witch_doctor_shadowhunting_senjins_apprentice"
+      ],
       "_source": "CoA verbatim. Both halves live and Reclamation is a real Frontier ability - the spec's Spirit-collecting shot. hit_rating is a PERCENT; note it works as a flat stat here even though it is NOT a valid conversion target, which is what killed the spell-hit half of Voodoo Power on the DPS tree.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
@@ -75,15 +77,17 @@
       "name": "Improved Malefic Arrow",
       "description": "Malefic Arrow deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": -6,
+      "hex_x": -1,
+      "hex_y": -4,
       "effects": {
         "ability_witch_doctor_malefic_arrow_damage": 0.04
       },
-      "connected_to": [],
+      "connected_to": [
+        "witch_doctor_shadowhunting_darkspear_traditionalist"
+      ],
       "_source": "CoA over 2 ranks: 'Reduces the cooldown of Malefic Arrow by -2 sec.' Expressed as a percentage because a flat second is below a turn; 20% is the two ranks' worth against the ability's own cooldown. POSITIVE reduces, so CoA's minus sign is dropped - authoring -0.20 would have LENGTHENED the cooldown."
     },
     {
@@ -110,11 +114,11 @@
       "name": "Soul Feeder",
       "description": "Malefic Arrow deals 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -4,
+      "hex_x": -3,
+      "hex_y": -2,
       "effects": {
         "ability_witch_doctor_malefic_arrow_damage": 0.05
       },
@@ -157,11 +161,11 @@
       "name": "Umbral Glaive",
       "description": "Spirit Glaive deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "ability_witch_doctor_spirit_glaive_damage": 0.04
       },
@@ -182,7 +186,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_improved_malefic_arrow"
+        "witch_doctor_shadowhunting_eye_of_kimbul"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -250,7 +254,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_soul_feeder"
+        "witch_doctor_shadowhunting_village_wisdom"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -279,17 +283,15 @@
       "name": "Darkspear Traditionalist",
       "description": "Increases your haste by 9%, and Hex of Malice has a 20% chance to collect a Spirit.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": -2,
+      "hex_x": -1,
+      "hex_y": -6,
       "effects": {
         "haste": 3
       },
-      "connected_to": [
-        "witch_doctor_shadowhunting_spiritual_devotee"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 7,
@@ -317,15 +319,13 @@
       "name": "Eye of Kimbul",
       "description": "Your critical strikes mark the target, making it take 1% more damage per mark for 5 turns, stacking 5 times.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": 3,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "witch_doctor_shadowhunting_umbral_glaive"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_crit",
         "chance": 33,
@@ -399,7 +399,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "ability_witch_doctor_spirit_eclipse_damage": 0.07
@@ -417,7 +417,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "ability_witch_doctor_spirit_glaive_damage": 0.05,
@@ -433,11 +433,11 @@
       "name": "Voodoo Fire",
       "description": "Call of Sseratus splashes 35% of its damage onto up to 3 nearby enemies.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 0,
+      "hex_x": -1,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
         "witch_doctor_shadowhunting_dambalas_lethality"
@@ -517,17 +517,17 @@
       "name": "Strength of Da Loa",
       "description": "Increases your Attack Power by 2/4/6%. Increases your Spirit by 3/6/9%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 2,
+      "hex_x": 1,
+      "hex_y": 0,
       "effects": {
         "attack_power_pct": 2,
         "spirit_pct": 3
       },
       "connected_to": [
-        "witch_doctor_shadowhunting_the_true_spirit"
+        "witch_doctor_shadowhunting_umbral_glaive"
       ],
       "_source": "CoA verbatim: 'Increases the attack power of party and raid members by 5%. Does not stack with similar effects. In addition, health and mana restoration provided by your Spirits now occurs -50% more often.' The aura has no mechanism, so the 5% lands on the Witch Doctor. The Spirit regeneration half cannot be made more frequent - the regeneration itself is not built (no per-turn key), so 'more often' has nothing to act on - and is paid as Spirit instead, which every Witch Doctor spec scales. Both keys take percentage POINTS."
     },

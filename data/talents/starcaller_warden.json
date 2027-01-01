@@ -80,11 +80,11 @@
       "name": "Celestial Glaives",
       "description": "Sentinel Glaive, Astral Blade, Umbral Blade and Fan of Knives scatter stars across the target, reducing its Armor by 12 per stack. Stacks up to 5 times and lasts 4 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -4,
+      "hex_x": -2,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
         "starcaller_warden_maievs_discipline"
@@ -173,11 +173,11 @@
       "name": "Magic Mark",
       "description": "Astral Blade brands the target with a Magic Mark, searing it for 45 Arcane damage each turn for 3 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 4,
-      "hex_y": -4,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
         "starcaller_warden_arcane_focus"
@@ -216,7 +216,7 @@
         "unlock_ability": "starcaller_sentinel_glaive"
       },
       "connected_to": [
-        "starcaller_warden_celestial_glaives"
+        "starcaller_warden_stellar_amplification"
       ],
       "_source": "CoA handoff doc confirmed: 'Thrown weapon + Arcane damage, scales with max mana; boosts target's resource costs.' Real gap-closer/poke tool."
     },
@@ -228,13 +228,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_astral_blade"
       },
       "connected_to": [
-        "starcaller_warden_magic_mark"
+        "starcaller_warden_warden_training"
       ],
       "_source": "CoA handoff doc confirmed as Warden's real mana-scaled burst button: 'Arcane damage, scales with max mana; boosts target's damage taken from you.'"
     },
@@ -270,7 +270,7 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -302,7 +302,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "ability_starcaller_astral_blade_damage": 0.1
@@ -321,7 +321,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "starcaller_halt"
@@ -339,7 +339,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "ability_starcaller_sentinel_glaive_damage": 0.12
@@ -358,7 +358,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 2,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "starcaller_avatar_of_vengeance"
@@ -376,7 +376,7 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -402,14 +402,14 @@
       "name": "Stellar Amplification",
       "description": "Your critical strikes have an 8% chance per rank to gather the stars around you, increasing damage dealt by 4% for 2 turns. Stacks up to 3 times.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -2,
+      "hex_x": -4,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "starcaller_warden_warden_training"
+        "starcaller_warden_maievs_discipline"
       ],
       "_source": "CoA handoff doc: 'Scattered Star damage chance to free the next Astral Blade.'",
       "proc": {
@@ -438,7 +438,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "starcaller_vigil_of_the_moon"
@@ -453,11 +453,11 @@
       "name": "Reckless Glaives",
       "description": "Sentinel Glaive deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "ability_starcaller_sentinel_glaive_damage": 0.03
       },
@@ -471,17 +471,17 @@
       "name": "Precision of the Watchers",
       "description": "All your critical strikes deal 4/8/12/16/20% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": 2,
+      "hex_y": -4,
       "effects": {
         "crit_damage_physical": 0.04,
         "crit_damage_spell": 0.04
       },
       "connected_to": [
-        "starcaller_warden_vigil_of_the_watchers"
+        "starcaller_warden_swift_glaives"
       ]
     },
     {
@@ -489,17 +489,17 @@
       "name": "Unwavering Focus",
       "description": "Astral Blade and Starsunder cost 5/10/15/20/25% less.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 0,
+      "hex_x": 4,
+      "hex_y": -4,
       "effects": {
         "ability_starcaller_astral_blade_cost_pct": 0.05,
         "ability_starcaller_starsunder_cost_pct": 0.05
       },
       "connected_to": [
-        "starcaller_warden_stellar_amplification"
+        "starcaller_warden_arcane_focus"
       ]
     },
     {
@@ -516,7 +516,7 @@
         "unlock_ability": "starcaller_starsweep"
       },
       "connected_to": [
-        "starcaller_warden_magic_mark"
+        "starcaller_warden_unwavering_focus"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "starcaller_starsweep"
@@ -529,7 +529,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "starcaller_moonblade"

@@ -17,11 +17,11 @@
       "name": "Ferocity",
       "description": "Maul, Swipe, Claw, Rake and Mangle cost 1/2/3/4/5 less Rage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": -6,
+      "hex_y": -4,
       "effects": {
         "ability_druid_maul_cost": 1,
         "ability_druid_swipe_cat_cost": 1,
@@ -31,23 +31,27 @@
         "ability_druid_mangle_cost": 1
       },
       "_source": "WotLK row 0, built verbatim: 'Reduces the cost of your Maul, Swipe, Claw, Rake and Mangle abilities by 1-5 Rage or Energy.' All five abilities exist and ALL FIVE CARRY A REAL COST (maul 20, swipe 45, claw 40, rake 40, mangle 30), which was CHECKED rather than assumed - tools/qa_ability_scoped_fields.py found 19 keys elsewhere in the project reducing the cost of abilities that are free. ability_<id>_cost is FLAT, not a fraction.",
-      "connected_to": []
+      "connected_to": [
+        "druid_feral_thick_hide"
+      ]
     },
     {
       "talent_id": "druid_feral_feral_aggression",
       "name": "Feral Aggression",
       "description": "Ferocious Bite deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -6,
+      "hex_x": -6,
+      "hex_y": 2,
       "effects": {
         "ability_druid_ferocious_bite_damage": 0.03
       },
       "_source": "WotLK row 0: 'Increases the attack power reduction of your Demoralizing Roar by 8%-40% and the damage caused by your Ferocious Bite by 3%-15%.' Demoralizing Roar does not exist. The Ferocious Bite half is VERBATIM at 3% per rank.",
-      "connected_to": []
+      "connected_to": [
+        "druid_feral_leader_of_the_pack"
+      ]
     },
     {
       "talent_id": "druid_feral_feral_instinct",
@@ -65,7 +69,7 @@
       },
       "_source": "WotLK row 1: 'Increases the damage done by your Swipe ability by 10%-30% and reduces the chance enemies have to detect you while Prowling.' The Swipe half is VERBATIM. THERE IS NO STEALTH SYSTEM in this engine - no Prowl, no detection - which is the same gap that reshaped three Rogue Subtlety nodes earlier this session.",
       "connected_to": [
-        "druid_feral_ferocity"
+        "druid_feral_thick_hide"
       ]
     },
     {
@@ -86,7 +90,7 @@
       },
       "_source": "WotLK row 1, built verbatim: 'Increases the damage caused by your Claw, Rake, Mangle (Cat), Mangle (Bear) and Maul abilities by 10%/20%.' Cat and Bear Mangle are one ability here. All four deal real damage (rake is a dot, the rest are damage), so _damage lands on every one.",
       "connected_to": [
-        "druid_feral_ferocity"
+        "druid_feral_thick_hide"
       ]
     },
     {
@@ -94,19 +98,17 @@
       "name": "Thick Hide",
       "description": "Increases your armor by 3/6/9%. You gain armor equal to 4/8/12% of your Agility.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -4,
+      "hex_x": -6,
+      "hex_y": -6,
       "effects": {
         "armor_pct": 3.0,
         "armor_from_agility_pct": 0.04
       },
       "_source": "WotLK row 1: 'Increases your Armor contribution from cloth and leather items by 4%-10%.' There is no armour-by-item-type key, so it is general armour - AND A SECOND HALF IS ADDED DELIBERATELY. Kyle, 5 Nov: 'druid tank is an agility/dodge/armor based tank'. armor_from_agility_pct makes the tank's own stacked Agility feed his armour, which is the real WoW bear relationship and the thing that makes agi-stacking work. MEASURED: armor_pct=20 moved armour 80->96 (POINTS), armor_from_agility_pct=0.5 moved it 80->94 (A RAW MULTIPLIER, gained = source * pct, character.py:1551 - so 0.04 and never 4).",
-      "connected_to": [
-        "druid_feral_ferocity"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "druid_feral_feral_swiftness",
@@ -116,14 +118,14 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "dodge": 2.0
       },
       "_source": "WotLK row 2: 'Increases your movement speed by 15%/30% in Cat Form and increases your chance to dodge while in Cat Form, Bear Form and Dire Bear Form by 2%/4%.' THERE IS NO MOVEMENT SPEED in this engine. The dodge half is verbatim and is left UNGATED by form on purpose: the real talent covers all three forms, which is every form this tree uses, so a gate would only cost the caster forms a small dodge bonus for no design gain. NOTE dodge lands SCALED x0.9524 (probe: dodge=2 moved the attribute +1.905), not 1:1.",
       "connected_to": [
-        "druid_feral_feral_aggression"
+        "druid_feral_heart_of_the_wild"
       ]
     },
     {
@@ -134,14 +136,14 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "druid_survival_instincts"
       },
       "_source": "WotLK row 2: 'When activated, temporarily grants you 30% of your maximum health for 20 sec while in Bear, Cat or Dire Bear Form.' DEPARTURE - there is no druid_survival_instincts ability to unlock and no temporary-max-health mechanic, so the panic button becomes a permanent, much smaller cushion. max_health_pct is a FRACTION and was MEASURED (0.10 moved health 420->462), unlike stamina_pct which is POINTS - two health keys, opposite conventions.",
       "connected_to": [
-        "druid_feral_feral_aggression"
+        "druid_feral_heart_of_the_wild"
       ],
       "_tuning": [
         "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches druid_survival_instincts."
@@ -155,14 +157,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {
         "crit_chance": 2.0
       },
       "_source": "WotLK row 2, built verbatim: 'Increases your critical strike chance while in Bear, Dire Bear or Cat Form by 2%-6%.' Left ungated for the same reason as Feral Swiftness - the real gate covers every form this tree uses. crit_chance is PERCENTAGE POINTS.",
       "connected_to": [
-        "druid_feral_feral_aggression"
+        "druid_feral_heart_of_the_wild"
       ]
     },
     {
@@ -170,11 +172,11 @@
       "name": "Shredding Attacks",
       "description": "Shred costs 9/18 less Energy.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": -6,
-      "hex_y": -2,
+      "hex_y": 4,
       "effects": {
         "ability_druid_shred_cost": 9
       },
@@ -191,7 +193,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "attack_power_pct": 4.0
@@ -209,7 +211,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 3, built close to verbatim: 'Gives you a 100% chance to gain an additional 5 Rage anytime you get a critical strike while in Bear and Dire Bear Form.' rage_generation_pct IS A DEAD KEY (measured), so the rage has to arrive as a proc payload. CHANCE IS 50, NOT THE REAL 100%: only a proc's CHANCE scales with points, never its payload, so a 2-rank node at 100% would give rank 2 nothing - the bug check_talent_balance.py caught in four Warlock nodes this session. 50 x 2 = 100 at full rank. GATED ON THE BEAR LIST ['bear','dire_bear'], never the bare string 'bear', because Dire Bear Form is unlocked inside this very tree and a single-form gate would switch itself off when the player took their own upgrade (see talent_node.form_matches).",
@@ -238,7 +240,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "hit_rating": 2.0
@@ -256,7 +258,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "ability_druid_bash_duration": 1,
@@ -275,7 +277,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "healing_power_from_agility_pct": 0.15
@@ -290,17 +292,17 @@
       "name": "Natural Reaction",
       "description": "Increases your dodge by 2% per rank, and dodging in bear form generates Rage.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 0,
+      "hex_x": -6,
+      "hex_y": -2,
       "effects": {
         "dodge": 2.0
       },
       "_source": "WotLK row 5, BOTH HALVES BUILT VERBATIM: 'Increases your dodge while in Bear Form or Dire Bear Form by 2%-6%, and you regenerate 1-3 rage every time you dodge.' This is the tank's engine and the clearest expression of Kyle's agi/dodge brief - more Agility means more dodges means more Rage. The 100% proc chance is legitimate here because the node ALSO carries a scaling effects dict, so ranks 2 and 3 still buy dodge; check_talent_balance.py accepts a 100% multi-rank proc for exactly that reason. ON AN AVOIDANCE TRIGGER THE INCOMING AMOUNT IS ZERO, so the payload must be grant_resource/damage_flat/heal_flat/apply_effect - a leech_pct or bonus_pct here would silently do nothing.",
       "connected_to": [
-        "druid_feral_predatory_strikes"
+        "druid_feral_feral_instinct"
       ],
       "proc": {
         "trigger": "on_dodge",
@@ -321,19 +323,17 @@
       "name": "Heart of the Wild",
       "description": "Increases your Intellect by 4/8/12/16/20%. Increases your Agility by 2/4/6/8/10%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": 6,
+      "hex_y": -6,
       "effects": {
         "intellect_pct": 4.0,
         "agility_pct": 2.0
       },
       "_source": "WotLK row 5: 'Increases your Intellect by 4%-20%. In addition, while in Bear or Dire Bear Form your Stamina is increased by 10% and while in Cat Form your attack power is increased by 10%.' The Intellect half is VERBATIM. THE FORM-SPLIT HALVES ARE DELIBERATELY MERGED INTO AGILITY rather than built as two form-gated nodes, and that is a design call from Kyle's brief: agility_pct feeds DODGE AND ATTACK POWER AT ONCE (measured: agility_pct=20 moved dodge 12.25->13.7 AND attack power 34->37), so one key delivers the bear's survivability and the cat's damage exactly as the real talent's two branches do - with the bonus that it keeps paying when the druid swaps forms mid-fight. Both keys are POINTS.",
-      "connected_to": [
-        "druid_feral_primal_fury"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "druid_feral_survival_of_the_fittest",
@@ -343,7 +343,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "all_stats_pct": 2.0,
@@ -359,11 +359,11 @@
       "name": "Leader of the Pack",
       "description": "Increases your chance to strike critically by 5%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -6,
-      "hex_y": 2,
+      "hex_y": 0,
       "effects": {
         "crit_chance": 5.0
       },
@@ -377,15 +377,15 @@
       "name": "Improved Leader of the Pack",
       "description": "Your critical strikes heal you.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 2,
+      "hex_x": 0,
+      "hex_y": 0,
       "effects": {},
       "_source": "WotLK row 6: 'Your Leader of the Pack ability also causes affected targets to heal themselves for 4% of their total health when they critically hit.' The party half is unbuildable as above, so it is the druid healing himself. heal_flat is FLAT - there is no heal-for-%-of-max-health payload - so 90 is sized against a level-60 druid's pool. CHANCE IS 50 x 2 rather than the real 100% so the second rank buys something; icd 1 stops a crit streak chaining it.",
       "connected_to": [
-        "druid_feral_leader_of_the_pack"
+        "druid_feral_predatory_strikes"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -402,7 +402,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "stun_duration_reduction_pct": 0.1,
@@ -421,7 +421,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "attack_power_pct": 2.0,
@@ -444,7 +444,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "crit_damage_physical": 0.1
@@ -463,14 +463,14 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "druid_dire_bear_form"
       },
       "_source": "NOT A REAL WOTLK TALENT - Dire Bear Form is trained at level 40 in 3.3.5a. It exists as a node here because druid_dire_bear_form is requires_talent IN THIS PROJECT (set earlier this session, when all five druid forms turned out to be auto-learned and three talent points were buying nothing), and THIS TREE IS ITS ONLY SOURCE. Removing the node would make the ability unobtainable, which qa_abilities_obtainable.py would catch - the same failure that hit rogue_evasion earlier this session. Kept rather than ungated because taking a form out of the tank spec's progression is a bigger gameplay change than a talent pass should make unasked. Placed at tier 4, whose 20-point gate lands around level 40, matching where it is really learned, and matching Kyle's own framing of forms as level-40 talents. Infected Wounds, the other real row-7 talent, is DROPPED: its content is a movement-speed and attack-speed debuff, and neither is buildable - there is no movement speed, and HASTE IS NOT ONE OF THE EIGHT STAT_MODS A MONSTER CAN READ, so a haste debuff on an enemy is silently dead.",
       "connected_to": [
-        "druid_feral_protector_of_the_pack"
+        "druid_feral_improved_leader_of_the_pack"
       ]
     },
     {
@@ -481,7 +481,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "physical_damage": 0.05
@@ -510,7 +510,7 @@
       },
       "_source": "WotLK row 8, kept as a talent because IT IS ONE in the real tree. NOTE this requires druid_mangle to be requires_talent in data/abilities/druid.json; it was form-gated only before this rebuild, so the gate is set alongside this builder, the same treatment moonkin/tree_of_life/dire_bear got earlier this session. A FORM GATE IS NOT A TALENT GATE: without the flag, this node would unlock an ability every druid already had, which is precisely the 'three talent points buying nothing' bug Kyle flagged.",
       "connected_to": [
-        "druid_feral_king_of_the_jungle"
+        "druid_feral_protector_of_the_pack"
       ]
     },
     {
@@ -521,14 +521,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "ability_druid_mangle_cost": 3
       },
       "_source": "WotLK row 8: 'Reduces the cooldown of your Mangle (Bear) by 0.5-1.5 sec and reduces the energy cost of your Mangle (Cat) by 2-6.' Mangle is ONE ability here with a cooldown of 1 turn, which is already the floor talented_cooldown clamps to - so a cooldown reduction would be dead on arrival and only the cost half is built. Mangle costs 30, so three ranks cut it by nearly a third.",
       "connected_to": [
-        "druid_feral_mangle"
+        "druid_feral_predatory_instincts"
       ]
     },
     {
@@ -536,18 +536,18 @@
       "name": "Rend and Tear",
       "description": "Maul and Shred deal 4/8/12/16/20% more damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 4,
+      "hex_x": -4,
+      "hex_y": 2,
       "effects": {
         "ability_druid_maul_damage": 0.04,
         "ability_druid_shred_damage": 0.04
       },
       "_source": "WotLK row 9: 'Increases damage done by your Maul and Shred attacks on bleeding targets by 4%-20%, and increases the critical strike chance of your Ferocious Bite on bleeding targets.' DEPARTURE - NOTHING READS A DEBUFF ON THE TARGET, one of the hardest confirmed engine limits, so the bleeding condition is dropped from both halves. The Ferocious Bite clause is dropped entirely rather than made unconditional, because Feral Aggression at tier 0 already buffs that ability and two unconditional Ferocious Bite nodes would read as one talent printed twice.",
       "connected_to": [
-        "druid_feral_mangle"
+        "druid_feral_leader_of_the_pack"
       ]
     },
     {
@@ -558,7 +558,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "dot_damage": 0.15
@@ -576,7 +576,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "druid_berserk"
@@ -594,12 +594,14 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "druid_feral_charge"
       },
-      "connected_to": [],
+      "connected_to": [
+        "druid_feral_feral_swiftness"
+      ],
       "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]

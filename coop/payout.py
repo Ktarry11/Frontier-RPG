@@ -39,6 +39,9 @@ def _spend(sm, ch, used):
         item = bar[index]
         if item is None or not hasattr(item, "quantity"):
             continue
+        if getattr(item, "storied", None):
+            item.charges = max(0, int(item.charges) - n)
+            continue
         item.quantity = max(0, int(item.quantity) - n)
         if item.quantity <= 0:
             bar[index] = None

@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "ability_priest_heal_cost_pct": 0.05
@@ -36,7 +36,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "ability_priest_renew_healing": 0.05
@@ -52,7 +52,7 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "crit_chance_spell": 1.0
@@ -68,13 +68,15 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "priest_desperate_prayer"
       },
       "_source": "WotLK row 1: 'Instantly heals the caster for 263 to 325.' DEPARTURE - there is no priest_desperate_prayer ability to unlock. Delivered as a reactive self-heal with icd 4, which keeps it a cooldown rather than constant healing. A proc-applied hot states PER-TURN healing as `potency`. The outgoing version granted max_health_pct, which is not this talent.",
-      "connected_to": [],
+      "connected_to": [
+        "priest_holy_healing_focus"
+      ],
       "_tuning": [
         "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches priest_desperate_prayer."
       ]
@@ -87,7 +89,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "spell_damage_taken_pct": -0.02
@@ -105,7 +107,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 1: 'After being struck by a melee or ranged critical hit, Blessed Recovery heals you for 5%/10%/15% of the damage taken over 6 sec.' DEPARTURE on the trigger - there is no on-crit-TAKEN event, so on_damage_taken with icd 1 stands in. Healing as a percentage of the damage taken is also unavailable: of the payloads that read the triggering amount, none applies a hot. 6 seconds is 2 turns. Kept as a proc from the outgoing tree.",
@@ -134,7 +136,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "ability_priest_smite_damage": 0.03,
@@ -154,7 +156,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {},
       "_source": "WotLK row 1: 'Reduces your target's physical damage taken by 5%/10% for 15 sec after getting a critical effect from your Flash Heal, Heal or Greater Heal.' Built with the real 10% and 15 seconds as 4 turns. on_target is False because a talent-sourced effect cannot be aimed at the heal's recipient, so the priest carries it - a real departure. MIND THE UNIT: inside a status effect physical_damage_taken_pct is PERCENTAGE POINTS (-10.0), unlike the BARE damage_taken_pct in the same position, which is read raw. Kept as a proc from the outgoing tree.",
@@ -188,11 +190,11 @@
       "name": "Holy Reach",
       "description": "Circle of Healing and Prayer of Healing heal for 5/10% more.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -2,
+      "hex_x": -3,
+      "hex_y": 4,
       "effects": {
         "ability_priest_circle_of_healing_healing": 0.05,
         "ability_priest_prayer_of_healing_healing": 0.05
@@ -207,11 +209,11 @@
       "name": "Healing Prayers",
       "description": "Prayer of Healing costs 10/20% less.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": -3,
-      "hex_y": -2,
+      "hex_y": 2,
       "effects": {
         "ability_priest_prayer_of_healing_cost_pct": 0.1
       },
@@ -225,11 +227,11 @@
       "name": "Improved Healing",
       "description": "Heal and Greater Heal cost 5/10/15% less.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": -2,
+      "hex_x": 1,
+      "hex_y": 4,
       "effects": {
         "ability_priest_heal_cost_pct": 0.05,
         "ability_priest_greater_heal_cost_pct": 0.05
@@ -305,15 +307,15 @@
       "name": "Surge of Light",
       "description": "Your spell criticals have a 50% chance per rank to make your next spells cheaper for 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 3, NEW to our tree: 'Your spell criticals have a 25%/50% chance to cause your next Smite or Flash Heal spell to be instant cast, cost no mana but be incapable of a critical hit.' DEPARTURE - no cast times, so 'instant' has nothing to act on, and nothing consumes a buff on use. The mana clause survives as a temporary cost reduction. MIND THE FLIP: all_ability_cost_pct is PERCENTAGE POINTS inside a status effect (25.0) and a FRACTION as a talent effect - this key is the one audit_talents has caught most often in this project.",
       "connected_to": [
-        "priest_holy_improved_healing"
+        "priest_holy_desperate_prayer"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -336,17 +338,17 @@
       "name": "Spiritual Healing",
       "description": "Increases your healing by 2/4/6/8/10%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 0,
+      "hex_x": -1,
+      "hex_y": -2,
       "effects": {
         "healing_done": 0.02
       },
       "_source": "WotLK row 3, NEW to our tree, built verbatim: 'Increases the amount healed by your healing spells by 2%-10%.' healing_done is a FRACTION and is the global healing multiplier.",
       "connected_to": [
-        "priest_holy_searing_light"
+        "priest_holy_blessed_recovery"
       ]
     },
     {
@@ -354,11 +356,11 @@
       "name": "Holy Concentration",
       "description": "Your critical heals restore 6% of your maximum mana.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -5,
-      "hex_y": 2,
+      "hex_y": 0,
       "effects": {},
       "_source": "WotLK row 4, NEW to our tree: 'Your mana regeneration from spirit is increased by 16%-50% for 8 sec after you critically heal.' DEPARTURE - there is no key that modifies mana regeneration at all (resource_regen_pct is dead data), so a temporary regeneration boost cannot be built. Delivered as mana on the same trigger the real talent uses.",
       "connected_to": [
@@ -380,17 +382,17 @@
       "name": "Body and Soul",
       "description": "Power Word: Shield lasts 1/2 turns longer.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": -3,
-      "hex_y": 2,
+      "hex_y": -2,
       "effects": {
         "ability_priest_power_word_shield_duration": 1
       },
       "_source": "WotLK row 4: 'When you cast Power Word: Shield, you increase the target's movement speed by 30%/60% for 4 sec, and you have a 100% chance to cleanse the target of all poison effects.' DEPARTURE - no movement speed, and a talent-sourced effect cannot be aimed at the shield's target. Delivered as shield duration, which is the clause's real beneficiary. ability_<id>_duration is FLAT turns and POSITIVE EXTENDS. Kept from the outgoing tree.",
       "connected_to": [
-        "priest_holy_surge_of_light"
+        "priest_holy_spell_warding"
       ]
     },
     {
@@ -398,11 +400,11 @@
       "name": "Empowered Healing",
       "description": "Heal heals for 4/8/12/16/20% more.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": 2,
+      "hex_y": 0,
       "effects": {
         "ability_priest_heal_healing": 0.04
       },
@@ -466,11 +468,11 @@
       "name": "Empowered Renew",
       "description": "Renew heals for 5/10/15% more.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
-      "hex_y": 4,
+      "hex_x": -5,
+      "hex_y": 2,
       "effects": {
         "ability_priest_renew_healing": 0.05
       },
@@ -505,7 +507,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "ability_priest_circle_of_healing_healing": 0.03,
@@ -513,7 +515,7 @@
       },
       "_source": "WotLK row 5: 'Increases the amount healed by Circle of Healing, Binding Heal, Holy Nova, Prayer of Healing, Divine Hymn and Prayer of Mending by 2%-10%.' Built verbatim for the two that exist. Stacks with Holy Reach. Kept from the outgoing tree.",
       "connected_to": [
-        "priest_holy_circle_of_healing"
+        "priest_holy_serendipity"
       ]
     },
     {
@@ -521,17 +523,17 @@
       "name": "Test of Faith",
       "description": "You heal allies below 35% health for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 4,
+      "hex_x": -1,
+      "hex_y": 2,
       "effects": {
         "low_health_healing_pct": 0.04
       },
       "_source": "WotLK row 5: 'Increases healing by 4%-12% on friendly targets at or below 50% health.' Built as a REAL conditional: low_health_healing_pct is the friendly-side mirror of low_health_damage_pct and is a live key. NOTE it is not ability-scoped, so it lifts all healing rather than a named list - which the real talent also does. low_health_threshold_pct is NOT authored: it SUMS across talents and the default is already what this wants. The outgoing version was a proc with no conditional at all.",
       "connected_to": [
-        "priest_holy_serendipity"
+        "priest_holy_empowered_healing"
       ]
     },
     {
@@ -542,7 +544,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "priest_guardian_spirit"
@@ -563,7 +565,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -581,13 +583,16 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "heal_threat_reduction_pct": 0.1
       },
       "icon_id": "priest_discipline_silent_resolve",
-      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py",
+      "connected_to": [
+        "priest_holy_holy_specialization"
+      ]
     }
   ]
 }

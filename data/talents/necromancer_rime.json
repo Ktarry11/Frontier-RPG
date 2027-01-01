@@ -77,16 +77,18 @@
       "name": "Hoarfrost Hands",
       "description": "Increases your chance to hit with spells by 4%. Ice Barrage lasts 2 turns longer.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -6,
+      "hex_x": -2,
+      "hex_y": -2,
       "effects": {
         "ability_necromancer_ice_barrage_duration": 2,
         "spell_hit_rating": 4.0
       },
-      "connected_to": [],
+      "connected_to": [
+        "necromancer_rime_curse_of_the_lich"
+      ],
       "_source": "CoA: 'Increases the duration of Lichfrost's movement speed slow by 4 sec and your hit chance by 4%.' The hit chance ports (doubled). Movement speed is not a mechanic here, so that half is re-pointed to Ice Barrage's duration - it is a spell_dot, so +2 TURNS IS +2 FULL-VALUE TICKS (abilities.py:2777 derives per-turn from the ability's OWN base duration), taking it 2 -> 4 and doubling its total damage. hit_rating is PERCENTAGE POINTS. SMALL INTEGER IN TURNS, so spread() refuses to rank this node. Was a pure scalar on our side.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): now spell hit (its spec deals mostly spells)"
@@ -98,15 +100,13 @@
       "name": "Freeze Dry",
       "description": "Your damaging spells restore 10 Life Force.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": -4,
+      "hex_x": 6,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "necromancer_rime_piercing_icicles"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -123,16 +123,16 @@
       "name": "Frigid Death",
       "description": "Glacial Impact deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -4,
+      "hex_x": 2,
+      "hex_y": -2,
       "effects": {
         "ability_necromancer_glacial_impact_damage": 0.04
       },
       "connected_to": [
-        "necromancer_rime_hoarfrost_hands"
+        "necromancer_rime_arch_lich"
       ],
       "_source": "CoA: 'Increases the damage of Glacial Impact by 50%.' PORTS VERBATIM. Glacial Impact is CoA's 'Requires Frozen Target' nuke, and our version carries no such gate - CoA gates this on the target being FROZEN. NOTHING READS A TARGET'S DEBUFFS anywhere in this engine, so the condition cannot be built - and a condition that silently never fires is worse than none. Dropped, with the value priced for being unconditional. Eight Rime talents carry this gate. So it is simply a hard-hitting 4-turn-cooldown frost spell here, and CoA's Glacier Lord ('guaranteed to critically strike against Frozen targets') is not built: there is no guaranteed-crit key either. Was a pure scalar on our side.",
       "_tuning": [
@@ -144,11 +144,11 @@
       "name": "Arch Lich",
       "description": "Your critical strikes restore 15 Life Force and 30 mana.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": -2,
+      "hex_x": 4,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
         "necromancer_rime_freeze_dry"
@@ -169,11 +169,11 @@
       "name": "Frozen Power",
       "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": -2,
+      "hex_x": 6,
+      "hex_y": -4,
       "effects": {
         "crit_damage_spell": 0.2
       },
@@ -190,7 +190,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -397,7 +397,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "ability_necromancer_raise_skeletal_mage_cost_pct": 0.13,
@@ -486,7 +486,7 @@
         "unlock_ability": "necromancer_glacial_impact"
       },
       "connected_to": [
-        "necromancer_rime_frigid_death"
+        "necromancer_rime_frozen_power"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "necromancer_glacial_impact"
