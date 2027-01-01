@@ -106,7 +106,7 @@ QA: `tools/qa_heroic_rewards.py`.
 **One trick per boss is in (29 Nov 2026, `combat/boss_tricks.py`, `docs/endgame_balance.md`):** casters wind up (interrupt it), bruisers raise a crush over their target (brace for it), and bosses that already lay curses, poisons, diseases or hexes spread an affliction (dispel it); a run's last boss carries two. Heroic bosses have their own row and a per-boss normaliser, so every dungeon's heroic is on one footing. Still to do: heroic-only spice bosses.
 
 - One heroic-only ability per boss, from the boss mechanics already in the game.
-- Now and then a heroic-only boss.
+- A heroic-only boss in every dungeon (Kyle, 31 Dec 2026: "All Dungeons need heroic boss and extra 2 + wing for mythic"). A map that doesn't carry its own gets it from `tools/build_old_heroic_bosses.py` and `tools/heroic_bosses_data_2.py`; `tools/qa_heroic_only_spots.py` fails a dungeon without one, or without a mythic wing of two.
 
 ## Crafting stays competitive (Kyle, 18 Nov 2026: "I'll ALWAYS want crafting to be competitive to raiding/Dungeons")
 

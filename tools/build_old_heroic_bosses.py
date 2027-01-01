@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Heroic-only bosses for nineteen of the older dungeons (17 Dec 2026; the Sunken Grotto's came 31 Dec). Idempotent.
+"""Heroic-only bosses for the dungeons that were built without one (17 Dec 2026; the Sunken Grotto's and thirty-nine more came 31 Dec). Idempotent.
 
     PYTHONPATH=. python3 tools/build_old_heroic_bosses.py [--dry]
 
@@ -266,6 +266,53 @@ LORE_TEXT = {
 }
 
 
+#: THE OTHER THIRTY-NINE (31 Dec 2026). Kyle: "All Dungeons need heroic boss". Who they are is in tools/heroic_bosses_data_2.py, and each wears a recolored,
+#: turned-round copy of a creature the game already had ("hb2_" in assets/creatures), so none of them looks like the thing it's cut from.
+SUFFIX = {"int_caster": ("of the Sorcerer", "of the Invoker"), "spi_healer": ("of the Physician", "of the Prophet", "of the Restorer"), "agi_int_hybrid": ("of the Owl",),
+          "str_int_hybrid": ("of the Eagle",), "agi_physical": ("of the Tiger", "of the Monkey", "of the Assassin")}
+
+
+def _second_set():
+    from tools.heroic_bosses_data_2 import BOSSES
+    for n, (who, d) in enumerate(BOSSES.items()):
+        art = "hb2_" + kit_slug(who)
+        ROSTER[who] = (d["template"], d["level"], art, d["art"][0], d["school"], d["basic"], d["heavy"], d["dungeon"], tuple(d["at"]), None)
+        LORE_TEXT[who], POOLS[who] = d["lore"], []
+        for i, row in enumerate(d["loot"]):
+            name, slot, kind, stats = (x.strip() for x in row.split("|"))
+            typ = None if kind == "-" else ("a" if kind in ("cloth", "leather", "mail", "plate") else "w", kind)
+            if stats == "str_physical":
+                suffix = "of the Defender" if kind in ("shield", "plate") else "of the Champion"
+            elif kind in ("mail", "bow", "crossbow") and stats == "agi_physical":
+                suffix = "of the Hunt"
+            else:
+                suffix = SUFFIX[stats][(n + i) % len(SUFFIX[stats])]
+            POOLS[who].append((name, slot, suffix, typ, stats))
+
+
+_second_set()
+
+
+def paint():
+    """The second set's pictures, for any that aren't there yet: turned round, the hue moved, more or less color, lighter or darker."""
+    from PIL import Image, ImageOps
+    from tools.heroic_bosses_data_2 import BOSSES
+    for who, d in BOSSES.items():
+        out = ROOT / "assets/creatures" / f"hb2_{kit_slug(who)}.png"
+        if out.exists():
+            continue
+        src, hue, sat, val = d["art"]
+        im = ImageOps.mirror(Image.open(ROOT / "assets/creatures" / f"{src}.png").convert("RGBA"))
+        alpha = im.getchannel("A")
+        h, s, v = im.convert("RGB").convert("HSV").split()
+        h = h.point(lambda x, k=round(hue * 255 / 360): (x + k) % 256)
+        s = s.point(lambda x, k=sat: min(255, int(x * k)))
+        v = v.point(lambda x, k=val: min(255, int(x * k)))
+        im = Image.merge("HSV", (h, s, v)).convert("RGB")
+        im.putalpha(alpha)
+        im.save(out)
+
+
 def sprite(name):
     meant, standin = ROSTER[name][2], ROSTER[name][3]
     return meant if (ROOT / "assets/creatures" / f"{meant}.png").exists() else standin
@@ -359,9 +406,14 @@ def check(loot):
 
 
 def main():
+    paint()
     write_sprite_rules()
     roster = {n: (r[0], r[1], r[1], 2.5) for n, r in ROSTER.items()}
     loot, rows = build_loot(POOLS, roster, 3, "ohb_")
+    filed = json.loads(LOOT.read_text(encoding="utf-8")) if LOOT.exists() else {}
+    for who in loot:                                     # what's on file has been through the game's own gear passes since: only a new boss's is written
+        if [i["name"] for i in filed.get(who) or []] == [i[0] for i in POOLS[who]]:
+            loot[who] = filed[who]
     bad = check(loot) + loot_audit(rows)
     if "--dry" in sys.argv or bad:
         print("\n".join(bad) if bad else f"dry run clean: {len(ROSTER)} heroic-only bosses")
@@ -382,7 +434,7 @@ def main():
                         "Written by tools/build_old_heroic_bosses.py.")}
     spots.update({r[7]: [[r[8][0], r[8][1], n]] for n, r in ROSTER.items()})
     SPOTS.write_text(json.dumps(spots, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    out = {"_notes": ("Boss loot for nineteen older dungeons' heroic-only bosses. ONE item per kill from the boss's "
+    out = {"_notes": ("Boss loot for the heroic-only bosses placed by file. ONE item per kill from the boss's "
                       "four; item_level = boss level + 3 (a heroic run rebuilds it at 66). Hand-authored in "
                       "tools/build_old_heroic_bosses.py.")}
     out.update(loot)
@@ -390,6 +442,7 @@ def main():
     import subprocess
     subprocess.run([sys.executable, str(ROOT / "tools/whole_number_gear.py")], check=True, stdout=subprocess.DEVNULL)
     subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, str(ROOT / "tools/plain_attacks.py")], check=True, stdout=subprocess.DEVNULL)
     print(f"{len(ROSTER)} heroic-only bosses; {sum(len(v) for v in loot.values())} items")
     return 0
 

@@ -3,8 +3,8 @@
 
     PYTHONPATH=. python3 tools/qa_heroic_only_spots.py
 
-data/dungeons/heroic_only_bosses.json (tools/build_old_heroic_bosses.py) places a heroic-only boss in each of nineteen
-older dungeons, whose maps are generated or baked, so tools/qa_heroic.py's hand-built map check can't see them. This
+data/dungeons/heroic_only_bosses.json (tools/build_old_heroic_bosses.py) places a heroic-only boss in each dungeon
+that was built without one, so tools/qa_heroic.py's hand-built map check can't see them. This
 loads the world the way the game does and, for every entry: the dungeon exists; the spot is walkable and reachable from
 its door; it's at least 10 tiles from every other boss; the boss is flagged heroic_only and is in the dungeon's table; a
 heroic run places it and a normal run doesn't (world/zone_manager.heroic_boss_positions, world/cave_spawns.populate).
@@ -81,13 +81,26 @@ def main():
                     bad.append(f"{dungeon}: a normal run places {len(spawned)} bosses, the map has {len(others)}")
     finally:
         H.active = real_active
+    # every dungeon, old or new (Kyle, 31 Dec 2026: "All Dungeons need heroic boss and extra 2 + wing for mythic"); the hidden places aren't dungeons
+    from world import atlas
+    from world import mythic as MY
+    from world.hidden_zones import registry
+    hidden, runs = registry(), 0
+    for r in atlas.catalogue():
+        if r["run"] in hidden or not H.is_heroic_dungeon(r["run"]):
+            continue
+        runs += 1
+        if not any(cm.creatures.get(b, {}).get("heroic_only") for b in atlas.bosses_for(r, "heroic")):
+            bad.append(f"{r['run']}: no boss of its own on heroic")
+        if r["run"] not in MY.WINGS or len(r.get("mythic") or []) != 2:
+            bad.append(f"{r['run']}: no mythic wing with two bosses in it")
     if bad:
         print(f"FAIL {len(bad)}:")
         for b in bad:
             print("  -", b)
         return 1
-    print(f"heroic-only spots OK: {sum(len(v) for v in spots.values())} bosses in {len(spots)} older dungeons, each "
-          "standing somewhere real, there on heroic and not on normal")
+    print(f"heroic-only spots OK: {sum(len(v) for v in spots.values())} bosses in {len(spots)} dungeons whose maps don't carry their own, each "
+          "standing somewhere real, there on heroic and not on normal; all {runs} dungeons have one and a mythic wing with two more".replace("{runs}", str(runs)))
     return 0
 
 

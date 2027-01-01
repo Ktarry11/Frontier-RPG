@@ -221151,7 +221151,7 @@
         "boss_rework": 1
       },
       {
-        "name": "Everybody at Once",
+        "name": "Pounding",
         "kind": "damage",
         "amount": 352,
         "cooldown": 4,
@@ -286408,6 +286408,708 @@
         "name": "Eight-Armed Squeeze",
         "kind": "damage",
         "amount": 193,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "old_bellwether": [
+      {
+        "name": "Ram Horns",
+        "kind": "damage",
+        "amount": 142,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Flattening Charge",
+        "kind": "damage",
+        "amount": 182,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "nettlefang": [
+      {
+        "name": "Nettling Bite",
+        "kind": "damage",
+        "amount": 203,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Leg Stab",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "housekeeper_adeline_crake": [
+      {
+        "name": "Hot Teapot",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Swinging Tray",
+        "kind": "damage",
+        "amount": 294,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "elder_corwin_blackpine": [
+      {
+        "name": "Blackpine Shadowbolt",
+        "kind": "damage",
+        "amount": 238,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Moonless Curse",
+        "kind": "damage",
+        "amount": 305,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "old_sawtooth": [
+      {
+        "name": "Lumber Saw",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Log Splitter",
+        "kind": "damage",
+        "amount": 294,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "gorrum_the_pit_ogre": [
+      {
+        "name": "Pit Club Swing",
+        "kind": "damage",
+        "amount": 291,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Two-Handed Smash",
+        "kind": "damage",
+        "amount": 372,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "gorefang": [
+      {
+        "name": "Fel-Hot Bite",
+        "kind": "damage",
+        "amount": 308,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Savage Maul",
+        "kind": "damage",
+        "amount": 395,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "marrowjaw": [
+      {
+        "name": "Muddy Claws",
+        "kind": "damage",
+        "amount": 317,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shinbone Bite",
+        "kind": "damage",
+        "amount": 406,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "old_barkback": [
+      {
+        "name": "Sap-Sticky Paw",
+        "kind": "damage",
+        "amount": 326,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Falling Trunk",
+        "kind": "damage",
+        "amount": 417,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "brother_anselm,_the_book_burner": [
+      {
+        "name": "Lit Torch",
+        "kind": "damage",
+        "amount": 352,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Burning Sermon",
+        "kind": "damage",
+        "amount": 451,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "marksman_jory_hart": [
+      {
+        "name": "Hart's Crossbow Bolt",
+        "kind": "damage",
+        "amount": 378,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Armor-Piercing Bolt",
+        "kind": "damage",
+        "amount": 484,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "kazumba": [
+      {
+        "name": "Ape Fist",
+        "kind": "damage",
+        "amount": 370,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Overhead Slam",
+        "kind": "damage",
+        "amount": 473,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "morley_the_axe": [
+      {
+        "name": "Rail-Hopper's Axe",
+        "kind": "damage",
+        "amount": 396,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Mast-Chopper",
+        "kind": "damage",
+        "amount": 507,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "foreman_zik_copperbolt": [
+      {
+        "name": "Shredder Claw",
+        "kind": "damage",
+        "amount": 492,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Full-Throttle Saw",
+        "kind": "damage",
+        "amount": 630,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "headsman_dirk_crowe": [
+      {
+        "name": "Headsman's Axe",
+        "kind": "damage",
+        "amount": 483,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Falling Axe",
+        "kind": "damage",
+        "amount": 619,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hive_champion_krizzik": [
+      {
+        "name": "Champion's Scythe",
+        "kind": "damage",
+        "amount": 527,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Double Scythe",
+        "kind": "damage",
+        "amount": 675,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "chieftain_grumblepaw": [
+      {
+        "name": "Rotten Log",
+        "kind": "damage",
+        "amount": 545,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Uprooted Tree",
+        "kind": "damage",
+        "amount": 697,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "overseer_garrick_rourke": [
+      {
+        "name": "Shock Prod",
+        "kind": "damage",
+        "amount": 536,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Foundry Arc",
+        "kind": "damage",
+        "amount": 686,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "fourfang": [
+      {
+        "name": "Two Mouths Biting",
+        "kind": "damage",
+        "amount": 553,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Four-Headed Bite",
+        "kind": "damage",
+        "amount": 708,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "cavalier_rowan_thatcher": [
+      {
+        "name": "Cavalry Lance",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "holy"
+      },
+      {
+        "name": "Mounted Charge",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "holy"
+      }
+    ],
+    "scale_captain_velkor": [
+      {
+        "name": "Ice Spear",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Frozen Sweep",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "edda_moll,_the_corpse_stitcher": [
+      {
+        "name": "Sewing Needle Jab",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Scissor Snip",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "greytalon": [
+      {
+        "name": "Mouser's Talons",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Drops From the Rafters",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "silverhorn": [
+      {
+        "name": "Silver Antlers",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Moonlit Gore",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane"
+      }
+    ],
+    "szorath,_the_palace_hydra": [
+      {
+        "name": "Nearest Head Bites",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Three-Necked Lunge",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "cindermaul": [
+      {
+        "name": "Cindermaul's Fist",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Meteor Slam",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "sky_captain_oriel_dane": [
+      {
+        "name": "Sky Lance",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Low Pass",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "old_scaldback": [
+      {
+        "name": "Boiling Pincer",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Shell Crash",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "razorfin": [
+      {
+        "name": "Ripping Teeth",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Breaching Bite",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "widow_mercy_coffin": [
+      {
+        "name": "Reef-Cold Hands",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Widow's Wail",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "gulpjaw": [
+      {
+        "name": "Trench Teeth",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wide-Open Jaws",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "watch_captain_ithrienne": [
+      {
+        "name": "Ghostly Glaive",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Moonsteel Cleave",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane"
+      }
+    ],
+    "count_valere,_the_duelist": [
+      {
+        "name": "Dress Sword Cut",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Practiced Lunge",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "warlord_jhorak": [
+      {
+        "name": "Skull-Topped Staff",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Trampling Hooves",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "old_nipper": [
+      {
+        "name": "Smaller Claw",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cracking Claw",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "the_clay_bull": [
+      {
+        "name": "Clay Horns",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Head-Down Charge",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "coach_brakk": [
+      {
+        "name": "Coach's Backhand",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Full-Body Tackle",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "butcher_gorza": [
+      {
+        "name": "Gorza's Cleaver Chop",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Chopping Block",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "brakkar_the_sea_giant": [
+      {
+        "name": "Barnacle Knuckles",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thrown Boulder",
+        "kind": "damage",
+        "amount": 720,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"

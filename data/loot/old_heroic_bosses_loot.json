@@ -1,5 +1,5 @@
 {
-  "_notes": "Boss loot for nineteen older dungeons' heroic-only bosses. ONE item per kill from the boss's four; item_level = boss level + 3 (a heroic run rebuilds it at 66). Hand-authored in tools/build_old_heroic_bosses.py.",
+  "_notes": "Boss loot for the heroic-only bosses placed by file. ONE item per kill from the boss's four; item_level = boss level + 3 (a heroic run rebuilds it at 66). Hand-authored in tools/build_old_heroic_bosses.py.",
   "Grokk the Pit-Drummer": [
     {
       "name": "Pit-Drummer's Mallet",
@@ -1379,6 +1379,2785 @@
       },
       "stat_template": "str_physical",
       "item_id": "ohb_octopus_eye_pendant"
+    }
+  ],
+  "Old Bellwether": [
+    {
+      "name": "Bellwether's Horned Helm",
+      "slot": "head",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 66,
+      "stat_template": "str_physical",
+      "item_id": "ohb_bellwethers_horned_helm"
+    },
+    {
+      "name": "Bellwether's Brass Bell",
+      "slot": "neck",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_bellwethers_brass_bell"
+    },
+    {
+      "name": "Thick Wool Robe",
+      "slot": "chest",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 24,
+      "stat_template": "int_caster",
+      "item_id": "ohb_thick_wool_robe"
+    },
+    {
+      "name": "Sheepskin Boots",
+      "slot": "feet",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "strength": 4,
+        "agility": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 34,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_sheepskin_boots"
+    }
+  ],
+  "Nettlefang": [
+    {
+      "name": "Nettlefang's Stinger",
+      "slot": "main_hand",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 59,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_nettlefangs_stinger"
+    },
+    {
+      "name": "Spider-Hair Leggings",
+      "slot": "legs",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 72,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_spider_hair_leggings"
+    },
+    {
+      "name": "Webspun Healer's Gloves",
+      "slot": "hands",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 24,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_webspun_healers_gloves"
+    },
+    {
+      "name": "Carapace Shield",
+      "slot": "off_hand",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 10
+      },
+      "armor_value": 224,
+      "block_value": 26,
+      "stat_template": "str_physical",
+      "item_id": "ohb_carapace_shield"
+    }
+  ],
+  "Housekeeper Adeline Crake": [
+    {
+      "name": "Mrs. Crake's Apron",
+      "slot": "chest",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 19,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 41,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_mrs_crakes_apron"
+    },
+    {
+      "name": "Silver Serving Tray",
+      "slot": "off_hand",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 11
+      },
+      "armor_value": 255,
+      "block_value": 29,
+      "stat_template": "str_physical",
+      "item_id": "ohb_silver_serving_tray"
+    },
+    {
+      "name": "Athenaeum Master Key",
+      "slot": "neck",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_athenaeum_master_key"
+    },
+    {
+      "name": "Feather Duster Wand",
+      "slot": "ranged",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 9,
+        "crit_chance_spell": 2
+      },
+      "weapon_damage_min": 41,
+      "weapon_damage_max": 56,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "ohb_feather_duster_wand"
+    }
+  ],
+  "Elder Corwin Blackpine": [
+    {
+      "name": "Elder Corwin's Staff",
+      "slot": "two_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "weapon_damage_min": 27,
+      "weapon_damage_max": 37,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "ohb_elder_corwins_staff"
+    },
+    {
+      "name": "Shadowpine Elder's Hood",
+      "slot": "head",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 36,
+      "stat_template": "int_caster",
+      "item_id": "ohb_shadowpine_elders_hood"
+    },
+    {
+      "name": "Cult Warden's Chainmail",
+      "slot": "chest",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 136,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_cult_wardens_chainmail"
+    },
+    {
+      "name": "Blackpine Signet",
+      "slot": "ring",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 8
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_blackpine_signet"
+    }
+  ],
+  "Old Sawtooth": [
+    {
+      "name": "Sawtooth's Spare Blade",
+      "slot": "main_hand",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "weapon_damage_min": 48,
+      "weapon_damage_max": 66,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_sawtooths_spare_blade"
+    },
+    {
+      "name": "Sawmill Worker's Gloves",
+      "slot": "hands",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "agility": 5
+      },
+      "secondary_stats": {
+        "hit_rating": 4,
+        "crit_chance_physical": 4
+      },
+      "armor_type": "leather",
+      "armor_value": 56,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_sawmill_workers_gloves"
+    },
+    {
+      "name": "Ambermill Foreman's Belt",
+      "slot": "waist",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 90,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_ambermill_foremans_belt"
+    },
+    {
+      "name": "Glowing Power Crystal",
+      "slot": "off_hand",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 11,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_glowing_power_crystal"
+    }
+  ],
+  "Gorrum the Pit Ogre": [
+    {
+      "name": "Gorrum's Tree Club",
+      "slot": "two_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "attack_power": 30
+      },
+      "weapon_damage_min": 81,
+      "weapon_damage_max": 109,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_gorrums_tree_club"
+    },
+    {
+      "name": "Pit Fighter's Harness",
+      "slot": "chest",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "strength": 13,
+        "agility": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 105,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_pit_fighters_harness"
+    },
+    {
+      "name": "Ogre-Sized Ring",
+      "slot": "ring",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "stat_template": "str_physical",
+      "item_id": "ohb_ogre_sized_ring"
+    },
+    {
+      "name": "Keep Physician's Robe",
+      "slot": "chest",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 24,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 52,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_keep_physicians_robe"
+    }
+  ],
+  "Gorefang": [
+    {
+      "name": "Gorefang's Collar",
+      "slot": "neck",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "strength": 8,
+        "agility": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "ohb_gorefangs_collar"
+    },
+    {
+      "name": "Felhound Hide Shoulders",
+      "slot": "shoulder",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "agility": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 94,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_felhound_hide_shoulders"
+    },
+    {
+      "name": "Scorched Plate Greaves",
+      "slot": "legs",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 267,
+      "stat_template": "str_physical",
+      "item_id": "ohb_scorched_plate_greaves"
+    },
+    {
+      "name": "Fel-Burned Scepter",
+      "slot": "main_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "weapon_damage_min": 63,
+      "weapon_damage_max": 85,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_fel_burned_scepter"
+    }
+  ],
+  "Marrowjaw": [
+    {
+      "name": "Tomb Yard Spade",
+      "slot": "two_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "attack_power": 32
+      },
+      "weapon_damage_min": 87,
+      "weapon_damage_max": 118,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "ohb_tomb_yard_spade"
+    },
+    {
+      "name": "Marrowjaw's Finger Bones",
+      "slot": "neck",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_marrowjaws_finger_bones"
+    },
+    {
+      "name": "Burial Shroud Cloak",
+      "slot": "back",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "stamina": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 10
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_burial_shroud_cloak"
+    },
+    {
+      "name": "Mud-Caked Boots",
+      "slot": "feet",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "armor_type": "mail",
+      "armor_value": 127,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_mud_caked_boots"
+    }
+  ],
+  "Old Barkback": [
+    {
+      "name": "Barkback's Claw",
+      "slot": "main_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 11
+      },
+      "secondary_stats": {
+        "hit_rating": 6,
+        "crit_chance_physical": 6
+      },
+      "weapon_damage_min": 66,
+      "weapon_damage_max": 89,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_barkbacks_claw"
+    },
+    {
+      "name": "Mossy Bear Cloak",
+      "slot": "back",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_mossy_bear_cloak"
+    },
+    {
+      "name": "Sap-Hardened Breastplate",
+      "slot": "chest",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 283,
+      "stat_template": "str_physical",
+      "item_id": "ohb_sap_hardened_breastplate"
+    },
+    {
+      "name": "Honeycomb Charm",
+      "slot": "neck",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 17,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_honeycomb_charm"
+    }
+  ],
+  "Brother Anselm, the Book-Burner": [
+    {
+      "name": "Brother Anselm's Torch",
+      "slot": "main_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 20,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 2.6,
+      "stat_template": "int_caster",
+      "item_id": "ohb_brother_anselms_torch"
+    },
+    {
+      "name": "Ash-Gray Habit",
+      "slot": "chest",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 63,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_ash_gray_habit"
+    },
+    {
+      "name": "Banned Book of Fire",
+      "slot": "off_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 18,
+        "crit_chance_spell": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_banned_book_of_fire"
+    },
+    {
+      "name": "Librarian's Chain Gloves",
+      "slot": "hands",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 141,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_librarians_chain_gloves"
+    }
+  ],
+  "Marksman Jory Hart": [
+    {
+      "name": "Jory Hart's Crossbow",
+      "slot": "ranged",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "crossbow",
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "weapon_damage_min": 64,
+      "weapon_damage_max": 87,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_jory_harts_crossbow"
+    },
+    {
+      "name": "Marksman's Chain Hood",
+      "slot": "head",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 186,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_marksmans_chain_hood"
+    },
+    {
+      "name": "Range Officer's Belt",
+      "slot": "waist",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 229,
+      "stat_template": "str_physical",
+      "item_id": "ohb_range_officers_belt"
+    },
+    {
+      "name": "Field Dressing Satchel",
+      "slot": "off_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_field_dressing_satchel"
+    }
+  ],
+  "Kazumba": [
+    {
+      "name": "Kazumba's Broken Chain",
+      "slot": "waist",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "agility": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "armor_type": "mail",
+      "armor_value": 149,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_kazumbas_broken_chain"
+    },
+    {
+      "name": "Silverback Shoulders",
+      "slot": "shoulder",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "strength": 14,
+        "agility": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 113,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_silverback_shoulders"
+    },
+    {
+      "name": "Arena Champion's Greatsword",
+      "slot": "two_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 25,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "attack_power": 38
+      },
+      "weapon_damage_min": 100,
+      "weapon_damage_max": 135,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "ohb_arena_champions_greatsword"
+    },
+    {
+      "name": "Crowd Favorite's Mask",
+      "slot": "head",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 56,
+      "stat_template": "int_caster",
+      "item_id": "ohb_crowd_favorites_mask"
+    }
+  ],
+  "Morley the Axe": [
+    {
+      "name": "Morley's Boarding Axe",
+      "slot": "main_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_morleys_boarding_axe"
+    },
+    {
+      "name": "Striped Sailor's Shirt",
+      "slot": "chest",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 144,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_striped_sailors_shirt"
+    },
+    {
+      "name": "Smuggled Silk Sash",
+      "slot": "waist",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "spell_power": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 49,
+      "stat_template": "int_caster",
+      "item_id": "ohb_smuggled_silk_sash"
+    },
+    {
+      "name": "Ship's Medicine Flask",
+      "slot": "neck",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "stamina": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_ships_medicine_flask"
+    }
+  ],
+  "Foreman Zik Copperbolt": [
+    {
+      "name": "Copperbolt's Drill Bit",
+      "slot": "main_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "weapon_damage_min": 96,
+      "weapon_damage_max": 130,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_copperbolts_drill_bit"
+    },
+    {
+      "name": "Shredder Pilot's Goggles",
+      "slot": "head",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "agility": 15
+      },
+      "secondary_stats": {
+        "hit_rating": 11,
+        "crit_chance_physical": 11
+      },
+      "armor_type": "leather",
+      "armor_value": 152,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_shredder_pilots_goggles"
+    },
+    {
+      "name": "Waterproof Mining Boots",
+      "slot": "feet",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "armor_type": "mail",
+      "armor_value": 199,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_waterproof_mining_boots"
+    },
+    {
+      "name": "Brass Pressure Gauge",
+      "slot": "off_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_brass_pressure_gauge"
+    }
+  ],
+  "Headsman Dirk Crowe": [
+    {
+      "name": "Crowe's Execution Axe",
+      "slot": "two_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 33,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "attack_power": 48
+      },
+      "weapon_damage_min": 128,
+      "weapon_damage_max": 173,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_crowes_execution_axe"
+    },
+    {
+      "name": "Headsman's Hood",
+      "slot": "head",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "strength": 18,
+        "agility": 18
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 149,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_headsmans_hood"
+    },
+    {
+      "name": "Prisoner's Silver Locket",
+      "slot": "neck",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_prisoners_silver_locket"
+    },
+    {
+      "name": "Sea-Stained Grimoire",
+      "slot": "off_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 25,
+        "crit_chance_spell": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_sea_stained_grimoire"
+    }
+  ],
+  "Hive-Champion Krizzik": [
+    {
+      "name": "Krizzik's Scythe Claw",
+      "slot": "two_hand",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 46,
+        "agility": 46
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 139,
+      "weapon_damage_max": 188,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_krizziks_scythe_claw"
+    },
+    {
+      "name": "Hive-Champion's Carapace",
+      "slot": "chest",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "defense_rating": 17,
+        "dodge_rating": 11
+      },
+      "armor_type": "plate",
+      "armor_value": 464,
+      "stat_template": "str_physical",
+      "item_id": "ohb_hive_champions_carapace"
+    },
+    {
+      "name": "Resin-Coated Wraps",
+      "slot": "wrist",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 31,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 67,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_resin_coated_wraps"
+    },
+    {
+      "name": "Silithid Wing Cloak",
+      "slot": "back",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_silithid_wing_cloak"
+    }
+  ],
+  "Chieftain Grumblepaw": [
+    {
+      "name": "Grumblepaw's Log",
+      "slot": "two_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 38,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "attack_power": 58
+      },
+      "weapon_damage_min": 143,
+      "weapon_damage_max": 193,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_grumblepaws_log"
+    },
+    {
+      "name": "Timbermaw Chief's Mantle",
+      "slot": "shoulder",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 20,
+        "spirit": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 176,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_timbermaw_chiefs_mantle"
+    },
+    {
+      "name": "Burial Hall Beads",
+      "slot": "neck",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "stamina": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_burial_hall_beads"
+    },
+    {
+      "name": "Furbolg-Hide Leggings",
+      "slot": "legs",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 17,
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "attack_power": 29
+      },
+      "armor_type": "mail",
+      "armor_value": 333,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_furbolg_hide_leggings"
+    }
+  ],
+  "Overseer Garrick Rourke": [
+    {
+      "name": "Rourke's Shock Prod",
+      "slot": "main_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "spell_power": 30,
+        "crit_chance_spell": 8
+      },
+      "weapon_damage_min": 104,
+      "weapon_damage_max": 141,
+      "attack_speed": 2.6,
+      "stat_template": "int_caster",
+      "item_id": "ohb_rourkes_shock_prod"
+    },
+    {
+      "name": "Overseer's Long Coat",
+      "slot": "chest",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 98,
+      "stat_template": "int_caster",
+      "item_id": "ohb_overseers_long_coat"
+    },
+    {
+      "name": "Conscript's Broken Collar",
+      "slot": "neck",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "stat_template": "str_physical",
+      "item_id": "ohb_conscripts_broken_collar"
+    },
+    {
+      "name": "Foundry Medic's Belt",
+      "slot": "waist",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 32,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 68,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_foundry_medics_belt"
+    }
+  ],
+  "Fourfang": [
+    {
+      "name": "Fourfang's Canine",
+      "slot": "main_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 23,
+        "agility": 23
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 107,
+      "weapon_damage_max": 145,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_fourfangs_canine"
+    },
+    {
+      "name": "Patchwork Wolf Cloak",
+      "slot": "back",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "stat_template": "str_physical",
+      "item_id": "ohb_patchwork_wolf_cloak"
+    },
+    {
+      "name": "Liquidator's Lead Apron",
+      "slot": "chest",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "defense_rating": 18,
+        "dodge_rating": 12
+      },
+      "armor_type": "plate",
+      "armor_value": 530,
+      "stat_template": "str_physical",
+      "item_id": "ohb_liquidators_lead_apron"
+    },
+    {
+      "name": "Geiger Counter Charm",
+      "slot": "neck",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_geiger_counter_charm"
+    }
+  ],
+  "Cavalier Rowan Thatcher": [
+    {
+      "name": "Thatcher's Cavalry Lance",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 43,
+        "stamina": 55
+      },
+      "secondary_stats": {
+        "attack_power": 64
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "ohb_thatchers_cavalry_lance"
+    },
+    {
+      "name": "Scarlet Riding Boots",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 259,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_scarlet_riding_boots"
+    },
+    {
+      "name": "Cavalier's Half Cape",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 18,
+        "agility": 18
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "ohb_cavaliers_half_cape"
+    },
+    {
+      "name": "Hearthglen Prayer Beads",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 24
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_hearthglen_prayer_beads"
+    }
+  ],
+  "Scale-Captain Velkor": [
+    {
+      "name": "Velkor's Ice Spear",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 40
+      },
+      "secondary_stats": {
+        "hit_rating": 30,
+        "crit_chance_physical": 30
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_velkors_ice_spear"
+    },
+    {
+      "name": "Blue Dragonscale Shield",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 32
+      },
+      "armor_value": 728,
+      "block_value": 85,
+      "stat_template": "str_physical",
+      "item_id": "ohb_blue_dragonscale_shield"
+    },
+    {
+      "name": "Frostwoven Mantle",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "int_caster",
+      "item_id": "ohb_frostwoven_mantle"
+    },
+    {
+      "name": "Dragonspawn Scale Belt",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 259,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_dragonspawn_scale_belt"
+    }
+  ],
+  "Edda Moll, the Corpse-Stitcher": [
+    {
+      "name": "Edda Moll's Shears",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 25,
+        "agility": 25
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_edda_molls_shears"
+    },
+    {
+      "name": "Seamstress's Spectacles",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "int_caster",
+      "item_id": "ohb_seamstresss_spectacles"
+    },
+    {
+      "name": "Carefully Mended Robe",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 54,
+        "mp5": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 117,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_carefully_mended_robe"
+    },
+    {
+      "name": "Stitched Flesh Girdle",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 389,
+      "stat_template": "str_physical",
+      "item_id": "ohb_stitched_flesh_girdle"
+    }
+  ],
+  "Greytalon": [
+    {
+      "name": "Greytalon's Claw",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 25,
+        "stamina": 25
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_greytalons_claw"
+    },
+    {
+      "name": "Silent Feather Cloak",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 18,
+        "spirit": 18
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_silent_feather_cloak"
+    },
+    {
+      "name": "Night Owl's Hood",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 19,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "leather",
+      "armor_value": 198,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_night_owls_hood"
+    },
+    {
+      "name": "Owl-Eye Ring",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_owl_eye_ring"
+    }
+  ],
+  "Silverhorn": [
+    {
+      "name": "Silverhorn's Antler Staff",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 106,
+        "mp5": 9
+      },
+      "weapon_damage_min": 67,
+      "weapon_damage_max": 91,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_silverhorns_antler_staff"
+    },
+    {
+      "name": "Moonhide Vest",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 29,
+        "spirit": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 234,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_moonhide_vest"
+    },
+    {
+      "name": "Silver Hoof Pendant",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "stat_template": "str_physical",
+      "item_id": "ohb_silver_hoof_pendant"
+    },
+    {
+      "name": "Moonlit Chain Leggings",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 22,
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "attack_power": 30
+      },
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_moonlit_chain_leggings"
+    }
+  ],
+  "Szorath, the Palace Hydra": [
+    {
+      "name": "Szorath's Third Fang",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 25,
+        "agility": 25
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_szoraths_third_fang"
+    },
+    {
+      "name": "Hydra-Scale Breastplate",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "defense_rating": 18,
+        "dodge_rating": 12
+      },
+      "armor_type": "plate",
+      "armor_value": 562,
+      "stat_template": "str_physical",
+      "item_id": "ohb_hydra_scale_breastplate"
+    },
+    {
+      "name": "Palace Healer's Circlet",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 46,
+        "mp5": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_palace_healers_circlet"
+    },
+    {
+      "name": "Drowned Court Spellblade",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "crit_chance_spell": 8
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.4,
+      "stat_template": "int_caster",
+      "item_id": "ohb_drowned_court_spellblade"
+    }
+  ],
+  "Cindermaul": [
+    {
+      "name": "Cindermaul's Burning Core",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "spell_power": 29,
+        "crit_chance_spell": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_cindermauls_burning_core"
+    },
+    {
+      "name": "Infernal Stone Gauntlets",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 389,
+      "stat_template": "str_physical",
+      "item_id": "ohb_infernal_stone_gauntlets"
+    },
+    {
+      "name": "Smoldering Shoulderguards",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25,
+        "stamina": 25
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 317,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_smoldering_shoulderguards"
+    },
+    {
+      "name": "Fel-Cinder Band",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 18,
+        "stamina": 18
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "ohb_fel_cinder_band"
+    }
+  ],
+  "Sky-Captain Oriel Dane": [
+    {
+      "name": "Oriel Dane's Sky Lance",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 43,
+        "stamina": 55
+      },
+      "secondary_stats": {
+        "attack_power": 64
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "ohb_oriel_danes_sky_lance"
+    },
+    {
+      "name": "Sky-Captain's Flight Coat",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 22,
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "attack_power": 30
+      },
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_sky_captains_flight_coat"
+    },
+    {
+      "name": "Windproof Riding Gloves",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 162,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_windproof_riding_gloves"
+    },
+    {
+      "name": "Ascendancy Medal of Mercy",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 33,
+        "mp5": 3
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_ascendancy_medal_of_mercy"
+    }
+  ],
+  "Old Scaldback": [
+    {
+      "name": "Scaldback's Pincer",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "attack_power": 30
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.8,
+      "stat_template": "str_physical",
+      "item_id": "ohb_scaldbacks_pincer"
+    },
+    {
+      "name": "Vent-Baked Shell",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 32
+      },
+      "armor_value": 728,
+      "block_value": 85,
+      "stat_template": "str_physical",
+      "item_id": "ohb_vent_baked_shell"
+    },
+    {
+      "name": "Steam-Softened Boots",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20,
+        "spirit": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 162,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_steam_softened_boots"
+    },
+    {
+      "name": "Deepcaller's Diving Hood",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "int_caster",
+      "item_id": "ohb_deepcallers_diving_hood"
+    }
+  ],
+  "Razorfin": [
+    {
+      "name": "Razorfin's Jawbone",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 25,
+        "stamina": 25
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_razorfins_jawbone"
+    },
+    {
+      "name": "Red Sharkskin Leggings",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 20
+      },
+      "secondary_stats": {
+        "hit_rating": 15,
+        "crit_chance_physical": 15
+      },
+      "armor_type": "leather",
+      "armor_value": 234,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_red_sharkskin_leggings"
+    },
+    {
+      "name": "Queen's Coral Crown",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 19,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_queens_coral_crown"
+    },
+    {
+      "name": "Shark-Tooth Gauntlets",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 389,
+      "stat_template": "str_physical",
+      "item_id": "ohb_shark_tooth_gauntlets"
+    }
+  ],
+  "Widow Mercy Coffin": [
+    {
+      "name": "Mercy Coffin's Wedding Ring",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 33,
+        "mp5": 3
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_mercy_coffins_wedding_ring"
+    },
+    {
+      "name": "Widow's Black Shawl",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_widows_black_shawl"
+    },
+    {
+      "name": "Whaler's Oilskin Coat",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 234,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_whalers_oilskin_coat"
+    },
+    {
+      "name": "Nantucket Harpoon",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 43,
+        "stamina": 55
+      },
+      "secondary_stats": {
+        "attack_power": 64
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "ohb_nantucket_harpoon"
+    }
+  ],
+  "Gulpjaw": [
+    {
+      "name": "Gulpjaw's Lure Lantern",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 17
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_gulpjaws_lure_lantern"
+    },
+    {
+      "name": "Gulpjaw's Tooth",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 25,
+        "stamina": 25
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_gulpjaws_tooth"
+    },
+    {
+      "name": "Deep-Trench Pauldrons",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "defense_rating": 15,
+        "dodge_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 476,
+      "stat_template": "str_physical",
+      "item_id": "ohb_deep_trench_pauldrons"
+    },
+    {
+      "name": "Lamplit Healer's Sash",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 16,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_lamplit_healers_sash"
+    }
+  ],
+  "Watch-Captain Ithrienne": [
+    {
+      "name": "Ithrienne's Moonsteel Glaive",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 55,
+        "stamina": 55
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_ithriennes_moonsteel_glaive"
+    },
+    {
+      "name": "Watch-Captain's Breastplate",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_watch_captains_breastplate"
+    },
+    {
+      "name": "Drowned Watchfire Pendant",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_drowned_watchfire_pendant"
+    },
+    {
+      "name": "Lakebed Healing Wraps",
+      "slot": "wrist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {
+        "healing_power": 28
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_lakebed_healing_wraps"
+    }
+  ],
+  "Count Valere, the Duelist": [
+    {
+      "name": "Count Valere's Dress Sword",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 17
+      },
+      "secondary_stats": {
+        "hit_rating": 13,
+        "crit_chance_physical": 13
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_count_valeres_dress_sword"
+    },
+    {
+      "name": "Duelist's Kid Gloves",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 20,
+        "agility": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 162,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_duelists_kid_gloves"
+    },
+    {
+      "name": "Festival Silk Breeches",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "spell_power": 22
+      },
+      "armor_type": "cloth",
+      "armor_value": 117,
+      "stat_template": "int_caster",
+      "item_id": "ohb_festival_silk_breeches"
+    },
+    {
+      "name": "Borrowed House Signet",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "stat_template": "str_physical",
+      "item_id": "ohb_borrowed_house_signet"
+    }
+  ],
+  "Warlord Jhorak": [
+    {
+      "name": "Jhorak's Skull Staff",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 58
+      },
+      "secondary_stats": {
+        "spell_power": 57,
+        "crit_chance_spell": 15
+      },
+      "weapon_damage_min": 67,
+      "weapon_damage_max": 91,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "ohb_jhoraks_skull_staff"
+    },
+    {
+      "name": "Centaur Warlord's Harness",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 22,
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "attack_power": 30
+      },
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_centaur_warlords_harness"
+    },
+    {
+      "name": "Barrow-Cold Gauntlets",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 389,
+      "stat_template": "str_physical",
+      "item_id": "ohb_barrow_cold_gauntlets"
+    },
+    {
+      "name": "Bone Kodo Pipe",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_bone_kodo_pipe"
+    }
+  ],
+  "Old Nipper": [
+    {
+      "name": "Old Nipper's Left Claw",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 25,
+        "stamina": 25
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_old_nippers_left_claw"
+    },
+    {
+      "name": "Lobster-Shell Helm",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "defense_rating": 15,
+        "dodge_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 476,
+      "stat_template": "str_physical",
+      "item_id": "ohb_lobster_shell_helm"
+    },
+    {
+      "name": "Lighthouse Keeper's Sweater",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "healing_power": 30
+      },
+      "armor_type": "cloth",
+      "armor_value": 117,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_lighthouse_keepers_sweater"
+    },
+    {
+      "name": "Salted Rope Belt",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 259,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_salted_rope_belt"
+    }
+  ],
+  "The Clay Bull": [
+    {
+      "name": "Clay Bull's Horn",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 27,
+        "crit_chance_spell": 7
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "ohb_clay_bulls_horn"
+    },
+    {
+      "name": "Kiln-Fired Breastplate",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "defense_rating": 18,
+        "dodge_rating": 12
+      },
+      "armor_type": "plate",
+      "armor_value": 562,
+      "stat_template": "str_physical",
+      "item_id": "ohb_kiln_fired_breastplate"
+    },
+    {
+      "name": "Potter's Leather Gloves",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 162,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_potters_leather_gloves"
+    },
+    {
+      "name": "Glazed Clay Bead",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 33,
+        "mp5": 3
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_glazed_clay_bead"
+    }
+  ],
+  "Coach Brakk": [
+    {
+      "name": "Coach Brakk's Whistle",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 18,
+        "agility": 18
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "ohb_coach_brakks_whistle"
+    },
+    {
+      "name": "School Team Jersey",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 234,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_school_team_jersey"
+    },
+    {
+      "name": "Gym Hall Weight",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_gym_hall_weight"
+    },
+    {
+      "name": "Nurse's Office Gloves",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 16,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_nurses_office_gloves"
+    }
+  ],
+  "Butcher Gorza": [
+    {
+      "name": "Gorza's Meat Cleaver",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_gorzas_meat_cleaver"
+    },
+    {
+      "name": "Blood-Stained Apron",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 20
+      },
+      "secondary_stats": {
+        "hit_rating": 15,
+        "crit_chance_physical": 15
+      },
+      "armor_type": "leather",
+      "armor_value": 234,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_blood_stained_apron"
+    },
+    {
+      "name": "Smokehouse Mittens",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "spell_power": 26,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "int_caster",
+      "item_id": "ohb_smokehouse_mittens"
+    },
+    {
+      "name": "Butcher's Hook Earring",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 24
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_butchers_hook_earring"
+    }
+  ],
+  "Brakkar the Sea Giant": [
+    {
+      "name": "Brakkar's Anchor",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 43,
+        "stamina": 55
+      },
+      "secondary_stats": {
+        "attack_power": 64
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_brakkars_anchor"
+    },
+    {
+      "name": "Sea Giant's Toe Ring",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 18,
+        "agility": 18
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "ohb_sea_giants_toe_ring"
+    },
+    {
+      "name": "Kelp-Lined Mantle",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 16,
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "healing_power": 34
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_kelp_lined_mantle"
+    },
+    {
+      "name": "Giant-Hide Chain Vest",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 22,
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "attack_power": 30
+      },
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_giant_hide_chain_vest"
     }
   ]
 }
