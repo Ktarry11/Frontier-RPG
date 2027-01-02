@@ -273,11 +273,11 @@
       "name": "Gag Order",
       "description": "Pummel is 10/20% stronger.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 6,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": 5,
-      "hex_y": 4,
+      "hex_y": 6,
       "effects": {
         "ability_warrior_pummel_potency": 0.1
       },
@@ -525,6 +525,24 @@
       "connected_to": [
         "warrior_protection_sword_and_board"
       ]
+    },
+    {
+      "talent_id": "warrior_protection_improved_taunt",
+      "name": "Improved Taunt",
+      "description": "Reduces the cooldown of Taunt by 1/2 turns.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "ability_warrior_taunt_cooldown": 1
+      },
+      "connected_to": [
+        "warrior_protection_focused_rage"
+      ],
+      "icon_id": "warrior_protection_improved_taunt"
     }
   ]
 }

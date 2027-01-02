@@ -83,11 +83,11 @@
       "name": "Fresh Ingredients",
       "description": "Ingredient: Jungle Shrooms heals for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -7,
-      "hex_y": 2,
+      "hex_y": 4,
       "effects": {
         "ability_witch_doctor_ingredient_jungle_shrooms_healing": 0.04
       },
@@ -144,7 +144,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "ability_witch_doctor_loas_brew_healing": 0.04
@@ -202,7 +202,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "ability_witch_doctor_potion_toss_healing": 0.04,
@@ -253,7 +253,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -504,7 +504,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -7,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "ability_witch_doctor_voodoo_cauldron_healing": 0.09,
@@ -512,7 +512,7 @@
         "unlock_ability": "witch_doctor_voodoo_cauldron"
       },
       "connected_to": [
-        "witch_doctor_brewing_fresh_ingredients"
+        "witch_doctor_brewing_base_crystal_water"
       ],
       "_source": "CoA verbatim: 'Place down a Voodoo Cauldron for 15 sec, increasing allies' healing received by 20% while near the cauldron. Allies within 15 yds are healed for 300+Heal*0.6 every 1.5 sec for 15 sec.' Frontier has Voodoo Cauldron as a castable party ability, so this talent empowers it. The healing-received aura has no party mechanism, so half of CoA's 20% lands on the Witch Doctor alone. AS A TALENT EFFECT healing_taken_pct is a FRACTION, so 10% is 0.10 - inside a status effect the same key is percentage POINTS. Authoring 10.0 here would have been 1000%, which is what shipped briefly on Bloodmage Eternal."
     },
@@ -792,7 +792,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "heal_threat_reduction_pct": 0.1
@@ -802,6 +802,25 @@
       "connected_to": [
         "witch_doctor_brewing_mojo_addiction"
       ]
+    },
+    {
+      "talent_id": "witch_doctor_brewing_bigger_bottles",
+      "name": "Bigger Bottles",
+      "description": "Potion Toss and Splash Potion cost 5/10/15% less.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -7,
+      "hex_y": 2,
+      "effects": {
+        "ability_witch_doctor_potion_toss_cost_pct": 0.05,
+        "ability_witch_doctor_splash_potion_cost_pct": 0.05
+      },
+      "connected_to": [
+        "witch_doctor_brewing_mixologist"
+      ],
+      "icon_id": "witch_doctor_brewing_bigger_bottles"
     }
   ]
 }

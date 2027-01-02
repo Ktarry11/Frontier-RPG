@@ -183,15 +183,17 @@
       "name": "Seeking Flame",
       "description": "Seeking Flame deals 7/14/21% more damage.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 4,
-      "hex_y": -6,
+      "hex_y": -4,
       "effects": {
         "ability_knight_of_xoroth_seeking_flame_damage": 0.07
       },
-      "connected_to": [],
+      "connected_to": [
+        "knight_of_xoroth_hellfire_hellfire_embers"
+      ],
       "_source": "CoA verbatim: 'Seeking Flame. 20 Rage. 6 sec cooldown. Generates 1 Demonfire. Sear an enemy, dealing Fire damage.' Frontier HAS Seeking Flame and it is NOT gated, so this cannot be its unlock. Built as damage and cooldown on the real ability. CoA's Grotesque ('while Hellfire Form is active, Seeking Flame has no cooldown') needs a 'while active' gate that no key provides, and is folded in here as the cooldown reduction rather than built separately."
     },
     {
@@ -199,17 +201,15 @@
       "name": "Hellfire Embers",
       "description": "Your pet deals 4/8/12% more damage.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 4,
-      "hex_y": -4,
+      "hex_y": -6,
       "effects": {
         "pet_damage": 0.04
       },
-      "connected_to": [
-        "knight_of_xoroth_hellfire_seeking_flame"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the Fire damage dealt by your Hellfire Imp by 30% against enemies above 80% maximum health.' PET_DAMAGE IS LIVE ON THIS CLASS - Knight of Xoroth genuinely summons (call_hellfire_imp, call_hellfire_abyssal, summon_greater_imp all carry summon fields), so the key reaches something real. That is not true of most classes: the same key would have been dead data on the Witch Doctor and Venomancer, which is what tools/qa_pet_keys.py checks. The health-threshold condition cannot be read, so CoA's 30% applies always."
     },
     {

@@ -621,7 +621,7 @@
     {
       "talent_id": "primalist_mountain_king_earth_destroyer",
       "name": "Earth Destroyer",
-      "description": "Judgement of the Three Hammers lasts 1/2 turns longer.",
+      "description": "Judgement of the Three Hammers lasts 1/2 turns longer. Terrasurge deals 5/10% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -629,7 +629,8 @@
       "hex_x": 2,
       "hex_y": 4,
       "effects": {
-        "ability_primalist_judgement_of_the_three_hammers_duration": 1
+        "ability_primalist_judgement_of_the_three_hammers_duration": 1,
+        "ability_primalist_terrasurge_damage": 0.05
       },
       "connected_to": [
         "primalist_mountain_king_primal_guardian"
@@ -644,7 +645,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {},
       "connected_to": [

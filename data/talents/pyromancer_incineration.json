@@ -432,11 +432,11 @@
       "name": "Roasted Alive",
       "description": "Reduces the cooldown of Fired Up! by 1/2/2 turns.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": 2,
+      "hex_y": 4,
       "effects": {
         "ability_pyromancer_fired_up_cooldown_pct": 0.1
       },
@@ -515,16 +515,16 @@
       "name": "Magmatic",
       "description": "Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": 4,
+      "hex_y": 2,
       "effects": {
         "all_damage": 0.02
       },
       "connected_to": [
-        "pyromancer_incineration_roasted_alive"
+        "pyromancer_incineration_rapid_incineration"
       ],
       "_source": "CoA's own description for this node is the unresolved token '$8a' - the Builder payload never expands it - so there is no verbatim text to port and this is NOT a faithful copy. Named from CoA's own title and built as flat damage. Flagged so a later pass can correct it if the real text surfaces; the same situation as Brewing's Mixologist ('$40'), Lightning's Umbral Glaive ('$42'), Wind's Tempest Calling ('$4c') and Venom's Rot Lich ('$b2')."
     },

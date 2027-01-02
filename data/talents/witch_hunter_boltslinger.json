@@ -142,7 +142,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_witch_hunter_heartseeking_bolt_crit": 4.0
@@ -204,11 +204,11 @@
       "name": "Neverending Pursuit",
       "description": "Critical strikes with Damnation refund 40 Focus.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 6,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 4,
+      "hex_x": 5,
+      "hex_y": 6,
       "effects": {},
       "connected_to": [
         "witch_hunter_boltslinger_arbalist"
@@ -268,7 +268,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "ability_witch_hunter_heartseeking_bolt_damage": 0.04,
@@ -302,11 +302,11 @@
       "name": "Witching Bolt",
       "description": "Increases the critical strike chance of Damnation by 4/8/12%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 6,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
-      "hex_y": 4,
+      "hex_y": 6,
       "effects": {
         "ability_witch_hunter_damnation_crit": 4
       },
@@ -604,7 +604,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_dead_and_gone",
       "name": "Dead and Gone",
-      "description": "Pavise lasts 1/2 turns longer. Reduces the cooldown of Pavise by 2/4 turns.",
+      "description": "Pavise lasts 1/2 turns longer. Reduces the cooldown of Pavise by 2/4 turns. Darkslayer deals 4/8% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -613,7 +613,8 @@
       "hex_y": 4,
       "effects": {
         "ability_witch_hunter_pavise_duration": 1,
-        "ability_witch_hunter_pavise_cooldown_pct": 0.15
+        "ability_witch_hunter_pavise_cooldown_pct": 0.15,
+        "ability_witch_hunter_darkslayer_damage": 0.04
       },
       "connected_to": [
         "witch_hunter_boltslinger_crossbow_frenzy"
@@ -768,6 +769,42 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "witch_hunter_grimshade_arbalest"
+    },
+    {
+      "talent_id": "witch_hunter_boltslinger_sharper_bolts",
+      "name": "Sharper Bolts",
+      "description": "Increases the critical strike chance of Darkslayer by 4/8/12%.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "ability_witch_hunter_darkslayer_crit": 4
+      },
+      "connected_to": [
+        "witch_hunter_boltslinger_heavy_crossbows"
+      ],
+      "icon_id": "witch_hunter_boltslinger_sharper_bolts"
+    },
+    {
+      "talent_id": "witch_hunter_boltslinger_stronger_frenzy",
+      "name": "Stronger Frenzy",
+      "description": "Twilight Frenzy deals 5/10/15% more damage.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 4,
+      "effects": {
+        "ability_witch_hunter_twilight_frenzy_damage": 0.05
+      },
+      "connected_to": [
+        "witch_hunter_boltslinger_hunter_collect_bounty_unlock"
+      ],
+      "icon_id": "witch_hunter_boltslinger_stronger_frenzy"
     }
   ]
 }

@@ -417,7 +417,7 @@
     {
       "talent_id": "paladin_retribution_sanctified_wrath",
       "name": "Sanctified Wrath",
-      "description": "Increases the critical strike chance of Hammer of Wrath by 25/50%.",
+      "description": "Increases the critical strike chance of Hammer of Wrath by 25/50%. Increases the critical strike chance of Exorcism by 5/10%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -425,7 +425,8 @@
       "hex_x": 2,
       "hex_y": 4,
       "effects": {
-        "ability_paladin_hammer_of_wrath_crit": 25.0
+        "ability_paladin_hammer_of_wrath_crit": 25.0,
+        "ability_paladin_exorcism_crit": 5
       },
       "_source": "WotLK row 4, NEW to our tree: 'Increases the critical strike chance of Hammer of Wrath by 25%/50%, reduces the cooldown of Avenging Wrath by 30/60 secs and while affected by Avenging Wrath 25%/50% of all damage is converted to healing.' Only the Hammer of Wrath clause is buildable - Avenging Wrath does not exist and there is no damage-to-healing conversion. Built at the real 25% per rank.",
       "connected_to": [

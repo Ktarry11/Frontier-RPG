@@ -367,11 +367,11 @@
       "name": "Dark Matter",
       "description": "Reduces Satiate's cooldown by 5% per rank and gives it a 20% chance per rank to also mend your most wounded ally for 120.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": 2,
+      "hex_y": 4,
       "effects": {
         "ability_cultist_satiate_cooldown_pct": 0.05
       },
@@ -448,11 +448,11 @@
       "name": "Saronite Mind",
       "description": "Eldritch Shock's cooldown is reduced by 33%, and each Eldritch Shock that lands returns 10 Insanity.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": 2,
+      "hex_y": 6,
       "effects": {
         "ability_cultist_eldritch_shock_cooldown_pct": 0.33
       },
@@ -610,7 +610,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_instill_despair"
@@ -639,6 +639,42 @@
       "connected_to": [
         "cultist_heretic_as_the_prophecy_foretold"
       ]
+    },
+    {
+      "talent_id": "cultist_heretic_steady_gaze",
+      "name": "Steady Gaze",
+      "description": "Gaze of C'Thun heals for 3/6/9/12/15% more.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 5,
+      "cost_per_point": 1,
+      "hex_x": 0,
+      "hex_y": 2,
+      "effects": {
+        "ability_cultist_gaze_of_cthun_healing": 0.03
+      },
+      "connected_to": [
+        "cultist_heretic_grace_of_the_deep"
+      ],
+      "icon_id": "cultist_heretic_steady_gaze"
+    },
+    {
+      "talent_id": "cultist_heretic_dark_mending",
+      "name": "Dark Mending",
+      "description": "Increases the critical strike chance of Eldritch Mending by 8%.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 2,
+      "hex_y": 2,
+      "effects": {
+        "ability_cultist_eldritch_mending_crit": 8
+      },
+      "connected_to": [
+        "cultist_heretic_dark_infusion_talent"
+      ],
+      "icon_id": "cultist_heretic_dark_mending"
     }
   ]
 }

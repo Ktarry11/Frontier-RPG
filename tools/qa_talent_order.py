@@ -1,6 +1,9 @@
-"""No talent opens long before the skill it improves (tools/fix_talent_order.py, 1 Jan 2027). Fails when a swap would still help, or more than a handful are left.
+"""No talent opens long before the skill it improves (tools/fix_talent_order.py and tools/late_talents.py, 1 Jan 2027).
 
-    python3 tools/qa_talent_order.py
+Every talent is measured, the bottom rows too. It may open up to NEAR levels before its first skill, or DEEP in the last two rows, where there's nowhere
+lower to go. A talent that also gives you something that isn't about a skill (attack power, armor) is some use straight away, so it's only counted.
+
+    python3 tools/qa_talent_order.py [-v]
 """
 import sys
 from pathlib import Path
@@ -8,21 +11,20 @@ from pathlib import Path
 sys.path[:0] = [str(Path(__file__).resolve().parent.parent), str(Path(__file__).resolve().parent)]
 from fix_talent_order import NEAR, trees  # noqa: E402
 
-LEFT = 5         # nothing in their trees can change places with these, and their boxes say when the skill is learned
+DEEP = 5
 
 
 def main():
-    late, could = [], 0
+    late, mixed = [], []
     for tid, t in trees():
-        late += [f"{tid}: {n['name']} opens at {t.opens(n['tier'])}, its first skill at {t.need(n)}" for n in t.nodes if t.gap(n)]
-        was = sum(t.gap(n) for n in t.nodes)
-        t.fix()
-        could += was - sum(t.gap(n) for n in t.nodes)
-    print(f"{len(late)} talents open more than {NEAR} levels before their skill ({LEFT} can't be helped), {could} levels could be saved by swapping")
-    bad = could or len(late) > LEFT
-    if bad:
-        print("\n".join("  " + x for x in late))
-    return 1 if bad else 0
+        for n in t.nodes:
+            gap = t.need(n) - t.opens(n["tier"])
+            if gap > (DEEP if n["tier"] >= max(t.req) - 1 else NEAR):
+                general = any(not k.startswith("ability_") for k in n.get("effects") or {} if "legionnaire" not in k)
+                (mixed if general else late).append(f"{tid}: {n['name']} opens at {t.opens(n['tier'])}, its first skill at {t.need(n)}")
+    print(f"{len(late)} talents open long before their skill; {len(mixed)} more do but give something else straight away")
+    print("\n".join("  " + x for x in (late + mixed if "-v" in sys.argv else late)))
+    return 1 if late else 0
 
 
 if __name__ == "__main__":

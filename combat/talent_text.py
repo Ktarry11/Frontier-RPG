@@ -159,11 +159,12 @@ def affects(node, character):
 def skills_named(node, character):
     """The skills of its own class a talent is about, as the book has them: the ones its line names, and the ones its effects or trigger work on."""
     text = " ".join([*lines(node, character), affects(node, character)])
-    named = {}
-    for a in character.ability_book.get_all_abilities():
-        if a.ranks and a.name not in (node.name, "Attack") and re.search(r"\b" + re.escape(a.name) + r"\b", text):
-            named[a.name] = a
-    return [a for n, a in named.items() if not any(n != other and n in other for other in named)]
+    named = []
+    for a in sorted((a for a in character.ability_book.get_all_abilities() if a.ranks and a.name != "Attack"), key=lambda a: -len(a.name)):
+        text, n = re.subn(r"\b" + re.escape(a.name) + r"(?!\w)", "#", text)      # the longest first, so "Greater Heal" isn't a "Heal" as well
+        if n:
+            named.append(a)
+    return named
 
 
 def not_yet(node, character):

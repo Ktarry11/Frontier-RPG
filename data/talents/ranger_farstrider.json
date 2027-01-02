@@ -302,11 +302,11 @@
       "name": "Thalassian Brand",
       "description": "Thalassian Brand deals 22% more damage. Thalassian Brand lasts 2 turns longer.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 3,
-      "hex_y": 4,
+      "hex_y": 6,
       "effects": {
         "ability_ranger_thalassian_brand_damage": 0.22,
         "ability_ranger_thalassian_brand_duration": 2
@@ -458,7 +458,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -480,7 +480,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": -5,
       "hex_y": 6,
       "effects": {
         "ability_ranger_horn_of_war_cooldown_pct": 0.3,
@@ -491,7 +491,7 @@
         "pet_damage": 0.1
       },
       "connected_to": [
-        "ranger_farstrider_thalassian_brand"
+        "ranger_farstrider_wingman"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -614,6 +614,24 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "ranger_horn_of_perseverance"
+    },
+    {
+      "talent_id": "ranger_farstrider_keen_arrowheads",
+      "name": "Keen Arrowheads",
+      "description": "Emerald Arrow deals 12% more damage.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 4,
+      "effects": {
+        "ability_ranger_emerald_arrow_damage": 0.12
+      },
+      "connected_to": [
+        "ranger_farstrider_phoenix_plumes"
+      ],
+      "icon_id": "ranger_farstrider_keen_arrowheads"
     }
   ]
 }

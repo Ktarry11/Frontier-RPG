@@ -206,14 +206,14 @@
       "name": "Deep Fury",
       "description": "Your attacks have a 35% chance to reduce the cooldown of Unbridled Rage and Axe Twirling by 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
-      "hex_y": 0,
+      "hex_x": 4,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "barbarian_headhunting_furious_berserker"
+        "barbarian_headhunting_to_the_bone"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -296,11 +296,11 @@
       "name": "Raging Spirit",
       "description": "Your skills cost 3/6/9% less. You gain ranged Attack Power equal to 7/14/21% of your Agility.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
-      "hex_y": 4,
+      "hex_x": -2,
+      "hex_y": 2,
       "effects": {
         "all_ability_cost_pct": 0.03,
         "ranged_ap_from_agility_pct": 0.07
@@ -335,16 +335,16 @@
       "name": "Skullseeker",
       "description": "Increases your physical critical strike chance by 2/4/6%.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": 2,
+      "hex_y": 0,
       "effects": {
         "crit_chance_physical": 2.0
       },
       "connected_to": [
-        "barbarian_headhunting_no_survivors"
+        "barbarian_headhunting_spear_thrower"
       ],
       "_source": "CoA: 'Increases your critical strike chance against enemies above 80% health by 25%.' CoA gates this on the target being ABOVE 80% health. high_health_damage_threshold_pct is DEAD DATA and there is no above-health conditional of any kind - only the below-health low_health_damage_pct added 6 Nov 2026 - so the condition is dropped and 25% cut to 8% precisely because it is now unconditional and permanent where CoA's applies only to opening hits. Brutality carries a node of the same name and CoA's own data has it twice, which is why the values differ: each is priced for its own tree. crit_chance_physical is PERCENTAGE POINTS. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
@@ -354,11 +354,11 @@
       "name": "Axe Twirling",
       "description": "Increases your area damage by 7/14/21%. Reduces the cooldown of Axe Twirling by 1/3/4 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 4,
-      "hex_y": -4,
+      "hex_y": 4,
       "effects": {
         "ability_barbarian_axe_twirling_cooldown_pct": 0.13,
         "aoe_damage": 0.07
@@ -411,11 +411,11 @@
       "name": "Spite",
       "description": "Javelin Toss deals 6/12/18% more damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 6,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": 4,
+      "hex_y": 6,
       "effects": {
         "ability_barbarian_javelin_toss_damage": 0.06
       },
@@ -463,7 +463,7 @@
         "unlock_ability": "barbarian_gutspiller"
       },
       "connected_to": [
-        "barbarian_headhunting_axe_twirling"
+        "barbarian_headhunting_deep_fury"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "barbarian_gutspiller"
@@ -482,7 +482,7 @@
         "unlock_ability": "barbarian_berserker_axe"
       },
       "connected_to": [
-        "barbarian_headhunting_axe_twirling"
+        "barbarian_headhunting_deep_fury"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "barbarian_berserker_axe"
@@ -523,6 +523,25 @@
         "barbarian_headhunting_gutspiller_unlock"
       ],
       "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
+    },
+    {
+      "talent_id": "barbarian_headhunting_heavy_spears",
+      "name": "Heavy Spears",
+      "description": "Headhunter's Spear and Impaling Spear deal 4/8/12% more damage.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -4,
+      "hex_y": 4,
+      "effects": {
+        "ability_barbarian_headhunters_spear_damage": 0.04,
+        "ability_barbarian_impaling_spear_damage": 0.04
+      },
+      "connected_to": [
+        "barbarian_headhunting_brutal_form"
+      ],
+      "icon_id": "barbarian_headhunting_heavy_spears"
     }
   ]
 }

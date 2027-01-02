@@ -193,7 +193,7 @@
       "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "ability_priest_circle_of_healing_healing": 0.05,
@@ -209,11 +209,11 @@
       "name": "Healing Prayers",
       "description": "Prayer of Healing costs 10/20% less.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
       "hex_x": -3,
-      "hex_y": 2,
+      "hex_y": 4,
       "effects": {
         "ability_priest_prayer_of_healing_cost_pct": 0.1
       },
@@ -227,11 +227,11 @@
       "name": "Improved Healing",
       "description": "Heal and Greater Heal cost 5/10/15% less.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 4,
+      "hex_x": -3,
+      "hex_y": 2,
       "effects": {
         "ability_priest_heal_cost_pct": 0.05,
         "ability_priest_greater_heal_cost_pct": 0.05
@@ -489,7 +489,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "priest_circle_of_healing"
@@ -593,6 +593,24 @@
       "connected_to": [
         "priest_holy_holy_specialization"
       ]
+    },
+    {
+      "talent_id": "priest_holy_brighter_flash",
+      "name": "Brighter Flash",
+      "description": "Flash Heal heals for 5/10% more.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 4,
+      "effects": {
+        "ability_priest_flash_heal_healing": 0.05
+      },
+      "connected_to": [
+        "priest_holy_test_of_faith"
+      ],
+      "icon_id": "priest_holy_brighter_flash"
     }
   ]
 }

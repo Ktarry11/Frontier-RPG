@@ -142,7 +142,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "ability_guardian_ballad_of_steel_crit": 4,
@@ -262,7 +262,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "ability_guardian_song_of_steel_duration": 1,
@@ -314,11 +314,11 @@
       "name": "Banner of Conquest",
       "description": "Increases your physical critical strike chance by 5%. Champion's Presence lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 5,
-      "hex_y": 0,
+      "hex_y": 4,
       "effects": {
         "ability_guardian_champions_presence_duration": 1,
         "crit_chance_physical": 5.0
@@ -388,7 +388,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -416,14 +416,14 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "ability_guardian_standard_of_valiance_duration": 1,
         "physical_damage_taken_pct": -0.06
       },
       "connected_to": [
-        "guardian_inspiration_banner_of_conquest"
+        "guardian_inspiration_a_heros_tale"
       ],
       "_source": "CoA verbatim: 'While standing in your Standard of Valiance, your allies' Physical damage taken is reduced by 10%.' THIS IS THE NODE THAT MOST NEEDED THE PARTY CONVERSION: Standard of Valiance already carries physical_damage_taken_pct -12 in its own stat_mods, and now that it targets the party, that mitigation reaches allies - so extending its duration delivers exactly what CoA promises. The 10% on this node is the Guardian's own share. AS A TALENT EFFECT physical_damage_taken_pct is a FRACTION where NEGATIVE reduces; inside a status effect it is divided by 100 and positive increases.",
       "_classic_cap": "28 Nov 2026: physical_damage_taken_pct -0.1 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
@@ -431,16 +431,16 @@
     {
       "talent_id": "guardian_inspiration_warbringers_manuscript",
       "name": "Warbringer's Manuscript",
-      "description": "Your critical strikes bring Hero's March a turn closer to ready.",
+      "description": "When you land a critical strike, you have a 33/66/100% chance to take 1 turn off the cooldown of Ballad of Steel and Hero's March. This can happen once a turn.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 5,
-      "hex_y": 4,
+      "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "guardian_inspiration_banner_of_swiftness"
+        "guardian_inspiration_battle_bard"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -448,6 +448,7 @@
         "icd": 1,
         "reset_cooldown": {
           "abilities": [
+            "guardian_ballad_of_steel",
             "guardian_heros_march"
           ],
           "turns": 1
@@ -458,7 +459,7 @@
     {
       "talent_id": "guardian_inspiration_bards_manuscript",
       "name": "Bard's Manuscript",
-      "description": "Reduces the cooldown of Hero's March by 1/3/4 turns.",
+      "description": "Reduces the cooldown of Hero's March by 1/3/4 turns. Reduces the cooldown of Song of Battle by 1/2/2 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -466,7 +467,8 @@
       "hex_x": -3,
       "hex_y": 4,
       "effects": {
-        "ability_guardian_heros_march_cooldown_pct": 0.13
+        "ability_guardian_heros_march_cooldown_pct": 0.13,
+        "ability_guardian_song_of_battle_cooldown_pct": 0.13
       },
       "connected_to": [
         "guardian_inspiration_reverberations"
@@ -527,7 +529,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -553,7 +555,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "ability_guardian_song_of_steel_duration": 1,
@@ -573,7 +575,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {
         "ability_guardian_song_of_steel_duration": 1,
@@ -636,7 +638,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "guardian_spellcasters_decree"

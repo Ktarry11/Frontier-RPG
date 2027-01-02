@@ -50,16 +50,18 @@
       "name": "Dreadnought",
       "description": "Stuns on you last 40% shorter. Dreadnought lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 0,
+      "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 1,
-      "hex_y": -6,
+      "hex_y": 0,
       "effects": {
         "ability_cultist_dreadnought_shield_duration": 1,
         "stun_duration_reduction_pct": 0.4
       },
-      "connected_to": [],
+      "connected_to": [
+        "cultist_dreadnought_dreadfall"
+      ],
       "_source": "CoA handoff doc confirmed: 'Reaching 100 Insanity no longer causes Total Madness. Teaches Dreadnought.' Removes the class-wide overload risk for the tank spec that naturally sits high on Insanity."
     },
     {
@@ -95,15 +97,13 @@
       "name": "Void Reaver",
       "description": "Being struck has an 8% chance per rank to let the Void answer for you, granting 50 attack power for 2 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -5,
-      "hex_y": -4,
+      "hex_x": 1,
+      "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "cultist_dreadnought_strength_of_the_sha"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_taken",
         "chance": 8,
@@ -159,7 +159,7 @@
         "threat_generation_pct": 0.06
       },
       "connected_to": [
-        "cultist_dreadnought_dreadnought_passive"
+        "cultist_dreadnought_void_reaver"
       ],
       "proc": {
         "trigger": "on_block",
@@ -205,7 +205,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_dreadfall_tank"
@@ -250,7 +250,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "cultist_void_strikes"
@@ -265,14 +265,14 @@
       "name": "Deep Secrets",
       "description": "Spending Insanity on Wrath of the Black Empire, Hammer of Twilight, Entropic Slam, Eldritch Shock, Void Strikes or Dreadnought restores 2% of your maximum mana.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": -2,
+      "hex_x": -5,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "cultist_dreadnought_test_of_pride"
+        "cultist_dreadnought_strength_of_the_sha"
       ],
       "_source": "CoA handoff doc confirmed: 'Level 30 Passive. Each Insanity point reduces instant spell/ability mana cost.' This spec's mana-sustain solution.",
       "proc": {
@@ -305,7 +305,7 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "block_value_pct": 0.03,
@@ -348,7 +348,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_bulwark_of_shadow"
@@ -366,7 +366,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "cultist_eldritch_bastion"
@@ -402,7 +402,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_armageddon"
@@ -426,7 +426,7 @@
         "unlock_ability": "cultist_test_of_pride"
       },
       "connected_to": [
-        "cultist_dreadnought_dreadnought_passive"
+        "cultist_dreadnought_void_reaver"
       ],
       "_source": "CoA handoff doc: 'Taunts a target.' Single-target taunt tool alongside Horrifying Presence's AoE version."
     },
@@ -456,7 +456,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "ability_cultist_bulwark_of_shadow_potency": 0.06
@@ -488,7 +488,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "cultist_void_monstrosity_form"
@@ -506,7 +506,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "ability_cultist_armageddon_damage": 0.03,
@@ -596,7 +596,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "cultist_dark_infusion"
@@ -612,11 +612,11 @@
       "name": "Writhing Mass",
       "description": "Reduces the magic damage you take by 2/4/6%.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 0,
+      "hex_x": -5,
+      "hex_y": -2,
       "effects": {
         "spell_damage_taken_pct": -0.02
       },

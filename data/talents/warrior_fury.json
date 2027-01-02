@@ -351,7 +351,7 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 3: 'Increases your attack speed by 5%-25% for your next 3 swings after dealing a melee critical strike.' Built with the real 25% at full rank. 'Next 3 swings' is not expressible - nothing counts swings or consumes a buff on use - so it is a 2-turn window instead. Ranked by chance because a proc's payload does not scale. haste inside status stat_mods is PERCENTAGE POINTS. Kept as a proc from the outgoing tree.",
@@ -402,7 +402,7 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {},
       "_source": "WotLK row 4: 'Your normal melee attacks have a chance to reduce all healing done to the target by 25% for 10 sec. This can stack up to 2 times.' Built with the real 25% and the real 10 seconds (3 turns). Stacking is dropped - max_stacks exists on StatusEffect but nothing in this engine READS a stack count, so a 2-stack version would be indistinguishable from a 1-stack one. healing_taken_pct is one of the eight stat_mods a MONSTER can actually read, and inside a status effect it is PERCENTAGE POINTS. Kept as a proc from the outgoing tree.",
@@ -447,11 +447,11 @@
       "name": "Improved Whirlwind",
       "description": "Whirlwind deals 10/20% more damage.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 6,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
-      "hex_y": 4,
+      "hex_x": -1,
+      "hex_y": 6,
       "effects": {
         "ability_warrior_whirlwind_damage": 0.1
       },
@@ -583,6 +583,24 @@
       "connected_to": [
         "warrior_fury_unending_fury"
       ]
+    },
+    {
+      "talent_id": "warrior_fury_finish_them",
+      "name": "Finish Them",
+      "description": "Execute deals 5/10% more damage.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 4,
+      "effects": {
+        "ability_warrior_execute_damage": 0.05
+      },
+      "connected_to": [
+        "warrior_fury_unending_fury"
+      ],
+      "icon_id": "warrior_fury_finish_them"
     }
   ]
 }

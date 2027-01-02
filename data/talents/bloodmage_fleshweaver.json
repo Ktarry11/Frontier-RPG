@@ -86,11 +86,11 @@
       "name": "Blood Redistribution",
       "description": "Fleshcraft heals for 4/8/12% more.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 5,
-      "hex_y": -2,
+      "hex_y": 0,
       "effects": {
         "ability_bloodmage_fleshcraft_healing": 0.04
       },
@@ -134,7 +134,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -164,7 +164,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -7,
       "hex_y": -2,
       "effects": {
         "ability_bloodmage_fleshcraft_cooldown_pct": 0.17
@@ -371,11 +371,11 @@
       "name": "Vampyr's Kiss",
       "description": "Vampyr's Kiss leaves the target bleeding for 5 turns and taking 15% more damage over time.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -3,
-      "hex_y": -4,
+      "hex_y": -2,
       "effects": {
         "dot_damage": 0.05
       },
@@ -435,14 +435,14 @@
       "name": "Crimson Scion",
       "description": "Your damage has a 10% chance to make your next heals 25% stronger for 2 turns.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 0,
+      "hex_x": -3,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "bloodmage_fleshweaver_universal_donor"
+        "bloodmage_fleshweaver_consolidation"
       ],
       "proc": {
         "trigger": "on_damage_cast",

@@ -174,7 +174,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_venomancer_rejuvenating_venom_duration": 1
@@ -218,11 +218,11 @@
       "name": "Alkahest",
       "description": "Alkahest heals for 7/14/21% more. Reduces the cooldown of Alkahest by 0/0/1 turns.",
       "node_type": "passive",
-      "tier": 1,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": -4,
+      "hex_x": 0,
+      "hex_y": 0,
       "effects": {
         "ability_venomancer_alkahest_healing": 0.07,
         "ability_venomancer_alkahest_cooldown_pct": 0.08
@@ -240,7 +240,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -265,14 +265,14 @@
       "name": "Worship",
       "description": "Your critical heals raise your healing done by 10% for 2 turns.",
       "node_type": "passive",
-      "tier": 2,
+      "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": -2,
+      "hex_x": 4,
+      "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_mycelial_healing"
+        "venomancer_vizier_advisors_perfidy"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -315,14 +315,14 @@
       "name": "Melioration",
       "description": "Serpent's Fang resets the cooldown of Alkahest.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 0,
+      "hex_x": -2,
+      "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_alkahest_mastery"
+        "venomancer_vizier_quiet_remedies"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -345,7 +345,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -409,7 +409,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -437,7 +437,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "ability_venomancer_shadras_balm_duration": 1,
@@ -456,7 +456,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -485,7 +485,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -512,7 +512,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -540,7 +540,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "venomancer_vizier_form_ability"
@@ -558,7 +558,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -614,7 +614,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": 6,
       "effects": {
         "ability_venomancer_mending_mist_healing": 0.16
@@ -666,7 +666,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "venomancer_spore"
@@ -742,7 +742,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "venomancer_unity"

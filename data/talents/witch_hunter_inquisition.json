@@ -211,7 +211,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "ability_witch_hunter_dawn_blade_damage": 0.04,
@@ -378,7 +378,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "ability_witch_hunter_inquisitors_trap_cost_pct": 0.17,
@@ -500,11 +500,11 @@
       "name": "Stake",
       "description": "Stake relights Flames of Sin and ignores the target's armor.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 6,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 2,
-      "hex_y": 0,
+      "hex_y": 6,
       "effects": {
         "armor_penetration_pct": 5
       },
@@ -538,17 +538,17 @@
       "name": "Burned Alive",
       "description": "Increases your physical critical strike chance by 2/4/6%. Your physical critical strikes deal 5/10/15% more damage.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
-      "hex_y": 2,
+      "hex_x": 2,
+      "hex_y": 0,
       "effects": {
         "crit_chance_physical": 2.0,
         "crit_damage_physical": 0.05
       },
       "connected_to": [
-        "witch_hunter_inquisition_fiery_judgement_mastery"
+        "witch_hunter_inquisition_the_hunt_continues"
       ],
       "_source": "CoA: 'Increases your critical strike chance by 25% on enemies below 20% health.' A recipient-health condition on CRIT, and the engine's only recipient-health key is low_health_healing_pct, which is heal-side. So 25%-when-nearly-dead becomes 8% always plus crit damage - a smaller number that applies through the whole fight rather than a large one in its last seconds. Also carries CoA's Evil Doers Beware ('Stake is guaranteed to critically strike enemies above 75% health'), unbuildable for the same reason.",
       "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
@@ -607,7 +607,7 @@
         "all_damage": 0.02
       },
       "connected_to": [
-        "witch_hunter_inquisition_stake_training"
+        "witch_hunter_inquisition_burned_alive"
       ],
       "_source": "CoA: 'Increases melee and ranged haste of party and raid members within 100 yds by 10%. Does not stack with similar effects. In addition, increases your damage dealt against Undead and Demons by 10%.' The raid aura has no mechanism and the creature-type condition has no key, so both halves land on the Witch Hunter unconditionally and the description says 'your'."
     },
@@ -616,11 +616,11 @@
       "name": "Heartstopper",
       "description": "Increases the critical strike chance of Stake by 6/12/18%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 6,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 4,
+      "hex_x": 4,
+      "hex_y": 6,
       "effects": {
         "ability_witch_hunter_stake_crit": 6.0
       },
@@ -637,7 +637,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "ability_witch_hunter_purifiers_edge_cost_pct": 0.13
@@ -652,11 +652,11 @@
       "name": "Cycle of Despair",
       "description": "Increases all the damage you deal by 2/4/6%. Increases your haste by 3/6/9%.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
-      "hex_y": 4,
+      "hex_x": 0,
+      "hex_y": 2,
       "effects": {
         "all_damage": 0.02,
         "haste": 3
@@ -674,7 +674,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -702,7 +702,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "fire_spell_damage": 0.03,
@@ -773,7 +773,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_gaze_of_the_black_knight"
@@ -830,7 +830,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_impale"
@@ -877,6 +877,43 @@
         "witch_hunter_inquisition_hunter_noctis_blade_unlock"
       ],
       "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
+    },
+    {
+      "talent_id": "witch_hunter_inquisition_bright_torch",
+      "name": "Bright Torch",
+      "description": "Increases the critical strike chance of Torchlight by 4/8/12%.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -2,
+      "hex_y": 4,
+      "effects": {
+        "ability_witch_hunter_torchlight_crit": 4
+      },
+      "connected_to": [
+        "witch_hunter_inquisition_torch_the_wicked"
+      ],
+      "icon_id": "witch_hunter_inquisition_bright_torch"
+    },
+    {
+      "talent_id": "witch_hunter_inquisition_practiced_blades",
+      "name": "Practiced Blades",
+      "description": "Dawn Blade and Dusk Blade deal 4/8/12% more damage.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "ability_witch_hunter_dawn_blade_damage": 0.04,
+        "ability_witch_hunter_dusk_blade_damage": 0.04
+      },
+      "connected_to": [
+        "witch_hunter_inquisition_pyro_tonic"
+      ],
+      "icon_id": "witch_hunter_inquisition_practiced_blades"
     }
   ]
 }

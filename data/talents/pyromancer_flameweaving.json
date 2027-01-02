@@ -334,7 +334,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "ability_pyromancer_phoenix_egg_healing": 0.07
@@ -349,11 +349,11 @@
       "name": "Phoenix Dive",
       "description": "Phoenix Dive lasts 1 turn longer.",
       "node_type": "passive",
-      "tier": 3,
+      "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -2,
-      "hex_y": 0,
+      "hex_y": 4,
       "effects": {
         "ability_pyromancer_phoenix_dive_duration": 1
       },
@@ -435,7 +435,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "stun_duration_reduction_pct": 0.13
@@ -486,14 +486,14 @@
       "name": "Spirit of the Phoenix",
       "description": "Your heals shield the target for 20% of the healing done.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": 4,
+      "hex_x": 0,
+      "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "pyromancer_flameweaving_essence_of_malygos_unlock"
+        "pyromancer_flameweaving_concentrated_fire"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -531,16 +531,16 @@
       "name": "Conflagration",
       "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
-      "tier": 4,
+      "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
-      "hex_y": 2,
+      "hex_x": -2,
+      "hex_y": 0,
       "effects": {
         "crit_damage_spell": 0.2
       },
       "connected_to": [
-        "pyromancer_flameweaving_concentrated_fire"
+        "pyromancer_flameweaving_lucifrons_rage"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
     },

@@ -372,11 +372,11 @@
       "name": "Molten Fury",
       "description": "Eruption is 5/10/15% stronger. Reduces the cooldown of Eruption by 1/3/4 turns.",
       "node_type": "passive",
-      "tier": 5,
+      "tier": 6,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
-      "hex_y": 4,
+      "hex_y": 6,
       "effects": {
         "ability_pyromancer_eruption_potency": 0.05,
         "ability_pyromancer_eruption_cooldown_pct": 0.13
@@ -701,6 +701,24 @@
       ],
       "icon_id": "pyromancer_aspects_blessing",
       "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
+    },
+    {
+      "talent_id": "pyromancer_draconic_falling_embers",
+      "name": "Falling Embers",
+      "description": "Firefall deals 5/10/15% more damage.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0,
+      "hex_y": 4,
+      "effects": {
+        "ability_pyromancer_firefall_damage": 0.05
+      },
+      "connected_to": [
+        "pyromancer_draconic_dragonfire_unlock"
+      ],
+      "icon_id": "pyromancer_draconic_falling_embers"
     }
   ]
 }
