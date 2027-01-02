@@ -82,26 +82,27 @@ if errorlevel 1 (
 
 :packages
 cd /d "%GAME%"
-call :find_python
-if not defined PY goto no_python
-%PY% -m pip install -q --disable-pip-version-check -r requirements.txt
-
-:play
-cd /d "%GAME%"
-call :find_python
-if not defined PY goto no_python
-%PY% main.py
-if errorlevel 1 pause
-exit /b
-
+call rem ---- a Python that already runs the game, else one that can (the picture library isn't made for the very newest Python)
 :find_python
 set "PY="
-where py >nul 2>nul && set "PY=py -3"
-if not defined PY where python >nul 2>nul && set "PY=python"
+for %%C in ("py -3" "python" "py -3.13" "py -3.12" "py -3.11") do if not defined PY call :try_python %%C "import pygame"
+for %%C in ("py -3.13" "py -3.12" "py -3.11") do if not defined PY call :try_python %%C "import sys"
+if not defined PY call :try_python "python" "import sys; sys.exit(sys.version_info[:2] not in ((3, 11), (3, 12), (3, 13)))"
+if defined PY exit /b 0
+if defined TRIED exit /b 0
+set "TRIED=1"
+echo Installing Python, which the game runs on. Say yes if Windows asks.
+winget install --id Python.Python.3.13 -e --source winget --accept-package-agreements --accept-source-agreements
+set "PATH=%PATH%;%LocalAppData%\Programs\Python\Launcher;%LocalAppData%\Programs\Python\Python313"
+goto find_python
+
+:try_python
+%~1 -c "%~2" >nul 2>nul
+if not errorlevel 1 set "PY=%~1"
 exit /b 0
 
 :no_python
 echo.
-echo Python isn't installed. Get it from https://www.python.org/downloads/ and tick "Add to PATH", then run this again.
+echo Python didn't install. Get 3.13 from https://www.python.org/downloads/ and tick "Add to PATH", then run this again.
 pause
 exit /b 1
